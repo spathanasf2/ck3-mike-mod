@@ -1,4 +1,18 @@
-﻿0.1.16 CURRENT STATUS
+﻿0.1.17 • BRITAIN AND THE IRISH FREE STATE
+
+In 1901 eight Scottish and five Welsh counts now report through existing dukes. Their holdings are unchanged. The hierarchy uses the same duchies as 1929. England retains its direct 1901 relationship with Suffolk. CK3 now counts 58 vassals toward the limit of 60, down from 71. A count of all portraits in the realm window includes exempt people. CountyChecks.csv counts counties, so one person can appear several times.
+
+In 1929 the player can start as W. T. Cosgrave in Dublin. He was President of the Executive Council. George V remained head of state. The game represents those two roles through a separate executive with a protected contract under the British Crown. The exemptions from feudal taxes and levies are a gameplay approximation. The mod does not simulate treaty payments, elections or Dáil confidence. CK3 may still hand the office to a hereditary heir.
+
+The 13 CK3 counties reporting to Dublin are Ailech, Athlone, Breifne, Connacht, Desmond, Dublin, Ennis, Leinster, Mayo, Oriel, Ormond, Ossory and Thomond. The county keyed c_ulster stays directly under George V. This simplified border cannot reproduce the historical six-county boundary. The 1901 start retains the union. These province and office choices are open for review.
+
+Historical references
+UK Parliament describes the two legislatures and the continuing role of the Crown.
+https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliamentandireland/overview/ireland-becomes-a-republic/
+The Oireachtas lists Cosgrave's 1927–1932 term.
+https://prelive.oireachtas.ie/en/members/member/William-T-Cosgrave.D.1919-01-21/
+
+0.1.16 CURRENT STATUS
 RealmSeats.csv gives the personal counties used to make named rulers playable. See RulerSwitching.txt for the changes to local titles and holdings. These entries supersede older seat assignments below. Legal borders, political authority and a ruler's personal holdings are separate questions.
 
 0.1.15 STATUS

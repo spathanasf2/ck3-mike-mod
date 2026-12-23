@@ -1,6 +1,6 @@
 ﻿# Test-only. Copy to common/on_action in an isolated test mod. Never package.
-# First inspect count boundaries without granting anything. Then take a real
-# vote using the same effect as the ordinary player option and try to repeat it.
+# Check boundaries, then both player options and the balance after each attempt.
+# Simulate expiry once, only here. Leave the second vote closed for succession.
 on_game_start = { on_actions = { w20c_parliament_probe } }
 
 w20c_parliament_probe = {
@@ -35,7 +35,20 @@ w20c_parliament_probe = {
 			}
 		}
 		title:e_britannia.holder ?= {
+			save_scope_value_as = { name = w20c_before_gold value = gold }
+			save_scope_value_as = { name = w20c_before_prestige value = prestige }
 			w20c_parliament_vote_effect = { GRANT = 25 RESISTANCE = 0 }
+			save_scope_value_as = { name = w20c_gold_delta value = { value = gold subtract = scope:w20c_before_gold } }
+			save_scope_value_as = { name = w20c_prestige_delta value = { value = prestige subtract = scope:w20c_before_prestige } }
+			if = {
+				limit = { scope:w20c_gold_delta = 25 scope:w20c_prestige_delta = 0 }
+				debug_log = "W20C_PARLIAMENT balances 25 0"
+			}
+			else_if = {
+				limit = { scope:w20c_gold_delta = 0 scope:w20c_prestige_delta = -25 }
+				debug_log = "W20C_PARLIAMENT balances 0 -25"
+			}
+			else = { debug_log = "W20C_PARLIAMENT ERROR ordinary balance" }
 			if = {
 				limit = { scope:proposer ?= character:1300000174 exists = scope:proposer }
 				debug_log = "W20C_PARLIAMENT proposer Salisbury"
@@ -49,10 +62,14 @@ w20c_parliament_probe = {
 				limit = { exists = scope:w20c_preparation scope:w20c_preparation > 0 }
 				debug_log = "W20C_PARLIAMENT preparation active"
 			}
+			save_scope_value_as = { name = w20c_before_gold value = gold }
+			save_scope_value_as = { name = w20c_before_prestige value = prestige }
 			w20c_parliament_vote_effect = { GRANT = 75 RESISTANCE = 20 }
 			if = {
 				limit = {
 					w20c_parliament_open_trigger = no
+					gold = scope:w20c_before_gold
+					prestige = scope:w20c_before_prestige
 					title:e_britannia = { has_variable = w20c_supply_closed var:w20c_supply_grant = 25 }
 				}
 				debug_log = "W20C_PARLIAMENT repeat blocked"
@@ -68,6 +85,47 @@ w20c_parliament_probe = {
 				else = { debug_log = "W20C_PARLIAMENT result refused" }
 			}
 			else = { debug_log = "W20C_PARLIAMENT ERROR no division" }
+		}
+		# Disposable test profile only. Open a second round without moving time.
+		title:e_britannia = { remove_variable = w20c_supply_closed }
+		title:e_britannia.holder ?= {
+			save_scope_value_as = { name = w20c_before_gold value = gold }
+			save_scope_value_as = { name = w20c_before_prestige value = prestige }
+			w20c_parliament_vote_effect = { GRANT = 75 RESISTANCE = 20 }
+			save_scope_value_as = { name = w20c_gold_delta value = { value = gold subtract = scope:w20c_before_gold } }
+			save_scope_value_as = { name = w20c_prestige_delta value = { value = prestige subtract = scope:w20c_before_prestige } }
+			if = {
+				limit = { scope:w20c_gold_delta = 75 scope:w20c_prestige_delta = 0 }
+				debug_log = "W20C_PARLIAMENT expanded balances 75 0"
+			}
+			else_if = {
+				limit = { scope:w20c_gold_delta = 0 scope:w20c_prestige_delta = -25 }
+				debug_log = "W20C_PARLIAMENT expanded balances 0 -25"
+			}
+			else = { debug_log = "W20C_PARLIAMENT ERROR expanded balance" }
+			save_scope_value_as = { name = w20c_before_gold value = gold }
+			save_scope_value_as = { name = w20c_before_prestige value = prestige }
+			w20c_parliament_vote_effect = { GRANT = 25 RESISTANCE = 0 }
+			if = {
+				limit = {
+					w20c_parliament_open_trigger = no
+					gold = scope:w20c_before_gold
+					prestige = scope:w20c_before_prestige
+					title:e_britannia = { has_variable = w20c_supply_closed var:w20c_supply_grant = 75 }
+				}
+				debug_log = "W20C_PARLIAMENT expanded repeat blocked"
+			}
+		}
+		title:e_britannia = {
+			if = {
+				limit = { has_variable = w20c_supply_closed }
+				debug_log = "W20C_PARLIAMENT eligible [GetCurrentDateWithDiff( GetVarTimeRemaining( GetTitleByKey('e_britannia').MakeScope, 'w20c_supply_closed' ) )]"
+				debug_log = "W20C_PARLIAMENT expanded commons [GetTitleByKey('e_britannia').MakeScope.Var('w20c_ayes').GetValue|0] [GetTitleByKey('e_britannia').MakeScope.Var('w20c_noes').GetValue|0]"
+				debug_log = "W20C_PARLIAMENT expanded lords [GetTitleByKey('e_britannia').MakeScope.Var('w20c_contents').GetValue|0] [GetTitleByKey('e_britannia').MakeScope.Var('w20c_not_contents').GetValue|0]"
+				debug_log = "W20C_PARLIAMENT expanded benches [GetTitleByKey('e_britannia').MakeScope.Var('w20c_government_ayes').GetValue|0] [GetTitleByKey('e_britannia').MakeScope.Var('w20c_opposition_ayes').GetValue|0] [GetTitleByKey('e_britannia').MakeScope.Var('w20c_other_ayes').GetValue|0]"
+				if = { limit = { var:w20c_supply_passed = 1 } debug_log = "W20C_PARLIAMENT expanded result granted" }
+				else = { debug_log = "W20C_PARLIAMENT expanded result refused" }
+			}
 		}
 		debug_log = "W20C_PARLIAMENT END"
 	}

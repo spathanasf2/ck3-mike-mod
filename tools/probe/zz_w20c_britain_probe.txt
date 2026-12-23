@@ -1,0 +1,48 @@
+# Only in disposable history tests. Read the same figures as CK3's realm window.
+on_game_start = { on_actions = { w20c_britain_probe } }
+
+w20c_britain_probe = {
+	effect = {
+		debug_log = "W20C_BRITAIN BEGIN"
+		if = { limit = { game_start_date = 1901.1.1 } debug_log = "W20C_BRITAIN date 1901" }
+		else_if = { limit = { game_start_date = 1929.1.1 } debug_log = "W20C_BRITAIN date 1929" }
+		title:e_britannia.holder ?= {
+			debug_log = "W20C_BRITAIN vassals [GetTitleByKey('e_britannia').GetHolder.GetNumVassalsTowardsLimit] limit [GetTitleByKey('e_britannia').GetHolder.GetVassalLimit]"
+			debug_log = "W20C_BRITAIN direct [GetDataModelSize(GetTitleByKey('e_britannia').GetHolder.GetVassals)]"
+			if = { limit = { vassal_limit_available < 0 } debug_log = "W20C_BRITAIN capacity exceeded" }
+			else = { debug_log = "W20C_BRITAIN capacity within" }
+		}
+		title:k_ireland.holder ?= {
+			debug_log = "W20C_BRITAIN office [GetTitleByKey('k_ireland').GetHolder.GetFullNameNoTooltip] realm [GetTitleByKey('k_ireland').GetNameNoTooltip]"
+			if = {
+				limit = {
+					game_start_date = 1929.1.1
+					liege = title:e_britannia.holder
+					vassal_contract_obligation_level:feudal_government_taxes = 0
+					vassal_contract_obligation_level:feudal_government_levies = 0
+					vassal_contract_obligation_level:title_revocation_rights = 1
+				}
+				debug_log = "W20C_BRITAIN contract protected"
+			}
+			if = { limit = { this = title:e_britannia.holder } debug_log = "W20C_BRITAIN ireland shared" }
+			else_if = { limit = { is_independent_ruler = yes } debug_log = "W20C_BRITAIN ireland independent" }
+			else_if = { limit = { liege = title:e_britannia.holder } debug_log = "W20C_BRITAIN ireland dominion" }
+			else = { debug_log = "W20C_BRITAIN ireland other" }
+			if = { limit = { game_start_date = 1929.1.1 this = character:1300000393 } debug_log = "W20C_BRITAIN executive Cosgrave" }
+		}
+		title:c_dublin.holder ?= {
+			if = { limit = { this = title:k_ireland.holder } debug_log = "W20C_BRITAIN dublin Irish_domain" }
+			else_if = { limit = { liege = title:k_ireland.holder } debug_log = "W20C_BRITAIN dublin Irish_vassal" }
+			else_if = { limit = { liege = title:d_meath.holder liege.liege = title:k_ireland.holder } debug_log = "W20C_BRITAIN dublin via_Meath" }
+			else = { debug_log = "W20C_BRITAIN dublin other" }
+			if = { limit = { top_liege = title:e_britannia.holder } debug_log = "W20C_BRITAIN dublin_top Crown" }
+			else = { debug_log = "W20C_BRITAIN dublin_top outside" }
+		}
+		title:c_ulster.holder ?= {
+			if = { limit = { liege = title:e_britannia.holder } debug_log = "W20C_BRITAIN ulster direct" }
+			else_if = { limit = { top_liege = title:e_britannia.holder } debug_log = "W20C_BRITAIN ulster indirect" }
+			else = { debug_log = "W20C_BRITAIN ulster outside" }
+		}
+		debug_log = "W20C_BRITAIN END"
+	}
+}

@@ -1,0 +1,31 @@
+# Test only. Compare the division with its state before CK3's internal save/load.
+on_game_start = { on_actions = { w20c_snapshot } }
+w20c_snapshot = {
+	effect = {
+		title:e_britannia = {
+			if = {
+				limit = { has_variable = w20c_supply_closed var:w20c_supply_grant = 75 }
+				set_variable = { name = w20c_test_ayes value = var:w20c_ayes }
+				set_variable = { name = w20c_test_peers value = var:w20c_contents }
+				set_variable = { name = w20c_test_passed value = var:w20c_supply_passed }
+				debug_log = "W20C_CONTINUITY recorded"
+			}
+		}
+	}
+}
+
+on_game_start_after_lobby = { on_actions = { w20c_after_lobby } }
+w20c_after_lobby = {
+	effect = {
+		debug_log = "W20C_CONTINUITY lobby"
+		title:e_britannia.holder ?= {
+			trigger_event = { id = w20ccontinuity.1 days = 1 }
+		}
+		# Anchor the later checks on a younger courtier. The sovereign may die.
+		character:1300000560 ?= {
+			trigger_event = { id = w20ccontinuity.2 days = 364 }
+			trigger_event = { id = w20ccontinuity.3 days = 365 }
+			trigger_event = { id = w20ccontinuity.4 days = 366 }
+		}
+	}
+}

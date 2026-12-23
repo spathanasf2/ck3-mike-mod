@@ -1,31 +1,41 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.16
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.17
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
+
+Use a fresh test campaign. Longer automated runs stopped advancing before
+the next annual vote. See Documentation\PlaytestResults.txt before
+starting a long game.
 
 INSTALL ON WINDOWS
 1. Close CK3 and the launcher. Extract the entire ZIP into the CK3 user data
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.16.mod and
-   mod\20th_Century_Wars_0.1.16\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.16 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.1.17.mod and
+   mod\20th_Century_Wars_0.1.17\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.1.17 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
 
 QUICK PLAYTEST
 Start as Victoria on 1 January 1901 (Europe Rulers 7) or George V on
-1 January 1929 (Europe Rulers 4). Use a new non-Ironman campaign.
+1 January 1929 (Europe Rulers 4). For the new Dublin start, choose
+William T Cosgrave in Europe Rulers 10, 1929. Use a fresh non-Ironman
+campaign. Only the British sovereign can open Westminster.
 
-1. Open Decisions → Realm → Open the British Parliament. Seek 25 or 75
+1. Check the vassal limit. Victoria should have 58 counting toward 60
+   and George 55. In 1929 Cosgrave controls Dublin, with Ulster outside
+   his administration. Check his contract for tax and levy exemptions.
+2. Open Decisions → Realm → Open the British Parliament. Seek 25 or 75
    gold in supply. Reopen the decision to review each House's vote.
-   A second vote must wait a year. The Crown has no vote. The Speaker
+   The return shows the actual payout or penalty and when the next
+   vote is due. The Crown has no vote. The Speaker
    and the Prime Minister are included in the total of 40 seats.
-2. Inspect the royal dynasty and the monarch. The British dynasty starts
+3. Inspect the royal dynasty and the monarch. The British dynasty starts
    at splendor 8. Victoria begins with at least 1,600 prestige and
    George V with at least 1,500. Spendable renown is a separate balance.
-3. Pause and use Switch Character. Try Russia, China or France. Inspect
+4. Pause and use Switch Character. Try Russia, China or France. Inspect
    the destination ruler's personal domain and capital. Switch back and
    check that the previous division still appears at Westminster.
-4. Advance one day, then save and reload. Check the Crown, London, the
+5. Advance one day, then save and reload. Check the Crown, London, the
    vote and the family's renown again. Please report the date, ruler,
    DLC, exact tooltip and a screenshot if anything looks wrong.
 
@@ -43,12 +53,13 @@ WarMaster.txt opens with current priorities and retains prior research.
 
 KNOWN LIMITS
 - Historical seats use available CK3 counties. Many boundaries, offices,
-  holdings and faiths are provisional. Ireland's constitutional position
-  still needs work. The 9,440 placeholder rulers remain in the project.
+  holdings and faiths are provisional. Dublin uses a protected CK3 contract
+  to represent the Free State. Executive succession still uses CK3 laws.
+  The 9,440 placeholder rulers remain in the project.
 - Both starts use a feudal British monarchy. Victoria's Hanover branch
   shares a CK3 dynasty with her son for continued play.
-- The isolated tests check startup, votes and forced succession. Graphics,
-  normal time progression, interactive switching, long games and reloads
-  still need playtesting. Custom bookmark portraits are missing.
+- The isolated tests cover startup, votes, the first day and forced
+  succession. Check the rendered events, switch menu and long games
+  during play. Custom bookmark portraits are missing.
 - Older histories, heraldry, merchants, clergy, roads and legal hierarchies
   still produce log messages. Other DLC combinations are unverified.

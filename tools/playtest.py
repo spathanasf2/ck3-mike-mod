@@ -11,11 +11,11 @@ import zipfile
 
 from . import parliament_probe, realm_check, royal_probe, switch_check
 from .script import read
-from .validate import ROOT, SOURCE, version
+from .validate import HUMAN, ROOT, SOURCE, version
 
 
 def realm_seats(year):
-    with (SOURCE / "Documentation/RealmSeats.csv").open(encoding="utf-8-sig", newline="") as f:
+    with (HUMAN / "RealmSeats.csv").open(encoding="utf-8-sig", newline="") as f:
         return {r["title"]: r[f"county_{year}"] for r in csv.DictReader(f) if r[f"county_{year}"]}
 
 
@@ -38,6 +38,7 @@ def prepare(game, year, release, succession=False, without_silk=False):
     action.parent.mkdir(exist_ok=True)
     extra = read(probe.with_name("zz_w20c_succession_probe.txt")) if succession else ""
     action.write_bytes((read(probe) + realm_check.generate(game, year)
+                        + "\n" + read(probe.with_name("zz_w20c_britain_probe.txt"))
                         + switch_check.generate(profile / folder, year, realm_seats(year))
                         + royal_probe.generate(profile / folder, year)
                         + "\n" + read(probe.with_name("zz_w20c_parliament_probe.txt"))
@@ -70,6 +71,15 @@ def analyze(profile, year, release, succession=False):
     for county, status in counties:
         if status not in {"domain", "direct", "indirect"}:
             issues.append(county + " " + status)
+    with (HUMAN / "CountyChecks.csv").open(encoding="utf-8-sig", newline="") as f:
+        expected_counties = {r["county"]: r[f"{year}_01_01_holder_relationship_to_crown"]
+                             for r in csv.DictReader(f)}
+    observed = dict(counties)
+    for county, status in sorted(expected_counties.items()):
+        if observed.get(county) != status:
+            issues.append(f"{county} expected {status}, found {observed.get(county)}")
+    if len(expected_counties) != 95:
+        issues.append("CountyChecks.csv must have 95 distinct counties")
     categories = Counter(re.findall(r"\[([\w_.]+\.cpp:\d+)\]", errors))
     for title in sorted(set(re.findall(r"primary title (\S+) has no capital", errors))):
         issues.append(f"{title} has no capital")
@@ -90,6 +100,8 @@ def analyze(profile, year, release, succession=False):
             issues.append(f"{key} missing {sorted(missing)}")
     issues.extend(royal_probe.check(mod, year, debug))
     issues.extend(parliament_probe.check(year, debug))
+    britain = re.findall(r": W20C_BRITAIN (.+)", debug)
+    issues.extend(realm_check.check_britain(year, britain))
     if json.loads(read(profile / "dlc_load.json"))["disabled_dlcs"] and "W20C_PARLIAMENT silk off" not in debug:
         issues.append("Expected Silk & Silver to be disabled in this test")
     transfer = re.findall(r": W20C_SUCCESSION (.+)", debug)
@@ -101,6 +113,7 @@ def analyze(profile, year, release, succession=False):
     report = {"release": release, "year": year, "probes": probes,
               "succession": transfer, "distinct_rulers": len(set(rulers.values())),
               "parliament": re.findall(r": W20C_PARLIAMENT (.+)", debug),
+              "britain": britain,
               "royal_checks": debug.count("W20C_ROYAL "),
               "rulers": {key: sorted(flags) for key, flags in switches.items()},
               "expected_primary_heir_observed": expected_heir in probes,

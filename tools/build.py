@@ -8,7 +8,7 @@ import zipfile
 
 from . import markers, names
 from .script import blocks, read, scalar
-from .validate import ROOT, SOURCE, RANK, check
+from .validate import HUMAN, ROOT, SOURCE, RANK, check
 
 MOD = SOURCE / "mod"
 TITLES = "history/titles/00_w20c_consolidated_title_history.txt"
@@ -60,16 +60,25 @@ def content():
     yield from markers.generate(MOD)
 
 
+def documentation(folder=HUMAN):
+    """Publish listed guides, leaving review lines and personal files in the workspace."""
+    for name in (ROOT / "data/release_docs.txt").read_text(encoding="utf-8").splitlines():
+        doc = folder / name
+        data = doc.read_bytes()
+        if doc.suffix == ".txt":
+            bom = b"\xef\xbb\xbf" if data.startswith(b"\xef\xbb\xbf") else b""
+            data = bom + b"".join(line for line in data[len(bom):].splitlines(keepends=True)
+                                   if not line.lstrip().startswith(b">>"))
+        yield ("README.txt" if name == "PlayerGuide.txt" else f"Documentation/{name}"), data
+
+
 def archive_entries(release):
     folder = f"mod/20th_Century_Wars_{release}"
     outer = read(MOD / "descriptor.mod").rstrip() + f'\npath="{folder}"\n'
     yield folder + ".mod", outer.encode("utf-8-sig")
     for path, data in content():
         yield f"{folder}/{path}", data
-    yield "README.txt", (SOURCE / "README.txt").read_bytes()
-    for doc in sorted((SOURCE / "Documentation").glob("*")):
-        if doc.suffix in {".txt", ".csv"}:
-            yield f"Documentation/{doc.name}", doc.read_bytes()
+    yield from documentation()
 
 
 def build(game=None):

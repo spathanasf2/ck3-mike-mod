@@ -102,19 +102,42 @@ class ParliamentTests(unittest.TestCase):
             self.assertNotRegex(read(file), r"debug_log|w20c_parliament_probe|on_game_start")
 
     def test_probe_checks_both_constitutions_and_fallback(self):
-        def report(*lines):
+        def report(year, *lines):
+            metadata = ("proposer Salisbury", "lords veto", "silk on", "preparation active") if year == 1901 else (
+                "proposer Baldwin", "lords override", "silk off")
+            expanded = ("expanded commons 17 15", "expanded benches 15 1 1", "expanded lords 4 3",
+                        "expanded balances 75 0", "expanded result granted", "expanded repeat blocked")
             return "\n".join("W20C_PARLIAMENT " + line for line in (
-                "BEGIN", "tie rejected", "both passed", "repeat blocked", *lines, "END"))
+                "BEGIN", "tie rejected", "both passed", "repeat blocked", *metadata, *lines, *expanded,
+                f"eligible 1 January, {year + 1}", "END"))
 
-        early = ("proposer Salisbury", "lords veto", "silk on", "preparation active")
-        late = ("proposer Baldwin", "lords override", "silk off")
         objection = ("commons 17 15", "benches 16 1 0", "lords 3 4")
-        self.assertEqual([], check(1901, report(*early, *objection, "result refused")))
-        self.assertEqual([], check(1929, report(*late, *objection, "result granted")))
-        self.assertTrue(check(1901, report(*early, *objection, "result granted")))
-        tied = report(*late, "commons 16 17", "benches 15 1 0", "lords 0 0", "result refused")
+        ordinary = report(1901, *objection, "result refused", "balances 0 -25")
+        self.assertEqual([], check(1901, ordinary))
+        self.assertEqual([], check(1929, report(1929, *objection, "result granted", "balances 25 0")))
+        self.assertTrue(check(1901, report(1901, *objection, "result granted", "balances 25 0")))
+        self.assertTrue(check(1901, ordinary.replace("balances 0 -25", "balances 25 0")))
+        defeated = ordinary.replace("expanded lords 4 3", "expanded lords 3 4").replace(
+            "expanded result granted", "expanded result refused").replace("balances 75 0", "balances 0 -25")
+        self.assertEqual([], check(1901, defeated))
+        tied = report(1929, "commons 16 17", "benches 15 1 0", "lords 0 0", "result refused", "balances 0 -25")
         self.assertEqual([], check(1929, tied))
         for broken in ("", tied + "\n" + tied, tied.replace("16 17", "16 16"),
                        tied.replace("15 1 0", "15 1 1"), tied.replace("0 0", "3 4"),
+                       tied.replace("expanded balances 75 0", "expanded balances 25 0"),
+                       tied.replace("expanded repeat blocked", ""), tied.replace("1930", "1929"),
+                       tied.replace("1 January", "2 January"),
                        tied.replace("silk off", "silk on"), tied.replace("repeat blocked", "")):
             self.assertTrue(check(1929, broken))
+
+    def test_next_date_uses_crown_timer_and_only_probe_reopens_it(self):
+        events = read(EVENTS)
+        self.assertEqual(2, events.count("desc = w20c_parliament.0001.closed"))
+        self.assertIn("custom_tooltip = w20c_parliament.0001.closed", read(DECISION))
+        expression = "GetCurrentDateWithDiff( GetVarTimeRemaining( GetTitleByKey('e_britannia').MakeScope, 'w20c_supply_closed' ) )"
+        self.assertIn(expression, read(ENGLISH))
+        self.assertIn(expression, read(PROBE))
+        reset = "remove_variable = w20c_supply_closed"
+        self.assertEqual(1, read(PROBE).count(reset))
+        self.assertNotIn(reset, read(EFFECTS) + events + read(DECISION))
+        self.assertNotIn("w20c_before_gold", read(EFFECTS))

@@ -19,7 +19,7 @@ class RealmSeatTests(unittest.TestCase):
         errors = []
         check_seats(self.titles, errors)
         self.assertEqual(errors, [])
-        for year, count in [(1901, 36), (1929, 50)]:
+        for year, count in [(1901, 36), (1929, 51)]:
             roster = targets(MOD, year)
             seats = realm_seats(year)
             self.assertEqual(len(seats), count)

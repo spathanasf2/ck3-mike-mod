@@ -1,5 +1,13 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.17 — 23 December 2026
+
+- Put 13 Scottish and Welsh county holders under their existing dukes in 1901. Victoria has 58 of 60 vassals counting against the cap. Suffolk remains directly under the Crown in 1901 and under Norfolk in 1929.
+- Made William T Cosgrave playable from Dublin in 1929. His administration covers 13 CK3 counties with Ulster outside it. He has protection from title revocation and owes no feudal taxes or levies. George V retains the British Crown.
+- Added the next eligible supply date and clearer payment and defeat records at Westminster. Both proposal sizes now have automatic balance and repeat checks. The number of seats remains 40.
+- Added a campaign test that follows the game through the internal save and load into 2 January. The test checks the Crown, the stored vote, the annual restriction and the eligibility of Russia and China.
+- Moved editable guides to human in the source project. In .txt guides a line starting with >> stays in the project and is excluded from the player ZIP.
+
 0.1.16 — 23 December 2026
 
 - Gave the named territorial rulers personal seats for both starts. Updated local holding assignments and five 1929 holding types. All 36 rulers in 1901 and all 50 in 1929 passed the engine's playability and capital checks. Left CK3's adventurer and DLC rules intact.

@@ -115,6 +115,14 @@ w20c_parliament.0002 = {
 			}
 			desc = w20c_parliament.0002.assent
 		}
+		# Read the same title timer as the session, including under a successor.
+		first_valid = {
+			triggered_desc = {
+				trigger = { title:e_britannia = { has_variable = w20c_supply_closed } }
+				desc = w20c_parliament.0001.closed
+			}
+			desc = w20c_parliament.0002.ready
+		}
 	}
 	option = { name = w20c_parliament.0002.close }
 }

@@ -1,4 +1,25 @@
-﻿British realm playtest • 0.1.16
+﻿British realm playtest • 0.1.17
+
+Most useful feedback
+If time stops advancing, record the last date, selected ruler, DLC and
+whether the pause button still responds. The longer headless tests
+stopped recording progress in February 1929 and at two points in 1901.
+If the game continues normally, that is useful evidence too.
+
+What changed
+In 1901, check how many vassals count against Victoria's limit. It should
+read 58 of 60. Try Anglesey and Angus. Their holders should now report
+through Gwynedd and Albany respectively. Suffolk still answers directly
+to Victoria. In 1929 George should have 55 of 60. The number of portraits
+in the vassal list includes people who do not count toward the limit.
+
+Try Dublin in 1929
+Choose William T Cosgrave in Europe Rulers 10. Check that he holds Dublin
+and that 13 mapped counties report to him. Verify that Ulster reports
+directly to George V. Cosgrave should pay no feudal taxes, supply no
+feudal levies and have protection against title revocation. He cannot
+open Westminster. Compare his contract and territory after a reload.
+MapChanges.txt explains the constitutional and geographic limitations.
 
 New checks
 Choose Open the British Parliament in Decisions → Realm. Read the return
@@ -14,7 +35,7 @@ Earlier baseline
 Status
 The 0.1.15 startup probe found no independent county holders in the
 95-county sample at either date. All higher ranks now load first.
-The launch screen, first day and save/reload remain to be checked. Steam CK3 1.21.2 (Florin) completed
+Steam CK3 1.21.2 (Florin) completed
 the isolated 1901 history load for 0.1.14. It rejected both liege and
 de_jure_liege on baronies, logging 22,980 errors per field across both dated
 sets (titlehistory.cpp lines 110 and 122). Version 0.1.15 removes those
@@ -52,10 +73,9 @@ In-game checks against dated history
                     c_orkney and d_northern_isles. The Shetland count should
                     answer to that duke and ultimately the monarch.
    Faroes           c_faereyar -> k_denmark. Check for Danish rule.
-   Ireland          k_ireland -> e_britannia in 1901. In 1929 k_ireland has
-                    liege = 0 and George holds both crowns. Record Dublin's
-                    actual top ruler and map grouping. A separate Irish
-                    realm on the map cannot be inferred from this field.
+   Ireland          Victoria holds k_ireland in 1901. In 1929 Cosgrave
+                    holds k_ireland under George. Dublin is his seat.
+                    Compare Dublin and Ulster in the vassal hierarchy.
 
 4. Capture holder, primary title, government, immediate and top liege, and
    Crown vassal count/limit. Save screenshots. Repeat after one day and

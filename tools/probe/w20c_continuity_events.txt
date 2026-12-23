@@ -1,0 +1,96 @@
+namespace = w20ccontinuity
+w20ccontinuity.1 = {
+	type = character_event
+	hidden = yes
+	immediate = {
+		debug_log = "W20C_CONTINUITY date [GetCurrentDate.GetString]"
+		if = {
+			limit = {
+				this = title:e_britannia.holder
+				capital_province.barony = title:b_london
+				is_playable_character = yes
+				has_global_variable = w20c_royal_standing_applied
+			}
+			debug_log = "W20C_CONTINUITY crown"
+		}
+		if = {
+			limit = {
+				w20c_parliament_crown_trigger = yes
+				w20c_parliament_open_trigger = no
+				title:e_britannia = {
+					has_variable = w20c_supply_closed
+					var:w20c_supply_grant = 75
+					var:w20c_test_ayes = var:w20c_ayes
+					var:w20c_test_peers = var:w20c_contents
+					var:w20c_test_passed = var:w20c_supply_passed
+				}
+			}
+			debug_log = "W20C_CONTINUITY division"
+		}
+		if = {
+			limit = {
+				title:e_russia.holder = { is_playable_character = yes is_independent_ruler = yes }
+				title:h_china.holder = { is_playable_character = yes is_independent_ruler = yes }
+			}
+			debug_log = "W20C_CONTINUITY destinations"
+		}
+		debug_log = "W20C_CONTINUITY first day"
+	}
+}
+
+w20ccontinuity.2 = {
+	type = character_event
+	hidden = yes
+	immediate = {
+		debug_log = "W20C_CONTINUITY before [GetCurrentDate.GetString]"
+		title:e_britannia.holder ?= {
+			if = {
+				limit = {
+					w20c_parliament_crown_trigger = yes
+					w20c_parliament_open_trigger = no
+					title:e_britannia = { has_variable = w20c_supply_closed var:w20c_supply_grant = 75 }
+				}
+				debug_log = "W20C_CONTINUITY still closed"
+			}
+		}
+	}
+}
+w20ccontinuity.3 = {
+	type = character_event
+	hidden = yes
+	immediate = {
+		debug_log = "W20C_CONTINUITY anniversary [GetCurrentDate.GetString]"
+		title:e_britannia.holder ?= {
+			if = {
+				limit = { w20c_parliament_open_trigger = yes }
+				debug_log = "W20C_CONTINUITY reopened"
+				w20c_parliament_vote_effect = { GRANT = 25 RESISTANCE = 0 }
+				if = {
+					limit = {
+						w20c_parliament_open_trigger = no
+						title:e_britannia = { has_variable = w20c_supply_closed var:w20c_supply_grant = 25 }
+					}
+					debug_log = "W20C_CONTINUITY voted again"
+				}
+			}
+		}
+	}
+}
+w20ccontinuity.4 = {
+	type = character_event
+	hidden = yes
+	immediate = {
+		debug_log = "W20C_CONTINUITY after [GetCurrentDate.GetString]"
+		title:e_britannia.holder ?= {
+			if = {
+				limit = {
+					w20c_parliament_crown_trigger = yes
+					w20c_parliament_open_trigger = no
+					title:e_britannia = { has_variable = w20c_supply_closed var:w20c_supply_grant = 25 }
+				}
+				debug_log = "W20C_CONTINUITY new record"
+			}
+		}
+		debug_log = "W20C_CONTINUITY END"
+	}
+}

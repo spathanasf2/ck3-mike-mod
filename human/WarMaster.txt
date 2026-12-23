@@ -1,16 +1,24 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.16
+Document version 0.1.17
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
 CURRENT STATUS — 23 December 2026
 The British Isles are the playtesters' reference for future regional work. Keep both starts distinct. Test the personal domain, actual chain of command and succession alongside the appearance of each realm. There are 688 named people, 9,440 provisional map rulers and 138 cards for 136 leaders across 32 scenarios.
 
-0.1.16 brought the first Parliament vote forward to test the 40-member limit alongside hereditary succession. The Crown remains outside both chambers. The switch bug moved personal counties and capitals ahead of further map expansion. Royal status now reflects the date and family circumstances. See Parliament.txt, RoyalStanding.txt, RealmSeats.csv, RulerSwitching.txt and PlaytestResults.txt.
+0.1.17 gives Dublin its own playable executive under Cosgrave in 1929. The two British sovereigns now begin below the vassal limit. Parliament still has exactly 40 seats. The vote record shows the next opportunity to seek funds. The initial record survived CK3's internal save, load and first calendar day in both starts. See Parliament.txt, BritishPlaytest.txt, MapChanges.txt and PlaytestResults.txt.
+
+REVIEW QUESTIONS
+1. In 1929, does Dublin feel self-governing enough within the shared Crown? Which boundary or power would you change first?
+2. In 1901, does the new chain of authority in Scotland and Wales leave the Crown enough room to govern?
+3. What should happen when supply fails? Should a ministry have a chance to survive a confidence vote, or should it offer its resignation immediately?
+
+CAMPAIGN STABILITY • FIRST PRIORITY
+The headless anniversary checks stopped logging new months before the next January. The 1929 runs stopped in February with two different seeds. The 1901 runs stopped in August with Silk & Silver and March without it. See PlaytestResults.txt for reproduction steps. First isolate this behavior against the same game version and settings and confirm whether it affects normal play. Keep the next feature ideas queued while this is open.
 
 NEXT PLAYABLE CHECKPOINTS
-0.1.17 — Test a British campaign through a day, save, reload and a second annual supply vote. Check the interactive switch to Russia and China, the inherited Parliament record and the effects on the treasury. Revisit direct vassal load and Irish autonomy before treating the British map as complete.
+Before extending Parliament, compare the named save, the switch menu and the second annual division with the results in PlaytestResults.txt. Check that rereading a result cannot pay out again. The territorial approximation in Ireland still needs player feedback.
 0.1.18 — Extend Westminster to confidence and a change of ministry while keeping the Crown hereditary and both Houses together at 40. Use the first playtest results to tune grants. Trial a single optional royal tour once the family balances are understood.
 Following regional work — Apply the same checks to a connected area of continental Europe. Start with Berlin and Vienna and the unresolved overlapping titles there. Build outward toward historical governments, industry, mobilization and conditional crises.
 

@@ -45,7 +45,10 @@ class RealmCheckTests(unittest.TestCase):
                 self.assertIn("w20c_counties", hooks["on_game_start"])
                 action = dict(blocks(hooks["w20c_counties"]))
                 self.assertEqual(f"game_start_date = {year}.1.1", action["trigger"].strip())
-                cases = list(blocks(action["effect"]))
+                parts = list(blocks(action["effect"]))
+                ireland = [v for k, v in parts if k == "title:k_ireland.holder"]
+                self.assertEqual(len(ireland), 95 if year == 1929 else 0)
+                cases = [(k, v) for k, v in parts if k in ("if", "else")]
                 self.assertEqual(["if", "else"] * 95, [key for key, _ in cases])
                 expected = sorted(self.ids + ["c_orkney", "c_shetland"])
                 for county, (_, held), (_, vacant) in zip(expected, cases[::2], cases[1::2]):

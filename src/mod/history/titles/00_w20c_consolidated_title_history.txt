@@ -34613,7 +34613,7 @@ b_dublin = {
 		holder = 1100003958
 	}
 	1929.1.1 = {
-		holder = 1200003958
+		holder = 1300000393
 	}
 }
 
@@ -54341,7 +54341,7 @@ b_kildare = {
 		holder = 1100003958
 	}
 	1929.1.1 = {
-		holder = 1200003958
+		holder = 1300000393
 	}
 }
 
@@ -111674,7 +111674,7 @@ c_angkor_borey = {
 c_anglesey = {
 	1901.1.1 = {
 		holder = 1100000266
-		liege = e_britannia
+		liege = d_gwynedd
 		de_jure_liege = d_gwynedd
 	}
 	1929.1.1 = {
@@ -111713,7 +111713,7 @@ c_angouleme = {
 c_angus = {
 	1901.1.1 = {
 		holder = 1100000109
-		liege = e_britannia
+		liege = d_albany
 		de_jure_liege = d_albany
 	}
 	1929.1.1 = {
@@ -112103,7 +112103,7 @@ c_arezzo = {
 c_argyll = {
 	1901.1.1 = {
 		holder = 1100002663
-		liege = e_britannia
+		liege = d_western_isles
 		de_jure_liege = d_western_isles
 	}
 	1929.1.1 = {
@@ -112909,7 +112909,7 @@ c_ayodhya = {
 c_ayrshire = {
 	1901.1.1 = {
 		holder = 1100002428
-		liege = e_britannia
+		liege = d_galloway
 		de_jure_liege = d_galloway
 	}
 	1929.1.1 = {
@@ -115782,7 +115782,7 @@ c_brzeg = {
 c_buchan = {
 	1901.1.1 = {
 		holder = 1100000073
-		liege = e_britannia
+		liege = d_moray
 		de_jure_liege = d_moray
 	}
 	1929.1.1 = {
@@ -116224,7 +116224,7 @@ c_cadiz = {
 c_caernarfonshire = {
 	1901.1.1 = {
 		holder = 1100002604
-		liege = e_britannia
+		liege = d_gwynedd
 		de_jure_liege = d_gwynedd
 	}
 	1929.1.1 = {
@@ -116601,7 +116601,7 @@ c_carcassonne = {
 c_cardiganshire = {
 	1901.1.1 = {
 		holder = 1100002639
-		liege = e_britannia
+		liege = d_gwynedd
 		de_jure_liege = d_gwynedd
 	}
 	1929.1.1 = {
@@ -116640,7 +116640,7 @@ c_carmarthenshire = {
 c_carrick = {
 	1901.1.1 = {
 		holder = 1100001452
-		liege = e_britannia
+		liege = d_galloway
 		de_jure_liege = d_galloway
 	}
 	1929.1.1 = {
@@ -119933,8 +119933,8 @@ c_dublin = {
 		de_jure_liege = d_meath
 	}
 	1929.1.1 = {
-		holder = 1200003958
-		liege = d_meath
+		holder = 1300000393
+		liege = k_ireland
 		de_jure_liege = d_meath
 	}
 }
@@ -125792,7 +125792,7 @@ c_innarya = {
 c_inner_hebrides = {
 	1901.1.1 = {
 		holder = 1100002700
-		liege = e_britannia
+		liege = d_western_isles
 		de_jure_liege = d_western_isles
 	}
 	1929.1.1 = {
@@ -125831,7 +125831,7 @@ c_intarta = {
 c_inverness = {
 	1901.1.1 = {
 		holder = 1100000114
-		liege = e_britannia
+		liege = d_moray
 		de_jure_liege = d_moray
 	}
 	1929.1.1 = {
@@ -133540,7 +133540,7 @@ c_maldives = {
 c_maldwyn = {
 	1901.1.1 = {
 		holder = 1100001074
-		liege = e_britannia
+		liege = d_powys
 		de_jure_liege = d_powys
 	}
 	1929.1.1 = {
@@ -134268,7 +134268,7 @@ c_mazongshan = {
 c_mearns = {
 	1901.1.1 = {
 		holder = 1100000873
-		liege = e_britannia
+		liege = d_albany
 		de_jure_liege = d_albany
 	}
 	1929.1.1 = {
@@ -177571,7 +177571,7 @@ c_pemba = {
 c_pembrokeshire = {
 	1901.1.1 = {
 		holder = 1100001737
-		liege = e_britannia
+		liege = d_deheubarth
 		de_jure_liege = d_deheubarth
 	}
 	1929.1.1 = {
@@ -212015,8 +212015,8 @@ k_ireland = {
 		de_jure_liege = e_britannia
 	}
 	1929.1.1 = {
-		holder = 1300000259
-		liege = 0
+		holder = 1300000393
+		liege = e_britannia
 		de_jure_liege = 0
 	}
 }

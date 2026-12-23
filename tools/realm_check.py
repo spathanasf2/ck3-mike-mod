@@ -5,6 +5,27 @@ from pathlib import Path
 from tools.script import blocks, read
 
 
+FREE_STATE = set("""c_ailech c_athlone c_breifne c_connacht c_desmond c_dublin c_ennis
+                    c_leinster c_mayo c_oriel c_ormond c_ossory c_thomond""".split())
+
+
+def check_britain(year, lines):
+    expected = ["BEGIN", f"date {year}", "capacity within", "dublin_top Crown", "ulster direct", "END"]
+    if year == 1901:
+        expected += ["ireland shared", "dublin Irish_vassal"]
+    else:
+        expected += ["contract protected", "ireland dominion", "executive Cosgrave", "dublin Irish_domain"]
+    issues = ["Britain expected " + item for item in expected if lines.count(item) != 1]
+    counts = re.findall(r"^vassals (\d+) limit (\d+)$", "\n".join(lines), re.M)
+    if len(counts) != 1 or not 0 < int(counts[0][0]) <= int(counts[0][1]):
+        issues.append("British vassal count missing or outside the limit")
+    actual = [s.removeprefix("county ") for s in lines if s.startswith("county ")]
+    territory = FREE_STATE if year == 1929 else set()
+    if len(actual) != len(territory) or set(actual) != territory:
+        issues.append(f"Dublin administration changed: {sorted(set(actual) ^ territory)}")
+    return issues
+
+
 def _counties(body: str):
     for name, child in blocks(body):
         if name.startswith("c_"):
@@ -48,6 +69,20 @@ w20c_counties = {{
 """]
     for county in _british_counties(game):
         label = f"W20C_COUNTY {county}"
+        if year == 1929:
+            output.append(f'''        title:k_ireland.holder = {{
+            if = {{
+                limit = {{
+                    exists = title:{county}.holder
+                    OR = {{
+                        this = title:{county}.holder
+                        target_is_vassal_or_below = title:{county}.holder
+                    }}
+                }}
+                debug_log = "W20C_BRITAIN county {county}"
+            }}
+        }}
+''')
         output.append(f'''        if = {{
             limit = {{ exists = title:{county}.holder }}
             title:{county}.holder = {{

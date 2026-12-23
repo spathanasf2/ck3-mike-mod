@@ -1,4 +1,6 @@
 src/** -text
+human/*.txt -text
+human/*.csv -text
 *.dds binary
 *.py text eol=lf
 *.md text eol=lf

@@ -1,4 +1,68 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.16  |  23 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.17  |  23 December 2026
+The first day in office
+
+                                    1901             1929
+Named territorial rulers playable   36 of 36         51 of 51
+Vassals counting toward the limit   58 of 60         55 of 60
+Before this update                  71 of 60         58 of 60
+Counties held by the Crown           2                2
+Counties with direct holders        79               59
+Counties with indirect holders      14               34
+Counties in the British sample      95               95
+
+The vassal limit counts eligible rulers across the entire realm. The last
+four rows count counties in the British sample. Several counties can have
+the same holder. The 1929 check verified each of the 13 counties under
+Cosgrave, the separate chain for Ulster and all three contract protections.
+The Crown and Parliament remain in London. MapChanges.txt explains the
+limits of this representation.
+
+Supply and the first day
+The tests run the gameplay effect for an ordinary proposal and try to
+repeat it immediately. A test-only reset then permits an expanded proposal
+on the same date. A second attempt to repeat that vote must also fail.
+Successful bills paid exactly 25 or 75 gold in the trial runs. Refusals
+cost 25 prestige and paid no gold. The clock displayed 1 January 1902 or
+1 January 1930. No test reset or triggered vote is in the playable mod.
+
+In disposable profiles, CK3 serialized the starting state and loaded it
+internally. On 2 January the test compared the previous Commons and Lords
+counts and outcome to the values recorded before serialization. The grant
+amount and the closed voting period also held. Both Russian and Chinese
+rulers were still independent and playable. This check runs independently
+of the forced royal deaths and does not operate the switch menu.
+
+Player change and remaining checks
+In a separate 1929 profile a test script transferred actual player control
+from George V to the Russian ruler, to the Chinese ruler and back to
+George on 2 January. CK3 logged all three transfers and retained the
+first British supply record and restriction. This uses the engine's
+player-change effect. The menu tooltip still needs a visual check.
+
+Open issue • longer campaigns
+The separate year-long checks did not reach 31 December. These runs used
+the Windows Steam installation, CK3 1.21.2, no graphics, debug logging,
+ordinary AI and the same two fresh starts. Each stopped producing calendar
+messages for 55 seconds. The harness ended its own process. The month
+below is the last one logged, so it may differ from the exact stop date.
+
+Start    Seed    Silk & Silver    Last month logged
+1901     12345   on               August 1901
+1901     12345   off              March 1901
+1929     12345   on               February 1929
+1929     24680   on               February 1929
+
+Disabling the DLC did not resolve the 1901 stall. No cause has been
+isolated. This does not establish that the graphical game stalls at the
+same dates. Other log messages from inherited histories and missing
+assets remain. Reproduce with python -m tools.continuity --game "$game"
+and add --year 1929 --seed 24680 for the repeat. Use --first-day to run
+only the internal reload and 2 January checks. The named save, natural
+expiry of the restriction and next year's vote remain unverified.
+
+Earlier test records follow. The newest results above supersede them.
+
+THE WARS OF THE 20TH CENTURY  |  0.1.16  |  23 December 2026
 Startup, supply and succession
 
 These are isolated CK3 1.21.2 history runs on Windows, using the packaged

@@ -1,5 +1,13 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER AND THE SUPPLY BILL • 0.1.16
+WESTMINSTER AND THE SUPPLY BILL • 0.1.17
+
+What to look for this time
+
+Check the date beside the next vote in the decision, the session and the recorded division. The date comes from the Crown's remaining time. A defeated bill uses the same twelve months as a successful one. The record now distinguishes the amount requested from the amount actually paid. Read it again after changing rulers. Simply reading the last result should never move the treasury or start a new wait.
+
+Playtest question
+
+Would you risk losing 25 prestige for a chance at 75 gold, or would you take the safer 25-gold bill? The two chambers and proposed amounts are unchanged. Note which party surprised you, the amount you asked for and whether you would make the same choice again.
 
 Playing as Britain
 
@@ -60,9 +68,13 @@ The base chances for the three benches are 88%, 30% and 24% in 1901 and 88%, 22%
 
 The division itself uses original decisions, events and effects. No native Republic session, patrician election, house powers, law overrides or new DLC requirement are attached to Britain. The grant uses CK3 gold as a proxy for public funds. The party balance and constitutional rules remain those of the chosen bookmark. The prototype does not run later elections, replace ministries after losing confidence, simulate entire budgets or force later historical developments.
 
-Verification
+0.1.16 verification
 
 CK3 1.21.2 loaded both events in isolated history runs with Silk & Silver active. The ordinary bill received 23 Ayes and 9 Noes in 1901 under Salisbury and 21 Ayes and 11 Noes in 1929 under Baldwin. The Lords voted 7 to 0 and 5 to 2 respectively. These are examples from the test runs. Ballots can vary. The same runs separately checked the Speaker's deciding No, a 3 to 4 Lords defeat under both constitutions, a 4 to 3 Lords victory, active preparation and an immediate second request being blocked. Neither error log reported a Parliament script error.
+
+0.1.17 verification
+
+Both test amounts now have balance checks. The isolated script clears its timer once to exercise the other proposal on the same date. The release has no such shortcut. The test also attempts an immediate repeat after each proposal and checks that the recorded reopening date is 1 January of the next year. See PlaytestResults.txt for the calendar test.
 
 Run python -m unittest tests.test_parliament -v from the project root. For an isolated CK3 history run use tools/probe/zz_w20c_parliament_probe.txt under the test copy's common/on_action only. The script deliberately alters the test copy's game state. It checks a tied Commons division, a Lords objection, approval in both Houses, an ordinary supply vote and immediate repeat protection. Look for W20C_PARLIAMENT in logs/debug.log. The release contains no automatic test vote.
 

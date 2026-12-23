@@ -11,6 +11,7 @@ from .script import blocks, read, scalar
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "src"
+HUMAN = ROOT / "human"
 YEARS = (1901, 1929)
 RANK = "hekdcb"
 EXPECTED = dict(bookmarks=32, cards_1901=56, cards_1929=82, leaders=136,
@@ -124,7 +125,7 @@ def check_holders(titles, characters, errors):
 
 def check_seats(titles, errors):
     """A crown or administrative family title alone does not make a player landed."""
-    with (SOURCE / "Documentation/RealmSeats.csv").open(encoding="utf-8-sig", newline="") as f:
+    with (HUMAN / "RealmSeats.csv").open(encoding="utf-8-sig", newline="") as f:
         seats = list(csv.DictReader(f))
     with (ROOT / "data/baronies.csv").open(encoding="utf-8-sig", newline="") as f:
         capitals = {r["managed_by"]: r["barony"] for r in csv.DictReader(f)

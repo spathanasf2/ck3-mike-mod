@@ -1,0 +1,25 @@
+﻿# Only a separate, subordinate Dublin executive gets this office.
+w20c_irish_council_president = {
+	type = character
+	special = holder
+	priority = 500
+	titles = { k_ireland }
+	flavourization_rules = {
+		top_liege = no
+		only_vassals = yes
+		only_holder = yes
+		spouse_takes_title = no
+		only_primary_tier = yes
+	}
+}
+w20c_irish_dominion = {
+	type = title
+	tier = kingdom
+	priority = 500
+	titles = { k_ireland }
+	flavourization_rules = {
+		top_liege = no
+		only_vassals = yes
+		only_primary_tier = yes
+	}
+}

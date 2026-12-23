@@ -1,0 +1,21 @@
+﻿# A fresh 1929 game has a separate executive in Dublin.
+on_game_start = { on_actions = { w20c_irish_settlement } }
+w20c_irish_settlement = {
+	trigger = { game_start_date = 1929.1.1 }
+	effect = {
+		title:k_ireland.holder ?= {
+			if = {
+				limit = {
+					this = character:1300000393
+					liege = title:e_britannia.holder
+					has_government = feudal_government
+					vassal_contract_has_modifiable_obligations = yes
+				}
+				vassal_contract_set_obligation_level = { type = feudal_government_taxes level = 0 }
+				vassal_contract_set_obligation_level = { type = feudal_government_levies level = 0 }
+				vassal_contract_set_obligation_level = { type = title_revocation_rights level = 1 }
+				set_subject_contract_modification_blocked = no
+			}
+		}
+	}
+}
