@@ -1,10 +1,10 @@
 ﻿THE WARS OF THE 20TH CENTURY
 TITLE SUCCESSION, HISTORICAL HOUSES, AND VERIFIED RELATIONSHIPS
-Version: 0.1.15
+Version 0.1.16
 Scope: exact starts 1901-01-01 and 1929-01-01; intervening succession is research context for later gameplay.
 
-0.1.15 RUNTIME NOTE
-The dated office and inheritance descriptions are historical targets. They do not script a future succession. The startup checks observed Albert Edward in 1901 and Edward, Prince of Wales, in 1929 as both primary and playable heirs. Actual inheritance has not been tested. The generated title script leaves county capital baronies to the county holder and skips unsupported equal-rank relationships listed in UnsupportedLieges.csv.
+0.1.16 RUNTIME NOTE
+The dated office and inheritance descriptions are historical targets. They do not script a future succession. The startup checks observed Albert Edward in 1901 and Edward, Prince of Wales, in 1929 as both primary and playable heirs. In a separate isolated test, the death of each monarch passed the crown and London to the expected heir. Both successors were independent and playable. Continuing the campaign after a natural death still needs a graphical check. The generated title script leaves county capital baronies to the county holder and skips unsupported equal-rank relationships listed in UnsupportedLieges.csv.
 
 READING THE TITLE DATA
 

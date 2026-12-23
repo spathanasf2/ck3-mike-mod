@@ -1,13 +1,48 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.15  |  23 December 2026
-British realm and succession checks
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.16  |  23 December 2026
+Startup, supply and succession
 
-Method
-The Steam install reported 1.21.2 (Florin). Each test used a fresh user
-directory and the Roads to Power content. CK3 generated game state without
-graphics, with debug logging, AI disabled and seed 12345. A temporary
-on_game_start action read the game state. No test action ships in the ZIP.
-The runs ended after history setup. They did not advance the calendar.
+These are isolated CK3 1.21.2 history runs on Windows, using the packaged
+mod, Roads to Power and seed 12345. A test-only on_game_start script in
+a separate user directory first inspected the state, then exercised the
+Parliament effects, then simulated a royal death. The mod distributed to
+players contains no test vote or forced death. The calendar did not advance.
 
+                                       1901      1929
+Named territorial rulers playable      36/36     50/50
+Of those, independent imperial rulers  11/11     10/10
+Royal standing observations passed    307/307   272/272
+British county holders in the realm    95/95     95/95
+Missing primary capital warnings          0         0
+
+See RulerSwitching.txt for the 0.1.15 comparison. The British counts and
+both expected player heirs from the earlier investigation below held up.
+RoyalStanding.txt explains how to read the starting amounts.
+
+Parliament
+Both starts passed the following tests with and without Silk & Silver.
+The Speaker rejected a tie on final passage. With 17 ordinary Ayes a
+3 to 4 Lords vote stopped supply in 1901 and could only delay it in the
+1929 rules. Four peers in favour passed the bill in both starts. The
+ordinary division used Salisbury in 1901 and Baldwin in 1929. Its recorded
+party and chamber totals reconciled. A second request for 75 gold did
+not replace the first 25-gold bill. Preparation was active only when
+the DLC was enabled. See Parliament.txt for the limits of the model.
+
+Succession
+After the vote the test forced Victoria's death in one copy and George V's
+in the other. Albert Edward and Edward respectively inherited e_britannia
+as independent, playable rulers. Each retained Middlesex, London as
+capital, eligibility for Parliament and the restriction on a second vote.
+The test observes the successor, without a live player controlling him.
+
+Still to check in a real campaign
+Check the switch screen, event text and portraits, one full day, saving,
+reloading, ordinary succession, treasury changes and the next annual
+division. Other engine messages remain for retimed histories, office
+assignments, childhood traits, heraldry, religious titles, traders, roads,
+unresolved de jure tiers and missing portrait exports.
+
+0.1.15 BRITISH BASELINE
 The sample combines 93 counties in the installed e_britannia title tree
 with Orkney and Shetland. The unit of observation is the county holder.
 One person can hold several counties. CountyChecks.csv lists all 95 cases.
@@ -28,8 +63,8 @@ Kent, Dublin, Orkney and Shetland independent. Moving the empire record
 one day earlier made the first four dependent, leaving the Northern Isles
 independent. Writing all ranks from highest to lowest on the ORIGINAL dates
 restored the tested chains, including Shetland under the Northern Isles.
-The release changes load order across the map. Only the British sample
-and the Faroes received these runtime checks.
+The 0.1.15 release changed load order across the map. At that checkpoint
+only the British sample and the Faroes received these runtime checks.
 
 Succession
 With the original administrative title assigned, CK3 selected Victoria's
@@ -39,20 +74,3 @@ branch the same underlying dynasty as her son preserved her Hanover label
 and made Albert Edward both primary and playable heir in the startup test.
 George V's 1929 heir is Edward, Prince of Wales, for both roles. Historical
 deaths are reference dates, with no scripted guarantee of future succession.
-
-Outstanding checks
-1. Start both dates in the graphical client. Inspect card positions, portraits,
-   the capital, vassal limits and the first day. Save, reload and compare.
-   Confirm actual transfer of the crown and continued play after succession.
-2. Review the land and capitals of the other rulers. The engine logged 28
-   distinct primary titles without capitals in the 1901 test and 41 in 1929.
-   The Ottoman title is one example. A selectable leader may still fail
-   to start or play correctly.
-3. Review the 104 equal-tier proposals in UnsupportedLieges.csv. The engine
-   rejected them. The conversion needs a researched representation for
-   those relationships. The debug log still reports a de jure tier assertion.
-4. Review older character histories and employer effects, missing childhood
-   traits, heraldry, religious titles, merchant families, trade and roads.
-   Custom bookmark portrait exports remain absent. Headless runs also skip
-   graphics resources. The tests are checks for specific outcomes, not a
-   clean error log or certification of every bookmark.

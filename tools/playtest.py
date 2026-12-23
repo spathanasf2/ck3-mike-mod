@@ -1,6 +1,7 @@
 """Run headless start checks on an isolated copy of a locally built archive."""
 import argparse
 from collections import Counter
+import csv
 import json
 from pathlib import Path
 import re
@@ -8,12 +9,17 @@ import subprocess
 import tempfile
 import zipfile
 
-from . import realm_check
+from . import parliament_probe, realm_check, royal_probe, switch_check
 from .script import read
 from .validate import ROOT, SOURCE, version
 
 
-def prepare(game, year, release):
+def realm_seats(year):
+    with (SOURCE / "Documentation/RealmSeats.csv").open(encoding="utf-8-sig", newline="") as f:
+        return {r["title"]: r[f"county_{year}"] for r in csv.DictReader(f) if r[f"county_{year}"]}
+
+
+def prepare(game, year, release, succession=False, without_silk=False):
     workspace = ROOT / "build"
     workspace.mkdir(exist_ok=True)
     profile = Path(tempfile.mkdtemp(prefix=f"v{release}-{year}-", dir=workspace))
@@ -24,15 +30,22 @@ def prepare(game, year, release):
                 bundle.extract(name, profile)
     folder = f"mod/20th_Century_Wars_{release}"
     settings = {"disabled_dlcs": [], "enabled_mods": [folder + ".mod"]}
+    if without_silk:
+        settings["disabled_dlcs"].append("dlc/dlc031_ep5/dlc031.dlc")
     (profile / "dlc_load.json").write_text(json.dumps(settings), encoding="utf-8")
     probe = ROOT / "tools/probe/zz_w20c_probe.txt"
     action = profile / folder / "common/on_action" / probe.name
     action.parent.mkdir(exist_ok=True)
-    action.write_bytes((read(probe) + realm_check.generate(game, year)).encode("utf-8-sig"))
+    extra = read(probe.with_name("zz_w20c_succession_probe.txt")) if succession else ""
+    action.write_bytes((read(probe) + realm_check.generate(game, year)
+                        + switch_check.generate(profile / folder, year, realm_seats(year))
+                        + royal_probe.generate(profile / folder, year)
+                        + "\n" + read(probe.with_name("zz_w20c_parliament_probe.txt"))
+                        + "\n" + extra).encode("utf-8-sig"))
     return profile
 
 
-def analyze(profile, year, release):
+def analyze(profile, year, release, succession=False):
     logs = profile / "logs"
     debug = (logs / "debug.log").read_text(encoding="utf-8-sig", errors="replace")
     errors = (logs / "error.log").read_text(encoding="utf-8-sig", errors="replace")
@@ -58,18 +71,49 @@ def analyze(profile, year, release):
         if status not in {"domain", "direct", "indirect"}:
             issues.append(county + " " + status)
     categories = Counter(re.findall(r"\[([\w_.]+\.cpp:\d+)\]", errors))
+    for title in sorted(set(re.findall(r"primary title (\S+) has no capital", errors))):
+        issues.append(f"{title} has no capital")
+    for barony in sorted(set(re.findall(r"holds '([^']+)' after history, but has higher titles", errors))):
+        issues.append(f"{barony} holder lacks its county")
+    switches = switch_check.parse(debug)
+    mod = profile / f"mod/20th_Century_Wars_{release}"
+    rulers = switch_check.targets(mod, year)
+    seats = realm_seats(year)
+    for key in rulers:
+        required = {"matched", "alive", "ruler", "landed", "county", "capital", "own_capital", "playable"}
+        if key in seats:
+            required.add("seat")
+        if key.startswith(("e_", "h_")):
+            required.add("independent")
+        missing = required - switches.get(key, set())
+        if missing:
+            issues.append(f"{key} missing {sorted(missing)}")
+    issues.extend(royal_probe.check(mod, year, debug))
+    issues.extend(parliament_probe.check(year, debug))
+    if json.loads(read(profile / "dlc_load.json"))["disabled_dlcs"] and "W20C_PARLIAMENT silk off" not in debug:
+        issues.append("Expected Silk & Silver to be disabled in this test")
+    transfer = re.findall(r": W20C_SUCCESSION (.+)", debug)
+    if succession:
+        for expected in ("BEGIN", "monarch died", "heir inherited", "independent playable",
+                         "London retained", "parliament retained", "END"):
+            if expected not in transfer:
+                issues.append("Succession missing " + expected)
     report = {"release": release, "year": year, "probes": probes,
+              "succession": transfer, "distinct_rulers": len(set(rulers.values())),
+              "parliament": re.findall(r": W20C_PARLIAMENT (.+)", debug),
+              "royal_checks": debug.count("W20C_ROYAL "),
+              "rulers": {key: sorted(flags) for key, flags in switches.items()},
               "expected_primary_heir_observed": expected_heir in probes,
               "distribution": dict(distribution), "issues": issues,
               "engine_messages_by_source": dict(categories.most_common()),
               "counties": dict(sorted(counties))}
     (profile / "result.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
-    print(profile, probes, distribution, "Issues:", issues, sep="\n", flush=True)
+    print(profile, probes, distribution, f"Issues ({len(issues)})", issues[:10], sep="\n", flush=True)
     return issues
 
 
-def run(game, year, release):
-    profile = prepare(game, year, release)
+def run(game, year, release, succession=False, without_silk=False):
+    profile = prepare(game, year, release, succession, without_silk)
     exe = game.parent / "binaries/ck3.exe"
     key = "1901_europe_07" if year == 1901 else "1929_europe_04"
     print(f"Checking {year} in {profile}", flush=True)
@@ -81,16 +125,20 @@ def run(game, year, release):
                     "-random_seed=12345", "-gdpr-compliant", "-play=e_britannia",
                     f"-bookmark=bm_w20c_{key}"], cwd=exe.parent, startupinfo=startup,
                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=420, check=True)
-    return analyze(profile, year, release)
+    return analyze(profile, year, release, succession)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--game", type=Path, required=True)
     parser.add_argument("--year", type=int, choices=(1901, 1929))
+    parser.add_argument("--succession", action="store_true",
+                        help="Simulate royal succession after the regular checks in the disposable copy")
+    parser.add_argument("--without-silk", action="store_true",
+                        help="Disable Silk & Silver in the disposable test profile only")
     args = parser.parse_args()
     release = version(SOURCE / "mod")
     failures = []
     for year in ([args.year] if args.year else (1901, 1929)):
-        failures.extend(run(args.game.resolve(), year, release))
+        failures.extend(run(args.game.resolve(), year, release, args.succession, args.without_silk))
     raise SystemExit(int(bool(failures)))

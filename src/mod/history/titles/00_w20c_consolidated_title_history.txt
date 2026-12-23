@@ -4028,10 +4028,10 @@ b_BOR_Bontang = {
 
 b_BOR_Brunei = {
 	1901.1.1 = {
-		holder = 1100002370
+		holder = 1300000502
 	}
 	1929.1.1 = {
-		holder = 1200002370
+		holder = 1300000205
 	}
 }
 
@@ -7817,7 +7817,7 @@ b_Goryeo_Yanggwan_Yanggeun = {
 
 b_Goryeo_Yanggwan_Yangju = {
 	1901.1.1 = {
-		holder = 1100003330
+		holder = 1300000090
 	}
 	1929.1.1 = {
 		holder = 1200003330
@@ -12434,10 +12434,10 @@ b_adachi = {
 
 b_adachi_musashi = {
 	1901.1.1 = {
-		holder = 1100000095
+		holder = 1300000145
 	}
 	1929.1.1 = {
-		holder = 1200000095
+		holder = 1300000274
 	}
 }
 
@@ -15515,7 +15515,7 @@ b_amman = {
 		holder = 1100004673
 	}
 	1929.1.1 = {
-		holder = 1200004673
+		holder = 1300000203
 	}
 }
 
@@ -15584,10 +15584,10 @@ b_amroha = {
 
 b_amsterdam = {
 	1901.1.1 = {
-		holder = 1100002754
+		holder = 1300000194
 	}
 	1929.1.1 = {
-		holder = 1200002754
+		holder = 1300000194
 	}
 }
 
@@ -15989,10 +15989,10 @@ b_angkor = {
 
 b_angkor_borey = {
 	1901.1.1 = {
-		holder = 1100004272
+		holder = 1300000505
 	}
 	1929.1.1 = {
-		holder = 1200004272
+		holder = 1300000369
 	}
 }
 
@@ -16145,7 +16145,7 @@ b_ankyra = {
 		holder = 1100002554
 	}
 	1929.1.1 = {
-		holder = 1200002554
+		holder = 1300000338
 	}
 }
 
@@ -17006,10 +17006,10 @@ b_argan = {
 
 b_arganda = {
 	1901.1.1 = {
-		holder = 1100002460
+		holder = 1300000014
 	}
 	1929.1.1 = {
-		holder = 1200002460
+		holder = 1300000014
 	}
 }
 
@@ -17270,7 +17270,7 @@ b_armagh = {
 		holder = 1100000572
 	}
 	1929.1.1 = {
-		holder = 1200000572
+		holder = 1200003409
 	}
 }
 
@@ -17891,7 +17891,7 @@ b_ash-sharaf = {
 		holder = 1100004292
 	}
 	1929.1.1 = {
-		holder = 1200004292
+		holder = 0
 	}
 }
 
@@ -18437,10 +18437,10 @@ b_athenry = {
 
 b_athens = {
 	1901.1.1 = {
-		holder = 1100000496
+		holder = 1300000080
 	}
 	1929.1.1 = {
-		holder = 1200000496
+		holder = 1300000401
 	}
 }
 
@@ -19601,7 +19601,7 @@ b_baghdad = {
 		holder = 1100002890
 	}
 	1929.1.1 = {
-		holder = 1200002890
+		holder = 1300000252
 	}
 }
 
@@ -20678,10 +20678,10 @@ b_bangdag = {
 
 b_bangkok = {
 	1901.1.1 = {
-		holder = 1100001224
+		holder = 1300000044
 	}
 	1929.1.1 = {
-		holder = 1200001224
+		holder = 1300000355
 	}
 }
 
@@ -22202,7 +22202,7 @@ b_beirut = {
 		holder = 1100000288
 	}
 	1929.1.1 = {
-		holder = 1200000288
+		holder = 1300000231
 	}
 }
 
@@ -22595,10 +22595,10 @@ b_beodericsworth = {
 
 b_beograd = {
 	1901.1.1 = {
-		holder = 1100001278
+		holder = 1300000010
 	}
 	1929.1.1 = {
-		holder = 1200001278
+		holder = 1300000209
 	}
 }
 
@@ -22793,19 +22793,19 @@ b_berkri = {
 
 b_berlin = {
 	1901.1.1 = {
-		holder = 1100004549
+		holder = 1300000193
 	}
 	1929.1.1 = {
-		holder = 1200004549
+		holder = 1300000347
 	}
 }
 
 b_bern = {
 	1901.1.1 = {
-		holder = 1100001969
+		holder = 1300000066
 	}
 	1929.1.1 = {
-		holder = 1200001969
+		holder = 1300000500
 	}
 }
 
@@ -25637,10 +25637,10 @@ b_bruchhausen = {
 
 b_bruck = {
 	1901.1.1 = {
-		holder = 1100004662
+		holder = 1300000071
 	}
 	1929.1.1 = {
-		holder = 1200004662
+		holder = 1300000402
 	}
 }
 
@@ -25727,10 +25727,10 @@ b_buckingham = {
 
 b_bucuresti = {
 	1901.1.1 = {
-		holder = 1100000457
+		holder = 1300000404
 	}
 	1929.1.1 = {
-		holder = 1200000457
+		holder = 1300000324
 	}
 }
 
@@ -26600,10 +26600,10 @@ b_cahul = {
 
 b_cairo = {
 	1901.1.1 = {
-		holder = 1100000633
+		holder = 1300000001
 	}
 	1929.1.1 = {
-		holder = 1200000633
+		holder = 1300000256
 	}
 }
 
@@ -30308,7 +30308,7 @@ b_constantine = {
 
 b_constantinople = {
 	1901.1.1 = {
-		holder = 1100003322
+		holder = 1300000004
 	}
 	1929.1.1 = {
 		holder = 1200003322
@@ -30941,7 +30941,7 @@ b_czersk = {
 		holder = 1100001707
 	}
 	1929.1.1 = {
-		holder = 1200001707
+		holder = 1300000280
 	}
 }
 
@@ -31535,7 +31535,7 @@ b_dangtu = {
 		holder = 1100000983
 	}
 	1929.1.1 = {
-		holder = 1200000983
+		holder = 1300000235
 	}
 }
 
@@ -32396,10 +32396,10 @@ b_delaram = {
 
 b_delft = {
 	1901.1.1 = {
-		holder = 1100002754
+		holder = 1300000194
 	}
 	1929.1.1 = {
-		holder = 1200002754
+		holder = 1300000194
 	}
 }
 
@@ -35144,7 +35144,7 @@ b_dyracchion = {
 		holder = 1100001264
 	}
 	1929.1.1 = {
-		holder = 1200001264
+		holder = 1300000206
 	}
 }
 
@@ -36095,10 +36095,10 @@ b_erkne = {
 
 b_ernstbrunn = {
 	1901.1.1 = {
-		holder = 1100004662
+		holder = 1300000071
 	}
 	1929.1.1 = {
-		holder = 1200004662
+		holder = 1300000402
 	}
 }
 
@@ -36203,10 +36203,10 @@ b_etah = {
 
 b_etampes = {
 	1901.1.1 = {
-		holder = 1100001291
+		holder = 1300000058
 	}
 	1929.1.1 = {
-		holder = 1200001291
+		holder = 1300000257
 	}
 }
 
@@ -37121,7 +37121,7 @@ b_ferrol = {
 
 b_fes = {
 	1901.1.1 = {
-		holder = 1100003463
+		holder = 1300000002
 	}
 	1929.1.1 = {
 		holder = 1200003463
@@ -48398,7 +48398,7 @@ b_jhodga = {
 
 b_ji = {
 	1901.1.1 = {
-		holder = 1100000620
+		holder = 1300000403
 	}
 	1929.1.1 = {
 		holder = 1200000620
@@ -48554,7 +48554,7 @@ b_jiangning = {
 		holder = 1100000983
 	}
 	1929.1.1 = {
-		holder = 1200000983
+		holder = 1300000235
 	}
 }
 
@@ -49865,10 +49865,10 @@ b_kabtag = {
 
 b_kabul = {
 	1901.1.1 = {
-		holder = 1100000013
+		holder = 1300000501
 	}
 	1929.1.1 = {
-		holder = 1200000013
+		holder = 1300000213
 	}
 }
 
@@ -52376,10 +52376,10 @@ b_katasraj = {
 
 b_katata = {
 	1901.1.1 = {
-		holder = 1100004009
+		holder = 1300000146
 	}
 	1929.1.1 = {
-		holder = 1200004009
+		holder = 1300000246
 	}
 }
 
@@ -60062,10 +60062,10 @@ b_leuchtenburg = {
 
 b_leuven = {
 	1901.1.1 = {
-		holder = 1100002009
+		holder = 1300000130
 	}
 	1929.1.1 = {
-		holder = 1200002009
+		holder = 1300000208
 	}
 }
 
@@ -61223,10 +61223,10 @@ b_liquan = {
 
 b_lisboa = {
 	1901.1.1 = {
-		holder = 1100000377
+		holder = 1300000040
 	}
 	1929.1.1 = {
-		holder = 1200000377
+		holder = 1300000342
 	}
 }
 
@@ -62267,10 +62267,10 @@ b_luan_2 = {
 
 b_luang_prabang = {
 	1901.1.1 = {
-		holder = 1100000437
+		holder = 1300000439
 	}
 	1929.1.1 = {
-		holder = 1200000437
+		holder = 1300000368
 	}
 }
 
@@ -62825,10 +62825,10 @@ b_luuq = {
 
 b_luxembourg = {
 	1901.1.1 = {
-		holder = 1100000345
+		holder = 1300000007
 	}
 	1929.1.1 = {
-		holder = 1200000345
+		holder = 1300000233
 	}
 }
 
@@ -63212,10 +63212,10 @@ b_madoi = {
 
 b_madrid = {
 	1901.1.1 = {
-		holder = 1100002460
+		holder = 1300000014
 	}
 	1929.1.1 = {
-		holder = 1200002460
+		holder = 1300000014
 	}
 }
 
@@ -63356,10 +63356,10 @@ b_magwe = {
 
 b_maha_rosei = {
 	1901.1.1 = {
-		holder = 1100004272
+		holder = 1300000505
 	}
 	1929.1.1 = {
-		holder = 1200004272
+		holder = 1300000369
 	}
 }
 
@@ -64328,10 +64328,10 @@ b_manyakheta = {
 
 b_manyapura = {
 	1901.1.1 = {
-		holder = 1100004363
+		holder = 1300000317
 	}
 	1929.1.1 = {
-		holder = 1200004363
+		holder = 1300000317
 	}
 }
 
@@ -65651,10 +65651,10 @@ b_medog = {
 
 b_megara = {
 	1901.1.1 = {
-		holder = 1100000496
+		holder = 1300000080
 	}
 	1929.1.1 = {
-		holder = 1200000496
+		holder = 1300000401
 	}
 }
 
@@ -68039,7 +68039,7 @@ b_moskva = {
 		holder = 1100000211
 	}
 	1929.1.1 = {
-		holder = 1200000211
+		holder = 1300000326
 	}
 }
 
@@ -68639,10 +68639,10 @@ b_munakata = {
 
 b_munchen = {
 	1901.1.1 = {
-		holder = 1100000327
+		holder = 1300000156
 	}
 	1929.1.1 = {
-		holder = 1200000327
+		holder = 1300000506
 	}
 }
 
@@ -69647,10 +69647,10 @@ b_nakata = {
 
 b_nakhon_pathom = {
 	1901.1.1 = {
-		holder = 1100001224
+		holder = 1300000044
 	}
 	1929.1.1 = {
-		holder = 1200001224
+		holder = 1300000355
 	}
 }
 
@@ -69935,10 +69935,10 @@ b_nancy = {
 
 b_nandagiri = {
 	1901.1.1 = {
-		holder = 1100004363
+		holder = 1300000317
 	}
 	1929.1.1 = {
-		holder = 1200004363
+		holder = 1300000317
 	}
 }
 
@@ -72626,7 +72626,7 @@ b_nyemo = {
 
 b_nyen = {
 	1901.1.1 = {
-		holder = 1100001235
+		holder = 1300000153
 	}
 	1929.1.1 = {
 		holder = 1200001235
@@ -74105,7 +74105,7 @@ b_oslosyslar = {
 		holder = 1100002223
 	}
 	1929.1.1 = {
-		holder = 1200002223
+		holder = 1300000269
 	}
 }
 
@@ -74192,10 +74192,10 @@ b_osthammar = {
 
 b_ostia = {
 	1901.1.1 = {
-		holder = 1100004696
+		holder = 1300000189
 	}
 	1929.1.1 = {
-		holder = 1200004696
+		holder = 1300000189
 	}
 }
 
@@ -75182,10 +75182,10 @@ b_parikkala = {
 
 b_paris = {
 	1901.1.1 = {
-		holder = 1100001291
+		holder = 1300000058
 	}
 	1929.1.1 = {
-		holder = 1200001291
+		holder = 1300000257
 	}
 }
 
@@ -77237,7 +77237,7 @@ b_porvoo = {
 		holder = 1100001331
 	}
 	1929.1.1 = {
-		holder = 1200001331
+		holder = 1300000309
 	}
 }
 
@@ -77408,7 +77408,7 @@ b_praha = {
 		holder = 1100000637
 	}
 	1929.1.1 = {
-		holder = 1200000637
+		holder = 1300000188
 	}
 }
 
@@ -79928,7 +79928,7 @@ b_raphoe = {
 		holder = 1100000572
 	}
 	1929.1.1 = {
-		holder = 1200000572
+		holder = 1200000456
 	}
 }
 
@@ -80267,10 +80267,10 @@ b_raysut = {
 
 b_rayy = {
 	1901.1.1 = {
-		holder = 1100004001
+		holder = 1300000151
 	}
 	1929.1.1 = {
-		holder = 1200004001
+		holder = 1300000360
 	}
 }
 
@@ -80549,7 +80549,7 @@ b_reval = {
 		holder = 1100001060
 	}
 	1929.1.1 = {
-		holder = 1200001060
+		holder = 1300000222
 	}
 }
 
@@ -80783,7 +80783,7 @@ b_riga = {
 		holder = 1100002415
 	}
 	1929.1.1 = {
-		holder = 1200002415
+		holder = 1300000267
 	}
 }
 
@@ -81131,10 +81131,10 @@ b_rojhan = {
 
 b_roma = {
 	1901.1.1 = {
-		holder = 1100004696
+		holder = 1300000189
 	}
 	1929.1.1 = {
-		holder = 1200004696
+		holder = 1300000189
 	}
 }
 
@@ -81338,10 +81338,10 @@ b_roses = {
 
 b_roskilde = {
 	1901.1.1 = {
-		holder = 1100001180
+		holder = 1300000043
 	}
 	1929.1.1 = {
-		holder = 1200001180
+		holder = 1300000236
 	}
 }
 
@@ -81410,10 +81410,10 @@ b_rothenburg = {
 
 b_rotterdam = {
 	1901.1.1 = {
-		holder = 1100002754
+		holder = 1300000194
 	}
 	1929.1.1 = {
-		holder = 1200002754
+		holder = 1300000194
 	}
 }
 
@@ -82691,7 +82691,7 @@ b_sala = {
 		holder = 1100000964
 	}
 	1929.1.1 = {
-		holder = 1200000964
+		holder = 1300000334
 	}
 }
 
@@ -83213,7 +83213,7 @@ b_sanaa = {
 		holder = 1100004292
 	}
 	1929.1.1 = {
-		holder = 1200004292
+		holder = 1300000396
 	}
 }
 
@@ -84857,7 +84857,7 @@ b_seltsa_u_nishi = {
 
 b_selymbria = {
 	1901.1.1 = {
-		holder = 1100003322
+		holder = 1300000004
 	}
 	1929.1.1 = {
 		holder = 1200003322
@@ -85253,10 +85253,10 @@ b_setsen_sart = {
 
 b_setubal = {
 	1901.1.1 = {
-		holder = 1100000377
+		holder = 1300000040
 	}
 	1929.1.1 = {
-		holder = 1200000377
+		holder = 1300000342
 	}
 }
 
@@ -87188,10 +87188,10 @@ b_sigmaringen = {
 
 b_sigtuna = {
 	1901.1.1 = {
-		holder = 1100000523
+		holder = 1300000155
 	}
 	1929.1.1 = {
-		holder = 1200000523
+		holder = 1300000265
 	}
 }
 
@@ -87386,10 +87386,10 @@ b_simeulue = {
 
 b_simhapura = {
 	1901.1.1 = {
-		holder = 1100000352
+		holder = 1300000504
 	}
 	1929.1.1 = {
-		holder = 1200000352
+		holder = 1300000225
 	}
 }
 
@@ -87974,7 +87974,7 @@ b_ski = {
 		holder = 1100002223
 	}
 	1929.1.1 = {
-		holder = 1200002223
+		holder = 1300000269
 	}
 }
 
@@ -89096,10 +89096,10 @@ b_srebrenik = {
 
 b_sredets = {
 	1901.1.1 = {
-		holder = 1100002403
+		holder = 1300000067
 	}
 	1929.1.1 = {
-		holder = 1200002403
+		holder = 1300000229
 	}
 }
 
@@ -89177,10 +89177,10 @@ b_srinagar = {
 
 b_srinagara = {
 	1901.1.1 = {
-		holder = 1100003676
+		holder = 1300000503
 	}
 	1929.1.1 = {
-		holder = 1200003676
+		holder = 1300000316
 	}
 }
 
@@ -91895,10 +91895,10 @@ b_tama = {
 
 b_tama_musashi = {
 	1901.1.1 = {
-		holder = 1100000095
+		holder = 1300000145
 	}
 	1929.1.1 = {
-		holder = 1200000095
+		holder = 1300000274
 	}
 }
 
@@ -95363,7 +95363,7 @@ b_trakai = {
 		holder = 1100002793
 	}
 	1929.1.1 = {
-		holder = 1200002793
+		holder = 1300000216
 	}
 }
 
@@ -96827,10 +96827,10 @@ b_tzyvil = {
 
 b_u_thong = {
 	1901.1.1 = {
-		holder = 1100001224
+		holder = 1300000044
 	}
 	1929.1.1 = {
-		holder = 1200001224
+		holder = 1300000355
 	}
 }
 
@@ -97595,7 +97595,7 @@ b_unguja_ukuu = {
 		holder = 1100000287
 	}
 	1929.1.1 = {
-		holder = 1200000287
+		holder = 1300000304
 	}
 }
 
@@ -97799,10 +97799,10 @@ b_upper_tano = {
 
 b_uppsala = {
 	1901.1.1 = {
-		holder = 1100000523
+		holder = 1300000155
 	}
 	1929.1.1 = {
-		holder = 1200000523
+		holder = 1300000265
 	}
 }
 
@@ -99653,10 +99653,10 @@ b_vien_chan = {
 
 b_vienna = {
 	1901.1.1 = {
-		holder = 1100004662
+		holder = 1300000071
 	}
 	1929.1.1 = {
-		holder = 1200004662
+		holder = 1300000402
 	}
 }
 
@@ -100007,7 +100007,7 @@ b_visegrad_hun = {
 		holder = 1100001746
 	}
 	1929.1.1 = {
-		holder = 1200001746
+		holder = 1300000328
 	}
 }
 
@@ -101111,10 +101111,10 @@ b_waram = {
 
 b_waramin = {
 	1901.1.1 = {
-		holder = 1100004001
+		holder = 1300000151
 	}
 	1929.1.1 = {
-		holder = 1200004001
+		holder = 1300000360
 	}
 }
 
@@ -102632,10 +102632,10 @@ b_wuqing = {
 
 b_wurttemberg = {
 	1901.1.1 = {
-		holder = 1100003617
+		holder = 1300000196
 	}
 	1929.1.1 = {
-		holder = 1200003617
+		holder = 1300000507
 	}
 }
 
@@ -103841,7 +103841,7 @@ b_yamama = {
 		holder = 1100002840
 	}
 	1929.1.1 = {
-		holder = 1200002840
+		holder = 1300000201
 	}
 }
 
@@ -107877,13 +107877,13 @@ c_BOR_berau = {
 
 c_BOR_brunei = {
 	1901.1.1 = {
-		holder = 1100002370
-		liege = d_BOR_barune
+		holder = 1300000502
+		liege = k_brunei
 		de_jure_liege = d_BOR_barune
 	}
 	1929.1.1 = {
-		holder = 1200002370
-		liege = d_BOR_barune
+		holder = 1300000205
+		liege = k_brunei
 		de_jure_liege = d_BOR_barune
 	}
 }
@@ -111660,13 +111660,13 @@ c_angkor = {
 
 c_angkor_borey = {
 	1901.1.1 = {
-		holder = 1100004272
-		liege = k_funan
+		holder = 1300000505
+		liege = k_chenla
 		de_jure_liege = k_funan
 	}
 	1929.1.1 = {
-		holder = 1200004272
-		liege = k_funan
+		holder = 1300000369
+		liege = k_chenla
 		de_jure_liege = k_funan
 	}
 }
@@ -112596,12 +112596,12 @@ c_atkarsk = {
 
 c_attica = {
 	1901.1.1 = {
-		holder = 1100000496
+		holder = 1300000080
 		liege = k_hellas
 		de_jure_liege = k_hellas
 	}
 	1929.1.1 = {
-		holder = 1200000496
+		holder = 1300000401
 		liege = k_hellas
 		de_jure_liege = k_hellas
 	}
@@ -113134,7 +113134,7 @@ c_baghdad = {
 		de_jure_liege = k_mesopotamia
 	}
 	1929.1.1 = {
-		holder = 1200002890
+		holder = 1300000252
 		liege = k_mesopotamia
 		de_jure_liege = k_mesopotamia
 	}
@@ -113459,8 +113459,8 @@ c_balqa = {
 		de_jure_liege = d_amman
 	}
 	1929.1.1 = {
-		holder = 1200004673
-		liege = d_amman
+		holder = 1300000203
+		liege = k_jerusalem
 		de_jure_liege = d_amman
 	}
 }
@@ -114200,8 +114200,8 @@ c_beirut = {
 		de_jure_liege = d_lebanon
 	}
 	1929.1.1 = {
-		holder = 1200000288
-		liege = d_lebanon
+		holder = 1300000231
+		liege = k_syria
 		de_jure_liege = d_lebanon
 	}
 }
@@ -114403,12 +114403,12 @@ c_benin = {
 
 c_beograd = {
 	1901.1.1 = {
-		holder = 1100001278
+		holder = 1300000010
 		liege = k_serbia
 		de_jure_liege = k_serbia
 	}
 	1929.1.1 = {
-		holder = 1200001278
+		holder = 1300000209
 		liege = k_serbia
 		de_jure_liege = k_serbia
 	}
@@ -114507,26 +114507,26 @@ c_berkshire = {
 
 c_berlin = {
 	1901.1.1 = {
-		holder = 1100004549
-		liege = d_ostmark
+		holder = 1300000193
+		liege = e_germany
 		de_jure_liege = d_ostmark
 	}
 	1929.1.1 = {
-		holder = 1200004549
-		liege = d_ostmark
+		holder = 1300000347
+		liege = e_germany
 		de_jure_liege = d_ostmark
 	}
 }
 
 c_bern = {
 	1901.1.1 = {
-		holder = 1100001969
-		liege = d_currezia
+		holder = 1300000066
+		liege = k_switzerland
 		de_jure_liege = d_currezia
 	}
 	1929.1.1 = {
-		holder = 1200001969
-		liege = d_currezia
+		holder = 1300000500
+		liege = k_switzerland
 		de_jure_liege = d_currezia
 	}
 }
@@ -115482,13 +115482,13 @@ c_bozhou_1 = {
 
 c_brabant = {
 	1901.1.1 = {
-		holder = 1100002009
-		liege = d_brabant
+		holder = 1300000130
+		liege = k_lotharingia
 		de_jure_liege = d_brabant
 	}
 	1929.1.1 = {
-		holder = 1200002009
-		liege = d_brabant
+		holder = 1300000208
+		liege = k_lotharingia
 		de_jure_liege = d_brabant
 	}
 }
@@ -115807,13 +115807,13 @@ c_buckinghamshire = {
 
 c_bucuresti = {
 	1901.1.1 = {
-		holder = 1100000457
-		liege = d_transylvania
+		holder = 1300000404
+		liege = k_dacia
 		de_jure_liege = d_transylvania
 	}
 	1929.1.1 = {
-		holder = 1200000457
-		liege = d_transylvania
+		holder = 1300000324
+		liege = k_dacia
 		de_jure_liege = d_transylvania
 	}
 }
@@ -116145,8 +116145,8 @@ c_buzen = {
 
 c_byzantion = {
 	1901.1.1 = {
-		holder = 1100003322
-		liege = k_thessalonika
+		holder = 1300000004
+		liege = k_ottoman
 		de_jure_liege = k_thessalonika
 	}
 	1929.1.1 = {
@@ -116249,12 +116249,12 @@ c_cagliari = {
 
 c_cairo = {
 	1901.1.1 = {
-		holder = 1100000633
+		holder = 1300000001
 		liege = k_egypt
 		de_jure_liege = k_egypt
 	}
 	1929.1.1 = {
-		holder = 1200000633
+		holder = 1300000256
 		liege = k_egypt
 		de_jure_liege = k_egypt
 	}
@@ -118243,8 +118243,8 @@ c_czerska = {
 		de_jure_liege = d_mazovia
 	}
 	1929.1.1 = {
-		holder = 1200001707
-		liege = d_mazovia
+		holder = 1300000280
+		liege = k_poland
 		de_jure_liege = d_mazovia
 	}
 }
@@ -120102,8 +120102,8 @@ c_dyrrachion = {
 		de_jure_liege = d_dyrrachion
 	}
 	1929.1.1 = {
-		holder = 1200001264
-		liege = d_dyrrachion
+		holder = 1300000206
+		liege = k_albania
 		de_jure_liege = d_dyrrachion
 	}
 }
@@ -121384,8 +121384,8 @@ c_ferrara = {
 
 c_fes = {
 	1901.1.1 = {
-		holder = 1100003463
-		liege = d_fes
+		holder = 1300000002
+		liege = k_maghreb
 		de_jure_liege = d_fes
 	}
 	1929.1.1 = {
@@ -121974,8 +121974,8 @@ c_galatia = {
 		de_jure_liege = d_bucellaria
 	}
 	1929.1.1 = {
-		holder = 1200002554
-		liege = d_bucellaria
+		holder = 1300000338
+		liege = k_anatolia
 		de_jure_liege = d_bucellaria
 	}
 }
@@ -122442,8 +122442,8 @@ c_gharb = {
 		de_jure_liege = d_fes
 	}
 	1929.1.1 = {
-		holder = 1200000964
-		liege = d_fes
+		holder = 1300000334
+		liege = k_maghreb
 		de_jure_liege = d_fes
 	}
 }
@@ -124920,13 +124920,13 @@ c_hoki = {
 
 c_holland = {
 	1901.1.1 = {
-		holder = 1100002754
-		liege = d_frisia
+		holder = 1300000194
+		liege = k_frisia
 		de_jure_liege = d_frisia
 	}
 	1929.1.1 = {
-		holder = 1200002754
-		liege = d_frisia
+		holder = 1300000194
+		liege = k_frisia
 		de_jure_liege = d_frisia
 	}
 }
@@ -125609,13 +125609,13 @@ c_ilam = {
 
 c_ile_de_france = {
 	1901.1.1 = {
-		holder = 1100001291
-		liege = d_valois
+		holder = 1300000058
+		liege = e_france
 		de_jure_liege = d_valois
 	}
 	1929.1.1 = {
-		holder = 1200001291
-		liege = d_valois
+		holder = 1300000257
+		liege = e_france
 		de_jure_liege = d_valois
 	}
 }
@@ -126667,8 +126667,8 @@ c_jiangning = {
 		de_jure_liege = k_jiangdong
 	}
 	1929.1.1 = {
-		holder = 1200000983
-		liege = k_jiangdong
+		holder = 1300000235
+		liege = h_china
 		de_jure_liege = k_jiangdong
 	}
 }
@@ -127338,12 +127338,12 @@ c_kabtag = {
 
 c_kabul = {
 	1901.1.1 = {
-		holder = 1100000013
+		holder = 1300000501
 		liege = k_kabulistan
 		de_jure_liege = k_kabulistan
 	}
 	1929.1.1 = {
-		holder = 1200000013
+		holder = 1300000213
 		liege = k_kabulistan
 		de_jure_liege = k_kabulistan
 	}
@@ -128521,13 +128521,13 @@ c_kaski = {
 
 c_kasmira = {
 	1901.1.1 = {
-		holder = 1100003676
-		liege = d_gandhara
+		holder = 1300000503
+		liege = k_kashmir
 		de_jure_liege = d_gandhara
 	}
 	1929.1.1 = {
-		holder = 1200003676
-		liege = d_gandhara
+		holder = 1300000316
+		liege = k_kashmir
 		de_jure_liege = d_gandhara
 	}
 }
@@ -132161,12 +132161,12 @@ c_lipto = {
 
 c_lisboa = {
 	1901.1.1 = {
-		holder = 1100000377
+		holder = 1300000040
 		liege = k_portugal
 		de_jure_liege = k_portugal
 	}
 	1929.1.1 = {
-		holder = 1200000377
+		holder = 1300000342
 		liege = k_portugal
 		de_jure_liege = k_portugal
 	}
@@ -132603,13 +132603,13 @@ c_lozova = {
 
 c_luang_prabang = {
 	1901.1.1 = {
-		holder = 1100000437
-		liege = d_sipsongpanna
+		holder = 1300000439
+		liege = k_lhomon
 		de_jure_liege = d_sipsongpanna
 	}
 	1929.1.1 = {
-		holder = 1200000437
-		liege = d_sipsongpanna
+		holder = 1300000368
+		liege = k_lhomon
 		de_jure_liege = d_sipsongpanna
 	}
 }
@@ -132863,12 +132863,12 @@ c_luuq = {
 
 c_luxembourg = {
 	1901.1.1 = {
-		holder = 1100000345
+		holder = 1300000007
 		liege = d_luxembourg
 		de_jure_liege = d_luxembourg
 	}
 	1929.1.1 = {
-		holder = 1200000345
+		holder = 1300000233
 		liege = d_luxembourg
 		de_jure_liege = d_luxembourg
 	}
@@ -133253,12 +133253,12 @@ c_madoi = {
 
 c_madrid = {
 	1901.1.1 = {
-		holder = 1100002460
+		holder = 1300000014
 		liege = e_spain
 		de_jure_liege = e_spain
 	}
 	1929.1.1 = {
-		holder = 1200002460
+		holder = 1300000014
 		liege = e_spain
 		de_jure_liege = e_spain
 	}
@@ -158036,8 +158036,8 @@ c_moskva = {
 		de_jure_liege = k_opolye
 	}
 	1929.1.1 = {
-		holder = 1200000211
-		liege = k_opolye
+		holder = 1300000326
+		liege = e_russia
 		de_jure_liege = k_opolye
 	}
 }
@@ -158304,13 +158304,13 @@ c_mumo = {
 
 c_munchen = {
 	1901.1.1 = {
-		holder = 1100000327
-		liege = d_bavaria
+		holder = 1300000156
+		liege = k_bavaria
 		de_jure_liege = d_bavaria
 	}
 	1929.1.1 = {
-		holder = 1200000327
-		liege = d_bavaria
+		holder = 1300000506
+		liege = k_bavaria
 		de_jure_liege = d_bavaria
 	}
 }
@@ -158434,13 +158434,13 @@ c_murzzuschlag = {
 
 c_musashi = {
 	1901.1.1 = {
-		holder = 1100000095
-		liege = d_west_bando
+		holder = 1300000145
+		liege = e_japan
 		de_jure_liege = d_west_bando
 	}
 	1929.1.1 = {
-		holder = 1200000095
-		liege = d_west_bando
+		holder = 1300000274
+		liege = e_japan
 		de_jure_liege = d_west_bando
 	}
 }
@@ -158733,13 +158733,13 @@ c_naju = {
 
 c_nakhon_pathom = {
 	1901.1.1 = {
-		holder = 1100001224
-		liege = d_tun_sun
+		holder = 1300000044
+		liege = k_siam
 		de_jure_liege = d_tun_sun
 	}
 	1929.1.1 = {
-		holder = 1200001224
-		liege = d_tun_sun
+		holder = 1300000355
+		liege = k_siam
 		de_jure_liege = d_tun_sun
 	}
 }
@@ -176340,7 +176340,7 @@ c_nyland = {
 		de_jure_liege = k_finland
 	}
 	1929.1.1 = {
-		holder = 1200001331
+		holder = 1300000309
 		liege = k_finland
 		de_jure_liege = k_finland
 	}
@@ -178303,8 +178303,8 @@ c_praha = {
 		de_jure_liege = d_bohemia
 	}
 	1929.1.1 = {
-		holder = 1200000637
-		liege = d_bohemia
+		holder = 1300000188
+		liege = k_bohemia
 		de_jure_liege = d_bohemia
 	}
 }
@@ -179715,13 +179715,13 @@ c_rayapura = {
 
 c_rayy = {
 	1901.1.1 = {
-		holder = 1100004001
-		liege = d_rayy
+		holder = 1300000151
+		liege = e_persia
 		de_jure_liege = d_rayy
 	}
 	1929.1.1 = {
-		holder = 1200004001
-		liege = d_rayy
+		holder = 1300000360
+		liege = e_persia
 		de_jure_liege = d_rayy
 	}
 }
@@ -179837,8 +179837,8 @@ c_reval = {
 		de_jure_liege = d_esthonia
 	}
 	1929.1.1 = {
-		holder = 1200001060
-		liege = d_esthonia
+		holder = 1300000222
+		liege = k_esthonia
 		de_jure_liege = d_esthonia
 	}
 }
@@ -179902,8 +179902,8 @@ c_riga = {
 		de_jure_liege = d_guoldat
 	}
 	1929.1.1 = {
-		holder = 1200002415
-		liege = d_guoldat
+		holder = 1300000267
+		liege = k_livonia
 		de_jure_liege = d_guoldat
 	}
 }
@@ -180027,13 +180027,13 @@ c_roma = {
 
 c_roma_urbs = {
 	1901.1.1 = {
-		holder = 1100004696
-		liege = d_latium
+		holder = 1300000189
+		liege = e_italy
 		de_jure_liege = d_latium
 	}
 	1929.1.1 = {
-		holder = 1200004696
-		liege = d_latium
+		holder = 1300000189
+		liege = e_italy
 		de_jure_liege = d_latium
 	}
 }
@@ -180929,7 +180929,7 @@ c_sanaa = {
 		de_jure_liege = k_yemen
 	}
 	1929.1.1 = {
-		holder = 1200004292
+		holder = 1300000396
 		liege = k_yemen
 		de_jure_liege = k_yemen
 	}
@@ -182471,13 +182471,13 @@ c_shouzhou = {
 
 c_showa = {
 	1901.1.1 = {
-		holder = 1100004009
-		liege = d_showa
+		holder = 1300000146
+		liege = e_abyssinia
 		de_jure_liege = d_showa
 	}
 	1929.1.1 = {
-		holder = 1200004009
-		liege = d_showa
+		holder = 1300000246
+		liege = e_abyssinia
 		de_jure_liege = d_showa
 	}
 }
@@ -182809,13 +182809,13 @@ c_simenas = {
 
 c_simhapura = {
 	1901.1.1 = {
-		holder = 1100000352
-		liege = k_champa
+		holder = 1300000504
+		liege = k_viet
 		de_jure_liege = k_champa
 	}
 	1929.1.1 = {
-		holder = 1200000352
-		liege = k_champa
+		holder = 1300000225
+		liege = k_viet
 		de_jure_liege = k_champa
 	}
 }
@@ -183030,12 +183030,12 @@ c_sizhou_2 = {
 
 c_sjaelland = {
 	1901.1.1 = {
-		holder = 1100001180
+		holder = 1300000043
 		liege = k_denmark
 		de_jure_liege = k_denmark
 	}
 	1929.1.1 = {
-		holder = 1200001180
+		holder = 1300000236
 		liege = k_denmark
 		de_jure_liege = k_denmark
 	}
@@ -183680,12 +183680,12 @@ c_sravasti = {
 
 c_sredets = {
 	1901.1.1 = {
-		holder = 1100002403
+		holder = 1300000067
 		liege = k_bulgaria
 		de_jure_liege = k_bulgaria
 	}
 	1929.1.1 = {
-		holder = 1200002403
+		holder = 1300000229
 		liege = k_bulgaria
 		de_jure_liege = k_bulgaria
 	}
@@ -183745,13 +183745,13 @@ c_sripuri = {
 
 c_srirangapatna = {
 	1901.1.1 = {
-		holder = 1100004363
-		liege = d_gangavadi
+		holder = 1300000317
+		liege = k_karnata
 		de_jure_liege = d_gangavadi
 	}
 	1929.1.1 = {
-		holder = 1200004363
-		liege = d_gangavadi
+		holder = 1300000317
+		liege = k_karnata
 		de_jure_liege = d_gangavadi
 	}
 }
@@ -186701,7 +186701,7 @@ c_trakai = {
 		de_jure_liege = k_lithuania
 	}
 	1929.1.1 = {
-		holder = 1200002793
+		holder = 1300000216
 		liege = k_lithuania
 		de_jure_liege = k_lithuania
 	}
@@ -187762,12 +187762,12 @@ c_ungvar = {
 
 c_upland = {
 	1901.1.1 = {
-		holder = 1100000523
+		holder = 1300000155
 		liege = k_sweden
 		de_jure_liege = k_sweden
 	}
 	1929.1.1 = {
-		holder = 1200000523
+		holder = 1300000265
 		liege = k_sweden
 		de_jure_liege = k_sweden
 	}
@@ -188867,13 +188867,13 @@ c_viena = {
 
 c_vienna = {
 	1901.1.1 = {
-		holder = 1100004662
-		liege = d_osterreich
+		holder = 1300000071
+		liege = k_austria
 		de_jure_liege = d_osterreich
 	}
 	1929.1.1 = {
-		holder = 1200004662
-		liege = d_osterreich
+		holder = 1300000402
+		liege = k_austria
 		de_jure_liege = d_osterreich
 	}
 }
@@ -188976,8 +188976,8 @@ c_vingulmork = {
 		de_jure_liege = d_viken
 	}
 	1929.1.1 = {
-		holder = 1200002223
-		liege = d_viken
+		holder = 1300000269
+		liege = k_norway
 		de_jure_liege = d_viken
 	}
 }
@@ -189015,8 +189015,8 @@ c_visegrad = {
 		de_jure_liege = d_bihar
 	}
 	1929.1.1 = {
-		holder = 1200001746
-		liege = d_bihar
+		holder = 1300000328
+		liege = k_hungary
 		de_jure_liege = d_bihar
 	}
 }
@@ -189127,8 +189127,8 @@ c_vodamayutja = {
 
 c_vodi = {
 	1901.1.1 = {
-		holder = 1100000052
-		liege = d_novgorod
+		holder = 1300000153
+		liege = e_russia
 		de_jure_liege = d_novgorod
 	}
 	1929.1.1 = {
@@ -190154,13 +190154,13 @@ c_wulong = {
 
 c_wurttemberg = {
 	1901.1.1 = {
-		holder = 1100003617
-		liege = d_swabia
+		holder = 1300000196
+		liege = k_swabia
 		de_jure_liege = d_swabia
 	}
 	1929.1.1 = {
-		holder = 1200003617
-		liege = d_swabia
+		holder = 1300000507
+		liege = k_swabia
 		de_jure_liege = d_swabia
 	}
 }
@@ -190666,8 +190666,8 @@ c_yamama = {
 		de_jure_liege = d_yamama
 	}
 	1929.1.1 = {
-		holder = 1200002840
-		liege = d_yamama
+		holder = 1300000201
+		liege = k_arabia
 		de_jure_liege = d_yamama
 	}
 }
@@ -190791,8 +190791,8 @@ c_yangjibaliq = {
 
 c_yangju = {
 	1901.1.1 = {
-		holder = 1100003330
-		liege = k_goguryeo
+		holder = 1300000090
+		liege = e_goryeo
 		de_jure_liege = k_goguryeo
 	}
 	1929.1.1 = {
@@ -191363,8 +191363,8 @@ c_yoshkar-ola = {
 
 c_youzhou = {
 	1901.1.1 = {
-		holder = 1100000620
-		liege = k_youji
+		holder = 1300000403
+		liege = h_china
 		de_jure_liege = k_youji
 	}
 	1929.1.1 = {
@@ -191745,7 +191745,7 @@ c_zanzibar = {
 		de_jure_liege = d_zanzibar
 	}
 	1929.1.1 = {
-		holder = 1200000287
+		holder = 1300000304
 		liege = d_zanzibar
 		de_jure_liege = d_zanzibar
 	}
@@ -194111,7 +194111,7 @@ d_baghdad = {
 		de_jure_liege = k_mesopotamia
 	}
 	1929.1.1 = {
-		holder = 1200002890
+		holder = 1300000252
 		liege = k_mesopotamia
 		de_jure_liege = k_mesopotamia
 	}
@@ -198643,7 +198643,7 @@ d_ferghana = {
 
 d_fes = {
 	1901.1.1 = {
-		holder = 1100003463
+		holder = 1100003487
 		liege = k_takrur
 		de_jure_liege = k_takrur
 	}
@@ -202749,12 +202749,12 @@ d_latin_benedictines = {
 
 d_latium = {
 	1901.1.1 = {
-		holder = 1100004696
+		holder = 1300000189
 		liege = k_italy
 		de_jure_liege = k_italy
 	}
 	1929.1.1 = {
-		holder = 1200004696
+		holder = 1300000189
 		liege = k_italy
 		de_jure_liege = k_italy
 	}

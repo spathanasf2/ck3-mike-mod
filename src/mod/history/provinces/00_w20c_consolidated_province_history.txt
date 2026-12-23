@@ -29544,6 +29544,20 @@
 		}
 	}
 
+	# 1929 national seat. Keep the local resource when changing the holding.
+	1929.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 2
+			}
+		}
+	}
 }
 ####b_al-khadarim
 6251 = { #AL-KHADARIM
@@ -126494,6 +126508,21 @@
 		}
 	}
 
+	# 1929 national seat. Keep the local resource when changing the holding.
+	1929.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = grain_district
+				level = 4
+				buildings = { stone_cutters_1 }
+			}
+		}
+	}
 }
 ####b_keila
 13433 = { #KEILA
@@ -126794,6 +126823,20 @@
 			}
 		}
 
+	}
+	# 1929 national seat. Keep the local resource when changing the holding.
+	1929.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = amber_district
+				level = 2
+			}
+		}
 	}
 }
 ####b_daugavgriva
@@ -127300,6 +127343,20 @@
 		}
 	}
 
+	# 1929 national seat. Keep the local resource when changing the holding.
+	1929.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = furs_district
+				level = 2
+			}
+		}
+	}
 }
 ####b_espoo
 176 = { #ESPOO
@@ -264218,6 +264275,20 @@
 		}
 	}
 
+	# 1929 national seat. Keep the local resource when changing the holding.
+	1929.1.1 = {
+		holding = castle_holding
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = amber_district
+				level = 2
+			}
+		}
+	}
 }
 ####b_kaunas
 130 = { #KAUNAS

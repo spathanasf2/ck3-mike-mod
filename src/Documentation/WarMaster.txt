@@ -1,15 +1,20 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.15
+Document version 0.1.16
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
 CURRENT STATUS — 23 December 2026
-The packaged 1901 and 1929 starts completed history setup. Title order proved decisive. Assigning the higher titles first put the sampled counties under the intended monarch without changing either start date. See BritishPlaytest.txt and PlaytestResults.txt for the evidence and remaining campaign checks.
+The British Isles are the playtesters' reference for future regional work. Keep both starts distinct. Test the personal domain, actual chain of command and succession alongside the appearance of each realm. There are 688 named people, 9,440 provisional map rulers and 138 cards for 136 leaders across 32 scenarios.
 
-The current roster includes 688 named historical characters and 9,440 provisional map rulers. The 32 scenarios contain 56 and 82 cards respectively, covering 136 distinct leaders. See CharacterAudit.txt for the current figures. The next pass should test British succession on death plus day-one and save/reload behavior, followed by the county map and a constitutional monarchy prototype. The global vision remains in scope.
+0.1.16 brought the first Parliament vote forward to test the 40-member limit alongside hereditary succession. The Crown remains outside both chambers. The switch bug moved personal counties and capitals ahead of further map expansion. Royal status now reflects the date and family circumstances. See Parliament.txt, RoyalStanding.txt, RealmSeats.csv, RulerSwitching.txt and PlaytestResults.txt.
 
-The original milestone notes below retain their historical counts, assumptions and reports of untested builds. The 0.1.15 changelog and test results supersede earlier status reports.
+NEXT PLAYABLE CHECKPOINTS
+0.1.17 — Test a British campaign through a day, save, reload and a second annual supply vote. Check the interactive switch to Russia and China, the inherited Parliament record and the effects on the treasury. Revisit direct vassal load and Irish autonomy before treating the British map as complete.
+0.1.18 — Extend Westminster to confidence and a change of ministry while keeping the Crown hereditary and both Houses together at 40. Use the first playtest results to tune grants. Trial a single optional royal tour once the family balances are understood.
+Following regional work — Apply the same checks to a connected area of continental Europe. Start with Berlin and Vienna and the unresolved overlapping titles there. Build outward toward historical governments, industry, mobilization and conditional crises.
+
+Handle new design notes at the next related checkpoint. Flag changes that alter these priorities, the two start dates, player control or a core mechanic. Keep the larger conversion plan below. Its older progress reports are historical snapshots.
 
 1. PROJECT OVERVIEW
 

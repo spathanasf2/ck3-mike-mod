@@ -1,0 +1,117 @@
+THE WARS OF THE 20TH CENTURY
+Royal standing at the two starts, 0.1.16
+
+In 1901, George, Duke of York, starts with at least 700 prestige and fame
+level 2. In 1929 the same man, now George V, has at least 1,500 and level 4.
+Both starts give his dynasty level 8 splendor. The succession and the Windsor
+name change are already in the history files. Neither triggers another award.
+
+How to read the numbers
+
+Splendor is the family's accumulated reputation. Spendable renown is the
+smaller reserve available to its dynasty head. Prestige belongs to a person,
+and fame represents the public standing that person has already acquired.
+These are gameplay estimates for the two opening dates. A high rating reflects
+prominence and continuity, including for controversial rulers.
+
+Selected dynasty targets                 1901                 1929
+                                    level / renown       level / renown
+British, Belgian and Bulgarian            8 / 400              8 / 400
+Habsburg-Lorraine and Tuscany             9 / 450              8 / 160
+Romanov                                   8 / 400              7 / 140
+Hohenzollern of Prussia                   8 / 400              7 / 140
+Yamato                                    9 / 450              9 / 450
+Solomonic                                 8 / 400              8 / 400
+Hashemite                                 5 / 250              7 / 350
+Qajar                                     5 / 250              4 /  80
+Pahlavi                                    —                   3 / 150
+
+A dash means no custom family adjustment. Levels 3 and 4 represent newer
+or less prominent lines. Levels 5 and 6 reflect established royal and
+princely families. Long dynastic reach, multiple crowns or an enduring
+imperial tradition can put a line at 7 to 9. Level 10 remains attainable
+through play. The new Albanian and Persian crowns have lower family
+ratings than their rulers' personal prominence might suggest.
+
+Loss of the throne reduces the opening reserve more sharply than historical
+reputation. In 1929, Otto von Habsburg and Kirill Vladimirovich retain
+standing without receiving crowns or new claims. Wilhelm Miklas and Mikhail
+Kalinin receive no imperial family adjustments. Starting in 1901 leaves
+later outcomes to play. There is no automatic reduction in 1929.
+
+Selected personal minimums                  Prestige       Fame
+1901  Victoria and Franz Joseph I               1,600          4
+      Nicholas II                              1,200          3
+      Albert Edward, Prince of Wales           1,000          3
+      Franz Ferdinand                            700          2
+      Alfonso XIII, age 14                        550          1
+1929  George V                                 1,500          4
+      Alfonso XIII                             1,200          3
+      Edward, Prince of Wales                    900          2
+      Kirill Vladimirovich                       700          2
+      Otto von Habsburg                          500          1
+
+Implementation and balance
+
+The 1901 start covers 55 dynasties and 71 individually rated people.
+The 1929 start covers 48 dynasties and 64 individuals. In each start 34
+royal cards show the corresponding dynasty level. Every living member of
+a listed dynasty gets a prestige minimum of 50 per splendor level, half
+the game's birth allowance at that level. The higher of that amount and
+any individual minimum applies. A young relative like Elizabeth of York
+gets the family minimum without an adult fame award.
+
+CK3 pools renown across houses in a dynasty. Victoria's British Hanover
+house, the British Saxe-Coburg and Windsor houses and the Belgian and
+Bulgarian branches share one reserve under the existing family model.
+The Danish, Greek and Norwegian branches likewise share their own pool.
+The model preserves each house name. Marriage alone does not transfer a
+spouse's birth family into a royal dynasty. The Hohenberg, Brasov and
+Paley lines stay distinct from the imperial dynasties.
+
+The game-start action raises low balances to the listed amounts once.
+Higher starting balances stand. Most reserves are 50 renown per splendor
+level, reduced to 20 per level for selected displaced lines. CK3 1.21.2
+sets the first legacy price at 250 and the next at 750 before modifiers.
+The largest reserve of 450 allows a first choice if the dynasty has no
+perks yet. The mod grants no perks, repeated income or refunds. Existing
+saves do not get this setup.
+
+Ideas for future dynasty legacies
+
+These are proposals only. A legacy shared across several crowns should
+require action from each participating house.
+
+• Royal visits. A Windsor or related house can pay for a tour of three
+  counties. Completing it improves local opinion for two years. Canceling
+  a promised stop costs prestige. Start here for a peacetime British game.
+• Family conferences. A dynasty head can host two branches with a dispute.
+  A compromise grants a five-year truce. The host owes a favor to the
+  branch that concedes. A conference cannot change a succession law.
+• Multilingual household. A Habsburg guardian can sponsor one extra
+  language lesson for a ward. The tutor occupies a paid court post, and
+  dismissing the tutor ends the lesson.
+• Court in exile. A displaced Romanov or other former ruling house can
+  ask a foreign court to shelter close relatives. The host gains a favor
+  and pays upkeep. Restoration ends the arrangement. It grants no army,
+  automatic claim or recurring renown.
+• Constitutional compact. A reigning house can accept council oversight
+  of appointments for five years in exchange for less short-reign unrest.
+  Breaking the compact costs legitimacy and blocks renewal that reign.
+
+Review trail
+
+The roster, relationships and offices follow Characters01.txt,
+Characters29.txt, Nations01.txt, Nations29.txt, BritishRoyalFamily.txt
+and HabsburgRomanovFamilies.txt. The numbers are editorial choices.
+The installed 1.21.2 common/defines/00_defines.txt supplies the prestige
+and dynasty scales, birth prestige and perk prices. The dynasty level
+effect follows the approach in common/on_action/game_start.txt.
+
+The complete targets are in common/on_action/00_w20c_royal_standing.txt.
+The effects are in common/scripted_effects/00_w20c_royal_effects.txt.
+Run python -m unittest tests.test_royal_standing for roster, date and card
+checks. The local playtest injects tools/royal_probe.py into the test copy
+to compare exact splendor, renown minimums, family prestige minimums and
+personal prestige and fame at startup. It cannot check the rendered cards
+or prove behavior after a save and reload.

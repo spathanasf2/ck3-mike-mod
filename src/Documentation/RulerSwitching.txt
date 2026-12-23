@@ -1,0 +1,56 @@
+﻿RULER SWITCHING • 0.1.16
+
+Quick comparison
+Start a fresh, non-Ironman game as Britain, pause, then open the game
+menu and select Switch Character. Choose the Russian ruler. Look for
+the personal seat in the St Petersburg area in 1901 or Moscow in 1929.
+Try China next. Both dates use one ruler for several imperial titles.
+France, Japan and Spain were also affected in both starts. Record the
+ruler and date if a greyed-out button still mentions adventurers.
+
+Why CK3 showed that tooltip
+The earlier build could give a named character a crown while leaving
+every county with a placeholder. Having vassals or an administrative
+family title did not supply a personal county. CK3 1.21.2 evaluated
+is_playable_character as false in these cases. Its last fallback in
+common/scripted_rules/00_rules.txt asks whether a non-ruler can become
+an adventurer. A crowned ruler failed that check. The repair is in
+title and holding history. No global rules or DLC gates changed.
+
+Engine observations before and after
+                                      1901          1929
+Named rulers playable in 0.1.15        8 of 36       8 of 50
+Named rulers playable in 0.1.16       36 of 36      50 of 50
+Imperial rulers playable in 0.1.15     3 of 11       3 of 10
+Imperial rulers playable in 0.1.16    11 of 11      10 of 10
+
+The count covers distinct named territorial rulers. It excludes unlanded
+relatives, administrative family cards and generic placeholders. Five
+additional imperial titles held by the ruler of China are checked but
+counted just once per person. Each case passed the holder, alive, ruler,
+landed, personal county, owned capital and playable checks. All imperial
+rulers were independent. German and Italian rulers were already playable
+at the end of the earlier runs. Their seats now load explicitly too.
+
+How to read RealmSeats.csv
+The key on the left identifies a ruler through one of their titles. A
+blank date means no separate seat was needed for that title. Norway and
+Sweden, for instance, use the same ruler in 1901. A county key denotes
+a working map area. Other holdings, government and de jure boundaries
+can still be provisional. CK3 chooses a capital from the available land.
+The tests check personal ownership of each listed seat and of the actual
+capital. They do not require the two to coincide for every personal union.
+
+The new history leaves each ruler's intended higher liege in place.
+County transfers can change borders where existing regional assignments
+disagree. Check Vienna, the Low Countries, Korea and Southeast Asia during
+the next regional pass. Latium and Baghdad went to their respective
+sovereigns where the outgoing duke would have lost his only county.
+The 1901 Meknes holder took the Fes duchy. Local baronies were reconciled
+with the new holders, including two earlier conflicts in Ireland.
+
+In 1929 the capitals for Finland, Estonia, Latvia, Lithuania and Arabia
+used tribal holdings inherited from the underlying map. Five dated castle
+conversions retain the existing local resource and level. This prevents
+automatic tribal government for those rulers. CK3's feudal and clan
+governments are interim stand-ins for the historical institutions.

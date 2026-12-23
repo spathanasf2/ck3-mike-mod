@@ -1,5 +1,12 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.16 — 23 December 2026
+
+- Gave the named territorial rulers personal seats for both starts. Updated local holding assignments and five 1929 holding types. All 36 rulers in 1901 and all 50 in 1929 passed the engine's playability and capital checks. Left CK3's adventurer and DLC rules intact.
+- Added Open the British Parliament for the hereditary British Crown. The 32 ordinary Commons seats, Speaker and seven peers vote on annual supply. The Lords can stop a bill in 1901. The 1929 procedure compresses the delay for a certified Money Bill. Silk & Silver contributes the assembly's preparation and approval calculations when active.
+- Set date-specific dynasty splendor, renown, personal prestige and fame. Updated 68 card ratings. Recorded five optional legacy ideas without granting perks.
+- Added automatic seat, vote, dynasty and succession tests. Both simulated royal deaths transferred the Crown and London to the expected sons and kept the restriction on a second supply vote.
+
 0.1.15 — 23 December 2026
 
 - Corrected the Franz Karl and Sophie parent link. Merged the two Louise of Hesse-Kassel records under 1300000408. Removed repeated marriage, divorce and friendship commands and reconciled the family ledger.

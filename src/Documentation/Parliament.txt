@@ -1,0 +1,69 @@
+﻿THE WARS OF THE 20TH CENTURY
+WESTMINSTER AND THE SUPPLY BILL • 0.1.16
+
+Playing as Britain
+
+Start on 1 January 1901 or 1 January 1929 as the independent British sovereign. Open Decisions → Realm → Open the British Parliament. The decision also works for a successor whose primary title remains e_britannia under feudal government. Other rulers and the AI do not initiate this vote.
+
+Read the balance in the Commons and the Lords. Ask the ministry to seek 25 gold in ordinary supply or press for 75 gold at greater risk. A defeat costs 25 prestige and releases no gold. A successful bill pays the requested amount once. Closing the session without a division costs nothing. Reopen the decision to read the last vote, including support on each bench.
+
+Once a division is held, both requests are unavailable for twelve months. The result and timed restriction are variables on e_britannia, so replacing the sovereign does not create a second grant. No parliament script transfers a title, changes the government, appoints the Prime Minister as heir or changes succession laws.
+
+Who votes
+
+Each House is reduced to a fixed number of seats. The 40 include the Prime Minister and Speaker. The Crown has no vote. These are representative seats, without 40 additional characters. The seven peers are a design choice that keeps most seats in the elected House.
+
+Start       Ordinary Commons seats                                     Chair     Peers    Total
+1901        19 Unionist, 9 Liberal and other, 4 Irish Nationalist      1         7        40
+1929        21 Conservative, 8 Labour, 3 Liberal and other              1         7        40
+
+For 1901 the starting ministry is Lord Salisbury's. His vote is one of the seven peers. For January 1929 Stanley Baldwin occupies one of the 21 Conservative seats. One minister always supports the bill in the premier's own House if it reaches that stage. If the premier dies, goes to prison, leaves the British realm or becomes the sovereign, an unnamed acting minister uses that same seat. No additional seat is created.
+
+The proportions come from the preceding general elections. In 1900 the Unionists won roughly 60 percent of the seats, with Liberals the principal opposition and Irish Nationalists a substantial third force. In 1924 the Conservatives won 412 of 615 seats, Labour 151 and the Liberals 40. Smaller groups are pooled. This is an approximation to election results, with no intervening by-election adjustments. The election later in 1929 has no effect on the January start.
+
+Sources for seats and ministries
+The Conservative Party, 1900–1939, table 1.1
+https://www.blackwellpublishing.com/content/BPL_Images/Content_store/Sample_Chapter/9780631217909/001.pdf#page=5
+House of Commons Library, House of Commons Trends, table 19
+https://researchbriefings.files.parliament.uk/documents/RP13-48/RP13-48.pdf#page=36
+UK Government, Prime Ministers in the House of Lords
+https://history.blog.gov.uk/2013/04/24/prime-ministers-in-the-house-of-lords/
+UK Government, Stanley Baldwin
+https://www.gov.uk/government/history/past-prime-ministers/stanley-baldwin
+
+The division
+
+Each ordinary seat casts a separate ballot. If 16 MPs vote each way on final passage the Speaker supplies the deciding No. A Commons defeat ends proceedings. With at least 17 Ayes the bill moves to the Lords. Four Contents carry it there.
+
+In the 1901 start rejection in the Lords stops this bill. Such a refusal represents a possible constitutional crisis. In the 1929 start the Speaker certifies the bill as a Money Bill. If the peers withhold consent, the Parliament Act route still gives the bill Royal Assent. The procedure assumes sufficient time before the session ends and compresses the one-month wait into the result. There is no month-long game timer.
+
+Sources for procedure
+Erskine May, principles governing the Speaker's casting vote
+https://erskinemay.parliament.uk/section/4830/principles-on-which-speaker-gives-casting-vote
+House of Lords Library, financial privilege and the 1909 crisis
+https://lordslibrary.parliament.uk/who-holds-the-purse-strings-financial-privilege-and-the-house-of-lords/
+UK Parliament, the Parliament Acts
+https://www.parliament.uk/about/how/laws/parliamentacts/
+
+Silk & Silver and CK3 1.21.2
+
+The installed common/governments/_governments.info defines uses_assembly as a government rule. In common/governments/00_government_types.txt the Republic enables it and feudal government does not. The installed common/decisions/_decisions.info describes requires_approve and ai_approval as using the ruler's voting body. That interface offers no decision-specific list of 40 seats or second chamber. Applying it to all feudal rulers would extend the change beyond Britain.
+
+The mod keeps the existing feudal Crown. With Silk & Silver active, the decision references the installed assembly illustration and the scripted ballots call two installed calculations directly.
+
+• republic_assembly_preparation_skill_value from common/script_values/99_chancellor_values.txt uses the premier's diplomacy here. One third of the value, up to eight percentage points, raises support.
+• ai_law_approval_opinion_value from common/script_values/gdp_republic_values.txt evaluates an MP's opinion of scope:proposer, the premier. One tenth of the value modifies support across that MP's bench.
+
+The opinion samples are Arthur Balfour, David Lloyd George and John Redmond in 1901, and Winston Churchill, Ramsay MacDonald and David Lloyd George in 1929, in the order of the benches above. They are part of their respective benches. Selecting one voice per bench is a gameplay abstraction. Only a living, free member in the British realm contributes. An unavailable sample adds zero. With no eligible premier or with Silk & Silver disabled, neither calculation contributes. The same seats and voting rules still operate.
+
+The base chances for the three benches are 88%, 30% and 24% in 1901 and 88%, 22% and 32% in 1929. Peers start at 80%. Expanded supply subtracts 20 percentage points from each uncommitted voter's chance. The final range is 2% to 98%. These are tuning choices for play, with no claim to reproduce recorded votes.
+
+The division itself uses original decisions, events and effects. No native Republic session, patrician election, house powers, law overrides or new DLC requirement are attached to Britain. The grant uses CK3 gold as a proxy for public funds. The party balance and constitutional rules remain those of the chosen bookmark. The prototype does not run later elections, replace ministries after losing confidence, simulate entire budgets or force later historical developments.
+
+Verification
+
+CK3 1.21.2 loaded both events in isolated history runs with Silk & Silver active. The ordinary bill received 23 Ayes and 9 Noes in 1901 under Salisbury and 21 Ayes and 11 Noes in 1929 under Baldwin. The Lords voted 7 to 0 and 5 to 2 respectively. These are examples from the test runs. Ballots can vary. The same runs separately checked the Speaker's deciding No, a 3 to 4 Lords defeat under both constitutions, a 4 to 3 Lords victory, active preparation and an immediate second request being blocked. Neither error log reported a Parliament script error.
+
+Run python -m unittest tests.test_parliament -v from the project root. For an isolated CK3 history run use tools/probe/zz_w20c_parliament_probe.txt under the test copy's common/on_action only. The script deliberately alters the test copy's game state. It checks a tied Commons division, a Lords objection, approval in both Houses, an ordinary supply vote and immediate repeat protection. Look for W20C_PARLIAMENT in logs/debug.log. The release contains no automatic test vote.
+
+For an interactive check, call an ordinary vote in 1901, read its return again and verify that the balance is unchanged. Save, reload, succeed to the Crown and check that the same return remains available until the next division. Confirm both amounts become available after twelve months. Try expanded supply in January 1929 and compare the two chambers. Repeat with Silk & Silver disabled to check the fallback. The separate succession test retained the voting restriction after both transfers of the Crown. The rendered events, calendar and save/reload remain unverified.

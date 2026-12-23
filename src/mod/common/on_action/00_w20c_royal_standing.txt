@@ -1,0 +1,263 @@
+﻿# Shared CK3 dynasties appear once per bookmark. See Documentation/RoyalStanding.txt.
+on_game_start = { on_actions = { w20c_royal_standing } }
+
+w20c_royal_standing = {
+	trigger = {
+		OR = {
+			game_start_date = 1901.1.1
+			game_start_date = 1929.1.1
+		}
+		NOT = { has_global_variable = w20c_royal_standing_applied }
+	}
+	effect = {
+		set_global_variable = w20c_royal_standing_applied
+		if = {
+			limit = { game_start_date = 1901.1.1 }
+			dynasty:1300011002 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Saxe-Coburg (Britain, Belgium and Bulgaria)
+			dynasty:1300011003 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Glucksburg (Denmark, Greece and Norway)
+			dynasty:1300011004 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # bernadotte
+			dynasty:1300011005 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # hohenzollern
+			dynasty:1300011006 ?= { w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # Habsburg-Lorraine and Tuscany
+			dynasty:1300011007 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # wittelsbach
+			dynasty:1300011008 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # bourbon spain
+			dynasty:1300011009 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # braganza
+			dynasty:1300011010 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # orange nassau
+			dynasty:1300011011 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # nassau weilburg
+			dynasty:1300011012 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # grimaldi
+			dynasty:1300011013 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # romanov
+			dynasty:1300011014 ?= { w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # yamato
+			dynasty:1300011015 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # yi
+			dynasty:1300011016 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # aisin gioro
+			dynasty:1300011017 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # muhammad ali
+			dynasty:1300011018 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # alaouite
+			dynasty:1300011019 ?= { w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # osman
+			dynasty:1300011020 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # qajar
+			dynasty:1300011022 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # solomonic
+			dynasty:1300011023 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # chakri
+			dynasty:1300011024 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # obrenovic
+			dynasty:1300011025 ?= { w20c_royal_family = { SPLENDOR = 3 RENOWN = 60 FAMILY_PRESTIGE = 150 } } # karadjordjevic
+			dynasty:1300011026 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # hohenzollern sig
+			dynasty:1300011027 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # hashemite
+			dynasty:1300011028 ?= { w20c_royal_family = { SPLENDOR = 3 RENOWN = 60 FAMILY_PRESTIGE = 150 } } # saud
+			dynasty:1300011029 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # barakzai
+			dynasty:1300011030 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # wadiyar
+			dynasty:1300011031 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # asaf jahi
+			dynasty:1300011032 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # dogra
+			dynasty:1300011033 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # tupou
+			dynasty:1300011034 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # bolkiah
+			dynasty:1300011035 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # sisowath
+			dynasty:1300011036 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # khun lo
+			dynasty:1300011044 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # nguyen
+			dynasty:1300011045 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # yehe nara
+			dynasty:1300011046 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # teck
+			dynasty:1300011048 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # wurttemberg
+			dynasty:1300011049 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # liechtenstein
+			dynasty:1300011050 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # savoy
+			dynasty:1300011052 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # johor
+			dynasty:1300011053 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # hamidaddin
+			dynasty:1300011054 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # al busaid
+			dynasty:1300011056 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # hesse darmstadt
+			dynasty:1300011057 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # battenberg
+			dynasty:1300011058 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # schleswig holstein
+			dynasty:1300011061 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # hohenlohe langenburg
+			dynasty:1300011062 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # saxe meiningen
+			dynasty:1300011063 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # schaumburg lippe
+			dynasty:1300011064 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # waldeck
+			dynasty:1300011076 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # bourbon parma
+			dynasty:1300011078 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # wettin albertine
+			dynasty:1300011080 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # oldenburg
+			dynasty:1300011087 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # mecklenburg schwerin
+			dynasty:1300000505 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # norodom
+
+			# Sovereigns, consorts, senior heirs and other public figures
+			character:1300000190 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1600 } } # Victoria
+			character:1300000071 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1600 } } # Franz Joseph I
+			character:1300000145 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1350 } } # Meiji
+			character:1300000004 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1350 } } # Abdülhamid II
+			character:1300000044 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1350 } } # Chulalongkorn
+			character:1300000146 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1350 } } # Menelik II
+			character:1300000153 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Nicholas II
+			character:1300000193 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Wilhelm II
+			character:1300000043 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Christian IX of Denmark
+			character:1300000130 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Leopold II of Belgium
+			character:1300000155 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Oscar II
+			character:1300000090 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Gojong
+			character:1300000045 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Cixi
+			character:1300000404 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Carol I of Romania
+			character:1300000040 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Carlos I of Portugal
+			character:1300000080 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # George I of Greece
+			character:1300000151 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Mozaffar Ad-Din Shah Qajar
+			character:1300000403 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Guangxu Emperor
+			character:1300000501 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Abdur Rahman Khan
+			character:1300000113 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Johann II of Liechtenstein
+			character:1300000007 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Adolphe
+			character:1300000135 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Luitpold
+			character:1300000054 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Albert Edward, Prince of Wales
+			character:1300000502 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Sultan Hashim of Brunei
+			character:1300000001 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Abbas II
+			character:1300000002 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Abdelaziz of Morocco
+			character:1300000010 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Alexander I of Serbia
+			character:1300000067 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Ferdinand I of Bulgaria
+			character:1300000084 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # George Tupou II
+			character:1300000156 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Otto of Bavaria
+			character:1300000189 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Victor Emmanuel III
+			character:1300000194 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Wilhelmina
+			character:1300000196 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # William II of Württemberg
+			character:1300000503 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Pratap Singh of Jammu and Kashmir
+			character:1300000504 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Thành Thái
+			character:1300000505 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Norodom of Cambodia
+			character:1300000009 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Albert I
+			character:1300000279 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Ibrahim of Johor
+			character:1300000317 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Maharaja Krishnaraja Wadiyar IV
+			character:1300000439 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Zakarine of Luang Prabang
+			character:1300000519 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Ernest Louis, Grand Duke of Hesse
+			character:1300000466 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Muhammad bin Yahya Hamid al-Din
+			character:1300000070 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Franz Ferdinand
+			character:1300000259 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince George, Duke of York
+			character:1300000407 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Alexandra of Denmark
+			character:1300000442 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Maria Feodorovna
+			character:1300000522 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Alexandra Feodorovna of Russia
+			character:1300000423 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Maria Cristina of Austria
+			character:1300000170 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince Henry of Prussia
+			character:1300000417 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Victoria, Princess Royal
+			character:1300000061 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Empress Shōken
+			character:1300000525 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Marie Alexandrovna, Duchess of Edinburgh
+			character:1300000575 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Olga Constantinovna of Russia
+			character:1300000459 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Margherita of Savoy, Queen Mother of Italy
+			character:1300000460 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Elena of Montenegro, Queen of Italy
+			character:1300000630 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Marie Henriette of Austria
+			character:1300000675 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Charlotte, Empress of Mexico
+			character:1300000687 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Mikhail Alexandrovich, Grand Duke of Russia
+			character:1300000406 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Frederik VIII of Denmark
+			character:1300000409 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Taishō Emperor
+			character:1300000265 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Gustaf V of Sweden
+			character:1300000415 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Ferdinand I of Romania
+			character:1300000411 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Sunjong of Korea
+			character:1300000435 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Vajiravudh, Rama VI
+			character:1300000584 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Constantine I, King of the Hellenes
+			character:1300000432 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Muhammad Ali Shah Qajar
+			character:1300000412 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # William IV, Grand Duke of Luxembourg
+			character:1300000446 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Mary of Teck
+			character:1300000537 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Arthur, Duke of Connaught and Strathearn
+			character:1300000421 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Philippe, Count of Flanders
+			character:1300000014 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 550 } } # Alfonso XIII
+		}
+		else_if = {
+			limit = { game_start_date = 1929.1.1 }
+			dynasty:1300011002 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Saxe-Coburg (Britain, Belgium and Bulgaria)
+			dynasty:1300011003 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Glucksburg (Denmark, Greece and Norway)
+			dynasty:1300011004 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # bernadotte
+			dynasty:1300011005 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 140 FAMILY_PRESTIGE = 350 } } # hohenzollern
+			dynasty:1300011006 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 160 FAMILY_PRESTIGE = 400 } } # Habsburg-Lorraine and Tuscany
+			dynasty:1300011007 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 120 FAMILY_PRESTIGE = 300 } } # wittelsbach
+			dynasty:1300011008 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # bourbon spain
+			dynasty:1300011009 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 120 FAMILY_PRESTIGE = 300 } } # braganza
+			dynasty:1300011010 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # orange nassau
+			dynasty:1300011011 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # nassau weilburg
+			dynasty:1300011012 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # grimaldi
+			dynasty:1300011013 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 140 FAMILY_PRESTIGE = 350 } } # romanov
+			dynasty:1300011014 ?= { w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # yamato
+			dynasty:1300011016 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 140 FAMILY_PRESTIGE = 350 } } # aisin gioro
+			dynasty:1300011017 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # muhammad ali
+			dynasty:1300011018 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # alaouite
+			dynasty:1300011020 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 80 FAMILY_PRESTIGE = 200 } } # qajar
+			dynasty:1300011021 ?= { w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # pahlavi
+			dynasty:1300011022 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # solomonic
+			dynasty:1300011023 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # chakri
+			dynasty:1300011025 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # karadjordjevic
+			dynasty:1300011026 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # hohenzollern sig
+			dynasty:1300011027 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # hashemite
+			dynasty:1300011028 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # saud
+			dynasty:1300011029 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # barakzai
+			dynasty:1300011030 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # wadiyar
+			dynasty:1300011031 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # asaf jahi
+			dynasty:1300011032 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # dogra
+			dynasty:1300011033 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # tupou
+			dynasty:1300011034 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # bolkiah
+			dynasty:1300011035 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # sisowath
+			dynasty:1300011036 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # khun lo
+			dynasty:1300011044 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # nguyen
+			dynasty:1300011046 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # teck
+			dynasty:1300011048 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 100 FAMILY_PRESTIGE = 250 } } # wurttemberg
+			dynasty:1300011049 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # liechtenstein
+			dynasty:1300011050 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # savoy
+			dynasty:1300011051 ?= { w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # zogu
+			dynasty:1300011052 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # johor
+			dynasty:1300011053 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # hamidaddin
+			dynasty:1300011054 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # al busaid
+			dynasty:1300011056 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 100 FAMILY_PRESTIGE = 250 } } # hesse darmstadt
+			dynasty:1300011057 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # battenberg
+			dynasty:1300011058 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # schleswig holstein
+			dynasty:1300011061 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # hohenlohe langenburg
+			dynasty:1300011062 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 80 FAMILY_PRESTIGE = 200 } } # saxe meiningen
+			dynasty:1300011076 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # bourbon parma
+			dynasty:1300011078 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 100 FAMILY_PRESTIGE = 250 } } # wettin albertine
+
+			# Sovereigns, consorts, senior heirs and other public figures
+			character:1300000259 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1500 } } # George V
+			character:1300000014 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Alfonso XIII
+			character:1300000189 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Victor Emmanuel III
+			character:1300000194 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Wilhelmina
+			character:1300000208 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Albert I of Belgium
+			character:1300000236 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Christian X of Denmark
+			character:1300000265 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Gustaf V of Sweden
+			character:1300000269 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Haakon VII of Norway
+			character:1300000246 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Empress Zewditu
+			character:1300000201 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Abd al-Aziz ibn Saud
+			character:1300000274 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Hirohito
+			character:1300000377 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Tafari Makonnen
+			character:1300000252 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Faisal I of Iraq
+			character:1300000360 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Reza Shah Pahlavi
+			character:1300000256 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Fuad I of Egypt
+			character:1300000213 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Amanullah Khan
+			character:1300000330 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Mir Osman Ali Khan
+			character:1300000317 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Maharaja Krishnaraja Wadiyar IV
+			character:1300000396 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Yahya Muhammad Hamid ed-Din
+			character:1300000113 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Johann II of Liechtenstein
+			character:1300000209 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Alexander I of Yugoslavia
+			character:1300000279 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Ibrahim of Johor
+			character:1300000446 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Mary, Queen of the United Kingdom
+			character:1300000203 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Abdullah I of Jordan
+			character:1300000206 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Ahmet Zogu
+			character:1300000229 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Boris III of Bulgaria
+			character:1300000233 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Charlotte
+			character:1300000304 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Khalifa bin Harub
+			character:1300000314 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Louis II of Monaco
+			character:1300000316 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Maharaja Hari Singh
+			character:1300000334 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Mohammed V of Morocco
+			character:1300000355 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Prajadhipok
+			character:1300000365 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Sālote Tupou III
+			character:1300000368 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Sisavang Vong
+			character:1300000369 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Sisowath Monivong
+			character:1300000560 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Edward, Prince of Wales
+			character:1300000193 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Wilhelm II
+			character:1300000455 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Marie of Edinburgh, Queen of Romania
+			character:1300000424 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Queen Maud of Norway
+			character:1300000550 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Victoria Eugenie of Battenberg
+			character:1300000460 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Elena of Montenegro, Queen of Italy
+			character:1300000561 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Albert, Duke of York
+			character:1300000562 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Princess Mary of the United Kingdom
+			character:1300000563 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince Henry, Duke of Gloucester
+			character:1300000564 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince George of the United Kingdom
+			character:1300000606 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Alfonso, Prince of Asturias
+			character:1300000461 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Umberto II of Italy
+			character:1300000540 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Gustaf Adolf, Crown Prince of Sweden
+			character:1300000559 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Crown Prince Olav of Norway
+			character:1300000423 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Maria Cristina of Austria
+			character:1300000656 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Zita of Bourbon-Parma
+			character:1300000067 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Ferdinand I of Bulgaria
+			character:1300000445 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Hussein bin Ali, Sharif of Mecca
+			character:1300000431 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Ahmad Shah Qajar
+			character:1300000425 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Xuantong Emperor Puyi
+			character:1300000714 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Kirill Vladimirovich, Grand Duke of Russia
+			character:1300000686 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Xenia Alexandrovna of Russia
+			character:1300000356 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince Nicholas of Romania
+			character:1300000537 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Arthur, Duke of Connaught and Strathearn
+			character:1300000324 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Michael I of Romania
+			character:1300000205 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Ahmad Tajuddin of Brunei
+			character:1300000225 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Bảo Đại
+			character:1300000657 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Otto von Habsburg
+			character:1300000568 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Elizabeth Bowes-Lyon
+		}
+	}
+}

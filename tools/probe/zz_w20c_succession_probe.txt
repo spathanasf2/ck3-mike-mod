@@ -1,0 +1,38 @@
+# Test profile only. Runs AFTER all ordinary start checks.
+on_game_start = { on_actions = { w20c_succession_probe } }
+w20c_succession_probe = {
+	effect = {
+		debug_log = "W20C_SUCCESSION BEGIN"
+		title:e_britannia.holder ?= {
+			save_scope_as = w20c_old_monarch
+			primary_heir ?= { save_scope_as = w20c_expected_monarch }
+			death = { death_reason = death_natural_causes }
+		}
+		if = {
+			limit = { scope:w20c_old_monarch = { is_alive = no } }
+			debug_log = "W20C_SUCCESSION monarch died"
+		}
+		title:e_britannia.holder ?= {
+			if = {
+				limit = { this = scope:w20c_expected_monarch }
+				debug_log = "W20C_SUCCESSION heir inherited"
+			}
+			if = {
+				limit = { is_playable_character = yes is_independent_ruler = yes primary_title = title:e_britannia }
+				debug_log = "W20C_SUCCESSION independent playable"
+			}
+			if = {
+				limit = { this = title:c_middlesex.holder this = title:b_london.holder capital_province.barony = title:b_london }
+				debug_log = "W20C_SUCCESSION London retained"
+			}
+			if = {
+				limit = {
+					w20c_parliament_crown_trigger = yes
+					title:e_britannia = { has_variable = w20c_supply_closed }
+				}
+				debug_log = "W20C_SUCCESSION parliament retained"
+			}
+		}
+		debug_log = "W20C_SUCCESSION END"
+	}
+}

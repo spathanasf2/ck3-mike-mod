@@ -1,0 +1,167 @@
+﻿# One ministry seat, always part of the relevant bench. An unavailable premier
+# leaves an anonymous acting ministry in the same seat. Never grant a title.
+w20c_parliament_ministry_effect = {
+	if = { limit = { exists = scope:proposer } clear_saved_scope = proposer }
+	if = {
+		limit = { game_start_date = 1901.1.1 }
+		character:1300000174 ?= {
+			if = {
+				limit = { w20c_parliament_member_trigger = yes }
+				save_scope_as = proposer # Salisbury, Lords
+			}
+		}
+	}
+	else = {
+		character:1300000373 ?= {
+			if = {
+				limit = { w20c_parliament_member_trigger = yes }
+				save_scope_as = proposer # Baldwin, Commons
+			}
+		}
+	}
+}
+
+# Title scope. The proposer is a minister, never the Crown. Reuse the installed
+# Silk & Silver preparation skill and member approval values, without invoking
+# patrician succession, house power or the global feudal voting body.
+w20c_parliament_bench_effect = {
+	save_scope_value_as = { name = w20c_opinion value = 0 }
+	if = {
+		limit = {
+			has_dlc_feature = silk_and_silver
+			exists = scope:proposer
+			exists = character:$MEMBER$
+			character:$MEMBER$ ?= { w20c_parliament_member_trigger = yes }
+		}
+		character:$MEMBER$ = {
+			save_scope_value_as = {
+				name = w20c_opinion
+				value = { value = ai_law_approval_opinion_value divide = 10 }
+			}
+		}
+	}
+	w20c_parliament_ballots_effect = { SEATS = $SEATS$ BASE = $BASE$ TALLY = $TALLY$ }
+}
+
+# One independent ballot per ordinary seat. TALLY is a bench's count of Ayes.
+w20c_parliament_ballots_effect = {
+	save_scope_value_as = {
+		name = w20c_support
+		value = {
+			value = $BASE$
+			add = scope:w20c_preparation
+			add = scope:w20c_opinion
+			subtract = scope:w20c_resistance
+			min = 2
+			max = 98
+		}
+	}
+	while = {
+		count = $SEATS$
+		random = {
+			chance = scope:w20c_support
+			change_variable = { name = $TALLY$ add = 1 }
+		}
+	}
+}
+
+# Title scope. The 33rd MP is the Speaker. Only a tied final reading needs
+# a casting vote, against creating a majority for the bill.
+w20c_parliament_return_effect = {
+	set_variable = {
+		name = w20c_noes
+		value = { value = 32 subtract = var:w20c_ayes }
+	}
+	if = {
+		limit = { var:w20c_ayes = 16 }
+		change_variable = { name = w20c_noes add = 1 }
+	}
+	set_variable = { name = w20c_not_contents value = 0 }
+	set_variable = { name = w20c_supply_passed value = 0 }
+	if = {
+		limit = { var:w20c_ayes > var:w20c_noes }
+		set_variable = {
+			name = w20c_not_contents
+			value = { value = 7 subtract = var:w20c_contents }
+		}
+		# The 1929 scenario compresses the Parliament Act's one-month procedure.
+		if = {
+			limit = {
+				OR = {
+					var:w20c_contents > var:w20c_not_contents
+					game_start_date = 1929.1.1
+				}
+			}
+			set_variable = { name = w20c_supply_passed value = 1 }
+		}
+	}
+}
+
+# Character scope. This is the only path to the grant, shared by the player
+# event and the standalone test probe. Check eligibility again at resolution.
+w20c_parliament_vote_effect = {
+	if = {
+		limit = { w20c_parliament_open_trigger = yes }
+		w20c_parliament_ministry_effect = yes
+		save_scope_value_as = { name = w20c_preparation value = 0 }
+		if = {
+			limit = { has_dlc_feature = silk_and_silver exists = scope:proposer }
+			scope:proposer = {
+				save_scope_value_as = {
+					name = w20c_preparation
+					value = { value = republic_assembly_preparation_skill_value divide = 3 max = 8 }
+				}
+			}
+		}
+		save_scope_value_as = { name = w20c_resistance value = $RESISTANCE$ }
+		title:e_britannia = {
+			set_variable = { name = w20c_supply_closed value = 1 years = 1 }
+			set_variable = { name = w20c_supply_grant value = $GRANT$ }
+			set_variable = { name = w20c_government_ayes value = 0 }
+			set_variable = { name = w20c_opposition_ayes value = 0 }
+			set_variable = { name = w20c_other_ayes value = 0 }
+			set_variable = { name = w20c_contents value = 0 }
+
+			if = {
+				limit = { game_start_date = 1901.1.1 }
+				# Unionists, Liberals and others, Irish Nationalists.
+				w20c_parliament_bench_effect = { MEMBER = 1300000022 SEATS = 19 BASE = 88 TALLY = w20c_government_ayes }
+				w20c_parliament_bench_effect = { MEMBER = 1300000240 SEATS = 9 BASE = 30 TALLY = w20c_opposition_ayes }
+				w20c_parliament_bench_effect = { MEMBER = 1300000115 SEATS = 4 BASE = 24 TALLY = w20c_other_ayes }
+			}
+			else = {
+				# Conservatives (including the PM), Labour, Liberals and others.
+				change_variable = { name = w20c_government_ayes add = 1 }
+				w20c_parliament_bench_effect = { MEMBER = 1300000394 SEATS = 20 BASE = 88 TALLY = w20c_government_ayes }
+				w20c_parliament_bench_effect = { MEMBER = 1300000358 SEATS = 8 BASE = 22 TALLY = w20c_opposition_ayes }
+				w20c_parliament_bench_effect = { MEMBER = 1300000240 SEATS = 3 BASE = 32 TALLY = w20c_other_ayes }
+			}
+			set_variable = {
+				name = w20c_ayes
+				value = {
+					value = var:w20c_government_ayes
+					add = var:w20c_opposition_ayes
+					add = var:w20c_other_ayes
+				}
+			}
+			if = {
+				limit = { var:w20c_ayes > 16 }
+				save_scope_value_as = { name = w20c_opinion value = 0 }
+				if = {
+					limit = { game_start_date = 1901.1.1 }
+					change_variable = { name = w20c_contents add = 1 } # PM
+					w20c_parliament_ballots_effect = { SEATS = 6 BASE = 80 TALLY = w20c_contents }
+				}
+				else = {
+					w20c_parliament_ballots_effect = { SEATS = 7 BASE = 80 TALLY = w20c_contents }
+				}
+			}
+			w20c_parliament_return_effect = yes
+		}
+		if = {
+			limit = { title:e_britannia = { var:w20c_supply_passed = 1 } }
+			add_gold = $GRANT$
+		}
+		else = { add_prestige = -25 }
+	}
+}

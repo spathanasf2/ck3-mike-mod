@@ -1,4 +1,15 @@
-﻿British realm investigation for 0.1.16
+﻿British realm playtest • 0.1.16
+
+New checks
+Choose Open the British Parliament in Decisions → Realm. Read the return
+after one vote. Compare the Commons and Lords counts and the treasury
+with Parliament.txt. Check the same return after leaving and returning
+to Britain through Switch Character. Russia and China should each have
+a playable sovereign and a personal county. Save, reload and check the
+return again. Verify that renown and prestige have no second startup
+award. PlaytestResults.txt covers the separate forced succession tests.
+
+Earlier baseline
 
 Status
 The 0.1.15 startup probe found no independent county holders in the

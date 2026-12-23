@@ -1,0 +1,74 @@
+﻿# Test-only. Copy to common/on_action in an isolated test mod. Never package.
+# First inspect count boundaries without granting anything. Then take a real
+# vote using the same effect as the ordinary player option and try to repeat it.
+on_game_start = { on_actions = { w20c_parliament_probe } }
+
+w20c_parliament_probe = {
+	effect = {
+		debug_log = "W20C_PARLIAMENT BEGIN"
+		if = { limit = { has_dlc_feature = silk_and_silver } debug_log = "W20C_PARLIAMENT silk on" }
+		else = { debug_log = "W20C_PARLIAMENT silk off" }
+		title:e_britannia = {
+			set_variable = { name = w20c_ayes value = 16 }
+			set_variable = { name = w20c_contents value = 0 }
+			w20c_parliament_return_effect = yes
+			if = {
+				limit = { var:w20c_noes = 17 var:w20c_supply_passed = 0 var:w20c_not_contents = 0 }
+				debug_log = "W20C_PARLIAMENT tie rejected"
+			}
+			set_variable = { name = w20c_ayes value = 17 }
+			set_variable = { name = w20c_contents value = 3 }
+			w20c_parliament_return_effect = yes
+			if = {
+				limit = { game_start_date = 1901.1.1 var:w20c_supply_passed = 0 var:w20c_not_contents = 4 }
+				debug_log = "W20C_PARLIAMENT lords veto"
+			}
+			else_if = {
+				limit = { game_start_date = 1929.1.1 var:w20c_supply_passed = 1 var:w20c_not_contents = 4 }
+				debug_log = "W20C_PARLIAMENT lords override"
+			}
+			set_variable = { name = w20c_contents value = 4 }
+			w20c_parliament_return_effect = yes
+			if = {
+				limit = { var:w20c_supply_passed = 1 var:w20c_not_contents = 3 var:w20c_noes = 15 }
+				debug_log = "W20C_PARLIAMENT both passed"
+			}
+		}
+		title:e_britannia.holder ?= {
+			w20c_parliament_vote_effect = { GRANT = 25 RESISTANCE = 0 }
+			if = {
+				limit = { scope:proposer ?= character:1300000174 exists = scope:proposer }
+				debug_log = "W20C_PARLIAMENT proposer Salisbury"
+			}
+			else_if = {
+				limit = { scope:proposer ?= character:1300000373 exists = scope:proposer }
+				debug_log = "W20C_PARLIAMENT proposer Baldwin"
+			}
+			else = { debug_log = "W20C_PARLIAMENT proposer acting" }
+			if = {
+				limit = { exists = scope:w20c_preparation scope:w20c_preparation > 0 }
+				debug_log = "W20C_PARLIAMENT preparation active"
+			}
+			w20c_parliament_vote_effect = { GRANT = 75 RESISTANCE = 20 }
+			if = {
+				limit = {
+					w20c_parliament_open_trigger = no
+					title:e_britannia = { has_variable = w20c_supply_closed var:w20c_supply_grant = 25 }
+				}
+				debug_log = "W20C_PARLIAMENT repeat blocked"
+			}
+		}
+		title:e_britannia = {
+			if = {
+				limit = { has_variable = w20c_supply_grant }
+				debug_log = "W20C_PARLIAMENT commons [GetTitleByKey('e_britannia').MakeScope.Var('w20c_ayes').GetValue|0] [GetTitleByKey('e_britannia').MakeScope.Var('w20c_noes').GetValue|0]"
+				debug_log = "W20C_PARLIAMENT lords [GetTitleByKey('e_britannia').MakeScope.Var('w20c_contents').GetValue|0] [GetTitleByKey('e_britannia').MakeScope.Var('w20c_not_contents').GetValue|0]"
+				debug_log = "W20C_PARLIAMENT benches [GetTitleByKey('e_britannia').MakeScope.Var('w20c_government_ayes').GetValue|0] [GetTitleByKey('e_britannia').MakeScope.Var('w20c_opposition_ayes').GetValue|0] [GetTitleByKey('e_britannia').MakeScope.Var('w20c_other_ayes').GetValue|0]"
+				if = { limit = { var:w20c_supply_passed = 1 } debug_log = "W20C_PARLIAMENT result granted" }
+				else = { debug_log = "W20C_PARLIAMENT result refused" }
+			}
+			else = { debug_log = "W20C_PARLIAMENT ERROR no division" }
+		}
+		debug_log = "W20C_PARLIAMENT END"
+	}
+}

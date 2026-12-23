@@ -1,4 +1,7 @@
-﻿0.1.15 CURRENT STATUS
+﻿0.1.16 CURRENT STATUS
+RealmSeats.csv gives the personal counties used to make named rulers playable. See RulerSwitching.txt for the changes to local titles and holdings. These entries supersede older seat assignments below. Legal borders, political authority and a ruler's personal holdings are separate questions.
+
+0.1.15 STATUS
 The ZIP builds parent titles first. CK3 rejected equal-rank relationships and barony liege fields in the previous history. See UnsupportedLieges.csv for the unresolved political relationships, CountyChecks.csv for actual startup observations, and PlaytestResults.txt for scope. Prior snapshots below are retained for reference.
 
 0.1.11 CURRENT STATUS

@@ -1,0 +1,120 @@
+﻿namespace = w20c_parliament
+
+w20c_parliament.0001 = {
+	type = character_event
+	theme = realm
+	title = w20c_parliament.0001.t
+	trigger = {
+		is_ai = no
+		w20c_parliament_crown_trigger = yes
+	}
+	immediate = { w20c_parliament_ministry_effect = yes }
+	left_portrait = { character = root animation = personality_rational }
+	right_portrait = {
+		trigger = { exists = scope:proposer }
+		character = scope:proposer
+		animation = personality_honorable
+	}
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { NOT = { exists = scope:proposer } }
+				desc = w20c_parliament.0001.acting
+			}
+			triggered_desc = {
+				trigger = { game_start_date = 1901.1.1 }
+				desc = w20c_parliament.0001.salisbury
+			}
+			desc = w20c_parliament.0001.baldwin
+		}
+		first_valid = {
+			triggered_desc = {
+				trigger = { game_start_date = 1901.1.1 }
+				desc = w20c_parliament.0001.early
+			}
+			desc = w20c_parliament.0001.late
+		}
+		first_valid = {
+			triggered_desc = {
+				trigger = { title:e_britannia = { has_variable = w20c_supply_closed } }
+				desc = w20c_parliament.0001.closed
+			}
+			triggered_desc = {
+				trigger = { has_dlc_feature = silk_and_silver exists = scope:proposer }
+				desc = w20c_parliament.0001.prepared
+			}
+			desc = w20c_parliament.0001.baseline
+		}
+	}
+
+	option = {
+		name = w20c_parliament.0001.ordinary
+		trigger = { is_ai = no w20c_parliament_open_trigger = yes }
+		custom_tooltip = w20c_parliament.0001.ordinary.tt
+		hidden_effect = {
+			w20c_parliament_vote_effect = { GRANT = 25 RESISTANCE = 0 }
+			trigger_event = w20c_parliament.0002
+		}
+	}
+	option = {
+		name = w20c_parliament.0001.extra
+		trigger = { is_ai = no w20c_parliament_open_trigger = yes }
+		custom_tooltip = w20c_parliament.0001.extra.tt
+		hidden_effect = {
+			w20c_parliament_vote_effect = { GRANT = 75 RESISTANCE = 20 }
+			trigger_event = w20c_parliament.0002
+		}
+	}
+	option = {
+		name = w20c_parliament.0001.review
+		trigger = { title:e_britannia = { has_variable = w20c_supply_grant } }
+		hidden_effect = { trigger_event = w20c_parliament.0002 }
+	}
+	option = { name = w20c_parliament.0001.close }
+}
+
+# Entirely read-only, including when opened directly after a new division.
+w20c_parliament.0002 = {
+	type = character_event
+	theme = realm
+	title = w20c_parliament.0002.t
+	trigger = {
+		is_ai = no
+		w20c_parliament_crown_trigger = yes
+		title:e_britannia = { has_variable = w20c_supply_passed }
+	}
+	left_portrait = { character = root animation = personality_rational }
+	desc = {
+		desc = w20c_parliament.0002.commons
+		first_valid = {
+			triggered_desc = {
+				trigger = { game_start_date = 1901.1.1 }
+				desc = w20c_parliament.0002.early
+			}
+			desc = w20c_parliament.0002.late
+		}
+		first_valid = {
+			triggered_desc = {
+				trigger = { title:e_britannia = { var:w20c_ayes = 16 } }
+				desc = w20c_parliament.0002.tie
+			}
+			triggered_desc = {
+				trigger = { title:e_britannia = { var:w20c_ayes < 16 } }
+				desc = w20c_parliament.0002.stopped
+			}
+			desc = w20c_parliament.0002.lords
+		}
+		first_valid = {
+			triggered_desc = {
+				trigger = { title:e_britannia = { var:w20c_supply_passed = 0 } }
+				desc = w20c_parliament.0002.defeat
+			}
+			triggered_desc = {
+				trigger = { title:e_britannia = { var:w20c_contents < 4 } }
+				desc = w20c_parliament.0002.override
+			}
+			desc = w20c_parliament.0002.assent
+		}
+	}
+	option = { name = w20c_parliament.0002.close }
+}

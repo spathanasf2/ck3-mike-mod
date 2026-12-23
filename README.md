@@ -1,8 +1,10 @@
 # The Wars of the 20th Century
 
 CK3 conversion for 1 January 1901 and 1 January 1929. This checkout targets
-CK3 1.21.2 and Roads to Power. See [player instructions](src/README.txt) and
-[British checks](src/Documentation/BritishPlaytest.txt).
+CK3 1.21.2 and Roads to Power. Silk & Silver adds member opinion and
+ministerial preparation to the [Parliament vote](src/Documentation/Parliament.txt).
+See [player instructions](src/README.txt), [ruler switching](src/Documentation/RulerSwitching.txt),
+[royal standing](src/Documentation/RoyalStanding.txt) and [current priorities](src/Documentation/WarMaster.txt).
 
 ## Working on the mod
 
@@ -28,15 +30,21 @@ For a stronger check, use the game folder from your own CK3 installation.
 $game = 'C:\Program Files (x86)\Steam\steamapps\common\Crusader Kings III\game'
 python -m tools.build --game "$game"
 python -m tools.playtest --game "$game"
+python -m tools.playtest --game "$game" --succession
+python -m tools.playtest --game "$game" --succession --without-silk
 ```
 
 The Windows playtest uses the existing release ZIP. It starts a hidden CK3
 process for each date with no graphics and exits after history setup. Add
 `--year 1901` or `--year 1929` for a single start. Each run has a new user
 directory under `build/`, its own logs and a `result.json`. The diagnostic
-on-action is added only to the test copy. The test checks British rule at
-startup. It does not exercise the UI, time progression or saves. Review the
-engine messages separately even when the British checks pass. A profile
+on-action is added only to the test copy. It checks British rule, territorial
+rulers' playability, royal standing and Parliament votes. The optional
+succession test then simulates the death of the British monarch and checks
+the Crown, capital, playability and supply restriction on the successor.
+The DLC switch affects only the temporary profile. These tests do not
+exercise the UI, time progression or saves. Review engine messages
+separately even when the checks pass. A profile
 uses roughly 400 MB and can be discarded after reviewing its results.
 
 ## Editing guide
@@ -50,6 +58,9 @@ uses roughly 400 MB and can be discarded after reviewing its results.
 - Keep title history dated to the actual start. CK3 resolves many lieges as
   history loads. The builder preserves order within each rank and writes
   higher ranks first. Avoid assigning a liege directly to a barony.
+- Each named territorial ruler needs a personal county. Keep
+  [RealmSeats.csv](src/Documentation/RealmSeats.csv), the dated title history
+  and the barony list in sync. Use one seat per person in a personal union.
 - The source retains barony holders for research. `data/baronies.csv` identifies
   3,549 county capitals and 1,231 places with no holding, confirmed by both
   1.21.2 debug runs. Recheck these exceptions after changing province data

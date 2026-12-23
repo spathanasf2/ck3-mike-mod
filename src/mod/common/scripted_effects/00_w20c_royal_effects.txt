@@ -1,0 +1,37 @@
+﻿# Run in dynasty scope once at game creation. Reserve and level are separate.
+w20c_royal_family = {
+	if = {
+		limit = { dynasty_prestige < $RENOWN$ }
+		add_dynasty_prestige = { value = $RENOWN$ subtract = dynasty_prestige }
+	}
+	while = {
+		count = 10
+		limit = { dynasty_prestige_level < $SPLENDOR$ }
+		add_dynasty_prestige_level = 1
+	}
+	# Half CK3's prestige at birth for members already alive in history.
+	every_dynasty_member = {
+		limit = { is_alive = yes }
+		w20c_royal_prestige = { AMOUNT = $FAMILY_PRESTIGE$ }
+	}
+}
+
+w20c_royal_prestige = {
+	if = {
+		limit = { prestige < $AMOUNT$ }
+		add_prestige = { value = $AMOUNT$ subtract = prestige }
+	}
+}
+
+# Personal floors include whatever the character received from the family.
+w20c_royal_figure = {
+	if = {
+		limit = { is_alive = yes }
+		w20c_royal_prestige = { AMOUNT = $PRESTIGE$ }
+		while = {
+			count = 5
+			limit = { prestige_level < $FAME$ }
+			add_prestige_level = 1
+		}
+	}
+}

@@ -1,0 +1,19 @@
+﻿# Reviewing the return is free. Only calling a division starts the annual clock.
+w20c_parliament_decision = {
+	decision_group_type = realm
+	ai_check_interval = 0
+	should_create_alert = { always = no }
+	picture = {
+		trigger = { has_dlc_feature = silk_and_silver }
+		reference = "gfx/interface/illustrations/decisions/gdp_republic_assembly.dds"
+	}
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+	is_shown = {
+		is_ai = no
+		w20c_parliament_crown_trigger = yes
+	}
+	effect = {
+		custom_tooltip = w20c_parliament_decision_effect
+		hidden_effect = { trigger_event = w20c_parliament.0001 }
+	}
+}

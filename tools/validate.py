@@ -1,5 +1,6 @@
 """Validate the development sources before packaging either CK3 start."""
 import argparse
+import csv
 from datetime import date
 import json
 from pathlib import Path
@@ -121,6 +122,36 @@ def check_holders(titles, characters, errors):
             errors.append(f"{year}: Albert Edward's administrative title must stay vacant")
 
 
+def check_seats(titles, errors):
+    """A crown or administrative family title alone does not make a player landed."""
+    with (SOURCE / "Documentation/RealmSeats.csv").open(encoding="utf-8-sig", newline="") as f:
+        seats = list(csv.DictReader(f))
+    with (ROOT / "data/baronies.csv").open(encoding="utf-8-sig", newline="") as f:
+        capitals = {r["managed_by"]: r["barony"] for r in csv.DictReader(f)
+                    if r["managed_by"].startswith("c_")}
+    for year, records in titles.items():
+        # Personal unions and China's secondary empires each need just one seat.
+        expected = {v["holder"] for k, v in records.items()
+                    if k.startswith(("h_", "e_", "k_", "d_")) and v.get("holder", "").startswith("13")}
+        assigned = set()
+        for row in seats:
+            crown, county = row["title"], row[f"county_{year}"]
+            if not county:
+                continue
+            holder = records.get(crown, {}).get("holder", "")
+            if holder not in expected or holder in assigned:
+                errors.append(f"{year} {crown}: missing or duplicate seat assignment for {holder}")
+            assigned.add(holder)
+            entry = records.get(county, {})
+            barony = capitals.get(county, "")
+            if entry.get("holder") != holder or entry.get("liege") != crown:
+                errors.append(f"{year} {crown}: {county} must be in the ruler's personal domain")
+            if not barony or records.get(barony, {}).get("holder") != holder:
+                errors.append(f"{year} {county}: check county capital {barony}")
+        for holder in sorted(expected - assigned):
+            errors.append(f"{year} {holder}: missing territorial seat")
+
+
 def installed_checks(game, base, custom, dynasties, errors):
     """Check data keys against a local game installation without bundling game files."""
     def database(folder, pattern):
@@ -184,6 +215,7 @@ def validate(mod: Path, game: Path | None = None):
             errors.append(f"{key}: unknown family capital")
     titles = dated_titles(records, errors)
     check_holders(titles, modern, errors)
+    check_seats(titles, errors)
     errors.extend(bookmarks.validate(mod, people, titles))
     counts = bookmarks.stats(mod)
     counts.update(named=len(people), placeholders=len(modern)-len(people),
