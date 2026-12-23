@@ -1,4 +1,7 @@
-﻿0.1.11 CURRENT STATUS
+﻿0.1.15 CURRENT STATUS
+The ZIP builds parent titles first. CK3 rejected equal-rank relationships and barony liege fields in the previous history. See UnsupportedLieges.csv for the unresolved political relationships, CountyChecks.csv for actual startup observations, and PlaytestResults.txt for scope. Prior snapshots below are retained for reference.
+
+0.1.11 CURRENT STATUS
 The numbered discrepancies below preserve the earlier audit snapshot and proposed fixes. A deeper 0.1.11 check found why the earlier audit missed visible problems: it only confirmed that a title chain eventually reached a held empire, not that the county pointed to the right regional ruler or that its immediate liege title had a living holder. This pass repairs 42 geographic county/duchy date records whose immediate liege was vacant and moves Orkney and Shetland from England to the Scottish Northern Isles title in both dates. Static validation now finds no held geographic county/duchy with a vacant immediate liege outside the documented independent roots. Exact historical county/barony ownership and border geometry remain incomplete.
 
 1. Both dates | The political borders were copied forward.

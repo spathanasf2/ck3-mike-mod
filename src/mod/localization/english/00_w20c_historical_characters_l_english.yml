@@ -2970,7 +2970,6 @@
   bm_w20c_1929_europe_11_desc:0 "Select a historical ruler from 1929; all other documented people are present as CK3 characters in their own houses."
 
   # Broad base-game faith proxy for modern Christian denominations in this conversion.
-  christian_faith:0 "Christianity"
 
   house_w20c_windsor_british:0 "Windsor"
 

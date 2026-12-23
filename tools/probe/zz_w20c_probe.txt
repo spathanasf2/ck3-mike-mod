@@ -1,0 +1,93 @@
+﻿# Diagnostic only. Copy to common/on_action in a disposable test mod.
+# A missing title line between BEGIN and END means no holder was found.
+on_game_start = { on_actions = { w20c_probe } }
+
+w20c_probe = {
+	effect = {
+		debug_log = "W20C_PROBE BEGIN"
+		if = { limit = { game_start_date = 1901.1.1 } debug_log = "W20C_PROBE date 1901" }
+		else_if = { limit = { game_start_date = 1929.1.1 } debug_log = "W20C_PROBE date 1929" }
+		else = { debug_log = "W20C_PROBE date unexpected" }
+		title:e_britannia.holder ?= {
+			if = { limit = { this = character:1300000190 } debug_log = "W20C_PROBE crown Victoria" }
+			else_if = { limit = { this = character:1300000259 } debug_log = "W20C_PROBE crown George" }
+			else = { debug_log = "W20C_PROBE crown unexpected" }
+			if = { limit = { primary_title = title:e_britannia is_independent_ruler = yes } debug_log = "W20C_PROBE empire primary_independent" }
+			else = { debug_log = "W20C_PROBE empire unexpected" }
+			if = { limit = { capital_province.barony = title:b_london } debug_log = "W20C_PROBE capital London" }
+			else = { debug_log = "W20C_PROBE capital other" }
+			if = { limit = { this = title:c_middlesex.holder this = title:b_london.holder } debug_log = "W20C_PROBE London crown_domain" }
+			else = { debug_log = "W20C_PROBE London other" }
+			if = { limit = { primary_heir = character:1300000054 } debug_log = "W20C_PROBE heir Albert_Edward" }
+			else_if = { limit = { primary_heir = character:1300000560 } debug_log = "W20C_PROBE heir Edward" }
+			else_if = { limit = { NOT = { exists = primary_heir } } debug_log = "W20C_PROBE heir absent" }
+			else = {
+				debug_log = "W20C_PROBE heir other"
+				primary_heir = { debug_log_scopes = yes }
+			}
+			if = { limit = { NOT = { exists = player_heir } } debug_log = "W20C_PROBE player_heir absent" }
+			else_if = { limit = { player_heir = primary_heir } debug_log = "W20C_PROBE player_heir matches" }
+			else = { debug_log = "W20C_PROBE player_heir differs" }
+			if = { limit = { has_government = feudal_government } debug_log = "W20C_PROBE government feudal" }
+			else_if = { limit = { has_government = administrative_government } debug_log = "W20C_PROBE government administrative" }
+			else = { debug_log = "W20C_PROBE government other" }
+		}
+		title:c_faereyar.holder ?= {
+			if = { limit = { this = title:k_denmark.holder } debug_log = "W20C_PROBE c_faereyar Danish_domain" }
+			else_if = { limit = { top_liege = title:k_denmark.holder } debug_log = "W20C_PROBE c_faereyar Danish_vassal" }
+			else = { debug_log = "W20C_PROBE c_faereyar other" }
+		}
+		title:c_suffolk.holder ?= {
+			if = { limit = { this = title:e_britannia.holder } debug_log = "W20C_PROBE c_suffolk crown_domain" }
+			else_if = { limit = { is_independent_ruler = yes } debug_log = "W20C_PROBE c_suffolk independent" }
+			else_if = { limit = { liege = title:e_britannia.holder } debug_log = "W20C_PROBE c_suffolk direct" }
+			else_if = { limit = { liege = title:d_norfolk.holder top_liege = title:e_britannia.holder } debug_log = "W20C_PROBE c_suffolk indirect_via_d_norfolk" }
+			else_if = { limit = { top_liege = title:e_britannia.holder } debug_log = "W20C_PROBE c_suffolk indirect" }
+			else = { debug_log = "W20C_PROBE c_suffolk other" }
+		}
+		title:d_norfolk.holder ?= {
+			if = { limit = { this = title:e_britannia.holder } debug_log = "W20C_PROBE d_norfolk crown_domain" }
+			else_if = { limit = { is_independent_ruler = yes } debug_log = "W20C_PROBE d_norfolk independent" }
+			else_if = { limit = { liege = title:e_britannia.holder } debug_log = "W20C_PROBE d_norfolk direct" }
+			else_if = { limit = { top_liege = title:e_britannia.holder } debug_log = "W20C_PROBE d_norfolk indirect" }
+			else = { debug_log = "W20C_PROBE d_norfolk other" }
+		}
+		title:c_kent.holder ?= {
+			if = { limit = { this = title:e_britannia.holder } debug_log = "W20C_PROBE c_kent crown_domain" }
+			else_if = { limit = { is_independent_ruler = yes } debug_log = "W20C_PROBE c_kent independent" }
+			else_if = { limit = { liege = title:e_britannia.holder } debug_log = "W20C_PROBE c_kent direct" }
+			else_if = { limit = { top_liege = title:e_britannia.holder } debug_log = "W20C_PROBE c_kent indirect" }
+			else = { debug_log = "W20C_PROBE c_kent other" }
+		}
+		title:c_orkney.holder ?= {
+			if = { limit = { this = title:e_britannia.holder } debug_log = "W20C_PROBE c_orkney crown_domain" }
+			else_if = { limit = { is_independent_ruler = yes } debug_log = "W20C_PROBE c_orkney independent" }
+			else_if = { limit = { liege = title:e_britannia.holder } debug_log = "W20C_PROBE c_orkney direct" }
+			else_if = { limit = { top_liege = title:e_britannia.holder } debug_log = "W20C_PROBE c_orkney indirect" }
+			else = { debug_log = "W20C_PROBE c_orkney other" }
+		}
+		title:c_shetland.holder ?= {
+			if = { limit = { this = title:e_britannia.holder } debug_log = "W20C_PROBE c_shetland crown_domain" }
+			else_if = { limit = { is_independent_ruler = yes } debug_log = "W20C_PROBE c_shetland independent" }
+			else_if = { limit = { liege = title:e_britannia.holder } debug_log = "W20C_PROBE c_shetland direct" }
+			else_if = { limit = { liege = title:d_northern_isles.holder top_liege = title:e_britannia.holder } debug_log = "W20C_PROBE c_shetland indirect_via_d_northern_isles" }
+			else_if = { limit = { top_liege = title:e_britannia.holder } debug_log = "W20C_PROBE c_shetland indirect" }
+			else = { debug_log = "W20C_PROBE c_shetland other" }
+		}
+		title:k_ireland.holder ?= {
+			if = { limit = { this = title:e_britannia.holder } debug_log = "W20C_PROBE k_ireland crown_domain" }
+			else_if = { limit = { is_independent_ruler = yes } debug_log = "W20C_PROBE k_ireland independent" }
+			else_if = { limit = { liege = title:e_britannia.holder } debug_log = "W20C_PROBE k_ireland direct" }
+			else_if = { limit = { top_liege = title:e_britannia.holder } debug_log = "W20C_PROBE k_ireland indirect" }
+			else = { debug_log = "W20C_PROBE k_ireland other" }
+		}
+		title:c_dublin.holder ?= {
+			if = { limit = { this = title:e_britannia.holder } debug_log = "W20C_PROBE c_dublin crown_domain" }
+			else_if = { limit = { is_independent_ruler = yes } debug_log = "W20C_PROBE c_dublin independent" }
+			else_if = { limit = { liege = title:e_britannia.holder } debug_log = "W20C_PROBE c_dublin direct" }
+			else_if = { limit = { top_liege = title:e_britannia.holder } debug_log = "W20C_PROBE c_dublin indirect" }
+			else = { debug_log = "W20C_PROBE c_dublin other" }
+		}
+		debug_log = "W20C_PROBE END"
+	}
+}

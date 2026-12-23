@@ -1,29 +1,29 @@
 ﻿THE WARS OF THE 20TH CENTURY
 CHARACTER DETAIL, FAMILY, AND CULTURE AUDIT
-Version: 0.1.14
+Version: 0.1.15
 
 SCOPE AND READING THIS LEDGER
-This ledger covers every implemented custom character history record in the mod, including roster characters and supplemental family/office characters. “Coded family” reports only direct parent, spouse, or child links found in the CK3 history file; it does not claim that a person had no other family. “Culture key” is the culture ID currently assigned in CK3 character history.
+This ledger covers the named historical and custom characters in the mod. The direct parent, spouse and child links below describe the full history, including later births and marriages. A missing link means the relationship is absent from the game data. Map placeholders are counted separately.
 
 STATIC AUDIT SUMMARY
-- Named historical/custom character records: 689; all have a name, CK3 culture, base-game Faith, birth date, and death date: 689/689. The mod also contains 9,440 save-derived map-placeholder records (4,720 per bookmark generation); all now have an explicit culture and culture-based Faith proxy.
+- Named historical/custom character records: 688; all have a name, CK3 culture, base-game Faith, birth date, and death date: 688/688. The mod also contains 9,440 save-derived map-placeholder records (4,720 per bookmark generation); all now have an explicit culture and culture-based Faith proxy.
 - Documented dated profiles: 411 (400 core roster entries plus 11 supplemental selectable profiles), covering 398 unique character IDs. The 400 core entries span 387 unique people.
-- Profile birth/death dates, completed ages, gender fields, and corresponding character-history records reconcile with no data mismatches; 9 display headings use a different name form than the CK3 name.
-- Selectable bookmark slots: 130; distinct selectable leader IDs: 128.
-- Distinct culture keys among the 689 named historical/custom records: 64. The save-derived map-placeholder records use 176 culture keys.
-- Historical culture assignments explicitly corrected or documented as a CK3 proxy: 47 character records.
-- Selected leaders with no direct parent, spouse, or child link in character history: 76/128.
-- Those 76 leaders now have a researched immediate-family note below; unresolved names and source conflicts are explicitly identified rather than guessed.
-- Coded parent, spouse, and friend links: 601 references (439 parent fields, 152 marriage events, 4 spouse removals, and 6 friend relations); every target resolves to one of the 689 named historical/custom character IDs. Every used custom house key is defined.
-- The attached cultures.zip contains history/cultures timelines and _culture.info, not common/culture/cultures definitions. It confirms how CK3 culture and heritage histories are selected, but it cannot by itself validate every culture definition against the installed build. A missing standalone history file does not prove a culture key is invalid because heritage histories can be inherited.
+- Profile dates and culture keys agree with character history. Ages use the gameplay birth date where only the year is known. Nine display headings use a different form of the character name.
+- 32 scenarios offer 138 slots for 136 distinct leaders. The 1901 start has 56 slots and the 1929 start has 82.
+- The 688 named records use 63 culture keys. Map placeholders use 176 culture keys.
+- The culture review lists 48 corrections and documented proxies.
+- 52 leaders have a direct parent, spouse or child link. The other 84 include 31 at the 1901 start and 53 at the 1929 start.
+- The research section covers 76 of the 84 unlinked leaders. The eight supplemental title holders have no family research note.
+- The named records contain 593 references. The 438 parent fields, 150 marriage commands (75 reciprocal pairs), 2 spouse removals and 3 friend links all resolve to named records.
+- CK3 1.21.2 defines the Pashtun culture as afghan in common/culture/cultures/00_iranian.txt. Abdur Rahman Khan uses that key.
 - The 1929 Ahmad Tajuddin bookmark card is corrected to 1913-09-02 to match the character history and B. A. Hussainmiya, “Malcolm MacDonald and Brunei,” Journal of Southeast Asian Studies (2014); the National Portrait Gallery gives 22 August without a year, so the date conflict remains documented rather than erased.
 
 
-0.1.11 MAP-PLACEHOLDER CULTURE AND FAITH PASS
-All 9,440 save-derived placeholder character records (4,720 records for each bookmark generation) now have explicit culture and Faith. Faith is assigned by the placeholder’s regional culture using a vanilla CK3 Faith as a broad population proxy; this does not claim a particular personal belief for an invented placeholder. The pass corrected the 4,458 records per generation that previously had no explicit Faith. UK and Irish placeholders use the generic base-game christian_faith, localized here as “Christianity”; Anglican, Presbyterian, and other modern Protestant denominations still have no direct CK3 Faith. The cultural mapping is a consistency pass and does not certify individual county religion or replace the open historical county/barony crosswalk.
+MAP-PLACEHOLDER CULTURE AND FAITH
+All 9,440 placeholders use regional cultures and Faith proxies. In 0.1.15, 9,216 existing Faith assignments moved from birth events to character scope. The other 224 already had a top-level Faith.
 
 SELECTABLE LEADER FAMILY-LINK GAPS
-These selectable leaders currently have no direct parent, spouse, or child link encoded in CK3 history. The family notes below summarize source-backed immediate-family research. “Not yet encoded” means the fact is documented here but does not claim an in-game relationship exists. Any unresolved parent, spouse, child count, or source conflict is retained explicitly.
+These 84 leaders have no direct parent, spouse or child link in character history. The first 76 have research notes below.
 - Abdülhamid II (character:1300000004)
 - Alexander I of Serbia (character:1300000010)
 - Bernhard von Bülow (character:1300000033)
@@ -100,6 +100,16 @@ These selectable leaders currently have no direct parent, spouse, or child link 
 - William T Cosgrave (character:1300000393)
 - Pavlos Kountouriotis (character:1300000401)
 - Wilhelm Miklas (character:1300000402)
+
+SUPPLEMENTAL TITLE HOLDERS WITHOUT FAMILY NOTES
+- Robert Haab (character:1300000500)
+- Abdur Rahman Khan (character:1300000501)
+- Sultan Hashim of Brunei (character:1300000502)
+- Pratap Singh of Jammu and Kashmir (character:1300000503)
+- Thành Thái (character:1300000504)
+- Norodom of Cambodia (character:1300000505)
+- Heinrich Held (character:1300000506)
+- Eugen Bolz (character:1300000507)
 
 RESEARCHED IMMEDIATE FAMILY FOR UNLINKED SELECTABLE LEADERS
 - Abdülhamid II (character:1300000004): Parents: Abdülmecid I and Tirimüjgan Kadın. He had a large imperial household with several consorts and children; the current game history does not represent that household.
@@ -179,8 +189,8 @@ RESEARCHED IMMEDIATE FAMILY FOR UNLINKED SELECTABLE LEADERS
 - Pavlos Kountouriotis (character:1300000401): Parents: Theodoros Kountouriotis and Loukia Negrepontis. His first wife Angeliki Petrokoukini bore Loukia, Despina, and Theodoros; he married Eleni in 1918 and was married to her in 1929.
 - Wilhelm Miklas (character:1300000402): Parents: Wilhelm Miklas and Anna Wiedermann. Married Leopoldine Heidinger in 1900; they had seven sons and five daughters.
 
-ALL IMPLEMENTED CHARACTER RECORDS
-Format: ID | name | CK3 culture key | born | died | immediate family currently coded
+BASE ROSTER AND SUPPORTING RECORDS
+Format: ID | name | CK3 culture key | born | died | gender | immediate family across the full history
 1300000001 | Abbas II | egyptian | 1874.07.14 | 1944.12.19 | gender: male (CK3 default) | father: Tewfik Pasha
 1300000002 | Abdelaziz of Morocco | maghrebi | 1878.02.24 | 1943.06.10 | gender: male (CK3 default) | father: Hassan I of Morocco
 1300000003 | Abdul Baha | persian | 1844.05.23 | 1921.11.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
@@ -194,7 +204,7 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000011 | Alexander Kuropatkin | russian | 1848.03.29 | 1925.01.16 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000012 | Alexander Popov | russian | 1859.03.16 | 1906.01.13 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000013 | Alexandre Millerand | french | 1859.02.10 | 1943.04.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
-1300000014 | Alfonso XIII | castilian | 1886.05.17 | 1941.02.28 | gender: male (CK3 default) | father: Alfonso XII of Spain; mother: Maria Cristina of Austria
+1300000014 | Alfonso XIII | castilian | 1886.05.17 | 1941.02.28 | gender: male (CK3 default) | father: Alfonso XII of Spain; mother: Maria Cristina of Austria; spouse(s): Victoria Eugenie of Battenberg; child(ren): Alfonso, Prince of Asturias / Infante Jaime of Spain / Beatriz, Infanta of Spain / Maria Cristina, Infanta of Spain / Infante Juan of Spain / Gonzalo, Infante of Spain
 1300000015 | Alfred Deakin | english | 1856.08.03 | 1919.10.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000016 | Alfred Dreyfus | ashkenazi | 1859.10.09 | 1935.07.12 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000017 | Anna Pavlova | russian | 1881.02.12 | 1931.01.23 | gender: female | No immediate parent, spouse, or child link is currently coded.
@@ -223,7 +233,7 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000040 | Carlos I of Portugal | portuguese | 1863.09.28 | 1908.02.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000041 | Cecil Rhodes | english | 1853.07.05 | 1902.03.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000042 | Charles Rennie Mackintosh | scottish | 1868.06.07 | 1928.12.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
-1300000043 | Christian IX of Denmark | danish | 1818.04.08 | 1906.01.29 | gender: male (CK3 default) | child(ren): George I of Greece, Frederik VIII of Denmark, Alexandra of Denmark, Maria Feodorovna
+1300000043 | Christian IX of Denmark | danish | 1818.04.08 | 1906.01.29 | gender: male (CK3 default) | spouse(s): Louise of Hesse-Kassel; child(ren): Frederik VIII of Denmark / Alexandra of Denmark / George I of Greece / Maria Feodorovna
 1300000044 | Chulalongkorn | tai | 1853.09.20 | 1910.10.23 | gender: male (CK3 default) | child(ren): Prajadhipok
 1300000045 | Cixi | jurchen | 1835.11.29 | 1908.11.15 | gender: female | father: Huizheng
 1300000046 | Clara Zetkin | german | 1857.07.05 | 1933.06.20 | gender: female | No immediate parent, spouse, or child link is currently coded.
@@ -234,7 +244,7 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000051 | Edmund Barton | english | 1849.01.18 | 1920.01.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000052 | Edvard Grieg | norwegian | 1843.06.15 | 1907.09.04 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000053 | Edvard Munch | norwegian | 1863.12.12 | 1944.01.23 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
-1300000054 | Edward VII | english | 1841.11.09 | 1910.05.06 | gender: male (CK3 default) | father: Prince Albert, Prince Consort; mother: Victoria; spouse(s): Alexandra of Denmark; child(ren): George V, Maud of Wales, Queen of Norway
+1300000054 | Edward VII | english | 1841.11.09 | 1910.05.06 | gender: male (CK3 default) | father: Prince Albert, Prince Consort; mother: Victoria; spouse(s): Alexandra of Denmark; child(ren): Albert Victor, Duke of Clarence and Avondale / George V / Louise, Princess Royal / Victoria of Wales / Maud of Wales, Queen of Norway
 1300000055 | Ellen Key | swedish | 1849.12.11 | 1926.04.25 | gender: female | No immediate parent, spouse, or child link is currently coded.
 1300000056 | Émile Combes | french | 1835.09.06 | 1921.05.25 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000057 | Émile Durkheim | french | 1858.04.15 | 1917.11.15 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
@@ -250,8 +260,8 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000067 | Ferdinand I of Bulgaria | bulgarian | 1861.02.26 | 1948.09.10 | gender: male (CK3 default) | child(ren): Boris III of Bulgaria
 1300000068 | Ferdinand von Zeppelin | german | 1838.07.08 | 1917.03.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000069 | Florence Nightingale | english | 1820.05.12 | 1910.08.13 | gender: female | No immediate parent, spouse, or child link is currently coded.
-1300000070 | Franz Ferdinand | german | 1863.12.18 | 1914.06.28 | gender: male (CK3 default) | father: Archduke Karl Ludwig of Austria
-1300000071 | Franz Joseph I | german | 1830.08.18 | 1916.11.21 | gender: male (CK3 default) | father: Archduke Franz Karl of Austria; mother: Archduchess Sophie of Bavaria
+1300000070 | Franz Ferdinand | german | 1863.12.18 | 1914.06.28 | gender: male (CK3 default) | father: Archduke Karl Ludwig of Austria; mother: Maria Annunziata, Archduchess of Austria; spouse(s): Sophie Chotek; child(ren): Sophie, Princess of Hohenberg / Maximilian, Prince of Hohenberg / Ernst, Prince of Hohenberg
+1300000071 | Franz Joseph I | german | 1830.08.18 | 1916.11.21 | gender: male (CK3 default) | father: Archduke Franz Karl of Austria; mother: Archduchess Sophie of Bavaria; spouse(s): Elisabeth, Empress of Austria; child(ren): Sophie Friederike, Archduchess of Austria / Gisela, Archduchess of Austria / Rudolf, Crown Prince of Austria / Marie Valerie, Archduchess of Austria
 1300000072 | Frederick Lugard | english | 1858.01.22 | 1945.04.11 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000073 | Fredrik von Otter | swedish | 1833.04.11 | 1910.03.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000074 | Friedrich Ebert | german | 1871.02.04 | 1925.02.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
@@ -260,7 +270,7 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000077 | Gabriele D’annunzio | italian | 1863.03.12 | 1938.03.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000078 | Georg Cantor | german | 1845.03.03 | 1918.01.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000079 | George Bernard Shaw | irish | 1856.07.26 | 1950.11.02 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
-1300000080 | George I of Greece | greek | 1845.12.24 | 1913.03.18 | gender: male (CK3 default) | father: Christian IX of Denmark; mother: Louise of Hesse-Kassel
+1300000080 | George I of Greece | greek | 1845.12.24 | 1913.03.18 | gender: male (CK3 default) | father: Christian IX of Denmark; mother: Louise of Hesse-Kassel; child(ren): Prince Andrew of Greece and Denmark
 1300000081 | George Nathaniel Curzon | english | 1859.01.11 | 1925.03.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000082 | Georges Clemenceau | french | 1841.09.28 | 1929.11.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000083 | Georges Méliès | french | 1861.12.08 | 1938.01.21 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
@@ -310,7 +320,7 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000127 | Knut Hamsun | norwegian | 1859.08.04 | 1952.02.19 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000128 | Konstantin Tsiolkovsky | russian | 1857.09.17 | 1935.09.19 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000129 | Léon Bourgeois | french | 1851.05.21 | 1925.09.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
-1300000130 | Leopold II of Belgium | french | 1835.04.09 | 1909.12.17 | gender: male (CK3 default) | father: Leopold I of Belgium
+1300000130 | Leopold II of Belgium | french | 1835.04.09 | 1909.12.17 | gender: male (CK3 default) | father: Leopold I of Belgium; child(ren): Stephanie, Crown Princess of Austria
 1300000131 | Leo Tolstoy | russian | 1828.09.09 | 1910.11.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000132 | Li Hongzhang | han | 1823.02.15 | 1901.11.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000133 | Lise Meitner | german | 1878.11.07 | 1968.10.27 | gender: female | No immediate parent, spouse, or child link is currently coded.
@@ -333,7 +343,7 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000150 | Mostafa Fahmy Pasha | egyptian | 1840.06.11 | 1914.09.13 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000151 | Mozaffar Ad-Din Shah Qajar | persian | 1853.03.23 | 1907.01.03 | gender: male (CK3 default) | child(ren): Muhammad Ali Shah Qajar
 1300000152 | Natsume Sōseki | japanese | 1867.02.09 | 1916.12.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
-1300000153 | Nicholas II | russian | 1868.05.18 | 1918.07.17 | gender: male (CK3 default) | father: Alexander III of Russia; mother: Maria Feodorovna
+1300000153 | Nicholas II | russian | 1868.05.18 | 1918.07.17 | gender: male (CK3 default) | father: Alexander III of Russia; mother: Maria Feodorovna; spouse(s): Alexandra Feodorovna of Russia; child(ren): Olga Nikolaevna, Grand Duchess of Russia / Tatiana Nikolaevna, Grand Duchess of Russia / Maria Nikolaevna, Grand Duchess of Russia / Anastasia Nikolaevna, Grand Duchess of Russia / Alexei Nikolaevich, Tsarevich of Russia
 1300000154 | Nicolaas Pierson | dutch | 1839.02.07 | 1907.08.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000155 | Oscar II | swedish | 1829.01.21 | 1907.12.08 | gender: male (CK3 default) | child(ren): Gustaf V of Sweden
 1300000156 | Otto of Bavaria | bavarian | 1848.04.27 | 1916.10.11 | gender: male (CK3 default) | father: Maximilian II of Bavaria
@@ -350,7 +360,7 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000167 | Pierre Waldeck-Rousseau | french | 1846.12.02 | 1904.08.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000168 | Pope Leo XIII | italian | 1810.03.02 | 1903.07.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000169 | Práxedes Mateo Sagasta | castilian | 1825.07.21 | 1903.01.05 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
-1300000170 | Prince Henry of Prussia | german | 1862.08.14 | 1929.04.20 | gender: male (CK3 default) | father: Friedrich III of Germany; mother: Victoria, Princess Royal
+1300000170 | Prince Henry of Prussia | german | 1862.08.14 | 1929.04.20 | gender: male (CK3 default) | father: Friedrich III of Germany; mother: Victoria, Princess Royal; spouse(s): Irene of Hesse and by Rhine
 1300000171 | Pyotr Stolypin | russian | 1862.04.14 | 1911.09.18 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000172 | Rainer Maria Rilke | german | 1875.12.04 | 1926.12.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000173 | Richard Strauss | german | 1864.06.11 | 1949.09.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
@@ -370,10 +380,10 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000187 | Thomas Hardy | english | 1840.06.02 | 1928.01.11 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000188 | Thomas Masaryk | czech | 1850.03.07 | 1937.09.14 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000189 | Victor Emmanuel III | italian | 1869.11.11 | 1947.12.28 | gender: male (CK3 default) | father: Umberto I of Italy; mother: Margherita of Savoy, Queen Mother of Italy; spouse(s): Elena of Montenegro, Queen of Italy; child(ren): Umberto II of Italy
-1300000190 | Victoria | english | 1819.05.24 | 1901.01.22 | gender: female | spouse(s): Prince Albert, Prince Consort; child(ren): Edward VII, Victoria, Princess Royal
+1300000190 | Victoria | english | 1819.05.24 | 1901.01.22 | gender: female | father: Edward, Duke of Kent; mother: Victoria, Duchess of Kent; spouse(s): Prince Albert, Prince Consort; child(ren): Victoria, Princess Royal / Edward VII / Alice, Grand Duchess of Hesse / Alfred, Duke of Edinburgh / Helena, Princess Christian of Schleswig-Holstein / Louise, Duchess of Argyll / Arthur, Duke of Connaught and Strathearn / Leopold, Duke of Albany / Beatrice, Princess Henry of Battenberg
 1300000191 | Vladimir Lenin | russian | 1870.04.22 | 1924.01.21 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000192 | Vladimir Nemirovich-Danchenko | russian | 1858.12.23 | 1943.04.25 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
-1300000193 | Wilhelm II | german | 1859.01.27 | 1941.06.04 | gender: male (CK3 default) | father: Friedrich III of Germany; mother: Victoria, Princess Royal
+1300000193 | Wilhelm II | german | 1859.01.27 | 1941.06.04 | gender: male (CK3 default) | father: Friedrich III of Germany; mother: Victoria, Princess Royal; spouse(s): Augusta Victoria of Schleswig-Holstein
 1300000194 | Wilhelmina | dutch | 1880.08.31 | 1962.11.28 | gender: female | No immediate parent, spouse, or child link is currently coded.
 1300000195 | William Booth | english | 1829.04.10 | 1912.08.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000196 | William II of Württemberg | swabian | 1848.02.25 | 1921.10.02 | gender: male (CK3 default) | father: Friedrich, Prince of Württemberg; mother: Katharina of Württemberg; spouse(s): Marie of Waldeck and Pyrmont, Charlotte of Schaumburg-Lippe, Queen of Württemberg; child(ren): Pauline of Württemberg, Princess of Wied
@@ -438,7 +448,7 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000256 | Fuad I of Egypt | egyptian | 1868.03.26 | 1936.04.28 | gender: male (CK3 default) | father: Ismail Pasha
 1300000257 | Gaston Doumergue | french | 1863.08.01 | 1937.06.18 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000258 | George Lansbury | english | 1859.02.22 | 1940.05.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
-1300000259 | George V | english | 1865.06.03 | 1936.01.20 | gender: male (CK3 default) | father: Edward VII; mother: Alexandra of Denmark; spouse(s): Mary of Teck, Queen of the United Kingdom
+1300000259 | George V | english | 1865.06.03 | 1936.01.20 | gender: male (CK3 default) | father: Edward VII; mother: Alexandra of Denmark; spouse(s): Mary of Teck, Queen of the United Kingdom; child(ren): Edward, Prince of Wales / Albert, Duke of York / Princess Mary of the United Kingdom / Prince Henry, Duke of Gloucester / Prince George of the United Kingdom / Prince John of the United Kingdom
 1300000260 | Georgy Chicherin | russian | 1872.11.24 | 1936.07.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000261 | Gheorghe Buzdugan | vlach | 1867.10.10 | 1938.10.31 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000262 | Golda Meir | ashkenazi | 1898.05.03 | 1978.12.08 | gender: female | No immediate parent, spouse, or child link is currently coded.
@@ -448,7 +458,7 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000266 | Gustav Stresemann | german | 1878.05.10 | 1929.10.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000267 | Gustavs Zemgals | latgalian | 1871.08.12 | 1939.01.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000268 | György Lukács | hungarian | 1885.04.13 | 1971.06.04 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
-1300000269 | Haakon VII of Norway | norwegian | 1872.08.03 | 1957.09.21 | gender: male (CK3 default) | father: Frederik VIII of Denmark; mother: Louise of Sweden, Queen of Denmark; spouse(s): Maud of Wales, Queen of Norway
+1300000269 | Haakon VII of Norway | norwegian | 1872.08.03 | 1957.09.21 | gender: male (CK3 default) | father: Frederik VIII of Denmark; mother: Louise of Sweden, Queen of Denmark; spouse(s): Maud of Wales, Queen of Norway; child(ren): Crown Prince Olav of Norway
 1300000270 | Heinrich Brüning | german | 1885.11.26 | 1970.03.30 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000271 | Henri Jaspar | french | 1870.07.28 | 1939.02.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
 1300000272 | Hermann Göring | german | 1893.01.12 | 1946.10.15 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
@@ -574,8 +584,8 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000404 | Carol I of Romania | vlach | 1839.04.20 | 1914.10.10 | gender: male (CK3 default) | father: Karl Anton, Prince of Hohenzollern
 1300000405 | Peter I of Serbia | serbian | 1844.07.11 | 1921.08.16 | gender: male (CK3 default) | child(ren): Alexander I of Yugoslavia
 1300000406 | Frederik VIII of Denmark | danish | 1843.06.03 | 1912.05.14 | gender: male (CK3 default) | father: Christian IX of Denmark; mother: Louise of Hesse-Kassel; child(ren): Christian X of Denmark, Haakon VII of Norway
-1300000407 | Alexandra of Denmark | danish | 1844.12.01 | 1925.11.20 | gender: female | father: Christian IX of Denmark; mother: Louise of Hesse-Kassel; spouse(s): Edward VII; child(ren): George V, Maud of Wales, Queen of Norway
-1300000408 | Louise of Hesse-Kassel | danish | 1817.09.07 | 1898.09.29 | gender: female | child(ren): George I of Greece, Frederik VIII of Denmark, Alexandra of Denmark
+1300000407 | Alexandra of Denmark | danish | 1844.12.01 | 1925.11.20 | gender: female | father: Christian IX of Denmark; mother: Louise of Hesse-Kassel; spouse(s): Edward VII; child(ren): Albert Victor, Duke of Clarence and Avondale / George V / Louise, Princess Royal / Victoria of Wales / Maud of Wales, Queen of Norway
+1300000408 | Louise of Hesse-Kassel | danish | 1817.09.07 | 1898.09.29 | gender: female | spouse(s): Christian IX of Denmark; child(ren): Frederik VIII of Denmark / Alexandra of Denmark / George I of Greece / Maria Feodorovna
 1300000409 | Taishō Emperor | japanese | 1879.08.31 | 1926.12.25 | gender: male (CK3 default) | father: Meiji; child(ren): Hirohito
 1300000410 | Sun Yat-sen | han | 1866.11.12 | 1925.03.12 | gender: male (CK3 default) | spouse(s): Song Qingling
 1300000411 | Sunjong of Korea | goryeo | 1874.03.25 | 1926.04.24 | gender: male (CK3 default) | father: Gojong
@@ -583,15 +593,15 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000413 | Marie-Adélaïde of Luxembourg | german | 1894.06.14 | 1924.01.24 | gender: female | father: William IV, Grand Duke of Luxembourg
 1300000414 | Carol II of Romania | vlach | 1893.10.15 | 1953.04.04 | gender: male (CK3 default) | father: Ferdinand I of Romania; mother: Marie of Edinburgh, Queen of Romania; child(ren): Michael I of Romania
 1300000415 | Ferdinand I of Romania | vlach | 1865.08.24 | 1927.07.20 | gender: male (CK3 default) | spouse(s): Marie of Edinburgh, Queen of Romania; child(ren): Prince Nicholas of Romania, Carol II of Romania
-1300000416 | Friedrich III of Germany | german | 1831.10.18 | 1888.06.15 | gender: male (CK3 default) | child(ren): Prince Henry of Prussia, Wilhelm II
-1300000417 | Victoria, Princess Royal | german | 1840.11.21 | 1901.08.05 | gender: female | father: Prince Albert, Prince Consort; mother: Victoria; child(ren): Prince Henry of Prussia, Wilhelm II
-1300000418 | Archduke Franz Karl of Austria | german | 1802.12.07 | 1878.05.08 | gender: male (CK3 default) | child(ren): Franz Joseph I, Archduke Karl Ludwig of Austria
-1300000419 | Archduke Karl Ludwig of Austria | german | 1833.07.30 | 1896.05.19 | gender: male (CK3 default) | father: Archduke Franz Karl of Austria; mother: Archduchess Sophie of Bavaria; child(ren): Franz Ferdinand
+1300000416 | Friedrich III of Germany | german | 1831.10.18 | 1888.06.15 | gender: male (CK3 default) | child(ren): Wilhelm II / Charlotte of Prussia / Prince Henry of Prussia / Sigismund of Prussia / Victoria of Prussia / Waldemar of Prussia / Sophie of Prussia, Queen of the Hellenes / Margaret of Prussia, Landgravine of Hesse
+1300000417 | Victoria, Princess Royal | german | 1840.11.21 | 1901.08.05 | gender: female | father: Prince Albert, Prince Consort; mother: Victoria; child(ren): Wilhelm II / Charlotte of Prussia / Prince Henry of Prussia / Sigismund of Prussia / Victoria of Prussia / Waldemar of Prussia / Sophie of Prussia, Queen of the Hellenes / Margaret of Prussia, Landgravine of Hesse
+1300000418 | Archduke Franz Karl of Austria | german | 1802.12.07 | 1878.05.08 | gender: male (CK3 default) | spouse(s): Archduchess Sophie of Bavaria; child(ren): Franz Joseph I / Maximilian, Emperor of Mexico / Archduke Karl Ludwig of Austria / Ludwig Viktor, Archduke of Austria
+1300000419 | Archduke Karl Ludwig of Austria | german | 1833.07.30 | 1896.05.19 | gender: male (CK3 default) | father: Archduke Franz Karl of Austria; mother: Archduchess Sophie of Bavaria; spouse(s): Margarete, Princess of Saxony / Maria Annunziata, Archduchess of Austria / Maria Teresa of Portugal; child(ren): Franz Ferdinand / Otto Franz, Archduke of Austria / Ferdinand Karl, Archduke of Austria / Margarethe Sophie, Archduchess of Austria / Maria Annunziata, Archduchess of Austria / Elisabeth Amalie, Archduchess of Austria
 1300000420 | Leopold I of Belgium | french | 1790.12.16 | 1865.12.10 | gender: male (CK3 default) | child(ren): Leopold II of Belgium, Philippe, Count of Flanders
 1300000421 | Philippe, Count of Flanders | french | 1837.03.24 | 1905.11.17 | gender: male (CK3 default) | father: Leopold I of Belgium; child(ren): Albert I of Belgium
 1300000422 | Marie of Hohenzollern-Sigmaringen | german | 1845.09.17 | 1912.11.26 | gender: female | child(ren): Albert I of Belgium
 1300000423 | Maria Cristina of Austria | castilian | 1858.06.21 | 1929.02.06 | gender: female | child(ren): Alfonso XIII
-1300000424 | Maud of Wales, Queen of Norway | english | 1869.11.26 | 1938.11.20 | gender: female | father: Edward VII; mother: Alexandra of Denmark; spouse(s): Haakon VII of Norway
+1300000424 | Maud of Wales, Queen of Norway | english | 1869.11.26 | 1938.11.20 | gender: female | father: Edward VII; mother: Alexandra of Denmark; spouse(s): Haakon VII of Norway; child(ren): Crown Prince Olav of Norway
 1300000425 | Xuantong Emperor Puyi | jurchen | 1906.02.07 | 1967.10.17 | gender: male (CK3 default) | father: Zaifeng, Prince Chun
 1300000426 | Prince Chun Yixuan | jurchen | 1840.10.16 | 1891.01.01 | gender: male (CK3 default) | spouse(s): Wanzhen, Lady Yehe Nara; child(ren): Guangxu Emperor, Zaifeng, Prince Chun
 1300000427 | Zaifeng, Prince Chun | jurchen | 1883.02.12 | 1951.02.03 | gender: male (CK3 default) | father: Prince Chun Yixuan; child(ren): Xuantong Emperor Puyi
@@ -607,17 +617,17 @@ Format: ID | name | CK3 culture key | born | died | immediate family currently c
 1300000437 | Khai Dinh of Vietnam | viet | 1885.10.08 | 1925.11.06 | gender: male (CK3 default) | child(ren): Bảo Đại
 1300000438 | Sisowath of Cambodia | khmer | 1840.09.07 | 1927.08.09 | gender: male (CK3 default) | child(ren): Sisowath Monivong
 1300000439 | Zakarine of Luang Prabang | tai | 1840.07.16 | 1904.03.25 | gender: male (CK3 default) | child(ren): Sisavang Vong
-1300000440 | Prince Albert, Prince Consort | german | 1819.08.26 | 1861.12.14 | gender: male (CK3 default) | spouse(s): Victoria; child(ren): Edward VII, Victoria, Princess Royal
-1300000441 | Alexander III of Russia | russian | 1845.03.10 | 1894.11.01 | gender: male (CK3 default) | child(ren): Nicholas II
-1300000442 | Maria Feodorovna | russian | 1847.11.26 | 1928.10.13 | gender: female | father: Christian IX of Denmark; child(ren): Nicholas II
+1300000440 | Prince Albert, Prince Consort | german | 1819.08.26 | 1861.12.14 | gender: male (CK3 default) | father: Ernest I, Duke of Saxe-Coburg and Gotha; mother: Louise of Saxe-Gotha-Altenburg; spouse(s): Victoria; child(ren): Victoria, Princess Royal / Edward VII / Alice, Grand Duchess of Hesse / Alfred, Duke of Edinburgh / Helena, Princess Christian of Schleswig-Holstein / Louise, Duchess of Argyll / Arthur, Duke of Connaught and Strathearn / Leopold, Duke of Albany / Beatrice, Princess Henry of Battenberg
+1300000441 | Alexander III of Russia | russian | 1845.03.10 | 1894.11.01 | gender: male (CK3 default) | father: Alexander II of Russia; mother: Maria Alexandrovna, Empress of Russia; spouse(s): Maria Feodorovna; child(ren): Nicholas II / Alexander Alexandrovich, Grand Duke of Russia / George Alexandrovich, Grand Duke of Russia / Xenia Alexandrovna of Russia / Mikhail Alexandrovich, Grand Duke of Russia / Olga Alexandrovna of Russia
+1300000442 | Maria Feodorovna | russian | 1847.11.26 | 1928.10.13 | gender: female | father: Christian IX of Denmark; mother: Louise of Hesse-Kassel; spouse(s): Alexander III of Russia; child(ren): Nicholas II / Alexander Alexandrovich, Grand Duke of Russia / George Alexandrovich, Grand Duke of Russia / Xenia Alexandrovna of Russia / Mikhail Alexandrovich, Grand Duke of Russia / Olga Alexandrovna of Russia
 1300000443 | Alfonso XII of Spain | castilian | 1857.11.28 | 1885.11.25 | gender: male (CK3 default) | child(ren): Alfonso XIII
 1300000444 | Leopold of Hohenzollern-Sigmaringen | german | 1835.09.22 | 1905.06.08 | gender: male (CK3 default) | father: Karl Anton, Prince of Hohenzollern
 1300000445 | Hussein bin Ali, Sharif of Mecca | levantine | 1853.08.01 | 1931.06.04 | gender: male (CK3 default) | child(ren): Abdullah I of Jordan, Faisal I of Iraq
-1300000446 | Mary of Teck, Queen of the United Kingdom | english | 1867.05.26 | 1953.03.24 | gender: female | spouse(s): George V
+1300000446 | Mary of Teck, Queen of the United Kingdom | english | 1867.05.26 | 1953.03.24 | gender: female | father: Francis, Duke of Teck; mother: Mary Adelaide of Cambridge; spouse(s): George V; child(ren): Edward, Prince of Wales / Albert, Duke of York / Princess Mary of the United Kingdom / Prince Henry, Duke of Gloucester / Prince George of the United Kingdom / Prince John of the United Kingdom
 1300000447 | Louise of Sweden, Queen of Denmark | danish | 1851.10.31 | 1926.03.20 | gender: female | child(ren): Christian X of Denmark, Haakon VII of Norway
 1300000448 | Huizheng | jurchen | 1805.01.01 | 1896.01.01 | gender: male (CK3 default) | child(ren): Cixi, Wanzhen, Lady Yehe Nara
 1300000449 | Wanzhen, Lady Yehe Nara | jurchen | 1841.09.13 | 1896.06.19 | gender: female | father: Huizheng; spouse(s): Prince Chun Yixuan; child(ren): Guangxu Emperor
-1300000450 | Archduchess Sophie of Bavaria | german | 1805.01.27 | 1872.05.28 | gender: female | child(ren): Franz Joseph I, Archduke Karl Ludwig of Austria
+1300000450 | Archduchess Sophie of Bavaria | german | 1805.01.27 | 1872.05.28 | gender: female | spouse(s): Archduke Franz Karl of Austria; child(ren): Franz Joseph I / Maximilian, Emperor of Mexico / Archduke Karl Ludwig of Austria / Ludwig Viktor, Archduke of Austria
 1300000451 | Karl Anton, Prince of Hohenzollern | german | 1811.09.07 | 1885.06.02 | gender: male (CK3 default) | child(ren): Carol I of Romania, Leopold of Hohenzollern-Sigmaringen
 1300000452 | Ras Makonnen | ethiopian | 1852.05.08 | 1907.03.22 | gender: male (CK3 default) | child(ren): Tafari Makonnen
 1300000453 | Ludwig I of Bavaria | bavarian | 1786.08.25 | 1868.02.29 | gender: male (CK3 default) | child(ren): Luitpold, Maximilian II of Bavaria
@@ -649,7 +659,7 @@ CULTURE KEYS IN USE
 afghan, albanian, ashkenazi, bavarian, bedouin, bengali, bulgarian, burmese, castilian, catalan, czech, danish, dutch, egyptian, english, estonian, ethiopian, finnish, french, german, goryeo, greek, gujarati, han, hindustani, hungarian, icelandic, irish, italian, japanese, javanese, jurchen, kannada, kashmiri, khmer, latgalian, levantine, lithuanian, maghrebi, malay, marathi, norwegian, papuan, parsi, persian, polish, portuguese, punjabi, russian, scottish, serbian, slovien, swabian, swedish, tagalog, tai, tamil, telugu, turkish, viet, vlach, welsh, yemeni
 
 CULTURE REVIEW CHANGES AND DOCUMENTED PROXIES
-The full character ledger above records the final CK3 key for all 689 named historical/custom records. This list records every explicit correction or proxy decision made in this pass; other keys were retained after checking the person’s recorded nationality, region, and language against the CK3 culture set.
+The ledger records the final CK3 key for every named record. The list below highlights explicit corrections and proxy decisions.
 - Aurobindo Ghose (character:1300000028) — bengali: Bengali family and mother tongue; Bengali CK3 culture.
 - Bal Gangadhar Tilak (character:1300000030) — marathi: Marathi language and Maharashtrian identity; Marathi CK3 culture.
 - Cecil Rhodes (character:1300000041) — english: English-born British imperial figure; English CK3 culture.
@@ -697,12 +707,13 @@ The full character ledger above records the final CK3 key for all 689 named hist
 - Elena of Montenegro, Queen of Italy (character:1300000460) — serbian: Montenegrin identity; CK3 has no Montenegrin key, so Serbian is used as the nearest South Slavic proxy.
 - Abdullah bin Khalifa of Zanzibar (character:1300000467) — bedouin: Omani Arab ruling-house identity; Bedouin is the closest supplied Arabian CK3 proxy.
 - Harub bin Thuwaini (character:1300000468) — bedouin: Omani Arab ruling-house identity; Bedouin is the closest supplied Arabian CK3 proxy.
+- Abdur Rahman Khan (character:1300000501) — afghan, the Pashtun culture key in CK3 1.21.2.
 
 DATE AND FAMILY REVIEW LIMITS
-The 400 dated core profiles and 11 supplemental selectable profiles were checked against their character-history name, birth date, death date, gender, and assigned culture field. The 291 additional family/support characters have coded life dates, culture, and Faith fields, but their biographies are not all expanded into separate dated roster profiles.
-This pass researched the immediate family of each selectable leader with no direct family link in character history and added a source-backed note under that leader’s roster profile. Three documented father links were encoded where both people already had character records: Adolphe of Nassau to William IV of Luxembourg, Sultan Muhammad Jamalul Alam II to Ahmad Tajuddin, and Yusuf of Morocco to Mohammed V. The remaining unlinked relatives need character records or additional links before their relationships can be encoded.
-Immediate-family facts listed for the 76 unlinked selectable leaders are documented in text, not all encoded as additional CK3 characters or relations. The 52 selected leaders who currently have coded parent, spouse, or child links have those links listed and their IDs/chronology checked, but their entire family trees have not been independently re-researched in this pass. The remaining supporting characters are checked for game-data structure and link integrity; their external biographies are not all independently re-researched.
-The supplied culture-history archive confirms history keys and inheritance conventions, but it is not common/culture/cultures and does not establish a complete culture-definition list. A common/culture/cultures archive from the target CK3 build is still needed for exact installed-key validation.
+The 400 core profiles and 11 supplemental profiles cover 398 people. The other 290 family and supporting characters have coded life dates, culture and Faith.
+Three father links already connect Adolphe of Nassau to William IV of Luxembourg, Sultan Muhammad Jamalul Alam II to Ahmad Tajuddin and Yusuf of Morocco to Mohammed V.
+The family checks cover record consistency. They do not independently establish the historical accuracy or completeness of every family tree.
+Three children have posthumous fathers. Alfonso XIII, Charles Edward and Elisabeth von Habsburg were born 173, 113 and 60 days after their fathers died, respectively. Agnes of Austria was born and died on 1911-06-26.
 
 DOCUMENTED DISPLAY-NAME ALIASES
 - ADOLPHE, GRAND DUKE OF LUXEMBOURG -> Adolphe
@@ -729,12 +740,12 @@ Format: CK3 ID | name at birth | lifespan | gender | culture | Faith | house | p
 1300000514 | Victoria of Hesse and by Rhine | 1863-4-5–1950-9-24 | F | german | christian_faith | house_w20c_hesse_darmstadt | 1300000513/1300000512 | 1300000515 from 1884-4-30
 1300000515 | Louis of Battenberg, Marquess of Milford Haven | 1854-5-24–1921-9-11 | M | german | christian_faith | house_w20c_battenberg | 1300000612/1300000613 | 1300000514 from 1884-4-30
 1300000516 | Elisabeth Feodorovna of Russia | 1864-11-1–1918-7-18 | F | german | orthodox | house_w20c_hesse_darmstadt | 1300000513/1300000512 | 1300000517 from 1884-6-15
-1300000517 | Sergei Alexandrovich of Russia | 1857-5-11–1905-2-17 | M | russian | orthodox | house_w20c_romanov | — | 1300000516 from 1884-6-15
+1300000517 | Sergei Alexandrovich of Russia | 1857-5-11–1905-2-17 | M | russian | orthodox | house_w20c_romanov | 1300000681/1300000682 | 1300000516 from 1884-6-15
 1300000518 | Irene of Hesse and by Rhine | 1866-7-11–1953-11-11 | F | german | christian_faith | house_w20c_hesse_darmstadt | 1300000513/1300000512 | 1300000170 from 1888-5-24
-1300000519 | Ernest Louis, Grand Duke of Hesse | 1868-11-25–1937-10-9 | M | german | christian_faith | house_w20c_hesse_darmstadt | 1300000513/1300000512 | 1300000520 from 1894-4-19
-1300000520 | Victoria Melita of Saxe-Coburg and Gotha | 1876-11-25–1936-3-2 | F | german | christian_faith | house_w20c_scg_german | 1300000524/1300000525 | 1300000519 from 1894-4-19
+1300000519 | Ernest Louis, Grand Duke of Hesse | 1868-11-25–1937-10-9 | M | german | christian_faith | house_w20c_hesse_darmstadt | 1300000513/1300000512 | 1300000520 from 1894-4-19 to 1901-12-21
+1300000520 | Victoria Melita of Saxe-Coburg and Gotha | 1876-11-25–1936-3-2 | F | german | christian_faith | house_w20c_scg_german | 1300000524/1300000525 | 1300000519 from 1894-4-19 to 1901-12-21
 1300000521 | Friedrich of Hesse and by Rhine | 1870-10-7–1873-5-29 | M | german | christian_faith | house_w20c_hesse_darmstadt | 1300000513/1300000512 | —
-1300000522 | Alexandra Feodorovna of Russia | 1872-6-6–1918-7-17 | F | german | orthodox | house_w20c_hesse_darmstadt | 1300000513/1300000512 | —
+1300000522 | Alexandra Feodorovna of Russia | 1872-6-6–1918-7-17 | F | german | orthodox | house_w20c_hesse_darmstadt | 1300000513/1300000512 | 1300000153 from 1894-11-26
 1300000523 | Marie of Hesse and by Rhine | 1874-5-24–1878-11-16 | F | german | christian_faith | house_w20c_hesse_darmstadt | 1300000513/1300000512 | —
 1300000524 | Alfred, Duke of Edinburgh | 1844-8-6–1900-7-30 | M | english | christian_faith | house_w20c_scg_british | 1300000440/1300000190 | 1300000525 from 1874-1-23
 1300000525 | Marie Alexandrovna, Duchess of Edinburgh | 1853-10-17–1920-10-24 | F | russian | christian_faith | house_w20c_romanov | 1300000681/1300000682 | 1300000524 from 1874-1-23
@@ -838,7 +849,7 @@ Format: CK3 ID | name at birth | lifespan | gender | culture | Faith | house | p
 
 
 0.1.14 HABSBURG AND ROMANOV FAMILY RECORDS
-The following 103 family records are additional non-selectable historical characters. Records are grouped by character ID. House changes and morganatic status are date-scoped in CK3 history; the family document explains the succession boundary.
+These 102 additional family records exclude the duplicate of Louise of Hesse-Kassel. Her original record (1300000408) now connects both the Danish and Russian branches.
 1300000623 | Maximilian Joseph, Duke in Bavaria | 1808.12.04–1888.11.15 | M | german | catholic | house_w20c_wittelsbach | —/— | —
 1300000624 | Ludovika, Duchess in Bavaria | 1808.08.30–1892.01.25 | F | german | catholic | house_w20c_wittelsbach | —/— | —
 1300000625 | Elisabeth, Empress of Austria | 1837.12.24–1898.09.10 | F | german | catholic | house_w20c_wittelsbach | 1300000623/1300000624 | 1300000071 from 1854.04.24
@@ -899,12 +910,11 @@ The following 103 family records are additional non-selectable historical charac
 1300000680 | Ernst, Prince of Hohenberg | 1904.05.27–1954.03.05 | M | german | catholic | house_w20c_hohenberg | 1300000070/1300000677 | —
 1300000681 | Alexander II of Russia | 1818.04.29–1881.03.13 | M | russian | orthodox | house_w20c_romanov | —/— | 1300000682 from 1841.04.16
 1300000682 | Maria Alexandrovna, Empress of Russia | 1824.08.08–1880.06.08 | F | german | orthodox | house_w20c_hesse_darmstadt | —/— | 1300000681 from 1841.04.16
-1300000683 | Louise of Hesse-Kassel, Queen of Denmark | 1817.09.07–1898.09.29 | F | german | christian_faith | house_w20c_hesse_kassel | —/— | 1300000043 from 1842.05.26
 1300000684 | Alexander Alexandrovich, Grand Duke of Russia | 1869.06.07–1870.05.02 | M | russian | orthodox | house_w20c_romanov | 1300000441/1300000442 | —
 1300000685 | George Alexandrovich, Grand Duke of Russia | 1871.05.09–1899.07.10 | M | russian | orthodox | house_w20c_romanov | 1300000441/1300000442 | —
 1300000686 | Xenia Alexandrovna of Russia | 1875.04.06–1960.04.20 | F | russian | orthodox | house_w20c_romanov | 1300000441/1300000442 | 1300000689 from 1894.08.06
 1300000687 | Mikhail Alexandrovich, Grand Duke of Russia | 1878.12.04–1918.06.13 | M | russian | orthodox | house_w20c_romanov | 1300000441/1300000442 | 1300000702 from 1912.10.16
-1300000688 | Olga Alexandrovna of Russia | 1882.06.13–1960.11.24 | F | russian | orthodox | house_w20c_romanov | 1300000441/1300000442 | 1300000704 from 1901.08.09; 1300000705 from 1916.11.16
+1300000688 | Olga Alexandrovna of Russia | 1882.06.13–1960.11.24 | F | russian | orthodox | house_w20c_romanov | 1300000441/1300000442 | 1300000704 from 1901.08.09 to 1916.10.16; 1300000705 from 1916.11.16
 1300000689 | Alexander Mikhailovich, Grand Duke of Russia | 1866.04.13–1933.02.26 | M | russian | orthodox | house_w20c_romanov | 1300000708/1300000709 | 1300000686 from 1894.08.06
 1300000690 | Irina Alexandrovna of Russia | 1895.07.15–1970.02.26 | F | russian | orthodox | house_w20c_romanov | 1300000689/1300000686 | —
 1300000691 | Andrei Alexandrovich of Russia | 1897.01.24–1981.05.08 | M | russian | orthodox | house_w20c_romanov | 1300000689/1300000686 | —
@@ -920,7 +930,7 @@ The following 103 family records are additional non-selectable historical charac
 1300000701 | Alexei Nikolaevich, Tsarevich of Russia | 1904.08.12–1918.07.17 | M | russian | orthodox | house_w20c_romanov | 1300000153/1300000522 | —
 1300000702 | Natalia Brasova | 1880.06.27–1952.01.26 | F | russian | orthodox | house_w20c_cheremetevskaya | —/— | 1300000687 from 1912.10.16
 1300000703 | George Mikhailovich, Count Brasov | 1910.08.06–1931.08.22 | M | russian | orthodox | house_w20c_brasov | 1300000687/1300000702 | —
-1300000704 | Peter, Duke of Oldenburg | 1868.11.21–1924.03.11 | M | russian | orthodox | house_w20c_oldenburg | —/— | 1300000688 from 1901.08.09
+1300000704 | Peter, Duke of Oldenburg | 1868.11.21–1924.03.11 | M | russian | orthodox | house_w20c_oldenburg | —/— | 1300000688 from 1901.08.09 to 1916.10.16
 1300000705 | Nikolai Kulikovsky | 1881.11.05–1958.08.11 | M | russian | orthodox | house_w20c_kulikovsky | —/— | 1300000688 from 1916.11.16
 1300000706 | Tikhon Nikolaevich Kulikovsky | 1917.08.25–1993.04.08 | M | russian | orthodox | house_w20c_kulikovsky | 1300000705/1300000688 | —
 1300000707 | Guri Nikolaevich Kulikovsky | 1919.04.23–1984.10.11 | M | russian | orthodox | house_w20c_kulikovsky | 1300000705/1300000688 | —
@@ -951,7 +961,7 @@ Sixteen close Romanov relatives added, including Alexander II’s sons Alexei, V
 SUPPLEMENTAL TITLE-HOLDER PROFILES
 These eight records are included in the 11 supplemental selectable profiles described above. Their title roles are detailed in TitleSuccession.txt.
 1300000500 | Robert Haab | 1865.08.08–1939.10.15 | M | german | christian_faith | house_w20c_haab | —/— | —
-1300000501 | Abdur Rahman Khan | 1844.01.01–1901.10.01 | M | pashtun | sunni | house_w20c_barakzai | —/— | —
+1300000501 | Abdur Rahman Khan | 1844.01.01–1901.10.01 | M | afghan | sunni | house_w20c_barakzai | —/— | —
 1300000502 | Sultan Hashim of Brunei | 1825.01.01–1906.05.10 | M | malay | sunni | house_w20c_bolkiah | —/— | —
 1300000503 | Pratap Singh of Jammu and Kashmir | 1848.07.18–1925.09.23 | M | kashmiri | smartism | house_w20c_dogra | —/— | —
 1300000504 | Thành Thái | 1879.03.14–1954.03.20 | M | viet | confucian_faith | house_w20c_nguyen | —/— | —

@@ -1,5 +1,16 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.15 — 23 December 2026
+
+- Corrected the Franz Karl and Sophie parent link. Merged the two Louise of Hesse-Kassel records under 1300000408. Removed repeated marriage, divorce and friendship commands and reconciled the family ledger.
+- Repaired the 1901 Bavarian throne, retaining Otto as the formal sovereign. Kept Luitpold's family and the 1929 Heinrich Held assignment. A working regency remains future work.
+- Checked 138 cards against 136 people and both starts. Corrected 13 culture fields, Ahmad Tajuddin's date, Hyderabad's government and dynasty house information. Used a uniform provisional display splendor of 1. Removed 31 duplicate localization keys, filled three missing background paths from existing art and generated 138 selection rings and English name keys.
+- Separated named, placeholder and inherited histories. Moved 9,216 misplaced placeholder faith fields out of birth events. Excluded 13,507 inherited records with no birth and removed the one dangling maternal reference on record 73718. Explicitly replaced nested Han and CE3 history paths. Vacated 131 family titles whose 1901 holders were dead by the 1929 start.
+- Reordered title history from highest rank to lowest. Kept the original dates, removed 45,960 unsupported barony liege fields and two invalid destroyed-type directives, and recorded the 104 rejected equal-tier relationships in UnsupportedLieges.csv. Preserved the vacant Roman empire title.
+- Compiled out the county-capital, always-vacant and unbuilt barony assignments rejected by CK3. Original holder data is retained in development sources. County holders determine the capital baronies.
+- Left Albert Edward's administrative title unassigned. Victoria retains the Hanover house label through a British branch in the same CK3 dynasty as her son. The 1901 startup check now identifies him as primary and playable heir.
+- Added a reproducible ZIP build, automatic data checks and isolated headless tests. Both dates passed the 95-county British realm check. See PlaytestResults.txt for limits and next work.
+
 0.1.14 — 21 December 2026
 
 - Added 103 historical Habsburg and Romanov family characters, each with a distinct documented house where needed, culture, Faith, birth/death, and coded parent links. Added 16 dynasty definitions and 17 house definitions, including the Habsburg-Tuscany cadet house within the existing Habsburg-Lorraine dynasty.

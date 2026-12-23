@@ -1,0 +1,101 @@
+"""Validate and assemble a deterministic Windows-ready CK3 release archive."""
+import argparse
+import csv
+from pathlib import Path
+import re
+import tempfile
+import zipfile
+
+from . import markers, names
+from .script import blocks, read, scalar
+from .validate import ROOT, SOURCE, RANK, check
+
+MOD = SOURCE / "mod"
+TITLES = "history/titles/00_w20c_consolidated_title_history.txt"
+PEOPLE = ["history/characters/00_w20c_people.txt", "history/characters/01_w20c_placeholders.txt"]
+
+
+def exclusions():
+    # CK3 skips county capitals. Other listed baronies lack a holding at both starts.
+    with (ROOT / "data/baronies.csv").open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    by_key = {r["barony"]: (r["holder_1901"], r["holder_1929"]) for r in rows}
+    if len(by_key) != len(rows) or len(rows) != 4780:
+        raise ValueError("Recheck the 1.21.2 barony exceptions before packaging")
+    return by_key
+
+
+def render_titles(text: str, excluded: dict[str, tuple[str, str]]) -> str:
+    """Resolve the higher titles first on each date, preserving order within each rank."""
+    by_rank = {rank: [] for rank in RANK}
+    pending = set(excluded)
+    for key, body in blocks(text):
+        if key.startswith("b_"):
+            holders = {stamp: scalar(fields, "holder") for stamp, fields in blocks(body)}
+            pair = holders.get("1901.1.1"), holders.get("1929.1.1")
+            if key in pending or pair == ("0", "0"):
+                if key in pending and pair != excluded[key]:
+                    raise ValueError(f"{key}: barony holders changed, recheck the exception")
+                if re.search(r"(?<!\S)(?!holder\b|\d+\.)\w+\s*=", body):
+                    raise ValueError(f"{key}: cannot omit new barony history fields")
+                pending.discard(key)
+                continue
+        by_rank[key[0]].append(f"{key} = {{{body}}}\n")
+    if pending:
+        raise ValueError(f"Stale barony exceptions, including {min(pending)}")
+    return "\n".join(record for group in by_rank.values() for record in group)
+
+
+def content():
+    """Produce runtime paths and bytes, excluding tests and local profile files."""
+    delimiter = "\n# W20C_SOURCE_BOUNDARY\n"
+    history, labels = names.render(delimiter.join(read(MOD / p) for p in PEOPLE))
+    generated = dict(zip(PEOPLE, history.split(delimiter), strict=True))
+    generated[TITLES] = render_titles(read(MOD / TITLES), exclusions())
+    for p in sorted(MOD.rglob("*")):
+        if p.is_file() and p.suffix in {".txt", ".mod", ".dds", ".yml"}:
+            key = p.relative_to(MOD).as_posix()
+            yield key, generated[key].encode("utf-8-sig") if key in generated else p.read_bytes()
+    yield "localization/english/w20c_names_l_english.yml", labels.encode("utf-8-sig")
+    yield from markers.generate(MOD)
+
+
+def archive_entries(release):
+    folder = f"mod/20th_Century_Wars_{release}"
+    outer = read(MOD / "descriptor.mod").rstrip() + f'\npath="{folder}"\n'
+    yield folder + ".mod", outer.encode("utf-8-sig")
+    for path, data in content():
+        yield f"{folder}/{path}", data
+    yield "README.txt", (SOURCE / "README.txt").read_bytes()
+    for doc in sorted((SOURCE / "Documentation").glob("*")):
+        if doc.suffix in {".txt", ".csv"}:
+            yield f"Documentation/{doc.name}", doc.read_bytes()
+
+
+def build(game=None):
+    release = check(game)["version"]
+    destination = ROOT / "releases" / f"20th_Century_Wars_v{release}.zip"
+    destination.parent.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=destination.parent) as directory:
+        pending = Path(directory) / destination.name
+        with zipfile.ZipFile(pending, "w") as archive:
+            for name, data in archive_entries(release):
+                if name in archive.NameToInfo:
+                    raise ValueError(f"Duplicate path {name}")
+                info = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+                info.create_system = 3
+                info.external_attr = 0o100644 << 16
+                archive.writestr(info, data, compress_type=zipfile.ZIP_DEFLATED, compresslevel=6)
+        with zipfile.ZipFile(pending) as archive:
+            bad = archive.testzip()
+            if bad:
+                raise ValueError(f"ZIP verification failed on {bad}")
+        pending.replace(destination)
+    print(f"Built {destination} ({destination.stat().st_size:,} bytes)")
+    return destination
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--game", type=Path, help="Path to the installed CK3 game directory")
+    build(parser.parse_args().game)

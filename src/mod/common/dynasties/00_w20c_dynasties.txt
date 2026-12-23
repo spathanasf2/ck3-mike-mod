@@ -2210,7 +2210,7 @@
 
 1300000501 = {
 	name = "dynn_w20c_barakzai"
-	culture = "pashtun"
+	culture = "afghan"
 }
 
 1300000502 = {

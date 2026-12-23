@@ -15,7 +15,7 @@ Gender is stated explicitly here; in CK3 history, female characters are marked f
 Ages are completed years on the exact bookmark date. Trait and skill values are CK3 gameplay interpretations, not historical measurements.
 Minor profiles and shared IDs established as minors receive no unsupported adult personality traits. Shared people use one static trait and skill set across both dates; date-specific life-stage changes remain future work. No DNA or cosmetic data is used by this roster audit.
 
-The count above is the 200-entry core roster for this bookmark date. The separately labeled supplemental entries at the end document selectable leaders added by exact-date title-holder corrections.
+The 200 core profiles and 5 supplemental profiles cover the dated roster. The 1929 bookmark offers 82 selectable slots. Immediate family fields summarize all coded links over a lifetime, including later births and marriages.
 Each profile resolves to an implemented CK3 character history ID. The historical house/family and verified family/social relationship fields distinguish sourced ties from CK3-only family groupings.
 Royal and princely members are assigned to historically documented houses. For ordinary public figures, an individual Roads to Power family grouping is a gameplay abstraction and does not claim noble descent.
 Direct kinship, marriages, and a small set of well-documented personal friendships are encoded in character history; political alliance, mentorship, and office succession are recorded separately in TitleSuccession.txt.
@@ -200,7 +200,7 @@ Gender: Male
 CK3 character ID: 1300000014
 CK3 culture key: castilian
 Historical house/family: House of Bourbon, Spanish branch
-Immediate family coded in CK3 history: father: Alfonso XII of Spain; mother: Maria Cristina of Austria
+Immediate family coded in CK3 history: father: Alfonso XII of Spain; mother: Maria Cristina of Austria; spouse(s): Victoria Eugenie of Battenberg; child(ren): Alfonso, Prince of Asturias / Infante Jaime of Spain / Beatriz, Infanta of Spain / Maria Cristina, Infanta of Spain / Infante Juan of Spain / Gonzalo, Infante of Spain
 Verified family/social relation: Alfonso XIII was the posthumous son of Alfonso XII and Maria Cristina; his mother served as regent until 17 May 1902.
 Role on 1929-01-01: King of Spain
 Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
@@ -1036,7 +1036,7 @@ Gender: Male
 CK3 character ID: 1300000259
 CK3 culture key: english
 Historical house/family: House of Windsor
-Immediate family coded in CK3 history: father: Edward VII; mother: Alexandra of Denmark; spouse(s): Mary of Teck, Queen of the United Kingdom
+Immediate family coded in CK3 history: father: Edward VII; mother: Alexandra of Denmark; spouse(s): Mary of Teck, Queen of the United Kingdom; child(ren): Edward, Prince of Wales / Albert, Duke of York / Princess Mary of the United Kingdom / Prince Henry, Duke of Gloucester / Prince George of the United Kingdom / Prince John of the United Kingdom
 Verified family/social relation: Edward VII was Victoria’s son; George V was Edward VII’s son.
 Role on 1929-01-01: King of the United Kingdom and Emperor of India
 Faith/Rite (proposed CK3): Anglican Christianity / no direct base-game CK3 faith (historical church context, not a personal-observance claim)
@@ -1207,7 +1207,7 @@ Gender: Male
 CK3 character ID: 1300000269
 CK3 culture key: norwegian
 Historical house/family: House of Glücksburg, Norwegian branch
-Immediate family coded in CK3 history: father: Frederik VIII of Denmark; mother: Louise of Sweden, Queen of Denmark; spouse(s): Maud of Wales, Queen of Norway
+Immediate family coded in CK3 history: father: Frederik VIII of Denmark; mother: Louise of Sweden, Queen of Denmark; spouse(s): Maud of Wales, Queen of Norway; child(ren): Crown Prince Olav of Norway
 Verified family/social relation: Haakon VII was born Prince Carl of Denmark, a younger son of Frederik VIII and brother of Christian X; he became king of Norway in 1905.
 Role on 1929-01-01: King of Norway
 Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
@@ -3542,8 +3542,11 @@ These real characters hold dated state or protected-state titles and are selecta
 ROBERT HAAB
 Born: 1865-08-08
 Died: 1939-10-15
+Age on 1929-01-01: 63
+Gender: Male
 CK3 character ID: 1300000500
 CK3 culture key: german
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
 Role on 1929-01-01: President of the Swiss Confederation; represents the seven-member Federal Council in CK3
 Faith/Rite (proposed CK3): Reformed Protestant Christianity / no direct base-game CK3 faith
 CK3 Faith ID: christian_faith; CK3 Rite: mainline (broad Christian proxy)
@@ -3551,8 +3554,11 @@ CK3 Faith ID: christian_faith; CK3 Rite: mainline (broad Christian proxy)
 HEINRICH HELD
 Born: 1868-06-06
 Died: 1938-08-04
+Age on 1929-01-01: 60
+Gender: Male
 CK3 character ID: 1300000506
 CK3 culture key: bavarian
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
 Role on 1929-01-01: Minister-President of Bavaria, a German federated state
 Faith/Rite (proposed CK3): Catholic Christianity / Roman Rite
 CK3 Faith ID: catholic; CK3 Rite: roman_rite
@@ -3560,18 +3566,21 @@ CK3 Faith ID: catholic; CK3 Rite: roman_rite
 EUGEN BOLZ
 Born: 1881-12-15
 Died: 1945-01-23
+Age on 1929-01-01: 47
+Gender: Male
 CK3 character ID: 1300000507
 CK3 culture key: swabian
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
 Role on 1929-01-01: President of the State of Württemberg, within Germany
 Faith/Rite (proposed CK3): Catholic Christianity / Roman Rite
 CK3 Faith ID: catholic; CK3 Rite: roman_rite
 
 SUPPLEMENTAL BRITISH ROYAL FAMILY — NON-SELECTABLE CHARACTERS
-Alive on 1929-01-01: 70 added records. The core selectable roster remains 200.
+Alive on 1929-01-01: 70 of 115 added relatives.
 - Victoria of Hesse and by Rhine | born 1863-4-5 | died 1950-9-24 | age 65 | culture german | father 1300000513; mother 1300000512; spouse 1300000515 from 1884-4-30 | CK3 ID 1300000514
 - Irene of Hesse and by Rhine | born 1866-7-11 | died 1953-11-11 | age 62 | culture german | father 1300000513; mother 1300000512; spouse 1300000170 from 1888-5-24 | CK3 ID 1300000518
-- Ernest Louis, Grand Duke of Hesse | born 1868-11-25 | died 1937-10-9 | age 60 | culture german | father 1300000513; mother 1300000512; spouse 1300000520 from 1894-4-19 | CK3 ID 1300000519
-- Victoria Melita of Saxe-Coburg and Gotha | born 1876-11-25 | died 1936-3-2 | age 52 | culture german | father 1300000524; mother 1300000525; spouse 1300000519 from 1894-4-19 | CK3 ID 1300000520
+- Ernest Louis, Grand Duke of Hesse | born 1868-11-25 | died 1937-10-9 | age 60 | culture german | father 1300000513; mother 1300000512 | CK3 ID 1300000519
+- Victoria Melita of Saxe-Coburg and Gotha | born 1876-11-25 | died 1936-3-2 | age 52 | culture german | father 1300000524; mother 1300000525 | CK3 ID 1300000520
 - Alexandra of Saxe-Coburg and Gotha | born 1878-9-1 | died 1942-4-16 | age 50 | culture german | father 1300000524; mother 1300000525; spouse 1300000527 from 1896-4-20 | CK3 ID 1300000526
 - Ernst, Prince of Hohenlohe-Langenburg | born 1863-9-13 | died 1950-12-11 | age 65 | culture german | spouse 1300000526 from 1896-4-20 | CK3 ID 1300000527
 - Beatrice of Saxe-Coburg and Gotha | born 1884-4-20 | died 1966-7-13 | age 44 | culture german | father 1300000524; mother 1300000525 | CK3 ID 1300000528
@@ -3640,19 +3649,15 @@ Alive on 1929-01-01: 70 added records. The core selectable roster remains 200.
 - Patricia Mountbatten | born 1924-2-14 | died 2017-6-13 | age 4 | culture english | father 1300000619; mother 1300000620 | CK3 ID 1300000621
 
 SUPPLEMENTAL HABSBURG AND ROMANOV FAMILY — NON-SELECTABLE CHARACTERS
-Alive on 1929-1-1: 82 of 103 added family records. The dated core roster and bookmark selector counts are unchanged.
+Alive on 1929-01-01: 63 of 102 added relatives, including the extended Romanov branch below.
 
 HABSBURG FAMILY
 - Adelheid von Habsburg | born 1914-1-3 | died 1971-10-2 | age 14 | culture german | house house_w20c_habsburg_lorraine | parents 1300000654/1300000656 | spouse — | CK3 ID 1300000658
 - Albrecht, Duke of Württemberg | born 1865-12-23 | died 1939-10-31 | age 63 | culture german | house house_w20c_wurttemberg | parents —/— | spouse 1300000670 from 1893-1-24 | CK3 ID 1300000671
-- Alfonso, Prince of Asturias | born 1907-5-10 | died 1938-9-6 | age 21 | culture castilian | house house_w20c_bourbon_spain | parents 1300000014/1300000550 | spouse — | CK3 ID 1300000606
 - Auguste Maria, Princess of Bavaria | born 1875-4-28 | died 1964-6-25 | age 53 | culture bavarian | house house_w20c_wittelsbach | parents 1300000632/1300000627 | spouse — | CK3 ID 1300000634
-- Beatriz, Infanta of Spain | born 1909-6-22 | died 2002-11-22 | age 19 | culture castilian | house house_w20c_bourbon_spain | parents 1300000014/1300000550 | spouse — | CK3 ID 1300000608
 - Berta Czuber | born 1879-12-5 | died 1979-7-5 | age 49 | culture german | house house_w20c_czuber | parents —/— | spouse 1300000668 from 1909-8-15 | CK3 ID 1300000669
 - Charlotte von Habsburg | born 1921-3-1 | died 1989-7-23 | age 7 | culture german | house house_w20c_habsburg_lorraine | parents 1300000654/1300000656 | spouse — | CK3 ID 1300000663
 - Clemens Salvator, Archduke of Austria | born 1904-10-6 | died 1974-8-20 | age 24 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000646
-- David Mountbatten | born 1919-5-12 | died 1970-4-14 | age 9 | culture english | house house_w20c_mountbatten | parents 1300000615/1300000616 | spouse — | CK3 ID 1300000617
-- Edwina Ashley | born 1901-11-28 | died 1960-2-21 | age 27 | culture english | house house_w20c_ashley | parents —/— | spouse 1300000619 from 1922-7-18 | CK3 ID 1300000620
 - Elisabeth Amalie, Archduchess of Austria | born 1878-7-7 | died 1960-3-13 | age 50 | culture german | house house_w20c_habsburg_lorraine | parents 1300000419/1300000651 | spouse — | CK3 ID 1300000673
 - Elisabeth Franziska, Archduchess of Austria | born 1892-1-27 | died 1930-1-29 | age 36 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000639
 - Elisabeth Marie, Archduchess of Austria | born 1883-9-2 | died 1963-3-16 | age 45 | culture german | house house_w20c_habsburg_lorraine | parents 1300000628/1300000629 | spouse — | CK3 ID 1300000631
@@ -3664,41 +3669,26 @@ HABSBURG FAMILY
 - Franz Salvator, Archduke of Austria-Tuscany | born 1866-8-21 | died 1939-4-20 | age 62 | culture german | house house_w20c_habsburg_tuscany | parents —/— | spouse 1300000638 from 1890-7-31 | CK3 ID 1300000637
 - Franziska Maria Anna, Princess of Hohenlohe | born 1897-6-21 | died 1989-7-12 | age 31 | culture german | house house_w20c_hohenlohe_waldenburg | parents —/— | spouse 1300000655 from 1917-11-27 | CK3 ID 1300000665
 - Georg, Prince of Bavaria | born 1880-4-2 | died 1943-5-31 | age 48 | culture bavarian | house house_w20c_wittelsbach | parents 1300000632/1300000627 | spouse — | CK3 ID 1300000635
-- George of Battenberg | born 1892-12-6 | died 1938-4-8 | age 36 | culture german | house house_w20c_battenberg | parents 1300000515/1300000514 | spouse 1300000616 from 1916-11-15 | CK3 ID 1300000615
-- Gerald Lascelles | born 1924-8-21 | died 1998-2-27 | age 4 | culture english | house house_w20c_lascelles | parents 1300000566/1300000562 | spouse — | CK3 ID 1300000600
 - Gertrud, Archduchess of Austria | born 1900-11-19 | died 1962-12-20 | age 28 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000644
 - Gisela, Archduchess of Austria | born 1856-7-12 | died 1932-7-27 | age 72 | culture german | house house_w20c_habsburg_lorraine | parents 1300000071/1300000625 | spouse 1300000632 from 1873-4-20 | CK3 ID 1300000627
-- Gonzalo, Infante of Spain | born 1914-10-24 | died 1934-8-13 | age 14 | culture castilian | house house_w20c_bourbon_spain | parents 1300000014/1300000550 | spouse — | CK3 ID 1300000611
 - Hedwig, Archduchess of Austria | born 1896-9-24 | died 1970-11-1 | age 32 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000642
 - Heinrich von Habsburg | born 1925-1-7 | died 2014-3-20 | age 3 | culture german | house house_w20c_habsburg_lorraine | parents 1300000655/1300000665 | spouse — | CK3 ID 1300000667
 - Hubert Salvator, Archduke of Austria | born 1894-4-30 | died 1971-3-24 | age 34 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000641
-- Infante Jaime of Spain | born 1908-6-23 | died 1975-3-20 | age 20 | culture castilian | house house_w20c_bourbon_spain | parents 1300000014/1300000550 | spouse — | CK3 ID 1300000607
-- Infante Juan of Spain | born 1913-6-20 | died 1993-4-1 | age 15 | culture castilian | house house_w20c_bourbon_spain | parents 1300000014/1300000550 | spouse — | CK3 ID 1300000610
 - Karl Ludwig von Habsburg | born 1918-3-10 | died 2007-12-11 | age 10 | culture german | house house_w20c_habsburg_lorraine | parents 1300000654/1300000656 | spouse — | CK3 ID 1300000661
 - Konrad, Prince of Bavaria | born 1883-11-22 | died 1969-9-6 | age 45 | culture bavarian | house house_w20c_wittelsbach | parents 1300000632/1300000627 | spouse — | CK3 ID 1300000636
 - Leopold, Prince of Bavaria | born 1846-2-9 | died 1930-9-28 | age 82 | culture bavarian | house house_w20c_wittelsbach | parents —/— | spouse 1300000627 from 1873-4-20 | CK3 ID 1300000632
 - Maria Annunziata, Archduchess of Austria | born 1876-7-31 | died 1961-4-8 | age 52 | culture german | house house_w20c_habsburg_lorraine | parents 1300000419/1300000651 | spouse — | CK3 ID 1300000672
-- Maria Cristina, Infanta of Spain | born 1911-12-12 | died 1996-12-23 | age 17 | culture castilian | house house_w20c_bourbon_spain | parents 1300000014/1300000550 | spouse — | CK3 ID 1300000609
 - Maria Elisabeth, Archduchess of Austria | born 1901-11-19 | died 1936-12-29 | age 27 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000645
 - Maria Josepha, Archduchess of Austria | born 1867-5-31 | died 1944-5-28 | age 61 | culture german | house house_w20c_wettin_albertine | parents —/— | spouse 1300000652 from 1886-10-2 | CK3 ID 1300000653
 - Maria Teresa of Portugal | born 1855-8-24 | died 1944-2-12 | age 73 | culture portuguese | house house_w20c_braganza | parents —/— | spouse 1300000419 from 1873-7-23 | CK3 ID 1300000651
 - Mathilde, Archduchess of Austria | born 1906-8-9 | died 1991-10-18 | age 22 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000647
 - Maximilian Eugen, Archduke of Austria | born 1895-4-13 | died 1952-1-19 | age 33 | culture german | house house_w20c_habsburg_lorraine | parents 1300000652/1300000653 | spouse 1300000665 from 1917-11-27 | CK3 ID 1300000655
 - Maximilian, Prince of Hohenberg | born 1902-9-29 | died 1962-1-8 | age 26 | culture german | house house_w20c_hohenberg | parents 1300000070/1300000677 | spouse — | CK3 ID 1300000679
-- Nadejda Mikhailovna de Torby | born 1896-3-28 | died 1963-1-22 | age 32 | culture russian | house house_w20c_de_torby | parents —/— | spouse 1300000615 from 1916-11-15 | CK3 ID 1300000616
 - Otto von Habsburg | born 1912-11-20 | died 2011-7-4 | age 16 | culture german | house house_w20c_habsburg_lorraine | parents 1300000654/1300000656 | spouse — | CK3 ID 1300000657
-- Patricia Mountbatten | born 1924-2-14 | died 2017-6-13 | age 4 | culture english | house house_w20c_mountbatten | parents 1300000619/1300000620 | spouse — | CK3 ID 1300000621
-- Prince Louis of Battenberg | born 1900-6-25 | died 1979-8-27 | age 28 | culture english | house house_w20c_battenberg | parents 1300000515/1300000514 | spouse 1300000620 from 1922-7-18 | CK3 ID 1300000619
-- Princess Cecilie of Greece and Denmark | born 1911-6-22 | died 1937-11-16 | age 17 | culture greek | house house_w20c_glucksburg_greek | parents 1300000574/1300000573 | spouse — | CK3 ID 1300000604
-- Princess Louise of Battenberg | born 1889-7-13 | died 1965-3-7 | age 39 | culture english | house house_w20c_battenberg | parents 1300000515/1300000514 | spouse 1300000540 from 1923-11-3 | CK3 ID 1300000614
-- Princess Margarita of Greece and Denmark | born 1905-4-18 | died 1981-4-24 | age 23 | culture greek | house house_w20c_glucksburg_greek | parents 1300000574/1300000573 | spouse — | CK3 ID 1300000602
-- Princess Sophie of Greece and Denmark | born 1914-6-26 | died 2001-11-24 | age 14 | culture greek | house house_w20c_glucksburg_greek | parents 1300000574/1300000573 | spouse — | CK3 ID 1300000605
-- Princess Theodora of Greece and Denmark | born 1906-5-30 | died 1969-10-16 | age 22 | culture greek | house house_w20c_glucksburg_greek | parents 1300000574/1300000573 | spouse — | CK3 ID 1300000603
 - Robert von Habsburg | born 1915-2-8 | died 1996-2-7 | age 13 | culture german | house house_w20c_habsburg_lorraine | parents 1300000654/1300000656 | spouse — | CK3 ID 1300000659
 - Rudolf von Habsburg | born 1919-9-5 | died 2010-5-15 | age 9 | culture german | house house_w20c_habsburg_lorraine | parents 1300000654/1300000656 | spouse — | CK3 ID 1300000662
 - Sophie, Princess of Hohenberg | born 1901-7-24 | died 1990-10-27 | age 27 | culture german | house house_w20c_hohenberg | parents 1300000070/1300000677 | spouse — | CK3 ID 1300000678
 - Stephanie, Crown Princess of Austria | born 1864-5-21 | died 1945-8-23 | age 64 | culture german | house house_w20c_scg_belgian | parents 1300000130/1300000630 | spouse 1300000628 from 1881-5-10 | CK3 ID 1300000629
-- Tatiana Mountbatten | born 1917-12-16 | died 1988-5-15 | age 11 | culture english | house house_w20c_mountbatten | parents 1300000615/1300000616 | spouse — | CK3 ID 1300000618
 - Theodor Salvator, Archduke of Austria | born 1899-10-9 | died 1978-4-8 | age 29 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000643
 - Zita of Bourbon-Parma | born 1892-5-9 | died 1989-3-14 | age 36 | culture italian | house house_w20c_bourbon_parma | parents —/— | spouse 1300000654 from 1911-10-21 | CK3 ID 1300000656
 
@@ -3721,7 +3711,7 @@ ROMANOV FAMILY
 
 
 ROMANOV EXTENDED SUCCESSION BRANCH — NON-SELECTABLE CHARACTERS
-These close collateral relatives and the morganatic Paley branch are in-world family records, not bookmark choices. Of the 16 records added in this subsection, 12 are alive on 1901-01-01 and 9 on 1929-01-01. Paley identities begin on 18 August 1915.
+The 16 collateral relatives include the Paley branch. Twelve were alive on 1901-01-01 and nine on 1929-01-01. Paley identities begin on 18 August 1915.
 
 - Andrei Vladimirovich, Grand Duke of Russia | born 1879-5-14 | died 1956-10-30 | age 49 | culture russian | house house_w20c_romanov | parents 1300000711/1300000712 | spouse — | CK3 ID 1300000716
 - Boris Vladimirovich, Grand Duke of Russia | born 1877-11-24 | died 1943-11-9 | age 51 | culture russian | house house_w20c_romanov | parents 1300000711/1300000712 | spouse — | CK3 ID 1300000715

@@ -1,0 +1,86 @@
+﻿British realm investigation for 0.1.16
+
+Status
+The 0.1.15 startup probe found no independent county holders in the
+95-county sample at either date. All higher ranks now load first.
+The launch screen, first day and save/reload remain to be checked. Steam CK3 1.21.2 (Florin) completed
+the isolated 1901 history load for 0.1.14. It rejected both liege and
+de_jure_liege on baronies, logging 22,980 errors per field across both dated
+sets (titlehistory.cpp lines 110 and 122). Version 0.1.15 removes those
+fields and keeps the barony holders and British county and duchy links.
+Baronies belong to their counties through the landed-title definitions.
+The errors alone cannot explain an independent count or duke.
+
+In-game checks against dated history
+1. Use a separate test profile and a playset with one build of this mod.
+   Enable Roads to Power. Record the build, game checksum, DLC and rules.
+   Start a fresh game with the British ruler in each bookmark below. Pause
+   on 1 January before the first tick. Keep saves and logs separate by run.
+2. Open c_suffolk (Ipswich, province 1518). Follow the holder's Liege
+   portraits to the top. Compare with the monarch's direct vassals and the
+   Realms map. Record any discrepancy with the bookmark preview separately.
+   Suffolk is de jure part of d_norfolk in both starts.
+
+   1901  bm_w20c_1901_europe_07
+   Eadward (1100000322) and Norfolk's Osred (1100000514) should each
+   answer directly to Victoria (1300000190).
+
+   1929  bm_w20c_1929_europe_04
+   Fredrik (1200000322) should answer to Norfolk's Lucy (1200000514).
+   Lucy should answer to George V (1300000259), who holds both k_england
+   and e_britannia. Expect Lucy on George's direct vassal list and Fredrik
+   on Lucy's list.
+
+3. Check these controls in both games. Arrows indicate title-history lieges.
+   London (1527)    c_middlesex -> e_britannia. The monarch also holds
+                    b_london. Check the capital and primary title.
+   Kent             One person holds c_kent and d_canterbury, answering to
+                    the monarch on both dates. Check for one direct vassal.
+   Kirkwall (8)     c_orkney -> d_northern_isles -> k_scotland -> e_britannia.
+                    Eafe in 1901 or Beornred in 1929 holds b_kirkwall,
+                    c_orkney and d_northern_isles. The Shetland count should
+                    answer to that duke and ultimately the monarch.
+   Faroes           c_faereyar -> k_denmark. Check for Danish rule.
+   Ireland          k_ireland -> e_britannia in 1901. In 1929 k_ireland has
+                    liege = 0 and George holds both crowns. Record Dublin's
+                    actual top ruler and map grouping. A separate Irish
+                    realm on the map cannot be inferred from this field.
+
+4. Capture holder, primary title, government, immediate and top liege, and
+   Crown vassal count/limit. Save screenshots. Repeat after one day and
+   again after saving and reloading. Note the first point of divergence.
+   Preserve logs/error.log and logs/game.log before the next launch.
+
+Why the 0.1.14 title count differs
+In game/common/landed_titles/00_landed_titles.txt the e_britannia subtree
+has 7 kingdoms, 25 duchies, 93 counties and 307 baronies. All 432 IDs exist
+in history/titles/00_w20c_consolidated_title_history.txt. The 1901 record
+in 0.1.14 specified 431 direct links to e_britannia. Only b_london went
+through c_middlesex. Removing the unsupported barony fields leaves 125
+direct links in this set (7 kingdoms, 25 duchies, 93 counties). Of the 432,
+81 are vacant, Victoria holds 7 and 110 other people hold 344. Only 43 of
+those people hold a county or duchy in this set. A whole-file search also
+counts 34 titles elsewhere and 40 custom family titles with that liege
+in the original 1901 data.
+
+Vanilla puts d_northern_isles under k_norway, outside the 432. The mod sets
+both its liege and de_jure_liege to k_scotland on both dates. The descriptor
+replaces title history while retaining vanilla landed-title definitions.
+Vanilla history/titles/k_england.txt uses unquoted liege = k_england for
+c_hertfordshire in 1066 and separate de_jure_liege and liege fields for
+c_hereford in 852. These examples support the syntax only.
+
+If a check fails
+If the date or monarch is wrong, verify the loaded descriptor and history
+errors first. If Suffolk is under Norfolk in 1901 but Victoria is the top
+ruler, record an indirect vassal. If Suffolk's holder has no liege, record
+independence. If only the preview differs, isolate the bookmark display.
+Check the first relevant history error before changing any title data.
+
+For a reproducible failure, repeat in a disposable copy with a fixed seed
+and debug mode (game/_commandline_options.info). The repository's temporary
+tools/probe/zz_w20c_probe.txt goes in common/on_action of that copy only.
+Look for W20C_PROBE BEGIN and END in the logs. A missing or incomplete
+trace is inconclusive. If the monarch's government differs from the feudal
+bookmark, inspect administrative family history entries c_nf_w20c_1901_190
+and c_nf_w20c_1929_059. Change one factor per run.

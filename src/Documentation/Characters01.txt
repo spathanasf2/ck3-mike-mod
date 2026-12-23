@@ -15,7 +15,7 @@ Gender is stated explicitly here; in CK3 history, female characters are marked f
 Ages are completed years on the exact bookmark date. Trait and skill values are CK3 gameplay interpretations, not historical measurements.
 Minor profiles and shared IDs established as minors receive no unsupported adult personality traits. Shared people use one static trait and skill set across both dates; date-specific life-stage changes remain future work. No DNA or cosmetic data is used by this roster audit.
 
-The count above is the 200-entry core roster for this bookmark date. The separately labeled supplemental entries at the end document selectable leaders added by exact-date title-holder corrections.
+The 200 core profiles and 6 supplemental profiles cover the dated roster. The 1901 bookmark offers 56 selectable slots. Immediate family fields summarize all coded links over a lifetime, including later births and marriages.
 Each profile resolves to an implemented CK3 character history ID. The historical house/family and verified family/social relationship fields distinguish sourced ties from CK3-only family groupings.
 Royal and princely members are assigned to historically documented houses. For ordinary public figures, an individual Roads to Power family grouping is a gameplay abstraction and does not claim noble descent.
 Direct kinship, marriages, and a small set of well-documented personal friendships are encoded in character history; political alliance, mentorship, and office succession are recorded separately in TitleSuccession.txt.
@@ -252,7 +252,7 @@ Gender: Male
 CK3 character ID: 1300000014
 CK3 culture key: castilian
 Historical house/family: House of Bourbon, Spanish branch
-Immediate family coded in CK3 history: father: Alfonso XII of Spain; mother: Maria Cristina of Austria
+Immediate family coded in CK3 history: father: Alfonso XII of Spain; mother: Maria Cristina of Austria; spouse(s): Victoria Eugenie of Battenberg; child(ren): Alfonso, Prince of Asturias / Infante Jaime of Spain / Beatriz, Infanta of Spain / Maria Cristina, Infanta of Spain / Infante Juan of Spain / Gonzalo, Infante of Spain
 Verified family/social relation: Alfonso XIII was the posthumous son of Alfonso XII and Maria Cristina; his mother served as regent until 17 May 1902.
 Role on 1901-01-01: King of Spain under the regency of his mother, Maria Cristina; personal rule began 1902-05-17
 Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
@@ -750,7 +750,7 @@ Gender: Male
 CK3 character ID: 1300000043
 CK3 culture key: danish
 Historical house/family: House of Glücksburg, Danish branch
-Immediate family coded in CK3 history: child(ren): George I of Greece, Frederik VIII of Denmark, Alexandra of Denmark, Maria Feodorovna
+Immediate family coded in CK3 history: spouse(s): Louise of Hesse-Kassel; child(ren): Frederik VIII of Denmark / Alexandra of Denmark / George I of Greece / Maria Feodorovna
 Verified family/social relation: Christian IX was father of Frederik VIII; Christian X was Frederik VIII’s son.
 Role on 1901-01-01: King of Denmark
 Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
@@ -939,7 +939,7 @@ Gender: Male
 CK3 character ID: 1300000054
 CK3 culture key: english
 Historical house/family: House of Saxe-Coburg-Gotha
-Immediate family coded in CK3 history: father: Prince Albert, Prince Consort; mother: Victoria; spouse(s): Alexandra of Denmark; child(ren): George, Duke of York; Princess Maud of Denmark
+Immediate family coded in CK3 history: father: Prince Albert, Prince Consort; mother: Victoria; spouse(s): Alexandra of Denmark; child(ren): Albert Victor, Duke of Clarence and Avondale / George V / Louise, Princess Royal / Victoria of Wales / Maud of Wales, Queen of Norway
 Verified family/social relation: Edward VII was Victoria’s son; George V was Edward VII’s son.
 Role on 1901-01-01: Prince of Wales and heir to the British throne on the start date; became king on 22 January
 Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
@@ -1215,7 +1215,7 @@ Gender: Male
 CK3 character ID: 1300000070
 CK3 culture key: german
 Historical house/family: House of Habsburg-Lorraine
-Immediate family coded in CK3 history: father: Archduke Karl Ludwig of Austria
+Immediate family coded in CK3 history: father: Archduke Karl Ludwig of Austria; mother: Maria Annunziata, Archduchess of Austria; spouse(s): Sophie Chotek; child(ren): Sophie, Princess of Hohenberg / Maximilian, Prince of Hohenberg / Ernst, Prince of Hohenberg
 Verified family/social relation: Franz Ferdinand was Franz Joseph’s nephew, the son of Franz Joseph’s brother Karl Ludwig.
 Role on 1901-01-01: Archduke of Austria and heir presumptive to the Habsburg throne
 Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
@@ -1233,7 +1233,7 @@ CK3 character ID: 1300000071
 CK3 culture key: german
 Culture review note: German-speaking Habsburg ruler; German is the CK3 proxy for Austrian identity.
 Historical house/family: House of Habsburg-Lorraine
-Immediate family coded in CK3 history: father: Archduke Franz Karl of Austria; mother: Archduchess Sophie of Bavaria
+Immediate family coded in CK3 history: father: Archduke Franz Karl of Austria; mother: Archduchess Sophie of Bavaria; spouse(s): Elisabeth, Empress of Austria; child(ren): Sophie Friederike, Archduchess of Austria / Gisela, Archduchess of Austria / Rudolf, Crown Prince of Austria / Marie Valerie, Archduchess of Austria
 Verified family/social relation: Franz Ferdinand was Franz Joseph’s nephew, the son of Franz Joseph’s brother Karl Ludwig.
 Role on 1901-01-01: Emperor of Austria and King of Hungary
 Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
@@ -1387,7 +1387,7 @@ Gender: Male
 CK3 character ID: 1300000080
 CK3 culture key: greek
 Historical house/family: House of Glücksburg, Greek branch
-Immediate family coded in CK3 history: father: Christian IX of Denmark; mother: Louise of Hesse-Kassel
+Immediate family coded in CK3 history: father: Christian IX of Denmark; mother: Louise of Hesse-Kassel; child(ren): Prince Andrew of Greece and Denmark
 Verified family/social relation: George I of Greece was a son of Christian IX.
 Role on 1901-01-01: King of Greece
 Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
@@ -2244,7 +2244,7 @@ Gender: Male
 CK3 character ID: 1300000130
 CK3 culture key: french
 Historical house/family: House of Saxe-Coburg-Gotha
-Immediate family coded in CK3 history: father: Leopold I of Belgium
+Immediate family coded in CK3 history: father: Leopold I of Belgium; child(ren): Stephanie, Crown Princess of Austria
 Verified family/social relation: Albert I was the son of Leopold II’s brother, Philippe, Count of Flanders.
 Role on 1901-01-01: King of the Belgians and sovereign of the Congo Free State
 Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
@@ -2638,7 +2638,7 @@ Gender: Male
 CK3 character ID: 1300000153
 CK3 culture key: russian
 Historical house/family: House of Romanov
-Immediate family coded in CK3 history: father: Alexander III of Russia; mother: Maria Feodorovna
+Immediate family coded in CK3 history: father: Alexander III of Russia; mother: Maria Feodorovna; spouse(s): Alexandra Feodorovna of Russia; child(ren): Olga Nikolaevna, Grand Duchess of Russia / Tatiana Nikolaevna, Grand Duchess of Russia / Maria Nikolaevna, Grand Duchess of Russia / Anastasia Nikolaevna, Grand Duchess of Russia / Alexei Nikolaevich, Tsarevich of Russia
 Verified family/social relation: Nicholas II was a grandson of Christian IX through his mother, Maria Feodorovna (Dagmar), but belonged dynastically to the Romanovs.
 Role on 1901-01-01: Emperor of Russia
 Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
@@ -2935,7 +2935,7 @@ Gender: Male
 CK3 character ID: 1300000170
 CK3 culture key: german
 Historical house/family: House of Hohenzollern
-Immediate family coded in CK3 history: father: Friedrich III of Germany; mother: Victoria, Princess Royal
+Immediate family coded in CK3 history: father: Friedrich III of Germany; mother: Victoria, Princess Royal; spouse(s): Irene of Hesse and by Rhine
 Verified family/social relation: Wilhelm II and Prince Henry of Prussia were brothers, sons of Friedrich III and Victoria, Princess Royal.
 Role on 1901-01-01: German prince and admiral in the Imperial German Navy
 Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
@@ -3261,7 +3261,7 @@ Gender: Male
 CK3 character ID: 1300000189
 CK3 culture key: italian
 Historical house/family: House of Savoy
-Immediate family coded in CK3 history: father: Umberto I of Italy; mother: Margherita of Savoy, Queen Mother of Italy; spouse(s): Elena of Montenegro, Queen of Italy
+Immediate family coded in CK3 history: father: Umberto I of Italy; mother: Margherita of Savoy, Queen Mother of Italy; spouse(s): Elena of Montenegro, Queen of Italy; child(ren): Umberto II of Italy
 Verified family/social relation: Victor Emmanuel III was the only child of Umberto I and Margherita of Savoy; his son Umberto II was heir. He married Elena of Montenegro in 1896.
 Role on 1901-01-01: King of Italy
 Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
@@ -3278,7 +3278,7 @@ Gender: Female
 CK3 character ID: 1300000190
 CK3 culture key: english
 Historical house/family: House of Hanover
-Immediate family coded in CK3 history: spouse(s): Prince Albert, Prince Consort; child(ren): Edward VII, Victoria, Princess Royal
+Immediate family coded in CK3 history: father: Edward, Duke of Kent; mother: Victoria, Duchess of Kent; spouse(s): Prince Albert, Prince Consort; child(ren): Victoria, Princess Royal / Edward VII / Alice, Grand Duchess of Hesse / Alfred, Duke of Edinburgh / Helena, Princess Christian of Schleswig-Holstein / Louise, Duchess of Argyll / Arthur, Duke of Connaught and Strathearn / Leopold, Duke of Albany / Beatrice, Princess Henry of Battenberg
 Role on 1901-01-01: Queen of the United Kingdom and Empress of India
 Faith/Rite (proposed CK3): Anglican Christianity / no direct base-game CK3 faith (historical church context, not a personal-observance claim)
 CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
@@ -3328,7 +3328,7 @@ Gender: Male
 CK3 character ID: 1300000193
 CK3 culture key: german
 Historical house/family: House of Hohenzollern
-Immediate family coded in CK3 history: father: Friedrich III of Germany; mother: Victoria, Princess Royal
+Immediate family coded in CK3 history: father: Friedrich III of Germany; mother: Victoria, Princess Royal; spouse(s): Augusta Victoria of Schleswig-Holstein
 Verified family/social relation: Wilhelm II and Prince Henry of Prussia were brothers, sons of Friedrich III and Victoria, Princess Royal.
 Role on 1901-01-01: German Emperor and King of Prussia
 Faith/Rite (proposed CK3): Lutheran Protestant Christianity / no direct base-game CK3 faith; broad Christian proxy
@@ -3483,8 +3483,11 @@ These real characters hold dated state or protected-state titles and are selecta
 ABDUR RAHMAN KHAN
 Born: 1844 (day and month uncertain; gameplay date uses 1844-01-01)
 Died: 1901-10-01
+Age on 1901-01-01: 57
+Gender: Male
 CK3 character ID: 1300000501
-CK3 culture key: pashtun
+CK3 culture key: afghan
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
 Role on 1901-01-01: Emir of Afghanistan
 Faith/Rite (proposed CK3): Sunni Islam / Hanafi Rite
 CK3 Faith ID: sunni; CK3 Rite: hanafi
@@ -3492,8 +3495,11 @@ CK3 Faith ID: sunni; CK3 Rite: hanafi
 SULTAN HASHIM OF BRUNEI
 Born: about 1825 (exact date uncertain; gameplay date uses 1825-01-01)
 Died: 1906-05-10
+Age on 1901-01-01: 76
+Gender: Male
 CK3 character ID: 1300000502
 CK3 culture key: malay
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
 Role on 1901-01-01: Sultan of Brunei under British protection
 Faith/Rite (proposed CK3): Sunni Islam / Shafi'i Rite
 CK3 Faith ID: sunni; CK3 Rite: shafii
@@ -3501,8 +3507,11 @@ CK3 Faith ID: sunni; CK3 Rite: shafii
 PRATAP SINGH OF JAMMU AND KASHMIR
 Born: 1848-07-18
 Died: 1925-09-23
+Age on 1901-01-01: 52
+Gender: Male
 CK3 character ID: 1300000503
 CK3 culture key: kashmiri
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
 Role on 1901-01-01: Maharaja of Jammu and Kashmir under British paramountcy
 Faith/Rite (proposed CK3): Hinduism / broad Smartism proxy; personal sect not established
 CK3 Faith ID: smartism; CK3 Rite: mainline
@@ -3510,8 +3519,11 @@ CK3 Faith ID: smartism; CK3 Rite: mainline
 THÀNH THÁI
 Born: 1879-03-14
 Died: 1954-03-20
+Age on 1901-01-01: 21
+Gender: Male
 CK3 character ID: 1300000504
 CK3 culture key: viet
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
 Role on 1901-01-01: Emperor of Annam under French protectorate
 Faith/Rite (proposed CK3): Confucianism / Daoxue Rite (court tradition proxy, not an assertion about personal observance)
 CK3 Faith ID: confucian_faith; CK3 Rite: daoxue
@@ -3519,22 +3531,25 @@ CK3 Faith ID: confucian_faith; CK3 Rite: daoxue
 NORODOM OF CAMBODIA
 Born: 1834-02-03
 Died: 1904-04-24
+Age on 1901-01-01: 66
+Gender: Male
 CK3 character ID: 1300000505
 CK3 culture key: khmer
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
 Role on 1901-01-01: King of Cambodia under French protectorate
 Faith/Rite (proposed CK3): Theravada Buddhism / Theravada Rite
 CK3 Faith ID: theravada_faith; CK3 Rite: theravada
 
 SUPPLEMENTAL BRITISH ROYAL FAMILY — NON-SELECTABLE CHARACTERS
-Alive on 1901-01-01: 69 added records. The core selectable roster remains 200.
+Alive on 1901-01-01: 69 of 115 added relatives.
 - Victoria of Hesse and by Rhine | born 1863-4-5 | died 1950-9-24 | age 37 | culture german | father 1300000513; mother 1300000512; spouse 1300000515 from 1884-4-30 | CK3 ID 1300000514
 - Louis of Battenberg, Marquess of Milford Haven | born 1854-5-24 | died 1921-9-11 | age 46 | culture german | father 1300000612; mother 1300000613; spouse 1300000514 from 1884-4-30 | CK3 ID 1300000515
 - Elisabeth Feodorovna of Russia | born 1864-11-1 | died 1918-7-18 | age 36 | culture german | father 1300000513; mother 1300000512; spouse 1300000517 from 1884-6-15 | CK3 ID 1300000516
-- Sergei Alexandrovich of Russia | born 1857-5-11 | died 1905-2-17 | age 43 | culture russian | spouse 1300000516 from 1884-6-15 | CK3 ID 1300000517
+- Sergei Alexandrovich of Russia | born 1857-5-11 | died 1905-2-17 | age 43 | culture russian | father 1300000681; mother 1300000682; spouse 1300000516 from 1884-6-15 | CK3 ID 1300000517
 - Irene of Hesse and by Rhine | born 1866-7-11 | died 1953-11-11 | age 34 | culture german | father 1300000513; mother 1300000512; spouse 1300000170 from 1888-5-24 | CK3 ID 1300000518
 - Ernest Louis, Grand Duke of Hesse | born 1868-11-25 | died 1937-10-9 | age 32 | culture german | father 1300000513; mother 1300000512; spouse 1300000520 from 1894-4-19 | CK3 ID 1300000519
 - Victoria Melita of Saxe-Coburg and Gotha | born 1876-11-25 | died 1936-3-2 | age 24 | culture german | father 1300000524; mother 1300000525; spouse 1300000519 from 1894-4-19 | CK3 ID 1300000520
-- Alexandra Feodorovna of Russia | born 1872-6-6 | died 1918-7-17 | age 28 | culture german | father 1300000513; mother 1300000512 | CK3 ID 1300000522
+- Alexandra Feodorovna of Russia | born 1872-6-6 | died 1918-7-17 | age 28 | culture german | father 1300000513; mother 1300000512; spouse 1300000153 from 1894-11-26 | CK3 ID 1300000522
 - Marie Alexandrovna, Duchess of Edinburgh | born 1853-10-17 | died 1920-10-24 | age 47 | culture russian | father 1300000681; mother 1300000682; spouse 1300000524 from 1874-1-23 | CK3 ID 1300000525
 - Alexandra of Saxe-Coburg and Gotha | born 1878-9-1 | died 1942-4-16 | age 22 | culture german | father 1300000524; mother 1300000525; spouse 1300000527 from 1896-4-20 | CK3 ID 1300000526
 - Ernst, Prince of Hohenlohe-Langenburg | born 1863-9-13 | died 1950-12-11 | age 37 | culture german | spouse 1300000526 from 1896-4-20 | CK3 ID 1300000527
@@ -3598,7 +3613,7 @@ Alive on 1901-01-01: 69 added records. The core selectable roster remains 200.
 - Prince Louis of Battenberg | born 1900-6-25 | died 1979-8-27 | age 0 | culture english | father 1300000515; mother 1300000514 | CK3 ID 1300000619
 
 SUPPLEMENTAL HABSBURG AND ROMANOV FAMILY — NON-SELECTABLE CHARACTERS
-Alive on 1901-1-1: 65 of 103 added family records. The dated core roster and bookmark selector counts are unchanged.
+Alive on 1901-01-01: 60 of 102 added relatives, including the extended Romanov branch below.
 
 HABSBURG FAMILY
 - Albrecht, Duke of Württemberg | born 1865-12-23 | died 1939-10-31 | age 35 | culture german | house house_w20c_wurttemberg | parents —/— | spouse 1300000670 from 1893-1-24 | CK3 ID 1300000671
@@ -3609,13 +3624,11 @@ HABSBURG FAMILY
 - Elisabeth Franziska, Archduchess of Austria | born 1892-1-27 | died 1930-1-29 | age 8 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000639
 - Elisabeth Marie, Archduchess of Austria | born 1883-9-2 | died 1963-3-16 | age 17 | culture german | house house_w20c_habsburg_lorraine | parents 1300000628/1300000629 | spouse — | CK3 ID 1300000631
 - Elisabeth Marie, Princess of Bavaria | born 1874-1-8 | died 1957-3-4 | age 26 | culture bavarian | house house_w20c_wittelsbach | parents 1300000632/1300000627 | spouse — | CK3 ID 1300000633
-- Elisabeth of Hesse and by Rhine | born 1895-3-11 | died 1903-11-16 | age 5 | culture german | house house_w20c_hesse_darmstadt | parents 1300000519/1300000520 | spouse — | CK3 ID 1300000601
 - Ferdinand Karl, Archduke of Austria | born 1868-12-27 | died 1915-3-12 | age 32 | culture german | house house_w20c_habsburg_lorraine | parents 1300000419/1300000650 | spouse — | CK3 ID 1300000668
 - Franz Karl Salvator, Archduke of Austria | born 1893-2-17 | died 1918-12-10 | age 7 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000640
 - Franz Salvator, Archduke of Austria-Tuscany | born 1866-8-21 | died 1939-4-20 | age 34 | culture german | house house_w20c_habsburg_tuscany | parents —/— | spouse 1300000638 from 1890-7-31 | CK3 ID 1300000637
 - Franziska Maria Anna, Princess of Hohenlohe | born 1897-6-21 | died 1989-7-12 | age 3 | culture german | house house_w20c_hohenlohe_waldenburg | parents —/— | spouse — | CK3 ID 1300000665
 - Georg, Prince of Bavaria | born 1880-4-2 | died 1943-5-31 | age 20 | culture bavarian | house house_w20c_wittelsbach | parents 1300000632/1300000627 | spouse — | CK3 ID 1300000635
-- George of Battenberg | born 1892-12-6 | died 1938-4-8 | age 8 | culture german | house house_w20c_battenberg | parents 1300000515/1300000514 | spouse — | CK3 ID 1300000615
 - Gertrud, Archduchess of Austria | born 1900-11-19 | died 1962-12-20 | age 0 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000644
 - Gisela, Archduchess of Austria | born 1856-7-12 | died 1932-7-27 | age 44 | culture german | house house_w20c_habsburg_lorraine | parents 1300000071/1300000625 | spouse 1300000632 from 1873-4-20 | CK3 ID 1300000627
 - Hedwig, Archduchess of Austria | born 1896-9-24 | died 1970-11-1 | age 4 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000642
@@ -3631,10 +3644,7 @@ HABSBURG FAMILY
 - Marie Henriette of Austria | born 1836-8-23 | died 1902-2-19 | age 64 | culture german | house house_w20c_habsburg_lorraine | parents —/— | spouse — | CK3 ID 1300000630
 - Marie Valerie, Archduchess of Austria | born 1868-4-22 | died 1924-9-6 | age 32 | culture german | house house_w20c_habsburg_lorraine | parents 1300000071/1300000625 | spouse 1300000637 from 1890-7-31 | CK3 ID 1300000638
 - Maximilian Eugen, Archduke of Austria | born 1895-4-13 | died 1952-1-19 | age 5 | culture german | house house_w20c_habsburg_lorraine | parents 1300000652/1300000653 | spouse — | CK3 ID 1300000655
-- Nadejda Mikhailovna de Torby | born 1896-3-28 | died 1963-1-22 | age 4 | culture russian | house house_w20c_de_torby | parents —/— | spouse — | CK3 ID 1300000616
 - Otto Franz, Archduke of Austria | born 1865-4-21 | died 1906-11-1 | age 35 | culture german | house house_w20c_habsburg_lorraine | parents 1300000419/1300000650 | spouse 1300000653 from 1886-10-2 | CK3 ID 1300000652
-- Prince Louis of Battenberg | born 1900-6-25 | died 1979-8-27 | age 0 | culture english | house house_w20c_battenberg | parents 1300000515/1300000514 | spouse — | CK3 ID 1300000619
-- Princess Louise of Battenberg | born 1889-7-13 | died 1965-3-7 | age 11 | culture english | house house_w20c_battenberg | parents 1300000515/1300000514 | spouse — | CK3 ID 1300000614
 - Sophie Chotek | born 1868-3-1 | died 1914-6-28 | age 32 | culture german | house house_w20c_chotek | parents —/— | spouse 1300000070 from 1900-7-1 | CK3 ID 1300000677
 - Stephanie, Crown Princess of Austria | born 1864-5-21 | died 1945-8-23 | age 36 | culture german | house house_w20c_scg_belgian | parents 1300000130/1300000630 | spouse 1300000628 from 1881-5-10 | CK3 ID 1300000629
 - Theodor Salvator, Archduke of Austria | born 1899-10-9 | died 1978-4-8 | age 1 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000643
@@ -3651,15 +3661,15 @@ ROMANOV FAMILY
 - Natalia Brasova | born 1880-6-27 | died 1952-1-26 | age 20 | culture russian | house house_w20c_cheremetevskaya | parents —/— | spouse — | CK3 ID 1300000702
 - Nikita Alexandrovich of Russia | born 1900-1-16 | died 1974-9-12 | age 0 | culture russian | house house_w20c_romanov | parents 1300000689/1300000686 | spouse — | CK3 ID 1300000693
 - Nikolai Kulikovsky | born 1881-11-5 | died 1958-8-11 | age 19 | culture russian | house house_w20c_kulikovsky | parents —/— | spouse — | CK3 ID 1300000705
-- Olga Alexandrovna of Russia | born 1882-6-13 | died 1960-11-24 | age 18 | culture russian | house house_w20c_romanov | parents 1300000441/1300000442 | spouse 1300000704 from 1901-8-9 | CK3 ID 1300000688
+- Olga Alexandrovna of Russia | born 1882-6-13 | died 1960-11-24 | age 18 | culture russian | house house_w20c_romanov | parents 1300000441/1300000442 | spouse — | CK3 ID 1300000688
 - Olga Nikolaevna, Grand Duchess of Russia | born 1895-11-15 | died 1918-7-17 | age 5 | culture russian | house house_w20c_romanov | parents 1300000153/1300000522 | spouse — | CK3 ID 1300000697
-- Peter, Duke of Oldenburg | born 1868-11-21 | died 1924-3-11 | age 32 | culture russian | house house_w20c_oldenburg | parents —/— | spouse 1300000688 from 1901-8-9 | CK3 ID 1300000704
+- Peter, Duke of Oldenburg | born 1868-11-21 | died 1924-3-11 | age 32 | culture russian | house house_w20c_oldenburg | parents —/— | spouse — | CK3 ID 1300000704
 - Tatiana Nikolaevna, Grand Duchess of Russia | born 1897-6-10 | died 1918-7-17 | age 3 | culture russian | house house_w20c_romanov | parents 1300000153/1300000522 | spouse — | CK3 ID 1300000698
 - Xenia Alexandrovna of Russia | born 1875-4-6 | died 1960-4-20 | age 25 | culture russian | house house_w20c_romanov | parents 1300000441/1300000442 | spouse 1300000689 from 1894-8-6 | CK3 ID 1300000686
 
 
 ROMANOV EXTENDED SUCCESSION BRANCH — NON-SELECTABLE CHARACTERS
-These close collateral relatives and the morganatic Paley branch are in-world family records, not bookmark choices. Of the 16 records added in this subsection, 12 are alive on 1901-01-01 and 10 on 1929-01-01. Paley identities begin on 18 August 1915.
+The 16 collateral relatives include the Paley branch. Twelve were alive on 1901-01-01 and nine on 1929-01-01. Paley identities begin on 18 August 1915.
 
 - Alexei Alexandrovich, Grand Duke of Russia | born 1850-1-14 | died 1908-11-27 | age 50 | culture russian | house house_w20c_romanov | parents 1300000681/1300000682 | spouse — | CK3 ID 1300000710
 - Andrei Vladimirovich, Grand Duke of Russia | born 1879-5-14 | died 1956-10-30 | age 21 | culture russian | house house_w20c_romanov | parents 1300000711/1300000712 | spouse — | CK3 ID 1300000716
@@ -3670,6 +3680,6 @@ These close collateral relatives and the morganatic Paley branch are in-world fa
 - Maria Pavlovna, Grand Duchess of Russia | born 1854-5-14 | died 1920-10-6 | age 46 | culture russian | house house_w20c_mecklenburg_schwerin | parents —/— | spouse 1300000711 from 1874-8-28 | CK3 ID 1300000712
 - Maria Pavlovna, Grand Duchess of Russia | born 1890-4-18 | died 1958-12-13 | age 10 | culture russian | house house_w20c_romanov | parents 1300000718/1300000719 | spouse — | CK3 ID 1300000720
 - Olga Valerianovna Karnovich | born 1865-12-14 | died 1929-11-2 | age 35 | culture russian | house house_w20c_karnovich | parents —/— | spouse — | CK3 ID 1300000722
-- Paul Alexandrovich, Grand Duke of Russia | born 1860-10-3 | died 1919-1-28 | age 40 | culture russian | house house_w20c_romanov | parents 1300000681/1300000682 | spouse 1300000719 from 1889-6-17; 1300000722 from 1902-10-10 | CK3 ID 1300000718
+- Paul Alexandrovich, Grand Duke of Russia | born 1860-10-3 | died 1919-1-28 | age 40 | culture russian | house house_w20c_romanov | parents 1300000681/1300000682 | spouse 1300000719 from 1889-6-17 | CK3 ID 1300000718
 - Vladimir Alexandrovich, Grand Duke of Russia | born 1847-4-22 | died 1909-2-17 | age 53 | culture russian | house house_w20c_romanov | parents 1300000681/1300000682 | spouse 1300000712 from 1874-8-28 | CK3 ID 1300000711
 - Vladimir von Pistohlkors | born 1897-1-9 | died 1918-7-18 | age 3 | culture russian | house house_w20c_karnovich | parents 1300000718/1300000722 | spouse — | CK3 ID 1300000723

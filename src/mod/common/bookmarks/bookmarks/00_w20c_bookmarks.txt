@@ -7,6 +7,8 @@
 	recommended = yes
 	character = {
 		name = "bookmark_w20c_1901_007"
+		dynasty_house = house_w20c_nassau_weilburg
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1817.07.24
 		title = d_luxembourg
@@ -19,6 +21,8 @@
 	}
 	character = {
 		name = "bookmark_w20c_1901_009"
+		dynasty_house = house_w20c_grimaldi
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1848.11.13
 		title = c_nf_w20c_1901_009
@@ -31,6 +35,8 @@
 	}
 	character = {
 		name = "bookmark_w20c_1901_010"
+		dynasty_house = house_w20c_obrenovic
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1876.08.14
 		title = k_serbia
@@ -43,6 +49,8 @@
 	}
 	character = {
 		name = "bookmark_w20c_1901_014"
+		dynasty_house = house_w20c_bourbon_spain
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1886.05.17
 		title = e_spain
@@ -55,6 +63,8 @@
 	}
 	character = {
 		name = "bookmark_w20c_1901_033"
+		dynasty_house = house_w20c_1901_033
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1849.05.03
 		title = c_nf_w20c_1901_033
@@ -75,6 +85,8 @@ bm_w20c_1901_europe_02 = {
 	weight = { value = 98 }
 	character = {
 		name = "bookmark_w20c_1901_040"
+		dynasty_house = house_w20c_braganza
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1863.09.28
 		title = k_portugal
@@ -87,6 +99,8 @@ bm_w20c_1901_europe_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_043"
+		dynasty_house = house_w20c_glucksburg_danish
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1818.04.08
 		title = k_denmark
@@ -99,18 +113,22 @@ bm_w20c_1901_europe_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_065"
+		dynasty_house = house_w20c_1901_065
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1850.11.06
 		title = c_nf_w20c_1901_065
 		history_id = 1300000065
 		government = administrative_government
-		culture = hungarian
+		culture = german
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 580 380 }
 		animation = personality_rational
 	}
 	character = {
 		name = "bookmark_w20c_1901_063"
+		dynasty_house = house_w20c_1901_063
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1849.11.07
 		title = c_nf_w20c_1901_063
@@ -123,6 +141,8 @@ bm_w20c_1901_europe_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_067"
+		dynasty_house = house_w20c_scg_bulgarian
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1861.02.26
 		title = k_bulgaria
@@ -143,18 +163,22 @@ bm_w20c_1901_europe_03 = {
 	weight = { value = 97 }
 	character = {
 		name = "bookmark_w20c_1901_071"
+		dynasty_house = house_w20c_habsburg_lorraine
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1830.08.18
 		title = k_austria
 		history_id = 1300000071
 		government = feudal_government
-		culture = hungarian
+		culture = german
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 580 380 }
 		animation = personality_rational
 	}
 	character = {
 		name = "bookmark_w20c_1901_073"
+		dynasty_house = house_w20c_1901_073
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1833.04.11
 		title = c_nf_w20c_1901_073
@@ -167,6 +191,8 @@ bm_w20c_1901_europe_03 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_080"
+		dynasty_house = house_w20c_glucksburg_greek
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1845.12.24
 		title = k_hellas
@@ -179,6 +205,8 @@ bm_w20c_1901_europe_03 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_087"
+		dynasty_house = house_w20c_1901_087
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1821.10.09
 		title = c_nf_w20c_1901_087
@@ -191,6 +219,8 @@ bm_w20c_1901_europe_03 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_095"
+		dynasty_house = house_w20c_1901_095
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1842.11.11
 		title = c_nf_w20c_1901_095
@@ -211,6 +241,8 @@ bm_w20c_1901_europe_04 = {
 	weight = { value = 96 }
 	character = {
 		name = "bookmark_w20c_1901_113"
+		dynasty_house = house_w20c_liechtenstein
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1840.10.05
 		title = c_nf_w20c_1901_113
@@ -223,6 +255,8 @@ bm_w20c_1901_europe_04 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_112"
+		dynasty_house = house_w20c_1901_112
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1827.08.22
 		title = c_nf_w20c_1901_112
@@ -235,6 +269,8 @@ bm_w20c_1901_europe_04 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_121"
+		dynasty_house = house_w20c_1901_121
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1843.06.08
 		title = c_nf_w20c_1901_121
@@ -247,6 +283,8 @@ bm_w20c_1901_europe_04 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_130"
+		dynasty_house = house_w20c_scg_belgian
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1835.04.09
 		title = k_lotharingia
@@ -259,6 +297,8 @@ bm_w20c_1901_europe_04 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_137"
+		dynasty_house = house_w20c_1901_137
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1832.09.24
 		title = c_nf_w20c_1901_137
@@ -279,6 +319,8 @@ bm_w20c_1901_europe_05 = {
 	weight = { value = 95 }
 	character = {
 		name = "bookmark_w20c_1901_153"
+		dynasty_house = house_w20c_romanov
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1868.05.18
 		title = e_russia
@@ -291,6 +333,8 @@ bm_w20c_1901_europe_05 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_154"
+		dynasty_house = house_w20c_1901_154
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1839.02.07
 		title = c_nf_w20c_1901_154
@@ -303,6 +347,8 @@ bm_w20c_1901_europe_05 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_155"
+		dynasty_house = house_w20c_bernadotte
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1829.01.21
 		title = k_sweden
@@ -315,6 +361,8 @@ bm_w20c_1901_europe_05 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_156"
+		dynasty_house = house_w20c_wittelsbach
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1848.04.27
 		title = k_bavaria
@@ -327,12 +375,14 @@ bm_w20c_1901_europe_05 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_158"
+		dynasty_house = house_w20c_1901_158
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1843.05.13
 		title = c_nf_w20c_1901_158
 		history_id = 1300000158
 		government = administrative_government
-		culture = french
+		culture = dutch
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 430 360 }
 		animation = personality_rational
@@ -347,6 +397,8 @@ bm_w20c_1901_europe_06 = {
 	weight = { value = 94 }
 	character = {
 		name = "bookmark_w20c_1901_159"
+		dynasty_house = house_w20c_1901_159
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1841.09.09
 		title = c_nf_w20c_1901_159
@@ -359,6 +411,8 @@ bm_w20c_1901_europe_06 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_164"
+		dynasty_house = house_w20c_1901_164
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1837.06.28
 		title = c_nf_w20c_1901_164
@@ -371,6 +425,8 @@ bm_w20c_1901_europe_06 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_167"
+		dynasty_house = house_w20c_1901_167
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1846.12.02
 		title = c_nf_w20c_1901_167
@@ -383,6 +439,8 @@ bm_w20c_1901_europe_06 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_174"
+		dynasty_house = house_w20c_1901_174
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1830.02.03
 		title = c_nf_w20c_1901_174
@@ -395,6 +453,8 @@ bm_w20c_1901_europe_06 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_189"
+		dynasty_house = house_w20c_savoy
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1869.11.11
 		title = e_italy
@@ -415,6 +475,8 @@ bm_w20c_1901_europe_07 = {
 	weight = { value = 93 }
 	character = {
 		name = "bookmark_w20c_1901_190"
+		dynasty_house = house_w20c_hanover_british
+		dynasty_splendor_level = 1
 		type = female
 		birth = 1819.05.24
 		title = e_britannia
@@ -427,6 +489,8 @@ bm_w20c_1901_europe_07 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_193"
+		dynasty_house = house_w20c_hohenzollern
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1859.01.27
 		title = e_germany
@@ -439,6 +503,8 @@ bm_w20c_1901_europe_07 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_194"
+		dynasty_house = house_w20c_orange_nassau
+		dynasty_splendor_level = 1
 		type = female
 		birth = 1880.08.31
 		title = k_frisia
@@ -451,6 +517,8 @@ bm_w20c_1901_europe_07 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_196"
+		dynasty_house = house_w20c_wurttemberg
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1848.02.25
 		title = k_swabia
@@ -463,6 +531,8 @@ bm_w20c_1901_europe_07 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_058"
+		dynasty_house = house_w20c_1901_058
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1838.12.31
 		title = e_france
@@ -483,6 +553,8 @@ bm_w20c_1901_asia_01 = {
 	weight = { value = 92 }
 	character = {
 		name = "bookmark_w20c_1901_044"
+		dynasty_house = house_w20c_chakri
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1853.09.20
 		title = k_siam
@@ -495,18 +567,22 @@ bm_w20c_1901_asia_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_045"
+		dynasty_house = house_w20c_aisin_gioro
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1871.08.14
 		title = e_zhongyuan
 		history_id = 1300000403
 		government = feudal_government
-		culture = han
+		culture = jurchen
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 1080 430 }
 		animation = personality_rational
 	}
 	character = {
 		name = "bookmark_w20c_1901_051"
+		dynasty_house = house_w20c_1901_051
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1849.01.18
 		title = c_nf_w20c_1901_051
@@ -519,18 +595,22 @@ bm_w20c_1901_asia_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_081"
+		dynasty_house = house_w20c_1901_081
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1859.01.11
 		title = c_nf_w20c_1901_081
 		history_id = 1300000081
 		government = administrative_government
-		culture = hindustani
+		culture = english
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 900 560 }
 		animation = personality_rational
 	}
 	character = {
 		name = "bookmark_w20c_1901_084"
+		dynasty_house = house_w20c_tupou
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1874.07.18
 		title = c_nf_w20c_1901_084
@@ -551,6 +631,8 @@ bm_w20c_1901_asia_02 = {
 	weight = { value = 91 }
 	character = {
 		name = "bookmark_w20c_1901_090"
+		dynasty_house = house_w20c_yi
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1852.09.08
 		title = e_goryeo
@@ -563,6 +645,8 @@ bm_w20c_1901_asia_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_105"
+		dynasty_house = house_w20c_1901_105
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1841.10.16
 		title = c_nf_w20c_1901_105
@@ -575,6 +659,8 @@ bm_w20c_1901_asia_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_145"
+		dynasty_house = house_w20c_yamato
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1852.11.03
 		title = e_japan
@@ -595,6 +681,8 @@ bm_w20c_1901_middle_east_01 = {
 	weight = { value = 90 }
 	character = {
 		name = "bookmark_w20c_1901_001"
+		dynasty_house = house_w20c_muhammad_ali
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1874.07.14
 		title = k_egypt
@@ -607,6 +695,8 @@ bm_w20c_1901_middle_east_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_002"
+		dynasty_house = house_w20c_alaouite
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1878.02.24
 		title = k_maghreb
@@ -619,6 +709,8 @@ bm_w20c_1901_middle_east_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_004"
+		dynasty_house = house_w20c_osman
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1842.09.21
 		title = k_ottoman
@@ -631,6 +723,8 @@ bm_w20c_1901_middle_east_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_150"
+		dynasty_house = house_w20c_1901_150
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1840.06.11
 		title = c_nf_w20c_1901_150
@@ -643,6 +737,8 @@ bm_w20c_1901_middle_east_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_151"
+		dynasty_house = house_w20c_qajar
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1853.03.23
 		title = e_persia
@@ -663,6 +759,8 @@ bm_w20c_1901_africa_01 = {
 	weight = { value = 89 }
 	character = {
 		name = "bookmark_w20c_1901_139"
+		dynasty_house = house_w20c_1901_139
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1857.10.02
 		title = c_nf_w20c_1901_139
@@ -675,6 +773,8 @@ bm_w20c_1901_africa_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_146"
+		dynasty_house = house_w20c_solomonic
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1844.08.17
 		title = e_abyssinia
@@ -687,6 +787,8 @@ bm_w20c_1901_africa_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_161"
+		dynasty_house = house_w20c_1901_161
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1825.10.10
 		title = c_nf_w20c_1901_161
@@ -707,6 +809,8 @@ bm_w20c_1929_europe_01 = {
 	weight = { value = 99 }
 	character = {
 		name = "bookmark_w20c_1929_006"
+		dynasty_house = house_w20c_zogu
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1895.10.08
 		title = k_albania
@@ -719,6 +823,8 @@ bm_w20c_1929_europe_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_008"
+		dynasty_house = house_w20c_scg_belgian
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1875.04.08
 		title = k_lotharingia
@@ -731,6 +837,8 @@ bm_w20c_1929_europe_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_009"
+		dynasty_house = house_w20c_karadjordjevic
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1888.12.16
 		title = k_serbia
@@ -743,6 +851,8 @@ bm_w20c_1929_europe_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_010"
+		dynasty_house = house_w20c_kountouriotis
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1855.04.09
 		title = k_hellas
@@ -755,6 +865,8 @@ bm_w20c_1929_europe_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_011"
+		dynasty_house = house_w20c_bourbon_spain
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1886.05.17
 		title = e_spain
@@ -775,6 +887,8 @@ bm_w20c_1929_europe_02 = {
 	weight = { value = 98 }
 	character = {
 		name = "bookmark_w20c_1929_015"
+		dynasty_house = house_w20c_1929_015
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1866.12.06
 		title = c_nf_w20c_1929_015
@@ -787,6 +901,8 @@ bm_w20c_1929_europe_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_016"
+		dynasty_house = house_w20c_1929_016
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1874.08.10
 		title = k_lithuania
@@ -799,6 +915,8 @@ bm_w20c_1929_europe_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_017"
+		dynasty_house = house_w20c_1929_017
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1873.04.15
 		title = c_nf_w20c_1929_017
@@ -811,6 +929,8 @@ bm_w20c_1929_europe_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_020"
+		dynasty_house = house_w20c_1929_020
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1862.09.19
 		title = c_nf_w20c_1929_020
@@ -823,6 +943,8 @@ bm_w20c_1929_europe_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_022"
+		dynasty_house = house_w20c_1929_022
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1886.03.22
 		title = k_esthonia
@@ -843,18 +965,22 @@ bm_w20c_1929_europe_03 = {
 	weight = { value = 97 }
 	character = {
 		name = "bookmark_w20c_1929_021"
+		dynasty_house = house_w20c_1929_021
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1883.04.16
 		title = c_nf_w20c_1929_021
 		history_id = 1300000221
 		government = administrative_government
-		culture = french
+		culture = lithuanian
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 400 400 }
 		animation = personality_rational
 	}
 	character = {
 		name = "bookmark_w20c_1929_026"
+		dynasty_house = house_w20c_1929_026
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1883.07.29
 		title = c_nf_w20c_1929_026
@@ -867,6 +993,8 @@ bm_w20c_1929_europe_03 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_029"
+		dynasty_house = house_w20c_scg_bulgarian
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1894.01.30
 		title = k_bulgaria
@@ -879,6 +1007,8 @@ bm_w20c_1929_europe_03 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_036"
+		dynasty_house = house_w20c_glucksburg_danish
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1870.09.26
 		title = k_denmark
@@ -891,6 +1021,8 @@ bm_w20c_1929_europe_03 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_041"
+		dynasty_house = house_w20c_1929_041
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1870.12.14
 		title = c_nf_w20c_1929_041
@@ -911,6 +1043,8 @@ bm_w20c_1929_europe_04 = {
 	weight = { value = 96 }
 	character = {
 		name = "bookmark_w20c_1929_045"
+		dynasty_house = house_w20c_1929_045
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1864.08.23
 		title = c_nf_w20c_1929_045
@@ -923,6 +1057,8 @@ bm_w20c_1929_europe_04 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_055"
+		dynasty_house = house_w20c_1929_055
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1866.01.03
 		title = c_nf_w20c_1929_055
@@ -935,6 +1071,8 @@ bm_w20c_1929_europe_04 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_057"
+		dynasty_house = house_w20c_1929_057
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1863.08.01
 		title = e_france
@@ -947,6 +1085,8 @@ bm_w20c_1929_europe_04 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_059"
+		dynasty_house = house_w20c_windsor_british
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1865.06.03
 		title = e_britannia
@@ -959,6 +1099,8 @@ bm_w20c_1929_europe_04 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_065"
+		dynasty_house = house_w20c_bernadotte
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1858.06.16
 		title = k_sweden
@@ -979,6 +1121,8 @@ bm_w20c_1929_europe_05 = {
 	weight = { value = 95 }
 	character = {
 		name = "bookmark_w20c_1929_067"
+		dynasty_house = house_w20c_1929_067
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1871.08.12
 		title = k_livonia
@@ -991,6 +1135,8 @@ bm_w20c_1929_europe_05 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_069"
+		dynasty_house = house_w20c_glucksburg_norwegian
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1872.08.03
 		title = k_norway
@@ -1003,6 +1149,8 @@ bm_w20c_1929_europe_05 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_071"
+		dynasty_house = house_w20c_1929_071
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1870.07.28
 		title = c_nf_w20c_1929_071
@@ -1015,6 +1163,8 @@ bm_w20c_1929_europe_05 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_073"
+		dynasty_house = house_w20c_1929_073
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1876.05.18
 		title = c_nf_w20c_1929_073
@@ -1027,6 +1177,8 @@ bm_w20c_1929_europe_05 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_080"
+		dynasty_house = house_w20c_1929_080
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1867.12.01
 		title = k_poland
@@ -1047,6 +1199,8 @@ bm_w20c_1929_europe_06 = {
 	weight = { value = 94 }
 	character = {
 		name = "bookmark_w20c_1929_081"
+		dynasty_house = house_w20c_miklas
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1872.10.15
 		title = k_austria
@@ -1059,6 +1213,8 @@ bm_w20c_1929_europe_06 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_082"
+		dynasty_house = house_w20c_1929_082
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1874.10.08
 		title = c_nf_w20c_1929_082
@@ -1071,6 +1227,8 @@ bm_w20c_1929_europe_06 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_084"
+		dynasty_house = house_w20c_1929_084
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1873.01.08
 		title = c_nf_w20c_1929_084
@@ -1083,6 +1241,8 @@ bm_w20c_1929_europe_06 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_091"
+		dynasty_house = house_w20c_1929_091
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1895.12.14
 		title = c_nf_w20c_1929_091
@@ -1095,6 +1255,8 @@ bm_w20c_1929_europe_06 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_092"
+		dynasty_house = house_w20c_1929_092
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1887.02.17
 		title = c_nf_w20c_1929_092
@@ -1115,6 +1277,8 @@ bm_w20c_1929_europe_07 = {
 	weight = { value = 93 }
 	character = {
 		name = "bookmark_w20c_1929_095"
+		dynasty_house = house_w20c_1929_126
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1875.11.19
 		title = e_russia
@@ -1127,6 +1291,8 @@ bm_w20c_1929_europe_07 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_097"
+		dynasty_house = house_w20c_1929_097
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1869.01.22
 		title = c_nf_w20c_1929_097
@@ -1139,6 +1305,8 @@ bm_w20c_1929_europe_07 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_101"
+		dynasty_house = house_w20c_1929_101
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1882.02.03
 		title = c_nf_w20c_1929_101
@@ -1151,18 +1319,22 @@ bm_w20c_1929_europe_07 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_108"
+		dynasty_house = house_w20c_1929_108
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1872.05.12
 		title = c_nf_w20c_1929_108
 		history_id = 1300000308
 		government = administrative_government
-		culture = french
+		culture = slovien
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 400 400 }
 		animation = personality_rational
 	}
 	character = {
 		name = "bookmark_w20c_1929_109"
+		dynasty_house = house_w20c_1929_109
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1883.05.31
 		title = k_finland
@@ -1183,6 +1355,8 @@ bm_w20c_1929_europe_08 = {
 	weight = { value = 92 }
 	character = {
 		name = "bookmark_w20c_1929_114"
+		dynasty_house = house_w20c_grimaldi
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1870.07.12
 		title = c_nf_w20c_1929_114
@@ -1195,6 +1369,8 @@ bm_w20c_1929_europe_08 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_124"
+		dynasty_house = house_w20c_hohenzollern_sig
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1921.10.25
 		title = k_dacia
@@ -1207,6 +1383,8 @@ bm_w20c_1929_europe_08 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_128"
+		dynasty_house = house_w20c_1929_128
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1868.06.18
 		title = k_hungary
@@ -1219,6 +1397,8 @@ bm_w20c_1929_europe_08 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_143"
+		dynasty_house = house_w20c_1929_143
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1874.09.18
 		title = c_nf_w20c_1929_143
@@ -1231,6 +1411,8 @@ bm_w20c_1929_europe_08 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_147"
+		dynasty_house = house_w20c_1929_147
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1847.10.02
 		title = e_germany
@@ -1251,6 +1433,8 @@ bm_w20c_1929_europe_09 = {
 	weight = { value = 91 }
 	character = {
 		name = "bookmark_w20c_1929_159"
+		dynasty_house = house_w20c_1929_159
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1860.08.20
 		title = c_nf_w20c_1929_159
@@ -1263,6 +1447,8 @@ bm_w20c_1929_europe_09 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_173"
+		dynasty_house = house_w20c_1929_173
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1867.08.03
 		title = c_nf_w20c_1929_173
@@ -1275,6 +1461,8 @@ bm_w20c_1929_europe_09 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_182"
+		dynasty_house = house_w20c_1929_182
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1876.11.24
 		title = c_nf_w20c_1929_182
@@ -1287,6 +1475,8 @@ bm_w20c_1929_europe_09 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_183"
+		dynasty_house = house_w20c_1901_188
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1850.03.07
 		title = k_bohemia
@@ -1299,6 +1489,8 @@ bm_w20c_1929_europe_09 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_184"
+		dynasty_house = house_w20c_1929_184
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1889.02.09
 		title = c_nf_w20c_1929_184
@@ -1319,6 +1511,8 @@ bm_w20c_1929_europe_10 = {
 	weight = { value = 90 }
 	character = {
 		name = "bookmark_w20c_1929_187"
+		dynasty_house = house_w20c_savoy
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1869.11.11
 		title = e_italy
@@ -1331,6 +1525,8 @@ bm_w20c_1929_europe_10 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_193"
+		dynasty_house = house_w20c_1929_193
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1880.06.06
 		title = c_nf_w20c_1929_193
@@ -1343,6 +1539,8 @@ bm_w20c_1929_europe_10 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_142"
+		dynasty_house = house_w20c_1929_142
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1869.11.24
 		title = k_portugal
@@ -1363,8 +1561,10 @@ bm_w20c_1929_asia_01 = {
 	weight = { value = 89 }
 	character = {
 		name = "bookmark_w20c_1929_005"
+		dynasty_house = house_w20c_bolkiah
+		dynasty_splendor_level = 1
 		type = male
-		birth = 1913.08.22
+		birth = 1913.09.02
 		title = k_brunei
 		history_id = 1300000205
 		government = feudal_government
@@ -1375,6 +1575,8 @@ bm_w20c_1929_asia_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_025"
+		dynasty_house = house_w20c_nguyen
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1913.10.22
 		title = k_viet
@@ -1387,6 +1589,8 @@ bm_w20c_1929_asia_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_035"
+		dynasty_house = house_w20c_1929_035
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1887.10.31
 		title = e_zhongyuan
@@ -1399,6 +1603,8 @@ bm_w20c_1929_asia_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_074"
+		dynasty_house = house_w20c_yamato
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1901.04.29
 		title = e_japan
@@ -1411,6 +1617,8 @@ bm_w20c_1929_asia_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_079"
+		dynasty_house = house_w20c_johor
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1873.09.17
 		title = c_nf_w20c_1929_079
@@ -1431,18 +1639,22 @@ bm_w20c_1929_asia_02 = {
 	weight = { value = 88 }
 	character = {
 		name = "bookmark_w20c_1929_096"
+		dynasty_house = house_w20c_1929_096
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1856.04.26
 		title = c_nf_w20c_1929_096
 		history_id = 1300000296
 		government = administrative_government
-		culture = english
+		culture = irish
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 1370 805 }
 		animation = personality_rational
 	}
 	character = {
 		name = "bookmark_w20c_1929_116"
+		dynasty_house = house_w20c_dogra
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1895.09.23
 		title = k_kashmir
@@ -1455,6 +1667,8 @@ bm_w20c_1929_asia_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_117"
+		dynasty_house = house_w20c_wadiyar
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1884.06.04
 		title = k_karnata
@@ -1467,11 +1681,13 @@ bm_w20c_1929_asia_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_130"
+		dynasty_house = house_w20c_asaf_jahi
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1886.04.06
 		title = c_nf_w20c_1929_130
 		history_id = 1300000330
-		government = feudal_government
+		government = administrative_government
 		culture = telugu
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 910 620 }
@@ -1479,6 +1695,8 @@ bm_w20c_1929_asia_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_155"
+		dynasty_house = house_w20c_chakri
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1893.11.08
 		title = k_siam
@@ -1499,18 +1717,22 @@ bm_w20c_1929_asia_03 = {
 	weight = { value = 87 }
 	character = {
 		name = "bookmark_w20c_1929_168"
+		dynasty_house = house_w20c_khun_lo
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1885.06.14
 		title = k_lhomon
 		history_id = 1300000368
 		government = feudal_government
-		culture = french
+		culture = tai
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 1060 570 }
 		animation = personality_rational
 	}
 	character = {
 		name = "bookmark_w20c_1929_169"
+		dynasty_house = house_w20c_sisowath
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1875.12.27
 		title = k_chenla
@@ -1523,6 +1745,8 @@ bm_w20c_1929_asia_03 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_174"
+		dynasty_house = house_w20c_1929_174
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1883.04.15
 		title = c_nf_w20c_1929_174
@@ -1535,18 +1759,22 @@ bm_w20c_1929_asia_03 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_165"
+		dynasty_house = house_w20c_tupou
+		dynasty_splendor_level = 1
 		type = female
 		birth = 1900.03.13
 		title = c_nf_w20c_1929_165
 		history_id = 1300000365
 		government = administrative_government
-		culture = papuan
+		culture = malay
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 1350 730 }
 		animation = personality_rational
 	}
 	character = {
 		name = "bookmark_w20c_1929_179"
+		dynasty_house = house_w20c_1929_179
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1880.01.25
 		title = c_nf_w20c_1929_179
@@ -1567,6 +1795,8 @@ bm_w20c_1929_asia_04 = {
 	weight = { value = 86 }
 	character = {
 		name = "bookmark_w20c_1929_178"
+		dynasty_house = house_w20c_1929_178
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1863.06.22
 		title = c_nf_w20c_1929_178
@@ -1587,6 +1817,8 @@ bm_w20c_1929_middle_east_01 = {
 	weight = { value = 85 }
 	character = {
 		name = "bookmark_w20c_1929_001"
+		dynasty_house = house_w20c_saud
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1875.01.15
 		title = k_arabia
@@ -1599,6 +1831,8 @@ bm_w20c_1929_middle_east_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_003"
+		dynasty_house = house_w20c_hashemite
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1882.02.02
 		title = c_nf_w20c_1929_003
@@ -1611,6 +1845,8 @@ bm_w20c_1929_middle_east_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_013"
+		dynasty_house = house_w20c_barakzai
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1892.06.01
 		title = k_kabulistan
@@ -1623,18 +1859,22 @@ bm_w20c_1929_middle_east_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_031"
+		dynasty_house = house_w20c_1929_031
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1885.04.16
 		title = k_syria
 		history_id = 1300000231
 		government = feudal_government
-		culture = french
+		culture = levantine
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 750 470 }
 		animation = personality_rational
 	}
 	character = {
 		name = "bookmark_w20c_1929_052"
+		dynasty_house = house_w20c_hashemite
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1885.05.20
 		title = k_mesopotamia
@@ -1655,6 +1895,8 @@ bm_w20c_1929_middle_east_02 = {
 	weight = { value = 84 }
 	character = {
 		name = "bookmark_w20c_1929_056"
+		dynasty_house = house_w20c_muhammad_ali
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1868.03.26
 		title = k_egypt
@@ -1667,6 +1909,8 @@ bm_w20c_1929_middle_east_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_131"
+		dynasty_house = house_w20c_1929_131
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1877.04.04
 		title = c_nf_w20c_1929_131
@@ -1679,6 +1923,8 @@ bm_w20c_1929_middle_east_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_134"
+		dynasty_house = house_w20c_alaouite
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1909.08.10
 		title = k_maghreb
@@ -1691,6 +1937,8 @@ bm_w20c_1929_middle_east_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_138"
+		dynasty_house = house_w20c_1929_138
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1881.05.19
 		title = k_anatolia
@@ -1703,6 +1951,8 @@ bm_w20c_1929_middle_east_02 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_160"
+		dynasty_house = house_w20c_pahlavi
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1878.03.15
 		title = e_persia
@@ -1723,6 +1973,8 @@ bm_w20c_1929_middle_east_03 = {
 	weight = { value = 83 }
 	character = {
 		name = "bookmark_w20c_1929_196"
+		dynasty_house = house_w20c_hamidaddin
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1869.06.18
 		title = k_yemen
@@ -1743,6 +1995,8 @@ bm_w20c_1929_africa_01 = {
 	weight = { value = 82 }
 	character = {
 		name = "bookmark_w20c_1929_046"
+		dynasty_house = house_w20c_solomonic
+		dynasty_splendor_level = 1
 		type = female
 		birth = 1876.04.29
 		title = e_abyssinia
@@ -1755,6 +2009,8 @@ bm_w20c_1929_africa_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_088"
+		dynasty_house = house_w20c_1929_088
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1866.04.06
 		title = c_nf_w20c_1929_088
@@ -1767,18 +2023,22 @@ bm_w20c_1929_africa_01 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_104"
+		dynasty_house = house_w20c_al_busaid
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1879.08.26
 		title = d_zanzibar
 		history_id = 1300000304
 		government = feudal_government
-		culture = swahili
+		culture = bedouin
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 850 680 }
 		animation = personality_rational
 	}
 	character = {
 		name = "bookmark_w20c_1929_177"
+		dynasty_house = house_w20c_solomonic
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1892.07.23
 		title = c_nf_w20c_1929_177
@@ -1799,6 +2059,8 @@ bm_w20c_1901_asia_03 = {
 	weight = { value = 88 }
 	character = {
 		name = "bookmark_w20c_1901_0502"
+		dynasty_house = house_w20c_bolkiah
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1825.01.01
 		title = k_brunei
@@ -1811,6 +2073,8 @@ bm_w20c_1901_asia_03 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_0503"
+		dynasty_house = house_w20c_dogra
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1848.07.18
 		title = k_kashmir
@@ -1823,6 +2087,8 @@ bm_w20c_1901_asia_03 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_0504"
+		dynasty_house = house_w20c_nguyen
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1879.03.14
 		title = k_viet
@@ -1835,6 +2101,8 @@ bm_w20c_1901_asia_03 = {
 	}
 	character = {
 		name = "bookmark_w20c_1901_0505"
+		dynasty_house = house_w20c_norodom
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1834.02.03
 		title = k_chenla
@@ -1855,12 +2123,14 @@ bm_w20c_1901_middle_east_02 = {
 	weight = { value = 87 }
 	character = {
 		name = "bookmark_w20c_1901_0501"
+		dynasty_house = house_w20c_barakzai
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1844.01.01
 		title = k_kabulistan
 		history_id = 1300000501
 		government = feudal_government
-		culture = pashtun
+		culture = afghan
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 800 460 }
 		animation = personality_rational
@@ -1875,6 +2145,8 @@ bm_w20c_1929_europe_11 = {
 	weight = { value = 80 }
 	character = {
 		name = "bookmark_w20c_1929_0500"
+		dynasty_house = house_w20c_haab
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1865.08.08
 		title = k_switzerland
@@ -1887,6 +2159,8 @@ bm_w20c_1929_europe_11 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_0506"
+		dynasty_house = house_w20c_held
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1868.06.06
 		title = k_bavaria
@@ -1899,6 +2173,8 @@ bm_w20c_1929_europe_11 = {
 	}
 	character = {
 		name = "bookmark_w20c_1929_0507"
+		dynasty_house = house_w20c_bolz
+		dynasty_splendor_level = 1
 		type = male
 		birth = 1881.12.15
 		title = k_swabia

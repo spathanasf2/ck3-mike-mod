@@ -1,9 +1,15 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version: 0.1.14
-Research baseline: 19 December 2026; CK3 1.21.2 is the current research target
-Project status: 0.1.14 adds 103 Habsburg and Romanov family records and corrects the Russian imperial family links while carrying forward the 0.1.13 British royal expansion. The Habsburg-Lorraine, Hohenberg, Habsburg-Tuscany, Bourbon-Parma, Romanov, Brasov, and Kulikovsky house distinctions now appear in CK3 character history. The 1901 direct e_britannia liege assignments from 0.1.12 remain in the files, but the user reports that the game still displayed British rulers as unorganized/independent. That issue is deferred for a later runtime-focused pass; this family release makes no further vassal changes. CK3 could not be launched in the workspace, so displayed vassalage and the capital UI remain unconfirmed. Historical county/barony ownership and disputed borders remain open. The vanilla title set has no U.S. state title, so the Philippine k_lusung/k_kabisay-an kingdoms remain an explicit authority exception until the project permits its own U.S. administration title.
+Document version 0.1.15
+Test build CK3 1.21.2 (Florin), Steam on Windows
+
+CURRENT STATUS — 23 December 2026
+The packaged 1901 and 1929 starts completed history setup. Title order proved decisive. Assigning the higher titles first put the sampled counties under the intended monarch without changing either start date. See BritishPlaytest.txt and PlaytestResults.txt for the evidence and remaining campaign checks.
+
+The current roster includes 688 named historical characters and 9,440 provisional map rulers. The 32 scenarios contain 56 and 82 cards respectively, covering 136 distinct leaders. See CharacterAudit.txt for the current figures. The next pass should test British succession on death plus day-one and save/reload behavior, followed by the county map and a constitutional monarchy prototype. The global vision remains in scope.
+
+The original milestone notes below retain their historical counts, assumptions and reports of untested builds. The 0.1.15 changelog and test results supersede earlier status reports.
 
 1. PROJECT OVERVIEW
 
@@ -128,10 +134,8 @@ Declare mod dependencies only after each feature has a defined requirement. Wher
 
    Status: macro title holders, selected family-title lieges, names, and faith references were statically corrected in earlier versions. The 0.1.11 status only established that many British and global title chains eventually reached a held ancestor; it did not prove that the ruler’s immediate liege matched the requested authority. Version 0.1.12 addresses Victoria’s 1901 realm in numbered step 1.2. The 1929 Irish Free State remains a separate Crown personal-union representation. Historical border placement and the global county/barony political crosswalk remain open. k_lusung and k_kabisay-an remain the documented Philippines authority exception because no U.S. title exists in the supplied vanilla/DLC set.
 
-1.2. Make every 1901 British Isles title subject directly to Queen Victoria.
-   The 0.1.11 audit followed title chains to an empire. That was not enough: the user reported that British rulers still appeared independent, so this version treats the immediate `liege` field as the acceptance target. Using the supplied `landed_titles(5).zip`, the `e_britannia` de jure tree contains 432 child title IDs: 7 kingdoms, 25 duchies, 93 counties, and 307 baronies. In the 1901.1.1 history block for each child title, set actual `liege = e_britannia`. Preserve every `holder` and every `de_jure_liege`; the de jure map stays nested while actual allegiance is flattened to Victoria’s Crown. `e_britannia` remains independent and held by Victoria (character 1300000190). No 1929 British title history is changed in this focused test.
-
-   Static acceptance checks: all 432 IDs exist in the supplied vanilla/DLC landed-title tree and in the mod title-history file; each has a 1901.1.1 block with direct `liege = e_britannia`; no 1901 holder or `de_jure_liege` changed; Victoria’s character is alive and holds the empire title. In-game acceptance checks: start the 1901 bookmark, inspect the realm tree and the direct liege shown for rulers across kingdom, duchy, county, and barony tiers, confirm no British Isles landed ruler is independent, save/reload, and inspect logs. Check the direct-vassal count and performance because this deliberately creates a flat Crown hierarchy. Do not apply the same rule to 1929 or other regions until this runtime test succeeds. The workspace has no CK3 executable, so this release can only complete the static checks.
+1.2. Check British rule in each start.
+   The 1901 build loads the Crown before its dependents. CK3 controls barony allegiance through counties. Earlier attempts to assign every barony directly failed in the engine. In 1929 keep the historical title model under review, especially the separate Irish title and its common monarch. Re-run the county checks after each change.
 
 2. Establish and integrate with the target environment.
    Record the installed game version/checksum, mod root, active DLC, launcher settings, actual map extent, and relevant local game files. Compare the installed version to the 1.21.2 research baseline. If it differs, update the technical plan before relying on file syntax or IDs. Preserve a clean reference copy of files used for comparisons.
