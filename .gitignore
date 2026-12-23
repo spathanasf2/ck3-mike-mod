@@ -1,0 +1,6 @@
+/20th_Century_Wars_v0.1.14/
+/releases/
+/build/
+__pycache__/
+*.py[cod]
+.venv/

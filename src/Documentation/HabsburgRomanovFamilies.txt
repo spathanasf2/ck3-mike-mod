@@ -1,0 +1,27 @@
+﻿THE WARS OF THE 20TH CENTURY
+HABSBURG AND ROMANOV FAMILY IMPLEMENTATION RECORD
+Version: 0.1.14
+
+SCOPE
+This pass adds the close family circles needed to make the Austrian imperial succession and the Romanov household legible at the 1901 and 1929 starts. The family members are historical CK3 characters with dated birth and death, culture, Faith, house, parent links, and marriages where documented. The 200-person dated core rosters and all bookmark selector slots remain unchanged.
+
+HOUSE AND SUCCESSION DISTINCTIONS
+The reigning Habsburg line remains House of Habsburg-Lorraine. Franz Ferdinand's marriage to Sophie Chotek was morganatic; their three children are assigned to the separate House of Hohenberg and are not coded as eligible heirs to the imperial crown. Archduke Ferdinand Karl left the Habsburg house after his marriage to Berta Czuber became known and uses the name and house of Burg from 1911. The Tuscan branch is represented as a distinct house within the Habsburg-Lorraine dynasty. Zita remains Bourbon-Parma by birth, while her children belong to Habsburg-Lorraine. Gisela's children belong to the Bavarian Wittelsbach house.
+
+The Romanov core retains Nicholas II, Alexander III, and Maria Feodorovna. Maria Feodorovna is restored to her birth House of Glücksburg, and her marriage to Alexander III is encoded. The earlier file incorrectly listed Marie Alexandrovna, Duchess of Edinburgh, as a child of Alexander III and Maria Feodorovna. Her actual parents are Alexander II and Empress Maria Alexandrovna; that family link is corrected. Alexandra Feodorovna remains in her Hesse-Darmstadt birth house, while the children of Nicholas II and Alexandra are Romanov. Xenia's seven children are attached to Xenia and Alexander Mikhailovich. Mikhail's son George is kept in the separate House of Brasov because of the morganatic status of that branch. Olga's children are in the Kulikovsky house; her 1901 marriage to Peter of Oldenburg is ended before her 1916 marriage to Nikolai Kulikovsky. The collateral succession branches of Alexander II's sons Alexei, Vladimir, and Paul are also included. Vladimir's full five-child branch is linked. Paul's first marriage to Alexandra of Greece and later morganatic marriage to Olga Karnovich are dated; their Paley children change from the temporary maternal-family house to House of Paley on the documented 1915 grant.
+
+HABSBURG FAMILY RECORDS
+- Franz Joseph and Elisabeth: all four children are represented. Their daughter Gisela, her husband Leopold of Bavaria, and their four children are linked. Their son Rudolf, his wife Stephanie, and their daughter Elisabeth Marie are linked. Marie Valerie and Franz Salvator are linked to all ten of their children.
+- Karl Ludwig's three marriages are dated. The family includes Franz Ferdinand, Otto Franz, Ferdinand Karl, Margarethe Sophie, and the two daughters of his third marriage, Maria Annunziata and Elisabeth Amalie.
+- Otto Franz and Maria Josepha are parents of Karl I and Maximilian Eugen. Karl I and Zita are parents of all eight children, including posthumous daughter Elisabeth. Maximilian Eugen, Franziska, and their two sons are included.
+- Franz Joseph's siblings Maximilian, Ludwig Viktor, and Karl Ludwig are connected to their parents. Maximilian's marriage to Charlotte of Belgium is represented.
+- Franz Ferdinand's wife and three Hohenberg children are included. Their separate house records the historical succession exclusion rather than implying a Habsburg claim.
+
+ROMANOV FAMILY RECORDS
+- The line from Alexander II and Maria Alexandrovna to Alexander III, his siblings Marie and Sergei, and Nicholas II's household is connected. The four children of Nicholas and Alexandra are represented alongside Alexei.
+- The Alexander III and Maria Feodorovna household includes the previously missing siblings of Nicholas II: Alexander, George, Xenia, Mikhail, and Olga.
+- Xenia and Alexander Mikhailovich are linked to their seven children. Mikhail and Natalia Brasova are linked to George Brasov. Olga Alexandrovna's two marriages, their annulment/change, and her two sons are dated.
+- Birth and death dates use the Gregorian calendar, matching the rest of this mod. The 1901 and 1929 rosters list only relatives alive on the exact bookmark date; later births remain in character history and appear after the game advances. The possible marriage of Grand Duke Alexei Alexandrovich to Alexandra Zhukovskaya is intentionally omitted because the evidence is disputed.
+
+IMPLEMENTATION BOUNDARY
+No character DNA, appearance, map geometry, sovereign title holder, vassal hierarchy, title succession, or bookmark selector was changed in this pass. These 103 additional family characters use default CK3 appearance generation and receive no invented personality traits, skills, or modifiers. The families are in-world historical records, not new playable bookmark starts. Static structure and reference checks were run; the CK3 launcher was unavailable, so in-game dynasty panels and relationship icons remain unverified.

@@ -1,0 +1,7 @@
+﻿bm_group_w20c_1901 = {
+	default_start_date = 1901.1.1
+}
+
+bm_group_w20c_1929 = {
+	default_start_date = 1929.1.1
+}

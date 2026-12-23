@@ -1,0 +1,3675 @@
+﻿THE WARS OF THE 20TH CENTURY
+CHARACTER RESEARCH — 1901 BOOKMARK
+
+Bookmark date: 1901-01-01
+Count: 200
+Dates are Gregorian and written YYYY-MM-DD. Age is completed years on the bookmark date. The roster is alphabetized by displayed name.
+Trait IDs are existing CK3 IDs found in the supplied trait definitions. Skill values are proposed gameplay translations on the CK3 0–35 scale, not historical measurements.
+Modifier IDs are listed for every person. “none” means no supplied permanent character modifier was a historically sound match; short-lived activity and event effects were not treated as personal qualities.
+
+Faith/Rite note: CK3 1.20+ stores a character Faith separately from an optional Rite. Every custom character now has a valid base-game Faith ID, and only compatible specific Rites are set. CK3 has no direct base-game faith for modern Protestant denominations, secular identities, or the Baháʼí Faith; where needed, the text identifies a broad Christian, cultural, or historical-background proxy rather than claiming personal belief. These proxies are gameplay scaffolding, not assertions about observance.
+
+
+Character histories in the mod are synchronized to these entries. Each profile names its CK3 character ID.
+Gender is stated explicitly here; in CK3 history, female characters are marked female = yes and male is the default.
+Ages are completed years on the exact bookmark date. Trait and skill values are CK3 gameplay interpretations, not historical measurements.
+Minor profiles and shared IDs established as minors receive no unsupported adult personality traits. Shared people use one static trait and skill set across both dates; date-specific life-stage changes remain future work. No DNA or cosmetic data is used by this roster audit.
+
+The count above is the 200-entry core roster for this bookmark date. The separately labeled supplemental entries at the end document selectable leaders added by exact-date title-holder corrections.
+Each profile resolves to an implemented CK3 character history ID. The historical house/family and verified family/social relationship fields distinguish sourced ties from CK3-only family groupings.
+Royal and princely members are assigned to historically documented houses. For ordinary public figures, an individual Roads to Power family grouping is a gameplay abstraction and does not claim noble descent.
+Direct kinship, marriages, and a small set of well-documented personal friendships are encoded in character history; political alliance, mentorship, and office succession are recorded separately in TitleSuccession.txt.
+
+ABBAS II
+Born: 1874-07-14
+Died: 1944-12-19
+Age on 1901-01-01: 26
+Gender: Male
+CK3 character ID: 1300000001
+CK3 culture key: egyptian
+Historical house/family: House of Muhammad Ali
+Immediate family coded in CK3 history: father: Tewfik Pasha
+Verified family/social relation: Abbas II and Fuad I were from the same ruling house; Fuad’s father Ismail was Abbas’s grandfather.
+Role on 1901-01-01: Khedive of Egypt
+Faith/Rite (proposed CK3): Sunni Islam / Hanafi Rite (regional/state proxy)
+CK3 Faith ID: sunni; CK3 Rite: hanafi
+Trait IDs: ambitious, diplomat, administrator
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 16 | stewardship 14 | intrigue 12 | learning 13 | prowess 7
+
+ABDELAZIZ OF MOROCCO
+Born: 1878-02-24
+Died: 1943-06-10
+Age on 1901-01-01: 22
+Gender: Male
+CK3 character ID: 1300000002
+CK3 culture key: maghrebi
+Historical house/family: Alaouite Dynasty
+Immediate family coded in CK3 history: father: Hassan I of Morocco
+Verified family/social relation: Abdelaziz and Yusuf were sons of Hassan I; Mohammed V was Yusuf’s son.
+Role on 1901-01-01: Sultan of Morocco
+Faith/Rite (proposed CK3): Sunni Islam / Maliki Rite (regional proxy)
+CK3 Faith ID: sunni; CK3 Rite: maliki
+Trait IDs: curious, ambitious, impatient
+Modifier IDs: none
+Skills (proposed): diplomacy 17 | martial 13 | stewardship 15 | intrigue 11 | learning 13 | prowess 10
+
+ABDUL BAHA
+Born: 1844-05-23
+Died: 1921-11-28
+Age on 1901-01-01: 56
+Gender: Male
+CK3 character ID: 1300000003
+CK3 culture key: persian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Head of the Baháʼí Faith and religious leader in Ottoman Palestine
+Faith/Rite (proposed CK3): Baháʼí Faith / no direct vanilla CK3 equivalent (documented identity)
+CK3 Faith ID: shia; CK3 Rite: mainline rite selected by CK3
+Trait IDs: compassionate, humble, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 11 | stewardship 15 | intrigue 15 | learning 12 | prowess 6
+
+ABDÜLHAMID II
+Born: 1842-09-21
+Died: 1918-02-10
+Age on 1901-01-01: 58
+Gender: Male
+CK3 character ID: 1300000004
+CK3 culture key: turkish
+Historical house/family: House of Osman
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Abdülmecid I and Tirimüjgan Kadın. He had a large imperial household with several consorts and children; the current game history does not represent that household.
+Verified family/social relation: Abdülhamid II was deposed in 1909; the Ottoman sultanate was abolished in 1922.
+Role on 1901-01-01: Sultan of the Ottoman Empire
+Faith/Rite (proposed CK3): Sunni Islam / Hanafi Rite (regional/state proxy)
+CK3 Faith ID: sunni; CK3 Rite: hanafi
+Trait IDs: paranoid, cautious_leader, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 17 | stewardship 15 | intrigue 11 | learning 12 | prowess 7
+
+ABRAHAM KUYPER
+Born: 1837-10-29
+Died: 1920-11-08
+Age on 1901-01-01: 63
+Gender: Male
+CK3 character ID: 1300000005
+CK3 culture key: dutch
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Dutch theologian, journalist, and Anti-Revolutionary Party leader
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (documented Reformed theology)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: zealous, ambitious, erudite
+Modifier IDs: none
+Skills (proposed): diplomacy 11 | martial 8 | stewardship 9 | intrigue 13 | learning 25 | prowess 6
+
+ADMIRAL TŌGŌ HEIHACHIRŌ
+Born: 1848-01-27
+Died: 1934-05-30
+Age on 1901-01-01: 52
+Gender: Male
+CK3 character ID: 1300000006
+CK3 culture key: japanese
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Japanese admiral and senior naval officer
+Faith/Rite (proposed CK3): Shinto / no specific rite assigned (Japanese cultural proxy; personal practice not asserted)
+CK3 Faith ID: shinto_faith; CK3 Rite: shinto
+Trait IDs: strategist, brave, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 9 | martial 23 | stewardship 14 | intrigue 10 | learning 8 | prowess 13
+
+ADOLPHE, GRAND DUKE OF LUXEMBOURG
+Born: 1817-07-24
+Died: 1905-11-17
+Age on 1901-01-01: 83
+Gender: Male
+CK3 character ID: 1300000007
+CK3 culture key: german
+Historical house/family: House of Nassau-Weilburg
+Immediate family coded in CK3 history: child(ren): William IV, Grand Duke of Luxembourg
+Historically researched immediate family: Parents: William, Duke of Nassau, and Princess Louise. He was widowed from Elisabeth Mikhailovna and was married to Adelheid-Marie of Anhalt-Dessau; William IV of Luxembourg (also in the roster) was his son.
+Verified family/social relation: Adolphe was Charlotte’s grandfather; William IV and his daughters Marie-Adélaïde and Charlotte carried the Luxembourg succession.
+Role on 1901-01-01: Grand Duke of Luxembourg
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: patient, just, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 15 | stewardship 15 | intrigue 8 | learning 11 | prowess 7
+
+AGA KHAN III
+Born: 1877-11-02
+Died: 1957-07-11
+Age on 1901-01-01: 23
+Gender: Male
+CK3 character ID: 1300000008
+CK3 culture key: gujarati
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Imam of the Nizari Ismaili community and South Asian Muslim leader
+Faith/Rite (proposed CK3): Shia Islam / Ismaili Rite (office/community affiliation)
+CK3 Faith ID: shia; CK3 Rite: ismaili
+Trait IDs: diplomat, zealous, gregarious
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 17 | stewardship 17 | intrigue 14 | learning 11 | prowess 10
+
+ALBERT I, PRINCE OF MONACO
+Born: 1848-11-13
+Died: 1922-06-26
+Age on 1901-01-01: 52
+Gender: Male
+CK3 character ID: 1300000009
+CK3 culture key: french
+Historical house/family: House of Grimaldi
+Immediate family coded in CK3 history: child(ren): Louis II of Monaco
+Verified family/social relation: Louis II was Albert I’s son and successor in Monaco.
+Role on 1901-01-01: Prince of Monaco
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (Monaco Catholic context; personal observance not asserted)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: erudite, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 16 | stewardship 18 | intrigue 11 | learning 10 | prowess 6
+
+ALEXANDER I OF SERBIA
+Born: 1876-08-14
+Died: 1903-06-11
+Age on 1901-01-01: 24
+Gender: Male
+CK3 character ID: 1300000010
+CK3 culture key: serbian
+Historical house/family: House of Obrenović
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Milan I and Natalija Obrenović. Married Draga Mašin in 1900; they had no children.
+Verified family/social relation: Alexander I of Serbia was killed in 1903; this is separate from the Karađorđević Alexander who ruled in 1929.
+Role on 1901-01-01: King of Serbia
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: arrogant, ambitious, reckless
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 15 | stewardship 15 | intrigue 13 | learning 13 | prowess 10
+
+ALEXANDER KUROPATKIN
+Born: 1848-03-29
+Died: 1925-01-16
+Age on 1901-01-01: 52
+Gender: Male
+CK3 character ID: 1300000011
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian Minister of War
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: cautious_leader, strategist, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 13 | stewardship 15 | intrigue 13 | learning 15 | prowess 7
+
+ALEXANDER POPOV
+Born: 1859-03-16
+Died: 1906-01-13
+Age on 1901-01-01: 41
+Gender: Male
+CK3 character ID: 1300000012
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian physicist and radio pioneer
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diligent, erudite, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 7 | stewardship 9 | intrigue 13 | learning 27 | prowess 2
+
+ALEXANDRE MILLERAND
+Born: 1859-02-10
+Died: 1943-04-07
+Age on 1901-01-01: 41
+Gender: Male
+CK3 character ID: 1300000013
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French socialist deputy and lawyer
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: ambitious, diplomat, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 17 | martial 8 | stewardship 10 | intrigue 11 | learning 16 | prowess 6
+
+ALFONSO XIII
+Born: 1886-05-17
+Died: 1941-02-28
+Age on 1901-01-01: 14
+Gender: Male
+CK3 character ID: 1300000014
+CK3 culture key: castilian
+Historical house/family: House of Bourbon, Spanish branch
+Immediate family coded in CK3 history: father: Alfonso XII of Spain; mother: Maria Cristina of Austria
+Verified family/social relation: Alfonso XIII was the posthumous son of Alfonso XII and Maria Cristina; his mother served as regent until 17 May 1902.
+Role on 1901-01-01: King of Spain under the regency of his mother, Maria Cristina; personal rule began 1902-05-17
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: none (minor; no adult personality traits assigned)
+Modifier IDs: none
+Skills (proposed): diplomacy 7 | martial 7 | stewardship 7 | intrigue 7 | learning 7 | prowess 7
+
+ALFRED DEAKIN
+Born: 1856-08-03
+Died: 1919-10-07
+Age on 1901-01-01: 44
+Gender: Male
+CK3 character ID: 1300000015
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: First Attorney-General of the Commonwealth of Australia, sworn in on 1 January 1901
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diplomat, patient, ambitious
+Modifier IDs: none
+Skills (proposed): diplomacy 9 | martial 25 | stewardship 11 | intrigue 9 | learning 10 | prowess 13
+
+ALFRED DREYFUS
+Born: 1859-10-09
+Died: 1935-07-12
+Age on 1901-01-01: 41
+Gender: Male
+CK3 character ID: 1300000016
+CK3 culture key: ashkenazi
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French army officer seeking retrial after his pardon
+Faith/Rite (proposed CK3): Judaism / Rabbinism Rite (Jewish communal identity; practice not asserted)
+CK3 Faith ID: rabbinic_faith; CK3 Rite: rabbinism
+Trait IDs: honest, patient, brave
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 22 | stewardship 12 | intrigue 12 | learning 8 | prowess 14
+
+ANNA PAVLOVA
+Born: 1881-02-12
+Died: 1931-01-23
+Age on 1901-01-01: 19
+Gender: Female
+CK3 character ID: 1300000017
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian ballet dancer with the Imperial Mariinsky Theatre
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diligent, patient, gregarious
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 8 | stewardship 8 | intrigue 13 | learning 21 | prowess 4
+
+ANNIE BESANT
+Born: 1847-10-01
+Died: 1933-09-20
+Age on 1901-01-01: 53
+Gender: Female
+CK3 character ID: 1300000018
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Theosophist and social reformer active in Britain and India
+Faith/Rite (proposed CK3): Theosophy / no direct vanilla CK3 equivalent (documented movement; personal faith not translated)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: zealous, diligent, gregarious
+Modifier IDs: none
+Skills (proposed): diplomacy 17 | martial 10 | stewardship 14 | intrigue 14 | learning 15 | prowess 4
+
+ANTON CHEKHOV
+Born: 1860-01-29
+Died: 1904-07-15
+Age on 1901-01-01: 40
+Gender: Male
+CK3 character ID: 1300000019
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian playwright and short-story writer
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: compassionate, patient, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 7 | stewardship 8 | intrigue 11 | learning 24 | prowess 2
+
+ANTONIO GAUDÍ
+Born: 1852-06-25
+Died: 1926-06-10
+Age on 1901-01-01: 48
+Gender: Male
+CK3 character ID: 1300000020
+CK3 culture key: catalan
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Catalan architect
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diligent, erudite, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 8 | stewardship 10 | intrigue 13 | learning 21 | prowess 2
+
+ANTONIO MAURA
+Born: 1853-05-02
+Died: 1925-12-13
+Age on 1901-01-01: 47
+Gender: Male
+CK3 character ID: 1300000021
+CK3 culture key: castilian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Spanish Conservative politician and member of Parliament
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diplomat, ambitious, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 9 | stewardship 14 | intrigue 16 | learning 12 | prowess 6
+
+ARTHUR BALFOUR
+Born: 1848-07-25
+Died: 1930-03-19
+Age on 1901-01-01: 52
+Gender: Male
+CK3 character ID: 1300000022
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: First Lord of the Treasury and leader of the British House of Commons
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diplomat, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 13 | stewardship 15 | intrigue 15 | learning 16 | prowess 3
+
+ARTHUR CONAN DOYLE
+Born: 1859-05-22
+Died: 1930-07-07
+Age on 1901-01-01: 41
+Gender: Male
+CK3 character ID: 1300000023
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: British physician and writer
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diligent, brave, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 8 | stewardship 11 | intrigue 9 | learning 24 | prowess 5
+
+ARTURO TOSCANINI
+Born: 1867-03-25
+Died: 1957-01-16
+Age on 1901-01-01: 33
+Gender: Male
+CK3 character ID: 1300000024
+CK3 culture key: italian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Italian conductor at La Scala
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: stubborn, diligent, impatient
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 6 | stewardship 10 | intrigue 10 | learning 20 | prowess 3
+
+AUGUST BEBEL
+Born: 1840-02-22
+Died: 1913-08-13
+Age on 1901-01-01: 60
+Gender: Male
+CK3 character ID: 1300000025
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: German Social Democratic Party leader and Reichstag member
+Faith/Rite (proposed CK3): No personal faith assigned — publicly secular/atheist; CK3 has no direct secular faith equivalent (secular socialist public position)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: ambitious, zealous, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 12 | stewardship 14 | intrigue 13 | learning 14 | prowess 5
+
+AUGUSTE LUMIÈRE
+Born: 1862-10-19
+Died: 1954-04-10
+Age on 1901-01-01: 38
+Gender: Male
+CK3 character ID: 1300000026
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French motion-picture inventor and industrialist
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diligent, erudite, curious
+Modifier IDs: none
+Skills (proposed): diplomacy 19 | martial 11 | stewardship 14 | intrigue 13 | learning 12 | prowess 4
+
+AUGUSTE RODIN
+Born: 1840-11-12
+Died: 1917-11-17
+Age on 1901-01-01: 60
+Gender: Male
+CK3 character ID: 1300000027
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French sculptor
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diligent, patient, arrogant
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 4 | stewardship 12 | intrigue 12 | learning 22 | prowess 4
+
+AUROBINDO GHOSE
+Born: 1872-08-15
+Died: 1950-12-05
+Age on 1901-01-01: 28
+Gender: Male
+CK3 character ID: 1300000028
+CK3 culture key: bengali
+Culture review note: Bengali family and mother tongue; Bengali CK3 culture.
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Indian educator and civil servant in Baroda
+Faith/Rite (proposed CK3): Hinduism / no specific rite assigned (documented Hindu philosophical context)
+CK3 Faith ID: smartism; CK3 Rite: mainline rite selected by CK3
+Trait IDs: zealous, erudite, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 11 | martial 9 | stewardship 11 | intrigue 11 | learning 26 | prowess 3
+
+BADEN-POWELL, ROBERT
+Born: 1857-02-22
+Died: 1941-01-08
+Age on 1901-01-01: 43
+Gender: Male
+CK3 character ID: 1300000029
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: British Army officer serving in the Second Boer War
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: brave, organizer, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 11 | martial 24 | stewardship 11 | intrigue 13 | learning 10 | prowess 15
+
+BAL GANGADHAR TILAK
+Born: 1856-07-23
+Died: 1920-08-01
+Age on 1901-01-01: 44
+Gender: Male
+CK3 character ID: 1300000030
+CK3 culture key: marathi
+Culture review note: Marathi language and Maharashtrian identity; Marathi CK3 culture.
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Indian nationalist politician and journalist
+Faith/Rite (proposed CK3): Hinduism / broad CK3 Smartism proxy; personal sect not established
+CK3 Faith ID: smartism; CK3 Rite: mainline rite selected by CK3
+Trait IDs: brave, zealous, ambitious
+Modifier IDs: none
+Skills (proposed): diplomacy 13 | martial 6 | stewardship 12 | intrigue 14 | learning 23 | prowess 3
+
+BEATRICE WEBB
+Born: 1858-01-22
+Died: 1943-04-30
+Age on 1901-01-01: 42
+Gender: Female
+CK3 character ID: 1300000031
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: British social reformer and political economist
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diligent, erudite, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 10 | stewardship 10 | intrigue 13 | learning 18 | prowess 6
+
+BÉLA BARTÓK
+Born: 1881-03-25
+Died: 1945-09-26
+Age on 1901-01-01: 19
+Gender: Male
+CK3 character ID: 1300000032
+CK3 culture key: hungarian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Hungarian composer and pianist
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diligent, erudite, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 8 | stewardship 11 | intrigue 13 | learning 24 | prowess 5
+
+BERNHARD VON BÜLOW
+Born: 1849-05-03
+Died: 1929-10-28
+Age on 1901-01-01: 51
+Gender: Male
+CK3 character ID: 1300000033
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Bernhard Ernst von Bülow and Louise Victorine Rücker. Married Maria Beccadelli di Bologna in 1886; the couple had no children.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Chancellor of the German Empire
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: ambitious, diplomat, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 22 | martial 11 | stewardship 15 | intrigue 15 | learning 14 | prowess 3
+
+BRAM STOKER
+Born: 1847-11-08
+Died: 1912-04-20
+Age on 1901-01-01: 53
+Gender: Male
+CK3 character ID: 1300000034
+CK3 culture key: irish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Irish novelist and theatre manager in London
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diligent, lifestyle_poet, gregarious
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 8 | stewardship 8 | intrigue 14 | learning 24 | prowess 4
+
+CAMILLE PISSARRO
+Born: 1830-07-10
+Died: 1903-11-13
+Age on 1901-01-01: 70
+Gender: Male
+CK3 character ID: 1300000035
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Impressionist painter based in France
+Faith/Rite (proposed CK3): No personal faith assigned; Jewish background noted (no secular CK3 equivalent) (Jewish background and secular public position)
+CK3 Faith ID: rabbinic_faith; CK3 Rite: rabbinism
+Trait IDs: patient, humble, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 5 | stewardship 8 | intrigue 12 | learning 23 | prowess 6
+
+CAMILLE SAINT-SAËNS
+Born: 1835-10-09
+Died: 1921-12-16
+Age on 1901-01-01: 65
+Gender: Male
+CK3 character ID: 1300000036
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French composer, organist, and pianist
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: erudite, diligent, gregarious
+Modifier IDs: none
+Skills (proposed): diplomacy 13 | martial 7 | stewardship 12 | intrigue 13 | learning 21 | prowess 3
+
+CARL JUNG
+Born: 1875-07-26
+Died: 1961-06-06
+Age on 1901-01-01: 25
+Gender: Male
+CK3 character ID: 1300000037
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Swiss physician beginning psychiatric work at Burghölzli
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: erudite, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 13 | martial 7 | stewardship 10 | intrigue 11 | learning 27 | prowess 5
+
+CARL LUEGER
+Born: 1844-10-24
+Died: 1910-03-10
+Age on 1901-01-01: 56
+Gender: Male
+CK3 character ID: 1300000038
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Mayor of Vienna
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (documented Catholic political identity)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: ambitious, arbitrary, deceitful
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 11 | stewardship 16 | intrigue 15 | learning 16 | prowess 7
+
+CARL NIELSEN
+Born: 1865-06-09
+Died: 1931-10-03
+Age on 1901-01-01: 35
+Gender: Male
+CK3 character ID: 1300000039
+CK3 culture key: danish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Danish composer and conductor
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: patient, diligent, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 13 | martial 4 | stewardship 9 | intrigue 10 | learning 22 | prowess 4
+
+CARLOS I OF PORTUGAL
+Born: 1863-09-28
+Died: 1908-02-01
+Age on 1901-01-01: 37
+Gender: Male
+CK3 character ID: 1300000040
+CK3 culture key: portuguese
+Historical house/family: House of Braganza
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: King Luís I and Maria Pia of Savoy. Married Amélie of Orléans; they had three children, including Luís Filipe and Manuel.
+Verified family/social relation: Carlos I’s son Manuel II succeeded him in 1908 and was the last Portuguese king.
+Role on 1901-01-01: King of Portugal
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: gregarious, erudite, ambitious
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 16 | stewardship 15 | intrigue 11 | learning 10 | prowess 8
+
+CECIL RHODES
+Born: 1853-07-05
+Died: 1902-03-26
+Age on 1901-01-01: 47
+Gender: Male
+CK3 character ID: 1300000041
+CK3 culture key: english
+Culture review note: English-born British imperial figure; English CK3 culture.
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Former Cape Colony prime minister and mining magnate
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: ambitious, avaricious, callous
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 10 | stewardship 14 | intrigue 13 | learning 12 | prowess 5
+
+CHARLES RENNIE MACKINTOSH
+Born: 1868-06-07
+Died: 1928-12-10
+Age on 1901-01-01: 32
+Gender: Male
+CK3 character ID: 1300000042
+CK3 culture key: scottish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Scottish architect and designer
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: architect, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 6 | stewardship 12 | intrigue 13 | learning 22 | prowess 6
+
+CHRISTIAN IX OF DENMARK
+Born: 1818-04-08
+Died: 1906-01-29
+Age on 1901-01-01: 82
+Gender: Male
+CK3 character ID: 1300000043
+CK3 culture key: danish
+Historical house/family: House of Glücksburg, Danish branch
+Immediate family coded in CK3 history: child(ren): George I of Greece, Frederik VIII of Denmark, Alexandra of Denmark, Maria Feodorovna
+Verified family/social relation: Christian IX was father of Frederik VIII; Christian X was Frederik VIII’s son.
+Role on 1901-01-01: King of Denmark
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: patient, just, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 12 | stewardship 12 | intrigue 10 | learning 8 | prowess 8
+
+CHULALONGKORN
+Born: 1853-09-20
+Died: 1910-10-23
+Age on 1901-01-01: 47
+Gender: Male
+CK3 character ID: 1300000044
+CK3 culture key: tai
+Historical house/family: Chakri Dynasty
+Immediate family coded in CK3 history: child(ren): Prajadhipok
+Verified family/social relation: Prajadhipok was a son of Chulalongkorn and succeeded his brother Vajiravudh in 1925.
+Role on 1901-01-01: King of Siam
+Faith/Rite (proposed CK3): Buddhism / Theravada Rite (Siamese Buddhist royal context)
+CK3 Faith ID: theravada_faith; CK3 Rite: theravada
+Trait IDs: administrator, diplomat, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 17 | martial 15 | stewardship 14 | intrigue 10 | learning 12 | prowess 6
+
+CIXI, EMPRESS DOWAGER
+Born: 1835-11-29
+Died: 1908-11-15
+Age on 1901-01-01: 65
+Gender: Female
+CK3 character ID: 1300000045
+CK3 culture key: jurchen
+Culture review note: Manchu identity; CK3 has no modern Manchu key, so Jurchen is the historical Tungusic proxy.
+Historical house/family: Yehe Nara clan
+Immediate family coded in CK3 history: father: Huizheng
+Verified family/social relation: Maternal aunt of the Guangxu Emperor: her younger sister Wanzhen was his mother. The Palace Museum (National Palace Museum, Taiwan) identifies Wanzhen as Cixi’s sister and principal wife of Yixuan.
+Role on 1901-01-01: De facto leader of the Qing court while Guangxu remained the formal emperor
+Faith/Rite (proposed CK3): Confucianism / Daoxue Rite (regional/court proxy; personal practice not established)
+CK3 Faith ID: confucian_faith; CK3 Rite: daoxue
+Trait IDs: ambitious, patient, arbitrary
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 16 | stewardship 18 | intrigue 14 | learning 13 | prowess 7
+
+CLARA ZETKIN
+Born: 1857-07-05
+Died: 1933-06-20
+Age on 1901-01-01: 43
+Gender: Female
+CK3 character ID: 1300000046
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: German socialist and women’s-rights organizer
+Faith/Rite (proposed CK3): No personal faith assigned — publicly secular/atheist; CK3 has no direct secular faith equivalent (secular socialist public position)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: brave, zealous, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 8 | stewardship 10 | intrigue 11 | learning 19 | prowess 6
+
+CLAUDE MONET
+Born: 1840-11-14
+Died: 1926-12-05
+Age on 1901-01-01: 60
+Gender: Male
+CK3 character ID: 1300000047
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French Impressionist painter
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: patient, diligent, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 5 | stewardship 9 | intrigue 11 | learning 20 | prowess 4
+
+DADABHAI NAOROJI
+Born: 1825-09-04
+Died: 1917-06-30
+Age on 1901-01-01: 75
+Gender: Male
+CK3 character ID: 1300000048
+CK3 culture key: parsi
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Indian nationalist and former British Member of Parliament
+Faith/Rite (proposed CK3): Zoroastrianism / Mazdayasna tradition (documented Parsi identity)
+CK3 Faith ID: mazdayasna; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diligent, honest, diplomat
+Modifier IDs: none
+Skills (proposed): diplomacy 17 | martial 12 | stewardship 14 | intrigue 11 | learning 19 | prowess 4
+
+DAVID HILBERT
+Born: 1862-01-23
+Died: 1943-02-14
+Age on 1901-01-01: 38
+Gender: Male
+CK3 character ID: 1300000049
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: German mathematician at the University of Göttingen
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: erudite, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 13 | martial 9 | stewardship 12 | intrigue 10 | learning 24 | prowess 5
+
+DMITRI MENDELEEV
+Born: 1834-02-08
+Died: 1907-02-02
+Age on 1901-01-01: 66
+Gender: Male
+CK3 character ID: 1300000050
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian chemist and government scientific adviser
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: erudite, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 9 | stewardship 11 | intrigue 11 | learning 26 | prowess 6
+
+EDMUND BARTON
+Born: 1849-01-18
+Died: 1920-01-07
+Age on 1901-01-01: 51
+Gender: Male
+CK3 character ID: 1300000051
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: William Barton and Mary Louisa Whydah. Married Jane (Jean) Mason Ross. The Australian National Archives names six children, while the Australian Dictionary of Biography says the family had nine; the total needs reconciliation before coding every child.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Prime Minister of Australia from the inauguration of the Commonwealth
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diplomat, administrator, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 12 | stewardship 18 | intrigue 13 | learning 12 | prowess 7
+
+EDVARD GRIEG
+Born: 1843-06-15
+Died: 1907-09-04
+Age on 1901-01-01: 57
+Gender: Male
+CK3 character ID: 1300000052
+CK3 culture key: norwegian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Norwegian composer and pianist
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: lifestyle_poet, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 4 | stewardship 8 | intrigue 13 | learning 20 | prowess 5
+
+EDVARD MUNCH
+Born: 1863-12-12
+Died: 1944-01-23
+Age on 1901-01-01: 37
+Gender: Male
+CK3 character ID: 1300000053
+CK3 culture key: norwegian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Norwegian painter and printmaker
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: patient, diligent, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 8 | stewardship 10 | intrigue 11 | learning 21 | prowess 2
+
+ALBERT EDWARD, PRINCE OF WALES
+Born: 1841-11-09
+Died: 1910-05-06
+Age on 1901-01-01: 59
+Gender: Male
+CK3 character ID: 1300000054
+CK3 culture key: english
+Historical house/family: House of Saxe-Coburg-Gotha
+Immediate family coded in CK3 history: father: Prince Albert, Prince Consort; mother: Victoria; spouse(s): Alexandra of Denmark; child(ren): George, Duke of York; Princess Maud of Denmark
+Verified family/social relation: Edward VII was Victoria’s son; George V was Edward VII’s son.
+Role on 1901-01-01: Prince of Wales and heir to the British throne on the start date; became king on 22 January
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: gregarious, diplomat, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 13 | stewardship 16 | intrigue 12 | learning 10 | prowess 8
+
+ELLEN KEY
+Born: 1849-12-11
+Died: 1926-04-25
+Age on 1901-01-01: 51
+Gender: Female
+CK3 character ID: 1300000055
+CK3 culture key: swedish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Swedish writer, educator, and social reformer
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: compassionate, erudite, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 8 | stewardship 10 | intrigue 13 | learning 23 | prowess 5
+
+ÉMILE COMBES
+Born: 1835-09-06
+Died: 1921-05-25
+Age on 1901-01-01: 65
+Gender: Male
+CK3 character ID: 1300000056
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French senator and Radical Party politician
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: ambitious, zealous, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 19 | martial 13 | stewardship 15 | intrigue 14 | learning 15 | prowess 5
+
+ÉMILE DURKHEIM
+Born: 1858-04-15
+Died: 1917-11-15
+Age on 1901-01-01: 42
+Gender: Male
+CK3 character ID: 1300000057
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French sociologist and university professor
+Faith/Rite (proposed CK3): Judaism / Rabbinism Rite (Jewish family background; practice not asserted)
+CK3 Faith ID: rabbinic_faith; CK3 Rite: rabbinism
+Trait IDs: erudite, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 5 | stewardship 12 | intrigue 9 | learning 27 | prowess 3
+
+ÉMILE LOUBET
+Born: 1838-12-31
+Died: 1929-12-20
+Age on 1901-01-01: 62
+Gender: Male
+CK3 character ID: 1300000058
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Born to a farming family and married Marie-Louise Picard in 1869. The reviewed official biography does not establish his parents’ names or children, so neither is guessed here.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: President of France
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diplomat, patient, honest
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 10 | stewardship 15 | intrigue 15 | learning 16 | prowess 7
+
+ÉMILE ZOLA
+Born: 1840-04-02
+Died: 1902-09-29
+Age on 1901-01-01: 60
+Gender: Male
+CK3 character ID: 1300000059
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French novelist and public intellectual
+Faith/Rite (proposed CK3): No personal faith assigned — publicly secular/atheist; CK3 has no direct secular faith equivalent (publicly secular/agnostic; no CK3 secular equivalent)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: brave, zealous, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 13 | martial 6 | stewardship 8 | intrigue 10 | learning 20 | prowess 5
+
+EMMELINE PANKHURST
+Born: 1858-07-15
+Died: 1928-06-14
+Age on 1901-01-01: 42
+Gender: Female
+CK3 character ID: 1300000060
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: British women’s suffrage campaigner
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: brave, zealous, ambitious
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 10 | stewardship 10 | intrigue 13 | learning 17 | prowess 4
+
+EMPRESS SHŌKEN
+Born: 1849-05-09
+Died: 1914-04-09
+Age on 1901-01-01: 51
+Gender: Female
+CK3 character ID: 1300000061
+CK3 culture key: japanese
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Empress consort of Japan
+Faith/Rite (proposed CK3): Shinto / no specific rite assigned (Japanese imperial/state tradition proxy)
+CK3 Faith ID: shinto_faith; CK3 Rite: shinto
+Trait IDs: patient, compassionate, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 16 | stewardship 15 | intrigue 14 | learning 14 | prowess 10
+
+ENRICO CARUSO
+Born: 1873-02-25
+Died: 1921-08-02
+Age on 1901-01-01: 27
+Gender: Male
+CK3 character ID: 1300000062
+CK3 culture key: italian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Italian operatic tenor
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: gregarious, diligent, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 6 | stewardship 9 | intrigue 10 | learning 20 | prowess 5
+
+ERNESTO HINTZE RIBEIRO
+Born: 1849-11-07
+Died: 1907-02-01
+Age on 1901-01-01: 51
+Gender: Male
+CK3 character ID: 1300000063
+CK3 culture key: portuguese
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Manuel José Ribeiro and Emília Carolina Hintze. Married Joana Rebelo de Chaves; the municipal biographical record reports no children.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: President of the Council of Ministers of Portugal
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: administrator, diplomat, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 22 | martial 13 | stewardship 14 | intrigue 14 | learning 16 | prowess 6
+
+ERNEST SHACKLETON
+Born: 1874-02-15
+Died: 1922-01-05
+Age on 1901-01-01: 26
+Gender: Male
+CK3 character ID: 1300000064
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: British naval officer selected for the Discovery Antarctic expedition
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: brave, organizer, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 9 | martial 24 | stewardship 13 | intrigue 9 | learning 11 | prowess 11
+
+ERNEST VON KOERBER
+Born: 1850-11-06
+Died: 1919-11-05
+Age on 1901-01-01: 50
+Gender: Male
+CK3 character ID: 1300000065
+CK3 culture key: german
+Culture review note: German-speaking Austrian official; German is the closest CK3 proxy for this Austrian identity.
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Joseph von Koerber and Ernestine. The biographical record describes him as unmarried; no spouse or children are identified.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Minister-President of the Austrian half of Austria-Hungary
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: administrator, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 19 | martial 13 | stewardship 14 | intrigue 15 | learning 16 | prowess 7
+
+ERNST BRENNER
+Born: 1856-07-09
+Died: 1911-03-11
+Age on 1901-01-01: 44
+Gender: Male
+CK3 character ID: 1300000066
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Swiss Federal Council member and politician
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diplomat, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 21 | martial 9 | stewardship 15 | intrigue 12 | learning 14 | prowess 5
+
+FERDINAND I OF BULGARIA
+Born: 1861-02-26
+Died: 1948-09-10
+Age on 1901-01-01: 39
+Gender: Male
+CK3 character ID: 1300000067
+CK3 culture key: bulgarian
+Historical house/family: House of Saxe-Coburg-Gotha
+Immediate family coded in CK3 history: child(ren): Boris III of Bulgaria
+Verified family/social relation: Boris III was Ferdinand I’s eldest son and successor in 1918.
+Role on 1901-01-01: Prince of Bulgaria
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: ambitious, diplomat, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 13 | stewardship 15 | intrigue 12 | learning 11 | prowess 6
+
+FERDINAND VON ZEPPELIN
+Born: 1838-07-08
+Died: 1917-03-08
+Age on 1901-01-01: 62
+Gender: Male
+CK3 character ID: 1300000068
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: German general and airship designer
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: ambitious, diligent, military_engineer
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 23 | stewardship 12 | intrigue 10 | learning 11 | prowess 12
+
+FLORENCE NIGHTINGALE
+Born: 1820-05-12
+Died: 1910-08-13
+Age on 1901-01-01: 80
+Gender: Female
+CK3 character ID: 1300000069
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: British nursing and public-health reformer
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: compassionate, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 8 | stewardship 11 | intrigue 11 | learning 17 | prowess 4
+
+FRANZ FERDINAND
+Born: 1863-12-18
+Died: 1914-06-28
+Age on 1901-01-01: 37
+Gender: Male
+CK3 character ID: 1300000070
+CK3 culture key: german
+Historical house/family: House of Habsburg-Lorraine
+Immediate family coded in CK3 history: father: Archduke Karl Ludwig of Austria
+Verified family/social relation: Franz Ferdinand was Franz Joseph’s nephew, the son of Franz Joseph’s brother Karl Ludwig.
+Role on 1901-01-01: Archduke of Austria and heir presumptive to the Habsburg throne
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: stubborn, ambitious, arrogant
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 10 | stewardship 17 | intrigue 16 | learning 14 | prowess 5
+
+FRANZ JOSEPH I
+Born: 1830-08-18
+Died: 1916-11-21
+Age on 1901-01-01: 70
+Gender: Male
+CK3 character ID: 1300000071
+CK3 culture key: german
+Culture review note: German-speaking Habsburg ruler; German is the CK3 proxy for Austrian identity.
+Historical house/family: House of Habsburg-Lorraine
+Immediate family coded in CK3 history: father: Archduke Franz Karl of Austria; mother: Archduchess Sophie of Bavaria
+Verified family/social relation: Franz Ferdinand was Franz Joseph’s nephew, the son of Franz Joseph’s brother Karl Ludwig.
+Role on 1901-01-01: Emperor of Austria and King of Hungary
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: patient, diligent, stubborn
+Modifier IDs: none
+Skills (proposed): diplomacy 17 | martial 15 | stewardship 16 | intrigue 12 | learning 14 | prowess 7
+
+FREDERICK LUGARD
+Born: 1858-01-22
+Died: 1945-04-11
+Age on 1901-01-01: 42
+Gender: Male
+CK3 character ID: 1300000072
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: British colonial administrator in Northern Nigeria
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: administrator, diligent, cautious_leader
+Modifier IDs: none
+Skills (proposed): diplomacy 19 | martial 10 | stewardship 15 | intrigue 16 | learning 14 | prowess 6
+
+FREDRIK VON OTTER
+Born: 1833-04-11
+Died: 1910-03-09
+Age on 1901-01-01: 67
+Gender: Male
+CK3 character ID: 1300000073
+CK3 culture key: swedish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Married Matilda (Mathilda) Dahlström in 1863; Carsten Fredrik von Otter is documented as a son. The mother is recorded as Anna Vilhelmina Dorotea Santesson; the father’s name has not been independently verified in this pass.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Prime Minister of Sweden
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diplomat, patient, administrator
+Modifier IDs: none
+Skills (proposed): diplomacy 21 | martial 13 | stewardship 14 | intrigue 15 | learning 12 | prowess 6
+
+FRIEDRICH EBERT
+Born: 1871-02-04
+Died: 1925-02-28
+Age on 1901-01-01: 29
+Gender: Male
+CK3 character ID: 1300000074
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: German Social Democratic organizer and member of Bremen city council
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: honest, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 8 | stewardship 11 | intrigue 14 | learning 15 | prowess 7
+
+FRIEDRICH NAUMANN
+Born: 1860-03-25
+Died: 1919-08-24
+Age on 1901-01-01: 40
+Gender: Male
+CK3 character ID: 1300000075
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: German Protestant pastor and liberal politician
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (documented Protestant pastor)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: zealous, diplomat, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 9 | stewardship 16 | intrigue 16 | learning 14 | prowess 5
+
+FYODOR CHALIAPIN
+Born: 1873-02-13
+Died: 1938-04-12
+Age on 1901-01-01: 27
+Gender: Male
+CK3 character ID: 1300000076
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian opera singer
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: gregarious, lifestyle_poet, ambitious
+Modifier IDs: none
+Skills (proposed): diplomacy 22 | martial 10 | stewardship 14 | intrigue 15 | learning 15 | prowess 5
+
+GABRIELE D’ANNUNZIO
+Born: 1863-03-12
+Died: 1938-03-01
+Age on 1901-01-01: 37
+Gender: Male
+CK3 character ID: 1300000077
+CK3 culture key: italian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Italian poet, novelist, and former member of Parliament
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: arrogant, ambitious, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 6 | stewardship 12 | intrigue 11 | learning 21 | prowess 4
+
+GEORG CANTOR
+Born: 1845-03-03
+Died: 1918-01-06
+Age on 1901-01-01: 55
+Gender: Male
+CK3 character ID: 1300000078
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: German mathematician at the University of Halle
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: erudite, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 7 | stewardship 12 | intrigue 13 | learning 25 | prowess 2
+
+GEORGE BERNARD SHAW
+Born: 1856-07-26
+Died: 1950-11-02
+Age on 1901-01-01: 44
+Gender: Male
+CK3 character ID: 1300000079
+CK3 culture key: irish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Irish playwright and Fabian socialist in London
+Faith/Rite (proposed CK3): No personal faith assigned — publicly secular/atheist; CK3 has no direct secular faith equivalent (documented atheist position)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: lifestyle_poet, gregarious, cynical
+Modifier IDs: none
+Skills (proposed): diplomacy 13 | martial 7 | stewardship 8 | intrigue 13 | learning 22 | prowess 3
+
+GEORGE I OF GREECE
+Born: 1845-12-24
+Died: 1913-03-18
+Age on 1901-01-01: 55
+Gender: Male
+CK3 character ID: 1300000080
+CK3 culture key: greek
+Historical house/family: House of Glücksburg, Greek branch
+Immediate family coded in CK3 history: father: Christian IX of Denmark; mother: Louise of Hesse-Kassel
+Verified family/social relation: George I of Greece was a son of Christian IX.
+Role on 1901-01-01: King of Greece
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diplomat, cautious_leader, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 15 | stewardship 15 | intrigue 10 | learning 10 | prowess 10
+
+GEORGE NATHANIEL CURZON
+Born: 1859-01-11
+Died: 1925-03-20
+Age on 1901-01-01: 41
+Gender: Male
+CK3 character ID: 1300000081
+CK3 culture key: english
+Culture review note: English-born British official; service in India does not make his culture Hindustani.
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Alfred Nathaniel Curzon and Blanche Senhouse. Married Mary Leiter; they had three daughters.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Viceroy and Governor-General of India
+Faith/Rite (proposed CK3): Anglican Christianity / no direct base-game CK3 faith (historical church context, not a personal-observance claim)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: ambitious, diligent, administrator
+Modifier IDs: none
+Skills (proposed): diplomacy 8 | martial 26 | stewardship 14 | intrigue 9 | learning 8 | prowess 14
+
+GEORGES CLEMENCEAU
+Born: 1841-09-28
+Died: 1929-11-24
+Age on 1901-01-01: 59
+Gender: Male
+CK3 character ID: 1300000082
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French senator, journalist, and opposition politician
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: wrathful, ambitious, brave
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 5 | stewardship 12 | intrigue 13 | learning 23 | prowess 2
+
+GEORGES MÉLIÈS
+Born: 1861-12-08
+Died: 1938-01-21
+Age on 1901-01-01: 39
+Gender: Male
+CK3 character ID: 1300000083
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French filmmaker and theatre illusionist
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: curious, gregarious, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 5 | stewardship 8 | intrigue 13 | learning 22 | prowess 5
+
+GEORGE TUPOU II
+Born: 1874-07-18
+Died: 1918-04-05
+Age on 1901-01-01: 26
+Gender: Male
+CK3 character ID: 1300000084
+CK3 culture key: papuan
+Historical house/family: House of Tupou
+Immediate family coded in CK3 history: child(ren): Sālote Tupou III
+Verified family/social relation: Salote Tupou III was George Tupou II’s daughter and successor.
+Role on 1901-01-01: King of Tonga
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (Tongan Wesleyan/Methodist context; closest CK3 Protestant rite)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: ambitious, patient, diplomat
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 13 | stewardship 16 | intrigue 13 | learning 11 | prowess 9
+
+GIACOMO PUCCINI
+Born: 1858-12-22
+Died: 1924-11-29
+Age on 1901-01-01: 42
+Gender: Male
+CK3 character ID: 1300000085
+CK3 culture key: italian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Italian opera composer
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: lifestyle_poet, gregarious, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 6 | stewardship 12 | intrigue 11 | learning 21 | prowess 5
+
+GIOVANNI GIOLITTI
+Born: 1842-10-27
+Died: 1928-07-17
+Age on 1901-01-01: 58
+Gender: Male
+CK3 character ID: 1300000086
+CK3 culture key: italian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Italian liberal politician and member of Parliament
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diplomat, administrator, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 22 | martial 11 | stewardship 16 | intrigue 15 | learning 15 | prowess 4
+
+GIUSEPPE SARACCO
+Born: 1821-10-09
+Died: 1907-01-19
+Age on 1901-01-01: 79
+Gender: Male
+CK3 character ID: 1300000087
+CK3 culture key: italian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Francesco Antonio Saracco and Vittoria Fontana. Family biographies identify Virginia Sella among his spouses and report two sons who died young; the sequence and full list of spouses need a closer civil-record check.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Prime Minister of Italy
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: patient, diligent, administrator
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 9 | stewardship 12 | intrigue 13 | learning 11 | prowess 5
+
+GIUSEPPE VERDI
+Born: 1813-10-10
+Died: 1901-01-27
+Age on 1901-01-01: 87
+Gender: Male
+CK3 character ID: 1300000088
+CK3 culture key: italian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Italian composer; alive on the bookmark date and died later in January 1901
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: lifestyle_poet, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 11 | martial 5 | stewardship 8 | intrigue 9 | learning 22 | prowess 4
+
+GIUSEPPE ZANARDELLI
+Born: 1826-10-26
+Died: 1903-12-26
+Age on 1901-01-01: 74
+Gender: Male
+CK3 character ID: 1300000089
+CK3 culture key: italian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Italian politician and former minister
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: just, diplomat, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 11 | stewardship 14 | intrigue 16 | learning 16 | prowess 3
+
+GOJONG
+Born: 1852-09-08
+Died: 1919-01-21
+Age on 1901-01-01: 48
+Gender: Male
+CK3 character ID: 1300000090
+CK3 culture key: goryeo
+Historical house/family: House of Yi
+Immediate family coded in CK3 history: child(ren): Sunjong of Korea
+Verified family/social relation: Gojong’s son Sunjong followed him as emperor in 1907; Korea’s monarchy ended with annexation in 1910.
+Role on 1901-01-01: Emperor of the Korean Empire
+Faith/Rite (proposed CK3): Confucianism / Daoxue Rite (Korean Confucian court context; CK3 Daoxue proxy)
+CK3 Faith ID: confucian_faith; CK3 Rite: daoxue
+Trait IDs: cautious_leader, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 17 | stewardship 14 | intrigue 13 | learning 13 | prowess 6
+
+GUGLIELMO MARCONI
+Born: 1874-04-25
+Died: 1937-07-20
+Age on 1901-01-01: 26
+Gender: Male
+CK3 character ID: 1300000091
+CK3 culture key: italian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Italian wireless-telegraph inventor and company founder
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: ambitious, diligent, erudite
+Modifier IDs: none
+Skills (proposed): diplomacy 22 | martial 11 | stewardship 16 | intrigue 16 | learning 12 | prowess 5
+
+GUSTAVE LE BON
+Born: 1841-05-07
+Died: 1931-12-13
+Age on 1901-01-01: 59
+Gender: Male
+CK3 character ID: 1300000092
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French physician, anthropologist, and social psychologist
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diligent, erudite, arrogant
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 6 | stewardship 13 | intrigue 12 | learning 25 | prowess 6
+
+GUSTAV KLIMT
+Born: 1862-07-14
+Died: 1918-02-06
+Age on 1901-01-01: 38
+Gender: Male
+CK3 character ID: 1300000093
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Austrian painter in Vienna
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: gregarious, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 13 | martial 5 | stewardship 8 | intrigue 10 | learning 20 | prowess 3
+
+GUSTAV MAHLER
+Born: 1860-07-07
+Died: 1911-05-18
+Age on 1901-01-01: 40
+Gender: Male
+CK3 character ID: 1300000094
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Director of the Vienna Court Opera and composer
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (documented conversion to Catholicism in 1897)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diligent, impatient, ambitious
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 7 | stewardship 11 | intrigue 12 | learning 24 | prowess 5
+
+HANNIBAL SEHESTED
+Born: 1842-11-11
+Died: 1924-09-08
+Age on 1901-01-01: 58
+Gender: Male
+CK3 character ID: 1300000095
+CK3 culture key: danish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: landholder F. S. Sehested and Charlotte C. Linde. Married Alexandra Elisabeth Augusta Emilie de Serène d’Acqueria in 1877. A complete child list was not established from the reviewed biography.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: President of the Council of Denmark
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diligent, diplomat, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 12 | stewardship 18 | intrigue 15 | learning 12 | prowess 4
+
+HAYASHI TADASU
+Born: 1850-03-23
+Died: 1913-07-10
+Age on 1901-01-01: 50
+Gender: Male
+CK3 character ID: 1300000096
+CK3 culture key: japanese
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Japanese diplomat and minister in London
+Faith/Rite (proposed CK3): Shinto / no specific rite assigned (regional/state tradition proxy)
+CK3 Faith ID: shinto_faith; CK3 Rite: shinto
+Trait IDs: diplomat, patient, administrator
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 12 | stewardship 15 | intrigue 14 | learning 12 | prowess 4
+
+HENRI BECQUEREL
+Born: 1852-12-15
+Died: 1908-08-25
+Age on 1901-01-01: 48
+Gender: Male
+CK3 character ID: 1300000097
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French physicist and professor
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: erudite, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 6 | stewardship 12 | intrigue 13 | learning 27 | prowess 5
+
+HENRI BRISSON
+Born: 1835-07-31
+Died: 1912-04-14
+Age on 1901-01-01: 65
+Gender: Male
+CK3 character ID: 1300000098
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French politician and former President of the Chamber of Deputies
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diplomat, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 11 | stewardship 17 | intrigue 13 | learning 12 | prowess 7
+
+HENRIK IBSEN
+Born: 1828-03-20
+Died: 1906-05-23
+Age on 1901-01-01: 72
+Gender: Male
+CK3 character ID: 1300000099
+CK3 culture key: norwegian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Norwegian playwright
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: stubborn, lifestyle_poet, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 8 | stewardship 12 | intrigue 14 | learning 22 | prowess 5
+
+HENRI POINCARÉ
+Born: 1854-04-29
+Died: 1912-03-17
+Age on 1901-01-01: 46
+Gender: Male
+CK3 character ID: 1300000100
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French mathematician and scientist
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: erudite, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 8 | stewardship 9 | intrigue 12 | learning 24 | prowess 5
+
+H.G. WELLS
+Born: 1866-09-21
+Died: 1946-08-13
+Age on 1901-01-01: 34
+Gender: Male
+CK3 character ID: 1300000101
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: English novelist and social commentator
+Faith/Rite (proposed CK3): No personal faith assigned — publicly secular/atheist; CK3 has no direct secular faith equivalent (publicly secular/agnostic; no suitable CK3 equivalent)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: lifestyle_poet, ambitious, cynical
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 4 | stewardship 10 | intrigue 13 | learning 21 | prowess 5
+
+IGNACY DASZYŃSKI
+Born: 1866-10-26
+Died: 1936-10-31
+Age on 1901-01-01: 34
+Gender: Male
+CK3 character ID: 1300000102
+CK3 culture key: polish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Polish socialist politician in Galicia
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: zealous, diligent, diplomat
+Modifier IDs: none
+Skills (proposed): diplomacy 19 | martial 8 | stewardship 14 | intrigue 14 | learning 16 | prowess 6
+
+IGNACY JAN PADEREWSKI
+Born: 1860-11-18
+Died: 1941-06-29
+Age on 1901-01-01: 40
+Gender: Male
+CK3 character ID: 1300000103
+CK3 culture key: polish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Polish concert pianist and composer
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diplomat, gregarious, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 4 | stewardship 11 | intrigue 14 | learning 23 | prowess 5
+
+ISABELLA BIRD
+Born: 1831-10-15
+Died: 1904-10-07
+Age on 1901-01-01: 69
+Gender: Female
+CK3 character ID: 1300000104
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: British travel writer and explorer known for her published accounts of Asia and Persia
+Faith/Rite (proposed CK3): Shia Islam / Imami Rite (regional proxy)
+CK3 Faith ID: shia; CK3 Rite: imami
+Trait IDs: curious, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 7 | stewardship 9 | intrigue 10 | learning 22 | prowess 4
+
+ITŌ HIROBUMI
+Born: 1841-10-16
+Died: 1909-10-26
+Age on 1901-01-01: 59
+Gender: Male
+CK3 character ID: 1300000105
+CK3 culture key: japanese
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Jūzō Hayashi and Kotoko. Married Itō Umeko in 1866; daughters and an adopted male heir are documented.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Prime Minister of Japan
+Faith/Rite (proposed CK3): Shinto / no specific rite assigned (regional/state tradition proxy)
+CK3 Faith ID: shinto_faith; CK3 Rite: shinto
+Trait IDs: ambitious, diplomat, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 21 | martial 12 | stewardship 18 | intrigue 14 | learning 15 | prowess 4
+
+IVAN PAVLOV
+Born: 1849-09-26
+Died: 1936-02-27
+Age on 1901-01-01: 51
+Gender: Male
+CK3 character ID: 1300000106
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian physiologist and professor
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diligent, patient, erudite
+Modifier IDs: none
+Skills (proposed): diplomacy 11 | martial 6 | stewardship 11 | intrigue 12 | learning 24 | prowess 6
+
+JAMES GEORGE FRAZER
+Born: 1854-01-01
+Died: 1941-05-07
+Age on 1901-01-01: 47
+Gender: Male
+CK3 character ID: 1300000107
+CK3 culture key: scottish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Scottish anthropologist and author of The Golden Bough
+Faith/Rite (proposed CK3): No personal faith assigned — publicly secular/atheist; CK3 has no direct secular faith equivalent (publicly secular/agnostic; no suitable CK3 equivalent)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: erudite, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 19 | martial 9 | stewardship 16 | intrigue 16 | learning 13 | prowess 6
+
+JEAN JAURÈS
+Born: 1859-09-03
+Died: 1914-07-31
+Age on 1901-01-01: 41
+Gender: Male
+CK3 character ID: 1300000108
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French socialist deputy and journalist
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: compassionate, zealous, brave
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 4 | stewardship 11 | intrigue 11 | learning 23 | prowess 2
+
+JEAN SIBELIUS
+Born: 1865-12-08
+Died: 1957-09-20
+Age on 1901-01-01: 35
+Gender: Male
+CK3 character ID: 1300000109
+CK3 culture key: finnish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Finnish composer
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: patient, diligent, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 7 | stewardship 12 | intrigue 13 | learning 23 | prowess 5
+
+J. M. SYNGE
+Born: 1871-04-16
+Died: 1909-03-24
+Age on 1901-01-01: 29
+Gender: Male
+CK3 character ID: 1300000110
+CK3 culture key: irish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Irish playwright and writer
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: lifestyle_poet, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 6 | stewardship 9 | intrigue 11 | learning 22 | prowess 4
+
+JOAQUÍN COSTA
+Born: 1846-09-14
+Died: 1911-02-08
+Age on 1901-01-01: 54
+Gender: Male
+CK3 character ID: 1300000111
+CK3 culture key: castilian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Spanish historian, jurist, and reform politician
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diligent, erudite, zealous
+Modifier IDs: none
+Skills (proposed): diplomacy 21 | martial 12 | stewardship 16 | intrigue 12 | learning 13 | prowess 7
+
+JOHANNES STEEN
+Born: 1827-08-22
+Died: 1906-04-01
+Age on 1901-01-01: 73
+Gender: Male
+CK3 character ID: 1300000112
+CK3 culture key: norwegian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: John Svaboe Steen and Christine Fleischer. Married Elise Henriette Stoltenberg in 1849. The reviewed official biography does not give a complete child list.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Prime Minister of Norway
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diplomat, patient, administrator
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 12 | stewardship 15 | intrigue 12 | learning 16 | prowess 3
+
+JOHANN II OF LIECHTENSTEIN
+Born: 1840-10-05
+Died: 1929-02-11
+Age on 1901-01-01: 60
+Gender: Male
+CK3 character ID: 1300000113
+CK3 culture key: swabian
+Historical house/family: House of Liechtenstein
+Immediate family coded in CK3 history: father: Alois II, Prince of Liechtenstein; mother: Franziska Kinsky, Princess of Liechtenstein
+Verified family/social relation: Johann II never married and had no children; his brother Franz I succeeded him on 11 February 1929. Both were sons of Alois II and Franziska Kinsky.
+Role on 1901-01-01: Reigning Prince of Liechtenstein
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (Liechtenstein Catholic context)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: patient, diligent, just
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 16 | stewardship 15 | intrigue 13 | learning 13 | prowess 6
+
+JOHN GALSWORTHY
+Born: 1867-08-14
+Died: 1933-01-31
+Age on 1901-01-01: 33
+Gender: Male
+CK3 character ID: 1300000114
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: English novelist and playwright
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: compassionate, lifestyle_poet, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 6 | stewardship 8 | intrigue 10 | learning 20 | prowess 2
+
+JOHN REDMOND
+Born: 1856-09-01
+Died: 1918-03-06
+Age on 1901-01-01: 44
+Gender: Male
+CK3 character ID: 1300000115
+CK3 culture key: irish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Leader of the Irish Parliamentary Party
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diplomat, patient, zealous
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 9 | stewardship 14 | intrigue 13 | learning 14 | prowess 3
+
+JOSEPH CHAMBERLAIN
+Born: 1836-07-08
+Died: 1914-07-02
+Age on 1901-01-01: 64
+Gender: Male
+CK3 character ID: 1300000116
+CK3 culture key: english
+Historical house/family: Chamberlain family
+Immediate family coded in CK3 history: child(ren): Neville Chamberlain
+Verified family/social relation: Father of Neville Chamberlain.
+Role on 1901-01-01: British Secretary of State for the Colonies
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: ambitious, administrator, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 19 | martial 10 | stewardship 16 | intrigue 16 | learning 16 | prowess 7
+
+JOSEPH CONRAD
+Born: 1857-12-03
+Died: 1924-08-03
+Age on 1901-01-01: 43
+Gender: Male
+CK3 character ID: 1300000117
+CK3 culture key: polish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Polish-British novelist and mariner
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: lifestyle_poet, brave, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 6 | stewardship 12 | intrigue 13 | learning 23 | prowess 3
+
+JOSEPHINE BUTLER
+Born: 1828-05-13
+Died: 1906-12-30
+Age on 1901-01-01: 72
+Gender: Female
+CK3 character ID: 1300000118
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: British social reformer and women’s-rights campaigner
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: compassionate, zealous, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 19 | martial 12 | stewardship 14 | intrigue 12 | learning 17 | prowess 4
+
+JÓZEF PIŁSUDSKI
+Born: 1867-12-05
+Died: 1935-05-12
+Age on 1901-01-01: 33
+Gender: Male
+CK3 character ID: 1300000119
+CK3 culture key: polish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Polish Socialist Party organizer imprisoned in Warsaw Citadel
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (date-specific conversion; inferred)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: strategist, ambitious, brave
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 11 | stewardship 12 | intrigue 13 | learning 17 | prowess 3
+
+JULES VERNE
+Born: 1828-02-08
+Died: 1905-03-24
+Age on 1901-01-01: 72
+Gender: Male
+CK3 character ID: 1300000120
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French novelist
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: curious, diligent, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 6 | stewardship 8 | intrigue 13 | learning 24 | prowess 6
+
+KÁLMÁN SZÉLL
+Born: 1843-06-08
+Died: 1915-08-16
+Age on 1901-01-01: 57
+Gender: Male
+CK3 character ID: 1300000121
+CK3 culture key: hungarian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: József Antal Széll and Julianna (née Bertha). Married Ilona Vörösmarty in 1867; their daughter Ilona is listed in biographical records.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Prime Minister of Hungary
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diplomat, administrator, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 13 | stewardship 16 | intrigue 16 | learning 12 | prowess 5
+
+KÁLMÁN TISZA
+Born: 1830-12-16
+Died: 1902-03-23
+Age on 1901-01-01: 70
+Gender: Male
+CK3 character ID: 1300000122
+CK3 culture key: hungarian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Hungarian Liberal politician and former prime minister
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: ambitious, diligent, administrator
+Modifier IDs: none
+Skills (proposed): diplomacy 22 | martial 10 | stewardship 18 | intrigue 12 | learning 14 | prowess 6
+
+KARL KAUTSKY
+Born: 1854-10-16
+Died: 1938-10-17
+Age on 1901-01-01: 46
+Gender: Male
+CK3 character ID: 1300000123
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Austrian-born Marxist theorist based in Germany
+Faith/Rite (proposed CK3): No personal faith assigned — publicly secular/atheist; CK3 has no direct secular faith equivalent (secular Marxist public position)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: erudite, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 9 | stewardship 17 | intrigue 12 | learning 13 | prowess 3
+
+KARL PEARSON
+Born: 1857-03-27
+Died: 1936-04-27
+Age on 1901-01-01: 43
+Gender: Male
+CK3 character ID: 1300000124
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: British mathematician and statistician
+Faith/Rite (proposed CK3): No personal faith assigned — publicly secular/atheist; CK3 has no direct secular faith equivalent (publicly secular/agnostic; no suitable CK3 equivalent)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: erudite, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 7 | stewardship 12 | intrigue 11 | learning 26 | prowess 3
+
+KATSURA TARŌ
+Born: 1848-01-04
+Died: 1913-10-10
+Age on 1901-01-01: 52
+Gender: Male
+CK3 character ID: 1300000125
+CK3 culture key: japanese
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Japanese general and senior statesman
+Faith/Rite (proposed CK3): Shinto / no specific rite assigned (regional/state tradition proxy)
+CK3 Faith ID: shinto_faith; CK3 Rite: shinto
+Trait IDs: ambitious, diplomat, cautious_leader
+Modifier IDs: none
+Skills (proposed): diplomacy 11 | martial 25 | stewardship 13 | intrigue 11 | learning 9 | prowess 15
+
+KEIR HARDIE
+Born: 1856-08-15
+Died: 1915-09-26
+Age on 1901-01-01: 44
+Gender: Male
+CK3 character ID: 1300000126
+CK3 culture key: scottish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Scottish Labour politician and trade-union organizer
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: zealous, compassionate, brave
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 9 | stewardship 11 | intrigue 13 | learning 17 | prowess 4
+
+KNUT HAMSUN
+Born: 1859-08-04
+Died: 1952-02-19
+Age on 1901-01-01: 41
+Gender: Male
+CK3 character ID: 1300000127
+CK3 culture key: norwegian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Norwegian novelist
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: lifestyle_poet, ambitious, stubborn
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 7 | stewardship 11 | intrigue 11 | learning 20 | prowess 2
+
+KONSTANTIN TSIOLKOVSKY
+Born: 1857-09-17
+Died: 1935-09-19
+Age on 1901-01-01: 43
+Gender: Male
+CK3 character ID: 1300000128
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian schoolteacher and theoretical rocket pioneer
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: curious, erudite, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 19 | martial 9 | stewardship 16 | intrigue 12 | learning 15 | prowess 7
+
+LÉON BOURGEOIS
+Born: 1851-05-21
+Died: 1925-09-29
+Age on 1901-01-01: 49
+Gender: Male
+CK3 character ID: 1300000129
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French senator and former prime minister
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diplomat, just, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 21 | martial 13 | stewardship 16 | intrigue 16 | learning 12 | prowess 7
+
+LEOPOLD II OF BELGIUM
+Born: 1835-04-09
+Died: 1909-12-17
+Age on 1901-01-01: 65
+Gender: Male
+CK3 character ID: 1300000130
+CK3 culture key: french
+Historical house/family: House of Saxe-Coburg-Gotha
+Immediate family coded in CK3 history: father: Leopold I of Belgium
+Verified family/social relation: Albert I was the son of Leopold II’s brother, Philippe, Count of Flanders.
+Role on 1901-01-01: King of the Belgians and sovereign of the Congo Free State
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: ambitious, avaricious, callous
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 17 | stewardship 15 | intrigue 14 | learning 13 | prowess 9
+
+LEO TOLSTOY
+Born: 1828-09-09
+Died: 1910-11-20
+Age on 1901-01-01: 72
+Gender: Male
+CK3 character ID: 1300000131
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian novelist and religious thinker
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: compassionate, zealous, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 7 | stewardship 8 | intrigue 12 | learning 21 | prowess 4
+
+LI HONGZHANG
+Born: 1823-02-15
+Died: 1901-11-07
+Age on 1901-01-01: 77
+Gender: Male
+CK3 character ID: 1300000132
+CK3 culture key: han
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Qing statesman and senior imperial official
+Faith/Rite (proposed CK3): Confucianism / Daoxue Rite (regional/court proxy; personal practice not established)
+CK3 Faith ID: confucian_faith; CK3 Rite: daoxue
+Trait IDs: diplomat, patient, ambitious
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 10 | stewardship 13 | intrigue 12 | learning 10 | prowess 5
+
+LISE MEITNER
+Born: 1878-11-07
+Died: 1968-10-27
+Age on 1901-01-01: 22
+Gender: Female
+CK3 character ID: 1300000133
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Austrian physics student preparing for university entrance
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: erudite, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 10 | stewardship 16 | intrigue 12 | learning 13 | prowess 7
+
+LOUIS RENAULT
+Born: 1877-02-12
+Died: 1944-02-24
+Age on 1901-01-01: 23
+Gender: Male
+CK3 character ID: 1300000134
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French automobile engineer and manufacturer
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: ambitious, diligent, administrator
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 8 | stewardship 10 | intrigue 11 | learning 24 | prowess 3
+
+LUITPOLD, PRINCE REGENT OF BAVARIA
+Born: 1821-03-12
+Died: 1912-12-12
+Age on 1901-01-01: 79
+Gender: Male
+CK3 character ID: 1300000135
+CK3 culture key: bavarian
+Historical house/family: House of Wittelsbach
+Immediate family coded in CK3 history: father: Ludwig I of Bavaria
+Verified family/social relation: Luitpold was Otto’s paternal uncle and regent; Otto remained the titled King of Bavaria.
+Role on 1901-01-01: Regent of the Kingdom of Bavaria
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (Bavarian Catholic royal context)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: patient, diligent, administrator
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 15 | stewardship 14 | intrigue 9 | learning 8 | prowess 6
+
+MAHATMA GANDHI
+Born: 1869-10-02
+Died: 1948-01-30
+Age on 1901-01-01: 31
+Gender: Male
+CK3 character ID: 1300000136
+CK3 culture key: gujarati
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: Documented close friendship with Rabindranath Tagore from 1915; they maintained major political and philosophical disagreements.
+Role on 1901-01-01: Indian lawyer and political organizer in South Africa and India
+Faith/Rite (proposed CK3): Hinduism / no specific rite assigned (documented Vaishnava Hindu background; syncretic practice)
+CK3 Faith ID: vaishnava_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: compassionate, humble, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 12 | stewardship 10 | intrigue 11 | learning 19 | prowess 6
+
+MARCELO AZCÁRRAGA PALMERO
+Born: 1832-09-24
+Died: 1915-05-08
+Age on 1901-01-01: 68
+Gender: Male
+CK3 character ID: 1300000137
+CK3 culture key: castilian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: José Azcárraga Ugarte and María Isidra Palmero. Married Margarita Fesser; five children are documented.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: President of the Council of Ministers of Spain
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diplomat, administrator, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 11 | stewardship 16 | intrigue 15 | learning 15 | prowess 7
+
+MARIE CURIE
+Born: 1867-11-07
+Died: 1934-07-04
+Age on 1901-01-01: 33
+Gender: Female
+CK3 character ID: 1300000138
+CK3 culture key: polish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: spouse(s): Pierre Curie
+Verified family/social relation: Spouse of Pierre Curie from 1895-07-26; documented personal friendship with Albert Einstein from their scientific correspondence and meetings in 1911.
+Role on 1901-01-01: Polish-born physicist and chemist working in Paris
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diligent, erudite, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 15 | stewardship 17 | intrigue 14 | learning 11 | prowess 9
+
+MARTHINUS THEUNIS STEYN
+Born: 1857-10-02
+Died: 1916-11-28
+Age on 1901-01-01: 43
+Gender: Male
+CK3 character ID: 1300000139
+CK3 culture key: dutch
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Marthinus Steyn and Cecilia Wessels. Married Rachel Isabella (Tibbie) Fraser in 1887; they had seven children.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: President of the Orange Free State during the Second Boer War
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: honest, patient, ambitious
+Modifier IDs: none
+Skills (proposed): diplomacy 21 | martial 10 | stewardship 15 | intrigue 16 | learning 12 | prowess 3
+
+MAURICE BARRÈS
+Born: 1862-08-19
+Died: 1923-12-04
+Age on 1901-01-01: 38
+Gender: Male
+CK3 character ID: 1300000140
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French writer and nationalist politician
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: zealous, arrogant, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 8 | stewardship 9 | intrigue 13 | learning 20 | prowess 4
+
+MAURICE MAETERLINCK
+Born: 1862-08-29
+Died: 1949-05-06
+Age on 1901-01-01: 38
+Gender: Male
+CK3 character ID: 1300000141
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Belgian playwright and poet
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: lifestyle_poet, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 4 | stewardship 11 | intrigue 10 | learning 22 | prowess 4
+
+MAX PLANCK
+Born: 1858-04-23
+Died: 1947-10-04
+Age on 1901-01-01: 42
+Gender: Male
+CK3 character ID: 1300000142
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: Documented scientific friendship and collaboration with Albert Einstein by 1914.
+Role on 1901-01-01: German theoretical physicist and professor
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: erudite, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 9 | stewardship 13 | intrigue 12 | learning 24 | prowess 4
+
+MAX REGER
+Born: 1873-03-19
+Died: 1916-05-11
+Age on 1901-01-01: 27
+Gender: Male
+CK3 character ID: 1300000143
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: German composer and organist
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diligent, impatient, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 5 | stewardship 11 | intrigue 14 | learning 22 | prowess 4
+
+MAX WEBER
+Born: 1864-04-21
+Died: 1920-06-14
+Age on 1901-01-01: 36
+Gender: Male
+CK3 character ID: 1300000144
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: German sociologist and political economist
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: erudite, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 8 | stewardship 10 | intrigue 9 | learning 26 | prowess 3
+
+MEIJI
+Born: 1852-11-03
+Died: 1912-07-30
+Age on 1901-01-01: 48
+Gender: Male
+CK3 character ID: 1300000145
+CK3 culture key: japanese
+Historical house/family: Imperial House of Japan
+Immediate family coded in CK3 history: child(ren): Taishō Emperor
+Verified family/social relation: Hirohito was Meiji’s grandson through his father, Emperor Taishō.
+Role on 1901-01-01: Emperor of Japan
+Faith/Rite (proposed CK3): Shinto / no specific rite assigned (Japanese imperial/state tradition proxy)
+CK3 Faith ID: shinto_faith; CK3 Rite: shinto
+Trait IDs: patient, diligent, administrator
+Modifier IDs: none
+Skills (proposed): diplomacy 17 | martial 15 | stewardship 14 | intrigue 11 | learning 14 | prowess 9
+
+MENELIK II
+Born: 1844-08-17
+Died: 1913-12-12
+Age on 1901-01-01: 56
+Gender: Male
+CK3 character ID: 1300000146
+CK3 culture key: ethiopian
+Historical house/family: Solomonic Dynasty
+Immediate family coded in CK3 history: child(ren): Empress Zewditu
+Verified family/social relation: Zewditu was Menelik II’s daughter; Tafari was regent and designated heir, not the crowned sovereign on 1 January 1929.
+Role on 1901-01-01: Emperor of Ethiopia
+Faith/Rite (proposed CK3): Coptic Christianity / Coptic tradition (Ethiopian Orthodox context; closest CK3 Christian fit)
+CK3 Faith ID: miaphysitism; CK3 Rite: mainline rite selected by CK3
+Trait IDs: ambitious, diplomat, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 17 | martial 17 | stewardship 16 | intrigue 10 | learning 11 | prowess 10
+
+MIGUEL DE UNAMUNO
+Born: 1864-09-29
+Died: 1936-12-31
+Age on 1901-01-01: 36
+Gender: Male
+CK3 character ID: 1300000147
+CK3 culture key: castilian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Spanish philosopher, writer, and university rector
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: erudite, stubborn, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 13 | martial 9 | stewardship 9 | intrigue 11 | learning 27 | prowess 5
+
+MIKHAIL VRUBEL
+Born: 1856-03-17
+Died: 1910-04-14
+Age on 1901-01-01: 44
+Gender: Male
+CK3 character ID: 1300000148
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian painter and sculptor
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diligent, patient, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 4 | stewardship 11 | intrigue 11 | learning 22 | prowess 5
+
+MORI ŌGAI
+Born: 1862-02-17
+Died: 1922-07-09
+Age on 1901-01-01: 38
+Gender: Male
+CK3 character ID: 1300000149
+CK3 culture key: japanese
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Japanese Army physician and writer
+Faith/Rite (proposed CK3): Shinto / no specific rite assigned (regional/state tradition proxy)
+CK3 Faith ID: shinto_faith; CK3 Rite: shinto
+Trait IDs: erudite, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 9 | stewardship 13 | intrigue 10 | learning 26 | prowess 5
+
+MOSTAFA FAHMY PASHA
+Born: 1840-06-11
+Died: 1914-09-13
+Age on 1901-01-01: 60
+Gender: Male
+CK3 character ID: 1300000150
+CK3 culture key: egyptian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: A daughter, Safiya/Safiyya, is identified in Egyptian and academic sources and married Saad Zaghloul. The immediate parent and spouse records for Mostafa Fahmy were not securely established in the reviewed material.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Prime Minister of Egypt
+Faith/Rite (proposed CK3): Sunni Islam / Hanafi Rite (regional/state proxy)
+CK3 Faith ID: sunni; CK3 Rite: hanafi
+Trait IDs: administrator, diplomat, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 21 | martial 9 | stewardship 16 | intrigue 13 | learning 15 | prowess 3
+
+MOZAFFAR AD-DIN SHAH QAJAR
+Born: 1853-03-23
+Died: 1907-01-03
+Age on 1901-01-01: 47
+Gender: Male
+CK3 character ID: 1300000151
+CK3 culture key: persian
+Historical house/family: Qajar Dynasty
+Immediate family coded in CK3 history: child(ren): Muhammad Ali Shah Qajar
+Verified family/social relation: Mozaffar ad-Din Shah’s son Muhammad Ali succeeded him; Ahmad Shah was Muhammad Ali’s son and the last Qajar shah.
+Role on 1901-01-01: Shah of Persia
+Faith/Rite (proposed CK3): Shia Islam / Imami Rite (Iranian Twelver Shia royal context)
+CK3 Faith ID: shia; CK3 Rite: imami
+Trait IDs: ambitious, patient, gregarious
+Modifier IDs: none
+Skills (proposed): diplomacy 17 | martial 17 | stewardship 17 | intrigue 10 | learning 10 | prowess 10
+
+NATSUME SŌSEKI
+Born: 1867-02-09
+Died: 1916-12-09
+Age on 1901-01-01: 33
+Gender: Male
+CK3 character ID: 1300000152
+CK3 culture key: japanese
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Japanese literature teacher and writer
+Faith/Rite (proposed CK3): Shinto / no specific rite assigned (regional/state tradition proxy)
+CK3 Faith ID: shinto_faith; CK3 Rite: shinto
+Trait IDs: lifestyle_poet, erudite, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 6 | stewardship 8 | intrigue 11 | learning 21 | prowess 5
+
+NICHOLAS II
+Born: 1868-05-18
+Died: 1918-07-17
+Age on 1901-01-01: 32
+Gender: Male
+CK3 character ID: 1300000153
+CK3 culture key: russian
+Historical house/family: House of Romanov
+Immediate family coded in CK3 history: father: Alexander III of Russia; mother: Maria Feodorovna
+Verified family/social relation: Nicholas II was a grandson of Christian IX through his mother, Maria Feodorovna (Dagmar), but belonged dynastically to the Romanovs.
+Role on 1901-01-01: Emperor of Russia
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: patient, stubborn, zealous
+Modifier IDs: none
+Skills (proposed): diplomacy 17 | martial 15 | stewardship 17 | intrigue 14 | learning 13 | prowess 6
+
+NICOLAAS PIERSON
+Born: 1839-02-07
+Died: 1907-08-24
+Age on 1901-01-01: 61
+Gender: Male
+CK3 character ID: 1300000154
+CK3 culture key: dutch
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Jan Lodewijk Gregory Pierson and Ida Oyens. Married Catharina Rutgera Waller; the couple was childless.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Prime Minister of the Netherlands
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: administrator, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 10 | stewardship 16 | intrigue 16 | learning 15 | prowess 7
+
+OSCAR II
+Born: 1829-01-21
+Died: 1907-12-08
+Age on 1901-01-01: 71
+Gender: Male
+CK3 character ID: 1300000155
+CK3 culture key: swedish
+Historical house/family: House of Bernadotte
+Immediate family coded in CK3 history: child(ren): Gustaf V of Sweden
+Verified family/social relation: Gustaf V was the son and successor of Oscar II in Sweden.
+Role on 1901-01-01: King of Sweden and Norway
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diplomat, patient, gregarious
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 13 | stewardship 17 | intrigue 11 | learning 14 | prowess 8
+
+OTTO OF BAVARIA
+Born: 1848-04-27
+Died: 1916-10-11
+Age on 1901-01-01: 52
+Gender: Male
+CK3 character ID: 1300000156
+CK3 culture key: bavarian
+Historical house/family: House of Wittelsbach
+Immediate family coded in CK3 history: father: Maximilian II of Bavaria
+Verified family/social relation: Luitpold was Otto’s paternal uncle and regent; Otto remained the titled King of Bavaria.
+Role on 1901-01-01: King of Bavaria under a regency
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (Bavarian Catholic royal context)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: content, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 17 | stewardship 14 | intrigue 14 | learning 13 | prowess 9
+
+PABLO PICASSO
+Born: 1881-10-25
+Died: 1973-04-08
+Age on 1901-01-01: 19
+Gender: Male
+CK3 character ID: 1300000157
+CK3 culture key: castilian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Spanish painter working in Paris
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: ambitious, arrogant, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 17 | martial 16 | stewardship 17 | intrigue 10 | learning 11 | prowess 7
+
+PAUL DE SMET DE NAEYER
+Born: 1843-05-13
+Died: 1913-09-09
+Age on 1901-01-01: 57
+Gender: Male
+CK3 character ID: 1300000158
+CK3 culture key: dutch
+Culture review note: Flemish-speaking Belgian; CK3 has no Flemish key, so Dutch is the closest language-family proxy.
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Eugène de Smet de Naeyer and Eugénie de Kerchove. Married Marie Morel; the biographical record reports no children.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Prime Minister of Belgium
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diplomat, administrator, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 21 | martial 10 | stewardship 17 | intrigue 13 | learning 15 | prowess 4
+
+PAUL EYSCHEN
+Born: 1841-09-09
+Died: 1915-10-11
+Age on 1901-01-01: 59
+Gender: Male
+CK3 character ID: 1300000159
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Son of Charles-Gérard Eyschen. Luxembourg city’s historical account describes him as a lifelong bachelor.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Prime Minister of Luxembourg
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diplomat, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 19 | martial 9 | stewardship 14 | intrigue 15 | learning 13 | prowess 5
+
+PAUL GAUGUIN
+Born: 1848-06-07
+Died: 1903-05-08
+Age on 1901-01-01: 52
+Gender: Male
+CK3 character ID: 1300000160
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French post-Impressionist painter living in the South Pacific
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: ambitious, reckless, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 7 | stewardship 11 | intrigue 10 | learning 23 | prowess 4
+
+PAUL KRUGER
+Born: 1825-10-10
+Died: 1904-07-14
+Age on 1901-01-01: 75
+Gender: Male
+CK3 character ID: 1300000161
+CK3 culture key: dutch
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Casper Jan Hendrik Kruger and Elsje Steyn. He married Maria du Plessis and later Gezina du Plessis; he had a large family of sixteen children.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: President of the South African Republic in exile during the Second Boer War
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: zealous, stubborn, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 21 | martial 11 | stewardship 17 | intrigue 16 | learning 12 | prowess 6
+
+PAUL PAINLEVÉ
+Born: 1863-12-05
+Died: 1933-10-29
+Age on 1901-01-01: 37
+Gender: Male
+CK3 character ID: 1300000162
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French mathematician and academic
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: erudite, ambitious, diplomat
+Modifier IDs: none
+Skills (proposed): diplomacy 11 | martial 8 | stewardship 11 | intrigue 11 | learning 26 | prowess 3
+
+PAUL VALÉRY
+Born: 1871-10-30
+Died: 1945-07-20
+Age on 1901-01-01: 29
+Gender: Male
+CK3 character ID: 1300000163
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: French poet and essayist
+Faith/Rite (proposed CK3): No personal faith assigned — publicly secular/atheist; CK3 has no direct secular faith equivalent (publicly secular/agnostic; no suitable CK3 equivalent)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: erudite, patient, lifestyle_poet
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 8 | stewardship 8 | intrigue 10 | learning 23 | prowess 3
+
+PETRE P. CARP
+Born: 1837-06-28
+Died: 1919-06-19
+Age on 1901-01-01: 63
+Gender: Male
+CK3 character ID: 1300000164
+CK3 culture key: vlach
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Petrache Carp and Smaranda Radu. Married Sevastia Cantacuzino; five children are documented.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Prime Minister of Romania
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: administrator, ambitious, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 12 | stewardship 18 | intrigue 12 | learning 15 | prowess 4
+
+PIERRE CURIE
+Born: 1859-05-15
+Died: 1906-04-19
+Age on 1901-01-01: 41
+Gender: Male
+CK3 character ID: 1300000165
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: spouse(s): Marie Curie
+Verified family/social relation: Spouse of Marie Curie from 1895-07-26.
+Role on 1901-01-01: French physicist and professor
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: erudite, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 13 | martial 8 | stewardship 13 | intrigue 11 | learning 24 | prowess 4
+
+PIERRE DE COUBERTIN
+Born: 1863-01-01
+Died: 1937-09-02
+Age on 1901-01-01: 38
+Gender: Male
+CK3 character ID: 1300000166
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: President of the International Olympic Committee
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (Catholic upbringing; practice not asserted)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: ambitious, organizer, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 12 | stewardship 16 | intrigue 12 | learning 15 | prowess 3
+
+PIERRE WALDECK-ROUSSEAU
+Born: 1846-12-02
+Died: 1904-08-10
+Age on 1901-01-01: 54
+Gender: Male
+CK3 character ID: 1300000167
+CK3 culture key: french
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Son of René Waldeck-Rousseau. Married Marie Durvis in 1888; they had two children.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: President of the Council of Ministers of France
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diplomat, just, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 22 | martial 12 | stewardship 15 | intrigue 16 | learning 13 | prowess 4
+
+POPE LEO XIII
+Born: 1810-03-02
+Died: 1903-07-20
+Age on 1901-01-01: 90
+Gender: Male
+CK3 character ID: 1300000168
+CK3 culture key: italian
+Culture review note: Italian-born pope; Italian CK3 culture.
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Pope and head of the Catholic Church
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (religious office)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: zealous, erudite, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 11 | stewardship 15 | intrigue 13 | learning 14 | prowess 5
+
+PRÁXEDES MATEO SAGASTA
+Born: 1825-07-21
+Died: 1903-01-05
+Age on 1901-01-01: 75
+Gender: Male
+CK3 character ID: 1300000169
+CK3 culture key: castilian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Spanish Liberal Party leader and former prime minister
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: diplomat, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 21 | martial 10 | stewardship 15 | intrigue 12 | learning 15 | prowess 3
+
+PRINCE HENRY OF PRUSSIA
+Born: 1862-08-14
+Died: 1929-04-20
+Age on 1901-01-01: 38
+Gender: Male
+CK3 character ID: 1300000170
+CK3 culture key: german
+Historical house/family: House of Hohenzollern
+Immediate family coded in CK3 history: father: Friedrich III of Germany; mother: Victoria, Princess Royal
+Verified family/social relation: Wilhelm II and Prince Henry of Prussia were brothers, sons of Friedrich III and Victoria, Princess Royal.
+Role on 1901-01-01: German prince and admiral in the Imperial German Navy
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: brave, strategist, gregarious
+Modifier IDs: none
+Skills (proposed): diplomacy 10 | martial 26 | stewardship 14 | intrigue 13 | learning 11 | prowess 12
+
+PYOTR STOLYPIN
+Born: 1862-04-14
+Died: 1911-09-18
+Age on 1901-01-01: 38
+Gender: Male
+CK3 character ID: 1300000171
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian provincial official and district marshal of nobility
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: ambitious, administrator, cautious_leader
+Modifier IDs: none
+Skills (proposed): diplomacy 10 | martial 25 | stewardship 12 | intrigue 11 | learning 11 | prowess 15
+
+RAINER MARIA RILKE
+Born: 1875-12-04
+Died: 1926-12-29
+Age on 1901-01-01: 25
+Gender: Male
+CK3 character ID: 1300000172
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Austrian poet
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: lifestyle_poet, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 6 | stewardship 11 | intrigue 13 | learning 22 | prowess 2
+
+RICHARD STRAUSS
+Born: 1864-06-11
+Died: 1949-09-08
+Age on 1901-01-01: 36
+Gender: Male
+CK3 character ID: 1300000173
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: German composer and conductor
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diligent, lifestyle_poet, gregarious
+Modifier IDs: none
+Skills (proposed): diplomacy 13 | martial 5 | stewardship 11 | intrigue 14 | learning 20 | prowess 3
+
+ROBERT GASCOYNE-CECIL, MARQUESS OF SALISBURY
+Born: 1830-02-03
+Died: 1903-08-22
+Age on 1901-01-01: 70
+Gender: Male
+CK3 character ID: 1300000174
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: James Brownlow William Gascoyne-Cecil and Frances Mary Gascoyne. Married Georgina Alderson; they had five children.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Prime Minister of the United Kingdom
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diplomat, patient, ambitious
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 17 | stewardship 14 | intrigue 11 | learning 11 | prowess 7
+
+ROBERT KOCH
+Born: 1843-12-11
+Died: 1910-05-27
+Age on 1901-01-01: 57
+Gender: Male
+CK3 character ID: 1300000175
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: German physician and bacteriologist
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: erudite, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 9 | stewardship 11 | intrigue 9 | learning 23 | prowess 6
+
+ROSA LUXEMBURG
+Born: 1871-03-05
+Died: 1919-01-15
+Age on 1901-01-01: 29
+Gender: Female
+CK3 character ID: 1300000176
+CK3 culture key: polish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Polish-German socialist theorist and activist
+Faith/Rite (proposed CK3): No personal faith assigned — publicly secular/atheist; CK3 has no direct secular faith equivalent (secular Marxist public position)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: brave, erudite, zealous
+Modifier IDs: none
+Skills (proposed): diplomacy 19 | martial 10 | stewardship 13 | intrigue 15 | learning 15 | prowess 5
+
+RUDOLF DIESEL
+Born: 1858-03-18
+Died: 1913-09-29
+Age on 1901-01-01: 42
+Gender: Male
+CK3 character ID: 1300000177
+CK3 culture key: german
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: German engineer and inventor
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: erudite, diligent, ambitious
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 8 | stewardship 9 | intrigue 9 | learning 26 | prowess 6
+
+RUDYARD KIPLING
+Born: 1865-12-30
+Died: 1936-01-18
+Age on 1901-01-01: 35
+Gender: Male
+CK3 character ID: 1300000178
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: British writer and poet
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: lifestyle_poet, ambitious, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 4 | stewardship 12 | intrigue 13 | learning 24 | prowess 5
+
+SELMA LAGERLÖF
+Born: 1858-11-20
+Died: 1940-03-16
+Age on 1901-01-01: 42
+Gender: Female
+CK3 character ID: 1300000179
+CK3 culture key: swedish
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Swedish novelist and teacher
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: lifestyle_poet, compassionate, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 13 | martial 8 | stewardship 10 | intrigue 13 | learning 22 | prowess 4
+
+SERGEI RACHMANINOFF
+Born: 1873-04-01
+Died: 1943-03-28
+Age on 1901-01-01: 27
+Gender: Male
+CK3 character ID: 1300000180
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian composer and pianist
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: lifestyle_poet, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 7 | stewardship 8 | intrigue 12 | learning 22 | prowess 2
+
+SERGEI SIPYAGIN
+Born: 1853-03-20
+Died: 1902-04-28
+Age on 1901-01-01: 47
+Gender: Male
+CK3 character ID: 1300000181
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Minister of Internal Affairs of the Russian Empire
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: administrator, ambitious, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 21 | martial 12 | stewardship 15 | intrigue 15 | learning 16 | prowess 3
+
+SERGEI WITTE
+Born: 1849-06-29
+Died: 1915-03-13
+Age on 1901-01-01: 51
+Gender: Male
+CK3 character ID: 1300000182
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian Minister of Finance and senior government official
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diplomat, ambitious, administrator
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 12 | stewardship 16 | intrigue 12 | learning 14 | prowess 4
+
+SIGMUND FREUD
+Born: 1856-05-06
+Died: 1939-09-23
+Age on 1901-01-01: 44
+Gender: Male
+CK3 character ID: 1300000183
+CK3 culture key: ashkenazi
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Austrian neurologist and psychoanalyst in Vienna
+Faith/Rite (proposed CK3): No personal faith assigned; Jewish background noted (no secular CK3 equivalent) (Jewish background and nonreligious public position)
+CK3 Faith ID: rabbinic_faith; CK3 Rite: rabbinism
+Trait IDs: diligent, erudite, ambitious
+Modifier IDs: none
+Skills (proposed): diplomacy 20 | martial 13 | stewardship 16 | intrigue 13 | learning 15 | prowess 4
+
+SURENDRANATH BANERJEE
+Born: 1848-11-10
+Died: 1925-08-06
+Age on 1901-01-01: 52
+Gender: Male
+CK3 character ID: 1300000184
+CK3 culture key: bengali
+Culture review note: Bengali family and Bengal political identity; Bengali CK3 culture.
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Indian nationalist politician and educator
+Faith/Rite (proposed CK3): Hinduism / broad CK3 Smartism proxy; personal sect not established
+CK3 Faith ID: smartism; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diplomat, diligent, zealous
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 9 | stewardship 11 | intrigue 11 | learning 27 | prowess 5
+
+TAKE IONESCU
+Born: 1858-10-13
+Died: 1922-06-21
+Age on 1901-01-01: 42
+Gender: Male
+CK3 character ID: 1300000185
+CK3 culture key: vlach
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Romanian Conservative politician and lawyer
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diplomat, ambitious, gregarious
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 12 | stewardship 15 | intrigue 12 | learning 16 | prowess 6
+
+THEODOR HERZL
+Born: 1860-05-02
+Died: 1904-07-03
+Age on 1901-01-01: 40
+Gender: Male
+CK3 character ID: 1300000186
+CK3 culture key: ashkenazi
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Founder of the World Zionist Organization and political Zionist leader
+Faith/Rite (proposed CK3): Judaism / Rabbinism Rite (Jewish communal identity; secular Zionism, practice not asserted)
+CK3 Faith ID: rabbinic_faith; CK3 Rite: rabbinism
+Trait IDs: ambitious, zealous, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 21 | martial 9 | stewardship 18 | intrigue 15 | learning 15 | prowess 4
+
+THOMAS HARDY
+Born: 1840-06-02
+Died: 1928-01-11
+Age on 1901-01-01: 60
+Gender: Male
+CK3 character ID: 1300000187
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: English novelist and poet
+Faith/Rite (proposed CK3): No personal faith assigned — publicly secular/atheist; CK3 has no direct secular faith equivalent (publicly secular/agnostic; no suitable CK3 equivalent)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: lifestyle_poet, patient, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 6 | stewardship 8 | intrigue 10 | learning 23 | prowess 2
+
+THOMAS MASARYK
+Born: 1850-03-07
+Died: 1937-09-14
+Age on 1901-01-01: 50
+Gender: Male
+CK3 character ID: 1300000188
+CK3 culture key: czech
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: Josef Masaryk and Terezie Kropáčková. Married Charlotte Garrigue; their children included Alice, Herbert, Jan, Olga, and Eleanor (who died young).
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Czech philosopher, professor, and political reformer
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (Czech Protestant identity; Hussite/Reformed CK3 proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: erudite, diplomat, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 11 | martial 6 | stewardship 9 | intrigue 11 | learning 23 | prowess 5
+
+VICTOR EMMANUEL III
+Born: 1869-11-11
+Died: 1947-12-28
+Age on 1901-01-01: 31
+Gender: Male
+CK3 character ID: 1300000189
+CK3 culture key: italian
+Historical house/family: House of Savoy
+Immediate family coded in CK3 history: father: Umberto I of Italy; mother: Margherita of Savoy, Queen Mother of Italy; spouse(s): Elena of Montenegro, Queen of Italy
+Verified family/social relation: Victor Emmanuel III was the only child of Umberto I and Margherita of Savoy; his son Umberto II was heir. He married Elena of Montenegro in 1896.
+Role on 1901-01-01: King of Italy
+Faith/Rite (proposed CK3): Catholicism / Roman Rite (regional proxy)
+CK3 Faith ID: catholic; CK3 Rite: roman_rite
+Trait IDs: patient, cautious_leader, administrator
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 16 | stewardship 18 | intrigue 12 | learning 10 | prowess 9
+
+VICTORIA
+Born: 1819-05-24
+Died: 1901-01-22
+Age on 1901-01-01: 81
+Gender: Female
+CK3 character ID: 1300000190
+CK3 culture key: english
+Historical house/family: House of Hanover
+Immediate family coded in CK3 history: spouse(s): Prince Albert, Prince Consort; child(ren): Edward VII, Victoria, Princess Royal
+Role on 1901-01-01: Queen of the United Kingdom and Empress of India
+Faith/Rite (proposed CK3): Anglican Christianity / no direct base-game CK3 faith (historical church context, not a personal-observance claim)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: diligent, patient, just
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 12 | stewardship 15 | intrigue 12 | learning 10 | prowess 7
+
+VLADIMIR LENIN
+Born: 1870-04-22
+Died: 1924-01-21
+Age on 1901-01-01: 30
+Gender: Male
+CK3 character ID: 1300000191
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian revolutionary in political exile, editing Iskra
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: ambitious, cynical, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 22 | martial 10 | stewardship 18 | intrigue 13 | learning 15 | prowess 3
+
+VLADIMIR NEMIROVICH-DANCHENKO
+Born: 1858-12-23
+Died: 1943-04-25
+Age on 1901-01-01: 42
+Gender: Male
+CK3 character ID: 1300000192
+CK3 culture key: russian
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Russian theatre director and co-founder of the Moscow Art Theatre
+Faith/Rite (proposed CK3): Eastern Orthodox Christianity / CK3 Orthodox faith (regional proxy)
+CK3 Faith ID: orthodox; CK3 Rite: mainline rite selected by CK3
+Trait IDs: lifestyle_poet, diligent, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 18 | martial 10 | stewardship 16 | intrigue 16 | learning 13 | prowess 7
+
+WILHELM II
+Born: 1859-01-27
+Died: 1941-06-04
+Age on 1901-01-01: 41
+Gender: Male
+CK3 character ID: 1300000193
+CK3 culture key: german
+Historical house/family: House of Hohenzollern
+Immediate family coded in CK3 history: father: Friedrich III of Germany; mother: Victoria, Princess Royal
+Verified family/social relation: Wilhelm II and Prince Henry of Prussia were brothers, sons of Friedrich III and Victoria, Princess Royal.
+Role on 1901-01-01: German Emperor and King of Prussia
+Faith/Rite (proposed CK3): Lutheran Protestant Christianity / no direct base-game CK3 faith; broad Christian proxy
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: arrogant, ambitious, reckless
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 17 | stewardship 14 | intrigue 10 | learning 11 | prowess 10
+
+WILHELMINA
+Born: 1880-08-31
+Died: 1962-11-28
+Age on 1901-01-01: 20
+Gender: Female
+CK3 character ID: 1300000194
+CK3 culture key: dutch
+Historical house/family: House of Orange-Nassau
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Historically researched immediate family: Parents: King William III and Emma of Waldeck and Pyrmont. Wilhelmina was unmarried on 1 January 1901; she married Henry of Mecklenburg-Schwerin on 7 February 1901. Their daughter Juliana was born in 1909.
+Verified family/social relation: Wilhelmina remained queen through both bookmark dates.
+Role on 1901-01-01: Queen of the Netherlands
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: brave, administrator, patient
+Modifier IDs: none
+Skills (proposed): diplomacy 15 | martial 17 | stewardship 16 | intrigue 13 | learning 10 | prowess 8
+
+WILLIAM BOOTH
+Born: 1829-04-10
+Died: 1912-08-20
+Age on 1901-01-01: 71
+Gender: Male
+CK3 character ID: 1300000195
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Founder and General of the Salvation Army
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (Salvation Army evangelical/Methodist context; nearest CK3 Protestant fit)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: zealous, compassionate, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 11 | martial 24 | stewardship 11 | intrigue 12 | learning 12 | prowess 15
+
+WILLIAM II OF WÜRTTEMBERG
+Born: 1848-02-25
+Died: 1921-10-02
+Age on 1901-01-01: 52
+Gender: Male
+CK3 character ID: 1300000196
+CK3 culture key: swabian
+Historical house/family: House of Württemberg
+Immediate family coded in CK3 history: father: Friedrich, Prince of Württemberg; mother: Katharina of Württemberg; spouse(s): Marie of Waldeck and Pyrmont, Charlotte of Schaumburg-Lippe, Queen of Württemberg; child(ren): Pauline of Württemberg, Princess of Wied
+Verified family/social relation: William II was son of Prince Friedrich and Katharina; his first wife Marie died in 1882, and his second wife Charlotte was duchess/queen consort on the 1901 start. His surviving daughter was Pauline.
+Role on 1901-01-01: King of Württemberg
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (Württemberg Lutheran royal context)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: patient, diligent, content
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 14 | stewardship 18 | intrigue 13 | learning 11 | prowess 7
+
+W. T. STEAD
+Born: 1849-07-05
+Died: 1912-04-15
+Age on 1901-01-01: 51
+Gender: Male
+CK3 character ID: 1300000197
+CK3 culture key: english
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: British journalist and reform campaigner
+Faith/Rite (proposed CK3): Protestant Christianity / no direct base-game CK3 faith (regional proxy)
+CK3 Faith ID: christian_faith; CK3 Rite: mainline rite selected by CK3
+Trait IDs: brave, zealous, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 16 | martial 6 | stewardship 10 | intrigue 11 | learning 22 | prowess 3
+
+YAMAGATA ARITOMO
+Born: 1838-06-14
+Died: 1922-02-01
+Age on 1901-01-01: 62
+Gender: Male
+CK3 character ID: 1300000198
+CK3 culture key: japanese
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Japanese field marshal and senior statesman
+Faith/Rite (proposed CK3): Shinto / no specific rite assigned (regional/state tradition proxy)
+CK3 Faith ID: shinto_faith; CK3 Rite: shinto
+Trait IDs: strategist, cautious_leader, ambitious
+Modifier IDs: none
+Skills (proposed): diplomacy 9 | martial 24 | stewardship 12 | intrigue 13 | learning 9 | prowess 14
+
+YOSANO AKIKO
+Born: 1878-12-07
+Died: 1942-05-29
+Age on 1901-01-01: 22
+Gender: Female
+CK3 character ID: 1300000199
+CK3 culture key: japanese
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Japanese poet
+Faith/Rite (proposed CK3): Shinto / no specific rite assigned (regional/state tradition proxy)
+CK3 Faith ID: shinto_faith; CK3 Rite: shinto
+Trait IDs: lifestyle_poet, compassionate, diligent
+Modifier IDs: none
+Skills (proposed): diplomacy 14 | martial 5 | stewardship 11 | intrigue 13 | learning 24 | prowess 5
+
+YUAN SHIKAI
+Born: 1859-09-16
+Died: 1916-06-06
+Age on 1901-01-01: 41
+Gender: Male
+CK3 character ID: 1300000200
+CK3 culture key: han
+Historical house/family: Personal family; no dynastic house asserted.
+Immediate family coded in CK3 history: No immediate parent, spouse, or child link is currently coded.
+Verified family/social relation: No sourced cross-roster kinship or personal friendship is encoded for this profile.
+Role on 1901-01-01: Qing governor of Shandong and senior military official
+Faith/Rite (proposed CK3): Confucianism / Daoxue Rite (regional/court proxy; personal practice not established)
+CK3 Faith ID: confucian_faith; CK3 Rite: daoxue
+Trait IDs: ambitious, deceitful, strategist
+Modifier IDs: none
+Skills (proposed): diplomacy 12 | martial 23 | stewardship 14 | intrigue 9 | learning 8 | prowess 14
+
+SUPPLEMENTAL BOOKMARK SELECTABLE — FORMAL TITLE-HOLDER CORRECTION
+
+GUANGXU EMPEROR
+Born: 1871-08-14
+Died: 1908-11-14
+Age on 1901-01-01: 29
+Gender: Male
+CK3 character ID: 1300000403
+CK3 culture key: jurchen
+Culture review note: Manchu identity; CK3 has no modern Manchu key, so Jurchen is the historical Tungusic proxy.
+Historical house/family: Aisin-Gioro Imperial House
+Immediate family coded in CK3 history: father: Prince Chun Yixuan; mother: Wanzhen, Lady Yehe Nara
+Verified family/social relation: Son of Prince Chun Yixuan and Lady Wanzhen; maternal nephew of Cixi. Guangxu was the formal emperor on the bookmark date while Cixi held dominant de facto court power.
+Role on 1901-01-01: Guangxu Emperor of the Qing dynasty
+Faith/Rite (proposed CK3): Confucianism / CK3 state-faith proxy, subject to local faith verification
+CK3 Faith ID: confucian_faith; CK3 Rite: daoxue
+Trait IDs: none assigned in this supplemental title-holder correction
+Modifier IDs: none
+Skills (proposed): not reassessed in the supplemental correction
+
+ADDITIONAL SELECTABLE STATE RULERS
+These real characters hold dated state or protected-state titles and are selectable from the matching bookmark date.
+
+ABDUR RAHMAN KHAN
+Born: 1844 (day and month uncertain; gameplay date uses 1844-01-01)
+Died: 1901-10-01
+CK3 character ID: 1300000501
+CK3 culture key: pashtun
+Role on 1901-01-01: Emir of Afghanistan
+Faith/Rite (proposed CK3): Sunni Islam / Hanafi Rite
+CK3 Faith ID: sunni; CK3 Rite: hanafi
+
+SULTAN HASHIM OF BRUNEI
+Born: about 1825 (exact date uncertain; gameplay date uses 1825-01-01)
+Died: 1906-05-10
+CK3 character ID: 1300000502
+CK3 culture key: malay
+Role on 1901-01-01: Sultan of Brunei under British protection
+Faith/Rite (proposed CK3): Sunni Islam / Shafi'i Rite
+CK3 Faith ID: sunni; CK3 Rite: shafii
+
+PRATAP SINGH OF JAMMU AND KASHMIR
+Born: 1848-07-18
+Died: 1925-09-23
+CK3 character ID: 1300000503
+CK3 culture key: kashmiri
+Role on 1901-01-01: Maharaja of Jammu and Kashmir under British paramountcy
+Faith/Rite (proposed CK3): Hinduism / broad Smartism proxy; personal sect not established
+CK3 Faith ID: smartism; CK3 Rite: mainline
+
+THÀNH THÁI
+Born: 1879-03-14
+Died: 1954-03-20
+CK3 character ID: 1300000504
+CK3 culture key: viet
+Role on 1901-01-01: Emperor of Annam under French protectorate
+Faith/Rite (proposed CK3): Confucianism / Daoxue Rite (court tradition proxy, not an assertion about personal observance)
+CK3 Faith ID: confucian_faith; CK3 Rite: daoxue
+
+NORODOM OF CAMBODIA
+Born: 1834-02-03
+Died: 1904-04-24
+CK3 character ID: 1300000505
+CK3 culture key: khmer
+Role on 1901-01-01: King of Cambodia under French protectorate
+Faith/Rite (proposed CK3): Theravada Buddhism / Theravada Rite
+CK3 Faith ID: theravada_faith; CK3 Rite: theravada
+
+SUPPLEMENTAL BRITISH ROYAL FAMILY — NON-SELECTABLE CHARACTERS
+Alive on 1901-01-01: 69 added records. The core selectable roster remains 200.
+- Victoria of Hesse and by Rhine | born 1863-4-5 | died 1950-9-24 | age 37 | culture german | father 1300000513; mother 1300000512; spouse 1300000515 from 1884-4-30 | CK3 ID 1300000514
+- Louis of Battenberg, Marquess of Milford Haven | born 1854-5-24 | died 1921-9-11 | age 46 | culture german | father 1300000612; mother 1300000613; spouse 1300000514 from 1884-4-30 | CK3 ID 1300000515
+- Elisabeth Feodorovna of Russia | born 1864-11-1 | died 1918-7-18 | age 36 | culture german | father 1300000513; mother 1300000512; spouse 1300000517 from 1884-6-15 | CK3 ID 1300000516
+- Sergei Alexandrovich of Russia | born 1857-5-11 | died 1905-2-17 | age 43 | culture russian | spouse 1300000516 from 1884-6-15 | CK3 ID 1300000517
+- Irene of Hesse and by Rhine | born 1866-7-11 | died 1953-11-11 | age 34 | culture german | father 1300000513; mother 1300000512; spouse 1300000170 from 1888-5-24 | CK3 ID 1300000518
+- Ernest Louis, Grand Duke of Hesse | born 1868-11-25 | died 1937-10-9 | age 32 | culture german | father 1300000513; mother 1300000512; spouse 1300000520 from 1894-4-19 | CK3 ID 1300000519
+- Victoria Melita of Saxe-Coburg and Gotha | born 1876-11-25 | died 1936-3-2 | age 24 | culture german | father 1300000524; mother 1300000525; spouse 1300000519 from 1894-4-19 | CK3 ID 1300000520
+- Alexandra Feodorovna of Russia | born 1872-6-6 | died 1918-7-17 | age 28 | culture german | father 1300000513; mother 1300000512 | CK3 ID 1300000522
+- Marie Alexandrovna, Duchess of Edinburgh | born 1853-10-17 | died 1920-10-24 | age 47 | culture russian | father 1300000681; mother 1300000682; spouse 1300000524 from 1874-1-23 | CK3 ID 1300000525
+- Alexandra of Saxe-Coburg and Gotha | born 1878-9-1 | died 1942-4-16 | age 22 | culture german | father 1300000524; mother 1300000525; spouse 1300000527 from 1896-4-20 | CK3 ID 1300000526
+- Ernst, Prince of Hohenlohe-Langenburg | born 1863-9-13 | died 1950-12-11 | age 37 | culture german | spouse 1300000526 from 1896-4-20 | CK3 ID 1300000527
+- Beatrice of Saxe-Coburg and Gotha | born 1884-4-20 | died 1966-7-13 | age 16 | culture german | father 1300000524; mother 1300000525 | CK3 ID 1300000528
+- Helena, Princess Christian of Schleswig-Holstein | born 1846-5-25 | died 1923-6-9 | age 54 | culture english | father 1300000440; mother 1300000190; spouse 1300000530 from 1866-7-5 | CK3 ID 1300000529
+- Christian, Duke of Schleswig-Holstein | born 1831-1-22 | died 1917-10-28 | age 69 | culture german | spouse 1300000529 from 1866-7-5 | CK3 ID 1300000530
+- Albert of Schleswig-Holstein | born 1869-2-26 | died 1931-4-27 | age 31 | culture german | father 1300000530; mother 1300000529 | CK3 ID 1300000532
+- Helena Victoria of Schleswig-Holstein | born 1870-5-3 | died 1948-3-13 | age 30 | culture german | father 1300000530; mother 1300000529 | CK3 ID 1300000533
+- Marie Louise of Schleswig-Holstein | born 1872-8-12 | died 1956-12-8 | age 28 | culture german | father 1300000530; mother 1300000529 | CK3 ID 1300000534
+- Louise, Duchess of Argyll | born 1848-3-18 | died 1939-12-3 | age 52 | culture english | father 1300000440; mother 1300000190; spouse 1300000536 from 1871-3-21 | CK3 ID 1300000535
+- John Campbell, Duke of Argyll | born 1845-8-6 | died 1914-4-2 | age 55 | culture scottish | spouse 1300000535 from 1871-3-21 | CK3 ID 1300000536
+- Arthur, Duke of Connaught and Strathearn | born 1850-5-1 | died 1942-1-16 | age 50 | culture english | father 1300000440; mother 1300000190; spouse 1300000538 from 1879-3-13 | CK3 ID 1300000537
+- Louise Margaret of Prussia | born 1860-7-25 | died 1917-3-14 | age 40 | culture german | spouse 1300000537 from 1879-3-13 | CK3 ID 1300000538
+- Margaret of Connaught, Crown Princess of Sweden | born 1882-1-15 | died 1920-5-1 | age 18 | culture english | father 1300000537; mother 1300000538 | CK3 ID 1300000539
+- Gustaf Adolf, Crown Prince of Sweden | born 1882-6-11 | died 1973-9-15 | age 18 | culture swedish | close relative | CK3 ID 1300000540
+- Arthur of Connaught | born 1883-1-13 | died 1938-9-12 | age 17 | culture english | father 1300000537; mother 1300000538 | CK3 ID 1300000541
+- Patricia of Connaught | born 1886-3-17 | died 1974-1-12 | age 14 | culture english | father 1300000537; mother 1300000538 | CK3 ID 1300000542
+- Helen of Waldeck and Pyrmont | born 1861-9-17 | died 1922-9-1 | age 39 | culture german | spouse 1300000543 from 1882-4-27 | CK3 ID 1300000544
+- Alice, Countess of Athlone | born 1883-2-25 | died 1981-1-3 | age 17 | culture english | father 1300000543; mother 1300000544 | CK3 ID 1300000545
+- Charles Edward, Duke of Saxe-Coburg and Gotha | born 1884-7-19 | died 1954-3-6 | age 16 | culture german | father 1300000543; mother 1300000544 | CK3 ID 1300000546
+- Beatrice, Princess Henry of Battenberg | born 1857-4-14 | died 1944-10-26 | age 43 | culture english | father 1300000440; mother 1300000190; spouse 1300000548 from 1885-7-23 | CK3 ID 1300000547
+- Alexander of Battenberg | born 1886-11-23 | died 1960-2-23 | age 14 | culture german | father 1300000548; mother 1300000547 | CK3 ID 1300000549
+- Victoria Eugenie of Battenberg | born 1887-10-24 | died 1969-4-15 | age 13 | culture english | father 1300000548; mother 1300000547 | CK3 ID 1300000550
+- Leopold of Battenberg | born 1889-5-21 | died 1922-4-23 | age 11 | culture german | father 1300000548; mother 1300000547 | CK3 ID 1300000551
+- Maurice of Battenberg | born 1891-10-3 | died 1914-10-27 | age 9 | culture german | father 1300000548; mother 1300000547 | CK3 ID 1300000552
+- Louise, Princess Royal | born 1867-2-20 | died 1931-1-4 | age 33 | culture english | father 1300000054; mother 1300000407; spouse 1300000555 from 1889-7-29 | CK3 ID 1300000554
+- Alexander Duff, Duke of Fife | born 1849-11-10 | died 1912-1-29 | age 51 | culture scottish | spouse 1300000554 from 1889-7-29 | CK3 ID 1300000555
+- Alexandra, Duchess of Fife | born 1891-5-17 | died 1959-2-26 | age 9 | culture english | father 1300000555; mother 1300000554 | CK3 ID 1300000556
+- Maud, Countess of Southesk | born 1893-4-3 | died 1945-12-14 | age 7 | culture english | father 1300000555; mother 1300000554 | CK3 ID 1300000557
+- Victoria of Wales | born 1868-7-6 | died 1935-12-3 | age 32 | culture english | father 1300000054; mother 1300000407 | CK3 ID 1300000558
+- Edward, Prince of Wales | born 1894-6-23 | died 1972-5-28 | age 6 | culture english | father 1300000259; mother 1300000446 | CK3 ID 1300000560
+- Albert, Duke of York | born 1895-12-14 | died 1952-2-6 | age 5 | culture english | father 1300000259; mother 1300000446 | CK3 ID 1300000561
+- Princess Mary of the United Kingdom | born 1897-4-25 | died 1965-3-28 | age 3 | culture english | father 1300000259; mother 1300000446 | CK3 ID 1300000562
+- Prince Henry, Duke of Gloucester | born 1900-3-31 | died 1974-6-10 | age 0 | culture english | father 1300000259; mother 1300000446 | CK3 ID 1300000563
+- Henry Lascelles, Viscount Lascelles | born 1882-9-9 | died 1947-5-24 | age 18 | culture english | close relative | CK3 ID 1300000566
+- Elizabeth Bowes-Lyon | born 1900-8-4 | died 2002-3-30 | age 0 | culture scottish | father 1300000569; mother 1300000570 | CK3 ID 1300000568
+- Claude Bowes-Lyon, Earl of Strathmore and Kinghorne | born 1855-3-14 | died 1944-11-7 | age 45 | culture scottish | close relative | CK3 ID 1300000569
+- Cecilia Bowes-Lyon, Countess of Strathmore and Kinghorne | born 1862-9-11 | died 1938-6-23 | age 38 | culture english | close relative | CK3 ID 1300000570
+- Princess Alice of Battenberg | born 1885-2-25 | died 1969-12-5 | age 15 | culture german | father 1300000515; mother 1300000514 | CK3 ID 1300000573
+- Prince Andrew of Greece and Denmark | born 1882-1-21 | died 1944-12-3 | age 18 | culture greek | father 1300000080; mother 1300000575 | CK3 ID 1300000574
+- Olga Constantinovna of Russia | born 1851-9-3 | died 1926-6-18 | age 49 | culture russian | close relative | CK3 ID 1300000575
+- Charlotte of Prussia | born 1860-7-24 | died 1919-10-1 | age 40 | culture german | father 1300000416; mother 1300000417; spouse 1300000578 from 1878-2-18 | CK3 ID 1300000577
+- Bernhard III, Duke of Saxe-Meiningen | born 1851-4-1 | died 1928-1-16 | age 49 | culture german | spouse 1300000577 from 1878-2-18 | CK3 ID 1300000578
+- Victoria of Prussia | born 1866-4-12 | died 1929-11-13 | age 34 | culture german | father 1300000416; mother 1300000417; spouse 1300000581 from 1890-11-19 | CK3 ID 1300000580
+- Adolf, Prince of Schaumburg-Lippe | born 1859-7-20 | died 1916-7-9 | age 41 | culture german | spouse 1300000580 from 1890-11-19 | CK3 ID 1300000581
+- Sophie of Prussia, Queen of the Hellenes | born 1870-6-14 | died 1932-1-13 | age 30 | culture german | father 1300000416; mother 1300000417; spouse 1300000584 from 1889-10-27 | CK3 ID 1300000583
+- Constantine I, King of the Hellenes | born 1868-8-2 | died 1923-1-11 | age 32 | culture greek | spouse 1300000583 from 1889-10-27 | CK3 ID 1300000584
+- Margaret of Prussia, Landgravine of Hesse | born 1872-4-22 | died 1954-1-22 | age 28 | culture german | father 1300000416; mother 1300000417; spouse 1300000586 from 1893-1-25 | CK3 ID 1300000585
+- Frederick Charles, Landgrave of Hesse | born 1868-5-1 | died 1940-5-28 | age 32 | culture german | spouse 1300000585 from 1893-1-25 | CK3 ID 1300000586
+- Feodora of Saxe-Meiningen | born 1879-5-12 | died 1945-8-26 | age 21 | culture german | father 1300000578; mother 1300000577 | CK3 ID 1300000587
+- Augusta Victoria of Schleswig-Holstein | born 1858-10-22 | died 1921-4-11 | age 42 | culture german | spouse 1300000193 from 1881-2-27 | CK3 ID 1300000588
+- Charles Carnegie, Earl of Southesk | born 1893-9-23 | died 1992-2-16 | age 7 | culture scottish | close relative | CK3 ID 1300000589
+- Alexander of Teck, Earl of Athlone | born 1874-4-14 | died 1957-1-16 | age 26 | culture english | father 1300000590; mother 1300000591 | CK3 ID 1300000592
+- Victoria Adelaide of Saxe-Coburg and Gotha | born 1885-12-31 | died 1970-10-3 | age 15 | culture german | close relative | CK3 ID 1300000593
+- Alexander Ramsay | born 1881-5-29 | died 1972-10-8 | age 19 | culture scottish | close relative | CK3 ID 1300000594
+- Irene Denison | born 1890-7-4 | died 1956-7-16 | age 10 | culture english | close relative | CK3 ID 1300000595
+- Elisabeth of Hesse and by Rhine | born 1895-3-11 | died 1903-11-16 | age 5 | culture german | father 1300000519; mother 1300000520 | CK3 ID 1300000601
+- Princess Louise of Battenberg | born 1889-7-13 | died 1965-3-7 | age 11 | culture english | father 1300000515; mother 1300000514 | CK3 ID 1300000614
+- George of Battenberg | born 1892-12-6 | died 1938-4-8 | age 8 | culture german | father 1300000515; mother 1300000514 | CK3 ID 1300000615
+- Nadejda Mikhailovna de Torby | born 1896-3-28 | died 1963-1-22 | age 4 | culture russian | close relative | CK3 ID 1300000616
+- Prince Louis of Battenberg | born 1900-6-25 | died 1979-8-27 | age 0 | culture english | father 1300000515; mother 1300000514 | CK3 ID 1300000619
+
+SUPPLEMENTAL HABSBURG AND ROMANOV FAMILY — NON-SELECTABLE CHARACTERS
+Alive on 1901-1-1: 65 of 103 added family records. The dated core roster and bookmark selector counts are unchanged.
+
+HABSBURG FAMILY
+- Albrecht, Duke of Württemberg | born 1865-12-23 | died 1939-10-31 | age 35 | culture german | house house_w20c_wurttemberg | parents —/— | spouse 1300000670 from 1893-1-24 | CK3 ID 1300000671
+- Auguste Maria, Princess of Bavaria | born 1875-4-28 | died 1964-6-25 | age 25 | culture bavarian | house house_w20c_wittelsbach | parents 1300000632/1300000627 | spouse — | CK3 ID 1300000634
+- Berta Czuber | born 1879-12-5 | died 1979-7-5 | age 21 | culture german | house house_w20c_czuber | parents —/— | spouse — | CK3 ID 1300000669
+- Charlotte, Empress of Mexico | born 1840-6-7 | died 1927-1-19 | age 60 | culture french | house house_w20c_scg_belgian | parents —/— | spouse 1300000674 from 1857-7-27 | CK3 ID 1300000675
+- Elisabeth Amalie, Archduchess of Austria | born 1878-7-7 | died 1960-3-13 | age 22 | culture german | house house_w20c_habsburg_lorraine | parents 1300000419/1300000651 | spouse — | CK3 ID 1300000673
+- Elisabeth Franziska, Archduchess of Austria | born 1892-1-27 | died 1930-1-29 | age 8 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000639
+- Elisabeth Marie, Archduchess of Austria | born 1883-9-2 | died 1963-3-16 | age 17 | culture german | house house_w20c_habsburg_lorraine | parents 1300000628/1300000629 | spouse — | CK3 ID 1300000631
+- Elisabeth Marie, Princess of Bavaria | born 1874-1-8 | died 1957-3-4 | age 26 | culture bavarian | house house_w20c_wittelsbach | parents 1300000632/1300000627 | spouse — | CK3 ID 1300000633
+- Elisabeth of Hesse and by Rhine | born 1895-3-11 | died 1903-11-16 | age 5 | culture german | house house_w20c_hesse_darmstadt | parents 1300000519/1300000520 | spouse — | CK3 ID 1300000601
+- Ferdinand Karl, Archduke of Austria | born 1868-12-27 | died 1915-3-12 | age 32 | culture german | house house_w20c_habsburg_lorraine | parents 1300000419/1300000650 | spouse — | CK3 ID 1300000668
+- Franz Karl Salvator, Archduke of Austria | born 1893-2-17 | died 1918-12-10 | age 7 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000640
+- Franz Salvator, Archduke of Austria-Tuscany | born 1866-8-21 | died 1939-4-20 | age 34 | culture german | house house_w20c_habsburg_tuscany | parents —/— | spouse 1300000638 from 1890-7-31 | CK3 ID 1300000637
+- Franziska Maria Anna, Princess of Hohenlohe | born 1897-6-21 | died 1989-7-12 | age 3 | culture german | house house_w20c_hohenlohe_waldenburg | parents —/— | spouse — | CK3 ID 1300000665
+- Georg, Prince of Bavaria | born 1880-4-2 | died 1943-5-31 | age 20 | culture bavarian | house house_w20c_wittelsbach | parents 1300000632/1300000627 | spouse — | CK3 ID 1300000635
+- George of Battenberg | born 1892-12-6 | died 1938-4-8 | age 8 | culture german | house house_w20c_battenberg | parents 1300000515/1300000514 | spouse — | CK3 ID 1300000615
+- Gertrud, Archduchess of Austria | born 1900-11-19 | died 1962-12-20 | age 0 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000644
+- Gisela, Archduchess of Austria | born 1856-7-12 | died 1932-7-27 | age 44 | culture german | house house_w20c_habsburg_lorraine | parents 1300000071/1300000625 | spouse 1300000632 from 1873-4-20 | CK3 ID 1300000627
+- Hedwig, Archduchess of Austria | born 1896-9-24 | died 1970-11-1 | age 4 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000642
+- Hubert Salvator, Archduke of Austria | born 1894-4-30 | died 1971-3-24 | age 6 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000641
+- Karl, Archduke of Austria | born 1887-8-17 | died 1922-4-1 | age 13 | culture german | house house_w20c_habsburg_lorraine | parents 1300000652/1300000653 | spouse — | CK3 ID 1300000654
+- Konrad, Prince of Bavaria | born 1883-11-22 | died 1969-9-6 | age 17 | culture bavarian | house house_w20c_wittelsbach | parents 1300000632/1300000627 | spouse — | CK3 ID 1300000636
+- Leopold, Prince of Bavaria | born 1846-2-9 | died 1930-9-28 | age 54 | culture bavarian | house house_w20c_wittelsbach | parents —/— | spouse 1300000627 from 1873-4-20 | CK3 ID 1300000632
+- Ludwig Viktor, Archduke of Austria | born 1842-5-15 | died 1919-1-18 | age 58 | culture german | house house_w20c_habsburg_lorraine | parents 1300000418/1300000450 | spouse — | CK3 ID 1300000676
+- Margarethe Sophie, Archduchess of Austria | born 1870-5-13 | died 1902-8-24 | age 30 | culture german | house house_w20c_habsburg_lorraine | parents 1300000419/1300000650 | spouse 1300000671 from 1893-1-24 | CK3 ID 1300000670
+- Maria Annunziata, Archduchess of Austria | born 1876-7-31 | died 1961-4-8 | age 24 | culture german | house house_w20c_habsburg_lorraine | parents 1300000419/1300000651 | spouse — | CK3 ID 1300000672
+- Maria Josepha, Archduchess of Austria | born 1867-5-31 | died 1944-5-28 | age 33 | culture german | house house_w20c_wettin_albertine | parents —/— | spouse 1300000652 from 1886-10-2 | CK3 ID 1300000653
+- Maria Teresa of Portugal | born 1855-8-24 | died 1944-2-12 | age 45 | culture portuguese | house house_w20c_braganza | parents —/— | spouse 1300000419 from 1873-7-23 | CK3 ID 1300000651
+- Marie Henriette of Austria | born 1836-8-23 | died 1902-2-19 | age 64 | culture german | house house_w20c_habsburg_lorraine | parents —/— | spouse — | CK3 ID 1300000630
+- Marie Valerie, Archduchess of Austria | born 1868-4-22 | died 1924-9-6 | age 32 | culture german | house house_w20c_habsburg_lorraine | parents 1300000071/1300000625 | spouse 1300000637 from 1890-7-31 | CK3 ID 1300000638
+- Maximilian Eugen, Archduke of Austria | born 1895-4-13 | died 1952-1-19 | age 5 | culture german | house house_w20c_habsburg_lorraine | parents 1300000652/1300000653 | spouse — | CK3 ID 1300000655
+- Nadejda Mikhailovna de Torby | born 1896-3-28 | died 1963-1-22 | age 4 | culture russian | house house_w20c_de_torby | parents —/— | spouse — | CK3 ID 1300000616
+- Otto Franz, Archduke of Austria | born 1865-4-21 | died 1906-11-1 | age 35 | culture german | house house_w20c_habsburg_lorraine | parents 1300000419/1300000650 | spouse 1300000653 from 1886-10-2 | CK3 ID 1300000652
+- Prince Louis of Battenberg | born 1900-6-25 | died 1979-8-27 | age 0 | culture english | house house_w20c_battenberg | parents 1300000515/1300000514 | spouse — | CK3 ID 1300000619
+- Princess Louise of Battenberg | born 1889-7-13 | died 1965-3-7 | age 11 | culture english | house house_w20c_battenberg | parents 1300000515/1300000514 | spouse — | CK3 ID 1300000614
+- Sophie Chotek | born 1868-3-1 | died 1914-6-28 | age 32 | culture german | house house_w20c_chotek | parents —/— | spouse 1300000070 from 1900-7-1 | CK3 ID 1300000677
+- Stephanie, Crown Princess of Austria | born 1864-5-21 | died 1945-8-23 | age 36 | culture german | house house_w20c_scg_belgian | parents 1300000130/1300000630 | spouse 1300000628 from 1881-5-10 | CK3 ID 1300000629
+- Theodor Salvator, Archduke of Austria | born 1899-10-9 | died 1978-4-8 | age 1 | culture german | house house_w20c_habsburg_tuscany | parents 1300000637/1300000638 | spouse — | CK3 ID 1300000643
+- Zita of Bourbon-Parma | born 1892-5-9 | died 1989-3-14 | age 8 | culture italian | house house_w20c_bourbon_parma | parents —/— | spouse — | CK3 ID 1300000656
+
+ROMANOV FAMILY
+- Alexander Mikhailovich, Grand Duke of Russia | born 1866-4-13 | died 1933-2-26 | age 34 | culture russian | house house_w20c_romanov | parents 1300000708/1300000709 | spouse 1300000686 from 1894-8-6 | CK3 ID 1300000689
+- Andrei Alexandrovich of Russia | born 1897-1-24 | died 1981-5-8 | age 3 | culture russian | house house_w20c_romanov | parents 1300000689/1300000686 | spouse — | CK3 ID 1300000691
+- Feodor Alexandrovich of Russia | born 1898-12-23 | died 1968-11-30 | age 2 | culture russian | house house_w20c_romanov | parents 1300000689/1300000686 | spouse — | CK3 ID 1300000692
+- Irina Alexandrovna of Russia | born 1895-7-15 | died 1970-2-26 | age 5 | culture russian | house house_w20c_romanov | parents 1300000689/1300000686 | spouse — | CK3 ID 1300000690
+- Maria Nikolaevna, Grand Duchess of Russia | born 1899-6-26 | died 1918-7-17 | age 1 | culture russian | house house_w20c_romanov | parents 1300000153/1300000522 | spouse — | CK3 ID 1300000699
+- Michael Nikolaevich, Grand Duke of Russia | born 1832-10-25 | died 1909-12-18 | age 68 | culture russian | house house_w20c_romanov | parents —/— | spouse 1300000709 from 1857-8-16 | CK3 ID 1300000708
+- Mikhail Alexandrovich, Grand Duke of Russia | born 1878-12-4 | died 1918-6-13 | age 22 | culture russian | house house_w20c_romanov | parents 1300000441/1300000442 | spouse — | CK3 ID 1300000687
+- Natalia Brasova | born 1880-6-27 | died 1952-1-26 | age 20 | culture russian | house house_w20c_cheremetevskaya | parents —/— | spouse — | CK3 ID 1300000702
+- Nikita Alexandrovich of Russia | born 1900-1-16 | died 1974-9-12 | age 0 | culture russian | house house_w20c_romanov | parents 1300000689/1300000686 | spouse — | CK3 ID 1300000693
+- Nikolai Kulikovsky | born 1881-11-5 | died 1958-8-11 | age 19 | culture russian | house house_w20c_kulikovsky | parents —/— | spouse — | CK3 ID 1300000705
+- Olga Alexandrovna of Russia | born 1882-6-13 | died 1960-11-24 | age 18 | culture russian | house house_w20c_romanov | parents 1300000441/1300000442 | spouse 1300000704 from 1901-8-9 | CK3 ID 1300000688
+- Olga Nikolaevna, Grand Duchess of Russia | born 1895-11-15 | died 1918-7-17 | age 5 | culture russian | house house_w20c_romanov | parents 1300000153/1300000522 | spouse — | CK3 ID 1300000697
+- Peter, Duke of Oldenburg | born 1868-11-21 | died 1924-3-11 | age 32 | culture russian | house house_w20c_oldenburg | parents —/— | spouse 1300000688 from 1901-8-9 | CK3 ID 1300000704
+- Tatiana Nikolaevna, Grand Duchess of Russia | born 1897-6-10 | died 1918-7-17 | age 3 | culture russian | house house_w20c_romanov | parents 1300000153/1300000522 | spouse — | CK3 ID 1300000698
+- Xenia Alexandrovna of Russia | born 1875-4-6 | died 1960-4-20 | age 25 | culture russian | house house_w20c_romanov | parents 1300000441/1300000442 | spouse 1300000689 from 1894-8-6 | CK3 ID 1300000686
+
+
+ROMANOV EXTENDED SUCCESSION BRANCH — NON-SELECTABLE CHARACTERS
+These close collateral relatives and the morganatic Paley branch are in-world family records, not bookmark choices. Of the 16 records added in this subsection, 12 are alive on 1901-01-01 and 10 on 1929-01-01. Paley identities begin on 18 August 1915.
+
+- Alexei Alexandrovich, Grand Duke of Russia | born 1850-1-14 | died 1908-11-27 | age 50 | culture russian | house house_w20c_romanov | parents 1300000681/1300000682 | spouse — | CK3 ID 1300000710
+- Andrei Vladimirovich, Grand Duke of Russia | born 1879-5-14 | died 1956-10-30 | age 21 | culture russian | house house_w20c_romanov | parents 1300000711/1300000712 | spouse — | CK3 ID 1300000716
+- Boris Vladimirovich, Grand Duke of Russia | born 1877-11-24 | died 1943-11-9 | age 23 | culture russian | house house_w20c_romanov | parents 1300000711/1300000712 | spouse — | CK3 ID 1300000715
+- Dmitri Pavlovich, Grand Duke of Russia | born 1891-9-18 | died 1942-3-5 | age 9 | culture russian | house house_w20c_romanov | parents 1300000718/1300000719 | spouse — | CK3 ID 1300000721
+- Elena Vladimirovna, Grand Duchess of Russia | born 1882-1-29 | died 1957-3-13 | age 18 | culture russian | house house_w20c_romanov | parents 1300000711/1300000712 | spouse — | CK3 ID 1300000717
+- Kirill Vladimirovich, Grand Duke of Russia | born 1876-10-12 | died 1938-10-12 | age 24 | culture russian | house house_w20c_romanov | parents 1300000711/1300000712 | spouse — | CK3 ID 1300000714
+- Maria Pavlovna, Grand Duchess of Russia | born 1854-5-14 | died 1920-10-6 | age 46 | culture russian | house house_w20c_mecklenburg_schwerin | parents —/— | spouse 1300000711 from 1874-8-28 | CK3 ID 1300000712
+- Maria Pavlovna, Grand Duchess of Russia | born 1890-4-18 | died 1958-12-13 | age 10 | culture russian | house house_w20c_romanov | parents 1300000718/1300000719 | spouse — | CK3 ID 1300000720
+- Olga Valerianovna Karnovich | born 1865-12-14 | died 1929-11-2 | age 35 | culture russian | house house_w20c_karnovich | parents —/— | spouse — | CK3 ID 1300000722
+- Paul Alexandrovich, Grand Duke of Russia | born 1860-10-3 | died 1919-1-28 | age 40 | culture russian | house house_w20c_romanov | parents 1300000681/1300000682 | spouse 1300000719 from 1889-6-17; 1300000722 from 1902-10-10 | CK3 ID 1300000718
+- Vladimir Alexandrovich, Grand Duke of Russia | born 1847-4-22 | died 1909-2-17 | age 53 | culture russian | house house_w20c_romanov | parents 1300000681/1300000682 | spouse 1300000712 from 1874-8-28 | CK3 ID 1300000711
+- Vladimir von Pistohlkors | born 1897-1-9 | died 1918-7-18 | age 3 | culture russian | house house_w20c_karnovich | parents 1300000718/1300000722 | spouse — | CK3 ID 1300000723

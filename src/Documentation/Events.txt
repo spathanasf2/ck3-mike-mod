@@ -1,0 +1,250 @@
+﻿THE WARS OF THE 20TH CENTURY
+GLOBAL EVENTS REGISTER — 1901-01-01 THROUGH 1961-01-01
+
+Purpose: a research shortlist for future CK3 pop-up events, not implemented game scripts. Entries are arranged by the exact date of the milestone. Each description is one sentence. The list prioritizes global political shifts, the world wars, decolonization, and early Cold War turning points; it is not a complete world chronology.
+
+001 | 1901-01-01 | Australian Federation — The colonies of New South Wales, Victoria, Queensland, South Australia, Western Australia, and Tasmania unite as the Commonwealth of Australia.
+002 | 1901-09-07 | Boxer Protocol — China signs the Boxer Protocol with the foreign powers, ending the international intervention and imposing a large indemnity.
+003 | 1902-01-30 | Anglo-Japanese Alliance — Britain and Japan sign an alliance that recognizes their interests in East Asia and reshapes the diplomatic balance.
+004 | 1902-05-20 | Republic of Cuba Established — The Republic of Cuba formally begins after the end of U.S. military occupation.
+005 | 1902-05-31 | Treaty of Vereeniging Ends the Boer War — The South African Republic and Orange Free State accept British terms, ending the Second Boer War.
+006 | 1903-11-03 | Panamanian Independence — Panama separates from Colombia amid U.S. support, opening the way for construction of the Panama Canal.
+007 | 1904-02-08 | Russo-Japanese War Begins — Japan launches a surprise attack on the Russian fleet at Port Arthur, opening a war over influence in Korea and Manchuria.
+008 | 1904-04-08 | Entente Cordiale — Britain and France settle several colonial disputes in an agreement that helps form the later Entente alignment.
+009 | 1904-12-06 | Roosevelt Corollary Announced — President Theodore Roosevelt asserts a U.S. role in intervening in Latin American states facing instability or foreign debt intervention.
+010 | 1905-01-22 | Bloody Sunday in St. Petersburg — Imperial troops fire on demonstrators petitioning Tsar Nicholas II, intensifying the Russian Revolution of 1905.
+011 | 1905-03-31 | First Moroccan Crisis — Kaiser Wilhelm II visits Tangier and challenges French influence in Morocco, provoking an international crisis.
+012 | 1905-09-05 | Treaty of Portsmouth — Russia and Japan sign the peace treaty mediated by U.S. President Theodore Roosevelt, ending their war and reallocating influence in Northeast Asia.
+013 | 1905-10-30 | Russia's October Manifesto — Nicholas II promises civil liberties and an elected legislature after the revolutionary upheaval of 1905.
+014 | 1906-04-07 | Algeciras Act Signed — The powers at the Algeciras Conference affirm Moroccan sovereignty while granting France and Spain expanded policing and administrative roles.
+015 | 1907-06-15 | Second Hague Peace Conference Opens — Representatives of forty-four states meet to revise the laws of war and strengthen international arbitration.
+016 | 1907-08-31 | Anglo-Russian Convention — Britain and Russia reach an agreement on Persia, Afghanistan, and Tibet that completes a major diplomatic realignment.
+017 | 1908-07-24 | Ottoman Constitution Restored — Sultan Abdulhamid II restores the Ottoman constitution and parliament after the Young Turk Revolution.
+018 | 1908-10-06 | Austria-Hungary Annexes Bosnia-Herzegovina — Austria-Hungary formally annexes Bosnia-Herzegovina, triggering a European diplomatic crisis and worsening Balkan tensions.
+019 | 1910-05-31 | Union of South Africa Inaugurated — The self-governing Union of South Africa is established by joining the former British colonies and Boer republics.
+020 | 1910-08-29 | Japan's Annexation of Korea Takes Effect — The annexation treaty takes effect and Korea becomes part of the Japanese Empire.
+021 | 1910-10-05 | Portuguese Republic Proclaimed — A revolution overthrows Portugal's monarchy and establishes a republic.
+022 | 1910-11-20 | Mexican Revolution Begins — The uprising called for by Francisco Madero begins a decade of revolution and civil war in Mexico.
+023 | 1911-09-29 | Italo-Turkish War Begins — Italy declares war on the Ottoman Empire and invades its North African provinces, beginning the conquest of Libya.
+024 | 1911-10-10 | Wuchang Uprising — Mutinous troops in Wuchang begin the revolt that brings down the Qing dynasty and establishes the Republic of China.
+025 | 1912-01-01 | Provisional Republic of China Begins — Sun Yat-sen assumes office as provisional president of the new Republic of China.
+026 | 1912-02-12 | Qing Emperor Abdicates — The abdication of the Xuantong Emperor formally ends imperial rule in China.
+027 | 1912-10-08 | First Balkan War Begins — Montenegro declares war on the Ottoman Empire, soon joined by the other Balkan League states.
+028 | 1913-02-19 | Francisco Madero Resigns — Mexico's president resigns during the Ten Tragic Days coup, clearing the way for Victoriano Huerta's takeover.
+029 | 1913-06-29 | Second Balkan War Begins — Bulgaria attacks its former Balkan League partners, reopening conflict over the territories won from the Ottoman Empire.
+030 | 1913-12-23 | Federal Reserve Act Signed — President Woodrow Wilson signs legislation creating the U.S. Federal Reserve System and a new framework for central banking.
+031 | 1914-06-28 | Assassination at Sarajevo — Gavrilo Princip kills Archduke Franz Ferdinand and Sophie in Sarajevo, setting off the July Crisis.
+032 | 1914-07-28 | Austria-Hungary Declares War on Serbia — Austria-Hungary declares war on Serbia after rejecting its response to the ultimatum, beginning World War I.
+033 | 1914-08-04 | Germany Invades Belgium — German forces cross into neutral Belgium, bringing Britain into the European war.
+034 | 1914-08-23 | Japan Declares War on Germany — Japan enters World War I on the Allied side and moves against German holdings in East Asia and the Pacific.
+035 | 1914-09-06 | First Battle of the Marne Begins — French and British forces counterattack the German advance east of Paris, halting its drive through France.
+036 | 1914-10-29 | Ottoman Fleet Attacks Russian Black Sea Ports — Ottoman warships bombard Russian ports, bringing the Ottoman Empire into the European war.
+037 | 1914-12-24 | Christmas Truce Begins — Informal ceasefires emerge along parts of the Western Front as soldiers from opposing armies meet during Christmas.
+038 | 1915-01-18 | Japan Presents the Twenty-One Demands — Japan delivers demands to China seeking expanded political and economic privileges.
+039 | 1915-04-22 | Second Battle of Ypres Begins — German forces launch a major chlorine gas attack against Allied troops near Ypres.
+040 | 1915-04-24 | Armenian Genocide Begins — Ottoman authorities arrest Armenian leaders in Constantinople, a date commonly used to mark the opening of the Armenian genocide.
+041 | 1915-04-25 | Gallipoli Landings — British and French forces land on the Gallipoli peninsula in an attempt to seize the Dardanelles.
+042 | 1915-05-07 | Lusitania Sunk — A German submarine sinks the passenger liner RMS Lusitania, intensifying international pressure on Germany.
+043 | 1915-05-23 | Italy Enters World War I — Italy declares war on Austria-Hungary and joins the Allied side after signing the Treaty of London.
+044 | 1915-10-14 | Bulgaria Enters World War I — Bulgaria declares war on Serbia and joins the Central Powers.
+045 | 1916-02-21 | Battle of Verdun Begins — German forces launch an offensive intended to wear down the French Army at Verdun.
+046 | 1916-04-24 | Easter Rising — Irish republicans launch an armed insurrection in Dublin against British rule.
+047 | 1916-05-16 | Sykes-Picot Agreement — Britain and France conclude a secret agreement outlining proposed postwar spheres of influence in Ottoman Arab lands.
+048 | 1916-07-01 | Battle of the Somme Begins — British and French forces open a major offensive on the Somme after a week-long artillery bombardment.
+049 | 1916-12-18 | Battle of Verdun Ends — French forces hold Verdun after months of fighting that cause enormous casualties on both sides.
+050 | 1917-03-15 | Tsar Nicholas II Abdicates — Nicholas II relinquishes the Russian throne during the February Revolution, ending centuries of Romanov rule.
+051 | 1917-04-06 | United States Enters World War I — The United States declares war on Germany and joins the Allied powers.
+052 | 1917-11-02 | Balfour Declaration — Britain announces support for a national home for the Jewish people in Palestine while promising to protect existing communities' rights.
+053 | 1917-11-07 | Bolsheviks Seize Power in Russia — The Bolsheviks take control in Petrograd during the October Revolution, dated November 7 in the Gregorian calendar.
+054 | 1917-12-11 | British Forces Enter Jerusalem — General Edmund Allenby enters Jerusalem after Ottoman forces withdraw from the city.
+055 | 1917-12-15 | Russian Armistice Signed — The Bolshevik government and the Central Powers agree to suspend fighting on the Eastern Front.
+056 | 1918-01-08 | Wilson's Fourteen Points Announced — President Woodrow Wilson presents proposals for a postwar settlement based on national self-determination and collective security.
+057 | 1918-03-03 | Treaty of Brest-Litovsk — Soviet Russia signs a separate peace with the Central Powers and withdraws from World War I.
+058 | 1918-03-21 | German Spring Offensive Begins — Germany launches Operation Michael, the first of several major offensives on the Western Front.
+059 | 1918-09-29 | Bulgaria Signs an Armistice — Bulgaria accepts an armistice after Allied forces break through the Macedonian Front.
+060 | 1918-10-30 | Armistice of Mudros Signed — The Ottoman Empire agrees to end hostilities with the Allies and permit Allied control of strategic positions.
+061 | 1918-11-03 | Austria-Hungary Signs an Armistice — The armistice at Villa Giusti ends Austria-Hungary's military participation in World War I.
+062 | 1918-11-11 | Armistice Ends Fighting in World War I — Germany and the Allies sign an armistice that ends the fighting on the Western Front.
+063 | 1919-01-18 | Paris Peace Conference Opens — Allied leaders convene in Paris to negotiate the settlement after World War I.
+064 | 1919-03-02 | Communist International Founded — Delegates in Moscow establish the Comintern to coordinate communist parties around the world.
+065 | 1919-06-21 | German Fleet Scuttled at Scapa Flow — German sailors sink much of the interned High Seas Fleet rather than allow its transfer to the Allies.
+066 | 1919-06-28 | Treaty of Versailles Signed — Germany and the Allied powers sign the treaty that imposes the postwar settlement and creates the League of Nations framework.
+067 | 1919-08-11 | Weimar Constitution Signed — President Friedrich Ebert signs the constitution establishing Germany's new parliamentary republic.
+068 | 1920-01-10 | League of Nations Begins — The Treaty of Versailles enters into force and the League of Nations formally comes into existence.
+069 | 1920-03-13 | Kapp Putsch Begins — Right-wing forces seize Berlin and attempt to overthrow the Weimar Republic before a general strike defeats the coup.
+070 | 1920-08-10 | Treaty of Sèvres Signed — The Allies and the Ottoman government sign a treaty proposing a major partition of Ottoman territories.
+071 | 1920-12-23 | Government of Ireland Act Receives Royal Assent — Britain legislates separate parliaments for Northern Ireland and Southern Ireland while preserving the island's partition framework.
+072 | 1921-03-01 | Kronstadt Rebellion Begins — Sailors and civilians at Kronstadt revolt against Bolshevik rule and its economic policies.
+073 | 1921-11-12 | Washington Naval Conference Opens — Nine powers begin negotiations on naval limits and Pacific security in Washington, D.C.
+074 | 1921-12-06 | Anglo-Irish Treaty Signed — Britain and Irish representatives sign a treaty establishing the Irish Free State while partitioning the island.
+075 | 1922-02-06 | Washington Naval Treaties Signed — The participating powers conclude naval limitation and Pacific agreements at the Washington Conference.
+076 | 1922-04-16 | Treaty of Rapallo Signed — Germany and Soviet Russia restore diplomatic relations and renounce several financial claims against one another.
+077 | 1922-10-28 | March on Rome Begins — Fascist Blackshirt mobilization pressures Italy's king to appoint Benito Mussolini as prime minister.
+078 | 1922-11-01 | Ottoman Sultanate Abolished — The Turkish Grand National Assembly abolishes the sultanate, ending the Ottoman monarchy.
+079 | 1922-12-30 | Soviet Union Established — The Russian, Ukrainian, Belarusian, and Transcaucasian Soviet republics formally create the USSR.
+080 | 1923-01-11 | Ruhr Occupation Begins — French and Belgian forces occupy the Ruhr after Germany falls behind on reparations deliveries.
+081 | 1923-10-29 | Republic of Turkey Proclaimed — The Turkish Grand National Assembly proclaims the Republic of Turkey with Mustafa Kemal Atatürk as its first president.
+082 | 1923-11-08 | Beer Hall Putsch Begins — Adolf Hitler and his allies launch an unsuccessful coup attempt in Munich.
+083 | 1924-01-21 | Vladimir Lenin Dies — The Soviet leader's death opens a prolonged contest over succession and the future direction of the USSR.
+084 | 1924-08-16 | Dawes Plan Accepted at London Conference — The London Conference accepts a restructured schedule for German reparations and international loans.
+085 | 1925-12-01 | Locarno Treaties Signed — European powers sign the Locarno agreements, temporarily easing tensions over western Europe's postwar borders.
+086 | 1926-12-25 | Hirohito Becomes Emperor of Japan — Hirohito succeeds his father Taishō and the Shōwa era begins.
+087 | 1927-04-12 | Shanghai Purge — Nationalist forces in Shanghai violently suppress Communist allies, marking a major escalation in the Chinese Civil War.
+088 | 1928-08-27 | Kellogg-Briand Pact Signed — Fifteen governments sign a pact renouncing war as an instrument of national policy.
+089 | 1928-12-29 | Nationalist Flag Raised at Mukden — Zhang Xueliang's forces raise the Nationalist flag in Mukden, signaling formal alignment with Chiang Kai-shek's government.
+090 | 1929-02-11 | Lateran Pacts Signed — Italy and the Holy See settle the Roman Question and recognize Vatican City as a sovereign state.
+091 | 1929-10-24 | Wall Street Crash — A mass sell-off on the New York Stock Exchange marks the onset of the financial crisis that deepens into the Great Depression.
+092 | 1930-04-22 | London Naval Treaty Signed — The United States, Britain, and Japan sign a treaty limiting naval armament, while France and Italy do not join its key tonnage provisions.
+093 | 1931-04-14 | Spanish Second Republic Proclaimed — Following municipal-election results and the king's departure, Spain proclaims a republic.
+094 | 1931-09-18 | Mukden Incident — An explosion near the South Manchuria Railway is used by Japanese forces as a pretext to occupy Manchuria.
+095 | 1931-12-11 | Statute of Westminster Receives Royal Assent — The statute gives the Dominions legislative equality with Britain and formalizes their autonomy within the Empire.
+096 | 1932-03-01 | Manchukuo Declared — Japan establishes the puppet state of Manchukuo in occupied Manchuria.
+097 | 1932-06-16 | Lausanne Conference Opens — Creditor states and Germany begin negotiations that lead to the effective cancellation of most German reparations.
+098 | 1933-01-30 | Hitler Appointed German Chancellor — President Paul von Hindenburg appoints Adolf Hitler chancellor, enabling the Nazi takeover of the German state.
+099 | 1933-03-23 | German Enabling Act Passed — The Reichstag grants Hitler's government authority to legislate without parliamentary approval, consolidating dictatorship.
+100 | 1933-05-10 | Nazi Book Burnings Begin — Nazi students and supporters publicly burn books by Jewish, left-wing, and other targeted authors in German cities.
+101 | 1933-10-14 | Germany Announces Withdrawal from the League of Nations — The Nazi government announces that Germany will leave the League and the ongoing Disarmament Conference.
+102 | 1933-11-16 | United States Recognizes the Soviet Union — The Roosevelt administration establishes diplomatic relations with the USSR after years of non-recognition.
+103 | 1934-01-26 | German-Polish Non-Aggression Declaration — Germany and Poland pledge to resolve disputes without force, a declaration Germany later repudiates.
+104 | 1934-06-30 | Night of the Long Knives Begins — Hitler orders a purge of SA leaders and political opponents to secure the support of the German Army and conservative elites.
+105 | 1935-03-16 | Germany Reintroduces Conscription — Hitler announces compulsory military service in violation of the Versailles settlement.
+106 | 1935-09-15 | Nuremberg Laws Enacted — Nazi Germany strips Jews of citizenship and prohibits marriage and sexual relations between Jews and people of German or related blood.
+107 | 1935-10-03 | Italy Invades Ethiopia — Italian forces invade Ethiopia, beginning a war of conquest that prompts sanctions from the League of Nations.
+108 | 1936-03-07 | Germany Remilitarizes the Rhineland — German troops enter the demilitarized Rhineland in violation of the postwar treaties.
+109 | 1936-07-17 | Spanish Civil War Begins — A military uprising begins in Spanish Morocco and spreads to mainland Spain, splitting the country into rival camps.
+110 | 1936-10-25 | Rome-Berlin Axis Announced — Italy and Germany publicly describe their growing alignment as an axis of European policy.
+111 | 1936-11-25 | Anti-Comintern Pact Signed — Germany and Japan sign an agreement directed against the Communist International, with Italy joining the following year.
+112 | 1937-07-07 | Marco Polo Bridge Incident — A clash near Beijing becomes the opening point of full-scale war between Japan and China.
+113 | 1937-12-13 | Nanjing Falls to Japanese Forces — Japanese troops capture Nanjing, followed by mass killings and atrocities against civilians and prisoners.
+114 | 1938-03-12 | German Forces Enter Austria — German troops cross into Austria and begin the Anschluss, which is formalized the following day.
+115 | 1938-09-30 | Munich Agreement Signed — Britain, France, Germany, and Italy agree to transfer the Sudetenland from Czechoslovakia to Germany.
+116 | 1938-11-09 | Kristallnacht Begins — A Nazi-organized wave of anti-Jewish violence destroys synagogues and businesses across Germany and Austria over the following night.
+117 | 1939-03-15 | Germany Occupies Prague — German forces seize the Czech lands after the breakup of Czechoslovakia, exposing the limits of appeasement.
+118 | 1939-04-07 | Italy Invades Albania — Italian forces invade Albania and quickly occupy the country.
+119 | 1939-05-22 | Pact of Steel Signed — Germany and Italy formalize a military and political alliance.
+120 | 1939-08-23 | Nazi-Soviet Pact Signed — Germany and the Soviet Union sign a nonaggression pact with a secret protocol dividing parts of Eastern Europe into spheres of influence.
+121 | 1939-09-01 | Germany Invades Poland — German forces attack Poland, beginning World War II in Europe.
+122 | 1939-09-03 | Britain and France Declare War on Germany — Britain and France declare war after Germany refuses to withdraw from Poland.
+123 | 1939-09-17 | Soviet Union Invades Eastern Poland — Soviet forces enter eastern Poland under the secret territorial arrangements of the Nazi-Soviet Pact.
+124 | 1939-11-30 | Winter War Begins — The Soviet Union invades Finland after rejecting Finnish security proposals.
+125 | 1940-04-09 | Germany Invades Denmark and Norway — Operation Weserübung begins as German forces attack Denmark and Norway to secure strategic positions and supply routes.
+126 | 1940-05-10 | German Offensive in Western Europe — Germany attacks the Netherlands, Belgium, Luxembourg, and France, breaking the months-long lull on the Western Front.
+127 | 1940-06-22 | France Signs Armistice with Germany — The French government signs an armistice that divides France into occupied and unoccupied zones.
+128 | 1940-07-10 | Battle of Britain Begins — The Luftwaffe begins its sustained air campaign against Britain and the Royal Air Force.
+129 | 1940-09-27 | Tripartite Pact Signed — Germany, Italy, and Japan formalize their alliance in a pact that defines the Axis powers.
+130 | 1941-03-11 | Lend-Lease Act Passed — The United States authorizes the transfer of war supplies to countries whose defense it considers vital to U.S. security.
+131 | 1941-04-06 | Germany Invades Yugoslavia and Greece — Axis forces attack both countries, opening campaigns that rapidly defeat their regular armies.
+132 | 1941-04-13 | Soviet-Japanese Neutrality Pact Signed — The USSR and Japan pledge neutrality toward one another and recognize the status quo in Mongolia and Manchukuo.
+133 | 1941-06-22 | Operation Barbarossa Begins — Germany and its allies invade the Soviet Union, opening the largest land front of World War II.
+134 | 1941-08-14 | Atlantic Charter Announced — Franklin D. Roosevelt and Winston Churchill publish shared principles for the postwar international order.
+135 | 1941-09-08 | Siege of Leningrad Begins — German forces cut the last land route into Leningrad, beginning a blockade that lasts nearly 900 days.
+136 | 1941-12-07 | Attack on Pearl Harbor — Japan attacks the U.S. Pacific Fleet at Pearl Harbor and brings the United States into the Pacific war.
+137 | 1941-12-11 | Germany and Italy Declare War on the United States — Germany and Italy declare war on the United States, widening the conflict after the attack on Pearl Harbor.
+138 | 1942-01-01 | Declaration by United Nations Signed — Twenty-six Allied governments pledge to continue the war and not make a separate peace with the Axis.
+139 | 1942-01-20 | Wannsee Conference — Nazi officials coordinate the administrative implementation of the genocide of European Jews.
+140 | 1942-04-18 | Doolittle Raid — U.S. bombers strike targets in Japan in the first American air raid on the Japanese home islands.
+141 | 1942-06-04 | Battle of Midway Begins — U.S. and Japanese carrier forces clash near Midway, producing a decisive shift in the Pacific naval balance.
+142 | 1942-08-07 | Guadalcanal Campaign Begins — U.S. Marines land on Guadalcanal, opening a prolonged campaign to halt Japanese expansion in the South Pacific.
+143 | 1942-11-08 | Operation Torch Begins — Allied forces land in Morocco and Algeria, opening a western front in North Africa.
+144 | 1943-02-02 | Battle of Stalingrad Ends — The remaining German forces in Stalingrad surrender to the Soviet Red Army.
+145 | 1943-04-19 | Warsaw Ghetto Uprising Begins — Jewish resistance fighters in the Warsaw Ghetto rise against German forces carrying out deportations.
+146 | 1943-07-05 | Battle of Kursk Begins — German forces launch Operation Citadel against the Soviet salient around Kursk in the largest tank battle of the war.
+147 | 1943-09-08 | Italy Announces Its Armistice — Italy publicly announces its armistice with the Allies, prompting German occupation and a split within Italy.
+148 | 1943-11-28 | Tehran Conference Opens — Roosevelt, Churchill, and Stalin begin talks on military strategy and the postwar settlement.
+149 | 1944-06-06 | D-Day Landings — Allied forces land in Normandy and open a major western front against Nazi Germany.
+150 | 1944-06-22 | Operation Bagration Begins — The Red Army launches a major offensive in Belarus that destroys much of Germany's Army Group Centre.
+151 | 1944-08-01 | Warsaw Uprising Begins — The Polish Home Army rises against German occupation in an attempt to liberate Warsaw before Soviet forces arrive.
+152 | 1944-08-25 | Paris Liberated — French and Allied forces liberate Paris after the German occupation force surrenders in the city.
+153 | 1944-12-16 | Battle of the Bulge Begins — German forces launch a surprise offensive through the Ardennes in an attempt to split the Allied lines.
+154 | 1945-01-27 | Auschwitz Liberated — Soviet forces enter the Auschwitz camp complex and free the prisoners who remain there.
+155 | 1945-02-04 | Yalta Conference Opens — The Allied leaders meet in Crimea to plan the occupation of Germany and the postwar order.
+156 | 1945-04-30 | Adolf Hitler Dies — Hitler dies by suicide in Berlin as Soviet forces close in on the German government district.
+157 | 1945-05-08 | Victory in Europe Day — The German surrender takes effect and the Allies mark the end of the war in Europe.
+158 | 1945-06-26 | United Nations Charter Signed — Representatives of fifty nations sign the charter establishing the United Nations.
+159 | 1945-07-17 | Potsdam Conference Opens — The leaders of the United States, Britain, and the Soviet Union meet to negotiate the postwar settlement after Germany's defeat.
+160 | 1945-08-06 | Atomic Bombing of Hiroshima — The United States drops an atomic bomb on Hiroshima, accelerating the final crisis of Japan's surrender.
+161 | 1945-08-08 | Soviet Union Declares War on Japan — The Soviet Union declares war on Japan and prepares to attack Japanese forces in Manchuria.
+162 | 1945-08-09 | Atomic Bombing of Nagasaki — The United States drops a second atomic bomb on Nagasaki as Japan debates surrender.
+163 | 1945-09-02 | Japan Signs Surrender — Japan formally signs its surrender aboard USS Missouri, ending World War II.
+164 | 1945-10-24 | United Nations Charter Enters into Force — The Charter takes effect after ratification by the required states, formally bringing the United Nations into existence.
+165 | 1945-11-20 | Nuremberg Trial Opens — The International Military Tribunal begins prosecuting leading surviving Nazi officials for crimes committed during the war.
+166 | 1946-03-05 | Churchill Delivers the Iron Curtain Speech — Winston Churchill warns that a political division is descending across Europe in a speech at Fulton, Missouri.
+167 | 1946-10-01 | Nuremberg Judgments Delivered — The International Military Tribunal issues its verdicts against leading surviving Nazi officials and organizations.
+168 | 1947-03-12 | Truman Doctrine Announced — President Harry Truman asks Congress for aid to Greece and Turkey and announces a policy of supporting states resisting coercion.
+169 | 1947-06-05 | Marshall Plan Proposed — Secretary of State George Marshall calls for a European recovery program that becomes the U.S.-funded Marshall Plan.
+170 | 1947-08-14 | Partition and Independence of British India — Pakistan becomes independent on August 14 and India follows on August 15 as British India is partitioned.
+171 | 1947-10-30 | General Agreement on Tariffs and Trade Signed — Twenty-three governments sign the GATT, creating a framework for postwar negotiations on international trade.
+172 | 1947-11-29 | UN Votes to Partition Palestine — The General Assembly recommends separate Jewish and Arab states in Mandatory Palestine with an international regime for Jerusalem.
+173 | 1948-02-25 | Communists Consolidate Power in Czechoslovakia — The February crisis ends with President Edvard Beneš accepting a communist-dominated government in Prague.
+174 | 1948-05-14 | State of Israel Declared — David Ben-Gurion announces Israel's independence as the British Mandate for Palestine ends.
+175 | 1948-06-24 | Berlin Blockade Begins — The Soviet Union blocks land access to West Berlin, prompting the Western airlift that supplies the city.
+176 | 1948-06-26 | Berlin Airlift Begins — The United States begins Operation Vittles to fly food and fuel into West Berlin after the Soviet blockade.
+177 | 1948-09-09 | Democratic People's Republic of Korea Established — The northern zone of Korea proclaims a separate state under Kim Il Sung.
+178 | 1948-12-10 | Universal Declaration of Human Rights Adopted — The UN General Assembly adopts a declaration setting out a common international standard of human rights.
+179 | 1949-04-04 | North Atlantic Treaty Signed — Twelve countries sign the treaty creating the North Atlantic Treaty Organization.
+180 | 1949-05-23 | Federal Republic of Germany Established — The Basic Law takes effect in the western occupation zones and establishes the Federal Republic of Germany.
+181 | 1949-08-29 | Soviet Union Tests Its First Atomic Bomb — The Soviet Union conducts its first successful nuclear test, ending the U.S. atomic monopoly.
+182 | 1949-10-01 | People's Republic of China Proclaimed — Mao Zedong proclaims the People's Republic of China after the Communist victory in the civil war.
+183 | 1949-10-07 | German Democratic Republic Established — The Soviet occupation zone becomes the German Democratic Republic, formalizing Germany's division.
+184 | 1949-12-27 | Netherlands Transfers Sovereignty to Indonesia — The Netherlands formally transfers sovereignty to the Republic of the United States of Indonesia after the independence negotiations.
+185 | 1950-06-25 | Korean War Begins — North Korean forces cross the 38th parallel and invade South Korea.
+186 | 1950-10-19 | Chinese People's Volunteers Enter the Korean War — Chinese forces cross into North Korea and prepare to intervene against United Nations Command forces.
+187 | 1951-04-11 | Truman Relieves General Douglas MacArthur — President Truman removes MacArthur from command after a public dispute over the conduct and scope of the Korean War.
+188 | 1952-07-23 | Egyptian Revolution Begins — The Free Officers Movement overthrows King Farouk and begins a transition toward a republic.
+189 | 1953-03-05 | Joseph Stalin Dies — Stalin's death opens a leadership struggle and a period of change within the Soviet bloc.
+190 | 1953-06-17 | East German Uprising — Workers and demonstrators across East Germany protest labor demands and communist rule before Soviet forces suppress the uprising.
+191 | 1953-07-27 | Korean Armistice Signed — The Korean People's Army, Chinese People's Volunteers, and United Nations Command sign an armistice that stops large-scale fighting.
+192 | 1953-08-19 | Iranian Coup Overthrows Prime Minister Mossadegh — A coup succeeds in removing Mohammad Mossadegh and restoring the Shah's authority with covert foreign support.
+193 | 1954-05-07 | Dien Bien Phu Falls — Vietnamese forces capture the French stronghold, hastening the end of French colonial rule in Indochina.
+194 | 1954-07-21 | Geneva Accords Concluded — The Geneva conference ends the First Indochina War and establishes a temporary military division of Vietnam.
+195 | 1954-09-08 | SEATO Treaty Signed — The United States and seven other governments sign the Southeast Asia Collective Defense Treaty in Manila.
+196 | 1955-04-18 | Bandung Conference Opens — Asian and African governments meet in Indonesia to promote cooperation and oppose colonialism and great-power domination.
+197 | 1955-05-14 | Warsaw Pact Signed — The Soviet Union and seven Eastern European states establish their collective defense alliance.
+198 | 1955-12-14 | United Nations Admits Sixteen New Members — The General Assembly admits a large group of states in the largest single expansion of UN membership to that date.
+199 | 1956-02-25 | Khrushchev Delivers the Secret Speech — Nikita Khrushchev denounces Stalin's cult of personality in a closed address to the Soviet Communist Party congress.
+200 | 1956-07-26 | Egypt Nationalizes the Suez Canal Company — President Gamal Abdel Nasser takes control of the canal company, setting off the Suez Crisis.
+201 | 1956-10-23 | Hungarian Revolution Begins — Mass demonstrations in Budapest grow into a nationwide revolt against Soviet domination and Hungary's communist government.
+202 | 1956-11-04 | Soviet Offensive Begins in Hungary — Soviet forces launch Operation Whirlwind and suppress the Hungarian Revolution.
+203 | 1957-01-05 | Eisenhower Doctrine Presented to Congress — President Eisenhower asks Congress to authorize economic and military aid for Middle Eastern states facing communist aggression.
+204 | 1957-03-06 | Ghana Becomes Independent — The Gold Coast becomes the independent state of Ghana, a major milestone in African decolonization.
+205 | 1957-03-25 | Treaties of Rome Signed — Six European states sign treaties creating the European Economic Community and Euratom.
+206 | 1957-10-04 | Sputnik 1 Launched — The Soviet Union launches the first artificial satellite, intensifying the Cold War space and missile competition.
+207 | 1958-02-22 | United Arab Republic Established — Egypt and Syria unite in a new state under President Gamal Abdel Nasser after a referendum.
+208 | 1958-07-14 | Iraqi Revolution — Military officers overthrow Iraq's Hashemite monarchy and establish a republic.
+209 | 1959-01-01 | Cuban Revolution Triumphs — Fulgencio Batista flees Cuba and the revolutionary forces led by Fidel Castro move toward power.
+210 | 1959-01-08 | Fidel Castro Enters Havana — Castro's forces arrive in Cuba's capital after Batista's flight, consolidating the revolutionary government's control.
+211 | 1960-06-30 | Congo Becomes Independent — The Republic of the Congo gains independence from Belgium amid a rapid political and security crisis.
+212 | 1960-10-01 | Nigeria Becomes Independent — The Federation of Nigeria gains independence from Britain as a sovereign Commonwealth state.
+213 | 1960-12-14 | UN Adopts the Decolonization Declaration — The General Assembly adopts Resolution 1514, declaring that colonial peoples have a right to self-determination and independence.
+
+
+
+RESEARCH NOTES
+- The date is the effective, announced, signed, or initiating date identified in the title/description; the description clarifies what the date marks when needed.
+- Event descriptions are concise drafting notes. Verify actors, terminology, localization, trigger conditions, and date-specific political context before converting an entry into a programmed event.
+- Do not script every entry as an inevitable outcome: events must respect player-driven changes and check whether required countries, leaders, titles, and conditions still exist.
+
+STARTING SOURCES
+- U.S. Department of State, Office of the Historian, Milestones in U.S. Foreign Relations: https://history.state.gov/milestones/all
+- U.S. Department of State, Treaty of Portsmouth and Russo-Japanese War: https://history.state.gov/milestones/1899-1913/portsmouth-treaty
+- United States Holocaust Memorial Museum, Holocaust and World War II: Key Dates: https://encyclopedia.ushmm.org/content/en/article/the-holocaust-and-world-war-ii-key-dates
+- United Nations, Quick Guide to the UN and Decolonization: https://www.un.org/sites/un2.un.org/files/quick_guide_un_and_decolonization.pdf
+- United Nations Digital Library, Resolution 1514 (XV), adopted 1960-12-14: https://digitallibrary.un.org/record/662085
+- Council on Foreign Relations, Essential Events Between 1900 and 1945: https://www.cfr.org/education/learn/timelines/essential-events-between-1900-and-1945
+
+ADDITIONAL STARTING SOURCES FOR THE 100-ENTRY EXPANSION
+- University of North Carolina at Greensboro, text of Russia's October Manifesto: https://home.uncg.edu/~jwjones/russia/378readings/octmanifesto.html
+- International Committee of the Red Cross, Final Act of the Second Hague Peace Conference (1907): https://ihl-databases.icrc.org/en/ihl-treaties/hague-finact-1907/final-act
+- South African History Online, Treaty of Vereeniging transcript: https://sahistory.org.za/archive/peace-treaty-vereeniging-transcript
+- U.S. National Archives, Lend-Lease Act (1941): https://www.archives.gov/milestone-documents/lend-lease-act
+- U.S. Department of State, Foreign Relations of the United States, London Naval Treaty documentation: https://history.state.gov/historicaldocuments/frus1919Parisv13/ch14subch2
+- U.S. Department of State, Office of the Historian, record on Manchuria in December 1928: https://history.state.gov/historicaldocuments/frus1928v02/d107
+- German Federal Archives, Dawes Plan accepted at the London Conference: https://weimar.bundesarchiv.de/WEIMAR/DE/Content/Dokumente-zur-Zeitgeschichte/1924-08-16_dawes-plan.html
+- U.S. Department of State, Office of the Historian, Berlin Airlift: https://history.state.gov/milestones/1945-1952/berlin-airlift
+- U.S. National Archives, Nuremberg Tribunal judgment overview: https://www.archives.gov/iwg/research-papers/trial-of-war-criminals-before-imt.html
+- U.S. Department of State, Foreign Relations of the United States, Iran documents (1951-1954): https://history.state.gov/historicaldocuments/frus1951-54Iran/d363
+- U.S. Department of State, Office of the Historian, SEATO (1954): https://history.state.gov/milestones/1953-1960/seato
+- U.S. Department of State, Office of the Historian, Treaty of Rapallo record (UK Parliament Hansard): https://hansard.parliament.uk/Commons/1931-01-29/debates/70e5d9f5-1243-4a27-8edc-89179a339858/WrittenAnswers
+- United Nations, Growth in UN Membership: https://www.un.org/en/about-us/growth-in-un-membership
+- United Nations in Nigeria, independence and UN membership: https://nigeria.un.org/en/about/about-the-un
+- United Nations, Egypt and the United Arab Republic: https://www.un.org/en/node/122868

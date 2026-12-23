@@ -1,0 +1,16 @@
+﻿end_date = {
+	
+	categories = {
+		game_modes
+	}
+	
+	default = no_end_date_end_date
+
+	1453_end_date = {
+	
+	}
+	
+	no_end_date_end_date = {
+		flag = no_end_date
+	}
+}

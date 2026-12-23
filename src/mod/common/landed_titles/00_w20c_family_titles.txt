@@ -1,0 +1,2708 @@
+﻿c_nf_w20c_1901_001 = {
+	color = { 92 196 202 }
+	capital = c_cairo
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_002 = {
+	color = { 199 207 129 }
+	capital = c_marrakesh
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_003 = {
+	color = { 176 218 206 }
+	capital = c_byzantion
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_004 = {
+	color = { 153 79 133 }
+	capital = c_byzantion
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_005 = {
+	color = { 130 90 210 }
+	capital = c_holland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_006 = {
+	color = { 147 151 187 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_007 = {
+	color = { 124 162 114 }
+	capital = c_luxembourg
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_008 = {
+	color = { 101 173 191 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_009 = {
+	color = { 208 184 118 }
+	capital = c_nice
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_010 = {
+	color = { 185 195 195 }
+	capital = c_rashka
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_011 = {
+	color = { 202 106 172 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_012 = {
+	color = { 179 117 99 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_013 = {
+	color = { 156 128 176 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_014 = {
+	color = { 133 139 103 }
+	capital = c_madrid
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_015 = {
+	color = { 110 150 180 }
+	capital = c_papua_selatan
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_016 = {
+	color = { 217 161 107 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_017 = {
+	color = { 104 72 84 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_018 = {
+	color = { 211 83 161 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_019 = {
+	color = { 188 94 88 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_020 = {
+	color = { 165 105 165 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_021 = {
+	color = { 142 116 92 }
+	capital = c_madrid
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_022 = {
+	color = { 159 177 219 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_023 = {
+	color = { 136 188 146 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_024 = {
+	color = { 113 199 73 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_025 = {
+	color = { 90 210 150 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_026 = {
+	color = { 197 71 77 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_027 = {
+	color = { 214 132 204 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_028 = {
+	color = { 191 143 131 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_029 = {
+	color = { 168 154 208 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_030 = {
+	color = { 145 165 135 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_031 = {
+	color = { 122 176 212 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_032 = {
+	color = { 99 187 139 }
+	capital = c_visegrad
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_033 = {
+	color = { 116 98 116 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_034 = {
+	color = { 93 109 193 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_035 = {
+	color = { 200 120 120 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_036 = {
+	color = { 177 131 197 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_037 = {
+	color = { 154 142 124 }
+	capital = c_bern
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_038 = {
+	color = { 171 203 101 }
+	capital = c_vienna
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_039 = {
+	color = { 148 214 178 }
+	capital = c_sjaelland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_040 = {
+	color = { 125 75 105 }
+	capital = c_lisboa
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_041 = {
+	color = { 102 86 182 }
+	capital = c_zanzibar
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_042 = {
+	color = { 209 97 109 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_043 = {
+	color = { 186 108 186 }
+	capital = c_sjaelland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_044 = {
+	color = { 203 169 163 }
+	capital = c_sukhothai
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_045 = {
+	color = { 180 180 90 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_046 = {
+	color = { 157 191 167 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_047 = {
+	color = { 134 202 94 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_048 = {
+	color = { 111 213 171 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_049 = {
+	color = { 128 124 148 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_050 = {
+	color = { 105 135 75 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_051 = {
+	color = { 212 146 152 }
+	capital = c_papua_selatan
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_052 = {
+	color = { 189 157 79 }
+	capital = c_vingulmork
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_053 = {
+	color = { 166 168 156 }
+	capital = c_vingulmork
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_054 = {
+	color = { 183 79 133 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_055 = {
+	color = { 160 90 210 }
+	capital = c_upland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_056 = {
+	color = { 137 101 137 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_057 = {
+	color = { 114 112 214 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_058 = {
+	color = { 91 123 141 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_059 = {
+	color = { 198 134 218 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_060 = {
+	color = { 215 195 195 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_061 = {
+	color = { 192 206 122 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_062 = {
+	color = { 169 217 199 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_063 = {
+	color = { 146 78 126 }
+	capital = c_lisboa
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_064 = {
+	color = { 123 89 203 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_065 = {
+	color = { 140 150 180 }
+	capital = c_vienna
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_066 = {
+	color = { 117 161 107 }
+	capital = c_bern
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_067 = {
+	color = { 94 172 184 }
+	capital = c_turnovo
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_068 = {
+	color = { 201 183 111 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_069 = {
+	color = { 178 194 188 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_070 = {
+	color = { 155 205 115 }
+	capital = c_vienna
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_071 = {
+	color = { 172 116 92 }
+	capital = c_vienna
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_072 = {
+	color = { 149 127 169 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_073 = {
+	color = { 126 138 96 }
+	capital = c_upland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_074 = {
+	color = { 103 149 173 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_075 = {
+	color = { 210 160 100 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_076 = {
+	color = { 97 71 77 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_077 = {
+	color = { 204 82 154 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_078 = {
+	color = { 181 93 81 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_079 = {
+	color = { 158 104 158 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_080 = {
+	color = { 135 115 85 }
+	capital = c_attica
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_081 = {
+	color = { 152 176 212 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_082 = {
+	color = { 129 187 139 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_083 = {
+	color = { 106 198 216 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_084 = {
+	color = { 213 209 143 }
+	capital = c_papua_selatan
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_085 = {
+	color = { 190 70 70 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_086 = {
+	color = { 167 81 147 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_087 = {
+	color = { 184 142 124 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_088 = {
+	color = { 161 153 201 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_089 = {
+	color = { 138 164 128 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_090 = {
+	color = { 115 175 205 }
+	capital = c_gaeseong
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_091 = {
+	color = { 92 186 132 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_092 = {
+	color = { 109 97 109 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_093 = {
+	color = { 216 108 186 }
+	capital = c_vienna
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_094 = {
+	color = { 193 119 113 }
+	capital = c_vienna
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_095 = {
+	color = { 170 130 190 }
+	capital = c_sjaelland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_096 = {
+	color = { 147 141 117 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_097 = {
+	color = { 124 152 194 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_098 = {
+	color = { 141 213 171 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_099 = {
+	color = { 118 74 98 }
+	capital = c_vingulmork
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_100 = {
+	color = { 95 85 175 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_101 = {
+	color = { 202 96 102 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_102 = {
+	color = { 179 107 179 }
+	capital = c_krakowska
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_103 = {
+	color = { 196 168 156 }
+	capital = c_krakowska
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_104 = {
+	color = { 173 179 83 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_105 = {
+	color = { 150 190 160 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_106 = {
+	color = { 127 201 87 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_107 = {
+	color = { 104 212 164 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_108 = {
+	color = { 121 123 141 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_109 = {
+	color = { 98 134 218 }
+	capital = c_finland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_110 = {
+	color = { 205 145 145 }
+	capital = c_dublin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_111 = {
+	color = { 182 156 72 }
+	capital = c_madrid
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_112 = {
+	color = { 159 167 149 }
+	capital = c_vingulmork
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_113 = {
+	color = { 136 178 76 }
+	capital = c_zurich
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_114 = {
+	color = { 153 89 203 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_115 = {
+	color = { 130 100 130 }
+	capital = c_dublin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_116 = {
+	color = { 107 111 207 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_117 = {
+	color = { 214 122 134 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_118 = {
+	color = { 191 133 211 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_119 = {
+	color = { 208 194 188 }
+	capital = c_krakowska
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_120 = {
+	color = { 185 205 115 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_121 = {
+	color = { 162 216 192 }
+	capital = c_visegrad
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_122 = {
+	color = { 139 77 119 }
+	capital = c_visegrad
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_123 = {
+	color = { 116 88 196 }
+	capital = c_vienna
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_124 = {
+	color = { 93 99 123 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_125 = {
+	color = { 110 160 100 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_126 = {
+	color = { 217 171 177 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_127 = {
+	color = { 194 182 104 }
+	capital = c_vingulmork
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_128 = {
+	color = { 171 193 181 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_129 = {
+	color = { 148 204 108 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_130 = {
+	color = { 165 115 85 }
+	capital = c_brabant
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_131 = {
+	color = { 142 126 162 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_132 = {
+	color = { 119 137 89 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_133 = {
+	color = { 96 148 166 }
+	capital = c_vienna
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_134 = {
+	color = { 203 159 93 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_135 = {
+	color = { 90 70 70 }
+	capital = c_regensburg
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_136 = {
+	color = { 197 81 147 }
+	capital = c_zanzibar
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_137 = {
+	color = { 174 92 74 }
+	capital = c_madrid
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_138 = {
+	color = { 151 103 151 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_139 = {
+	color = { 128 114 78 }
+	capital = c_zanzibar
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_140 = {
+	color = { 105 125 155 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_141 = {
+	color = { 122 186 132 }
+	capital = c_brabant
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_142 = {
+	color = { 99 197 209 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_143 = {
+	color = { 206 208 136 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_144 = {
+	color = { 183 219 213 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_145 = {
+	color = { 160 80 140 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_146 = {
+	color = { 177 141 117 }
+	capital = c_lasta
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_147 = {
+	color = { 154 152 194 }
+	capital = c_madrid
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_148 = {
+	color = { 131 163 121 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_149 = {
+	color = { 108 174 198 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_150 = {
+	color = { 215 185 125 }
+	capital = c_cairo
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_151 = {
+	color = { 192 196 202 }
+	capital = c_isfahan
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_152 = {
+	color = { 209 107 179 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_153 = {
+	color = { 186 118 106 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_154 = {
+	color = { 163 129 183 }
+	capital = c_holland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_155 = {
+	color = { 140 140 110 }
+	capital = c_upland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_156 = {
+	color = { 117 151 187 }
+	capital = c_regensburg
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_157 = {
+	color = { 134 212 164 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_158 = {
+	color = { 111 73 91 }
+	capital = c_brabant
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_159 = {
+	color = { 218 84 168 }
+	capital = c_luxembourg
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_160 = {
+	color = { 195 95 95 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_161 = {
+	color = { 172 106 172 }
+	capital = c_zanzibar
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_162 = {
+	color = { 149 117 99 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_163 = {
+	color = { 166 178 76 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_164 = {
+	color = { 143 189 153 }
+	capital = c_campulung
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_165 = {
+	color = { 120 200 80 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_166 = {
+	color = { 97 211 157 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_167 = {
+	color = { 204 72 84 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_168 = {
+	color = { 91 133 211 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_169 = {
+	color = { 198 144 138 }
+	capital = c_madrid
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_170 = {
+	color = { 175 155 215 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_171 = {
+	color = { 152 166 142 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_172 = {
+	color = { 129 177 219 }
+	capital = c_vienna
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_173 = {
+	color = { 146 88 196 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_174 = {
+	color = { 123 99 123 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_175 = {
+	color = { 100 110 200 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_176 = {
+	color = { 207 121 127 }
+	capital = c_krakowska
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_177 = {
+	color = { 184 132 204 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_178 = {
+	color = { 161 143 131 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_179 = {
+	color = { 178 204 108 }
+	capital = c_upland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_180 = {
+	color = { 155 215 185 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_181 = {
+	color = { 132 76 112 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_182 = {
+	color = { 109 87 189 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_183 = {
+	color = { 216 98 116 }
+	capital = c_vienna
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_184 = {
+	color = { 103 159 93 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_185 = {
+	color = { 210 170 170 }
+	capital = c_campulung
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_186 = {
+	color = { 187 181 97 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_187 = {
+	color = { 164 192 174 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_188 = {
+	color = { 141 203 101 }
+	capital = c_praha
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_189 = {
+	color = { 118 214 178 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_190 = {
+	color = { 135 125 155 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_191 = {
+	color = { 112 136 82 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_192 = {
+	color = { 219 147 159 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_193 = {
+	color = { 196 158 86 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_194 = {
+	color = { 173 169 163 }
+	capital = c_holland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_195 = {
+	color = { 190 80 140 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_196 = {
+	color = { 167 91 217 }
+	capital = c_ulm
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_197 = {
+	color = { 144 102 144 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_198 = {
+	color = { 121 113 71 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_199 = {
+	color = { 98 124 148 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1901_200 = {
+	color = { 115 185 125 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_001 = {
+	color = { 210 170 170 }
+	capital = c_al_jawf
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_002 = {
+	color = { 187 181 97 }
+	capital = c_isfahan
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_003 = {
+	color = { 164 192 174 }
+	capital = c_kerak
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_004 = {
+	color = { 141 203 101 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_005 = {
+	color = { 118 214 178 }
+	capital = c_BOR_brunei
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_006 = {
+	color = { 135 125 155 }
+	capital = c_dyrrachion
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_007 = {
+	color = { 112 136 82 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_008 = {
+	color = { 219 147 159 }
+	capital = c_brabant
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_009 = {
+	color = { 196 158 86 }
+	capital = c_rashka
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_010 = {
+	color = { 173 169 163 }
+	capital = c_attica
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_012 = {
+	color = { 167 91 217 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_013 = {
+	color = { 144 102 144 }
+	capital = c_kabul
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_014 = {
+	color = { 121 113 71 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_015 = {
+	color = { 98 124 148 }
+	capital = c_turnovo
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_016 = {
+	color = { 115 185 125 }
+	capital = c_kernave
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_017 = {
+	color = { 92 196 202 }
+	capital = c_praha
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_018 = {
+	color = { 199 207 129 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_019 = {
+	color = { 176 218 206 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_020 = {
+	color = { 153 79 133 }
+	capital = c_upland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_021 = {
+	color = { 130 90 210 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_022 = {
+	color = { 147 151 187 }
+	capital = c_reval
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_023 = {
+	color = { 124 162 114 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_024 = {
+	color = { 101 173 191 }
+	capital = c_pagan
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_025 = {
+	color = { 208 184 118 }
+	capital = c_thang_long
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_026 = {
+	color = { 185 195 195 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_027 = {
+	color = { 202 106 172 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_028 = {
+	color = { 179 117 99 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_029 = {
+	color = { 156 128 176 }
+	capital = c_turnovo
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_030 = {
+	color = { 133 139 103 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_031 = {
+	color = { 110 150 180 }
+	capital = c_beirut
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_032 = {
+	color = { 217 161 107 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_033 = {
+	color = { 104 72 84 }
+	capital = c_luxembourg
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_034 = {
+	color = { 211 83 161 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_035 = {
+	color = { 188 94 88 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_036 = {
+	color = { 165 105 165 }
+	capital = c_sjaelland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_037 = {
+	color = { 142 116 92 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_038 = {
+	color = { 159 177 219 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_039 = {
+	color = { 136 188 146 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_040 = {
+	color = { 113 199 73 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_041 = {
+	color = { 90 210 150 }
+	capital = c_holland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_042 = {
+	color = { 197 71 77 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_043 = {
+	color = { 214 132 204 }
+	capital = c_praha
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_044 = {
+	color = { 191 143 131 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_045 = {
+	color = { 168 154 208 }
+	capital = c_attica
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_046 = {
+	color = { 145 165 135 }
+	capital = c_lasta
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_047 = {
+	color = { 122 176 212 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_048 = {
+	color = { 99 187 139 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_049 = {
+	color = { 116 98 116 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_050 = {
+	color = { 93 109 193 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_051 = {
+	color = { 200 120 120 }
+	capital = c_vienna
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_052 = {
+	color = { 177 131 197 }
+	capital = c_baghdad
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_053 = {
+	color = { 154 142 124 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_054 = {
+	color = { 171 203 101 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_055 = {
+	color = { 148 214 178 }
+	capital = c_praha
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_056 = {
+	color = { 125 75 105 }
+	capital = c_cairo
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_057 = {
+	color = { 102 86 182 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_058 = {
+	color = { 209 97 109 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_059 = {
+	color = { 186 108 186 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_060 = {
+	color = { 203 169 163 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_061 = {
+	color = { 180 180 90 }
+	capital = c_campulung
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_062 = {
+	color = { 157 191 167 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_063 = {
+	color = { 134 202 94 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_064 = {
+	color = { 111 213 171 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_065 = {
+	color = { 128 124 148 }
+	capital = c_upland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_066 = {
+	color = { 105 135 75 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_067 = {
+	color = { 212 146 152 }
+	capital = c_vidzeme
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_068 = {
+	color = { 189 157 79 }
+	capital = c_visegrad
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_069 = {
+	color = { 166 168 156 }
+	capital = c_vingulmork
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_070 = {
+	color = { 183 79 133 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_071 = {
+	color = { 160 90 210 }
+	capital = c_brabant
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_072 = {
+	color = { 137 101 137 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_073 = {
+	color = { 114 112 214 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_074 = {
+	color = { 91 123 141 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_075 = {
+	color = { 198 134 218 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_076 = {
+	color = { 215 195 195 }
+	capital = c_thang_long
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_077 = {
+	color = { 192 206 122 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_078 = {
+	color = { 169 217 199 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_079 = {
+	color = { 146 78 126 }
+	capital = c_MAL_johor
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_080 = {
+	color = { 123 89 203 }
+	capital = c_krakowska
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_081 = {
+	color = { 140 150 180 }
+	capital = c_vienna
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_082 = {
+	color = { 117 161 107 }
+	capital = c_visegrad
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_083 = {
+	color = { 94 172 184 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_084 = {
+	color = { 201 183 111 }
+	capital = c_campulung
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_086 = {
+	color = { 155 205 115 }
+	capital = c_papua_selatan
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_087 = {
+	color = { 172 116 92 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_088 = {
+	color = { 149 127 169 }
+	capital = c_zanzibar
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_090 = {
+	color = { 103 149 173 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_091 = {
+	color = { 210 160 100 }
+	capital = c_zurich
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_092 = {
+	color = { 97 71 77 }
+	capital = c_luxembourg
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_093 = {
+	color = { 204 82 154 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_094 = {
+	color = { 181 93 81 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_095 = {
+	color = { 158 104 158 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_096 = {
+	color = { 135 115 85 }
+	capital = c_IDO_humba
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_097 = {
+	color = { 152 176 212 }
+	capital = c_lisboa
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_099 = {
+	color = { 106 198 216 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_100 = {
+	color = { 213 209 143 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_101 = {
+	color = { 190 70 70 }
+	capital = c_krakowska
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_102 = {
+	color = { 167 81 147 }
+	capital = c_krakowska
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_103 = {
+	color = { 184 142 124 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_104 = {
+	color = { 161 153 201 }
+	capital = c_zanzibar
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_105 = {
+	color = { 138 164 128 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_106 = {
+	color = { 115 175 205 }
+	capital = c_gaeseong
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_107 = {
+	color = { 92 186 132 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_108 = {
+	color = { 109 97 109 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_109 = {
+	color = { 216 108 186 }
+	capital = c_finland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_110 = {
+	color = { 193 119 113 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_111 = {
+	color = { 170 130 190 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_112 = {
+	color = { 147 141 117 }
+	capital = c_visegrad
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_113 = {
+	color = { 124 152 194 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_114 = {
+	color = { 141 213 171 }
+	capital = c_nice
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_115 = {
+	color = { 118 74 98 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_116 = {
+	color = { 95 85 175 }
+	capital = c_kasmira
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_117 = {
+	color = { 202 96 102 }
+	capital = c_srirangapatna
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_119 = {
+	color = { 196 168 156 }
+	capital = c_PHI_tondo
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_120 = {
+	color = { 173 179 83 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_123 = {
+	color = { 104 212 164 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_124 = {
+	color = { 121 123 141 }
+	capital = c_campulung
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_125 = {
+	color = { 98 134 218 }
+	capital = c_madrid
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_126 = {
+	color = { 205 145 145 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_127 = {
+	color = { 182 156 72 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_128 = {
+	color = { 159 167 149 }
+	capital = c_visegrad
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_129 = {
+	color = { 136 178 76 }
+	capital = c_campulung
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_130 = {
+	color = { 153 89 203 }
+	capital = c_orangallu
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_131 = {
+	color = { 130 100 130 }
+	capital = c_cairo
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_132 = {
+	color = { 107 111 207 }
+	capital = c_isfahan
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_133 = {
+	color = { 214 122 134 }
+	capital = c_isfahan
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_134 = {
+	color = { 191 133 211 }
+	capital = c_marrakesh
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_135 = {
+	color = { 208 194 188 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_136 = {
+	color = { 185 205 115 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_137 = {
+	color = { 162 216 192 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_138 = {
+	color = { 139 77 119 }
+	capital = c_byzantion
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_139 = {
+	color = { 116 88 196 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_140 = {
+	color = { 93 99 123 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_141 = {
+	color = { 110 160 100 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_142 = {
+	color = { 217 171 177 }
+	capital = c_lisboa
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_143 = {
+	color = { 194 182 104 }
+	capital = c_finland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_144 = {
+	color = { 171 193 181 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_145 = {
+	color = { 148 204 108 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_147 = {
+	color = { 142 126 162 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_148 = {
+	color = { 119 137 89 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_149 = {
+	color = { 96 148 166 }
+	capital = c_thang_long
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_150 = {
+	color = { 203 159 93 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_151 = {
+	color = { 90 70 70 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_153 = {
+	color = { 174 92 74 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_154 = {
+	color = { 151 103 151 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_155 = {
+	color = { 128 114 78 }
+	capital = c_sukhothai
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_156 = {
+	color = { 105 125 155 }
+	capital = c_campulung
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_157 = {
+	color = { 122 186 132 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_158 = {
+	color = { 99 197 209 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_159 = {
+	color = { 206 208 136 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_160 = {
+	color = { 183 219 213 }
+	capital = c_isfahan
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_161 = {
+	color = { 160 80 140 }
+	capital = c_roma_urbs
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_163 = {
+	color = { 154 152 194 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_164 = {
+	color = { 131 163 121 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_165 = {
+	color = { 108 174 198 }
+	capital = c_papua_selatan
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_166 = {
+	color = { 215 185 125 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_168 = {
+	color = { 209 107 179 }
+	capital = c_bumthang
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_169 = {
+	color = { 186 118 106 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_170 = {
+	color = { 163 129 183 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_171 = {
+	color = { 140 140 110 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_172 = {
+	color = { 117 151 187 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_173 = {
+	color = { 134 212 164 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_174 = {
+	color = { 111 73 91 }
+	capital = c_papua_selatan
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_175 = {
+	color = { 218 84 168 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_176 = {
+	color = { 195 95 95 }
+	capital = c_IDO_humba
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_177 = {
+	color = { 172 106 172 }
+	capital = c_lasta
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_178 = {
+	color = { 149 117 99 }
+	capital = c_musashi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_179 = {
+	color = { 166 178 76 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_180 = {
+	color = { 143 189 153 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_181 = {
+	color = { 120 200 80 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_182 = {
+	color = { 97 211 157 }
+	capital = c_sjaelland
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_184 = {
+	color = { 91 133 211 }
+	capital = c_trandheim
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_185 = {
+	color = { 198 144 138 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_186 = {
+	color = { 175 155 215 }
+	capital = c_delhi
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_188 = {
+	color = { 129 177 219 }
+	capital = c_ile_de_france
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_189 = {
+	color = { 146 88 196 }
+	capital = c_moskva
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_190 = {
+	color = { 123 99 123 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_191 = {
+	color = { 100 110 200 }
+	capital = c_berlin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_192 = {
+	color = { 207 121 127 }
+	capital = c_dublin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_193 = {
+	color = { 184 132 204 }
+	capital = c_dublin
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_194 = {
+	color = { 161 143 131 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_195 = {
+	color = { 178 204 108 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_196 = {
+	color = { 155 215 185 }
+	capital = c_sanaa
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_197 = {
+	color = { 132 76 112 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_198 = {
+	color = { 109 87 189 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_199 = {
+	color = { 216 98 116 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_1929_200 = {
+	color = { 103 159 93 }
+	capital = c_bianzhou
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}

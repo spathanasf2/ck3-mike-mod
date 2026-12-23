@@ -1,0 +1,960 @@
+﻿THE WARS OF THE 20TH CENTURY
+CHARACTER DETAIL, FAMILY, AND CULTURE AUDIT
+Version: 0.1.14
+
+SCOPE AND READING THIS LEDGER
+This ledger covers every implemented custom character history record in the mod, including roster characters and supplemental family/office characters. “Coded family” reports only direct parent, spouse, or child links found in the CK3 history file; it does not claim that a person had no other family. “Culture key” is the culture ID currently assigned in CK3 character history.
+
+STATIC AUDIT SUMMARY
+- Named historical/custom character records: 689; all have a name, CK3 culture, base-game Faith, birth date, and death date: 689/689. The mod also contains 9,440 save-derived map-placeholder records (4,720 per bookmark generation); all now have an explicit culture and culture-based Faith proxy.
+- Documented dated profiles: 411 (400 core roster entries plus 11 supplemental selectable profiles), covering 398 unique character IDs. The 400 core entries span 387 unique people.
+- Profile birth/death dates, completed ages, gender fields, and corresponding character-history records reconcile with no data mismatches; 9 display headings use a different name form than the CK3 name.
+- Selectable bookmark slots: 130; distinct selectable leader IDs: 128.
+- Distinct culture keys among the 689 named historical/custom records: 64. The save-derived map-placeholder records use 176 culture keys.
+- Historical culture assignments explicitly corrected or documented as a CK3 proxy: 47 character records.
+- Selected leaders with no direct parent, spouse, or child link in character history: 76/128.
+- Those 76 leaders now have a researched immediate-family note below; unresolved names and source conflicts are explicitly identified rather than guessed.
+- Coded parent, spouse, and friend links: 601 references (439 parent fields, 152 marriage events, 4 spouse removals, and 6 friend relations); every target resolves to one of the 689 named historical/custom character IDs. Every used custom house key is defined.
+- The attached cultures.zip contains history/cultures timelines and _culture.info, not common/culture/cultures definitions. It confirms how CK3 culture and heritage histories are selected, but it cannot by itself validate every culture definition against the installed build. A missing standalone history file does not prove a culture key is invalid because heritage histories can be inherited.
+- The 1929 Ahmad Tajuddin bookmark card is corrected to 1913-09-02 to match the character history and B. A. Hussainmiya, “Malcolm MacDonald and Brunei,” Journal of Southeast Asian Studies (2014); the National Portrait Gallery gives 22 August without a year, so the date conflict remains documented rather than erased.
+
+
+0.1.11 MAP-PLACEHOLDER CULTURE AND FAITH PASS
+All 9,440 save-derived placeholder character records (4,720 records for each bookmark generation) now have explicit culture and Faith. Faith is assigned by the placeholder’s regional culture using a vanilla CK3 Faith as a broad population proxy; this does not claim a particular personal belief for an invented placeholder. The pass corrected the 4,458 records per generation that previously had no explicit Faith. UK and Irish placeholders use the generic base-game christian_faith, localized here as “Christianity”; Anglican, Presbyterian, and other modern Protestant denominations still have no direct CK3 Faith. The cultural mapping is a consistency pass and does not certify individual county religion or replace the open historical county/barony crosswalk.
+
+SELECTABLE LEADER FAMILY-LINK GAPS
+These selectable leaders currently have no direct parent, spouse, or child link encoded in CK3 history. The family notes below summarize source-backed immediate-family research. “Not yet encoded” means the fact is documented here but does not claim an in-game relationship exists. Any unresolved parent, spouse, child count, or source conflict is retained explicitly.
+- Abdülhamid II (character:1300000004)
+- Alexander I of Serbia (character:1300000010)
+- Bernhard von Bülow (character:1300000033)
+- Carlos I of Portugal (character:1300000040)
+- Edmund Barton (character:1300000051)
+- Émile Loubet (character:1300000058)
+- Ernesto Hintze Ribeiro (character:1300000063)
+- Ernest von Koerber (character:1300000065)
+- Fredrik von Otter (character:1300000073)
+- George Nathaniel Curzon (character:1300000081)
+- Giuseppe Saracco (character:1300000087)
+- Hannibal Sehested (character:1300000095)
+- Itō Hirobumi (character:1300000105)
+- Johannes Steen (character:1300000112)
+- Kálmán Széll (character:1300000121)
+- Marcelo Azcárraga Palmero (character:1300000137)
+- Marthinus Theunis Steyn (character:1300000139)
+- Mostafa Fahmy Pasha (character:1300000150)
+- Nicolaas Pierson (character:1300000154)
+- Paul de Smet de Naeyer (character:1300000158)
+- Paul Eyschen (character:1300000159)
+- Paul Kruger (character:1300000161)
+- Petre P Carp (character:1300000164)
+- Pierre Waldeck-Rousseau (character:1300000167)
+- Robert Gascoyne-Cecil (character:1300000174)
+- Thomas Masaryk (character:1300000188)
+- Wilhelmina (character:1300000194)
+- Abd al-Aziz ibn Saud (character:1300000201)
+- Amanullah Khan (character:1300000213)
+- Andrey Lyapchev (character:1300000215)
+- Antanas Smetona (character:1300000216)
+- Antonín Švehla (character:1300000217)
+- Arvid Lindman (character:1300000220)
+- Augustinas Voldemaras (character:1300000221)
+- August Rei (character:1300000222)
+- Benito Mussolini (character:1300000226)
+- Charles Debbas (character:1300000231)
+- Dirk Jan de Geer (character:1300000241)
+- Eleftherios Venizelos (character:1300000245)
+- František Udržal (character:1300000255)
+- Gaston Doumergue (character:1300000257)
+- Gustavs Zemgals (character:1300000267)
+- Henri Jaspar (character:1300000271)
+- Hermann Müller (character:1300000273)
+- Ignacy Mościcki (character:1300000280)
+- István Bethlen (character:1300000282)
+- Iuliu Maniu (character:1300000284)
+- J B M Hertzog (character:1300000288)
+- Josef Hoop (character:1300000291)
+- Joseph Bech (character:1300000292)
+- Joseph Ward (character:1300000296)
+- José Vicente de Freitas (character:1300000297)
+- Kazimierz Bartel (character:1300000301)
+- Anton Korošec (character:1300000308)
+- Lauri Kristian Relander (character:1300000309)
+- Maharaja Hari Singh (character:1300000316)
+- Maharaja Krishnaraja Wadiyar IV (character:1300000317)
+- Mikhail Kalinin (character:1300000326)
+- Miklós Horthy (character:1300000328)
+- Mir Osman Ali Khan (character:1300000330)
+- Mohamed Mahmoud Pasha (character:1300000331)
+- Mustafa Kemal Atatürk (character:1300000338)
+- Óscar Carmona (character:1300000342)
+- Oskari Mantere (character:1300000343)
+- Paul von Hindenburg (character:1300000347)
+- Raymond Poincaré (character:1300000359)
+- Reza Shah Pahlavi (character:1300000360)
+- Stanley Baldwin (character:1300000373)
+- Stanley Bruce (character:1300000374)
+- Tanaka Giichi (character:1300000378)
+- Tan Yankai (character:1300000379)
+- Thomas Madsen-Mygdal (character:1300000382)
+- Tryggvi Þórhallsson (character:1300000384)
+- William T Cosgrave (character:1300000393)
+- Pavlos Kountouriotis (character:1300000401)
+- Wilhelm Miklas (character:1300000402)
+
+RESEARCHED IMMEDIATE FAMILY FOR UNLINKED SELECTABLE LEADERS
+- Abdülhamid II (character:1300000004): Parents: Abdülmecid I and Tirimüjgan Kadın. He had a large imperial household with several consorts and children; the current game history does not represent that household.
+- Alexander I of Serbia (character:1300000010): Parents: Milan I and Natalija Obrenović. Married Draga Mašin in 1900; they had no children.
+- Bernhard von Bülow (character:1300000033): Parents: Bernhard Ernst von Bülow and Louise Victorine Rücker. Married Maria Beccadelli di Bologna in 1886; the couple had no children.
+- Carlos I of Portugal (character:1300000040): Parents: King Luís I and Maria Pia of Savoy. Married Amélie of Orléans; they had three children, including Luís Filipe and Manuel.
+- Edmund Barton (character:1300000051): Parents: William Barton and Mary Louisa Whydah. Married Jane (Jean) Mason Ross. The Australian National Archives names six children, while the Australian Dictionary of Biography says the family had nine; the total needs reconciliation before coding every child.
+- Émile Loubet (character:1300000058): Born to a farming family and married Marie-Louise Picard in 1869. The reviewed official biography does not establish his parents’ names or children, so neither is guessed here.
+- Ernesto Hintze Ribeiro (character:1300000063): Parents: Manuel José Ribeiro and Emília Carolina Hintze. Married Joana Rebelo de Chaves; the municipal biographical record reports no children.
+- Ernest von Koerber (character:1300000065): Parents: Joseph von Koerber and Ernestine. The biographical record describes him as unmarried; no spouse or children are identified.
+- Fredrik von Otter (character:1300000073): Married Matilda (Mathilda) Dahlström in 1863; Carsten Fredrik von Otter is documented as a son. The mother is recorded as Anna Vilhelmina Dorotea Santesson; the father’s name has not been independently verified in this pass.
+- George Nathaniel Curzon (character:1300000081): Parents: Alfred Nathaniel Curzon and Blanche Senhouse. Married Mary Leiter; they had three daughters.
+- Giuseppe Saracco (character:1300000087): Parents: Francesco Antonio Saracco and Vittoria Fontana. Family biographies identify Virginia Sella among his spouses and report two sons who died young; the sequence and full list of spouses need a closer civil-record check.
+- Hannibal Sehested (character:1300000095): Parents: landholder F. S. Sehested and Charlotte C. Linde. Married Alexandra Elisabeth Augusta Emilie de Serène d’Acqueria in 1877. A complete child list was not established from the reviewed biography.
+- Itō Hirobumi (character:1300000105): Parents: Jūzō Hayashi and Kotoko. Married Itō Umeko in 1866; daughters and an adopted male heir are documented.
+- Johannes Steen (character:1300000112): Parents: John Svaboe Steen and Christine Fleischer. Married Elise Henriette Stoltenberg in 1849. The reviewed official biography does not give a complete child list.
+- Kálmán Széll (character:1300000121): Parents: József Antal Széll and Julianna (née Bertha). Married Ilona Vörösmarty in 1867; their daughter Ilona is listed in biographical records.
+- Marcelo Azcárraga Palmero (character:1300000137): Parents: José Azcárraga Ugarte and María Isidra Palmero. Married Margarita Fesser; five children are documented.
+- Marthinus Theunis Steyn (character:1300000139): Parents: Marthinus Steyn and Cecilia Wessels. Married Rachel Isabella (Tibbie) Fraser in 1887; they had seven children.
+- Mostafa Fahmy Pasha (character:1300000150): A daughter, Safiya/Safiyya, is identified in Egyptian and academic sources and married Saad Zaghloul. The immediate parent and spouse records for Mostafa Fahmy were not securely established in the reviewed material.
+- Nicolaas Pierson (character:1300000154): Parents: Jan Lodewijk Gregory Pierson and Ida Oyens. Married Catharina Rutgera Waller; the couple was childless.
+- Paul de Smet de Naeyer (character:1300000158): Parents: Eugène de Smet de Naeyer and Eugénie de Kerchove. Married Marie Morel; the biographical record reports no children.
+- Paul Eyschen (character:1300000159): Son of Charles-Gérard Eyschen. Luxembourg city’s historical account describes him as a lifelong bachelor.
+- Paul Kruger (character:1300000161): Parents: Casper Jan Hendrik Kruger and Elsje Steyn. He married Maria du Plessis and later Gezina du Plessis; he had a large family of sixteen children.
+- Petre P Carp (character:1300000164): Parents: Petrache Carp and Smaranda Radu. Married Sevastia Cantacuzino; five children are documented.
+- Pierre Waldeck-Rousseau (character:1300000167): Son of René Waldeck-Rousseau. Married Marie Durvis in 1888; they had two children.
+- Robert Gascoyne-Cecil (character:1300000174): Parents: James Brownlow William Gascoyne-Cecil and Frances Mary Gascoyne. Married Georgina Alderson; they had five children.
+- Thomas Masaryk (character:1300000188): Parents: Josef Masaryk and Terezie Kropáčková. Married Charlotte Garrigue; their children included Alice, Herbert, Jan, Olga, and Eleanor (who died young).
+- Wilhelmina (character:1300000194): Parents: King William III and Emma of Waldeck and Pyrmont. Wilhelmina was unmarried on 1 January 1901; she married Henry of Mecklenburg-Schwerin on 7 February 1901. Their daughter Juliana was born in 1909.
+- Abd al-Aziz ibn Saud (character:1300000201): Parents: Abd al-Rahman bin Faisal and Sarah bint Ahmad al-Sudairi. He had multiple wives; Wadha bint Muhammad was an early wife, and sons Turki and Saud were born before this bookmark. The larger household needs a dedicated dynastic chronology.
+- Amanullah Khan (character:1300000213): Parents: Amir Habibullah Khan and Ulya Hazrat. His marriages included Peri Gul (1908), Shahzada Khanum (1910), and Soraya Tarzi (1913); a full child list is not established in the reviewed biographical source.
+- Andrey Lyapchev (character:1300000215): Married Konstantsa Lyapcheva; the Bulgarian biographical record describes the couple as childless. His parents’ names were not confirmed in the reviewed source.
+- Antanas Smetona (character:1300000216): Parents: Jonas Smetona and Julijona Kartanaitė. Married Sofija Chodakauskaitė in 1904; their children were Marija and Julius, and daughter Birutė died in 1913.
+- Antonín Švehla (character:1300000217): Son of Antonín Švehla Sr. Married Bohumila Pýchová; children Antonín and Helena are documented.
+- Arvid Lindman (character:1300000220): Parents: Achates Lindman and Ebba Dahlgren. Married Anna (Annie) Almström in 1888; they had three children.
+- Augustinas Voldemaras (character:1300000221): Parents: Juozapas Voldemaras and Agota. Married Matilda; no biological children are documented, and the couple raised an adopted son, Lucien.
+- August Rei (character:1300000222): Parents: Mihkel Rei and Maria. Married Therese Luts. Their daughter Hilja was born in 1938, after this bookmark, so she is not a living child on 1 January 1929.
+- Benito Mussolini (character:1300000226): Parents: Alessandro Mussolini and Rosa Maltoni. Rachele Guidi was his long-term partner and became his wife in 1915; their children included Edda, Vittorio, and Bruno. His relationship and legal marriage to Ida Dalser are disputed and should not be coded without resolving the record.
+- Charles Debbas (character:1300000231): The Lebanese Justice Ministry biography calls Debbas a bachelor, while secondary accounts report a 1919 marriage to Marcelle. The spouse status is unresolved; no spouse link should be asserted until the conflict is resolved.
+- Dirk Jan de Geer (character:1300000241): Parents: Lodewijk de Geer and Petronella Elisabeth Beckeringh. Married Maria (Ria) Voorhoeve in 1904; they had five children.
+- Eleftherios Venizelos (character:1300000245): Parents: Kyriakos Venizelos and Styliani Ploumidaki. His first wife Maria bore sons Kyriakos and Sophocles; after her death he married Elena Skylitsi in 1921.
+- František Udržal (character:1300000255): Parents: František Udržal and Anna Fuksová. Married Marie Pýchová in 1902; children were Marie, Jiří, Jarmila, and Libuše.
+- Gaston Doumergue (character:1300000257): Parents: Pierre Doumergue and Françoise Patte. Unmarried and childless on 1 January 1929; he married Jeanne Graves in 1931.
+- Gustavs Zemgals (character:1300000267): Son of Jānis Zemgals. Married Emilija Tīden; their children were Anna (born 1909) and Pauls (born 1911).
+- Henri Jaspar (character:1300000271): Parents: Pierre Jaspar and Elisabeth Haeseleer. Married Gabrielle Barbier in 1895; the reviewed biographical entry does not establish a complete child list.
+- Hermann Müller (character:1300000273): Parents: Georg Müller and Karoline Vogt. Married Frieda Tockus in 1902 and Gottliebe Jaeger in 1909; daughters Annemarie and Erika are documented.
+- Ignacy Mościcki (character:1300000280): Parents: Faustyn Walenty Mościcki and Stefania Bojanowska. Married Michalina Czyżewska; five children are reported. Later spouse records must not be moved into the 1929 snapshot.
+- István Bethlen (character:1300000282): Parents: István Bethlen and Ilona Teleki. Married Countess Margit Bethlen in 1901; they had three children.
+- Iuliu Maniu (character:1300000284): Parents: Ion Maniu and Clara Coroianu. He never married and had no children.
+- J B M Hertzog (character:1300000288): Parents: Johannes Albertus Munnik Hertzog and Susanna Maria Jacoba Hamman. Married Wilhelmina Jacoba Neethling; they had three sons.
+- Josef Hoop (character:1300000291): Parents: Franz Josef Hoop and Berta Batliner. Married Emilie Gstöhl; the Liechtenstein historical lexicon records no children.
+- Joseph Bech (character:1300000292): Married Georgette Delahaye in 1918; children Charles and Elisabeth are documented. His father’s name was not established in the reviewed source.
+- Joseph Ward (character:1300000296): Parents: William Ward and Hannah Dorney. Married Theresa Dorothea de Smidt; five children are listed in the biographical record.
+- José Vicente de Freitas (character:1300000297): Parents: José Joaquim de Freitas and Sofia Amélia de Freitas. Married Maria Beatriz; three children are documented.
+- Kazimierz Bartel (character:1300000301): Parents: Michał Bartel and Amalia Hadaczek. Married Maria; their daughter Cecylia is documented.
+- Anton Korošec (character:1300000308): Parents: Janez Korošec and Neža Ploj. The reviewed scholarly and biographical records do not establish a spouse or child; this is left unasserted rather than treated as proof of lifelong celibacy.
+- Lauri Kristian Relander (character:1300000309): Parents: Evald Kristian Relander and Gertrud Maria Olsoni. Married Signe Österman; their children were Maja-Lisa and Ragnar.
+- Maharaja Hari Singh (character:1300000316): Son of General Sir Amar Singh. Hari Singh had married more than once by 1929, but the son Karan Singh was not born until 1931; no child should be added to the 1929 snapshot.
+- Maharaja Krishnaraja Wadiyar IV (character:1300000317): Parents: Maharaja Chamarajendra Wadiyar and Maharani Kempananjammanni (Vani Vilas). Married Pratapa Kumari Bai in 1900; they had no children.
+- Mikhail Kalinin (character:1300000326): Parents: Ivan Kalinin and a mother whose name is not securely established here. Married Ekaterina Lorberg; Valerian was her son from an earlier relationship, and the couple’s children included Alexander, Lidia, Anna, and Yulia.
+- Miklós Horthy (character:1300000328): Parents: István Horthy and Paula Halassy. Married Magdolna Purgly in 1901; they had four children.
+- Mir Osman Ali Khan (character:1300000330): Son of Mahbub Ali Khan and Zahra Begum. Married Azam-un-Nisa Begum in 1906 and had children including Azam Jah, Moazzam Jah, and Ahmed-un-Nisa; he had several additional wives and children by 1929.
+- Mohamed Mahmoud Pasha (character:1300000331): The Bibliotheca Alexandrina identifies a family archive and says he came from a political family, but the reviewed public record does not name his parents, spouse, or children. These links remain unconfirmed.
+- Mustafa Kemal Atatürk (character:1300000338): Parents: Ali Rıza Efendi and Zübeyde Hanım. Married Latife Hanım in 1923 and divorced in 1925; no biological children. His adopted and foster children are distinct from biological descent.
+- Óscar Carmona (character:1300000342): Parents: Inácio Maria Machado de Morais Carmona and Maria Inês de Fragoso Corte-Real. Married Maria do Carmo Ferreira da Silva; three children are documented.
+- Oskari Mantere (character:1300000343): Married Fanny Sykäri in 1901. The available biographical entry does not document children or securely name his parents; keep those fields unresolved.
+- Paul von Hindenburg (character:1300000347): Parents: Robert von Beneckendorff und von Hindenburg and Luise Schwickart. Married Gertrud von Sperling in 1879; their children were Oskar, Irmengard, and Annemarie.
+- Raymond Poincaré (character:1300000359): Son of Antony Poincaré. Married Henriette Benucci in 1904; they had no children.
+- Reza Shah Pahlavi (character:1300000360): Parents: Abbas Ali Khan and Noush-Afarin. In 1929 he was married to Taj al-Molouk and Esmat Dowlatshahi; Turan Amirsoleimani had divorced him in 1923. His children included Mohammad Reza, Shams, Ashraf, Ali Reza, and others.
+- Stanley Baldwin (character:1300000373): Parents: Alfred Baldwin and Louisa Macdonald. Married Lucy Ridsdale in 1892; they had six surviving children.
+- Stanley Bruce (character:1300000374): Parents: John Munro Bruce and Ann Bruce. Married Ethel Anderson in 1913; they had no children.
+- Tanaka Giichi (character:1300000378): The National Diet Library identifies him as the son of a Hagi samurai but does not name the parents. Family accounts identify a wife, Sute, and son Tatsuo; exact spouse and child records need a Japanese biographical source before coding.
+- Tan Yankai (character:1300000379): Son of Tan Zhonglin and an unnamed concubine. Biographical references identify a wife and four children (two sons and two daughters); the family identity is not fully resolved in the reviewed sources.
+- Thomas Madsen-Mygdal (character:1300000382): Parents: N. P. Madsen-Mygdal and Ane Kirstine Jacobsen. Married Marie Deichmann (née Rovsing); their daughter was Anna.
+- Tryggvi Þórhallsson (character:1300000384): Parents: Þórhallur Bjarnarson and Valgerður Jónsdóttir. Married Anna Guðrún Klemensdóttir; by 1929 their children were Klemens, Valgerður, Þórhallur, Agnar, Þorbjörg, Björn, and Anna Guðrún.
+- William T Cosgrave (character:1300000393): Parents: Thomas Cosgrave and Bridget Nixon. Married Louisa Flanagan in 1919; their sons were Liam and Michael.
+- Pavlos Kountouriotis (character:1300000401): Parents: Theodoros Kountouriotis and Loukia Negrepontis. His first wife Angeliki Petrokoukini bore Loukia, Despina, and Theodoros; he married Eleni in 1918 and was married to her in 1929.
+- Wilhelm Miklas (character:1300000402): Parents: Wilhelm Miklas and Anna Wiedermann. Married Leopoldine Heidinger in 1900; they had seven sons and five daughters.
+
+ALL IMPLEMENTED CHARACTER RECORDS
+Format: ID | name | CK3 culture key | born | died | immediate family currently coded
+1300000001 | Abbas II | egyptian | 1874.07.14 | 1944.12.19 | gender: male (CK3 default) | father: Tewfik Pasha
+1300000002 | Abdelaziz of Morocco | maghrebi | 1878.02.24 | 1943.06.10 | gender: male (CK3 default) | father: Hassan I of Morocco
+1300000003 | Abdul Baha | persian | 1844.05.23 | 1921.11.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000004 | Abdülhamid II | turkish | 1842.09.21 | 1918.02.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000005 | Abraham Kuyper | dutch | 1837.10.29 | 1920.11.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000006 | Admiral Tōgō Heihachirō | japanese | 1848.01.27 | 1934.05.30 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000007 | Adolphe | german | 1817.07.24 | 1905.11.17 | gender: male (CK3 default) | child(ren): William IV, Grand Duke of Luxembourg
+1300000008 | Aga Khan III | gujarati | 1877.11.02 | 1957.07.11 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000009 | Albert I | french | 1848.11.13 | 1922.06.26 | gender: male (CK3 default) | child(ren): Louis II of Monaco
+1300000010 | Alexander I of Serbia | serbian | 1876.08.14 | 1903.06.11 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000011 | Alexander Kuropatkin | russian | 1848.03.29 | 1925.01.16 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000012 | Alexander Popov | russian | 1859.03.16 | 1906.01.13 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000013 | Alexandre Millerand | french | 1859.02.10 | 1943.04.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000014 | Alfonso XIII | castilian | 1886.05.17 | 1941.02.28 | gender: male (CK3 default) | father: Alfonso XII of Spain; mother: Maria Cristina of Austria
+1300000015 | Alfred Deakin | english | 1856.08.03 | 1919.10.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000016 | Alfred Dreyfus | ashkenazi | 1859.10.09 | 1935.07.12 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000017 | Anna Pavlova | russian | 1881.02.12 | 1931.01.23 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000018 | Annie Besant | english | 1847.10.01 | 1933.09.20 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000019 | Anton Chekhov | russian | 1860.01.29 | 1904.07.15 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000020 | Antonio Gaudí | catalan | 1852.06.25 | 1926.06.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000021 | Antonio Maura | castilian | 1853.05.02 | 1925.12.13 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000022 | Arthur Balfour | english | 1848.07.25 | 1930.03.19 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000023 | Arthur Conan Doyle | english | 1859.05.22 | 1930.07.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000024 | Arturo Toscanini | italian | 1867.03.25 | 1957.01.16 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000025 | August Bebel | german | 1840.02.22 | 1913.08.13 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000026 | Auguste Lumière | french | 1862.10.19 | 1954.04.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000027 | Auguste Rodin | french | 1840.11.12 | 1917.11.17 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000028 | Aurobindo Ghose | bengali | 1872.08.15 | 1950.12.05 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000029 | Robert Baden-Powell | english | 1857.02.22 | 1941.01.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000030 | Bal Gangadhar Tilak | marathi | 1856.07.23 | 1920.08.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000031 | Beatrice Webb | english | 1858.01.22 | 1943.04.30 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000032 | Béla Bartók | hungarian | 1881.03.25 | 1945.09.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000033 | Bernhard von Bülow | german | 1849.05.03 | 1929.10.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000034 | Bram Stoker | irish | 1847.11.08 | 1912.04.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000035 | Camille Pissarro | french | 1830.07.10 | 1903.11.13 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000036 | Camille Saint-Saëns | french | 1835.10.09 | 1921.12.16 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000037 | Carl Jung | german | 1875.07.26 | 1961.06.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000038 | Carl Lueger | german | 1844.10.24 | 1910.03.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000039 | Carl Nielsen | danish | 1865.06.09 | 1931.10.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000040 | Carlos I of Portugal | portuguese | 1863.09.28 | 1908.02.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000041 | Cecil Rhodes | english | 1853.07.05 | 1902.03.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000042 | Charles Rennie Mackintosh | scottish | 1868.06.07 | 1928.12.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000043 | Christian IX of Denmark | danish | 1818.04.08 | 1906.01.29 | gender: male (CK3 default) | child(ren): George I of Greece, Frederik VIII of Denmark, Alexandra of Denmark, Maria Feodorovna
+1300000044 | Chulalongkorn | tai | 1853.09.20 | 1910.10.23 | gender: male (CK3 default) | child(ren): Prajadhipok
+1300000045 | Cixi | jurchen | 1835.11.29 | 1908.11.15 | gender: female | father: Huizheng
+1300000046 | Clara Zetkin | german | 1857.07.05 | 1933.06.20 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000047 | Claude Monet | french | 1840.11.14 | 1926.12.05 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000048 | Dadabhai Naoroji | parsi | 1825.09.04 | 1917.06.30 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000049 | David Hilbert | german | 1862.01.23 | 1943.02.14 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000050 | Dmitri Mendeleev | russian | 1834.02.08 | 1907.02.02 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000051 | Edmund Barton | english | 1849.01.18 | 1920.01.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000052 | Edvard Grieg | norwegian | 1843.06.15 | 1907.09.04 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000053 | Edvard Munch | norwegian | 1863.12.12 | 1944.01.23 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000054 | Edward VII | english | 1841.11.09 | 1910.05.06 | gender: male (CK3 default) | father: Prince Albert, Prince Consort; mother: Victoria; spouse(s): Alexandra of Denmark; child(ren): George V, Maud of Wales, Queen of Norway
+1300000055 | Ellen Key | swedish | 1849.12.11 | 1926.04.25 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000056 | Émile Combes | french | 1835.09.06 | 1921.05.25 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000057 | Émile Durkheim | french | 1858.04.15 | 1917.11.15 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000058 | Émile Loubet | french | 1838.12.31 | 1929.12.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000059 | Émile Zola | french | 1840.04.02 | 1902.09.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000060 | Emmeline Pankhurst | english | 1858.07.15 | 1928.06.14 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000061 | Empress Shōken | japanese | 1849.05.09 | 1914.04.09 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000062 | Enrico Caruso | italian | 1873.02.25 | 1921.08.02 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000063 | Ernesto Hintze Ribeiro | portuguese | 1849.11.07 | 1907.02.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000064 | Ernest Shackleton | english | 1874.02.15 | 1922.01.05 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000065 | Ernest von Koerber | german | 1850.11.06 | 1919.11.05 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000066 | Ernst Brenner | german | 1856.07.09 | 1911.03.11 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000067 | Ferdinand I of Bulgaria | bulgarian | 1861.02.26 | 1948.09.10 | gender: male (CK3 default) | child(ren): Boris III of Bulgaria
+1300000068 | Ferdinand von Zeppelin | german | 1838.07.08 | 1917.03.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000069 | Florence Nightingale | english | 1820.05.12 | 1910.08.13 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000070 | Franz Ferdinand | german | 1863.12.18 | 1914.06.28 | gender: male (CK3 default) | father: Archduke Karl Ludwig of Austria
+1300000071 | Franz Joseph I | german | 1830.08.18 | 1916.11.21 | gender: male (CK3 default) | father: Archduke Franz Karl of Austria; mother: Archduchess Sophie of Bavaria
+1300000072 | Frederick Lugard | english | 1858.01.22 | 1945.04.11 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000073 | Fredrik von Otter | swedish | 1833.04.11 | 1910.03.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000074 | Friedrich Ebert | german | 1871.02.04 | 1925.02.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000075 | Friedrich Naumann | german | 1860.03.25 | 1919.08.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000076 | Fyodor Chaliapin | russian | 1873.02.13 | 1938.04.12 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000077 | Gabriele D’annunzio | italian | 1863.03.12 | 1938.03.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000078 | Georg Cantor | german | 1845.03.03 | 1918.01.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000079 | George Bernard Shaw | irish | 1856.07.26 | 1950.11.02 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000080 | George I of Greece | greek | 1845.12.24 | 1913.03.18 | gender: male (CK3 default) | father: Christian IX of Denmark; mother: Louise of Hesse-Kassel
+1300000081 | George Nathaniel Curzon | english | 1859.01.11 | 1925.03.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000082 | Georges Clemenceau | french | 1841.09.28 | 1929.11.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000083 | Georges Méliès | french | 1861.12.08 | 1938.01.21 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000084 | George Tupou II | papuan | 1874.07.18 | 1918.04.05 | gender: male (CK3 default) | child(ren): Sālote Tupou III
+1300000085 | Giacomo Puccini | italian | 1858.12.22 | 1924.11.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000086 | Giovanni Giolitti | italian | 1842.10.27 | 1928.07.17 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000087 | Giuseppe Saracco | italian | 1821.10.09 | 1907.01.19 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000088 | Giuseppe Verdi | italian | 1813.10.10 | 1901.01.27 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000089 | Giuseppe Zanardelli | italian | 1826.10.26 | 1903.12.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000090 | Gojong | goryeo | 1852.09.08 | 1919.01.21 | gender: male (CK3 default) | child(ren): Sunjong of Korea
+1300000091 | Guglielmo Marconi | italian | 1874.04.25 | 1937.07.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000092 | Gustave le Bon | french | 1841.05.07 | 1931.12.13 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000093 | Gustav Klimt | german | 1862.07.14 | 1918.02.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000094 | Gustav Mahler | german | 1860.07.07 | 1911.05.18 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000095 | Hannibal Sehested | danish | 1842.11.11 | 1924.09.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000096 | Hayashi Tadasu | japanese | 1850.03.23 | 1913.07.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000097 | Henri Becquerel | french | 1852.12.15 | 1908.08.25 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000098 | Henri Brisson | french | 1835.07.31 | 1912.04.14 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000099 | Henrik Ibsen | norwegian | 1828.03.20 | 1906.05.23 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000100 | Henri Poincaré | french | 1854.04.29 | 1912.03.17 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000101 | H. G. Wells | english | 1866.09.21 | 1946.08.13 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000102 | Ignacy Daszyński | polish | 1866.10.26 | 1936.10.31 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000103 | Ignacy Jan Paderewski | polish | 1860.11.18 | 1941.06.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000104 | Isabella Bird | english | 1831.10.15 | 1904.10.07 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000105 | Itō Hirobumi | japanese | 1841.10.16 | 1909.10.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000106 | Ivan Pavlov | russian | 1849.09.26 | 1936.02.27 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000107 | James George Frazer | scottish | 1854.01.01 | 1941.05.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000108 | Jean Jaurès | french | 1859.09.03 | 1914.07.31 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000109 | Jean Sibelius | finnish | 1865.12.08 | 1957.09.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000110 | J M Synge | irish | 1871.04.16 | 1909.03.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000111 | Joaquín Costa | castilian | 1846.09.14 | 1911.02.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000112 | Johannes Steen | norwegian | 1827.08.22 | 1906.04.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000113 | Johann II of Liechtenstein | swabian | 1840.10.05 | 1929.02.11 | gender: male (CK3 default) | father: Alois II, Prince of Liechtenstein; mother: Franziska Kinsky, Princess of Liechtenstein
+1300000114 | John Galsworthy | english | 1867.08.14 | 1933.01.31 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000115 | John Redmond | irish | 1856.09.01 | 1918.03.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000116 | Joseph Chamberlain | english | 1836.07.08 | 1914.07.02 | gender: male (CK3 default) | child(ren): Neville Chamberlain
+1300000117 | Joseph Conrad | polish | 1857.12.03 | 1924.08.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000118 | Josephine Butler | english | 1828.05.13 | 1906.12.30 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000119 | Józef Piłsudski | polish | 1867.12.05 | 1935.05.12 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000120 | Jules Verne | french | 1828.02.08 | 1905.03.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000121 | Kálmán Széll | hungarian | 1843.06.08 | 1915.08.16 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000122 | Kálmán Tisza | hungarian | 1830.12.16 | 1902.03.23 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000123 | Karl Kautsky | german | 1854.10.16 | 1938.10.17 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000124 | Karl Pearson | english | 1857.03.27 | 1936.04.27 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000125 | Katsura Tarō | japanese | 1848.01.04 | 1913.10.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000126 | Keir Hardie | scottish | 1856.08.15 | 1915.09.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000127 | Knut Hamsun | norwegian | 1859.08.04 | 1952.02.19 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000128 | Konstantin Tsiolkovsky | russian | 1857.09.17 | 1935.09.19 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000129 | Léon Bourgeois | french | 1851.05.21 | 1925.09.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000130 | Leopold II of Belgium | french | 1835.04.09 | 1909.12.17 | gender: male (CK3 default) | father: Leopold I of Belgium
+1300000131 | Leo Tolstoy | russian | 1828.09.09 | 1910.11.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000132 | Li Hongzhang | han | 1823.02.15 | 1901.11.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000133 | Lise Meitner | german | 1878.11.07 | 1968.10.27 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000134 | Louis Renault | french | 1877.02.12 | 1944.02.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000135 | Luitpold | bavarian | 1821.03.12 | 1912.12.12 | gender: male (CK3 default) | father: Ludwig I of Bavaria
+1300000136 | Mahatma Gandhi | gujarati | 1869.10.02 | 1948.01.30 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000137 | Marcelo Azcárraga Palmero | castilian | 1832.09.24 | 1915.05.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000138 | Marie Curie | polish | 1867.11.07 | 1934.07.04 | gender: female | spouse(s): Pierre Curie
+1300000139 | Marthinus Theunis Steyn | dutch | 1857.10.02 | 1916.11.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000140 | Maurice Barrès | french | 1862.08.19 | 1923.12.04 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000141 | Maurice Maeterlinck | french | 1862.08.29 | 1949.05.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000142 | Max Planck | german | 1858.04.23 | 1947.10.04 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000143 | Max Reger | german | 1873.03.19 | 1916.05.11 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000144 | Max Weber | german | 1864.04.21 | 1920.06.14 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000145 | Meiji | japanese | 1852.11.03 | 1912.07.30 | gender: male (CK3 default) | child(ren): Taishō Emperor
+1300000146 | Menelik II | ethiopian | 1844.08.17 | 1913.12.12 | gender: male (CK3 default) | child(ren): Empress Zewditu
+1300000147 | Miguel de Unamuno | castilian | 1864.09.29 | 1936.12.31 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000148 | Mikhail Vrubel | russian | 1856.03.17 | 1910.04.14 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000149 | Mori Ōgai | japanese | 1862.02.17 | 1922.07.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000150 | Mostafa Fahmy Pasha | egyptian | 1840.06.11 | 1914.09.13 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000151 | Mozaffar Ad-Din Shah Qajar | persian | 1853.03.23 | 1907.01.03 | gender: male (CK3 default) | child(ren): Muhammad Ali Shah Qajar
+1300000152 | Natsume Sōseki | japanese | 1867.02.09 | 1916.12.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000153 | Nicholas II | russian | 1868.05.18 | 1918.07.17 | gender: male (CK3 default) | father: Alexander III of Russia; mother: Maria Feodorovna
+1300000154 | Nicolaas Pierson | dutch | 1839.02.07 | 1907.08.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000155 | Oscar II | swedish | 1829.01.21 | 1907.12.08 | gender: male (CK3 default) | child(ren): Gustaf V of Sweden
+1300000156 | Otto of Bavaria | bavarian | 1848.04.27 | 1916.10.11 | gender: male (CK3 default) | father: Maximilian II of Bavaria
+1300000157 | Pablo Picasso | castilian | 1881.10.25 | 1973.04.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000158 | Paul de Smet de Naeyer | dutch | 1843.05.13 | 1913.09.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000159 | Paul Eyschen | german | 1841.09.09 | 1915.10.11 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000160 | Paul Gauguin | french | 1848.06.07 | 1903.05.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000161 | Paul Kruger | dutch | 1825.10.10 | 1904.07.14 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000162 | Paul Painlevé | french | 1863.12.05 | 1933.10.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000163 | Paul Valéry | french | 1871.10.30 | 1945.07.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000164 | Petre P Carp | vlach | 1837.06.28 | 1919.06.19 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000165 | Pierre Curie | french | 1859.05.15 | 1906.04.19 | gender: male (CK3 default) | spouse(s): Marie Curie
+1300000166 | Pierre de Coubertin | french | 1863.01.01 | 1937.09.02 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000167 | Pierre Waldeck-Rousseau | french | 1846.12.02 | 1904.08.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000168 | Pope Leo XIII | italian | 1810.03.02 | 1903.07.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000169 | Práxedes Mateo Sagasta | castilian | 1825.07.21 | 1903.01.05 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000170 | Prince Henry of Prussia | german | 1862.08.14 | 1929.04.20 | gender: male (CK3 default) | father: Friedrich III of Germany; mother: Victoria, Princess Royal
+1300000171 | Pyotr Stolypin | russian | 1862.04.14 | 1911.09.18 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000172 | Rainer Maria Rilke | german | 1875.12.04 | 1926.12.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000173 | Richard Strauss | german | 1864.06.11 | 1949.09.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000174 | Robert Gascoyne-Cecil | english | 1830.02.03 | 1903.08.22 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000175 | Robert Koch | german | 1843.12.11 | 1910.05.27 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000176 | Rosa Luxemburg | polish | 1871.03.05 | 1919.01.15 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000177 | Rudolf Diesel | german | 1858.03.18 | 1913.09.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000178 | Rudyard Kipling | english | 1865.12.30 | 1936.01.18 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000179 | Selma Lagerlöf | swedish | 1858.11.20 | 1940.03.16 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000180 | Sergei Rachmaninoff | russian | 1873.04.01 | 1943.03.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000181 | Sergei Sipyagin | russian | 1853.03.20 | 1902.04.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000182 | Sergei Witte | russian | 1849.06.29 | 1915.03.13 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000183 | Sigmund Freud | ashkenazi | 1856.05.06 | 1939.09.23 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000184 | Surendranath Banerjee | bengali | 1848.11.10 | 1925.08.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000185 | Take Ionescu | vlach | 1858.10.13 | 1922.06.21 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000186 | Theodor Herzl | ashkenazi | 1860.05.02 | 1904.07.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000187 | Thomas Hardy | english | 1840.06.02 | 1928.01.11 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000188 | Thomas Masaryk | czech | 1850.03.07 | 1937.09.14 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000189 | Victor Emmanuel III | italian | 1869.11.11 | 1947.12.28 | gender: male (CK3 default) | father: Umberto I of Italy; mother: Margherita of Savoy, Queen Mother of Italy; spouse(s): Elena of Montenegro, Queen of Italy; child(ren): Umberto II of Italy
+1300000190 | Victoria | english | 1819.05.24 | 1901.01.22 | gender: female | spouse(s): Prince Albert, Prince Consort; child(ren): Edward VII, Victoria, Princess Royal
+1300000191 | Vladimir Lenin | russian | 1870.04.22 | 1924.01.21 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000192 | Vladimir Nemirovich-Danchenko | russian | 1858.12.23 | 1943.04.25 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000193 | Wilhelm II | german | 1859.01.27 | 1941.06.04 | gender: male (CK3 default) | father: Friedrich III of Germany; mother: Victoria, Princess Royal
+1300000194 | Wilhelmina | dutch | 1880.08.31 | 1962.11.28 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000195 | William Booth | english | 1829.04.10 | 1912.08.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000196 | William II of Württemberg | swabian | 1848.02.25 | 1921.10.02 | gender: male (CK3 default) | father: Friedrich, Prince of Württemberg; mother: Katharina of Württemberg; spouse(s): Marie of Waldeck and Pyrmont, Charlotte of Schaumburg-Lippe, Queen of Württemberg; child(ren): Pauline of Württemberg, Princess of Wied
+1300000197 | W. T. Stead | english | 1849.07.05 | 1912.04.15 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000198 | Yamagata Aritomo | japanese | 1838.06.14 | 1922.02.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000199 | Yosano Akiko | japanese | 1878.12.07 | 1942.05.29 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000200 | Yuan Shikai | han | 1859.09.16 | 1916.06.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000201 | Abd al-Aziz ibn Saud | bedouin | 1875.01.15 | 1953.11.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000202 | Abdolhossein Teymourtash | persian | 1883.09.25 | 1933.10.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000203 | Abdullah I of Jordan | levantine | 1882.02.02 | 1951.07.20 | gender: male (CK3 default) | father: Hussein bin Ali, Sharif of Mecca
+1300000204 | Abul Kalam Azad | hindustani | 1888.11.11 | 1958.02.22 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000205 | Ahmad Tajuddin of Brunei | malay | 1913.09.02 | 1950.06.04 | gender: male (CK3 default) | father: Muhammad Jamalul Alam II of Brunei
+1300000206 | Ahmet Zogu | albanian | 1895.10.08 | 1961.04.09 | gender: male (CK3 default) | father: Xhemal Pasha Zogolli; mother: Sadije Toptani, Queen Mother of Albania
+1300000207 | Albert Einstein | german | 1879.03.14 | 1955.04.18 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000208 | Albert I of Belgium | french | 1875.04.08 | 1934.02.17 | gender: male (CK3 default) | father: Philippe, Count of Flanders; mother: Marie of Hohenzollern-Sigmaringen
+1300000209 | Alexander I of Yugoslavia | serbian | 1888.12.16 | 1934.10.09 | gender: male (CK3 default) | father: Peter I of Serbia
+1300000210 | Alexander Zaimis | greek | 1855.10.09 | 1936.09.15 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000212 | Alfred Hugenberg | german | 1865.06.19 | 1951.03.12 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000213 | Amanullah Khan | afghan | 1892.06.01 | 1960.04.25 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000214 | André Gide | french | 1869.11.22 | 1951.02.19 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000215 | Andrey Lyapchev | bulgarian | 1866.12.06 | 1933.11.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000216 | Antanas Smetona | lithuanian | 1874.08.10 | 1944.01.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000217 | Antonín Švehla | czech | 1873.04.15 | 1933.12.12 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000218 | Aristide Briand | french | 1862.03.28 | 1932.03.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000219 | Arthur Henderson | english | 1863.09.13 | 1935.10.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000220 | Arvid Lindman | swedish | 1862.09.19 | 1936.12.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000221 | Augustinas Voldemaras | lithuanian | 1883.04.16 | 1942.12.16 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000222 | August Rei | estonian | 1886.03.22 | 1963.03.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000223 | Bai Chongxi | han | 1893.03.18 | 1966.12.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000224 | Ba Maw | burmese | 1893.02.08 | 1977.05.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000225 | Bảo Đại | viet | 1913.10.22 | 1997.07.30 | gender: male (CK3 default) | father: Khai Dinh of Vietnam; mother: Hoang Thi Cuc, Empress Dowager Tu Cung
+1300000226 | Benito Mussolini | italian | 1883.07.29 | 1945.04.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000227 | Bhagat Singh | punjabi | 1907.09.28 | 1931.03.23 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000228 | Bhimrao Ramji Ambedkar | marathi | 1891.04.14 | 1956.12.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000229 | Boris III of Bulgaria | bulgarian | 1894.01.30 | 1943.08.28 | gender: male (CK3 default) | father: Ferdinand I of Bulgaria
+1300000230 | Chaim Weizmann | ashkenazi | 1874.11.27 | 1952.11.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000231 | Charles Debbas | levantine | 1885.04.16 | 1935.11.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000232 | Charles de Gaulle | french | 1890.11.22 | 1970.11.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000233 | Charlotte | german | 1896.01.23 | 1985.07.09 | gender: female | father: William IV, Grand Duke of Luxembourg
+1300000234 | Chen Jitang | han | 1890.01.12 | 1954.11.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000235 | Chiang Kai-Shek | han | 1887.10.31 | 1975.04.05 | gender: male (CK3 default) | spouse(s): Soong Mei-Ling
+1300000236 | Christian X of Denmark | danish | 1870.09.26 | 1947.04.20 | gender: male (CK3 default) | father: Frederik VIII of Denmark; mother: Louise of Sweden, Queen of Denmark
+1300000237 | Clement Attlee | english | 1883.01.03 | 1967.10.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000238 | C V Raman | tamil | 1888.11.07 | 1970.11.21 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000239 | David Ben-Gurion | ashkenazi | 1886.10.16 | 1973.12.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000240 | David Lloyd George | welsh | 1863.01.17 | 1945.03.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000241 | Dirk Jan de Geer | dutch | 1870.12.14 | 1960.11.27 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000242 | Édouard Herriot | french | 1872.07.05 | 1957.03.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000243 | Edvard Beneš | czech | 1884.05.28 | 1948.09.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000244 | Edward Frederick Lindley Wood Lord Irwin | english | 1881.04.16 | 1959.12.23 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000245 | Eleftherios Venizelos | greek | 1864.08.23 | 1936.03.18 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000246 | Empress Zewditu | ethiopian | 1876.04.29 | 1930.04.02 | gender: female | father: Menelik II
+1300000247 | Enrico Fermi | italian | 1901.09.29 | 1954.11.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000248 | Erich Ludendorff | german | 1865.03.09 | 1937.12.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000249 | Ernest Bevin | english | 1881.03.09 | 1951.04.14 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000250 | Ernst Thälmann | german | 1886.04.16 | 1944.08.18 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000251 | Erwin Schrödinger | german | 1887.08.12 | 1961.01.04 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000252 | Faisal I of Iraq | levantine | 1885.05.20 | 1933.09.08 | gender: male (CK3 default) | father: Hussein bin Ali, Sharif of Mecca
+1300000253 | Feng Yuxiang | han | 1882.11.06 | 1948.09.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000254 | Ferdinand Foch | french | 1851.10.02 | 1929.03.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000255 | František Udržal | czech | 1866.01.03 | 1938.04.25 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000256 | Fuad I of Egypt | egyptian | 1868.03.26 | 1936.04.28 | gender: male (CK3 default) | father: Ismail Pasha
+1300000257 | Gaston Doumergue | french | 1863.08.01 | 1937.06.18 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000258 | George Lansbury | english | 1859.02.22 | 1940.05.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000259 | George V | english | 1865.06.03 | 1936.01.20 | gender: male (CK3 default) | father: Edward VII; mother: Alexandra of Denmark; spouse(s): Mary of Teck, Queen of the United Kingdom
+1300000260 | Georgy Chicherin | russian | 1872.11.24 | 1936.07.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000261 | Gheorghe Buzdugan | vlach | 1867.10.10 | 1938.10.31 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000262 | Golda Meir | ashkenazi | 1898.05.03 | 1978.12.08 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000263 | Gregor Strasser | german | 1892.05.31 | 1934.06.30 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000264 | Guo Moruo | han | 1892.11.16 | 1978.06.12 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000265 | Gustaf V of Sweden | swedish | 1858.06.16 | 1950.10.29 | gender: male (CK3 default) | father: Oscar II
+1300000266 | Gustav Stresemann | german | 1878.05.10 | 1929.10.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000267 | Gustavs Zemgals | latgalian | 1871.08.12 | 1939.01.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000268 | György Lukács | hungarian | 1885.04.13 | 1971.06.04 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000269 | Haakon VII of Norway | norwegian | 1872.08.03 | 1957.09.21 | gender: male (CK3 default) | father: Frederik VIII of Denmark; mother: Louise of Sweden, Queen of Denmark; spouse(s): Maud of Wales, Queen of Norway
+1300000270 | Heinrich Brüning | german | 1885.11.26 | 1970.03.30 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000271 | Henri Jaspar | french | 1870.07.28 | 1939.02.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000272 | Hermann Göring | german | 1893.01.12 | 1946.10.15 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000273 | Hermann Müller | german | 1876.05.18 | 1931.03.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000274 | Hirohito | japanese | 1901.04.29 | 1989.01.07 | gender: male (CK3 default) | father: Taishō Emperor
+1300000275 | Hjalmar Schacht | german | 1877.01.22 | 1970.06.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000276 | Hồ Chí Minh | viet | 1890.05.19 | 1969.09.02 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000277 | Hu Hanmin | han | 1879.12.09 | 1936.05.12 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000278 | Hu Shih | han | 1891.12.17 | 1962.02.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000279 | Ibrahim of Johor | malay | 1873.09.17 | 1959.05.08 | gender: male (CK3 default) | father: Abu Bakar of Johor
+1300000280 | Ignacy Mościcki | polish | 1867.12.01 | 1946.10.02 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000281 | Ignaz Seipel | german | 1876.07.19 | 1932.08.02 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000282 | István Bethlen | hungarian | 1874.10.08 | 1946.10.05 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000283 | Italo Balbo | italian | 1896.06.06 | 1940.06.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000284 | Iuliu Maniu | vlach | 1873.01.08 | 1953.02.05 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000286 | James Scullin | irish | 1876.09.18 | 1953.01.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000287 | Jawaharlal Nehru | kashmiri | 1889.11.14 | 1964.05.27 | gender: male (CK3 default) | father: Motilal Nehru
+1300000288 | J B M Hertzog | dutch | 1866.04.06 | 1942.11.21 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000290 | John Maynard Keynes | english | 1883.06.05 | 1946.04.21 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000291 | Josef Hoop | swabian | 1895.12.14 | 1959.10.19 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000292 | Joseph Bech | german | 1887.02.17 | 1957.03.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000293 | Joseph Goebbels | german | 1897.10.29 | 1945.05.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000294 | Joseph Joffre | french | 1852.01.12 | 1931.01.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000295 | Joseph Stalin | russian | 1878.12.18 | 1953.03.05 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000296 | Joseph Ward | irish | 1856.04.26 | 1930.07.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000297 | José Vicente de Freitas | portuguese | 1869.01.22 | 1952.09.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000299 | J. R. R. Tolkien | english | 1892.01.03 | 1973.09.02 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000300 | Jun’ichirō Tanizaki | japanese | 1886.07.24 | 1965.07.30 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000301 | Kazimierz Bartel | polish | 1882.02.03 | 1941.07.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000302 | Kazimierz Świtalski | polish | 1886.03.04 | 1962.03.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000303 | Kazi Nazrul Islam | bengali | 1899.05.24 | 1976.08.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000304 | Khalifa bin Harub | bedouin | 1879.08.26 | 1960.10.09 | gender: male (CK3 default) | father: Harub bin Thuwaini; child(ren): Abdullah bin Khalifa of Zanzibar
+1300000305 | Kijūrō Shidehara | japanese | 1872.08.11 | 1951.03.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000306 | Kim Gu | goryeo | 1876.08.29 | 1949.06.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000307 | Konrad Adenauer | german | 1876.01.05 | 1967.04.19 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000308 | Anton Korošec | slovien | 1872.05.12 | 1940.12.14 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000309 | Lauri Kristian Relander | finnish | 1883.05.31 | 1942.02.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000310 | Léon Blum | french | 1872.04.09 | 1950.03.30 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000311 | Leon Trotsky | russian | 1879.11.07 | 1940.08.21 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000312 | Leo Szilard | hungarian | 1898.02.11 | 1964.05.30 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000313 | Li Zongren | han | 1890.08.13 | 1969.01.13 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000314 | Louis II of Monaco | french | 1870.07.12 | 1949.05.09 | gender: male (CK3 default) | father: Albert I
+1300000315 | Lu Xun | han | 1881.09.25 | 1936.10.19 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000316 | Maharaja Hari Singh | kashmiri | 1895.09.23 | 1961.04.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000317 | Maharaja Krishnaraja Wadiyar IV | kannada | 1884.06.04 | 1940.08.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000319 | Manuel L Quezon | tagalog | 1878.08.19 | 1944.08.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000320 | Mao Zedong | han | 1893.12.26 | 1976.09.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000323 | Meghnad Saha | bengali | 1893.10.06 | 1956.02.16 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000324 | Michael I of Romania | vlach | 1921.10.25 | 2017.12.05 | gender: male (CK3 default) | father: Carol II of Romania; mother: Helen of Greece, Queen Mother of Romania
+1300000325 | Miguel Primo de Rivera | castilian | 1870.01.08 | 1930.03.16 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000326 | Mikhail Kalinin | russian | 1875.11.19 | 1946.06.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000327 | Mikhail Tukhachevsky | russian | 1893.02.16 | 1937.06.12 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000328 | Miklós Horthy | hungarian | 1868.06.18 | 1957.02.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000329 | Miron Cristea | vlach | 1868.07.18 | 1939.03.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000330 | Mir Osman Ali Khan | telugu | 1886.04.06 | 1967.02.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000331 | Mohamed Mahmoud Pasha | egyptian | 1877.04.04 | 1941.12.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000332 | Mohammad-Ali Foroughi | persian | 1877.12.05 | 1942.11.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000333 | Mohammad Mosaddegh | persian | 1882.06.16 | 1967.03.05 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000334 | Mohammed V of Morocco | maghrebi | 1909.08.10 | 1961.02.26 | gender: male (CK3 default) | father: Yusuf of Morocco
+1300000335 | Motilal Nehru | kashmiri | 1861.05.06 | 1931.02.06 | gender: male (CK3 default) | child(ren): Jawaharlal Nehru
+1300000336 | Muhammad Ali Jinnah | gujarati | 1876.12.25 | 1948.09.11 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000337 | Muhammad Iqbal | punjabi | 1877.11.09 | 1938.04.21 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000338 | Mustafa Kemal Atatürk | turkish | 1881.05.19 | 1938.11.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000339 | Neville Chamberlain | english | 1869.03.18 | 1940.11.09 | gender: male (CK3 default) | father: Joseph Chamberlain
+1300000340 | Nikolai Bukharin | russian | 1888.10.09 | 1938.03.15 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000341 | Osachi Hamaguchi | japanese | 1870.04.01 | 1931.08.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000342 | Óscar Carmona | portuguese | 1869.11.24 | 1951.04.18 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000343 | Oskari Mantere | finnish | 1874.09.18 | 1942.01.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000344 | Oswald Mosley | english | 1896.11.16 | 1980.12.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000345 | Otto Wels | german | 1873.09.15 | 1939.09.16 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000347 | Paul von Hindenburg | german | 1847.10.02 | 1934.08.02 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000348 | Periyar E V Ramasamy | tamil | 1879.09.17 | 1973.12.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000349 | Phan Bội Châu | viet | 1867.12.26 | 1940.10.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000350 | Philippe Pétain | french | 1856.04.24 | 1951.07.23 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000351 | Philip Snowden | english | 1864.07.18 | 1937.05.15 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000353 | Pietro Badoglio | italian | 1871.09.28 | 1956.10.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000354 | Pope Pius XI | italian | 1857.05.31 | 1939.02.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000355 | Prajadhipok | tai | 1893.11.08 | 1941.05.30 | gender: male (CK3 default) | father: Chulalongkorn
+1300000356 | Prince Nicholas of Romania | vlach | 1903.08.18 | 1978.07.09 | gender: male (CK3 default) | father: Ferdinand I of Romania; mother: Marie of Edinburgh, Queen of Romania
+1300000357 | Rabindranath Tagore | bengali | 1861.05.07 | 1941.08.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000358 | Ramsay Macdonald | scottish | 1866.10.12 | 1937.11.09 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000359 | Raymond Poincaré | french | 1860.08.20 | 1934.10.15 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000360 | Reza Shah Pahlavi | persian | 1878.03.15 | 1944.07.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000361 | Rodolfo Graziani | italian | 1882.08.11 | 1955.01.11 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000363 | Sadao Araki | japanese | 1877.05.26 | 1966.11.02 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000364 | Saionji Kinmochi | japanese | 1849.10.23 | 1940.11.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000365 | Sālote Tupou III | malay | 1900.03.13 | 1965.12.16 | gender: female | father: George Tupou II
+1300000366 | Sarojini Naidu | bengali | 1879.02.13 | 1949.03.02 | gender: female | No immediate parent, spouse, or child link is currently coded.
+1300000368 | Sisavang Vong | tai | 1885.06.14 | 1959.10.29 | gender: male (CK3 default) | father: Zakarine of Luang Prabang
+1300000369 | Sisowath Monivong | khmer | 1875.12.27 | 1941.04.24 | gender: male (CK3 default) | father: Sisowath of Cambodia
+1300000370 | Song Qingling | han | 1893.01.27 | 1981.05.29 | gender: female | father: Charlie Soong; spouse(s): Sun Yat-sen
+1300000371 | Soong Mei-Ling | han | 1898.03.05 | 2003.10.23 | gender: female | father: Charlie Soong; spouse(s): Chiang Kai-Shek
+1300000372 | S. Radhakrishnan | telugu | 1888.09.05 | 1975.04.17 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000373 | Stanley Baldwin | english | 1867.08.03 | 1947.11.14 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000374 | Stanley Bruce | english | 1883.04.15 | 1967.08.25 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000375 | Subhas Chandra Bose | bengali | 1897.01.23 | 1945.08.18 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000376 | Sukarno | javanese | 1901.06.06 | 1970.06.21 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000377 | Tafari Makonnen | ethiopian | 1892.07.23 | 1975.08.27 | gender: male (CK3 default) | father: Ras Makonnen
+1300000378 | Tanaka Giichi | japanese | 1863.06.22 | 1929.09.29 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000379 | Tan Yankai | han | 1880.01.25 | 1930.11.22 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000380 | T. E. Lawrence | english | 1888.08.16 | 1935.05.19 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000381 | Theodor Heuss | german | 1884.01.31 | 1963.12.12 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000382 | Thomas Madsen-Mygdal | danish | 1876.11.24 | 1943.02.23 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000384 | Tryggvi Þórhallsson | icelandic | 1889.02.09 | 1935.02.07 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000385 | T. V. Soong | han | 1894.12.04 | 1971.04.25 | gender: male (CK3 default) | father: Charlie Soong
+1300000386 | Vallabhbhai Patel | gujarati | 1875.10.31 | 1950.12.15 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000388 | Vladimir Jabotinsky | ashkenazi | 1880.10.18 | 1940.08.04 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000389 | Vsevolod Meyerhold | russian | 1874.02.09 | 1940.02.02 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000390 | Wang Jingwei | han | 1883.05.04 | 1944.11.10 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000391 | Werner Heisenberg | german | 1901.12.05 | 1976.02.01 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000392 | William Butler Yeats | irish | 1865.06.13 | 1939.01.28 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000393 | William T Cosgrave | irish | 1880.06.06 | 1965.11.16 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000394 | Winston Churchill | english | 1874.11.30 | 1965.01.24 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000395 | Xue Yue | han | 1896.12.26 | 1998.05.03 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000396 | Yahya Muhammad Hamid ed-Din | yemeni | 1869.06.18 | 1948.02.17 | gender: male (CK3 default) | father: Muhammad bin Yahya Hamid al-Din
+1300000397 | Yan Xishan | han | 1883.10.08 | 1960.07.22 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000398 | Zhang Xueliang | han | 1901.06.03 | 2001.10.15 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000399 | Zhou Enlai | han | 1898.03.05 | 1976.01.08 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000400 | Zhu de | han | 1886.12.01 | 1976.07.06 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000401 | Pavlos Kountouriotis | greek | 1855.04.09 | 1935.08.22 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000402 | Wilhelm Miklas | german | 1872.10.15 | 1956.03.20 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000403 | Guangxu Emperor | jurchen | 1871.08.14 | 1908.11.14 | gender: male (CK3 default) | father: Prince Chun Yixuan; mother: Wanzhen, Lady Yehe Nara
+1300000404 | Carol I of Romania | vlach | 1839.04.20 | 1914.10.10 | gender: male (CK3 default) | father: Karl Anton, Prince of Hohenzollern
+1300000405 | Peter I of Serbia | serbian | 1844.07.11 | 1921.08.16 | gender: male (CK3 default) | child(ren): Alexander I of Yugoslavia
+1300000406 | Frederik VIII of Denmark | danish | 1843.06.03 | 1912.05.14 | gender: male (CK3 default) | father: Christian IX of Denmark; mother: Louise of Hesse-Kassel; child(ren): Christian X of Denmark, Haakon VII of Norway
+1300000407 | Alexandra of Denmark | danish | 1844.12.01 | 1925.11.20 | gender: female | father: Christian IX of Denmark; mother: Louise of Hesse-Kassel; spouse(s): Edward VII; child(ren): George V, Maud of Wales, Queen of Norway
+1300000408 | Louise of Hesse-Kassel | danish | 1817.09.07 | 1898.09.29 | gender: female | child(ren): George I of Greece, Frederik VIII of Denmark, Alexandra of Denmark
+1300000409 | Taishō Emperor | japanese | 1879.08.31 | 1926.12.25 | gender: male (CK3 default) | father: Meiji; child(ren): Hirohito
+1300000410 | Sun Yat-sen | han | 1866.11.12 | 1925.03.12 | gender: male (CK3 default) | spouse(s): Song Qingling
+1300000411 | Sunjong of Korea | goryeo | 1874.03.25 | 1926.04.24 | gender: male (CK3 default) | father: Gojong
+1300000412 | William IV, Grand Duke of Luxembourg | german | 1852.04.22 | 1912.02.25 | gender: male (CK3 default) | father: Adolphe; child(ren): Charlotte, Marie-Adélaïde of Luxembourg
+1300000413 | Marie-Adélaïde of Luxembourg | german | 1894.06.14 | 1924.01.24 | gender: female | father: William IV, Grand Duke of Luxembourg
+1300000414 | Carol II of Romania | vlach | 1893.10.15 | 1953.04.04 | gender: male (CK3 default) | father: Ferdinand I of Romania; mother: Marie of Edinburgh, Queen of Romania; child(ren): Michael I of Romania
+1300000415 | Ferdinand I of Romania | vlach | 1865.08.24 | 1927.07.20 | gender: male (CK3 default) | spouse(s): Marie of Edinburgh, Queen of Romania; child(ren): Prince Nicholas of Romania, Carol II of Romania
+1300000416 | Friedrich III of Germany | german | 1831.10.18 | 1888.06.15 | gender: male (CK3 default) | child(ren): Prince Henry of Prussia, Wilhelm II
+1300000417 | Victoria, Princess Royal | german | 1840.11.21 | 1901.08.05 | gender: female | father: Prince Albert, Prince Consort; mother: Victoria; child(ren): Prince Henry of Prussia, Wilhelm II
+1300000418 | Archduke Franz Karl of Austria | german | 1802.12.07 | 1878.05.08 | gender: male (CK3 default) | child(ren): Franz Joseph I, Archduke Karl Ludwig of Austria
+1300000419 | Archduke Karl Ludwig of Austria | german | 1833.07.30 | 1896.05.19 | gender: male (CK3 default) | father: Archduke Franz Karl of Austria; mother: Archduchess Sophie of Bavaria; child(ren): Franz Ferdinand
+1300000420 | Leopold I of Belgium | french | 1790.12.16 | 1865.12.10 | gender: male (CK3 default) | child(ren): Leopold II of Belgium, Philippe, Count of Flanders
+1300000421 | Philippe, Count of Flanders | french | 1837.03.24 | 1905.11.17 | gender: male (CK3 default) | father: Leopold I of Belgium; child(ren): Albert I of Belgium
+1300000422 | Marie of Hohenzollern-Sigmaringen | german | 1845.09.17 | 1912.11.26 | gender: female | child(ren): Albert I of Belgium
+1300000423 | Maria Cristina of Austria | castilian | 1858.06.21 | 1929.02.06 | gender: female | child(ren): Alfonso XIII
+1300000424 | Maud of Wales, Queen of Norway | english | 1869.11.26 | 1938.11.20 | gender: female | father: Edward VII; mother: Alexandra of Denmark; spouse(s): Haakon VII of Norway
+1300000425 | Xuantong Emperor Puyi | jurchen | 1906.02.07 | 1967.10.17 | gender: male (CK3 default) | father: Zaifeng, Prince Chun
+1300000426 | Prince Chun Yixuan | jurchen | 1840.10.16 | 1891.01.01 | gender: male (CK3 default) | spouse(s): Wanzhen, Lady Yehe Nara; child(ren): Guangxu Emperor, Zaifeng, Prince Chun
+1300000427 | Zaifeng, Prince Chun | jurchen | 1883.02.12 | 1951.02.03 | gender: male (CK3 default) | father: Prince Chun Yixuan; child(ren): Xuantong Emperor Puyi
+1300000428 | Tewfik Pasha | egyptian | 1852.11.30 | 1892.01.07 | gender: male (CK3 default) | father: Ismail Pasha; child(ren): Abbas II
+1300000429 | Ismail Pasha | egyptian | 1830.12.31 | 1895.03.02 | gender: male (CK3 default) | child(ren): Fuad I of Egypt, Tewfik Pasha, Hussein Kamel of Egypt
+1300000430 | Hussein Kamel of Egypt | egyptian | 1853.11.21 | 1917.10.09 | gender: male (CK3 default) | father: Ismail Pasha
+1300000431 | Ahmad Shah Qajar | persian | 1898.01.21 | 1930.02.21 | gender: male (CK3 default) | father: Muhammad Ali Shah Qajar
+1300000432 | Muhammad Ali Shah Qajar | persian | 1872.06.21 | 1925.04.05 | gender: male (CK3 default) | father: Mozaffar Ad-Din Shah Qajar; child(ren): Ahmad Shah Qajar
+1300000433 | Yusuf of Morocco | maghrebi | 1882.03.16 | 1927.11.17 | gender: male (CK3 default) | father: Hassan I of Morocco; child(ren): Mohammed V of Morocco
+1300000434 | Hassan I of Morocco | maghrebi | 1836.09.18 | 1894.06.09 | gender: male (CK3 default) | child(ren): Abdelaziz of Morocco, Yusuf of Morocco
+1300000435 | Vajiravudh, Rama VI | tai | 1881.01.01 | 1925.11.26 | gender: male (CK3 default) | No immediate parent, spouse, or child link is currently coded.
+1300000436 | Muhammad Jamalul Alam II of Brunei | malay | 1889.09.10 | 1924.09.19 | gender: male (CK3 default) | child(ren): Ahmad Tajuddin of Brunei
+1300000437 | Khai Dinh of Vietnam | viet | 1885.10.08 | 1925.11.06 | gender: male (CK3 default) | child(ren): Bảo Đại
+1300000438 | Sisowath of Cambodia | khmer | 1840.09.07 | 1927.08.09 | gender: male (CK3 default) | child(ren): Sisowath Monivong
+1300000439 | Zakarine of Luang Prabang | tai | 1840.07.16 | 1904.03.25 | gender: male (CK3 default) | child(ren): Sisavang Vong
+1300000440 | Prince Albert, Prince Consort | german | 1819.08.26 | 1861.12.14 | gender: male (CK3 default) | spouse(s): Victoria; child(ren): Edward VII, Victoria, Princess Royal
+1300000441 | Alexander III of Russia | russian | 1845.03.10 | 1894.11.01 | gender: male (CK3 default) | child(ren): Nicholas II
+1300000442 | Maria Feodorovna | russian | 1847.11.26 | 1928.10.13 | gender: female | father: Christian IX of Denmark; child(ren): Nicholas II
+1300000443 | Alfonso XII of Spain | castilian | 1857.11.28 | 1885.11.25 | gender: male (CK3 default) | child(ren): Alfonso XIII
+1300000444 | Leopold of Hohenzollern-Sigmaringen | german | 1835.09.22 | 1905.06.08 | gender: male (CK3 default) | father: Karl Anton, Prince of Hohenzollern
+1300000445 | Hussein bin Ali, Sharif of Mecca | levantine | 1853.08.01 | 1931.06.04 | gender: male (CK3 default) | child(ren): Abdullah I of Jordan, Faisal I of Iraq
+1300000446 | Mary of Teck, Queen of the United Kingdom | english | 1867.05.26 | 1953.03.24 | gender: female | spouse(s): George V
+1300000447 | Louise of Sweden, Queen of Denmark | danish | 1851.10.31 | 1926.03.20 | gender: female | child(ren): Christian X of Denmark, Haakon VII of Norway
+1300000448 | Huizheng | jurchen | 1805.01.01 | 1896.01.01 | gender: male (CK3 default) | child(ren): Cixi, Wanzhen, Lady Yehe Nara
+1300000449 | Wanzhen, Lady Yehe Nara | jurchen | 1841.09.13 | 1896.06.19 | gender: female | father: Huizheng; spouse(s): Prince Chun Yixuan; child(ren): Guangxu Emperor
+1300000450 | Archduchess Sophie of Bavaria | german | 1805.01.27 | 1872.05.28 | gender: female | child(ren): Franz Joseph I, Archduke Karl Ludwig of Austria
+1300000451 | Karl Anton, Prince of Hohenzollern | german | 1811.09.07 | 1885.06.02 | gender: male (CK3 default) | child(ren): Carol I of Romania, Leopold of Hohenzollern-Sigmaringen
+1300000452 | Ras Makonnen | ethiopian | 1852.05.08 | 1907.03.22 | gender: male (CK3 default) | child(ren): Tafari Makonnen
+1300000453 | Ludwig I of Bavaria | bavarian | 1786.08.25 | 1868.02.29 | gender: male (CK3 default) | child(ren): Luitpold, Maximilian II of Bavaria
+1300000454 | Maximilian II of Bavaria | bavarian | 1811.11.28 | 1864.03.10 | gender: male (CK3 default) | father: Ludwig I of Bavaria; child(ren): Otto of Bavaria
+1300000455 | Marie of Edinburgh, Queen of Romania | german | 1875.10.29 | 1938.07.18 | gender: female | spouse(s): Ferdinand I of Romania; child(ren): Prince Nicholas of Romania, Carol II of Romania
+1300000456 | Helen of Greece, Queen Mother of Romania | greek | 1896.01.02 | 1982.11.28 | gender: female | child(ren): Michael I of Romania
+1300000457 | Charlie Soong | han | 1863.02.17 | 1918.05.03 | gender: male (CK3 default) | child(ren): Song Qingling, Soong Mei-Ling, T. V. Soong
+1300000458 | Umberto I of Italy | italian | 1844.03.14 | 1900.07.29 | gender: male (CK3 default) | spouse(s): Margherita of Savoy, Queen Mother of Italy; child(ren): Victor Emmanuel III
+1300000459 | Margherita of Savoy, Queen Mother of Italy | italian | 1851.11.20 | 1926.01.04 | gender: female | spouse(s): Umberto I of Italy; child(ren): Victor Emmanuel III
+1300000460 | Elena of Montenegro, Queen of Italy | serbian | 1873.01.08 | 1952.11.28 | gender: female | spouse(s): Victor Emmanuel III; child(ren): Umberto II of Italy
+1300000461 | Umberto II of Italy | italian | 1904.09.15 | 1983.03.18 | gender: male (CK3 default) | father: Victor Emmanuel III; mother: Elena of Montenegro, Queen of Italy
+1300000462 | Franz I, Prince of Liechtenstein | german | 1853.08.28 | 1938.07.25 | gender: male (CK3 default) | father: Alois II, Prince of Liechtenstein; mother: Franziska Kinsky, Princess of Liechtenstein
+1300000463 | Alois II, Prince of Liechtenstein | german | 1796.05.25 | 1858.11.12 | gender: male (CK3 default) | child(ren): Johann II of Liechtenstein, Franz I, Prince of Liechtenstein
+1300000464 | Franziska Kinsky, Princess of Liechtenstein | german | 1813.08.08 | 1881.02.05 | gender: female | child(ren): Johann II of Liechtenstein, Franz I, Prince of Liechtenstein
+1300000465 | Abu Bakar of Johor | malay | 1833.02.03 | 1895.06.04 | gender: male (CK3 default) | child(ren): Ibrahim of Johor
+1300000466 | Muhammad bin Yahya Hamid al-Din | yemeni | 1839.01.01 | 1904.06.04 | gender: male (CK3 default) | child(ren): Yahya Muhammad Hamid ed-Din
+1300000467 | Abdullah bin Khalifa of Zanzibar | bedouin | 1911.02.13 | 1963.07.01 | gender: male (CK3 default) | father: Khalifa bin Harub
+1300000468 | Harub bin Thuwaini | bedouin | 1849.01.01 | 1907.01.01 | gender: male (CK3 default) | child(ren): Khalifa bin Harub
+1300000470 | Xhemal Pasha Zogolli | albanian | 1860.01.01 | 1908.01.01 | gender: male (CK3 default) | child(ren): Ahmet Zogu
+1300000471 | Sadije Toptani, Queen Mother of Albania | albanian | 1876.08.28 | 1934.11.25 | gender: female | child(ren): Ahmet Zogu
+1300000472 | Friedrich, Prince of Württemberg | swabian | 1808.01.01 | 1870.01.01 | gender: male (CK3 default) | child(ren): William II of Württemberg
+1300000473 | Katharina of Württemberg | swabian | 1821.01.01 | 1898.01.01 | gender: female | child(ren): William II of Württemberg
+1300000474 | Marie of Waldeck and Pyrmont | german | 1857.05.23 | 1882.04.30 | gender: female | spouse(s): William II of Württemberg; child(ren): Pauline of Württemberg, Princess of Wied
+1300000475 | Charlotte of Schaumburg-Lippe, Queen of Württemberg | german | 1864.10.10 | 1946.07.16 | gender: female | spouse(s): William II of Württemberg
+1300000476 | Pauline of Württemberg, Princess of Wied | swabian | 1877.12.19 | 1965.05.07 | gender: female | father: William II of Württemberg; mother: Marie of Waldeck and Pyrmont
+1300000477 | Hoang Thi Cuc, Empress Dowager Tu Cung | viet | 1890.01.28 | 1980.01.01 | gender: female | child(ren): Bảo Đại
+
+CULTURE KEYS IN USE
+afghan, albanian, ashkenazi, bavarian, bedouin, bengali, bulgarian, burmese, castilian, catalan, czech, danish, dutch, egyptian, english, estonian, ethiopian, finnish, french, german, goryeo, greek, gujarati, han, hindustani, hungarian, icelandic, irish, italian, japanese, javanese, jurchen, kannada, kashmiri, khmer, latgalian, levantine, lithuanian, maghrebi, malay, marathi, norwegian, papuan, parsi, persian, polish, portuguese, punjabi, russian, scottish, serbian, slovien, swabian, swedish, tagalog, tai, tamil, telugu, turkish, viet, vlach, welsh, yemeni
+
+CULTURE REVIEW CHANGES AND DOCUMENTED PROXIES
+The full character ledger above records the final CK3 key for all 689 named historical/custom records. This list records every explicit correction or proxy decision made in this pass; other keys were retained after checking the person’s recorded nationality, region, and language against the CK3 culture set.
+- Aurobindo Ghose (character:1300000028) — bengali: Bengali family and mother tongue; Bengali CK3 culture.
+- Bal Gangadhar Tilak (character:1300000030) — marathi: Marathi language and Maharashtrian identity; Marathi CK3 culture.
+- Cecil Rhodes (character:1300000041) — english: English-born British imperial figure; English CK3 culture.
+- Cixi (character:1300000045) — jurchen: Manchu identity; CK3 has no modern Manchu key, so Jurchen is the historical Tungusic proxy.
+- Ernest von Koerber (character:1300000065) — german: German-speaking Austrian official; German is the closest CK3 proxy for this Austrian identity.
+- Franz Joseph I (character:1300000071) — german: German-speaking Habsburg ruler; German is the CK3 proxy for Austrian identity.
+- George Nathaniel Curzon (character:1300000081) — english: English-born British official; service in India does not make his culture Hindustani.
+- Paul de Smet de Naeyer (character:1300000158) — dutch: Flemish-speaking Belgian; CK3 has no Flemish key, so Dutch is the closest language-family proxy.
+- Pope Leo XIII (character:1300000168) — italian: Italian-born pope; Italian CK3 culture.
+- Surendranath Banerjee (character:1300000184) — bengali: Bengali family and Bengal political identity; Bengali CK3 culture.
+- Augustinas Voldemaras (character:1300000221) — lithuanian: Lithuanian statesman; Lithuanian CK3 culture.
+- Bhagat Singh (character:1300000227) — punjabi: Punjabi Sikh family and regional identity; Punjabi CK3 culture.
+- Bhimrao Ramji Ambedkar (character:1300000228) — marathi: Maharashtrian/Marathi identity; Marathi CK3 culture.
+- Charles Debbas (character:1300000231) — levantine: Lebanese Arab Christian statesman; Levantine CK3 culture.
+- C V Raman (character:1300000238) — tamil: Tamil-speaking family and regional identity; Tamil CK3 culture.
+- David Lloyd George (character:1300000240) — welsh: Welsh first language and Welsh national identity; Welsh CK3 culture.
+- Edward Frederick Lindley Wood Lord Irwin (character:1300000244) — english: English-born British official; English CK3 culture.
+- Hjalmar Schacht (character:1300000275) — german: German economist and statesman; German CK3 culture.
+- James Scullin (character:1300000286) — irish: Irish-Australian identity and Irish immigrant parents; Irish CK3 culture.
+- Jawaharlal Nehru (character:1300000287) — kashmiri: Nehru family was Kashmiri Pandit; Kashmiri CK3 culture.
+- Joseph Ward (character:1300000296) — irish: Irish immigrant parents; Irish is the closest CK3 culture proxy for Ward’s family background.
+- J. R. R. Tolkien (character:1300000299) — english: English cultural identity and English literary career; English CK3 culture.
+- Khalifa bin Harub (character:1300000304) — bedouin: Omani Arab ruling-house identity; Bedouin is the closest supplied Arabian CK3 proxy.
+- Konrad Adenauer (character:1300000307) — german: Rhineland German statesman; German CK3 culture.
+- Anton Korošec (character:1300000308) — slovien: Slovene identity; Slovien is the closest available CK3 culture key.
+- Meghnad Saha (character:1300000323) — bengali: Bengali family and regional identity; Bengali CK3 culture.
+- Motilal Nehru (character:1300000335) — kashmiri: Nehru family was Kashmiri Pandit; Kashmiri CK3 culture.
+- Muhammad Ali Jinnah (character:1300000336) — gujarati: Gujarati-speaking Khoja family; Gujarati CK3 culture.
+- Muhammad Iqbal (character:1300000337) — punjabi: Born in Punjab to a Kashmiri-origin family; Punjabi is the closest CK3 regional culture.
+- Periyar E V Ramasamy (character:1300000348) — tamil: Tamil language and Tamil social-reform movement; Tamil CK3 culture.
+- Pope Pius XI (character:1300000354) — italian: Italian-born pope; Italian CK3 culture.
+- Ramsay Macdonald (character:1300000358) — scottish: Born and raised in Scotland; Scottish CK3 culture.
+- Sālote Tupou III (character:1300000365) — malay: Tongan/Polynesian identity; CK3 has no Tongan or Polynesian key, so Malay is used as an Austronesian proxy, not an exact match.
+- Sarojini Naidu (character:1300000366) — bengali: Bengali family background; Bengali CK3 culture.
+- Sisavang Vong (character:1300000368) — tai: Lao royal identity; Tai is the closest CK3 Tai-Kadai cultural proxy.
+- S. Radhakrishnan (character:1300000372) — telugu: Telugu-speaking family and identity; Telugu CK3 culture.
+- Subhas Chandra Bose (character:1300000375) — bengali: Bengali family and regional identity; Bengali CK3 culture.
+- Vallabhbhai Patel (character:1300000386) — gujarati: Gujarati language and regional identity; Gujarati CK3 culture.
+- Guangxu Emperor (character:1300000403) — jurchen: Manchu identity; CK3 has no modern Manchu key, so Jurchen is the historical Tungusic proxy.
+- Xuantong Emperor Puyi (character:1300000425) — jurchen: Manchu imperial-house identity; Jurchen is the closest available CK3 cultural predecessor.
+- Prince Chun Yixuan (character:1300000426) — jurchen: Aisin-Gioro Manchu imperial-house identity; Jurchen is the closest available CK3 cultural predecessor.
+- Zaifeng, Prince Chun (character:1300000427) — jurchen: Aisin-Gioro Manchu imperial-house identity; Jurchen is the closest available CK3 cultural predecessor.
+- Huizheng (character:1300000448) — jurchen: Manchu Yehe Nara family identity; Jurchen is the closest available CK3 cultural predecessor.
+- Wanzhen, Lady Yehe Nara (character:1300000449) — jurchen: Manchu Yehe Nara identity; Jurchen is the closest available CK3 cultural predecessor.
+- Elena of Montenegro, Queen of Italy (character:1300000460) — serbian: Montenegrin identity; CK3 has no Montenegrin key, so Serbian is used as the nearest South Slavic proxy.
+- Abdullah bin Khalifa of Zanzibar (character:1300000467) — bedouin: Omani Arab ruling-house identity; Bedouin is the closest supplied Arabian CK3 proxy.
+- Harub bin Thuwaini (character:1300000468) — bedouin: Omani Arab ruling-house identity; Bedouin is the closest supplied Arabian CK3 proxy.
+
+DATE AND FAMILY REVIEW LIMITS
+The 400 dated core profiles and 11 supplemental selectable profiles were checked against their character-history name, birth date, death date, gender, and assigned culture field. The 291 additional family/support characters have coded life dates, culture, and Faith fields, but their biographies are not all expanded into separate dated roster profiles.
+This pass researched the immediate family of each selectable leader with no direct family link in character history and added a source-backed note under that leader’s roster profile. Three documented father links were encoded where both people already had character records: Adolphe of Nassau to William IV of Luxembourg, Sultan Muhammad Jamalul Alam II to Ahmad Tajuddin, and Yusuf of Morocco to Mohammed V. The remaining unlinked relatives need character records or additional links before their relationships can be encoded.
+Immediate-family facts listed for the 76 unlinked selectable leaders are documented in text, not all encoded as additional CK3 characters or relations. The 52 selected leaders who currently have coded parent, spouse, or child links have those links listed and their IDs/chronology checked, but their entire family trees have not been independently re-researched in this pass. The remaining supporting characters are checked for game-data structure and link integrity; their external biographies are not all independently re-researched.
+The supplied culture-history archive confirms history keys and inheritance conventions, but it is not common/culture/cultures and does not establish a complete culture-definition list. A common/culture/cultures archive from the target CK3 build is still needed for exact installed-key validation.
+
+DOCUMENTED DISPLAY-NAME ALIASES
+- ADOLPHE, GRAND DUKE OF LUXEMBOURG -> Adolphe
+- ALBERT I, PRINCE OF MONACO -> Albert I
+- BADEN-POWELL, ROBERT -> Robert Baden-Powell
+- CIXI, EMPRESS DOWAGER -> Cixi
+- LUITPOLD, PRINCE REGENT OF BAVARIA -> Luitpold
+- ROBERT GASCOYNE-CECIL, MARQUESS OF SALISBURY -> Robert Gascoyne-Cecil
+- CHARLOTTE, GRAND DUCHESS OF LUXEMBOURG -> Charlotte
+- KOROŠEC, ANTON -> Anton Korošec
+- TOMÁŠ GARRIGUE MASARYK -> Thomas Masaryk
+
+0.1.13 BRITISH ROYAL FAMILY PASS
+Added 115 named family and close-relative records to character history. The additions cover Victoria and Albert’s full child generation; the Edward VII and George V households; the Hesse, Battenberg, Mountbatten, Greek, Spanish, Lascelles, and connected royal branches. Parent and spouse records are linked where represented. Existing appearance data was preserved; the current roster has no explicit DNA payload to copy into the new records.
+
+ADDED FAMILY RECORDS
+Format: CK3 ID | name at birth | lifespan | gender | culture | Faith | house | parent IDs | spouse IDs/dates.
+1300000508 | Edward, Duke of Kent | 1767-11-2–1820-1-23 | M | english | christian_faith | house_w20c_hanover | — | 1300000509 from 1818-5-29
+1300000509 | Victoria, Duchess of Kent | 1786-8-17–1861-3-16 | F | english | christian_faith | house_w20c_scg_saalfeld | — | 1300000508 from 1818-5-29
+1300000510 | Ernest I, Duke of Saxe-Coburg and Gotha | 1784-1-2–1844-1-29 | M | german | christian_faith | house_w20c_scg_saalfeld | — | 1300000511 from 1817-7-31
+1300000511 | Louise of Saxe-Gotha-Altenburg | 1800-12-21–1831-8-30 | F | german | christian_faith | house_w20c_saxe_gotha_altenburg | — | 1300000510 from 1817-7-31
+1300000512 | Alice, Grand Duchess of Hesse | 1843-4-25–1878-12-14 | F | german | christian_faith | house_w20c_scg_british | 1300000440/1300000190 | 1300000513 from 1862-7-1
+1300000513 | Louis IV, Grand Duke of Hesse | 1837-9-12–1892-3-13 | M | german | christian_faith | house_w20c_hesse_darmstadt | — | 1300000512 from 1862-7-1
+1300000514 | Victoria of Hesse and by Rhine | 1863-4-5–1950-9-24 | F | german | christian_faith | house_w20c_hesse_darmstadt | 1300000513/1300000512 | 1300000515 from 1884-4-30
+1300000515 | Louis of Battenberg, Marquess of Milford Haven | 1854-5-24–1921-9-11 | M | german | christian_faith | house_w20c_battenberg | 1300000612/1300000613 | 1300000514 from 1884-4-30
+1300000516 | Elisabeth Feodorovna of Russia | 1864-11-1–1918-7-18 | F | german | orthodox | house_w20c_hesse_darmstadt | 1300000513/1300000512 | 1300000517 from 1884-6-15
+1300000517 | Sergei Alexandrovich of Russia | 1857-5-11–1905-2-17 | M | russian | orthodox | house_w20c_romanov | — | 1300000516 from 1884-6-15
+1300000518 | Irene of Hesse and by Rhine | 1866-7-11–1953-11-11 | F | german | christian_faith | house_w20c_hesse_darmstadt | 1300000513/1300000512 | 1300000170 from 1888-5-24
+1300000519 | Ernest Louis, Grand Duke of Hesse | 1868-11-25–1937-10-9 | M | german | christian_faith | house_w20c_hesse_darmstadt | 1300000513/1300000512 | 1300000520 from 1894-4-19
+1300000520 | Victoria Melita of Saxe-Coburg and Gotha | 1876-11-25–1936-3-2 | F | german | christian_faith | house_w20c_scg_german | 1300000524/1300000525 | 1300000519 from 1894-4-19
+1300000521 | Friedrich of Hesse and by Rhine | 1870-10-7–1873-5-29 | M | german | christian_faith | house_w20c_hesse_darmstadt | 1300000513/1300000512 | —
+1300000522 | Alexandra Feodorovna of Russia | 1872-6-6–1918-7-17 | F | german | orthodox | house_w20c_hesse_darmstadt | 1300000513/1300000512 | —
+1300000523 | Marie of Hesse and by Rhine | 1874-5-24–1878-11-16 | F | german | christian_faith | house_w20c_hesse_darmstadt | 1300000513/1300000512 | —
+1300000524 | Alfred, Duke of Edinburgh | 1844-8-6–1900-7-30 | M | english | christian_faith | house_w20c_scg_british | 1300000440/1300000190 | 1300000525 from 1874-1-23
+1300000525 | Marie Alexandrovna, Duchess of Edinburgh | 1853-10-17–1920-10-24 | F | russian | christian_faith | house_w20c_romanov | 1300000681/1300000682 | 1300000524 from 1874-1-23
+1300000526 | Alexandra of Saxe-Coburg and Gotha | 1878-9-1–1942-4-16 | F | german | christian_faith | house_w20c_scg_german | 1300000524/1300000525 | 1300000527 from 1896-4-20
+1300000527 | Ernst, Prince of Hohenlohe-Langenburg | 1863-9-13–1950-12-11 | M | german | christian_faith | house_w20c_hohenlohe_langenburg | — | 1300000526 from 1896-4-20
+1300000528 | Beatrice of Saxe-Coburg and Gotha | 1884-4-20–1966-7-13 | F | german | christian_faith | house_w20c_scg_german | 1300000524/1300000525 | —
+1300000529 | Helena, Princess Christian of Schleswig-Holstein | 1846-5-25–1923-6-9 | F | english | christian_faith | house_w20c_scg_british | 1300000440/1300000190 | 1300000530 from 1866-7-5
+1300000530 | Christian, Duke of Schleswig-Holstein | 1831-1-22–1917-10-28 | M | german | christian_faith | house_w20c_schleswig_holstein | — | 1300000529 from 1866-7-5
+1300000531 | Christian Victor of Schleswig-Holstein | 1867-4-14–1900-10-29 | M | german | christian_faith | house_w20c_schleswig_holstein | 1300000530/1300000529 | —
+1300000532 | Albert of Schleswig-Holstein | 1869-2-26–1931-4-27 | M | german | christian_faith | house_w20c_schleswig_holstein | 1300000530/1300000529 | —
+1300000533 | Helena Victoria of Schleswig-Holstein | 1870-5-3–1948-3-13 | F | german | christian_faith | house_w20c_schleswig_holstein | 1300000530/1300000529 | —
+1300000534 | Marie Louise of Schleswig-Holstein | 1872-8-12–1956-12-8 | F | german | christian_faith | house_w20c_schleswig_holstein | 1300000530/1300000529 | —
+1300000535 | Louise, Duchess of Argyll | 1848-3-18–1939-12-3 | F | english | christian_faith | house_w20c_scg_british | 1300000440/1300000190 | 1300000536 from 1871-3-21
+1300000536 | John Campbell, Duke of Argyll | 1845-8-6–1914-4-2 | M | scottish | christian_faith | house_w20c_campbell_argyll | — | 1300000535 from 1871-3-21
+1300000537 | Arthur, Duke of Connaught and Strathearn | 1850-5-1–1942-1-16 | M | english | christian_faith | house_w20c_scg_british | 1300000440/1300000190 | 1300000538 from 1879-3-13
+1300000538 | Louise Margaret of Prussia | 1860-7-25–1917-3-14 | F | german | christian_faith | house_w20c_hohenzollern | — | 1300000537 from 1879-3-13
+1300000539 | Margaret of Connaught, Crown Princess of Sweden | 1882-1-15–1920-5-1 | F | english | christian_faith | house_w20c_scg_british | 1300000537/1300000538 | 1300000540 from 1905-6-15
+1300000540 | Gustaf Adolf, Crown Prince of Sweden | 1882-6-11–1973-9-15 | M | swedish | christian_faith | house_w20c_bernadotte | — | 1300000539 from 1905-6-15, 1300000614 from 1923-11-3
+1300000541 | Arthur of Connaught | 1883-1-13–1938-9-12 | M | english | christian_faith | house_w20c_scg_british | 1300000537/1300000538 | 1300000556 from 1913-10-15
+1300000542 | Patricia of Connaught | 1886-3-17–1974-1-12 | F | english | christian_faith | house_w20c_scg_british | 1300000537/1300000538 | 1300000594 from 1919-2-27
+1300000543 | Leopold, Duke of Albany | 1853-4-7–1884-3-28 | M | english | christian_faith | house_w20c_scg_british | 1300000440/1300000190 | 1300000544 from 1882-4-27
+1300000544 | Helen of Waldeck and Pyrmont | 1861-9-17–1922-9-1 | F | german | christian_faith | house_w20c_waldeck | — | 1300000543 from 1882-4-27
+1300000545 | Alice, Countess of Athlone | 1883-2-25–1981-1-3 | F | english | christian_faith | house_w20c_scg_british | 1300000543/1300000544 | 1300000592 from 1904-2-16
+1300000546 | Charles Edward, Duke of Saxe-Coburg and Gotha | 1884-7-19–1954-3-6 | M | german | christian_faith | house_w20c_scg_german | 1300000543/1300000544 | 1300000593 from 1905-10-11
+1300000547 | Beatrice, Princess Henry of Battenberg | 1857-4-14–1944-10-26 | F | english | christian_faith | house_w20c_scg_british | 1300000440/1300000190 | 1300000548 from 1885-7-23
+1300000548 | Henry of Battenberg | 1858-10-5–1896-1-20 | M | german | christian_faith | house_w20c_battenberg | 1300000612/1300000613 | 1300000547 from 1885-7-23
+1300000549 | Alexander of Battenberg | 1886-11-23–1960-2-23 | M | german | christian_faith | house_w20c_battenberg | 1300000548/1300000547 | 1300000595 from 1917-7-19
+1300000550 | Victoria Eugenie of Battenberg | 1887-10-24–1969-4-15 | F | english | christian_faith | house_w20c_battenberg | 1300000548/1300000547 | 1300000014 from 1906-5-31
+1300000551 | Leopold of Battenberg | 1889-5-21–1922-4-23 | M | german | christian_faith | house_w20c_battenberg | 1300000548/1300000547 | —
+1300000552 | Maurice of Battenberg | 1891-10-3–1914-10-27 | M | german | christian_faith | house_w20c_battenberg | 1300000548/1300000547 | —
+1300000553 | Albert Victor, Duke of Clarence and Avondale | 1864-1-8–1892-1-14 | M | english | christian_faith | house_w20c_scg_british | 1300000054/1300000407 | —
+1300000554 | Louise, Princess Royal | 1867-2-20–1931-1-4 | F | english | christian_faith | house_w20c_scg_british | 1300000054/1300000407 | 1300000555 from 1889-7-29
+1300000555 | Alexander Duff, Duke of Fife | 1849-11-10–1912-1-29 | M | scottish | christian_faith | house_w20c_duff_fife | — | 1300000554 from 1889-7-27
+1300000556 | Alexandra, Duchess of Fife | 1891-5-17–1959-2-26 | F | english | christian_faith | house_w20c_duff_fife | 1300000555/1300000554 | 1300000541 from 1913-10-15
+1300000557 | Maud, Countess of Southesk | 1893-4-3–1945-12-14 | F | english | christian_faith | house_w20c_duff_fife | 1300000555/1300000554 | 1300000589 from 1916-11-12
+1300000558 | Victoria of Wales | 1868-7-6–1935-12-3 | F | english | christian_faith | house_w20c_scg_british | 1300000054/1300000407 | —
+1300000559 | Crown Prince Olav of Norway | 1903-7-2–1991-1-17 | M | norwegian | christian_faith | house_w20c_glucksburg_norwegian | 1300000269/1300000424 | —
+1300000560 | Edward, Prince of Wales | 1894-6-23–1972-5-28 | M | english | christian_faith | house_w20c_scg_british | 1300000259/1300000446 | —
+1300000561 | Albert, Duke of York | 1895-12-14–1952-2-6 | M | english | christian_faith | house_w20c_scg_british | 1300000259/1300000446 | 1300000568 from 1923-4-26
+1300000562 | Princess Mary of the United Kingdom | 1897-4-25–1965-3-28 | F | english | christian_faith | house_w20c_scg_british | 1300000259/1300000446 | 1300000566 from 1922-2-28
+1300000563 | Prince Henry, Duke of Gloucester | 1900-3-31–1974-6-10 | M | english | christian_faith | house_w20c_scg_british | 1300000259/1300000446 | —
+1300000564 | Prince George of the United Kingdom | 1902-12-20–1942-8-25 | M | english | christian_faith | house_w20c_scg_british | 1300000259/1300000446 | —
+1300000565 | Prince John of the United Kingdom | 1905-7-12–1919-1-18 | M | english | christian_faith | house_w20c_scg_british | 1300000259/1300000446 | —
+1300000566 | Henry Lascelles, Viscount Lascelles | 1882-9-9–1947-5-24 | M | english | christian_faith | house_w20c_lascelles | — | 1300000562 from 1922-2-28
+1300000567 | George Lascelles | 1923-2-7–2011-7-11 | M | english | christian_faith | house_w20c_lascelles | 1300000566/1300000562 | —
+1300000568 | Elizabeth Bowes-Lyon | 1900-8-4–2002-3-30 | F | scottish | christian_faith | house_w20c_bowes_lyon | 1300000569/1300000570 | 1300000561 from 1923-4-26
+1300000569 | Claude Bowes-Lyon, Earl of Strathmore and Kinghorne | 1855-3-14–1944-11-7 | M | scottish | christian_faith | house_w20c_bowes_lyon | — | —
+1300000570 | Cecilia Bowes-Lyon, Countess of Strathmore and Kinghorne | 1862-9-11–1938-6-23 | F | english | christian_faith | house_w20c_cavendish_bentinck | — | —
+1300000571 | Princess Elizabeth of York | 1926-4-21–2022-9-8 | F | english | christian_faith | house_w20c_windsor_british | 1300000561/1300000568 | —
+1300000572 | Prince Philip of Greece and Denmark | 1921-6-10–2021-4-9 | M | greek | orthodox | house_w20c_glucksburg_greek | 1300000574/1300000573 | —
+1300000573 | Princess Alice of Battenberg | 1885-2-25–1969-12-5 | F | german | christian_faith | house_w20c_battenberg | 1300000515/1300000514 | 1300000574 from 1903-10-6
+1300000574 | Prince Andrew of Greece and Denmark | 1882-1-21–1944-12-3 | M | greek | orthodox | house_w20c_glucksburg_greek | 1300000080/1300000575 | 1300000573 from 1903-10-6
+1300000575 | Olga Constantinovna of Russia | 1851-9-3–1926-6-18 | F | russian | orthodox | house_w20c_romanov | — | —
+1300000576 | Alfred, Hereditary Prince of Saxe-Coburg and Gotha | 1874-10-15–1899-2-6 | M | german | christian_faith | house_w20c_scg_german | 1300000524/1300000525 | —
+1300000577 | Charlotte of Prussia | 1860-7-24–1919-10-1 | F | german | christian_faith | house_w20c_hohenzollern | 1300000416/1300000417 | 1300000578 from 1878-2-18
+1300000578 | Bernhard III, Duke of Saxe-Meiningen | 1851-4-1–1928-1-16 | M | german | christian_faith | house_w20c_saxe_meiningen | — | 1300000577 from 1878-2-18
+1300000579 | Sigismund of Prussia | 1864-9-15–1866-6-18 | M | german | christian_faith | house_w20c_hohenzollern | 1300000416/1300000417 | —
+1300000580 | Victoria of Prussia | 1866-4-12–1929-11-13 | F | german | christian_faith | house_w20c_hohenzollern | 1300000416/1300000417 | 1300000581 from 1890-11-19
+1300000581 | Adolf, Prince of Schaumburg-Lippe | 1859-7-20–1916-7-9 | M | german | christian_faith | house_w20c_schaumburg_lippe | — | 1300000580 from 1890-11-19
+1300000582 | Waldemar of Prussia | 1868-2-10–1879-3-27 | M | german | christian_faith | house_w20c_hohenzollern | 1300000416/1300000417 | —
+1300000583 | Sophie of Prussia, Queen of the Hellenes | 1870-6-14–1932-1-13 | F | german | christian_faith | house_w20c_hohenzollern | 1300000416/1300000417 | 1300000584 from 1889-10-27
+1300000584 | Constantine I, King of the Hellenes | 1868-8-2–1923-1-11 | M | greek | orthodox | house_w20c_glucksburg_greek | — | 1300000583 from 1889-10-27
+1300000585 | Margaret of Prussia, Landgravine of Hesse | 1872-4-22–1954-1-22 | F | german | christian_faith | house_w20c_hohenzollern | 1300000416/1300000417 | 1300000586 from 1893-1-25
+1300000586 | Frederick Charles, Landgrave of Hesse | 1868-5-1–1940-5-28 | M | german | christian_faith | house_w20c_hesse_kassel | — | 1300000585 from 1893-1-25
+1300000587 | Feodora of Saxe-Meiningen | 1879-5-12–1945-8-26 | F | german | christian_faith | house_w20c_saxe_meiningen | 1300000578/1300000577 | —
+1300000588 | Augusta Victoria of Schleswig-Holstein | 1858-10-22–1921-4-11 | F | german | christian_faith | house_w20c_schleswig_holstein | — | 1300000193 from 1881-2-27
+1300000589 | Charles Carnegie, Earl of Southesk | 1893-9-23–1992-2-16 | M | scottish | christian_faith | house_w20c_carnegie | — | 1300000557 from 1916-11-12
+1300000590 | Francis, Duke of Teck | 1837-8-28–1900-1-21 | M | german | christian_faith | house_w20c_teck | — | —
+1300000591 | Mary Adelaide of Cambridge | 1833-11-27–1897-10-27 | F | english | christian_faith | house_w20c_hanover | — | —
+1300000592 | Alexander of Teck, Earl of Athlone | 1874-4-14–1957-1-16 | M | english | christian_faith | house_w20c_teck | 1300000590/1300000591 | 1300000545 from 1904-2-16
+1300000593 | Victoria Adelaide of Saxe-Coburg and Gotha | 1885-12-31–1970-10-3 | F | german | christian_faith | house_w20c_scg_german | — | 1300000546 from 1905-10-11
+1300000594 | Alexander Ramsay | 1881-5-29–1972-10-8 | M | scottish | christian_faith | house_w20c_ramsay | — | 1300000542 from 1919-2-27
+1300000595 | Irene Denison | 1890-7-4–1956-7-16 | F | english | christian_faith | house_w20c_denison | — | 1300000549 from 1917-7-19
+1300000596 | Iris Mountbatten | 1920-1-13–1982-9-1 | F | english | christian_faith | house_w20c_mountbatten | 1300000549/1300000595 | —
+1300000597 | May Cambridge | 1906-1-23–1994-5-29 | F | english | christian_faith | house_w20c_teck | 1300000592/1300000545 | —
+1300000598 | Rupert Cambridge, Viscount Trematon | 1907-8-24–1928-4-15 | M | english | christian_faith | house_w20c_teck | 1300000592/1300000545 | —
+1300000599 | Maurice Cambridge | 1910-3-29–1910-9-14 | M | english | christian_faith | house_w20c_teck | 1300000592/1300000545 | —
+1300000600 | Gerald Lascelles | 1924-8-21–1998-2-27 | M | english | christian_faith | house_w20c_lascelles | 1300000566/1300000562 | —
+1300000601 | Elisabeth of Hesse and by Rhine | 1895-3-11–1903-11-16 | F | german | christian_faith | house_w20c_hesse_darmstadt | 1300000519/1300000520 | —
+1300000602 | Princess Margarita of Greece and Denmark | 1905-4-18–1981-4-24 | F | greek | orthodox | house_w20c_glucksburg_greek | 1300000574/1300000573 | —
+1300000603 | Princess Theodora of Greece and Denmark | 1906-5-30–1969-10-16 | F | greek | orthodox | house_w20c_glucksburg_greek | 1300000574/1300000573 | —
+1300000604 | Princess Cecilie of Greece and Denmark | 1911-6-22–1937-11-16 | F | greek | orthodox | house_w20c_glucksburg_greek | 1300000574/1300000573 | —
+1300000605 | Princess Sophie of Greece and Denmark | 1914-6-26–2001-11-24 | F | greek | orthodox | house_w20c_glucksburg_greek | 1300000574/1300000573 | —
+1300000606 | Alfonso, Prince of Asturias | 1907-5-10–1938-9-6 | M | castilian | catholic | house_w20c_bourbon_spain | 1300000014/1300000550 | —
+1300000607 | Infante Jaime of Spain | 1908-6-23–1975-3-20 | M | castilian | catholic | house_w20c_bourbon_spain | 1300000014/1300000550 | —
+1300000608 | Beatriz, Infanta of Spain | 1909-6-22–2002-11-22 | F | castilian | catholic | house_w20c_bourbon_spain | 1300000014/1300000550 | —
+1300000609 | Maria Cristina, Infanta of Spain | 1911-12-12–1996-12-23 | F | castilian | catholic | house_w20c_bourbon_spain | 1300000014/1300000550 | —
+1300000610 | Infante Juan of Spain | 1913-6-20–1993-4-1 | M | castilian | catholic | house_w20c_bourbon_spain | 1300000014/1300000550 | —
+1300000611 | Gonzalo, Infante of Spain | 1914-10-24–1934-8-13 | M | castilian | catholic | house_w20c_bourbon_spain | 1300000014/1300000550 | —
+1300000612 | Alexander of Hesse and by Rhine | 1823-7-15–1888-12-15 | M | german | christian_faith | house_w20c_hesse_darmstadt | — | 1300000613 from 1851-10-28
+1300000613 | Julia Hauke, Princess of Battenberg | 1825-11-12–1895-9-19 | F | german | christian_faith | house_w20c_battenberg | — | 1300000612 from 1851-10-28
+1300000614 | Princess Louise of Battenberg | 1889-7-13–1965-3-7 | F | english | christian_faith | house_w20c_battenberg | 1300000515/1300000514 | 1300000540 from 1923-11-3
+1300000615 | George of Battenberg | 1892-12-6–1938-4-8 | M | german | christian_faith | house_w20c_battenberg | 1300000515/1300000514 | 1300000616 from 1916-11-15
+1300000616 | Nadejda Mikhailovna de Torby | 1896-3-28–1963-1-22 | F | russian | christian_faith | house_w20c_de_torby | — | 1300000615 from 1916-11-15
+1300000617 | David Mountbatten | 1919-5-12–1970-4-14 | M | english | christian_faith | house_w20c_mountbatten | 1300000615/1300000616 | —
+1300000618 | Tatiana Mountbatten | 1917-12-16–1988-5-15 | F | english | christian_faith | house_w20c_mountbatten | 1300000615/1300000616 | —
+1300000619 | Prince Louis of Battenberg | 1900-6-25–1979-8-27 | M | english | christian_faith | house_w20c_battenberg | 1300000515/1300000514 | 1300000620 from 1922-7-18
+1300000620 | Edwina Ashley | 1901-11-28–1960-2-21 | F | english | christian_faith | house_w20c_ashley | — | 1300000619 from 1922-7-18
+1300000621 | Patricia Mountbatten | 1924-2-14–2017-6-13 | F | english | christian_faith | house_w20c_mountbatten | 1300000619/1300000620 | —
+1300000622 | Pamela Mountbatten | 1929-4-19–2026-6-5 | F | english | christian_faith | house_w20c_mountbatten | 1300000619/1300000620 | —
+
+
+0.1.14 HABSBURG AND ROMANOV FAMILY RECORDS
+The following 103 family records are additional non-selectable historical characters. Records are grouped by character ID. House changes and morganatic status are date-scoped in CK3 history; the family document explains the succession boundary.
+1300000623 | Maximilian Joseph, Duke in Bavaria | 1808.12.04–1888.11.15 | M | german | catholic | house_w20c_wittelsbach | —/— | —
+1300000624 | Ludovika, Duchess in Bavaria | 1808.08.30–1892.01.25 | F | german | catholic | house_w20c_wittelsbach | —/— | —
+1300000625 | Elisabeth, Empress of Austria | 1837.12.24–1898.09.10 | F | german | catholic | house_w20c_wittelsbach | 1300000623/1300000624 | 1300000071 from 1854.04.24
+1300000626 | Sophie Friederike, Archduchess of Austria | 1855.03.05–1857.05.29 | F | german | catholic | house_w20c_habsburg_lorraine | 1300000071/1300000625 | —
+1300000627 | Gisela, Archduchess of Austria | 1856.07.12–1932.07.27 | F | german | catholic | house_w20c_habsburg_lorraine | 1300000071/1300000625 | 1300000632 from 1873.04.20
+1300000628 | Rudolf, Crown Prince of Austria | 1858.08.21–1889.01.30 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000071/1300000625 | 1300000629 from 1881.05.10
+1300000629 | Stephanie, Crown Princess of Austria | 1864.05.21–1945.08.23 | F | german | catholic | house_w20c_scg_belgian | 1300000130/1300000630 | 1300000628 from 1881.05.10
+1300000630 | Marie Henriette of Austria | 1836.08.23–1902.02.19 | F | german | catholic | house_w20c_habsburg_lorraine | —/— | —
+1300000631 | Elisabeth Marie, Archduchess of Austria | 1883.09.02–1963.03.16 | F | german | catholic | house_w20c_habsburg_lorraine | 1300000628/1300000629 | —
+1300000632 | Leopold, Prince of Bavaria | 1846.02.09–1930.09.28 | M | bavarian | catholic | house_w20c_wittelsbach | —/— | 1300000627 from 1873.04.20
+1300000633 | Elisabeth Marie, Princess of Bavaria | 1874.01.08–1957.03.04 | F | bavarian | catholic | house_w20c_wittelsbach | 1300000632/1300000627 | —
+1300000634 | Auguste Maria, Princess of Bavaria | 1875.04.28–1964.06.25 | F | bavarian | catholic | house_w20c_wittelsbach | 1300000632/1300000627 | —
+1300000635 | Georg, Prince of Bavaria | 1880.04.02–1943.05.31 | M | bavarian | catholic | house_w20c_wittelsbach | 1300000632/1300000627 | —
+1300000636 | Konrad, Prince of Bavaria | 1883.11.22–1969.09.06 | M | bavarian | catholic | house_w20c_wittelsbach | 1300000632/1300000627 | —
+1300000637 | Franz Salvator, Archduke of Austria-Tuscany | 1866.08.21–1939.04.20 | M | german | catholic | house_w20c_habsburg_tuscany | —/— | 1300000638 from 1890.07.31
+1300000638 | Marie Valerie, Archduchess of Austria | 1868.04.22–1924.09.06 | F | german | catholic | house_w20c_habsburg_lorraine | 1300000071/1300000625 | 1300000637 from 1890.07.31
+1300000639 | Elisabeth Franziska, Archduchess of Austria | 1892.01.27–1930.01.29 | F | german | catholic | house_w20c_habsburg_tuscany | 1300000637/1300000638 | —
+1300000640 | Franz Karl Salvator, Archduke of Austria | 1893.02.17–1918.12.10 | M | german | catholic | house_w20c_habsburg_tuscany | 1300000637/1300000638 | —
+1300000641 | Hubert Salvator, Archduke of Austria | 1894.04.30–1971.03.24 | M | german | catholic | house_w20c_habsburg_tuscany | 1300000637/1300000638 | —
+1300000642 | Hedwig, Archduchess of Austria | 1896.09.24–1970.11.01 | F | german | catholic | house_w20c_habsburg_tuscany | 1300000637/1300000638 | —
+1300000643 | Theodor Salvator, Archduke of Austria | 1899.10.09–1978.04.08 | M | german | catholic | house_w20c_habsburg_tuscany | 1300000637/1300000638 | —
+1300000644 | Gertrud, Archduchess of Austria | 1900.11.19–1962.12.20 | F | german | catholic | house_w20c_habsburg_tuscany | 1300000637/1300000638 | —
+1300000645 | Maria Elisabeth, Archduchess of Austria | 1901.11.19–1936.12.29 | F | german | catholic | house_w20c_habsburg_tuscany | 1300000637/1300000638 | —
+1300000646 | Clemens Salvator, Archduke of Austria | 1904.10.06–1974.08.20 | M | german | catholic | house_w20c_habsburg_tuscany | 1300000637/1300000638 | —
+1300000647 | Mathilde, Archduchess of Austria | 1906.08.09–1991.10.18 | F | german | catholic | house_w20c_habsburg_tuscany | 1300000637/1300000638 | —
+1300000648 | Agnes, Archduchess of Austria | 1911.06.26–1911.06.26 | F | german | catholic | house_w20c_habsburg_tuscany | 1300000637/1300000638 | —
+1300000649 | Margarete, Princess of Saxony | 1840.05.24–1858.09.15 | F | german | catholic | house_w20c_wettin_albertine | —/— | 1300000419 from 1856.09.04
+1300000650 | Maria Annunziata, Archduchess of Austria | 1843.03.24–1871.05.04 | F | italian | catholic | house_w20c_bourbon_two_sicilies | —/— | 1300000419 from 1862.10.21
+1300000651 | Maria Teresa of Portugal | 1855.08.24–1944.02.12 | F | portuguese | catholic | house_w20c_braganza | —/— | 1300000419 from 1873.07.23
+1300000652 | Otto Franz, Archduke of Austria | 1865.04.21–1906.11.01 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000419/1300000650 | 1300000653 from 1886.10.02
+1300000653 | Maria Josepha, Archduchess of Austria | 1867.05.31–1944.05.28 | F | german | catholic | house_w20c_wettin_albertine | —/— | 1300000652 from 1886.10.02
+1300000654 | Karl, Archduke of Austria | 1887.08.17–1922.04.01 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000652/1300000653 | 1300000656 from 1911.10.21
+1300000655 | Maximilian Eugen, Archduke of Austria | 1895.04.13–1952.01.19 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000652/1300000653 | 1300000665 from 1917.11.27
+1300000656 | Zita of Bourbon-Parma | 1892.05.09–1989.03.14 | F | italian | catholic | house_w20c_bourbon_parma | —/— | 1300000654 from 1911.10.21
+1300000657 | Otto von Habsburg | 1912.11.20–2011.07.04 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000654/1300000656 | —
+1300000658 | Adelheid von Habsburg | 1914.01.03–1971.10.02 | F | german | catholic | house_w20c_habsburg_lorraine | 1300000654/1300000656 | —
+1300000659 | Robert von Habsburg | 1915.02.08–1996.02.07 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000654/1300000656 | —
+1300000660 | Felix von Habsburg | 1916.05.31–2011.09.06 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000654/1300000656 | —
+1300000661 | Karl Ludwig von Habsburg | 1918.03.10–2007.12.11 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000654/1300000656 | —
+1300000662 | Rudolf von Habsburg | 1919.09.05–2010.05.15 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000654/1300000656 | —
+1300000663 | Charlotte von Habsburg | 1921.03.01–1989.07.23 | F | german | catholic | house_w20c_habsburg_lorraine | 1300000654/1300000656 | —
+1300000664 | Elisabeth von Habsburg | 1922.05.31–1993.01.06 | F | german | catholic | house_w20c_habsburg_lorraine | 1300000654/1300000656 | —
+1300000665 | Franziska Maria Anna, Princess of Hohenlohe | 1897.06.21–1989.07.12 | F | german | catholic | house_w20c_hohenlohe_waldenburg | —/— | 1300000655 from 1917.11.27
+1300000666 | Ferdinand von Habsburg | 1918.12.06–2004.08.06 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000655/1300000665 | —
+1300000667 | Heinrich von Habsburg | 1925.01.07–2014.03.20 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000655/1300000665 | —
+1300000668 | Ferdinand Karl, Archduke of Austria | 1868.12.27–1915.03.12 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000419/1300000650 | 1300000669 from 1909.08.15
+1300000669 | Berta Czuber | 1879.12.05–1979.07.05 | F | german | catholic | house_w20c_czuber | —/— | 1300000668 from 1909.08.15
+1300000670 | Margarethe Sophie, Archduchess of Austria | 1870.05.13–1902.08.24 | F | german | catholic | house_w20c_habsburg_lorraine | 1300000419/1300000650 | 1300000671 from 1893.01.24
+1300000671 | Albrecht, Duke of Württemberg | 1865.12.23–1939.10.31 | M | german | catholic | house_w20c_wurttemberg | —/— | 1300000670 from 1893.01.24
+1300000672 | Maria Annunziata, Archduchess of Austria | 1876.07.31–1961.04.08 | F | german | catholic | house_w20c_habsburg_lorraine | 1300000419/1300000651 | —
+1300000673 | Elisabeth Amalie, Archduchess of Austria | 1878.07.07–1960.03.13 | F | german | catholic | house_w20c_habsburg_lorraine | 1300000419/1300000651 | —
+1300000674 | Maximilian, Emperor of Mexico | 1832.07.06–1867.06.19 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000418/1300000450 | 1300000675 from 1857.07.27
+1300000675 | Charlotte, Empress of Mexico | 1840.06.07–1927.01.19 | F | french | catholic | house_w20c_scg_belgian | —/— | 1300000674 from 1857.07.27
+1300000676 | Ludwig Viktor, Archduke of Austria | 1842.05.15–1919.01.18 | M | german | catholic | house_w20c_habsburg_lorraine | 1300000418/1300000450 | —
+1300000677 | Sophie Chotek | 1868.03.01–1914.06.28 | F | german | catholic | house_w20c_chotek | —/— | 1300000070 from 1900.07.01
+1300000678 | Sophie, Princess of Hohenberg | 1901.07.24–1990.10.27 | F | german | catholic | house_w20c_hohenberg | 1300000070/1300000677 | —
+1300000679 | Maximilian, Prince of Hohenberg | 1902.09.29–1962.01.08 | M | german | catholic | house_w20c_hohenberg | 1300000070/1300000677 | —
+1300000680 | Ernst, Prince of Hohenberg | 1904.05.27–1954.03.05 | M | german | catholic | house_w20c_hohenberg | 1300000070/1300000677 | —
+1300000681 | Alexander II of Russia | 1818.04.29–1881.03.13 | M | russian | orthodox | house_w20c_romanov | —/— | 1300000682 from 1841.04.16
+1300000682 | Maria Alexandrovna, Empress of Russia | 1824.08.08–1880.06.08 | F | german | orthodox | house_w20c_hesse_darmstadt | —/— | 1300000681 from 1841.04.16
+1300000683 | Louise of Hesse-Kassel, Queen of Denmark | 1817.09.07–1898.09.29 | F | german | christian_faith | house_w20c_hesse_kassel | —/— | 1300000043 from 1842.05.26
+1300000684 | Alexander Alexandrovich, Grand Duke of Russia | 1869.06.07–1870.05.02 | M | russian | orthodox | house_w20c_romanov | 1300000441/1300000442 | —
+1300000685 | George Alexandrovich, Grand Duke of Russia | 1871.05.09–1899.07.10 | M | russian | orthodox | house_w20c_romanov | 1300000441/1300000442 | —
+1300000686 | Xenia Alexandrovna of Russia | 1875.04.06–1960.04.20 | F | russian | orthodox | house_w20c_romanov | 1300000441/1300000442 | 1300000689 from 1894.08.06
+1300000687 | Mikhail Alexandrovich, Grand Duke of Russia | 1878.12.04–1918.06.13 | M | russian | orthodox | house_w20c_romanov | 1300000441/1300000442 | 1300000702 from 1912.10.16
+1300000688 | Olga Alexandrovna of Russia | 1882.06.13–1960.11.24 | F | russian | orthodox | house_w20c_romanov | 1300000441/1300000442 | 1300000704 from 1901.08.09; 1300000705 from 1916.11.16
+1300000689 | Alexander Mikhailovich, Grand Duke of Russia | 1866.04.13–1933.02.26 | M | russian | orthodox | house_w20c_romanov | 1300000708/1300000709 | 1300000686 from 1894.08.06
+1300000690 | Irina Alexandrovna of Russia | 1895.07.15–1970.02.26 | F | russian | orthodox | house_w20c_romanov | 1300000689/1300000686 | —
+1300000691 | Andrei Alexandrovich of Russia | 1897.01.24–1981.05.08 | M | russian | orthodox | house_w20c_romanov | 1300000689/1300000686 | —
+1300000692 | Feodor Alexandrovich of Russia | 1898.12.23–1968.11.30 | M | russian | orthodox | house_w20c_romanov | 1300000689/1300000686 | —
+1300000693 | Nikita Alexandrovich of Russia | 1900.01.16–1974.09.12 | M | russian | orthodox | house_w20c_romanov | 1300000689/1300000686 | —
+1300000694 | Dmitri Alexandrovich of Russia | 1901.08.15–1980.07.07 | M | russian | orthodox | house_w20c_romanov | 1300000689/1300000686 | —
+1300000695 | Rostislav Alexandrovich of Russia | 1902.11.24–1978.07.31 | M | russian | orthodox | house_w20c_romanov | 1300000689/1300000686 | —
+1300000696 | Vasili Alexandrovich of Russia | 1907.07.07–1989.06.23 | M | russian | orthodox | house_w20c_romanov | 1300000689/1300000686 | —
+1300000697 | Olga Nikolaevna, Grand Duchess of Russia | 1895.11.15–1918.07.17 | F | russian | orthodox | house_w20c_romanov | 1300000153/1300000522 | —
+1300000698 | Tatiana Nikolaevna, Grand Duchess of Russia | 1897.06.10–1918.07.17 | F | russian | orthodox | house_w20c_romanov | 1300000153/1300000522 | —
+1300000699 | Maria Nikolaevna, Grand Duchess of Russia | 1899.06.26–1918.07.17 | F | russian | orthodox | house_w20c_romanov | 1300000153/1300000522 | —
+1300000700 | Anastasia Nikolaevna, Grand Duchess of Russia | 1901.06.18–1918.07.17 | F | russian | orthodox | house_w20c_romanov | 1300000153/1300000522 | —
+1300000701 | Alexei Nikolaevich, Tsarevich of Russia | 1904.08.12–1918.07.17 | M | russian | orthodox | house_w20c_romanov | 1300000153/1300000522 | —
+1300000702 | Natalia Brasova | 1880.06.27–1952.01.26 | F | russian | orthodox | house_w20c_cheremetevskaya | —/— | 1300000687 from 1912.10.16
+1300000703 | George Mikhailovich, Count Brasov | 1910.08.06–1931.08.22 | M | russian | orthodox | house_w20c_brasov | 1300000687/1300000702 | —
+1300000704 | Peter, Duke of Oldenburg | 1868.11.21–1924.03.11 | M | russian | orthodox | house_w20c_oldenburg | —/— | 1300000688 from 1901.08.09
+1300000705 | Nikolai Kulikovsky | 1881.11.05–1958.08.11 | M | russian | orthodox | house_w20c_kulikovsky | —/— | 1300000688 from 1916.11.16
+1300000706 | Tikhon Nikolaevich Kulikovsky | 1917.08.25–1993.04.08 | M | russian | orthodox | house_w20c_kulikovsky | 1300000705/1300000688 | —
+1300000707 | Guri Nikolaevich Kulikovsky | 1919.04.23–1984.10.11 | M | russian | orthodox | house_w20c_kulikovsky | 1300000705/1300000688 | —
+1300000708 | Michael Nikolaevich, Grand Duke of Russia | 1832.10.25–1909.12.18 | M | russian | orthodox | house_w20c_romanov | —/— | 1300000709 from 1857.08.16
+1300000709 | Olga Feodorovna, Grand Duchess of Russia | 1839.09.20–1891.04.12 | F | german | orthodox | house_w20c_zahringen | —/— | 1300000708 from 1857.08.16
+
+
+0.1.14 ROMANOV COLLATERAL SUCCESSION AND PALEY BRANCH
+Sixteen close Romanov relatives added, including Alexander II’s sons Alexei, Vladimir, and Paul; Vladimir’s five children; and Paul’s two marriages and descendants. The Paley family identity is date-scoped to its 1915 title grant. Alexei’s possible private relationship is not coded as a marriage because the evidence is disputed.
+1300000710 | Alexei Alexandrovich, Grand Duke of Russia | 1850.01.14–1908.11.27 | M | russian | orthodox | house_w20c_romanov | 1300000681/1300000682 | —
+1300000711 | Vladimir Alexandrovich, Grand Duke of Russia | 1847.04.22–1909.02.17 | M | russian | orthodox | house_w20c_romanov | 1300000681/1300000682 | 1300000712 from 1874.08.28
+1300000712 | Maria Pavlovna, Grand Duchess of Russia | 1854.05.14–1920.10.06 | F | russian | christian_faith | house_w20c_mecklenburg_schwerin | —/— | 1300000711 from 1874.08.28
+1300000713 | Alexander Vladimirovich, Grand Duke of Russia | 1875.08.31–1877.03.16 | M | russian | orthodox | house_w20c_romanov | 1300000711/1300000712 | —
+1300000714 | Kirill Vladimirovich, Grand Duke of Russia | 1876.10.12–1938.10.12 | M | russian | orthodox | house_w20c_romanov | 1300000711/1300000712 | —
+1300000715 | Boris Vladimirovich, Grand Duke of Russia | 1877.11.24–1943.11.09 | M | russian | orthodox | house_w20c_romanov | 1300000711/1300000712 | —
+1300000716 | Andrei Vladimirovich, Grand Duke of Russia | 1879.05.14–1956.10.30 | M | russian | orthodox | house_w20c_romanov | 1300000711/1300000712 | —
+1300000717 | Elena Vladimirovna, Grand Duchess of Russia | 1882.01.29–1957.03.13 | F | russian | orthodox | house_w20c_romanov | 1300000711/1300000712 | —
+1300000718 | Paul Alexandrovich, Grand Duke of Russia | 1860.10.03–1919.01.28 | M | russian | orthodox | house_w20c_romanov | 1300000681/1300000682 | 1300000719 from 1889.06.17; 1300000722 from 1902.10.10
+1300000719 | Alexandra of Greece and Denmark | 1870.08.30–1891.09.24 | F | greek | orthodox | house_w20c_glucksburg_greek | —/— | 1300000718 from 1889.06.17
+1300000720 | Maria Pavlovna, Grand Duchess of Russia | 1890.04.18–1958.12.13 | F | russian | orthodox | house_w20c_romanov | 1300000718/1300000719 | —
+1300000721 | Dmitri Pavlovich, Grand Duke of Russia | 1891.09.18–1942.03.05 | M | russian | orthodox | house_w20c_romanov | 1300000718/1300000719 | —
+1300000722 | Olga Valerianovna Karnovich | 1865.12.14–1929.11.02 | F | russian | orthodox | house_w20c_karnovich -> house_w20c_paley (1915) | —/— | 1300000718 from 1902.10.10
+1300000723 | Vladimir von Pistohlkors / Prince Vladimir Paley | 1897.01.09–1918.07.18 | M | russian | orthodox | house_w20c_karnovich -> house_w20c_paley (1915) | 1300000718/1300000722 | —
+1300000724 | Irina Pavlovna / Princess Irina Paley | 1903.12.21–1990.11.15 | F | russian | orthodox | house_w20c_karnovich -> house_w20c_paley (1915) | 1300000718/1300000722 | —
+1300000725 | Natalia Pavlovna / Princess Natalia Paley | 1905.12.05–1981.12.27 | F | russian | orthodox | house_w20c_karnovich -> house_w20c_paley (1915) | 1300000718/1300000722 | —
+
+
+SUPPLEMENTAL TITLE-HOLDER PROFILES
+These eight records are included in the 11 supplemental selectable profiles described above. Their title roles are detailed in TitleSuccession.txt.
+1300000500 | Robert Haab | 1865.08.08–1939.10.15 | M | german | christian_faith | house_w20c_haab | —/— | —
+1300000501 | Abdur Rahman Khan | 1844.01.01–1901.10.01 | M | pashtun | sunni | house_w20c_barakzai | —/— | —
+1300000502 | Sultan Hashim of Brunei | 1825.01.01–1906.05.10 | M | malay | sunni | house_w20c_bolkiah | —/— | —
+1300000503 | Pratap Singh of Jammu and Kashmir | 1848.07.18–1925.09.23 | M | kashmiri | smartism | house_w20c_dogra | —/— | —
+1300000504 | Thành Thái | 1879.03.14–1954.03.20 | M | viet | confucian_faith | house_w20c_nguyen | —/— | —
+1300000505 | Norodom of Cambodia | 1834.02.03–1904.04.24 | M | khmer | theravada_faith | house_w20c_norodom | —/— | —
+1300000506 | Heinrich Held | 1868.06.06–1938.08.04 | M | bavarian | catholic | house_w20c_held | —/— | —
+1300000507 | Eugen Bolz | 1881.12.15–1945.01.23 | M | swabian | catholic | house_w20c_bolz | —/— | —

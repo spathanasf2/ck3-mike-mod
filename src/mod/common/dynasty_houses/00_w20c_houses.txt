@@ -1,0 +1,2439 @@
+﻿house_w20c_1901_001 = {
+	name = "house_w20c_1901_001"
+	dynasty = 1300000001
+}
+
+house_w20c_1901_002 = {
+	name = "house_w20c_1901_002"
+	dynasty = 1300000002
+}
+
+house_w20c_1901_003 = {
+	name = "house_w20c_1901_003"
+	dynasty = 1300000003
+}
+
+house_w20c_1901_004 = {
+	name = "house_w20c_1901_004"
+	dynasty = 1300000004
+}
+
+house_w20c_1901_005 = {
+	name = "house_w20c_1901_005"
+	dynasty = 1300000005
+}
+
+house_w20c_1901_006 = {
+	name = "house_w20c_1901_006"
+	dynasty = 1300000006
+}
+
+house_w20c_1901_007 = {
+	name = "house_w20c_1901_007"
+	dynasty = 1300000007
+}
+
+house_w20c_1901_008 = {
+	name = "house_w20c_1901_008"
+	dynasty = 1300000008
+}
+
+house_w20c_1901_009 = {
+	name = "house_w20c_1901_009"
+	dynasty = 1300000009
+}
+
+house_w20c_1901_010 = {
+	name = "house_w20c_1901_010"
+	dynasty = 1300000010
+}
+
+house_w20c_1901_011 = {
+	name = "house_w20c_1901_011"
+	dynasty = 1300000011
+}
+
+house_w20c_1901_012 = {
+	name = "house_w20c_1901_012"
+	dynasty = 1300000012
+}
+
+house_w20c_1901_013 = {
+	name = "house_w20c_1901_013"
+	dynasty = 1300000013
+}
+
+house_w20c_1901_014 = {
+	name = "house_w20c_1901_014"
+	dynasty = 1300000014
+}
+
+house_w20c_1901_015 = {
+	name = "house_w20c_1901_015"
+	dynasty = 1300000015
+}
+
+house_w20c_1901_016 = {
+	name = "house_w20c_1901_016"
+	dynasty = 1300000016
+}
+
+house_w20c_1901_017 = {
+	name = "house_w20c_1901_017"
+	dynasty = 1300000017
+}
+
+house_w20c_1901_018 = {
+	name = "house_w20c_1901_018"
+	dynasty = 1300000018
+}
+
+house_w20c_1901_019 = {
+	name = "house_w20c_1901_019"
+	dynasty = 1300000019
+}
+
+house_w20c_1901_020 = {
+	name = "house_w20c_1901_020"
+	dynasty = 1300000020
+}
+
+house_w20c_1901_021 = {
+	name = "house_w20c_1901_021"
+	dynasty = 1300000021
+}
+
+house_w20c_1901_022 = {
+	name = "house_w20c_1901_022"
+	dynasty = 1300000022
+}
+
+house_w20c_1901_023 = {
+	name = "house_w20c_1901_023"
+	dynasty = 1300000023
+}
+
+house_w20c_1901_024 = {
+	name = "house_w20c_1901_024"
+	dynasty = 1300000024
+}
+
+house_w20c_1901_025 = {
+	name = "house_w20c_1901_025"
+	dynasty = 1300000025
+}
+
+house_w20c_1901_026 = {
+	name = "house_w20c_1901_026"
+	dynasty = 1300000026
+}
+
+house_w20c_1901_027 = {
+	name = "house_w20c_1901_027"
+	dynasty = 1300000027
+}
+
+house_w20c_1901_028 = {
+	name = "house_w20c_1901_028"
+	dynasty = 1300000028
+}
+
+house_w20c_1901_029 = {
+	name = "house_w20c_1901_029"
+	dynasty = 1300000029
+}
+
+house_w20c_1901_030 = {
+	name = "house_w20c_1901_030"
+	dynasty = 1300000030
+}
+
+house_w20c_1901_031 = {
+	name = "house_w20c_1901_031"
+	dynasty = 1300000031
+}
+
+house_w20c_1901_032 = {
+	name = "house_w20c_1901_032"
+	dynasty = 1300000032
+}
+
+house_w20c_1901_033 = {
+	name = "house_w20c_1901_033"
+	dynasty = 1300000033
+}
+
+house_w20c_1901_034 = {
+	name = "house_w20c_1901_034"
+	dynasty = 1300000034
+}
+
+house_w20c_1901_035 = {
+	name = "house_w20c_1901_035"
+	dynasty = 1300000035
+}
+
+house_w20c_1901_036 = {
+	name = "house_w20c_1901_036"
+	dynasty = 1300000036
+}
+
+house_w20c_1901_037 = {
+	name = "house_w20c_1901_037"
+	dynasty = 1300000037
+}
+
+house_w20c_1901_038 = {
+	name = "house_w20c_1901_038"
+	dynasty = 1300000038
+}
+
+house_w20c_1901_039 = {
+	name = "house_w20c_1901_039"
+	dynasty = 1300000039
+}
+
+house_w20c_1901_040 = {
+	name = "house_w20c_1901_040"
+	dynasty = 1300000040
+}
+
+house_w20c_1901_041 = {
+	name = "house_w20c_1901_041"
+	dynasty = 1300000041
+}
+
+house_w20c_1901_042 = {
+	name = "house_w20c_1901_042"
+	dynasty = 1300000042
+}
+
+house_w20c_1901_043 = {
+	name = "house_w20c_1901_043"
+	dynasty = 1300000043
+}
+
+house_w20c_1901_044 = {
+	name = "house_w20c_1901_044"
+	dynasty = 1300000044
+}
+
+house_w20c_1901_045 = {
+	name = "house_w20c_1901_045"
+	dynasty = 1300000045
+}
+
+house_w20c_1901_046 = {
+	name = "house_w20c_1901_046"
+	dynasty = 1300000046
+}
+
+house_w20c_1901_047 = {
+	name = "house_w20c_1901_047"
+	dynasty = 1300000047
+}
+
+house_w20c_1901_048 = {
+	name = "house_w20c_1901_048"
+	dynasty = 1300000048
+}
+
+house_w20c_1901_049 = {
+	name = "house_w20c_1901_049"
+	dynasty = 1300000049
+}
+
+house_w20c_1901_050 = {
+	name = "house_w20c_1901_050"
+	dynasty = 1300000050
+}
+
+house_w20c_1901_051 = {
+	name = "house_w20c_1901_051"
+	dynasty = 1300000051
+}
+
+house_w20c_1901_052 = {
+	name = "house_w20c_1901_052"
+	dynasty = 1300000052
+}
+
+house_w20c_1901_053 = {
+	name = "house_w20c_1901_053"
+	dynasty = 1300000053
+}
+
+house_w20c_1901_054 = {
+	name = "house_w20c_1901_054"
+	dynasty = 1300000054
+}
+
+house_w20c_1901_055 = {
+	name = "house_w20c_1901_055"
+	dynasty = 1300000055
+}
+
+house_w20c_1901_056 = {
+	name = "house_w20c_1901_056"
+	dynasty = 1300000056
+}
+
+house_w20c_1901_057 = {
+	name = "house_w20c_1901_057"
+	dynasty = 1300000057
+}
+
+house_w20c_1901_058 = {
+	name = "house_w20c_1901_058"
+	dynasty = 1300000058
+}
+
+house_w20c_1901_059 = {
+	name = "house_w20c_1901_059"
+	dynasty = 1300000059
+}
+
+house_w20c_1901_060 = {
+	name = "house_w20c_1901_060"
+	dynasty = 1300000060
+}
+
+house_w20c_1901_061 = {
+	name = "house_w20c_1901_061"
+	dynasty = 1300000061
+}
+
+house_w20c_1901_062 = {
+	name = "house_w20c_1901_062"
+	dynasty = 1300000062
+}
+
+house_w20c_1901_063 = {
+	name = "house_w20c_1901_063"
+	dynasty = 1300000063
+}
+
+house_w20c_1901_064 = {
+	name = "house_w20c_1901_064"
+	dynasty = 1300000064
+}
+
+house_w20c_1901_065 = {
+	name = "house_w20c_1901_065"
+	dynasty = 1300000065
+}
+
+house_w20c_1901_066 = {
+	name = "house_w20c_1901_066"
+	dynasty = 1300000066
+}
+
+house_w20c_1901_067 = {
+	name = "house_w20c_1901_067"
+	dynasty = 1300000067
+}
+
+house_w20c_1901_068 = {
+	name = "house_w20c_1901_068"
+	dynasty = 1300000068
+}
+
+house_w20c_1901_069 = {
+	name = "house_w20c_1901_069"
+	dynasty = 1300000069
+}
+
+house_w20c_1901_070 = {
+	name = "house_w20c_1901_070"
+	dynasty = 1300000070
+}
+
+house_w20c_1901_071 = {
+	name = "house_w20c_1901_071"
+	dynasty = 1300000071
+}
+
+house_w20c_1901_072 = {
+	name = "house_w20c_1901_072"
+	dynasty = 1300000072
+}
+
+house_w20c_1901_073 = {
+	name = "house_w20c_1901_073"
+	dynasty = 1300000073
+}
+
+house_w20c_1901_074 = {
+	name = "house_w20c_1901_074"
+	dynasty = 1300000074
+}
+
+house_w20c_1901_075 = {
+	name = "house_w20c_1901_075"
+	dynasty = 1300000075
+}
+
+house_w20c_1901_076 = {
+	name = "house_w20c_1901_076"
+	dynasty = 1300000076
+}
+
+house_w20c_1901_077 = {
+	name = "house_w20c_1901_077"
+	dynasty = 1300000077
+}
+
+house_w20c_1901_078 = {
+	name = "house_w20c_1901_078"
+	dynasty = 1300000078
+}
+
+house_w20c_1901_079 = {
+	name = "house_w20c_1901_079"
+	dynasty = 1300000079
+}
+
+house_w20c_1901_080 = {
+	name = "house_w20c_1901_080"
+	dynasty = 1300000080
+}
+
+house_w20c_1901_081 = {
+	name = "house_w20c_1901_081"
+	dynasty = 1300000081
+}
+
+house_w20c_1901_082 = {
+	name = "house_w20c_1901_082"
+	dynasty = 1300000082
+}
+
+house_w20c_1901_083 = {
+	name = "house_w20c_1901_083"
+	dynasty = 1300000083
+}
+
+house_w20c_1901_084 = {
+	name = "house_w20c_1901_084"
+	dynasty = 1300000084
+}
+
+house_w20c_1901_085 = {
+	name = "house_w20c_1901_085"
+	dynasty = 1300000085
+}
+
+house_w20c_1901_086 = {
+	name = "house_w20c_1901_086"
+	dynasty = 1300000086
+}
+
+house_w20c_1901_087 = {
+	name = "house_w20c_1901_087"
+	dynasty = 1300000087
+}
+
+house_w20c_1901_088 = {
+	name = "house_w20c_1901_088"
+	dynasty = 1300000088
+}
+
+house_w20c_1901_089 = {
+	name = "house_w20c_1901_089"
+	dynasty = 1300000089
+}
+
+house_w20c_1901_090 = {
+	name = "house_w20c_1901_090"
+	dynasty = 1300000090
+}
+
+house_w20c_1901_091 = {
+	name = "house_w20c_1901_091"
+	dynasty = 1300000091
+}
+
+house_w20c_1901_092 = {
+	name = "house_w20c_1901_092"
+	dynasty = 1300000092
+}
+
+house_w20c_1901_093 = {
+	name = "house_w20c_1901_093"
+	dynasty = 1300000093
+}
+
+house_w20c_1901_094 = {
+	name = "house_w20c_1901_094"
+	dynasty = 1300000094
+}
+
+house_w20c_1901_095 = {
+	name = "house_w20c_1901_095"
+	dynasty = 1300000095
+}
+
+house_w20c_1901_096 = {
+	name = "house_w20c_1901_096"
+	dynasty = 1300000096
+}
+
+house_w20c_1901_097 = {
+	name = "house_w20c_1901_097"
+	dynasty = 1300000097
+}
+
+house_w20c_1901_098 = {
+	name = "house_w20c_1901_098"
+	dynasty = 1300000098
+}
+
+house_w20c_1901_099 = {
+	name = "house_w20c_1901_099"
+	dynasty = 1300000099
+}
+
+house_w20c_1901_100 = {
+	name = "house_w20c_1901_100"
+	dynasty = 1300000100
+}
+
+house_w20c_1901_101 = {
+	name = "house_w20c_1901_101"
+	dynasty = 1300000101
+}
+
+house_w20c_1901_102 = {
+	name = "house_w20c_1901_102"
+	dynasty = 1300000102
+}
+
+house_w20c_1901_103 = {
+	name = "house_w20c_1901_103"
+	dynasty = 1300000103
+}
+
+house_w20c_1901_104 = {
+	name = "house_w20c_1901_104"
+	dynasty = 1300000104
+}
+
+house_w20c_1901_105 = {
+	name = "house_w20c_1901_105"
+	dynasty = 1300000105
+}
+
+house_w20c_1901_106 = {
+	name = "house_w20c_1901_106"
+	dynasty = 1300000106
+}
+
+house_w20c_1901_107 = {
+	name = "house_w20c_1901_107"
+	dynasty = 1300000107
+}
+
+house_w20c_1901_108 = {
+	name = "house_w20c_1901_108"
+	dynasty = 1300000108
+}
+
+house_w20c_1901_109 = {
+	name = "house_w20c_1901_109"
+	dynasty = 1300000109
+}
+
+house_w20c_1901_110 = {
+	name = "house_w20c_1901_110"
+	dynasty = 1300000110
+}
+
+house_w20c_1901_111 = {
+	name = "house_w20c_1901_111"
+	dynasty = 1300000111
+}
+
+house_w20c_1901_112 = {
+	name = "house_w20c_1901_112"
+	dynasty = 1300000112
+}
+
+house_w20c_1901_113 = {
+	name = "house_w20c_1901_113"
+	dynasty = 1300000113
+}
+
+house_w20c_1901_114 = {
+	name = "house_w20c_1901_114"
+	dynasty = 1300000114
+}
+
+house_w20c_1901_115 = {
+	name = "house_w20c_1901_115"
+	dynasty = 1300000115
+}
+
+house_w20c_1901_116 = {
+	name = "house_w20c_1901_116"
+	dynasty = 1300000116
+}
+
+house_w20c_1901_117 = {
+	name = "house_w20c_1901_117"
+	dynasty = 1300000117
+}
+
+house_w20c_1901_118 = {
+	name = "house_w20c_1901_118"
+	dynasty = 1300000118
+}
+
+house_w20c_1901_119 = {
+	name = "house_w20c_1901_119"
+	dynasty = 1300000119
+}
+
+house_w20c_1901_120 = {
+	name = "house_w20c_1901_120"
+	dynasty = 1300000120
+}
+
+house_w20c_1901_121 = {
+	name = "house_w20c_1901_121"
+	dynasty = 1300000121
+}
+
+house_w20c_1901_122 = {
+	name = "house_w20c_1901_122"
+	dynasty = 1300000122
+}
+
+house_w20c_1901_123 = {
+	name = "house_w20c_1901_123"
+	dynasty = 1300000123
+}
+
+house_w20c_1901_124 = {
+	name = "house_w20c_1901_124"
+	dynasty = 1300000124
+}
+
+house_w20c_1901_125 = {
+	name = "house_w20c_1901_125"
+	dynasty = 1300000125
+}
+
+house_w20c_1901_126 = {
+	name = "house_w20c_1901_126"
+	dynasty = 1300000126
+}
+
+house_w20c_1901_127 = {
+	name = "house_w20c_1901_127"
+	dynasty = 1300000127
+}
+
+house_w20c_1901_128 = {
+	name = "house_w20c_1901_128"
+	dynasty = 1300000128
+}
+
+house_w20c_1901_129 = {
+	name = "house_w20c_1901_129"
+	dynasty = 1300000129
+}
+
+house_w20c_1901_130 = {
+	name = "house_w20c_1901_130"
+	dynasty = 1300000130
+}
+
+house_w20c_1901_131 = {
+	name = "house_w20c_1901_131"
+	dynasty = 1300000131
+}
+
+house_w20c_1901_132 = {
+	name = "house_w20c_1901_132"
+	dynasty = 1300000132
+}
+
+house_w20c_1901_133 = {
+	name = "house_w20c_1901_133"
+	dynasty = 1300000133
+}
+
+house_w20c_1901_134 = {
+	name = "house_w20c_1901_134"
+	dynasty = 1300000134
+}
+
+house_w20c_1901_135 = {
+	name = "house_w20c_1901_135"
+	dynasty = 1300000135
+}
+
+house_w20c_1901_136 = {
+	name = "house_w20c_1901_136"
+	dynasty = 1300000136
+}
+
+house_w20c_1901_137 = {
+	name = "house_w20c_1901_137"
+	dynasty = 1300000137
+}
+
+house_w20c_1901_138 = {
+	name = "house_w20c_1901_138"
+	dynasty = 1300000138
+}
+
+house_w20c_1901_139 = {
+	name = "house_w20c_1901_139"
+	dynasty = 1300000139
+}
+
+house_w20c_1901_140 = {
+	name = "house_w20c_1901_140"
+	dynasty = 1300000140
+}
+
+house_w20c_1901_141 = {
+	name = "house_w20c_1901_141"
+	dynasty = 1300000141
+}
+
+house_w20c_1901_142 = {
+	name = "house_w20c_1901_142"
+	dynasty = 1300000142
+}
+
+house_w20c_1901_143 = {
+	name = "house_w20c_1901_143"
+	dynasty = 1300000143
+}
+
+house_w20c_1901_144 = {
+	name = "house_w20c_1901_144"
+	dynasty = 1300000144
+}
+
+house_w20c_1901_145 = {
+	name = "house_w20c_1901_145"
+	dynasty = 1300000145
+}
+
+house_w20c_1901_146 = {
+	name = "house_w20c_1901_146"
+	dynasty = 1300000146
+}
+
+house_w20c_1901_147 = {
+	name = "house_w20c_1901_147"
+	dynasty = 1300000147
+}
+
+house_w20c_1901_148 = {
+	name = "house_w20c_1901_148"
+	dynasty = 1300000148
+}
+
+house_w20c_1901_149 = {
+	name = "house_w20c_1901_149"
+	dynasty = 1300000149
+}
+
+house_w20c_1901_150 = {
+	name = "house_w20c_1901_150"
+	dynasty = 1300000150
+}
+
+house_w20c_1901_151 = {
+	name = "house_w20c_1901_151"
+	dynasty = 1300000151
+}
+
+house_w20c_1901_152 = {
+	name = "house_w20c_1901_152"
+	dynasty = 1300000152
+}
+
+house_w20c_1901_153 = {
+	name = "house_w20c_1901_153"
+	dynasty = 1300000153
+}
+
+house_w20c_1901_154 = {
+	name = "house_w20c_1901_154"
+	dynasty = 1300000154
+}
+
+house_w20c_1901_155 = {
+	name = "house_w20c_1901_155"
+	dynasty = 1300000155
+}
+
+house_w20c_1901_156 = {
+	name = "house_w20c_1901_156"
+	dynasty = 1300000156
+}
+
+house_w20c_1901_157 = {
+	name = "house_w20c_1901_157"
+	dynasty = 1300000157
+}
+
+house_w20c_1901_158 = {
+	name = "house_w20c_1901_158"
+	dynasty = 1300000158
+}
+
+house_w20c_1901_159 = {
+	name = "house_w20c_1901_159"
+	dynasty = 1300000159
+}
+
+house_w20c_1901_160 = {
+	name = "house_w20c_1901_160"
+	dynasty = 1300000160
+}
+
+house_w20c_1901_161 = {
+	name = "house_w20c_1901_161"
+	dynasty = 1300000161
+}
+
+house_w20c_1901_162 = {
+	name = "house_w20c_1901_162"
+	dynasty = 1300000162
+}
+
+house_w20c_1901_163 = {
+	name = "house_w20c_1901_163"
+	dynasty = 1300000163
+}
+
+house_w20c_1901_164 = {
+	name = "house_w20c_1901_164"
+	dynasty = 1300000164
+}
+
+house_w20c_1901_165 = {
+	name = "house_w20c_1901_165"
+	dynasty = 1300000165
+}
+
+house_w20c_1901_166 = {
+	name = "house_w20c_1901_166"
+	dynasty = 1300000166
+}
+
+house_w20c_1901_167 = {
+	name = "house_w20c_1901_167"
+	dynasty = 1300000167
+}
+
+house_w20c_1901_168 = {
+	name = "house_w20c_1901_168"
+	dynasty = 1300000168
+}
+
+house_w20c_1901_169 = {
+	name = "house_w20c_1901_169"
+	dynasty = 1300000169
+}
+
+house_w20c_1901_170 = {
+	name = "house_w20c_1901_170"
+	dynasty = 1300000170
+}
+
+house_w20c_1901_171 = {
+	name = "house_w20c_1901_171"
+	dynasty = 1300000171
+}
+
+house_w20c_1901_172 = {
+	name = "house_w20c_1901_172"
+	dynasty = 1300000172
+}
+
+house_w20c_1901_173 = {
+	name = "house_w20c_1901_173"
+	dynasty = 1300000173
+}
+
+house_w20c_1901_174 = {
+	name = "house_w20c_1901_174"
+	dynasty = 1300000174
+}
+
+house_w20c_1901_175 = {
+	name = "house_w20c_1901_175"
+	dynasty = 1300000175
+}
+
+house_w20c_1901_176 = {
+	name = "house_w20c_1901_176"
+	dynasty = 1300000176
+}
+
+house_w20c_1901_177 = {
+	name = "house_w20c_1901_177"
+	dynasty = 1300000177
+}
+
+house_w20c_1901_178 = {
+	name = "house_w20c_1901_178"
+	dynasty = 1300000178
+}
+
+house_w20c_1901_179 = {
+	name = "house_w20c_1901_179"
+	dynasty = 1300000179
+}
+
+house_w20c_1901_180 = {
+	name = "house_w20c_1901_180"
+	dynasty = 1300000180
+}
+
+house_w20c_1901_181 = {
+	name = "house_w20c_1901_181"
+	dynasty = 1300000181
+}
+
+house_w20c_1901_182 = {
+	name = "house_w20c_1901_182"
+	dynasty = 1300000182
+}
+
+house_w20c_1901_183 = {
+	name = "house_w20c_1901_183"
+	dynasty = 1300000183
+}
+
+house_w20c_1901_184 = {
+	name = "house_w20c_1901_184"
+	dynasty = 1300000184
+}
+
+house_w20c_1901_185 = {
+	name = "house_w20c_1901_185"
+	dynasty = 1300000185
+}
+
+house_w20c_1901_186 = {
+	name = "house_w20c_1901_186"
+	dynasty = 1300000186
+}
+
+house_w20c_1901_187 = {
+	name = "house_w20c_1901_187"
+	dynasty = 1300000187
+}
+
+house_w20c_1901_188 = {
+	name = "house_w20c_1901_188"
+	dynasty = 1300000188
+}
+
+house_w20c_1901_189 = {
+	name = "house_w20c_1901_189"
+	dynasty = 1300000189
+}
+
+house_w20c_1901_190 = {
+	name = "house_w20c_1901_190"
+	dynasty = 1300000190
+}
+
+house_w20c_1901_191 = {
+	name = "house_w20c_1901_191"
+	dynasty = 1300000191
+}
+
+house_w20c_1901_192 = {
+	name = "house_w20c_1901_192"
+	dynasty = 1300000192
+}
+
+house_w20c_1901_193 = {
+	name = "house_w20c_1901_193"
+	dynasty = 1300000193
+}
+
+house_w20c_1901_194 = {
+	name = "house_w20c_1901_194"
+	dynasty = 1300000194
+}
+
+house_w20c_1901_195 = {
+	name = "house_w20c_1901_195"
+	dynasty = 1300000195
+}
+
+house_w20c_1901_196 = {
+	name = "house_w20c_1901_196"
+	dynasty = 1300000196
+}
+
+house_w20c_1901_197 = {
+	name = "house_w20c_1901_197"
+	dynasty = 1300000197
+}
+
+house_w20c_1901_198 = {
+	name = "house_w20c_1901_198"
+	dynasty = 1300000198
+}
+
+house_w20c_1901_199 = {
+	name = "house_w20c_1901_199"
+	dynasty = 1300000199
+}
+
+house_w20c_1901_200 = {
+	name = "house_w20c_1901_200"
+	dynasty = 1300000200
+}
+
+house_w20c_1929_001 = {
+	name = "house_w20c_1929_001"
+	dynasty = 1300000201
+}
+
+house_w20c_1929_002 = {
+	name = "house_w20c_1929_002"
+	dynasty = 1300000202
+}
+
+house_w20c_1929_003 = {
+	name = "house_w20c_1929_003"
+	dynasty = 1300000203
+}
+
+house_w20c_1929_004 = {
+	name = "house_w20c_1929_004"
+	dynasty = 1300000204
+}
+
+house_w20c_1929_005 = {
+	name = "house_w20c_1929_005"
+	dynasty = 1300000205
+}
+
+house_w20c_1929_006 = {
+	name = "house_w20c_1929_006"
+	dynasty = 1300000206
+}
+
+house_w20c_1929_007 = {
+	name = "house_w20c_1929_007"
+	dynasty = 1300000207
+}
+
+house_w20c_1929_008 = {
+	name = "house_w20c_1929_008"
+	dynasty = 1300000208
+}
+
+house_w20c_1929_009 = {
+	name = "house_w20c_1929_009"
+	dynasty = 1300000209
+}
+
+house_w20c_1929_010 = {
+	name = "house_w20c_1929_010"
+	dynasty = 1300000210
+}
+
+house_w20c_1929_012 = {
+	name = "house_w20c_1929_012"
+	dynasty = 1300000212
+}
+
+house_w20c_1929_013 = {
+	name = "house_w20c_1929_013"
+	dynasty = 1300000213
+}
+
+house_w20c_1929_014 = {
+	name = "house_w20c_1929_014"
+	dynasty = 1300000214
+}
+
+house_w20c_1929_015 = {
+	name = "house_w20c_1929_015"
+	dynasty = 1300000215
+}
+
+house_w20c_1929_016 = {
+	name = "house_w20c_1929_016"
+	dynasty = 1300000216
+}
+
+house_w20c_1929_017 = {
+	name = "house_w20c_1929_017"
+	dynasty = 1300000217
+}
+
+house_w20c_1929_018 = {
+	name = "house_w20c_1929_018"
+	dynasty = 1300000218
+}
+
+house_w20c_1929_019 = {
+	name = "house_w20c_1929_019"
+	dynasty = 1300000219
+}
+
+house_w20c_1929_020 = {
+	name = "house_w20c_1929_020"
+	dynasty = 1300000220
+}
+
+house_w20c_1929_021 = {
+	name = "house_w20c_1929_021"
+	dynasty = 1300000221
+}
+
+house_w20c_1929_022 = {
+	name = "house_w20c_1929_022"
+	dynasty = 1300000222
+}
+
+house_w20c_1929_023 = {
+	name = "house_w20c_1929_023"
+	dynasty = 1300000223
+}
+
+house_w20c_1929_024 = {
+	name = "house_w20c_1929_024"
+	dynasty = 1300000224
+}
+
+house_w20c_1929_025 = {
+	name = "house_w20c_1929_025"
+	dynasty = 1300000225
+}
+
+house_w20c_1929_026 = {
+	name = "house_w20c_1929_026"
+	dynasty = 1300000226
+}
+
+house_w20c_1929_027 = {
+	name = "house_w20c_1929_027"
+	dynasty = 1300000227
+}
+
+house_w20c_1929_028 = {
+	name = "house_w20c_1929_028"
+	dynasty = 1300000228
+}
+
+house_w20c_1929_029 = {
+	name = "house_w20c_1929_029"
+	dynasty = 1300000229
+}
+
+house_w20c_1929_030 = {
+	name = "house_w20c_1929_030"
+	dynasty = 1300000230
+}
+
+house_w20c_1929_031 = {
+	name = "house_w20c_1929_031"
+	dynasty = 1300000231
+}
+
+house_w20c_1929_032 = {
+	name = "house_w20c_1929_032"
+	dynasty = 1300000232
+}
+
+house_w20c_1929_033 = {
+	name = "house_w20c_1929_033"
+	dynasty = 1300000233
+}
+
+house_w20c_1929_034 = {
+	name = "house_w20c_1929_034"
+	dynasty = 1300000234
+}
+
+house_w20c_1929_035 = {
+	name = "house_w20c_1929_035"
+	dynasty = 1300000235
+}
+
+house_w20c_1929_036 = {
+	name = "house_w20c_1929_036"
+	dynasty = 1300000236
+}
+
+house_w20c_1929_037 = {
+	name = "house_w20c_1929_037"
+	dynasty = 1300000237
+}
+
+house_w20c_1929_038 = {
+	name = "house_w20c_1929_038"
+	dynasty = 1300000238
+}
+
+house_w20c_1929_039 = {
+	name = "house_w20c_1929_039"
+	dynasty = 1300000239
+}
+
+house_w20c_1929_040 = {
+	name = "house_w20c_1929_040"
+	dynasty = 1300000240
+}
+
+house_w20c_1929_041 = {
+	name = "house_w20c_1929_041"
+	dynasty = 1300000241
+}
+
+house_w20c_1929_042 = {
+	name = "house_w20c_1929_042"
+	dynasty = 1300000242
+}
+
+house_w20c_1929_043 = {
+	name = "house_w20c_1929_043"
+	dynasty = 1300000243
+}
+
+house_w20c_1929_044 = {
+	name = "house_w20c_1929_044"
+	dynasty = 1300000244
+}
+
+house_w20c_1929_045 = {
+	name = "house_w20c_1929_045"
+	dynasty = 1300000245
+}
+
+house_w20c_1929_046 = {
+	name = "house_w20c_1929_046"
+	dynasty = 1300000246
+}
+
+house_w20c_1929_047 = {
+	name = "house_w20c_1929_047"
+	dynasty = 1300000247
+}
+
+house_w20c_1929_048 = {
+	name = "house_w20c_1929_048"
+	dynasty = 1300000248
+}
+
+house_w20c_1929_049 = {
+	name = "house_w20c_1929_049"
+	dynasty = 1300000249
+}
+
+house_w20c_1929_050 = {
+	name = "house_w20c_1929_050"
+	dynasty = 1300000250
+}
+
+house_w20c_1929_051 = {
+	name = "house_w20c_1929_051"
+	dynasty = 1300000251
+}
+
+house_w20c_1929_052 = {
+	name = "house_w20c_1929_052"
+	dynasty = 1300000252
+}
+
+house_w20c_1929_053 = {
+	name = "house_w20c_1929_053"
+	dynasty = 1300000253
+}
+
+house_w20c_1929_054 = {
+	name = "house_w20c_1929_054"
+	dynasty = 1300000254
+}
+
+house_w20c_1929_055 = {
+	name = "house_w20c_1929_055"
+	dynasty = 1300000255
+}
+
+house_w20c_1929_056 = {
+	name = "house_w20c_1929_056"
+	dynasty = 1300000256
+}
+
+house_w20c_1929_057 = {
+	name = "house_w20c_1929_057"
+	dynasty = 1300000257
+}
+
+house_w20c_1929_058 = {
+	name = "house_w20c_1929_058"
+	dynasty = 1300000258
+}
+
+house_w20c_1929_059 = {
+	name = "house_w20c_1929_059"
+	dynasty = 1300000259
+}
+
+house_w20c_1929_060 = {
+	name = "house_w20c_1929_060"
+	dynasty = 1300000260
+}
+
+house_w20c_1929_061 = {
+	name = "house_w20c_1929_061"
+	dynasty = 1300000261
+}
+
+house_w20c_1929_062 = {
+	name = "house_w20c_1929_062"
+	dynasty = 1300000262
+}
+
+house_w20c_1929_063 = {
+	name = "house_w20c_1929_063"
+	dynasty = 1300000263
+}
+
+house_w20c_1929_064 = {
+	name = "house_w20c_1929_064"
+	dynasty = 1300000264
+}
+
+house_w20c_1929_065 = {
+	name = "house_w20c_1929_065"
+	dynasty = 1300000265
+}
+
+house_w20c_1929_066 = {
+	name = "house_w20c_1929_066"
+	dynasty = 1300000266
+}
+
+house_w20c_1929_067 = {
+	name = "house_w20c_1929_067"
+	dynasty = 1300000267
+}
+
+house_w20c_1929_068 = {
+	name = "house_w20c_1929_068"
+	dynasty = 1300000268
+}
+
+house_w20c_1929_069 = {
+	name = "house_w20c_1929_069"
+	dynasty = 1300000269
+}
+
+house_w20c_1929_070 = {
+	name = "house_w20c_1929_070"
+	dynasty = 1300000270
+}
+
+house_w20c_1929_071 = {
+	name = "house_w20c_1929_071"
+	dynasty = 1300000271
+}
+
+house_w20c_1929_072 = {
+	name = "house_w20c_1929_072"
+	dynasty = 1300000272
+}
+
+house_w20c_1929_073 = {
+	name = "house_w20c_1929_073"
+	dynasty = 1300000273
+}
+
+house_w20c_1929_074 = {
+	name = "house_w20c_1929_074"
+	dynasty = 1300000274
+}
+
+house_w20c_1929_075 = {
+	name = "house_w20c_1929_075"
+	dynasty = 1300000275
+}
+
+house_w20c_1929_076 = {
+	name = "house_w20c_1929_076"
+	dynasty = 1300000276
+}
+
+house_w20c_1929_077 = {
+	name = "house_w20c_1929_077"
+	dynasty = 1300000277
+}
+
+house_w20c_1929_078 = {
+	name = "house_w20c_1929_078"
+	dynasty = 1300000278
+}
+
+house_w20c_1929_079 = {
+	name = "house_w20c_1929_079"
+	dynasty = 1300000279
+}
+
+house_w20c_1929_080 = {
+	name = "house_w20c_1929_080"
+	dynasty = 1300000280
+}
+
+house_w20c_1929_081 = {
+	name = "house_w20c_1929_081"
+	dynasty = 1300000281
+}
+
+house_w20c_1929_082 = {
+	name = "house_w20c_1929_082"
+	dynasty = 1300000282
+}
+
+house_w20c_1929_083 = {
+	name = "house_w20c_1929_083"
+	dynasty = 1300000283
+}
+
+house_w20c_1929_084 = {
+	name = "house_w20c_1929_084"
+	dynasty = 1300000284
+}
+
+house_w20c_1929_086 = {
+	name = "house_w20c_1929_086"
+	dynasty = 1300000286
+}
+
+house_w20c_1929_087 = {
+	name = "house_w20c_1929_087"
+	dynasty = 1300000287
+}
+
+house_w20c_1929_088 = {
+	name = "house_w20c_1929_088"
+	dynasty = 1300000288
+}
+
+house_w20c_1929_090 = {
+	name = "house_w20c_1929_090"
+	dynasty = 1300000290
+}
+
+house_w20c_1929_091 = {
+	name = "house_w20c_1929_091"
+	dynasty = 1300000291
+}
+
+house_w20c_1929_092 = {
+	name = "house_w20c_1929_092"
+	dynasty = 1300000292
+}
+
+house_w20c_1929_093 = {
+	name = "house_w20c_1929_093"
+	dynasty = 1300000293
+}
+
+house_w20c_1929_094 = {
+	name = "house_w20c_1929_094"
+	dynasty = 1300000294
+}
+
+house_w20c_1929_095 = {
+	name = "house_w20c_1929_095"
+	dynasty = 1300000295
+}
+
+house_w20c_1929_096 = {
+	name = "house_w20c_1929_096"
+	dynasty = 1300000296
+}
+
+house_w20c_1929_097 = {
+	name = "house_w20c_1929_097"
+	dynasty = 1300000297
+}
+
+house_w20c_1929_099 = {
+	name = "house_w20c_1929_099"
+	dynasty = 1300000299
+}
+
+house_w20c_1929_100 = {
+	name = "house_w20c_1929_100"
+	dynasty = 1300000300
+}
+
+house_w20c_1929_101 = {
+	name = "house_w20c_1929_101"
+	dynasty = 1300000301
+}
+
+house_w20c_1929_102 = {
+	name = "house_w20c_1929_102"
+	dynasty = 1300000302
+}
+
+house_w20c_1929_103 = {
+	name = "house_w20c_1929_103"
+	dynasty = 1300000303
+}
+
+house_w20c_1929_104 = {
+	name = "house_w20c_1929_104"
+	dynasty = 1300000304
+}
+
+house_w20c_1929_105 = {
+	name = "house_w20c_1929_105"
+	dynasty = 1300000305
+}
+
+house_w20c_1929_106 = {
+	name = "house_w20c_1929_106"
+	dynasty = 1300000306
+}
+
+house_w20c_1929_107 = {
+	name = "house_w20c_1929_107"
+	dynasty = 1300000307
+}
+
+house_w20c_1929_108 = {
+	name = "house_w20c_1929_108"
+	dynasty = 1300000308
+}
+
+house_w20c_1929_109 = {
+	name = "house_w20c_1929_109"
+	dynasty = 1300000309
+}
+
+house_w20c_1929_110 = {
+	name = "house_w20c_1929_110"
+	dynasty = 1300000310
+}
+
+house_w20c_1929_111 = {
+	name = "house_w20c_1929_111"
+	dynasty = 1300000311
+}
+
+house_w20c_1929_112 = {
+	name = "house_w20c_1929_112"
+	dynasty = 1300000312
+}
+
+house_w20c_1929_113 = {
+	name = "house_w20c_1929_113"
+	dynasty = 1300000313
+}
+
+house_w20c_1929_114 = {
+	name = "house_w20c_1929_114"
+	dynasty = 1300000314
+}
+
+house_w20c_1929_115 = {
+	name = "house_w20c_1929_115"
+	dynasty = 1300000315
+}
+
+house_w20c_1929_116 = {
+	name = "house_w20c_1929_116"
+	dynasty = 1300000316
+}
+
+house_w20c_1929_117 = {
+	name = "house_w20c_1929_117"
+	dynasty = 1300000317
+}
+
+house_w20c_1929_119 = {
+	name = "house_w20c_1929_119"
+	dynasty = 1300000319
+}
+
+house_w20c_1929_120 = {
+	name = "house_w20c_1929_120"
+	dynasty = 1300000320
+}
+
+house_w20c_1929_123 = {
+	name = "house_w20c_1929_123"
+	dynasty = 1300000323
+}
+
+house_w20c_1929_124 = {
+	name = "house_w20c_1929_124"
+	dynasty = 1300000324
+}
+
+house_w20c_1929_125 = {
+	name = "house_w20c_1929_125"
+	dynasty = 1300000325
+}
+
+house_w20c_1929_126 = {
+	name = "house_w20c_1929_126"
+	dynasty = 1300000326
+}
+
+house_w20c_1929_127 = {
+	name = "house_w20c_1929_127"
+	dynasty = 1300000327
+}
+
+house_w20c_1929_128 = {
+	name = "house_w20c_1929_128"
+	dynasty = 1300000328
+}
+
+house_w20c_1929_129 = {
+	name = "house_w20c_1929_129"
+	dynasty = 1300000329
+}
+
+house_w20c_1929_130 = {
+	name = "house_w20c_1929_130"
+	dynasty = 1300000330
+}
+
+house_w20c_1929_131 = {
+	name = "house_w20c_1929_131"
+	dynasty = 1300000331
+}
+
+house_w20c_1929_132 = {
+	name = "house_w20c_1929_132"
+	dynasty = 1300000332
+}
+
+house_w20c_1929_133 = {
+	name = "house_w20c_1929_133"
+	dynasty = 1300000333
+}
+
+house_w20c_1929_134 = {
+	name = "house_w20c_1929_134"
+	dynasty = 1300000334
+}
+
+house_w20c_1929_135 = {
+	name = "house_w20c_1929_135"
+	dynasty = 1300000335
+}
+
+house_w20c_1929_136 = {
+	name = "house_w20c_1929_136"
+	dynasty = 1300000336
+}
+
+house_w20c_1929_137 = {
+	name = "house_w20c_1929_137"
+	dynasty = 1300000337
+}
+
+house_w20c_1929_138 = {
+	name = "house_w20c_1929_138"
+	dynasty = 1300000338
+}
+
+house_w20c_1929_139 = {
+	name = "house_w20c_1929_139"
+	dynasty = 1300000339
+}
+
+house_w20c_1929_140 = {
+	name = "house_w20c_1929_140"
+	dynasty = 1300000340
+}
+
+house_w20c_1929_141 = {
+	name = "house_w20c_1929_141"
+	dynasty = 1300000341
+}
+
+house_w20c_1929_142 = {
+	name = "house_w20c_1929_142"
+	dynasty = 1300000342
+}
+
+house_w20c_1929_143 = {
+	name = "house_w20c_1929_143"
+	dynasty = 1300000343
+}
+
+house_w20c_1929_144 = {
+	name = "house_w20c_1929_144"
+	dynasty = 1300000344
+}
+
+house_w20c_1929_145 = {
+	name = "house_w20c_1929_145"
+	dynasty = 1300000345
+}
+
+house_w20c_1929_147 = {
+	name = "house_w20c_1929_147"
+	dynasty = 1300000347
+}
+
+house_w20c_1929_148 = {
+	name = "house_w20c_1929_148"
+	dynasty = 1300000348
+}
+
+house_w20c_1929_149 = {
+	name = "house_w20c_1929_149"
+	dynasty = 1300000349
+}
+
+house_w20c_1929_150 = {
+	name = "house_w20c_1929_150"
+	dynasty = 1300000350
+}
+
+house_w20c_1929_151 = {
+	name = "house_w20c_1929_151"
+	dynasty = 1300000351
+}
+
+house_w20c_1929_153 = {
+	name = "house_w20c_1929_153"
+	dynasty = 1300000353
+}
+
+house_w20c_1929_154 = {
+	name = "house_w20c_1929_154"
+	dynasty = 1300000354
+}
+
+house_w20c_1929_155 = {
+	name = "house_w20c_1929_155"
+	dynasty = 1300000355
+}
+
+house_w20c_1929_156 = {
+	name = "house_w20c_1929_156"
+	dynasty = 1300000356
+}
+
+house_w20c_1929_157 = {
+	name = "house_w20c_1929_157"
+	dynasty = 1300000357
+}
+
+house_w20c_1929_158 = {
+	name = "house_w20c_1929_158"
+	dynasty = 1300000358
+}
+
+house_w20c_1929_159 = {
+	name = "house_w20c_1929_159"
+	dynasty = 1300000359
+}
+
+house_w20c_1929_160 = {
+	name = "house_w20c_1929_160"
+	dynasty = 1300000360
+}
+
+house_w20c_1929_161 = {
+	name = "house_w20c_1929_161"
+	dynasty = 1300000361
+}
+
+house_w20c_1929_163 = {
+	name = "house_w20c_1929_163"
+	dynasty = 1300000363
+}
+
+house_w20c_1929_164 = {
+	name = "house_w20c_1929_164"
+	dynasty = 1300000364
+}
+
+house_w20c_1929_165 = {
+	name = "house_w20c_1929_165"
+	dynasty = 1300000365
+}
+
+house_w20c_1929_166 = {
+	name = "house_w20c_1929_166"
+	dynasty = 1300000366
+}
+
+house_w20c_1929_168 = {
+	name = "house_w20c_1929_168"
+	dynasty = 1300000368
+}
+
+house_w20c_1929_169 = {
+	name = "house_w20c_1929_169"
+	dynasty = 1300000369
+}
+
+house_w20c_1929_170 = {
+	name = "house_w20c_1929_170"
+	dynasty = 1300000370
+}
+
+house_w20c_1929_171 = {
+	name = "house_w20c_1929_171"
+	dynasty = 1300000371
+}
+
+house_w20c_1929_172 = {
+	name = "house_w20c_1929_172"
+	dynasty = 1300000372
+}
+
+house_w20c_1929_173 = {
+	name = "house_w20c_1929_173"
+	dynasty = 1300000373
+}
+
+house_w20c_1929_174 = {
+	name = "house_w20c_1929_174"
+	dynasty = 1300000374
+}
+
+house_w20c_1929_175 = {
+	name = "house_w20c_1929_175"
+	dynasty = 1300000375
+}
+
+house_w20c_1929_176 = {
+	name = "house_w20c_1929_176"
+	dynasty = 1300000376
+}
+
+house_w20c_1929_177 = {
+	name = "house_w20c_1929_177"
+	dynasty = 1300000377
+}
+
+house_w20c_1929_178 = {
+	name = "house_w20c_1929_178"
+	dynasty = 1300000378
+}
+
+house_w20c_1929_179 = {
+	name = "house_w20c_1929_179"
+	dynasty = 1300000379
+}
+
+house_w20c_1929_180 = {
+	name = "house_w20c_1929_180"
+	dynasty = 1300000380
+}
+
+house_w20c_1929_181 = {
+	name = "house_w20c_1929_181"
+	dynasty = 1300000381
+}
+
+house_w20c_1929_182 = {
+	name = "house_w20c_1929_182"
+	dynasty = 1300000382
+}
+
+house_w20c_1929_184 = {
+	name = "house_w20c_1929_184"
+	dynasty = 1300000384
+}
+
+house_w20c_1929_185 = {
+	name = "house_w20c_1929_185"
+	dynasty = 1300000385
+}
+
+house_w20c_1929_186 = {
+	name = "house_w20c_1929_186"
+	dynasty = 1300000386
+}
+
+house_w20c_1929_188 = {
+	name = "house_w20c_1929_188"
+	dynasty = 1300000388
+}
+
+house_w20c_1929_189 = {
+	name = "house_w20c_1929_189"
+	dynasty = 1300000389
+}
+
+house_w20c_1929_190 = {
+	name = "house_w20c_1929_190"
+	dynasty = 1300000390
+}
+
+house_w20c_1929_191 = {
+	name = "house_w20c_1929_191"
+	dynasty = 1300000391
+}
+
+house_w20c_1929_192 = {
+	name = "house_w20c_1929_192"
+	dynasty = 1300000392
+}
+
+house_w20c_1929_193 = {
+	name = "house_w20c_1929_193"
+	dynasty = 1300000393
+}
+
+house_w20c_1929_194 = {
+	name = "house_w20c_1929_194"
+	dynasty = 1300000394
+}
+
+house_w20c_1929_195 = {
+	name = "house_w20c_1929_195"
+	dynasty = 1300000395
+}
+
+house_w20c_1929_196 = {
+	name = "house_w20c_1929_196"
+	dynasty = 1300000396
+}
+
+house_w20c_1929_197 = {
+	name = "house_w20c_1929_197"
+	dynasty = 1300000397
+}
+
+house_w20c_1929_198 = {
+	name = "house_w20c_1929_198"
+	dynasty = 1300000398
+}
+
+house_w20c_1929_199 = {
+	name = "house_w20c_1929_199"
+	dynasty = 1300000399
+}
+
+house_w20c_1929_200 = {
+	name = "house_w20c_1929_200"
+	dynasty = 1300000400
+}
+
+house_w20c_hanover = {
+	name = "house_w20c_hanover"
+	dynasty = 1300011001
+}
+
+house_w20c_scg_british = {
+	name = "house_w20c_scg_british"
+	dynasty = 1300011002
+}
+
+house_w20c_scg_belgian = {
+	name = "house_w20c_scg_belgian"
+	dynasty = 1300011002
+}
+
+house_w20c_scg_bulgarian = {
+	name = "house_w20c_scg_bulgarian"
+	dynasty = 1300011002
+}
+
+house_w20c_glucksburg_danish = {
+	name = "house_w20c_glucksburg_danish"
+	dynasty = 1300011003
+}
+
+house_w20c_glucksburg_greek = {
+	name = "house_w20c_glucksburg_greek"
+	dynasty = 1300011003
+}
+
+house_w20c_glucksburg_norwegian = {
+	name = "house_w20c_glucksburg_norwegian"
+	dynasty = 1300011003
+}
+
+house_w20c_bernadotte = {
+	name = "house_w20c_bernadotte"
+	dynasty = 1300011004
+}
+
+house_w20c_hohenzollern = {
+	name = "house_w20c_hohenzollern"
+	dynasty = 1300011005
+}
+
+house_w20c_habsburg_lorraine = {
+	name = "house_w20c_habsburg_lorraine"
+	dynasty = 1300011006
+}
+
+house_w20c_wittelsbach = {
+	name = "house_w20c_wittelsbach"
+	dynasty = 1300011007
+}
+
+house_w20c_bourbon_spain = {
+	name = "house_w20c_bourbon_spain"
+	dynasty = 1300011008
+}
+
+house_w20c_braganza = {
+	name = "house_w20c_braganza"
+	dynasty = 1300011009
+}
+
+house_w20c_orange_nassau = {
+	name = "house_w20c_orange_nassau"
+	dynasty = 1300011010
+}
+
+house_w20c_nassau_weilburg = {
+	name = "house_w20c_nassau_weilburg"
+	dynasty = 1300011011
+}
+
+house_w20c_grimaldi = {
+	name = "house_w20c_grimaldi"
+	dynasty = 1300011012
+}
+
+house_w20c_romanov = {
+	name = "house_w20c_romanov"
+	dynasty = 1300011013
+}
+
+house_w20c_yamato = {
+	name = "house_w20c_yamato"
+	dynasty = 1300011014
+}
+
+house_w20c_yi = {
+	name = "house_w20c_yi"
+	dynasty = 1300011015
+}
+
+house_w20c_aisin_gioro = {
+	name = "house_w20c_aisin_gioro"
+	dynasty = 1300011016
+}
+
+house_w20c_muhammad_ali = {
+	name = "house_w20c_muhammad_ali"
+	dynasty = 1300011017
+}
+
+house_w20c_alaouite = {
+	name = "house_w20c_alaouite"
+	dynasty = 1300011018
+}
+
+house_w20c_osman = {
+	name = "house_w20c_osman"
+	dynasty = 1300011019
+}
+
+house_w20c_qajar = {
+	name = "house_w20c_qajar"
+	dynasty = 1300011020
+}
+
+house_w20c_pahlavi = {
+	name = "house_w20c_pahlavi"
+	dynasty = 1300011021
+}
+
+house_w20c_solomonic = {
+	name = "house_w20c_solomonic"
+	dynasty = 1300011022
+}
+
+house_w20c_chakri = {
+	name = "house_w20c_chakri"
+	dynasty = 1300011023
+}
+
+house_w20c_obrenovic = {
+	name = "house_w20c_obrenovic"
+	dynasty = 1300011024
+}
+
+house_w20c_karadjordjevic = {
+	name = "house_w20c_karadjordjevic"
+	dynasty = 1300011025
+}
+
+house_w20c_hohenzollern_sig = {
+	name = "house_w20c_hohenzollern_sig"
+	dynasty = 1300011026
+}
+
+house_w20c_hashemite = {
+	name = "house_w20c_hashemite"
+	dynasty = 1300011027
+}
+
+house_w20c_saud = {
+	name = "house_w20c_saud"
+	dynasty = 1300011028
+}
+
+house_w20c_barakzai = {
+	name = "house_w20c_barakzai"
+	dynasty = 1300011029
+}
+
+house_w20c_wadiyar = {
+	name = "house_w20c_wadiyar"
+	dynasty = 1300011030
+}
+
+house_w20c_asaf_jahi = {
+	name = "house_w20c_asaf_jahi"
+	dynasty = 1300011031
+}
+
+house_w20c_dogra = {
+	name = "house_w20c_dogra"
+	dynasty = 1300011032
+}
+
+house_w20c_tupou = {
+	name = "house_w20c_tupou"
+	dynasty = 1300011033
+}
+
+house_w20c_bolkiah = {
+	name = "house_w20c_bolkiah"
+	dynasty = 1300011034
+}
+
+house_w20c_sisowath = {
+	name = "house_w20c_sisowath"
+	dynasty = 1300011035
+}
+
+house_w20c_khun_lo = {
+	name = "house_w20c_khun_lo"
+	dynasty = 1300011036
+}
+
+house_w20c_kountouriotis = {
+	name = "house_w20c_kountouriotis"
+	dynasty = 1300011037
+}
+
+house_w20c_nehrus = {
+	name = "house_w20c_nehrus"
+	dynasty = 1300011038
+}
+
+house_w20c_chamberlains = {
+	name = "house_w20c_chamberlains"
+	dynasty = 1300011039
+}
+
+house_w20c_soong = {
+	name = "house_w20c_soong"
+	dynasty = 1300011040
+}
+
+house_w20c_miklas = {
+	name = "house_w20c_miklas"
+	dynasty = 1300011042
+}
+
+house_w20c_sun = {
+	name = "house_w20c_sun"
+	dynasty = 1300011043
+}
+
+house_w20c_nguyen = {
+	name = "house_w20c_nguyen"
+	dynasty = 1300011044
+}
+
+house_w20c_yehe_nara = {
+	name = "house_w20c_yehe_nara"
+	dynasty = 1300011045
+}
+
+house_w20c_teck = {
+	name = "house_w20c_teck"
+	dynasty = 1300011046
+}
+
+house_w20c_hesse_kassel = {
+	name = "house_w20c_hesse_kassel"
+	dynasty = 1300011047
+}
+
+house_w20c_wurttemberg = {
+	name = "house_w20c_wurttemberg"
+	dynasty = 1300011048
+}
+
+house_w20c_liechtenstein = {
+	name = "house_w20c_liechtenstein"
+	dynasty = 1300011049
+}
+
+house_w20c_savoy = {
+	name = "house_w20c_savoy"
+	dynasty = 1300011050
+}
+
+house_w20c_zogu = {
+	name = "house_w20c_zogu"
+	dynasty = 1300011051
+}
+
+house_w20c_johor = {
+	name = "house_w20c_johor"
+	dynasty = 1300011052
+}
+
+house_w20c_hamidaddin = {
+	name = "house_w20c_hamidaddin"
+	dynasty = 1300011053
+}
+
+house_w20c_al_busaid = {
+	name = "house_w20c_al_busaid"
+	dynasty = 1300011054
+}
+
+house_w20c_toptani = {
+	name = "house_w20c_toptani"
+	dynasty = 1300011055
+}
+
+house_w20c_haab = {
+	name = "house_w20c_haab"
+	dynasty = 1300000500
+}
+
+house_w20c_norodom = {
+	name = "house_w20c_norodom"
+	dynasty = 1300000505
+}
+
+house_w20c_held = {
+	name = "house_w20c_held"
+	dynasty = 1300000506
+}
+
+house_w20c_bolz = {
+	name = "house_w20c_bolz"
+	dynasty = 1300000507
+}
+
+house_w20c_windsor_british = {
+	name = "house_w20c_windsor_british"
+	dynasty = 1300011002
+}
+
+house_w20c_hesse_darmstadt = {
+	name = "house_w20c_hesse_darmstadt"
+	dynasty = 1300011056
+}
+
+house_w20c_battenberg = {
+	name = "house_w20c_battenberg"
+	dynasty = 1300011057
+}
+
+house_w20c_schleswig_holstein = {
+	name = "house_w20c_schleswig_holstein"
+	dynasty = 1300011058
+}
+
+house_w20c_campbell_argyll = {
+	name = "house_w20c_campbell_argyll"
+	dynasty = 1300011059
+}
+
+house_w20c_duff_fife = {
+	name = "house_w20c_duff_fife"
+	dynasty = 1300011060
+}
+
+house_w20c_hohenlohe_langenburg = {
+	name = "house_w20c_hohenlohe_langenburg"
+	dynasty = 1300011061
+}
+
+house_w20c_saxe_meiningen = {
+	name = "house_w20c_saxe_meiningen"
+	dynasty = 1300011062
+}
+
+house_w20c_schaumburg_lippe = {
+	name = "house_w20c_schaumburg_lippe"
+	dynasty = 1300011063
+}
+
+house_w20c_waldeck = {
+	name = "house_w20c_waldeck"
+	dynasty = 1300011064
+}
+
+house_w20c_lascelles = {
+	name = "house_w20c_lascelles"
+	dynasty = 1300011065
+}
+
+house_w20c_bowes_lyon = {
+	name = "house_w20c_bowes_lyon"
+	dynasty = 1300011066
+}
+
+house_w20c_cavendish_bentinck = {
+	name = "house_w20c_cavendish_bentinck"
+	dynasty = 1300011067
+}
+
+house_w20c_saxe_gotha_altenburg = {
+	name = "house_w20c_saxe_gotha_altenburg"
+	dynasty = 1300011068
+}
+
+house_w20c_ramsay = {
+	name = "house_w20c_ramsay"
+	dynasty = 1300011069
+}
+
+house_w20c_carnegie = {
+	name = "house_w20c_carnegie"
+	dynasty = 1300011070
+}
+
+house_w20c_denison = {
+	name = "house_w20c_denison"
+	dynasty = 1300011071
+}
+
+house_w20c_mountbatten = {
+	name = "house_w20c_mountbatten"
+	dynasty = 1300011057
+}
+
+house_w20c_scg_german = {
+	name = "house_w20c_scg_german"
+	dynasty = 1300011002
+}
+
+house_w20c_scg_saalfeld = {
+	name = "house_w20c_scg_saalfeld"
+	dynasty = 1300011002
+}
+
+house_w20c_ashley = {
+	name = "house_w20c_ashley"
+	dynasty = 1300011072
+}
+
+house_w20c_de_torby = {
+	name = "house_w20c_de_torby"
+	dynasty = 1300011073
+}
+
+house_w20c_hohenberg = {
+	name = "house_w20c_hohenberg"
+	dynasty = 1300011074
+}
+
+house_w20c_chotek = {
+	name = "house_w20c_chotek"
+	dynasty = 1300011075
+}
+
+house_w20c_bourbon_parma = {
+	name = "house_w20c_bourbon_parma"
+	dynasty = 1300011076
+}
+
+house_w20c_bourbon_two_sicilies = {
+	name = "house_w20c_bourbon_two_sicilies"
+	dynasty = 1300011077
+}
+
+house_w20c_wettin_albertine = {
+	name = "house_w20c_wettin_albertine"
+	dynasty = 1300011078
+}
+
+house_w20c_burg = {
+	name = "house_w20c_burg"
+	dynasty = 1300011079
+}
+
+house_w20c_oldenburg = {
+	name = "house_w20c_oldenburg"
+	dynasty = 1300011080
+}
+
+house_w20c_kulikovsky = {
+	name = "house_w20c_kulikovsky"
+	dynasty = 1300011081
+}
+
+house_w20c_brasov = {
+	name = "house_w20c_brasov"
+	dynasty = 1300011082
+}
+
+house_w20c_zahringen = {
+	name = "house_w20c_zahringen"
+	dynasty = 1300011083
+}
+
+house_w20c_hohenlohe_waldenburg = {
+	name = "house_w20c_hohenlohe_waldenburg"
+	dynasty = 1300011084
+}
+
+house_w20c_czuber = {
+	name = "house_w20c_czuber"
+	dynasty = 1300011085
+}
+
+house_w20c_cheremetevskaya = {
+	name = "house_w20c_cheremetevskaya"
+	dynasty = 1300011086
+}
+
+house_w20c_habsburg_tuscany = {
+	name = "house_w20c_habsburg_tuscany"
+	dynasty = 1300011006
+}
+
+house_w20c_mecklenburg_schwerin = {
+	name = "house_w20c_mecklenburg_schwerin"
+	dynasty = 1300011087
+}
+
+house_w20c_karnovich = {
+	name = "house_w20c_karnovich"
+	dynasty = 1300011088
+}
+
+house_w20c_paley = {
+	name = "house_w20c_paley"
+	dynasty = 1300011089
+}

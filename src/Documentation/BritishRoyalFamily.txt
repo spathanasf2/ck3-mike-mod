@@ -1,0 +1,47 @@
+﻿THE WARS OF THE 20TH CENTURY
+BRITISH ROYAL FAMILY — IMPLEMENTATION RECORD
+Version: 0.1.13
+
+SCOPE
+The mod now contains the full nine-child generation of Queen Victoria and Prince Albert, their spouses, and the close descendants needed to connect the British royal family across the 1901 and 1929 starts. George V’s full household is linked, including Princess Elizabeth at the 1929 start. The Mountbatten and Greek royal branches connect through Princess Alice of Battenberg to Prince Philip. Victoria Eugenie’s Spanish Bourbon family is included as a related branch. These are in-world historical characters, not bookmark selectors.
+
+LONDON CAPITAL
+The supplied vanilla landed-title tree defines e_britannia with capital = c_middlesex; c_middlesex contains b_london (province 1527). The mod’s title history now gives c_middlesex and b_london to Queen Victoria on 1901-01-01 and to George V on 1929-01-01. The county and barony ownership therefore agree with the designated London capital at both starts.
+
+APPEARANCE AND HISTORY
+Existing royal character profiles and any prior appearance data were left untouched; no DNA or cosmetic overrides were added. The supplied character history has no explicit DNA payload for these royal profiles, so there was no custom DNA string to copy or inherit. The 115 new relatives also have no custom DNA and will use CK3’s regular appearance generation, so visible family resemblance is not guaranteed. New records have explicit birth/death dates, gender, culture, Faith, house, and available parent/spouse links. Random trait generation is disabled for these records rather than inventing personality traits or skills.
+
+THE VICTORIAN GENERATION
+Queen Victoria (1300000190) and Prince Albert (1300000440) are linked to their parents and all nine children:
+- Victoria, Princess Royal (1300000417) and Friedrich III (1300000416): Wilhelm II, Charlotte, Prince Henry, Sigismund, Victoria, Waldemar, Sophie, and Margaret.
+- Edward VII (1300000054) and Alexandra of Denmark (1300000407): Albert Victor, George V, Louise, Victoria, and Maud.
+- Alice, Grand Duchess of Hesse (1300000512) and Louis IV (1300000513): Victoria of Hesse, Elisabeth Feodorovna, Irene, Ernest Louis, Friedrich, Alexandra Feodorovna, and Marie. Ernest Louis and Victoria Melita had a daughter, Elisabeth of Hesse (1300000601), alive on 1901-01-01 and deceased in 1903.
+- Alfred, Duke of Edinburgh (1300000524) and Marie Alexandrovna (1300000525): Alfred, Marie of Edinburgh, Victoria Melita, Alexandra, and Beatrice.
+- Helena (1300000529) and Christian of Schleswig-Holstein (1300000530): Christian Victor, Albert, Helena Victoria, and Marie Louise.
+- Louise, Duchess of Argyll (1300000535) and John Campbell (1300000536): no children.
+- Arthur, Duke of Connaught (1300000537) and Louise Margaret of Prussia (1300000538): Margaret, Arthur, and Patricia.
+- Leopold, Duke of Albany (1300000543) and Helen of Waldeck and Pyrmont (1300000544): Alice and Charles Edward.
+- Beatrice (1300000547) and Henry of Battenberg (1300000548): Alexander, Victoria Eugenie, Leopold, and Maurice.
+
+GEORGE V AND THE BRITISH SUCCESSION
+Edward VII’s eldest son Albert Victor died before the 1901 start. George V (1300000259) and Mary of Teck (1300000446) are the parents of Edward, Albert, Mary, Henry, George, and John. Mary’s parents, Francis, Duke of Teck and Mary Adelaide of Cambridge, are linked. Albert married Elizabeth Bowes-Lyon (1300000568); their daughter Princess Elizabeth of York (1300000571) was alive on 1929-01-01. Princess Mary married Henry Lascelles (1300000566); their sons George and Gerald Lascelles are both included. Elizabeth’s Bowes-Lyon parents are linked.
+
+The Crown succession dates remain separate from the broader family tree: Victoria reigns at the 1901 start and dies on 1901-01-22, when Albert Edward becomes Edward VII. At the 1901 start George is Duke of York; he becomes Duke of Cornwall and York on 1901-01-22, Prince of Wales on 1901-11-09, and George V on 1910-05-06. Mary is Duchess of Cornwall and York from 1901-01-22, Princess of Wales from 1901-11-09, and Queen from 1910-05-06. At the 1929 start, Edward is Prince of Wales and heir apparent, Albert is Duke of York, and Henry is Duke of Gloucester. George V’s British house label changes from Saxe-Coburg-Gotha to Windsor on 1917-07-17. His children’s house labels are also dated to Windsor from that date.
+
+THE BATTENBERG AND MOUNTBATTEN BRANCH
+Louis of Battenberg (1300000515) and Victoria of Hesse (1300000514) are parents of Alice (1300000573), Louise (1300000614), George (1300000615), and Louis (1300000619). Their parents, Alexander of Hesse and Julia Hauke, are linked to Louis and Henry of Battenberg. Louise married Crown Prince Gustaf Adolf of Sweden in 1923; they had no children. George married Nadejda de Torby; their children are Tatiana and David. Louis married Edwina Ashley; their daughters are Patricia and Pamela. The Battenberg branch adopted the Mountbatten name in 1917. Pamela was born on 1929-04-19, after the 1929-01-01 bookmark date, and appears only after time advances.
+
+Alice of Battenberg married Prince Andrew of Greece and Denmark. Their children are Margarita, Theodora, Cecilie, Sophie, and Philip. Philip’s parents and all four older sisters are linked. Through his mother Alice, Philip is a great-grandson of Queen Victoria.
+
+RELATED SPANISH BRANCH
+Victoria Eugenie (1300000550), a granddaughter of Queen Victoria, remained in her birth House of Battenberg and became Catholic before her 1906 marriage to Alfonso XIII (1300000014). Their six surviving children are Alfonso, Jaime, Beatriz, Maria Cristina, Juan, and Gonzalo. Fernando was stillborn on 1910-05-21 and is noted here rather than created as a living character. At the 1929 start Jaime is Infante Jaime and Juan is Infante Juan; Jaime’s Duke of Segovia name is dated from 1933, and Juan’s Count of Barcelona name from 1941.
+
+DATE AND HOUSE NOTES
+- The Saxe-Coburg-Saalfeld house name changes to Saxe-Coburg-Gotha on 1826-11-12 for Victoria Duchess of Kent and Ernest I.
+- Maud is Princess Maud of Denmark before becoming Queen Maud of Norway in November 1905. Louise is Duchess of Fife before Edward VII creates her Princess Royal on 1905-11-09.
+- Ernest Louis and Victoria Melita’s marriage is active on 1901-01-01 and removed on 1901-12-21; it is therefore absent by 1929.
+- Victoria Eugenie remains Battenberg by birth after marrying into the Spanish Bourbon family; her children are Bourbon.
+- The four sisters of Philip are already born by the 1929 start and appear as non-selectable family members.
+
+IMPLEMENTATION BOUNDARY
+The added relatives receive no landed titles or bookmark slots. The only title-history change in this pass is to make London the personal capital holding of Victoria and George V at the two starts. No other British title holders, vassal links, province ownership, borders, or bookmark selectors were changed. CK3 could not be launched in the workspace, so the family tree, capital UI, and title panels still need an in-game visual check.

@@ -1,0 +1,240 @@
+﻿Nations of the World, 1901
+
+Scope: a curated shortlist of 20 major Old World states and political administrations at the start of 1 January 1901. The Americas are excluded. This is a project shortlist based on population, imperial reach, military/diplomatic weight, and regional importance, not a precise numerical ranking. British India is included as a major colonial administration, not as a sovereign state.
+
+Leader means the head of government or effective political executive on the date. If the head of state is different, that person is identified in parentheses. Monarch names the monarch or imperial sovereign. CK3 equivalents are proposals for mod design, not implemented title or government IDs.
+
+
+AUSTRIA-HUNGARY
+
+Government Type: Dual monarchy with constitutional institutions in both the Austrian and Hungarian halves.
+
+Proposed CK3 Equivalent: Custom Dual Constitutional Monarchy, represented by one imperial political structure with distinct Austrian and Hungarian administration.
+
+Leader: Ernest von Koerber (Austrian Minister-President); Kálmán Széll (Hungarian Prime Minister).
+
+Monarch: Franz Joseph I, Emperor of Austria and King of Hungary.
+
+
+BELGIUM
+
+Government Type: Parliamentary constitutional monarchy.
+
+Proposed CK3 Equivalent: Custom Constitutional Monarchy.
+
+Leader: Paul de Smet de Naeyer (Prime Minister).
+
+Monarch: Leopold II.
+
+
+BRITISH INDIA
+
+Government Type: British Crown colonial administration (the British Raj), with princely states retaining varied internal autonomy.
+
+Proposed CK3 Equivalent: Custom Colonial Administration subordinate to the British imperial title; distinguish directly administered provinces from princely states.
+
+Leader: George Nathaniel Curzon, Lord Curzon (Viceroy and Governor-General of India).
+
+Monarch: Queen Victoria (Empress of India).
+
+
+CHINA (QING EMPIRE)
+
+Government Type: Hereditary imperial monarchy with autocratic court government; Empress Dowager Cixi exercised decisive de facto influence while the Guangxu Emperor remained the formal sovereign.
+
+Proposed CK3 Equivalent: Custom Imperial Monarchy or Roads to Power Administrative Government if that DLC mechanic is deliberately used.
+
+Leader: Empress Dowager Cixi (de facto political leader).
+
+Monarch: Guangxu Emperor.
+
+
+ETHIOPIAN EMPIRE
+
+Government Type: Hereditary imperial monarchy with highly centralized personal rule.
+
+Proposed CK3 Equivalent: Custom Imperial Monarchy, using a base-game government unless a DLC-specific system is intentionally selected.
+
+Leader: Menelik II (Emperor).
+
+Monarch: Menelik II.
+
+
+FRANCE
+
+Government Type: Parliamentary republic (French Third Republic).
+
+Proposed CK3 Equivalent: Custom Parliamentary Republic; Silk & Silver republic mechanics are optional and should be adapted only if they fit the period.
+
+Leader: Pierre Waldeck-Rousseau (President of the Council of Ministers).
+
+Monarch: Not applicable (republic).
+
+
+GERMAN EMPIRE
+
+Government Type: Federal constitutional monarchy with a powerful imperial executive and a national parliament.
+
+Proposed CK3 Equivalent: Custom Federal Constitutional Monarchy at empire rank.
+
+Leader: Bernhard von Bülow (Chancellor).
+
+Monarch: Wilhelm II (German Emperor).
+
+
+ITALY
+
+Government Type: Parliamentary constitutional monarchy (Kingdom of Italy).
+
+Proposed CK3 Equivalent: Custom Constitutional Monarchy.
+
+Leader: Giuseppe Saracco (President of the Council of Ministers / Prime Minister).
+
+Monarch: Victor Emmanuel III.
+
+
+JAPAN (EMPIRE OF JAPAN)
+
+Government Type: Constitutional monarchy under the Meiji Constitution, with a strong imperial and oligarchic executive.
+
+Proposed CK3 Equivalent: Custom Constitutional Monarchy with an imperial title.
+
+Leader: Itō Hirobumi (Prime Minister).
+
+Monarch: Emperor Meiji (Mutsuhito).
+
+
+KOREAN EMPIRE
+
+Government Type: Hereditary imperial monarchy with strong personal rule by the emperor.
+
+Proposed CK3 Equivalent: Custom Absolute Monarchy.
+
+Leader: Gojong (Emperor and effective executive ruler).
+
+Monarch: Emperor Gojong.
+
+
+NETHERLANDS
+
+Government Type: Parliamentary constitutional monarchy.
+
+Proposed CK3 Equivalent: Custom Constitutional Monarchy.
+
+Leader: Nicolaas Pierson (Chairman of the Council of Ministers / Prime Minister).
+
+Monarch: Queen Wilhelmina.
+
+
+OTTOMAN EMPIRE
+
+Government Type: Sultanate with centralized, autocratic imperial government.
+
+Proposed CK3 Equivalent: Custom Sultanate or Roads to Power Administrative Government if the DLC-specific system is deliberately used.
+
+Leader: Mehmed Said Pasha (Grand Vizier).
+
+Monarch: Sultan Abdulhamid II.
+
+
+PERSIA (QAJAR STATE)
+
+Government Type: Qajar hereditary monarchy with strongly autocratic royal government.
+
+Proposed CK3 Equivalent: Custom Absolute Monarchy.
+
+Leader: Mirza Ali Asghar Khan Amin al-Soltan (Prime Minister / Grand Vizier).
+
+Monarch: Mozaffar al-Din Shah Qajar.
+
+
+PORTUGAL
+
+Government Type: Parliamentary constitutional monarchy.
+
+Proposed CK3 Equivalent: Custom Constitutional Monarchy.
+
+Leader: Ernesto Hintze Ribeiro (President of the Council of Ministers / Prime Minister).
+
+Monarch: Carlos I.
+
+
+ROMANIA
+
+Government Type: Parliamentary constitutional monarchy.
+
+Proposed CK3 Equivalent: Custom Constitutional Monarchy.
+
+Leader: Petre P. Carp (Prime Minister).
+
+Monarch: Carol I.
+
+
+RUSSIA (RUSSIAN EMPIRE)
+
+Government Type: Autocratic hereditary monarchy; the emperor held supreme executive authority.
+
+Proposed CK3 Equivalent: Custom Absolute Monarchy using a base-game government.
+
+Leader: Nicholas II (Emperor and head of government).
+
+Monarch: Nicholas II.
+
+
+SIAM
+
+Government Type: Absolute monarchy undergoing centralized administrative reform.
+
+Proposed CK3 Equivalent: Custom Absolute Monarchy.
+
+Leader: Chulalongkorn (King and effective executive ruler).
+
+Monarch: Chulalongkorn (Rama V).
+
+
+SPAIN
+
+Government Type: Constitutional monarchy under the Restoration political system.
+
+Proposed CK3 Equivalent: Custom Constitutional Monarchy.
+
+Leader: Marcelo Azcárraga Palmero (President of the Council of Ministers / Prime Minister).
+
+Monarch: Alfonso XIII.
+
+
+SWEDEN-NORWAY
+
+Government Type: Union of two constitutional monarchies, each with its own parliament and government.
+
+Proposed CK3 Equivalent: Custom Dual Constitutional Monarchy with separate national administrations.
+
+Leader: Fredrik von Otter (Swedish Prime Minister); Johannes Steen (Norwegian Prime Minister).
+
+Monarch: Oscar II (King of Sweden and Norway).
+
+
+UNITED KINGDOM
+
+Government Type: Parliamentary constitutional monarchy.
+
+Proposed CK3 Equivalent: Custom Parliamentary Constitutional Monarchy.
+
+Leader: Robert Gascoyne-Cecil, 3rd Marquess of Salisbury (Prime Minister).
+
+Monarch: Queen Victoria.
+
+
+SOURCE NOTES
+
+The officeholders above are recorded for the start of 1 January 1901, not for any later point in the year. Historical office dates were cross-checked against chronological leader references; the sources below are starting points, not a substitute for the project's later title/province audit. Government labels summarize real institutions. CK3 equivalents are proposals.
+
+[S1] Rulers.org, chronological heads of state and government: https://www.rulers.org/
+[S2] WorldStatesmen.org, historical heads of state, governments, and territories: https://www.worldstatesmen.org/
+[S3] Cross-check of leaders appearing during 1901 (verify the exact date against office terms): https://slashyear.com/leaders/1901
+[S4] UK Government biography of George Nathaniel Curzon; Viceroy of India, 1899–1905: https://www.gov.uk/government/history/past-foreign-secretaries/george-curzon
+[S5] Norwegian Government history of Johannes Steen's second government, 1898–1902: https://www.regjeringen.no/en/the-government/previous-governments/regjeringer-siden-1814/historiske-regjeringer/governments-1814-1905/johannes-steens-second-government-1898--/id507080/
+[S6] Encyclopaedia Iranica, Amin al-Soltan's second tenure as prime minister, 1898–1903: https://www.iranicaonline.org/articles/atabak-e-azam/
+[S7] National Archives of the Netherlands, Pierson cabinet dates: https://www.nationaalarchief.nl/onderzoeken/index/nt00334/95020e25-1d2b-4402-974e-278f2049e189
+
+END OF NATIONS01

@@ -1,0 +1,1912 @@
+﻿bm_w20c_1901_europe_01 = {
+	start_date = 1901.1.1
+	is_playable = yes
+	group = bm_group_w20c_1901
+	requires_dlc_flag = roads_to_power
+	weight = { value = 99 }
+	recommended = yes
+	character = {
+		name = "bookmark_w20c_1901_007"
+		type = male
+		birth = 1817.07.24
+		title = d_luxembourg
+		history_id = 1300000007
+		government = feudal_government
+		culture = german
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 450 380 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_009"
+		type = male
+		birth = 1848.11.13
+		title = c_nf_w20c_1901_009
+		history_id = 1300000009
+		government = administrative_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 490 450 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_010"
+		type = male
+		birth = 1876.08.14
+		title = k_serbia
+		history_id = 1300000010
+		government = feudal_government
+		culture = serbian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 670 440 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_014"
+		type = male
+		birth = 1886.05.17
+		title = e_spain
+		history_id = 1300000014
+		government = feudal_government
+		culture = castilian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 390 520 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_033"
+		type = male
+		birth = 1849.05.03
+		title = c_nf_w20c_1901_033
+		history_id = 1300000033
+		government = administrative_government
+		culture = german
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 520 330 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1901_europe_02 = {
+	start_date = 1901.1.1
+	is_playable = yes
+	group = bm_group_w20c_1901
+	requires_dlc_flag = roads_to_power
+	weight = { value = 98 }
+	character = {
+		name = "bookmark_w20c_1901_040"
+		type = male
+		birth = 1863.09.28
+		title = k_portugal
+		history_id = 1300000040
+		government = feudal_government
+		culture = portuguese
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 300 500 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_043"
+		type = male
+		birth = 1818.04.08
+		title = k_denmark
+		history_id = 1300000043
+		government = feudal_government
+		culture = danish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 520 270 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_065"
+		type = male
+		birth = 1850.11.06
+		title = c_nf_w20c_1901_065
+		history_id = 1300000065
+		government = administrative_government
+		culture = hungarian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 580 380 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_063"
+		type = male
+		birth = 1849.11.07
+		title = c_nf_w20c_1901_063
+		history_id = 1300000063
+		government = administrative_government
+		culture = portuguese
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 314 488 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_067"
+		type = male
+		birth = 1861.02.26
+		title = k_bulgaria
+		history_id = 1300000067
+		government = feudal_government
+		culture = bulgarian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 700 450 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1901_europe_03 = {
+	start_date = 1901.1.1
+	is_playable = yes
+	group = bm_group_w20c_1901
+	requires_dlc_flag = roads_to_power
+	weight = { value = 97 }
+	character = {
+		name = "bookmark_w20c_1901_071"
+		type = male
+		birth = 1830.08.18
+		title = k_austria
+		history_id = 1300000071
+		government = feudal_government
+		culture = hungarian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 580 380 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_073"
+		type = male
+		birth = 1833.04.11
+		title = c_nf_w20c_1901_073
+		history_id = 1300000073
+		government = administrative_government
+		culture = swedish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 570 210 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_080"
+		type = male
+		birth = 1845.12.24
+		title = k_hellas
+		history_id = 1300000080
+		government = feudal_government
+		culture = greek
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 700 510 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_087"
+		type = male
+		birth = 1821.10.09
+		title = c_nf_w20c_1901_087
+		history_id = 1300000087
+		government = administrative_government
+		culture = italian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 530 480 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_095"
+		type = male
+		birth = 1842.11.11
+		title = c_nf_w20c_1901_095
+		history_id = 1300000095
+		government = administrative_government
+		culture = danish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 520 270 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1901_europe_04 = {
+	start_date = 1901.1.1
+	is_playable = yes
+	group = bm_group_w20c_1901
+	requires_dlc_flag = roads_to_power
+	weight = { value = 96 }
+	character = {
+		name = "bookmark_w20c_1901_113"
+		type = male
+		birth = 1840.10.05
+		title = c_nf_w20c_1901_113
+		history_id = 1300000113
+		government = administrative_government
+		culture = swabian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 500 420 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_112"
+		type = male
+		birth = 1827.08.22
+		title = c_nf_w20c_1901_112
+		history_id = 1300000112
+		government = administrative_government
+		culture = norwegian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 500 220 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_121"
+		type = male
+		birth = 1843.06.08
+		title = c_nf_w20c_1901_121
+		history_id = 1300000121
+		government = administrative_government
+		culture = hungarian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 630 410 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_130"
+		type = male
+		birth = 1835.04.09
+		title = k_lotharingia
+		history_id = 1300000130
+		government = feudal_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 430 360 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_137"
+		type = male
+		birth = 1832.09.24
+		title = c_nf_w20c_1901_137
+		history_id = 1300000137
+		government = administrative_government
+		culture = castilian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 390 520 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1901_europe_05 = {
+	start_date = 1901.1.1
+	is_playable = yes
+	group = bm_group_w20c_1901
+	requires_dlc_flag = roads_to_power
+	weight = { value = 95 }
+	character = {
+		name = "bookmark_w20c_1901_153"
+		type = male
+		birth = 1868.05.18
+		title = e_russia
+		history_id = 1300000153
+		government = feudal_government
+		culture = russian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 850 340 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_154"
+		type = male
+		birth = 1839.02.07
+		title = c_nf_w20c_1901_154
+		history_id = 1300000154
+		government = administrative_government
+		culture = dutch
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 460 330 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_155"
+		type = male
+		birth = 1829.01.21
+		title = k_sweden
+		history_id = 1300000155
+		government = feudal_government
+		culture = swedish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 570 210 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_156"
+		type = male
+		birth = 1848.04.27
+		title = k_bavaria
+		history_id = 1300000156
+		government = feudal_government
+		culture = bavarian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 540 380 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_158"
+		type = male
+		birth = 1843.05.13
+		title = c_nf_w20c_1901_158
+		history_id = 1300000158
+		government = administrative_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 430 360 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1901_europe_06 = {
+	start_date = 1901.1.1
+	is_playable = yes
+	group = bm_group_w20c_1901
+	requires_dlc_flag = roads_to_power
+	weight = { value = 94 }
+	character = {
+		name = "bookmark_w20c_1901_159"
+		type = male
+		birth = 1841.09.09
+		title = c_nf_w20c_1901_159
+		history_id = 1300000159
+		government = administrative_government
+		culture = german
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 450 380 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_164"
+		type = male
+		birth = 1837.06.28
+		title = c_nf_w20c_1901_164
+		history_id = 1300000164
+		government = administrative_government
+		culture = vlach
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 710 400 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_167"
+		type = male
+		birth = 1846.12.02
+		title = c_nf_w20c_1901_167
+		history_id = 1300000167
+		government = administrative_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 400 400 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_174"
+		type = male
+		birth = 1830.02.03
+		title = c_nf_w20c_1901_174
+		history_id = 1300000174
+		government = administrative_government
+		culture = english
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 250 300 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_189"
+		type = male
+		birth = 1869.11.11
+		title = e_italy
+		history_id = 1300000189
+		government = feudal_government
+		culture = italian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 530 480 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1901_europe_07 = {
+	start_date = 1901.1.1
+	is_playable = yes
+	group = bm_group_w20c_1901
+	requires_dlc_flag = roads_to_power
+	weight = { value = 93 }
+	character = {
+		name = "bookmark_w20c_1901_190"
+		type = female
+		birth = 1819.05.24
+		title = e_britannia
+		history_id = 1300000190
+		government = feudal_government
+		culture = english
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 250 300 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_193"
+		type = male
+		birth = 1859.01.27
+		title = e_germany
+		history_id = 1300000193
+		government = feudal_government
+		culture = german
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 520 330 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_194"
+		type = female
+		birth = 1880.08.31
+		title = k_frisia
+		history_id = 1300000194
+		government = feudal_government
+		culture = dutch
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 460 330 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_196"
+		type = male
+		birth = 1848.02.25
+		title = k_swabia
+		history_id = 1300000196
+		government = feudal_government
+		culture = swabian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 520 400 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_058"
+		type = male
+		birth = 1838.12.31
+		title = e_france
+		history_id = 1300000058
+		government = feudal_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 400 400 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1901_asia_01 = {
+	start_date = 1901.1.1
+	is_playable = yes
+	group = bm_group_w20c_1901
+	requires_dlc_flag = roads_to_power
+	weight = { value = 92 }
+	character = {
+		name = "bookmark_w20c_1901_044"
+		type = male
+		birth = 1853.09.20
+		title = k_siam
+		history_id = 1300000044
+		government = feudal_government
+		culture = tai
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1050 610 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_045"
+		type = male
+		birth = 1871.08.14
+		title = e_zhongyuan
+		history_id = 1300000403
+		government = feudal_government
+		culture = han
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1080 430 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_051"
+		type = male
+		birth = 1849.01.18
+		title = c_nf_w20c_1901_051
+		history_id = 1300000051
+		government = administrative_government
+		culture = english
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1270 770 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_081"
+		type = male
+		birth = 1859.01.11
+		title = c_nf_w20c_1901_081
+		history_id = 1300000081
+		government = administrative_government
+		culture = hindustani
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 900 560 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_084"
+		type = male
+		birth = 1874.07.18
+		title = c_nf_w20c_1901_084
+		history_id = 1300000084
+		government = administrative_government
+		culture = papuan
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1350 730 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1901_asia_02 = {
+	start_date = 1901.1.1
+	is_playable = yes
+	group = bm_group_w20c_1901
+	requires_dlc_flag = roads_to_power
+	weight = { value = 91 }
+	character = {
+		name = "bookmark_w20c_1901_090"
+		type = male
+		birth = 1852.09.08
+		title = e_goryeo
+		history_id = 1300000090
+		government = feudal_government
+		culture = goryeo
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1160 410 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_105"
+		type = male
+		birth = 1841.10.16
+		title = c_nf_w20c_1901_105
+		history_id = 1300000105
+		government = administrative_government
+		culture = japanese
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1220 440 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_145"
+		type = male
+		birth = 1852.11.03
+		title = e_japan
+		history_id = 1300000145
+		government = feudal_government
+		culture = japanese
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1234 428 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1901_middle_east_01 = {
+	start_date = 1901.1.1
+	is_playable = yes
+	group = bm_group_w20c_1901
+	requires_dlc_flag = roads_to_power
+	weight = { value = 90 }
+	character = {
+		name = "bookmark_w20c_1901_001"
+		type = male
+		birth = 1874.07.14
+		title = k_egypt
+		history_id = 1300000001
+		government = feudal_government
+		culture = egyptian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 760 540 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_002"
+		type = male
+		birth = 1878.02.24
+		title = k_maghreb
+		history_id = 1300000002
+		government = feudal_government
+		culture = maghrebi
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 470 540 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_004"
+		type = male
+		birth = 1842.09.21
+		title = k_ottoman
+		history_id = 1300000004
+		government = feudal_government
+		culture = turkish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 730 440 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_150"
+		type = male
+		birth = 1840.06.11
+		title = c_nf_w20c_1901_150
+		history_id = 1300000150
+		government = administrative_government
+		culture = egyptian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 774 528 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_151"
+		type = male
+		birth = 1853.03.23
+		title = e_persia
+		history_id = 1300000151
+		government = feudal_government
+		culture = persian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 830 460 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1901_africa_01 = {
+	start_date = 1901.1.1
+	is_playable = yes
+	group = bm_group_w20c_1901
+	requires_dlc_flag = roads_to_power
+	weight = { value = 89 }
+	character = {
+		name = "bookmark_w20c_1901_139"
+		type = male
+		birth = 1857.10.02
+		title = c_nf_w20c_1901_139
+		history_id = 1300000139
+		government = administrative_government
+		culture = dutch
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 700 760 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_146"
+		type = male
+		birth = 1844.08.17
+		title = e_abyssinia
+		history_id = 1300000146
+		government = feudal_government
+		culture = ethiopian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 820 670 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_161"
+		type = male
+		birth = 1825.10.10
+		title = c_nf_w20c_1901_161
+		history_id = 1300000161
+		government = administrative_government
+		culture = dutch
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 714 748 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_europe_01 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 99 }
+	character = {
+		name = "bookmark_w20c_1929_006"
+		type = male
+		birth = 1895.10.08
+		title = k_albania
+		history_id = 1300000206
+		government = feudal_government
+		culture = albanian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 680 470 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_008"
+		type = male
+		birth = 1875.04.08
+		title = k_lotharingia
+		history_id = 1300000208
+		government = feudal_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 430 360 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_009"
+		type = male
+		birth = 1888.12.16
+		title = k_serbia
+		history_id = 1300000209
+		government = feudal_government
+		culture = serbian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 670 440 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_010"
+		type = male
+		birth = 1855.04.09
+		title = k_hellas
+		history_id = 1300000401
+		government = feudal_government
+		culture = greek
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 700 510 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_011"
+		type = male
+		birth = 1886.05.17
+		title = e_spain
+		history_id = 1300000014
+		government = feudal_government
+		culture = castilian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 390 520 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_europe_02 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 98 }
+	character = {
+		name = "bookmark_w20c_1929_015"
+		type = male
+		birth = 1866.12.06
+		title = c_nf_w20c_1929_015
+		history_id = 1300000215
+		government = administrative_government
+		culture = bulgarian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 700 450 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_016"
+		type = male
+		birth = 1874.08.10
+		title = k_lithuania
+		history_id = 1300000216
+		government = feudal_government
+		culture = lithuanian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 700 330 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_017"
+		type = male
+		birth = 1873.04.15
+		title = c_nf_w20c_1929_017
+		history_id = 1300000217
+		government = administrative_government
+		culture = czech
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 600 360 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_020"
+		type = male
+		birth = 1862.09.19
+		title = c_nf_w20c_1929_020
+		history_id = 1300000220
+		government = administrative_government
+		culture = swedish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 570 210 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_022"
+		type = male
+		birth = 1886.03.22
+		title = k_esthonia
+		history_id = 1300000222
+		government = feudal_government
+		culture = estonian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 750 280 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_europe_03 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 97 }
+	character = {
+		name = "bookmark_w20c_1929_021"
+		type = male
+		birth = 1883.04.16
+		title = c_nf_w20c_1929_021
+		history_id = 1300000221
+		government = administrative_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 400 400 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_026"
+		type = male
+		birth = 1883.07.29
+		title = c_nf_w20c_1929_026
+		history_id = 1300000226
+		government = administrative_government
+		culture = italian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 530 480 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_029"
+		type = male
+		birth = 1894.01.30
+		title = k_bulgaria
+		history_id = 1300000229
+		government = feudal_government
+		culture = bulgarian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 700 450 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_036"
+		type = male
+		birth = 1870.09.26
+		title = k_denmark
+		history_id = 1300000236
+		government = feudal_government
+		culture = danish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 520 270 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_041"
+		type = male
+		birth = 1870.12.14
+		title = c_nf_w20c_1929_041
+		history_id = 1300000241
+		government = administrative_government
+		culture = dutch
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 460 330 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_europe_04 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 96 }
+	character = {
+		name = "bookmark_w20c_1929_045"
+		type = male
+		birth = 1864.08.23
+		title = c_nf_w20c_1929_045
+		history_id = 1300000245
+		government = administrative_government
+		culture = greek
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 700 510 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_055"
+		type = male
+		birth = 1866.01.03
+		title = c_nf_w20c_1929_055
+		history_id = 1300000255
+		government = administrative_government
+		culture = czech
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 600 360 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_057"
+		type = male
+		birth = 1863.08.01
+		title = e_france
+		history_id = 1300000257
+		government = feudal_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 400 400 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_059"
+		type = male
+		birth = 1865.06.03
+		title = e_britannia
+		history_id = 1300000259
+		government = feudal_government
+		culture = english
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 250 300 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_065"
+		type = male
+		birth = 1858.06.16
+		title = k_sweden
+		history_id = 1300000265
+		government = feudal_government
+		culture = swedish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 570 210 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_europe_05 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 95 }
+	character = {
+		name = "bookmark_w20c_1929_067"
+		type = male
+		birth = 1871.08.12
+		title = k_livonia
+		history_id = 1300000267
+		government = feudal_government
+		culture = latgalian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 730 310 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_069"
+		type = male
+		birth = 1872.08.03
+		title = k_norway
+		history_id = 1300000269
+		government = feudal_government
+		culture = norwegian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 500 220 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_071"
+		type = male
+		birth = 1870.07.28
+		title = c_nf_w20c_1929_071
+		history_id = 1300000271
+		government = administrative_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 430 360 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_073"
+		type = male
+		birth = 1876.05.18
+		title = c_nf_w20c_1929_073
+		history_id = 1300000273
+		government = administrative_government
+		culture = german
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 520 330 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_080"
+		type = male
+		birth = 1867.12.01
+		title = k_poland
+		history_id = 1300000280
+		government = feudal_government
+		culture = polish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 650 350 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_europe_06 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 94 }
+	character = {
+		name = "bookmark_w20c_1929_081"
+		type = male
+		birth = 1872.10.15
+		title = k_austria
+		history_id = 1300000402
+		government = administrative_government
+		culture = german
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 580 380 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_082"
+		type = male
+		birth = 1874.10.08
+		title = c_nf_w20c_1929_082
+		history_id = 1300000282
+		government = administrative_government
+		culture = hungarian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 630 410 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_084"
+		type = male
+		birth = 1873.01.08
+		title = c_nf_w20c_1929_084
+		history_id = 1300000284
+		government = administrative_government
+		culture = vlach
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 710 400 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_091"
+		type = male
+		birth = 1895.12.14
+		title = c_nf_w20c_1929_091
+		history_id = 1300000291
+		government = administrative_government
+		culture = swabian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 500 420 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_092"
+		type = male
+		birth = 1887.02.17
+		title = c_nf_w20c_1929_092
+		history_id = 1300000292
+		government = administrative_government
+		culture = german
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 450 380 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_europe_07 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 93 }
+	character = {
+		name = "bookmark_w20c_1929_095"
+		type = male
+		birth = 1875.11.19
+		title = e_russia
+		history_id = 1300000326
+		government = feudal_government
+		culture = russian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 850 340 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_097"
+		type = male
+		birth = 1869.01.22
+		title = c_nf_w20c_1929_097
+		history_id = 1300000297
+		government = administrative_government
+		culture = portuguese
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 300 500 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_101"
+		type = male
+		birth = 1882.02.03
+		title = c_nf_w20c_1929_101
+		history_id = 1300000301
+		government = administrative_government
+		culture = polish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 650 350 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_108"
+		type = male
+		birth = 1872.05.12
+		title = c_nf_w20c_1929_108
+		history_id = 1300000308
+		government = administrative_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 400 400 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_109"
+		type = male
+		birth = 1883.05.31
+		title = k_finland
+		history_id = 1300000309
+		government = feudal_government
+		culture = finnish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 650 240 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_europe_08 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 92 }
+	character = {
+		name = "bookmark_w20c_1929_114"
+		type = male
+		birth = 1870.07.12
+		title = c_nf_w20c_1929_114
+		history_id = 1300000314
+		government = administrative_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 490 450 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_124"
+		type = male
+		birth = 1921.10.25
+		title = k_dacia
+		history_id = 1300000324
+		government = feudal_government
+		culture = vlach
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 710 400 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_128"
+		type = male
+		birth = 1868.06.18
+		title = k_hungary
+		history_id = 1300000328
+		government = feudal_government
+		culture = hungarian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 630 410 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_143"
+		type = male
+		birth = 1874.09.18
+		title = c_nf_w20c_1929_143
+		history_id = 1300000343
+		government = administrative_government
+		culture = finnish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 650 240 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_147"
+		type = male
+		birth = 1847.10.02
+		title = e_germany
+		history_id = 1300000347
+		government = feudal_government
+		culture = german
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 520 330 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_europe_09 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 91 }
+	character = {
+		name = "bookmark_w20c_1929_159"
+		type = male
+		birth = 1860.08.20
+		title = c_nf_w20c_1929_159
+		history_id = 1300000359
+		government = administrative_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 400 400 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_173"
+		type = male
+		birth = 1867.08.03
+		title = c_nf_w20c_1929_173
+		history_id = 1300000373
+		government = administrative_government
+		culture = english
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 250 300 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_182"
+		type = male
+		birth = 1876.11.24
+		title = c_nf_w20c_1929_182
+		history_id = 1300000382
+		government = administrative_government
+		culture = danish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 520 270 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_183"
+		type = male
+		birth = 1850.03.07
+		title = k_bohemia
+		history_id = 1300000188
+		government = feudal_government
+		culture = czech
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 600 360 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_184"
+		type = male
+		birth = 1889.02.09
+		title = c_nf_w20c_1929_184
+		history_id = 1300000384
+		government = administrative_government
+		culture = icelandic
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 300 180 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_europe_10 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 90 }
+	character = {
+		name = "bookmark_w20c_1929_187"
+		type = male
+		birth = 1869.11.11
+		title = e_italy
+		history_id = 1300000189
+		government = feudal_government
+		culture = italian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 530 480 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_193"
+		type = male
+		birth = 1880.06.06
+		title = c_nf_w20c_1929_193
+		history_id = 1300000393
+		government = administrative_government
+		culture = irish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 220 320 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_142"
+		type = male
+		birth = 1869.11.24
+		title = k_portugal
+		history_id = 1300000342
+		government = feudal_government
+		culture = portuguese
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 300 500 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_asia_01 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 89 }
+	character = {
+		name = "bookmark_w20c_1929_005"
+		type = male
+		birth = 1913.08.22
+		title = k_brunei
+		history_id = 1300000205
+		government = feudal_government
+		culture = malay
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1190 600 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_025"
+		type = male
+		birth = 1913.10.22
+		title = k_viet
+		history_id = 1300000225
+		government = feudal_government
+		culture = viet
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1100 580 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_035"
+		type = male
+		birth = 1887.10.31
+		title = e_zhongyuan
+		history_id = 1300000235
+		government = feudal_government
+		culture = han
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1080 430 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_074"
+		type = male
+		birth = 1901.04.29
+		title = e_japan
+		history_id = 1300000274
+		government = feudal_government
+		culture = japanese
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1220 440 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_079"
+		type = male
+		birth = 1873.09.17
+		title = c_nf_w20c_1929_079
+		history_id = 1300000279
+		government = administrative_government
+		culture = malay
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1120 650 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_asia_02 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 88 }
+	character = {
+		name = "bookmark_w20c_1929_096"
+		type = male
+		birth = 1856.04.26
+		title = c_nf_w20c_1929_096
+		history_id = 1300000296
+		government = administrative_government
+		culture = english
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1370 805 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_116"
+		type = male
+		birth = 1895.09.23
+		title = k_kashmir
+		history_id = 1300000316
+		government = feudal_government
+		culture = kashmiri
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 900 500 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_117"
+		type = male
+		birth = 1884.06.04
+		title = k_karnata
+		history_id = 1300000317
+		government = feudal_government
+		culture = kannada
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 920 650 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_130"
+		type = male
+		birth = 1886.04.06
+		title = c_nf_w20c_1929_130
+		history_id = 1300000330
+		government = feudal_government
+		culture = telugu
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 910 620 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_155"
+		type = male
+		birth = 1893.11.08
+		title = k_siam
+		history_id = 1300000355
+		government = feudal_government
+		culture = tai
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1050 610 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_asia_03 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 87 }
+	character = {
+		name = "bookmark_w20c_1929_168"
+		type = male
+		birth = 1885.06.14
+		title = k_lhomon
+		history_id = 1300000368
+		government = feudal_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1060 570 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_169"
+		type = male
+		birth = 1875.12.27
+		title = k_chenla
+		history_id = 1300000369
+		government = feudal_government
+		culture = khmer
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1080 620 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_174"
+		type = male
+		birth = 1883.04.15
+		title = c_nf_w20c_1929_174
+		history_id = 1300000374
+		government = administrative_government
+		culture = english
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1270 770 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_165"
+		type = female
+		birth = 1900.03.13
+		title = c_nf_w20c_1929_165
+		history_id = 1300000365
+		government = administrative_government
+		culture = papuan
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1350 730 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_179"
+		type = male
+		birth = 1880.01.25
+		title = c_nf_w20c_1929_179
+		history_id = 1300000379
+		government = administrative_government
+		culture = han
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1080 430 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_asia_04 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 86 }
+	character = {
+		name = "bookmark_w20c_1929_178"
+		type = male
+		birth = 1863.06.22
+		title = c_nf_w20c_1929_178
+		history_id = 1300000378
+		government = administrative_government
+		culture = japanese
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1220 440 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_middle_east_01 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 85 }
+	character = {
+		name = "bookmark_w20c_1929_001"
+		type = male
+		birth = 1875.01.15
+		title = k_arabia
+		history_id = 1300000201
+		government = feudal_government
+		culture = bedouin
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 820 540 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_003"
+		type = male
+		birth = 1882.02.02
+		title = c_nf_w20c_1929_003
+		history_id = 1300000203
+		government = administrative_government
+		culture = levantine
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 770 490 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_013"
+		type = male
+		birth = 1892.06.01
+		title = k_kabulistan
+		history_id = 1300000213
+		government = feudal_government
+		culture = afghan
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 850 500 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_031"
+		type = male
+		birth = 1885.04.16
+		title = k_syria
+		history_id = 1300000231
+		government = feudal_government
+		culture = french
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 750 470 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_052"
+		type = male
+		birth = 1885.05.20
+		title = k_mesopotamia
+		history_id = 1300000252
+		government = feudal_government
+		culture = levantine
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 800 480 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_middle_east_02 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 84 }
+	character = {
+		name = "bookmark_w20c_1929_056"
+		type = male
+		birth = 1868.03.26
+		title = k_egypt
+		history_id = 1300000256
+		government = feudal_government
+		culture = egyptian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 760 540 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_131"
+		type = male
+		birth = 1877.04.04
+		title = c_nf_w20c_1929_131
+		history_id = 1300000331
+		government = administrative_government
+		culture = egyptian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 774 528 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_134"
+		type = male
+		birth = 1909.08.10
+		title = k_maghreb
+		history_id = 1300000334
+		government = feudal_government
+		culture = maghrebi
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 470 540 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_138"
+		type = male
+		birth = 1881.05.19
+		title = k_anatolia
+		history_id = 1300000338
+		government = feudal_government
+		culture = turkish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 740 440 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_160"
+		type = male
+		birth = 1878.03.15
+		title = e_persia
+		history_id = 1300000360
+		government = feudal_government
+		culture = persian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 830 460 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_middle_east_03 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 83 }
+	character = {
+		name = "bookmark_w20c_1929_196"
+		type = male
+		birth = 1869.06.18
+		title = k_yemen
+		history_id = 1300000396
+		government = feudal_government
+		culture = yemeni
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 800 620 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_africa_01 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 82 }
+	character = {
+		name = "bookmark_w20c_1929_046"
+		type = female
+		birth = 1876.04.29
+		title = e_abyssinia
+		history_id = 1300000246
+		government = feudal_government
+		culture = ethiopian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 820 670 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_088"
+		type = male
+		birth = 1866.04.06
+		title = c_nf_w20c_1929_088
+		history_id = 1300000288
+		government = administrative_government
+		culture = dutch
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 700 760 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_104"
+		type = male
+		birth = 1879.08.26
+		title = d_zanzibar
+		history_id = 1300000304
+		government = feudal_government
+		culture = swahili
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 850 680 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_177"
+		type = male
+		birth = 1892.07.23
+		title = c_nf_w20c_1929_177
+		history_id = 1300000377
+		government = administrative_government
+		culture = ethiopian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 834 658 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1901_asia_03 = {
+	start_date = 1901.1.1
+	is_playable = yes
+	group = bm_group_w20c_1901
+	requires_dlc_flag = roads_to_power
+	weight = { value = 88 }
+	character = {
+		name = "bookmark_w20c_1901_0502"
+		type = male
+		birth = 1825.01.01
+		title = k_brunei
+		history_id = 1300000502
+		government = feudal_government
+		culture = malay
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1140 670 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_0503"
+		type = male
+		birth = 1848.07.18
+		title = k_kashmir
+		history_id = 1300000503
+		government = feudal_government
+		culture = kashmiri
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 900 500 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_0504"
+		type = male
+		birth = 1879.03.14
+		title = k_viet
+		history_id = 1300000504
+		government = feudal_government
+		culture = viet
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1110 590 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1901_0505"
+		type = male
+		birth = 1834.02.03
+		title = k_chenla
+		history_id = 1300000505
+		government = feudal_government
+		culture = khmer
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1090 620 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1901_middle_east_02 = {
+	start_date = 1901.1.1
+	is_playable = yes
+	group = bm_group_w20c_1901
+	requires_dlc_flag = roads_to_power
+	weight = { value = 87 }
+	character = {
+		name = "bookmark_w20c_1901_0501"
+		type = male
+		birth = 1844.01.01
+		title = k_kabulistan
+		history_id = 1300000501
+		government = feudal_government
+		culture = pashtun
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 800 460 }
+		animation = personality_rational
+	}
+}
+
+bm_w20c_1929_europe_11 = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	weight = { value = 80 }
+	character = {
+		name = "bookmark_w20c_1929_0500"
+		type = male
+		birth = 1865.08.08
+		title = k_switzerland
+		history_id = 1300000500
+		government = administrative_government
+		culture = german
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 470 410 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_0506"
+		type = male
+		birth = 1868.06.06
+		title = k_bavaria
+		history_id = 1300000506
+		government = administrative_government
+		culture = bavarian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 530 370 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_0507"
+		type = male
+		birth = 1881.12.15
+		title = k_swabia
+		history_id = 1300000507
+		government = administrative_government
+		culture = swabian
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 500 400 }
+		animation = personality_rational
+	}
+}

@@ -1,0 +1,239 @@
+﻿Nations of the World, 1929
+
+Scope: a curated shortlist of 20 major Old World states and political administrations at the start of 1 January 1929. The Americas are excluded. This is a project shortlist based on population, imperial reach, military/diplomatic weight, and regional importance, not a precise numerical ranking. British India is included as a major colonial administration, not as a sovereign state.
+
+Leader means the head of government or effective political executive on the date. If the head of state is different, that person is identified in parentheses. Monarch names the monarch or imperial sovereign. CK3 equivalents are proposals for mod design, not implemented title or government IDs.
+
+
+AUSTRIA
+
+Government Type: Federal parliamentary republic (First Austrian Republic).
+
+Proposed CK3 Equivalent: Custom Parliamentary Republic.
+
+Leader: Ignaz Seipel (Federal Chancellor; President Wilhelm Miklas was head of state).
+
+Monarch: Not applicable (republic).
+
+
+BELGIUM
+
+Government Type: Parliamentary constitutional monarchy.
+
+Proposed CK3 Equivalent: Custom Constitutional Monarchy.
+
+Leader: Henri Jaspar (Prime Minister).
+
+Monarch: Albert I.
+
+
+BRITISH INDIA
+
+Government Type: British Crown colonial administration (the British Raj), with princely states retaining varied internal autonomy.
+
+Proposed CK3 Equivalent: Custom Colonial Administration subordinate to the British imperial title; distinguish directly administered provinces from princely states.
+
+Leader: Edward Frederick Lindley Wood, Lord Irwin (Viceroy and Governor-General of India).
+
+Monarch: George V (King and Emperor of India).
+
+
+CHINA (REPUBLIC OF CHINA)
+
+Government Type: Nationalist-led republic under the Nanjing National Government; central authority remained contested by regional military leaders.
+
+Proposed CK3 Equivalent: Custom Nationalist Republic. Use Roads to Power Administrative mechanics only if they fit the design and remain an explicit DLC dependency.
+
+Leader: Chiang Kai-shek (Chairman of the National Government); Tan Yankai (Premier of the Executive Yuan).
+
+Monarch: Not applicable (republic).
+
+
+CZECHOSLOVAKIA
+
+Government Type: Parliamentary democratic republic (First Czechoslovak Republic).
+
+Proposed CK3 Equivalent: Custom Parliamentary Republic; Silk & Silver republic systems are optional.
+
+Leader: Antonín Švehla (Prime Minister; President Tomáš Garrigue Masaryk was head of state).
+
+Monarch: Not applicable (republic).
+
+
+EGYPT
+
+Government Type: Constitutional monarchy with British occupation and reserved imperial powers still constraining sovereignty.
+
+Proposed CK3 Equivalent: Custom Constitutional Monarchy; model British control/influence separately from Egypt's formal title ownership.
+
+Leader: Mohamed Mahmoud Pasha (Prime Minister).
+
+Monarch: Fuad I (King of Egypt).
+
+
+ETHIOPIA
+
+Government Type: Hereditary imperial monarchy governed through an empress and regent.
+
+Proposed CK3 Equivalent: Custom Imperial Monarchy with a regency.
+
+Leader: Tafari Makonnen (Ras Tafari; Regent and effective executive ruler).
+
+Monarch: Empress Zewditu.
+
+
+FRANCE
+
+Government Type: Parliamentary republic (French Third Republic).
+
+Proposed CK3 Equivalent: Custom Parliamentary Republic; Silk & Silver republic mechanics are optional.
+
+Leader: Raymond Poincaré (President of the Council of Ministers); Gaston Doumergue (President of the Republic).
+
+Monarch: Not applicable (republic).
+
+
+GERMANY
+
+Government Type: Federal parliamentary republic (Weimar Republic).
+
+Proposed CK3 Equivalent: Custom Parliamentary Republic.
+
+Leader: Hermann Müller (Chancellor); Paul von Hindenburg (President of the Republic).
+
+Monarch: Not applicable (republic).
+
+
+ITALY
+
+Government Type: Monarchy under the Fascist dictatorship; the king remained sovereign while Mussolini's regime dominated political life.
+
+Proposed CK3 Equivalent: Custom Authoritarian Monarchy with distinct royal and government leadership.
+
+Leader: Benito Mussolini (Prime Minister and head of the Fascist government).
+
+Monarch: Victor Emmanuel III.
+
+
+JAPAN (EMPIRE OF JAPAN)
+
+Government Type: Constitutional monarchy with parliamentary government and growing military influence.
+
+Proposed CK3 Equivalent: Custom Constitutional Monarchy with separate imperial, cabinet, and military authority.
+
+Leader: Tanaka Giichi (Prime Minister).
+
+Monarch: Hirohito (Emperor Shōwa).
+
+
+KINGDOM OF SERBS, CROATS AND SLOVENES
+
+Government Type: Parliamentary constitutional monarchy on 1 January 1929. The royal dictatorship began on 6 January 1929; the country was not renamed Yugoslavia until October 1929.
+
+Proposed CK3 Equivalent: Custom Constitutional Monarchy at the bookmark, with a separately conditioned January 6 political event if the project later models that development.
+
+Leader: Anton Korošec (Prime Minister).
+
+Monarch: Alexander I.
+
+
+NETHERLANDS
+
+Government Type: Parliamentary constitutional monarchy.
+
+Proposed CK3 Equivalent: Custom Constitutional Monarchy.
+
+Leader: Dirk Jan de Geer (Prime Minister).
+
+Monarch: Queen Wilhelmina.
+
+
+POLAND
+
+Government Type: Republic under the Sanation regime; formally republican institutions operated under increasingly authoritarian executive influence.
+
+Proposed CK3 Equivalent: Custom Authoritarian Republic with a strong presidency.
+
+Leader: Kazimierz Bartel (Prime Minister; President Ignacy Mościcki was head of state).
+
+Monarch: Not applicable (republic).
+
+
+PORTUGAL
+
+Government Type: National Dictatorship, a military authoritarian regime established after the 1926 coup; nominally a republic.
+
+Proposed CK3 Equivalent: Custom Military Government or Authoritarian Republic.
+
+Leader: José Vicente de Freitas (President of the Ministry / head of government); Óscar Carmona (President of the Republic).
+
+Monarch: Not applicable (republic).
+
+
+ROMANIA
+
+Government Type: Constitutional monarchy under a regency council for the child king.
+
+Proposed CK3 Equivalent: Custom Constitutional Monarchy with a Regency Council.
+
+Leader: Iuliu Maniu (Prime Minister).
+
+Monarch: Michael I (the Regency Council exercised the king's functions).
+
+
+SOVIET UNION
+
+Government Type: One-party Marxist-Leninist communist federation.
+
+Proposed CK3 Equivalent: Custom One-Party Communist State; represent the party leadership and government chair separately.
+
+Leader: Joseph Stalin (General Secretary and dominant party leader); Alexei Rykov (Chairman of the Council of People's Commissars / head of government). Formal head of state: Mikhail Kalinin (Chairman of the Central Executive Committee).
+
+Monarch: Not applicable (republic).
+
+
+SPAIN
+
+Government Type: Monarchy under the military dictatorship of Miguel Primo de Rivera, backed by the Crown.
+
+Proposed CK3 Equivalent: Custom Authoritarian Monarchy with distinct monarch and dictator/head of government.
+
+Leader: Miguel Primo de Rivera (President of the Council of Ministers and dictator).
+
+Monarch: Alfonso XIII.
+
+
+TURKEY (REPUBLIC OF TURKEY)
+
+Government Type: Republic under one-party leadership of the Republican People's Party.
+
+Proposed CK3 Equivalent: Custom Presidential Republic with one-party government rules.
+
+Leader: İsmet İnönü (Prime Minister); Mustafa Kemal Atatürk (President of the Republic).
+
+Monarch: Not applicable (republic).
+
+
+UNITED KINGDOM
+
+Government Type: Parliamentary constitutional monarchy.
+
+Proposed CK3 Equivalent: Custom Parliamentary Constitutional Monarchy.
+
+Leader: Stanley Baldwin (Prime Minister).
+
+Monarch: George V.
+
+
+SOURCE NOTES
+
+The officeholders above are recorded for the start of 1 January 1929, not for any later point in the year. This date matters: the Kingdom of Serbs, Croats and Slovenes was still a parliamentary monarchy before the 6 January dictatorship and still used its formal name before the October renaming. Historical office dates were cross-checked against chronological leader references; the sources below are starting points, not a substitute for the project's later title/province audit. Government labels summarize real institutions. CK3 equivalents are proposals.
+
+[S1] Rulers.org, chronological heads of state and government: https://www.rulers.org/
+[S2] WorldStatesmen.org, historical heads of state, governments, and territories: https://www.worldstatesmen.org/
+[S3] Cross-check of leaders appearing during 1929 (verify the exact date against office terms): https://slashyear.com/leaders/1929
+[S4] WorldStatesmen.org, India and the chronological Viceroy list: https://www.worldstatesmen.org/India.htm
+[S5] Scholarly article on the January 1929 royal dictatorship and later October name change: https://www.tandfonline.com/doi/full/10.1080/19448953.2026.2731322
+[S6] Spanish Congress historical page on the Primo de Rivera dictatorship: https://www.congreso.es/es/cem/primoriv
+
+END OF NATIONS29

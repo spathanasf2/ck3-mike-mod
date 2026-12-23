@@ -1,0 +1,223 @@
+﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
+
+0.1.14 — 21 December 2026
+
+- Added 103 historical Habsburg and Romanov family characters, each with a distinct documented house where needed, culture, Faith, birth/death, and coded parent links. Added 16 dynasty definitions and 17 house definitions, including the Habsburg-Tuscany cadet house within the existing Habsburg-Lorraine dynasty.
+- Connected Franz Joseph and Elisabeth’s four children; Gisela, Leopold of Bavaria, and their four children; Rudolf, Stephanie, and their daughter; Marie Valerie, Franz Salvator, and all ten children; Karl Ludwig’s three marriages and descendants; Franz Ferdinand, Sophie Chotek, and their separate Hohenberg children; and the later Karl/Zita family through all eight children.
+- Added the Romanov siblings of Nicholas II, his marriage to Alexandra and their five children, Xenia’s seven children, Mikhail’s Brasov branch, Olga Alexandrovna’s two marriages and sons, plus the collateral lines of Grand Dukes Alexei, Vladimir, and Paul. Vladimir’s five children and Paul’s two marriages are connected; the morganatic Paley family only takes that house/name after its 1915 grant. The marriages, divorce/annulment, and date-specific identities are recorded in character history.
+- Corrected Marie Alexandrovna, Duchess of Edinburgh, from the incorrect parents Alexander III and Maria Feodorovna to Alexander II and Empress Maria Alexandrovna. Corrected Alexander III and Sergei Alexandrovich to their actual parents. Restored Maria Feodorovna to her Glücksburg birth house and linked her marriage to Alexander III.
+- Kept Franz Ferdinand’s children in the separate House of Hohenberg, reflecting their morganatic status and succession exclusion; dated Ferdinand Karl’s shift to Ferdinand Burg from 1911.
+- Updated Characters01.txt, Characters29.txt, CharacterAudit.txt, WarMaster.txt, README.txt, and added HabsburgRomanovFamilies.txt. The dated core roster and all 130 bookmark selector slots are unchanged. No DNA, cosmetics, map geometry, government, title holder, vassal hierarchy, or title succession changed.
+- Static checks cover required family fields, ID and house definitions, marriage/parent references, date filters, descriptor version, and ZIP integrity. CK3 could not be launched; in-game dynasty panels and relationship rendering remain unverified.
+
+Status: 0.1.14 Habsburg/Romanov family implementation packaged.
+
+
+0.1.13 — 21 December 2026
+
+- Expanded the British royal family in CK3 character history with Victoria and Albert's child generation, close spouses and relatives, the Edward VII–George V succession branch, and the 1929 Princess Elizabeth and Prince Philip connection.
+- Added explicit parent, spouse, birth/death, culture, Faith, and house data for the new relatives. The 1901 and 1929 roster supplements list living family members without changing the 200 core selectable profiles or 130 bookmark selectors.
+- Made the Windsor house-name change date-aware from 17 July 1917 for George V's direct British line, recorded the Mountbatten name change, Victoria Eugenie's 1906 Catholic conversion while retaining her Battenberg birth house, and the 1901 Ernest Louis/Victoria Melita divorce. Added Princess Elisabeth of Hesse, both Lascelles sons, Philip's four sisters, the Spanish Bourbon children, and the close Battenberg/Mountbatten branch through Lord Mountbatten and his daughters. Dated Edward VII, George V, Queen Mary, Queen Maud, the Princess Royal, and the next generation's styles to their historical changes.
+- Preserved existing royal appearance fields and added no DNA or cosmetic overrides. The existing roster has no explicit DNA payload to copy, so new relatives use CK3-generated/default appearances.
+- Confirmed from the supplied vanilla title tree that e_britannia's capital is c_middlesex and its capital barony is b_london. Assigned c_middlesex and b_london to Victoria in 1901 and George V in 1929. No other title holder, vassal link, border, or bookmark selector was changed.
+- Updated WarMaster.txt, TitleSuccession.txt, CharacterAudit.txt, and MapChanges.txt; added BritishRoyalFamily.txt.
+- Static file checks are recorded with the release. CK3 launcher and in-game family-tree/capital rendering remain untested because no game executable is available in the workspace.
+
+Status: 0.1.13 family-history implementation packaged. Added family characters are in-world and non-selectable unless separately added to a bookmark. Existing selectables and other title setup are retained.
+
+
+
+0.1.12 — 21 December 2026
+
+- Corrected the 1901 British Isles actual liege assignments after the prior chain-only audit failed the user’s in-game check. All 432 landed-title descendants in the supplied `e_britannia` tree now point directly to `e_britannia` in their 1901.1.1 title-history block. Existing holders and separate de jure parents are preserved; the 1929 history is unchanged.
+- Updated WarMaster.txt with the focused British runtime test, the distinction between direct liege and de jure parent, and a future numbered language-accuracy plan covering character, culture, local, state, court, diplomatic, and liturgical language.
+- Added the Royal Court language feature to the DLC compatibility plan as optional because Royal Court was not on the reported DLC list.
+- Updated MapChanges.txt and README.txt to describe the direct-vassal test and its limits.
+- Static checks confirm the 432 title IDs, direct 1901 lieges, preserved holders and de jure parents, Victoria’s title/life dates, unchanged 1929 blocks, matching descriptor versions, and ZIP integrity. CK3 was not available to launch; the displayed realm hierarchy and direct-vassal performance remain unverified in game.
+
+
+
+0.1.11 — 21 December 2026
+
+- Removed the explanatory future-renaming sentence from the game-facing British house label. Victoria and Prince Albert’s 1901 royal line displays Saxe-Coburg-Gotha; George V’s 1929 house displays Windsor as a separate house label under the same historical dynasty.
+- Corrected the English display name for the generic base-game Christian faith proxy to “Christianity” and assigned explicit culture-based Faith proxies to all 9,440 save-derived map placeholders (4,720 per date generation); 4,458 per generation previously lacked a Faith. The placeholder mapping is a regional population proxy, not researched personal belief. Anglican and other modern Protestant denominations remain unavailable as direct base-game Faiths.
+- Rebuilt the British Isles title hierarchy for both exact dates. Victoria holds e_britannia in 1901; George V holds the UK Crown in 1929 and the separate Irish Free State title in personal union. Orkney and Shetland now run through d_northern_isles > k_scotland; the Faroes run to k_denmark; the Isle of Man is attached to the Crown; the 1929 Ireland split remains a whole-county approximation.
+- Repaired 42 geographic county/duchy date records whose immediate liege title was vacant (41 on 1901-01-01 and 1 on 1929-01-01) by assigning their actual liege to the nearest occupied ancestor while keeping valid de jure wrappers. The prior root-only check missed these cases; it also failed to detect Scottish counties linked to England because both kingdoms eventually reached e_britannia. The Philippines remain a documented exception: no U.S. title exists in the supplied vanilla/DLC title set, so k_lusung and k_kabisay-an still await an approved administration-title solution.
+- Updated WarMaster.txt, MapChanges.txt, TitleSuccession.txt, CharacterAudit.txt, and README.txt. The title-history files still use vanilla/DLC title IDs plus the mod’s own family titles; no Renovatio titles or dependency were added.
+- Static validation checked title/holder references, every held geographic county/duchy immediate liege, all 7,968 held barony lieges per date, held empire/kingdom parents, British regional chains, all placeholder culture/Faith fields, named-character Faith references, date-specific house labels, descriptors, and ZIP integrity. CK3 was not launched. Historical county/barony border ownership and in-game behavior remain open.
+
+0.1.10 — 21 December 2026
+
+- Removed parenthetical aliases and branch labels from visible character, dynasty, and house names. Maria Feodorovna's character display is now simply Maria Feodorovna.
+- Added a valid CK3 Faith ID to every custom character history record and set only compatible, supported Rites. This repairs the prior state where custom characters had Rite values but no Faith, and corrects cultural proxies that had assigned Hinduism to British leaders or Confucian/Taoist labels inconsistently.
+- Corrected personal-faith notes for Victoria, George V, George Nathaniel Curzon, Annie Besant, August Bebel, Clara Zetkin, George Bernard Shaw, James George Frazer, Karl Kautsky, Rosa Luxemburg, Wilhelm II, and other clearly misclassified profiles. Unsupported Protestant, secular, and Baháʼí identities are labeled as CK3 base-game proxies, not claimed as direct equivalents.
+- Repaired the principal 1901/1929 authority links: Austria-Hungary's Bohemian crownland, German Bavaria and Württemberg, Russian Finland and Baltic governorates, Ottoman Egypt and Bulgaria in 1901, the French protectorates in Morocco and Indochina, British India and princely states, Brunei, Zanzibar, Tonga, Transjordan, Ireland's 1929 state handle, and the Norway/Denmark Iceland relationship.
+- Replaced the 1929 Brunei empire selection with the vanilla `k_brunei` title and moved Hyderabad's ruler off the misleading empire title to his Roads to Power family title under British paramountcy. Cleared false holders from unused regional wrappers and assigned the Chinese hegemony title to the date-correct Chinese head of state.
+- Kept independent states independent and recorded protectorate/paramountcy links as actual authority, with the de jure field left separate where the local polity retained formal status.
+- Added bookmark choices for all eight supplemental state-title holders so the 1901/1929 office-holder anchors are playable.
+- Updated WarMaster.txt and TitleSuccession.txt with the audited scope and remaining county-level map work. Static checks passed for character faith references, title/holder references, bookmark targets, descriptors, and ZIP structure. CK3 was not launched, so in-game validation remains open.
+
+This is the running project changelog. Add each later release or material document revision below the newest entry. Use the date the work was completed and distinguish research, proposed design, implementation, and in-game testing.
+
+0.1.9 — 21 December 2026
+
+- Consolidated 256 character-history files, 217 province-history files, and 2 title-history files into one ordered runtime file per scope (475 files to 3).
+- Preserved each source’s text and relative-path order. Static checks confirm the normalized concatenated text and every top-level definition block match the original sequence exactly; see ConsolidationManifest.txt.
+- Retained all 29 bookmark DDS files and their original IDs/paths, plus all common definitions, localization, date data, character data, and docs.
+- Reduced ZIP members from 527 to 56 and compressed package size by about 0.9%; separate bookmark-ID DDS paths remain because CK3 resolves bookmark artwork through those names.
+- Updated the two descriptors, README, and WarMaster version to 0.1.9.
+- Static package consistency and ZIP integrity checks passed. CK3 was not launched; startup time and in-game behavior were not measured.
+
+0.1.8 — 20 December 2026
+
+- Added CharacterAudit.txt, a ledger of all 463 implemented character records with CK3 culture keys, life dates, gender defaults, and parent/spouse/child links currently encoded.
+- Added CK3 culture keys and coded immediate-family summaries to every profile in Characters01.txt and Characters29.txt.
+- Corrected 47 culture assignments or documented a CK3 proxy: examples include Marathi, Bengali, Punjabi, Tamil, Telugu, Gujarati, Kashmiri, Welsh, Scottish, Jurchen for Manchu, and Malay as an explicitly inexact Austronesian proxy for Tongan characters.
+- Corrected Ahmad Tajuddin’s 1929 bookmark-card birth date to 2 September 1913, matching the character history and a Brunei historical study; retained the 22 August variant as a documented source conflict.
+- Added planned implementation paragraphs to WarMaster.txt for trench warfare, a national parliamentary system informed by Silk & Silver’s law-based Assembly, naval zones and battles, and army-size/mobilization modeling from 1901 through World War II.
+- The audit researched immediate family for 79 previously unlinked selectable leaders and encoded three father-child links where both characters already existed. Seventy-six still lack a direct parent, spouse, or child link in game history; their sourced family notes remain in the roster profiles.
+- The provided cultures.zip contains history/cultures timelines, not common/culture/cultures definitions. The history archive documents culture/heritage fallback conventions; exact validation against the target build’s culture definitions remains open.
+- Bumped both descriptors to 0.1.8.
+
+Status: static checks confirm 463 character records, 400 core dated profiles, 130 bookmark slots, matching profile birth/death/gender fields, explicit culture fields, and resolved parent/spouse/friend target IDs and custom house keys. Three family links were added; 76 unlinked leader families have research notes but are not fully coded, and 52 other selected leaders’ coded links were structurally checked rather than independently re-researched. CK3 was not launched, and exact culture-definition validation remains open.
+
+
+0.1.7 — 20 December 2026
+
+- Added TitleSuccession.txt with exact 1901 and 1929 sovereigns/formal heads of state, intervening dynastic transitions, office distinctions, evidence notes, and family/social relationships. Historical country names and offices are separated from medieval CK3 title keys used as map handles.
+- Replaced individually fabricated dynasties for documented royal lines with named historical dynasties and house branches, including the Saxe-Coburg-Gotha dynasty and its later Windsor house, Glücksburg, Bernadotte, Habsburg-Lorraine, Hohenzollern, Wittelsbach, Württemberg, Liechtenstein, Savoy, Romanov, Bourbon, Braganza, Nassau-Weilburg, Grimaldi, Aisin-Gioro, Muhammad Ali, Alaouite, Ottoman, Qajar/Pahlavi, Solomonic, Chakri, Hashemite, Zogu, Johor, Hamid al-Din, Al Bu Said, and other documented houses.
+- Added 76 supplemental relatives/formal office holders so title holders, parentage, and historical succession relationships resolve to real CK3 character records.
+- Implemented researched parent and child relationships, spouse history, and limited historical friendship relations; friendship links are used only for documented Gandhi–Tagore, Planck–Einstein, and Curie–Einstein cases. Political cooperation and mentoring remain separate from personal friendship.
+- Corrected exact-date title holders: Guangxu for the Qing title in 1901; Wilhelm Miklas for Austria in 1929; Pavlos Kountouriotis for Greece on 1 January 1929; Mikhail Kalinin for formal Soviet head of state; Franz Joseph for Hungary in 1901; Oscar II for Norway in 1901; Carol I for Romania in 1901; Charlotte for Luxembourg in 1929; and Wilhelmina for the Netherlands in 1929.
+- Audited state/title holders in both date histories: added exact sovereigns for the British, French, Belgian, Danish, Swedish, Serbian, Spanish, Ethiopian, Italian, Persian, Egyptian, Bulgarian, Siamese, Ottoman, and other core state handles; documented regents separately. Corrected the 1901 Bohemian title proxy and 1929 Polish President holder. Removed holders from nonexistent Papal/French/Bavarian crowns and fictional empire-level CK3 umbrellas; the 1901 Poland proxy is vacant because the country was partitioned.
+- Repointed the China, Greece, Austria, and Soviet Union bookmark selections to their exact-date formal state holders. Cixi, Zaimis, Seipel, and Stalin remain in the world with their historically distinct roles.
+- Added per-profile house/family and verified relationship notes to both 200-entry core character rosters, plus supplemental entries for the three formal title-holder selectors; clarified that an individual CK3 family grouping does not imply noble descent for ordinary public figures.
+- Updated the Soviet Union entry in Nations29.txt to name Kalinin as formal head of state while retaining Stalin as dominant party leader and Rykov as head of government. Updated WarMaster.txt and README.txt and synchronized both mod descriptors to version 0.1.7.
+
+Status: static validation confirms 400 dated core profiles, 387 unique roster IDs, 76 supplemental character records, 130 selectable bookmark slots (128 distinct people), corrected bookmark/title references, all parent/spouse/friend target IDs present, and complete date-profile annotations including the three supplemental title-holder corrections. CK3 was not launched, so in-game title, dynasty-panel, and relationship rendering remain unverified.
+
+
+0.1.6 — 20 December 2026
+
+- Audited both 200-person date rosters and synchronized all profile-to-mod fields: exact-date ages, gender, life dates, roles, traits, skills, and character IDs. Every age was recalculated from the recorded birth date; the resulting completed age matches the bookmark date.
+- Consolidated 13 people who appeared in both rosters from duplicate CK3 records into one character each, including Alfonso XIII and Tomáš Garrigue Masaryk. Both date entries now reference the same character ID.
+- Corrected Marie Curie's 1929 gender field by sharing the canonical female character record instead of the old duplicate that defaulted to male; the 400 roster entries now contain 26 female profiles for 25 unique women because Marie Curie appears in both lists.
+- Merged the shared individuals' date-specific family-title histories and removed the duplicate 1929 character, dynasty, house, title, and localization entries. The archive now contains 387 unique character, dynasty, house, and family-title records for 400 dated profiles.
+- Corrected date-sensitive roles: Alfonso XIII is shown under the regency on 1 January 1901; Alexander Zaimis is not shown as President on 1 January 1929; and František Udržal is listed as Minister of National Defence before his 1 February 1929 premiership.
+- Updated Ahmad Tajuddin's selected birth date to 2 September 1913 and retained inline notes for the 22 August/1912 variants and the disputed 3/4 June 1950 death date. The 1929 age remains 15.
+- Removed the incorrect Slavic Rite proxy from Wilhelm II; the profile records Lutheran Protestantism and leaves the unsupported vanilla CK3 proxy unset.
+- Removed unsupported adult personality traits from the four minors in the rosters and disabled random trait generation on all 387 custom characters. No DNA or cosmetic data was changed.
+- Updated WarMaster.txt and README.txt to record the audited roster, identity crosswalk, and current plan. Bumped the launcher and in-folder descriptors to 0.1.6.
+
+Status: static consistency checks confirm 400 dated profiles, 387 unique historical characters, 26 female profile entries representing 25 unique women, 13 shared cross-date IDs, matching ages/life dates, title holders, and bookmark character references. CK3 could not be launched in the workspace, so in-game behavior remains unconfirmed.
+
+
+0.1.5 — 20 December 2026
+
+- Added a documentation supplement, MapChanges.txt, with the baseline title audit, date-specific historical discrepancies, proposed fixes, and the order of map implementation.
+- Revised the map-input audit after receiving `map_data(2).zip` and `landed_titles(5).zip`: confirmed that all 3,436 province IDs referenced by 1,065 European county titles exist in both the supplied definition table and lossless raster. Recorded that historical sources, not CK3 medieval de jure titles, decide the 1901/1929 borders. The date-specific Europe county crosswalk and playable title-history changes remain in progress; this documentation update does not claim that borders are implemented.
+- Implemented CK3 history for all 400 real-person profiles: separate character IDs for the 1901 and 1929 rosters, Gregorian birth/death dates, culture, available Faith/Rite keys, existing trait IDs, and proposed skill values. Profiles with no supported personal rite proxy omit the rite field; no modifiers are added because the source modifier fields say none.
+- Created 400 unique custom dynasties, houses, and c_nf_w20c_ family titles. Each character holds their own dated family title and is head of their matching house.
+- Connected the 71 mapped state-title holders to their newly generated characters on the relevant bookmark date, without changing the existing title hierarchy or map geometry. Other ruler/government-head candidates start through their own family title.
+- Made 51 1901 and 79 1929 heads of state/serving heads of government selectable across 11 and 18 bookmark scenarios. Added a unique bookmark background filename for every scenario and separated co-located rulers with small marker offsets.
+- Corrected several country and capital proxies, including Monaco, Liechtenstein, Mysore, Hyderabad, Johor, Burma, Indonesia, the Philippines, Australia, and New Zealand. South Africa, Tonga, Australia, and New Zealand remain map-edge approximations because the supplied CK3 title set has no exact counties for them.
+- Made Roads to Power essential for the custom noble-family/bookmark layer through the roads_to_power feature flag. Silk & Silver is not used by this character milestone. The supplied East/Southeast Asian title and culture IDs need an in-game check because All Under Heaven was not on the reported DLC list.
+- Updated WarMaster.txt to mark the character/family-title milestone complete, preserve the numbered plan, record the 29 scenarios and 130 selectable characters, and list the remaining border/government and launch-validation work. Updated README.txt and synchronized the external and internal descriptors to 0.1.5.
+- Static validation checks profile date/count coverage, IDs, references, family-title/house uniqueness, bookmark dates/groups and background assets, title IDs, culture/trait/rite availability in supplied sources, and absence of Renovatio title IDs or dependencies. CK3 was unavailable in the workspace; in-game loading and DLC behavior remain unconfirmed.
+
+Status: 400 character histories and 400 Roads to Power family titles are implemented in the package. The underlying 1901/1929 political borders and modern government systems remain unimplemented.
+
+0.1.4 — 20 December 2026
+
+- Added a proposed CK3 Faith/Rite display-level assignment under every entry in Characters01.txt and Characters29.txt (400 profiles total).
+- Used documented affiliations where available and marked regional/cultural proxies, uncertain observance, secular profiles, and faiths with no direct vanilla CK3 match.
+- Followed the post-1.20 Faith/Rite structure associated with the free Crozier update and By God Alone; no faith or rite script IDs were added because the installed religion definitions were not supplied for verification.
+- Marked All Under Heaven as absent from the reported DLC list. East and Southeast Asian faith assignments are reference-only until the expansion/map content is confirmed.
+- Updated WarMaster.txt and README.txt, and synchronized both launcher descriptors to version 0.1.4. The game code still has no new character faith/history implementation.
+
+Status: character faith and rite data are proposed reference labels. Exact installed IDs and in-game rendering remain unverified.
+
+0.1.3 — 20 December 2026
+
+- Added 12 bookmark-screen base map textures under mod/gfx/interface/bookmarks, matching the 12 bm_* bookmark scenario IDs. They use the user-supplied save-map image, converted to 1920×1080 DXT5 and toned down for UI readability.
+- Reused the same provisional map image for both date groups because the current save-derived title scaffold gives both bookmarks the same political map. This is bookmark presentation art, not a verified historical 1901 or 1929 border map.
+- Recorded the official bookmark navigation terms: dates, bookmarks, and rulers. The date groups, bookmark scenarios, and selectable character/ruler blocks are distinct layers in the current mod.
+- Updated README.txt and WarMaster.txt with the bookmark art status, the remaining ruler-highlight work, and the next map source requirement.
+- Confirmed the supplied provinces.webp is usable as a visual bookmark background but not as an exact province-ID raster. The matching lossless game file map_data/provinces.png is still required before the border crosswalk can be completed.
+- Excluded landed_titles(4).zip after inspection showed it contains AGOT-specific title files; the mod continues to use only its vanilla/DLC title set and has no third-party dependency.
+- Static validation confirms 12 background files, exact bookmark-ID filename matches, 1920×1080 dimensions, and DXT5 compression. CK3 was unavailable in the workspace, so launcher and in-game rendering remain unverified.
+
+Status: the mod now includes provisional image assets intended to replace the white bookmark map area; this visual result is not confirmed until the game is launched. The next substantive map milestone remains source-map intake and exact date-specific border assignment; selected-ruler highlight overlays wait on those border assignments. No date, title history, political ownership, event, or character-history gameplay code changed in this release.
+
+0.1.2 — 19–20 December 2026 (updated 20 December)
+
+- Moved Conflicts.txt directly under Documentation and removed the nested Wars folder; the conflict register contents are unchanged.
+- Replaced the combined Characters.txt with Characters01.txt and Characters29.txt, each containing 200 alphabetized profiles for its bookmark date.
+- Added birth and death dates, age at the bookmark, date-specific roles, existing CK3 trait IDs, proposed CK3 skill values, and an explicit modifier field to every profile. Skill values are gameplay translations, not historical measurements; modifier IDs are left as none when no persistent supplied modifier is a good historical match.
+- Removed Mary Kingsley from the 1901 roster because she died in 1900, before the bookmark, and substituted Isabella Bird.
+- Removed the character source appendix from the new character files. The overall historical sources remain in project research references, but the character files do not end with a bibliography.
+- Updated README.txt and WarMaster.txt to describe the new file layout and character-data status.
+
+- Reorganized the ZIP for direct installation: the external launcher descriptor and mod folder are under mod/, while research documents are grouped under Documentation/. The root README explains extraction and the two-descriptor layout; gameplay content was not changed by this packaging cleanup.
+- The combined Characters.txt first appeared with exactly 200 alphabetized real-person references per bookmark date, each with a Gregorian birthday and a date-specific role; it was later split and enriched in this update.
+- Refined exact-date roles against official sources: Alfred Deakin is listed as Australia’s first federal Attorney-General on 1 January 1901; Osachi Hamaguchi is listed as Rikken Minseitō president on 1 January 1929; and the 1929 roster includes the serving heads of government Henri Jaspar and Miguel Primo de Rivera.
+- Kept the roster within the Old World and mapped-Oceania scope, marked the 1929 Kingdom of Serbs, Croats and Slovenes before its 6 January dictatorship, and recorded birthday conventions or uncertainty where known.
+- Updated WarMaster.txt and README.txt to include the roster and keep it clearly separate from implemented gameplay characters. The later 20 December update adds life dates, ages, proposed trait and skill profiles, and per-character modifier fields; CK3 character-history implementation remains future work.
+- Expanded Events.txt with 100 additional dated entries, bringing its chronological register to 213 events; the additions cover political transitions, diplomatic agreements, wartime turning points, and later Cold War and decolonization developments.
+- Added institutional and primary-source references for the expanded chronology; all entries remain research material and are not programmed gameplay events.
+- Added Events.txt with 113 exact-date global political and world-war milestones in chronological order from 1901-01-01 through 1961-01-01.
+- Added Conflicts.txt as an expandable register of 93 wars, civil conflicts, uprisings, armed crises, and selected campaigns/fronts; conventional ranges are marked where boundaries are not exact.
+- Expanded WarMaster.txt and its numbered plan to treat both registers as research material for future implementation; none of these events or wars is newly scripted in this release.
+- Used the supplied CK3 save as a rough border/title source for both 1901.1.1 and 1929.1.1. The save's 1280.7.24 political snapshot is intentionally identical across the two starts until date-specific historical research replaces it.
+- Rebuilt title history using only the 19,698 title IDs found in the supplied vanilla/DLC landed-title files. The save's third-party, temporary, and generated title IDs are not present in the release; the mod adds no landed-title definitions and declares no third-party mod dependency.
+- Converted valid save de facto title relationships into dated liege and de jure history. Non-vanilla parent links are resolved through valid vanilla titles or set independent, and all stale title holders are explicitly cleared.
+- Set h_roman_empire to destroyed and vacant on both dates and removed it as a current liege/de jure parent for other titles.
+- Added distinct placeholder leader populations for each date: 4,720 source-holder identities per date, with different character IDs and cultures checked against the supplied vanilla/DLC character histories. Updated the bookmark cards to use the placeholders.
+- Ran static checks for title-ID coverage, title/character/culture references, Roman Empire vacancy, absence of third-party title IDs, bookmark dates, and balanced braces. No CK3 executable was available for launcher or in-game testing.
+- Inspected the supplied default.map, definition.csv, provinces.webp, and landed_titles(3).zip; recorded the map-source and title-count findings in WarMaster.txt. The WebP is visual reference only because its colors do not preserve the definition.csv palette.
+- Clarified that exact border mapping is pending the matching lossless provinces.png and target CK3 version/checksum plus active DLC list. The new archive scan found 19,319 unique title-key declarations versus the earlier 19,698-title validation; both counts are marked for reconciliation before title coverage is called complete.
+- Rechecked all 12 bookmark entries: the six 1901 scenarios start on 1901.1.1 and use the 1901 group; the six 1929 scenarios start on 1929.1.1 and use the 1929 group. Both group defaults and the No End Date default remain set. Static checks pass; in-game clock progression still needs a CK3 launch test.
+- Recorded the official bookmark-screen navigation terms (dates, bookmarks, rulers) and the distinction between bookmark groups, scenarios, and selectable bookmark characters. The mod has no custom bookmark-screen art directory; background and selected-ruler artwork is deferred until the final character roster and map presentation are ready. No new map or event logic was added.
+- Added TraitsAndModifiers.txt using the supplied traits.zip, modifiers.zip, and scripted_modifiers.zip: 311 trait definitions, 7,439 static modifier definitions, and 499 scripted modifier definitions, alphabetized by internal ID and annotated with source paths and line numbers. The archives contain no explicit CK3 version manifest, so completeness is confirmed for the supplied files only; any omitted DLC archive remains outside the index.
+
+Status: the 0.1.2 archive is ready for review. Its map is a save-derived starting scaffold, not a historically accurate reconstruction of either 1901 or 1929. Character profiles are research/design material and are not implemented CK3 history. The life-date and trait/skill interpretations should receive a final source audit before implementation. In-game behavior remains unverified.
+
+0.1.1 — 19 December 2026
+
+- Built a CK3 mod scaffold for the 1 January 1901 and 1 January 1929 bookmark groups, using the supplied 1.21-era bookmark and game-rule templates.
+- Copied the six vanilla 1178 bookmark scenarios into each new date group and preserved their existing DLC gates.
+- Retimed the supplied vanilla character, title, and province histories so 1178.10.1 maps to 1901.1.1; removed history after that snapshot so both starts share the same map and character state.
+- Set No End Date as the default while retaining the standard 1453 option.
+- Ran static checks for bookmark counts/dates, referenced character and title IDs, end-date options, and balanced braces. No CK3 executable was available for a launcher or in-game test.
+
+Status: prototype mod and project documents packaged. The snapshot is intentionally not the historically accurate 1901/1929 conversion; this is the date and world-state foundation for later milestones.
+
+0.0.3 — 19 December 2026
+
+- Removed the separate Reference folder from this release. Migrated the two full date inventories and the original master development brief into WarMaster.txt as Appendices A-C, preserving their source wording and open research notes.
+- Updated the main plan so Step 1 is the two date-only bookmarks: 1901.1.1 and 1929.1.1, with separate date groups and no rulers or historical-world setup in this step.
+- Recorded the current CK3 bookmark folder layout and the source files needed to integrate and verify the bookmark-group records against the user's installed build.
+
+Status: WarMaster and archive updated. Bookmark code has not yet been merged into a CK3 mod or tested in game because the workspace contains documentation only and lacks the current mod root and installed 1.21.2 bookmark-group template.
+
+0.0.2 — 19 December 2026
+
+- Reworked WarMaster.txt as a project overview followed by a numbered development plan. Step 1 is limited to creating the two bookmark shells dated 1 January 1901 and 1 January 1929.
+- Integrated the Reference folder's 1901 and 1929 working inventories into the master overview, including their entry counts, date locks, political-status distinctions, and unresolved map/source checklists.
+- Updated the technical research baseline to CK3 1.21.2 and documented Silk & Silver's free Florin versus paid expansion mechanics, trade data/modding surfaces, government route differences, and 1.21 economy migration.
+- Added a detailed plan for creating a distinct Constitutional Monarchy government with hereditary monarch, separately held Prime Minister/ministry roles, legislature, constitutional rules, DLC-aware fallback, and isolated validation criteria.
+- Preserved the two comprehensive date inventories and original project brief in the Reference folder without altering their contents.
+
+Status: documentation and technical research only. No bookmark, government, map, or other mod code has been implemented or tested in game.
+
+0.0.1 — 19 December 2026
+
+- Created the project master scope and technical instructions in WarMaster.txt, including the separation between CK3 map geometry and title ownership, the date-specific border workflow, and bookmark acceptance criteria.
+- Updated the research baseline to CK3 1.21.2 and added the user's reported DLC inventory with required, conditional, and optional compatibility notes.
+- Added Nations01.txt and Nations29.txt with 20 curated Old World states/administrations each, alphabetically ordered, with historical government type, proposed CK3 equivalent, political leader, and monarch where applicable.
+- Recorded the 1 January 1929 date lock: the Kingdom of Serbs, Croats and Slovenes was still parliamentary on 1 January; the royal dictatorship began on 6 January, and the name Yugoslavia was adopted later in 1929.
+- Prepared the 0.0.1 document archive with the master brief, both existing comprehensive inventories, the master instructions, the two shortlist files, and this changelog.
+
+Status: documentation and historical research only. No mod implementation, game launch, or in-game border validation is claimed.
+
+END OF CHANGELOG

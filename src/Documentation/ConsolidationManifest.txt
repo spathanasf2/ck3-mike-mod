@@ -1,0 +1,16 @@
+﻿THE WARS OF THE 20TH CENTURY
+0.1.9 HISTORY CONSOLIDATION MANIFEST
+
+This release consolidates the history script files into one file per CK3 history scope to reduce file-open and directory-scan overhead. It does not remove or rewrite any character, title, province, date, relationship, holding, or bookmark data.
+Within each scope, original files were sorted by relative path, decoded as UTF-8 with any file-leading BOM removed, and concatenated in that order. The merged text was checked byte-for-byte against that normalized ordered source stream. Top-level definition blocks were also checked for identical key, content, and sequence before and after the merge.
+
+VERIFICATION RESULTS
+- characters: 256 files -> 1; 91549 top-level blocks; 3 repeated top-level keys preserved in order; SHA-256 8a400284b20dad7edfbfe8e57e2ba59aa525c5f580a630c5a832cbd6ce55d4e5
+- provinces: 217 files -> 1; 12125 top-level blocks; 634 repeated top-level keys preserved in order; SHA-256 8a2b04bf30584edd7c8ae63fc38125b30c096531fe206b8a180a3674a7cf41ff
+- titles: 2 files -> 1; 19706 top-level blocks; 0 repeated top-level keys preserved in order; SHA-256 2c4c503a4c20f7cb158af3fb9ca2b8c87749eacf64de4dba6eb47cb0b01e83ae
+
+OTHER CONTENT
+- Both launcher descriptors and the in-mod descriptor remain present and synchronized at version 0.1.9.
+- All 29 bookmark DDS files remain at their original bookmark-ID paths. Their filenames are retained because CK3 bookmark artwork uses the corresponding bookmark identifiers.
+- Common definitions, localization, bookmark dates, selected characters, map art, documentation, and DLC declarations were not consolidated or removed.
+- This packaging change reduces the history-file count from 475 to 3 and the total package file count from 527 to 56. It reduces the ZIP from about 22.7 MB to 22.5 MB because the 29 bookmark DDS assets must retain their separate ID paths. It does not reduce the amount of history data CK3 ultimately loads into memory. CK3 was not available for an in-game startup benchmark in this workspace.

@@ -1,0 +1,6 @@
+﻿name="The Wars of the 20th Century 0.1.14"
+version="0.1.14"
+supported_version="1.21.*"
+replace_path="history/characters"
+replace_path="history/titles"
+replace_path="history/provinces"
