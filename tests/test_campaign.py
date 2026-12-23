@@ -11,10 +11,12 @@ Savegame time 0
 Setting idler 'Load Save'
 CGameState::InitPostRead
 Setting idler 'In Game'
-W20C_CONTINUITY lobby
 W20C_CONTINUITY date 2 January, 1929
+W20C_CONTINUITY observer
 W20C_CONTINUITY crown
 W20C_CONTINUITY division
+W20C_CONTINUITY ministry
+W20C_CONTINUITY tour
 W20C_CONTINUITY destinations
 W20C_CONTINUITY first day
 W20C_CONTINUITY before 31 December, 1929
@@ -24,10 +26,24 @@ W20C_CONTINUITY reopened
 W20C_CONTINUITY voted again
 W20C_CONTINUITY after 2 January, 1930
 W20C_CONTINUITY new record
+W20C_CONTINUITY motion decided
+W20C_CONTINUITY resigned once
+W20C_CONTINUITY two years 2 January, 1931
+W20C_CONTINUITY visits expired
+W20C_CONTINUITY three years 1 January, 1932
+W20C_CONTINUITY tour timer expired
 W20C_CONTINUITY END"""
         self.assertFalse(check(trace, 1929))
         short = trace.split("W20C_CONTINUITY before")[0]
+        self.assertTrue(check(short, 1929, first_day=True))
+        short = short.replace("observer", "player")
+        self.assertTrue(check(short, 1929, first_day=True))
+        transfers = ["playing Russia", "playing China", "returned to Britain"]
+        short = short.replace("W20C_CONTINUITY first day", "".join(
+            f"W20C_CONTINUITY {entry}\n" for entry in transfers + ["first day"]))
         self.assertFalse(check(short, 1929, first_day=True))
+        for entry in transfers:
+            self.assertTrue(check(short.replace(entry, ""), 1929, first_day=True))
         self.assertTrue(check(short, 1929))
         self.assertTrue(check(trace, 1901))
         for line in trace.splitlines():

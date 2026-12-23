@@ -1,12 +1,32 @@
-﻿British realm playtest • 0.1.17
+﻿British realm playtest • 0.1.18
 
-Most useful feedback
-If time stops advancing, record the last date, selected ruler, DLC and
-whether the pause button still responds. The longer headless tests
-stopped recording progress in February 1929 and at two points in 1901.
-If the game continues normally, that is useful evidence too.
+Two quick checks as Victoria or George V
+1. Open the British Parliament under Decisions → Realm. Seek 75 gold.
+   A Commons defeat should cost 25 prestige and open a challenge. A win
+   is possible. A Lords defeat alone never opens a challenge.
+2. Open Arrange a Royal Tour at peace with at least 35 gold. Decline.
+   Check the balance. Reopen it and choose a train. Verify the price,
+   the three counties, one unaffected county and the next eligible date.
+   The routes and county names are in RoyalStanding.txt.
 
-What changed
+If the Commons refuses supply
+Save after the defeat. Adjourn, return and let the Commons vote on no
+confidence. Compare the supply result and the confidence result. The
+Crown and next supply date should stay the same. From the same save,
+try accepting the resignation. Look for Balfour in 1901 or Chamberlain
+in 1929 if available. Neither action should charge the treasury.
+
+Keep playing
+Switch away and back or let the heir inherit. Check both records and
+the tour date. On the anniversary resolve any pending challenge and
+try the smaller bill. If the calendar stops, note the date, DLC, ruler,
+any open prompt and whether you can unpause again.
+
+For anyone still playing 0.1.17
+Skip the tour and confidence checks. Test the two grants in separate
+games, check the unpaid balance on defeat and try the next annual vote.
+
+British government
 In 1901, check how many vassals count against Victoria's limit. It should
 read 58 of 60. Try Anglesey and Angus. Their holders should now report
 through Gwynedd and Albany respectively. Suffolk still answers directly
@@ -21,7 +41,7 @@ feudal levies and have protection against title revocation. He cannot
 open Westminster. Compare his contract and territory after a reload.
 MapChanges.txt explains the constitutional and geographic limitations.
 
-New checks
+Supply and ruler switching
 Choose Open the British Parliament in Decisions → Realm. Read the return
 after one vote. Compare the Commons and Lords counts and the treasury
 with Parliament.txt. Check the same return after leaving and returning

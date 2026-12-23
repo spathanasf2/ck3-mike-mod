@@ -1,4 +1,75 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.17  |  23 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.18  |  23 December 2026
+Three years at Westminster
+
+What passed in CK3 1.21.2 on Windows
+Start                            1 January 1901        1 January 1929
+Playable named landed rulers     36 of 36              51 of 51
+British counties checked         95 of 95              95 of 95
+Vassals toward the cap           58 of 60              55 of 60
+Prime Minister after a change    Arthur Balfour        Neville Chamberlain
+Next supply vote taken           1 January 1902        1 January 1930
+Royal Visit gone by              2 January 1903        2 January 1931
+Tour timer ended                 1 January 1904        1 January 1932
+
+The observer runs used normal AI, Roads to Power, Silk & Silver and seed
+12345. CK3's internal save and load preserved the supply record, ministry
+and royal tour on the first day. The test found the bill still closed
+on 31 December and took the next vote on 1 January. The new record was
+present the following day. Both campaigns reached the third anniversary.
+
+Supply examples from these runs
+Start   Ministry         Request     Commons     Lords     Change to the Crown
+1901    Salisbury        25 gold     23 to 9     6 to 1    +25 gold
+1901    Balfour          75 gold     16 to 17    No vote   −25 prestige
+1929    Baldwin          25 gold     24 to 8     4 to 3    +25 gold
+1929    Chamberlain      75 gold     22 to 10    6 to 1    +75 gold
+
+These are examples from two scripted sequences. To compare both offers
+at the start the test clears the timer once. In ordinary play you choose
+one and wait a year. The Speaker broke the tie against Balfour's bill.
+
+Confidence and resignation
+The tests created a Commons defeat and separately checked that a Lords
+objection alone creates no challenge. A tied no-confidence motion became
+16 to 17, preserving the incumbent. A 17 to 15 vote replaced him once.
+After the next annual bill, the test prompted an unscripted tally using
+the actual MPs' voting chances, then a separate resignation. Trying to
+accept that resignation again left the ministry, money and prestige alone.
+
+Royal train and succession
+The test rejected a trip with 34 gold and tried both routes at 35 gold
+using a test-only reset. It checked all six county effects, checked that
+Dublin and Ulster received none and blocked an immediate repeat. One
+county on each route was checked again after two years. The Crown still
+had a year to wait. A separate forced succession with Silk & Silver off
+put Albert Edward and Edward respectively on the throne. Both retained
+London, the ministry, the supply restriction and the tour restriction.
+
+Changing character
+In separate player runs on 2 January of each start, the engine transferred
+control from Britain to Russia, then China, then Britain. Back in London,
+the Commons count, grant amount, ministry and tour restriction survived.
+These tests used the player-change effect inside isolated profiles.
+
+How to reproduce
+From the project root, with $game pointing to CK3's game folder, run
+python -m tools.playtest --game "$game" --succession --without-silk
+python -m tools.continuity --game "$game" --first-day
+python -m tools.continuity --game "$game"
+Use --year 1901 or --year 1929 for just one campaign. Two early attempts
+exited during setup before the calendar began. Separate retries completed.
+Test scripts and forced outcomes are excluded from the playable ZIP.
+
+What still needs a player
+Check the event text, buttons, the switch menu and a named save you load
+from the menu. In 0.1.17 the unattended calendar stopped advancing with
+Britain selected. Without a selected ruler the 1929 game reached November
+1933 before the test ended. The exact reason for the pause with a player
+is unknown. Observer checks do not establish long-term stability in the
+interactive game. Older history, trade and title messages remain in the
+logs. The records below describe earlier builds.
+
+THE WARS OF THE 20TH CENTURY  |  0.1.17  |  23 December 2026
 The first day in office
 
                                     1901             1929

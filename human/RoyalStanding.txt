@@ -1,5 +1,27 @@
-THE WARS OF THE 20TH CENTURY
-Royal standing at the two starts, 0.1.16
+﻿THE WARS OF THE 20TH CENTURY
+Royal standing and the royal train • 0.1.18
+
+Arrange a Royal Tour
+
+Open Decisions → Realm as Britain's independent adult sovereign while
+available and at peace. Have at least 35 gold. Review the timetable or
+decline for free. Choosing a route costs 35 gold once.
+
+Train      Stops                           Counties receiving Royal Visit
+Northern   York, Durham, Edinburgh         North Riding, Durham, Lothian
+Western    Gloucester, Monmouth, Cardiff   Gloucestershire, Monmouthshire, Glamorgan
+
+Each county gains 10 popular opinion for two years. Check one on the
+line you chose and one on the other line. The entire route must still
+belong to Britain. Neither itinerary includes Ireland.
+
+The train returns immediately. Both routes then close for three years,
+including after succession. A trip on 1 January 1901 allows another on
+1 January 1904. The Crown pays for the visit out of gold. Dynasty renown
+and starting prestige stay separate. The routes and costs are design
+choices. The other four proposed family features remain ideas.
+
+Royal standing at the two starts
 
 In 1901, George, Duke of York, starts with at least 700 prestige and fame
 level 2. In 1929 the same man, now George V, has at least 1,500 and level 4.
@@ -77,14 +99,11 @@ The largest reserve of 450 allows a first choice if the dynasty has no
 perks yet. The mod grants no perks, repeated income or refunds. Existing
 saves do not get this setup.
 
-Ideas for future dynasty legacies
+Four ideas for future dynasty legacies
 
 These are proposals only. A legacy shared across several crowns should
 require action from each participating house.
 
-• Royal visits. A Windsor or related house can pay for a tour of three
-  counties. Completing it improves local opinion for two years. Canceling
-  a promised stop costs prestige. Start here for a peacetime British game.
 • Family conferences. A dynasty head can host two branches with a dispute.
   A compromise grants a five-year truce. The host owes a favor to the
   branch that concedes. A conference cannot change a succession law.

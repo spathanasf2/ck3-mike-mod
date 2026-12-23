@@ -1,4 +1,4 @@
-﻿RULER SWITCHING • 0.1.17
+﻿RULER SWITCHING • 0.1.18
 
 Quick comparison
 Start a fresh, non-Ironman game as Britain, pause, then open the game
@@ -7,6 +7,12 @@ the personal seat in the St Petersburg area in 1901 or Moscow in 1929.
 Try China next. Both dates use one ruler for several imperial titles.
 France, Japan and Spain were also affected in both starts. Record the
 ruler and date if a greyed-out button still mentions adventurers.
+
+0.1.18 campaign check
+On 2 January of both starts, CK3 transferred control from Britain to
+Russia, then China and back to Britain. The tests checked who had player
+control at each stop. The Westminster vote, ministry and royal train
+restriction stayed in place. The switch menu itself needs player review.
 
 0.1.17 campaign check
 A separate test used CK3's player-change effect on 2 January 1929.
@@ -28,6 +34,7 @@ Engine observations before and after
 Named rulers playable in 0.1.15        8 of 36       8 of 50
 Named rulers playable in 0.1.16       36 of 36      50 of 50
 Named rulers playable in 0.1.17       36 of 36      51 of 51
+Named rulers playable in 0.1.18       36 of 36      51 of 51
 Imperial rulers playable in 0.1.15     3 of 11       3 of 10
 Imperial rulers playable in 0.1.16    11 of 11      10 of 10
 Imperial rulers playable in 0.1.17    11 of 11      10 of 10

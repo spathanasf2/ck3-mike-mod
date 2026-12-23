@@ -1,7 +1,36 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER AND THE SUPPLY BILL • 0.1.17
+WESTMINSTER • SUPPLY AND CONFIDENCE • 0.1.18
 
-What to look for this time
+If the Commons refuses supply
+
+Open the challenge from the division result or return through Open the British Parliament. The bill still costs 25 prestige and pays nothing. You can adjourn without paying again. An unresolved challenge blocks the next supply bill even after the date shown.
+
+• Let the Commons divide. The motion says the House has NO confidence in the ministry. Seventeen Ayes bring it down. At 16–16 the Speaker votes No and the ministry survives. The seven peers have no vote here.
+• Accept the ministry's resignation. The majority changes its leader immediately without another division.
+• Read the confidence record again at Westminster. Check the ministry number and the name of the premier. A change of ministry costs no more prestige, pays no gold and leaves the annual deadline alone.
+
+A rejection by the Lords alone never opens a confidence vote. The two Houses still have 40 seats between them. A change of government does not affect the Crown, its succession or the seat totals.
+
+Who can take over?
+
+Start     First premier              Alternative                 Commons seat
+1901      Lord Salisbury, Lords      Arthur Balfour              One of 19 Unionists
+1929      Stanley Baldwin, Commons   Neville Chamberlain         One of 21 Conservatives
+
+The alternative government puts economy first. Its MPs are three percentage points more likely to support ordinary supply and three points less likely to support expanded supply. The earlier leadership can return after another change. An unavailable premier leaves an acting minister in the same seat. There is no election or automatic change on a historical date.
+
+Historical basis and design choices
+
+The Commons can withdraw its support from a ministry and a loss of supply can be a matter of confidence. This scenario gives the player a specific motion after every Commons supply defeat and models resignation. It leaves dissolution and general elections for a later version. In office from 1902 and 1937 respectively, Balfour and Chamberlain are plausible successors. Appointing them early, the spending preferences and the automatic return option are game choices.
+
+House of Commons Library, Commanding confidence
+https://commonslibrary.parliament.uk/research-briefings/cbp-10915/
+UK Government, Arthur James Balfour
+https://www.gov.uk/government/history/past-prime-ministers/arthur-james-balfour
+UK Government, Neville Chamberlain
+https://www.gov.uk/government/history/past-prime-ministers/neville-chamberlain
+
+Check the supply record
 
 Check the date beside the next vote in the decision, the session and the recorded division. The date comes from the Crown's remaining time. A defeated bill uses the same twelve months as a successful one. The record now distinguishes the amount requested from the amount actually paid. Read it again after changing rulers. Simply reading the last result should never move the treasury or start a new wait.
 
@@ -41,7 +70,7 @@ https://www.gov.uk/government/history/past-prime-ministers/stanley-baldwin
 
 The division
 
-Each ordinary seat casts a separate ballot. If 16 MPs vote each way on final passage the Speaker supplies the deciding No. A Commons defeat ends proceedings. With at least 17 Ayes the bill moves to the Lords. Four Contents carry it there.
+Each ordinary seat casts a separate ballot. If 16 MPs vote each way on final passage the Speaker supplies the deciding No. A Commons defeat ends the bill and opens the challenge. With at least 17 Ayes the bill moves to the Lords. Four Contents carry it there.
 
 In the 1901 start rejection in the Lords stops this bill. Such a refusal represents a possible constitutional crisis. In the 1929 start the Speaker certifies the bill as a Money Bill. If the peers withhold consent, the Parliament Act route still gives the bill Royal Assent. The procedure assumes sufficient time before the session ends and compresses the one-month wait into the result. There is no month-long game timer.
 
@@ -62,11 +91,13 @@ The mod keeps the existing feudal Crown. With Silk & Silver active, the decision
 • republic_assembly_preparation_skill_value from common/script_values/99_chancellor_values.txt uses the premier's diplomacy here. One third of the value, up to eight percentage points, raises support.
 • ai_law_approval_opinion_value from common/script_values/gdp_republic_values.txt evaluates an MP's opinion of scope:proposer, the premier. One tenth of the value modifies support across that MP's bench.
 
-The opinion samples are Arthur Balfour, David Lloyd George and John Redmond in 1901, and Winston Churchill, Ramsay MacDonald and David Lloyd George in 1929, in the order of the benches above. They are part of their respective benches. Selecting one voice per bench is a gameplay abstraction. Only a living, free member in the British realm contributes. An unavailable sample adds zero. With no eligible premier or with Silk & Silver disabled, neither calculation contributes. The same seats and voting rules still operate.
+At the opening, the opinion samples are Arthur Balfour, David Lloyd George and John Redmond in 1901, and Winston Churchill, Ramsay MacDonald and David Lloyd George in 1929, in the order of the benches above. When Balfour leads, Joseph Chamberlain represents the other 18 Unionists. Under Neville Chamberlain, Churchill still represents the other 20 Conservatives. They are part of their respective benches. Selecting one voice per bench is a gameplay abstraction. Only a living, free member in the British realm contributes. An unavailable sample adds zero. With no eligible premier or with Silk & Silver disabled, neither calculation contributes. The same seats and voting rules still operate.
 
 The base chances for the three benches are 88%, 30% and 24% in 1901 and 88%, 22% and 32% in 1929. Peers start at 80%. Expanded supply subtracts 20 percentage points from each uncommitted voter's chance. The final range is 2% to 98%. These are tuning choices for play, with no claim to reproduce recorded votes.
 
-The division itself uses original decisions, events and effects. No native Republic session, patrician election, house powers, law overrides or new DLC requirement are attached to Britain. The grant uses CK3 gold as a proxy for public funds. The party balance and constitutional rules remain those of the chosen bookmark. The prototype does not run later elections, replace ministries after losing confidence, simulate entire budgets or force later historical developments.
+On a no-confidence motion the probabilities represent votes to keep the ministry. Before any opinion adjustment the government bench starts at 78% in 1901 or 74% in 1929. The other two benches start at 8% and 15%. A premier sitting in the Commons always votes to stay. Opinion still counts with Silk & Silver. Neither the preparation bonus nor the expanded bill's penalty applies.
+
+The division itself uses original decisions, events and effects. No native Republic session, patrician election, house powers, law overrides or new DLC requirement are attached to Britain. The grant uses CK3 gold as a proxy for public funds. The party balance and constitutional rules remain those of the chosen bookmark. The prototype does not run later elections, simulate entire budgets or force later historical developments.
 
 0.1.16 verification
 
@@ -78,4 +109,4 @@ Both test amounts now have balance checks. The isolated script clears its timer 
 
 Run python -m unittest tests.test_parliament -v from the project root. For an isolated CK3 history run use tools/probe/zz_w20c_parliament_probe.txt under the test copy's common/on_action only. The script deliberately alters the test copy's game state. It checks a tied Commons division, a Lords objection, approval in both Houses, an ordinary supply vote and immediate repeat protection. Look for W20C_PARLIAMENT in logs/debug.log. The release contains no automatic test vote.
 
-For an interactive check, call an ordinary vote in 1901, read its return again and verify that the balance is unchanged. Save, reload, succeed to the Crown and check that the same return remains available until the next division. Confirm both amounts become available after twelve months. Try expanded supply in January 1929 and compare the two chambers. Repeat with Silk & Silver disabled to check the fallback. The separate succession test retained the voting restriction after both transfers of the Crown. The rendered events, calendar and save/reload remain unverified.
+For an interactive check, call an ordinary vote in 1901, read its return again and verify that the balance is unchanged. Save, reload, succeed to the Crown and check that the same return remains available until the next division. Resolve any outstanding challenge and confirm both amounts become available after twelve months. Try expanded supply in January 1929 and compare the two chambers. Repeat with Silk & Silver disabled to check the fallback. The separate succession test retained the voting restriction after both transfers of the Crown. The rendered events, calendar and save/reload remain unverified.

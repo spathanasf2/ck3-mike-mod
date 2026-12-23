@@ -1,26 +1,32 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.17
+Document version 0.1.18
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
 CURRENT STATUS — 23 December 2026
 The British Isles are the playtesters' reference for future regional work. Keep both starts distinct. Test the personal domain, actual chain of command and succession alongside the appearance of each realm. There are 688 named people, 9,440 provisional map rulers and 138 cards for 136 leaders across 32 scenarios.
 
+0.1.18 gives the Commons the power to bring down a ministry after denying supply. The player can also accept a resignation. The alternative ministry favours smaller requests. No election is triggered. The sovereign can pay 35 gold for one of two royal train routes. For a five-minute test, see BritishPlaytest.txt. Record which choices you made and what happened.
+
 0.1.17 gives Dublin its own playable executive under Cosgrave in 1929. The two British sovereigns now begin below the vassal limit. Parliament still has exactly 40 seats. The vote record shows the next opportunity to seek funds. The initial record survived CK3's internal save, load and first calendar day in both starts. See Parliament.txt, BritishPlaytest.txt, MapChanges.txt and PlaytestResults.txt.
 
-REVIEW QUESTIONS
+CURRENT REVIEW QUESTIONS
+1. After the Commons refuses supply, is it clear that voting Aye removes the ministry? Does the change affect your next request?
+2. Does 35 gold seem worth the local opinion bonus? Which route did you choose?
+3. When you switch away and return, or save and reload, do both Westminster records and the tour date survive?
+
+0.1.17 REVIEW QUESTIONS
 1. In 1929, does Dublin feel self-governing enough within the shared Crown? Which boundary or power would you change first?
 2. In 1901, does the new chain of authority in Scotland and Wales leave the Crown enough room to govern?
 3. What should happen when supply fails? Should a ministry have a chance to survive a confidence vote, or should it offer its resignation immediately?
 
-CAMPAIGN STABILITY • FIRST PRIORITY
-The headless anniversary checks stopped logging new months before the next January. The 1929 runs stopped in February with two different seeds. The 1901 runs stopped in August with Silk & Silver and March without it. See PlaytestResults.txt for reproduction steps. First isolate this behavior against the same game version and settings and confirm whether it affects normal play. Keep the next feature ideas queued while this is open.
+CAMPAIGN STABILITY
+The automated calendar paused with a player assigned. Without a human player the same 0.1.17 start ran from January 1929 to November 1933. The 0.1.18 observer runs reached January 1904 and January 1932, including the next supply vote in each start. The precise cause of the pause with a player remains open. In regular play, record any date where dismissing a prompt and unpausing do not let you continue. See PlaytestResults.txt for the limits of the checks.
 
 NEXT PLAYABLE CHECKPOINTS
-Before extending Parliament, compare the named save, the switch menu and the second annual division with the results in PlaytestResults.txt. Check that rereading a result cannot pay out again. The territorial approximation in Ireland still needs player feedback.
-0.1.18 — Extend Westminster to confidence and a change of ministry while keeping the Crown hereditary and both Houses together at 40. Use the first playtest results to tune grants. Trial a single optional royal tour once the family balances are understood.
-Following regional work — Apply the same checks to a connected area of continental Europe. Start with Berlin and Vienna and the unresolved overlapping titles there. Build outward toward historical governments, industry, mobilization and conditional crises.
+0.1.19 proposal — Start with Berlin and Vienna. At both starts, verify who holds the capital county, who answers to whom and who inherits. Resolve overlapping titles one region at a time. Keep the British checks running. Address playtest blockers first and use the results to tune grants and tours. The territorial approximation in Ireland still needs player feedback.
+Later work — Build outward toward elections, distinct national governments, industry, mobilization and conditional crises.
 
 Handle new design notes at the next related checkpoint. Flag changes that alter these priorities, the two start dates, player control or a core mechanic. Keep the larger conversion plan below. Its older progress reports are historical snapshots.
 

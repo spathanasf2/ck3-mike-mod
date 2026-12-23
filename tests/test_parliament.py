@@ -38,18 +38,28 @@ class ParliamentTests(unittest.TestCase):
         self.assertIn("var:w20c_ayes > 16", forks[2])
         peers = [body for key, body in blocks(forks[2]) if key in ("if", "else")]
         self.assertEqual(2, len(peers))
-        self.assertIn("game_start_date = 1901.1.1", peers[0])
-        for i, expected in enumerate(((19, 9, 4), (21, 8, 3))):
-            with self.subTest(year=(1901, 1929)[i]):
-                benches = [b for k, b in blocks(forks[i]) if k == "w20c_parliament_bench_effect"]
+        peer_trigger = dict(blocks(read(TRIGGERS)))["w20c_parliament_premier_in_lords_trigger"]
+        self.assertIn("game_start_date = 1901.1.1", peer_trigger)
+        self.assertIn("NOT = { has_variable = w20c_alternate_ministry }", peer_trigger)
+        self.assertIn("w20c_parliament_premier_in_lords_trigger = yes", peers[0])
+        for year, alternative in ((1901, False), (1901, True), (1929, False), (1929, True)):
+            with self.subTest(year=year, alternative=alternative):
+                pm_in_commons = int(year == 1929 or alternative)
+                expected = (19, 9, 4) if year == 1901 else (21, 8, 3)
+                branch = forks[int(year == 1929)]
+                benches = [b for k, b in blocks(branch) if k == "w20c_parliament_bench_effect"]
+                if year == 1901:
+                    self.assertIn("w20c_parliament_premier_in_lords_trigger = yes", dict(blocks(branch))["if"])
+                    branch = dict(blocks(branch))["else" if alternative else "if"]
+                    benches.insert(0, dict(blocks(branch))["w20c_parliament_bench_effect"])
                 self.assertEqual(["w20c_government_ayes", "w20c_opposition_ayes", "w20c_other_ayes"],
                                  [scalar(b, "TALLY") for b in benches])
                 government, opposition, other = (int(scalar(b, "SEATS")) for b in benches)
-                pm_mp = forks[i].count("name = w20c_government_ayes add = 1")
-                pm_peer = peers[i].count("name = w20c_contents add = 1")
-                self.assertEqual((i, 1 - i), (pm_mp, pm_peer))
+                pm_mp = branch.count("name = w20c_government_ayes add = 1")
+                pm_peer = peers[pm_in_commons].count("name = w20c_contents add = 1")
+                self.assertEqual((pm_in_commons, 1 - pm_in_commons), (pm_mp, pm_peer))
                 self.assertEqual(expected, (government + pm_mp, opposition, other))
-                lords = int(scalar(peers[i], "SEATS")) + pm_peer
+                lords = int(scalar(peers[pm_in_commons], "SEATS")) + pm_peer
                 self.assertEqual(7, lords)
                 self.assertEqual(40, sum(expected) + 1 + lords)  # Speaker included
 
@@ -59,6 +69,11 @@ class ParliamentTests(unittest.TestCase):
         self.assertEqual(["1300000174", "1300000373"], re.findall(r"character:(\d+)", ministry))
         self.assertEqual("Robert Gascoyne-Cecil", scalar(people["1300000174"], "name"))
         self.assertEqual("Stanley Baldwin", scalar(people["1300000373"], "name"))
+        alternate = self.effects["w20c_parliament_alternate_effect"]
+        self.assertEqual(["1300000022", "1300000339"], re.findall(r"character:(\d+)", alternate))
+        self.assertEqual("Arthur Balfour", scalar(people["1300000022"], "name"))
+        self.assertEqual("Neville Chamberlain", scalar(people["1300000339"], "name"))
+        self.assertEqual(2, alternate.count("w20c_parliament_member_trigger = yes"))
         for member in re.findall(r"MEMBER = (\d+)", self.vote):
             self.assertIn(member, people)
         for body, value in [(self.vote, "republic_assembly_preparation_skill_value"),
@@ -107,8 +122,11 @@ class ParliamentTests(unittest.TestCase):
                 "proposer Baldwin", "lords override", "silk off")
             expanded = ("expanded commons 17 15", "expanded benches 15 1 1", "expanded lords 4 3",
                         "expanded balances 75 0", "expanded result granted", "expanded repeat blocked")
+            confidence = ("challenge opened", "peers excluded", "ministry retained", "ministry changed once",
+                          "replacement Balfour" if year == 1901 else "replacement Chamberlain",
+                          "ministry persisted", "ministry handoff")
             return "\n".join("W20C_PARLIAMENT " + line for line in (
-                "BEGIN", "tie rejected", "both passed", "repeat blocked", *metadata, *lines, *expanded,
+                "BEGIN", "tie rejected", "both passed", "repeat blocked", *metadata, *lines, *confidence, *expanded,
                 f"eligible 1 January, {year + 1}", "END"))
 
         objection = ("commons 17 15", "benches 16 1 0", "lords 3 4")
@@ -127,6 +145,8 @@ class ParliamentTests(unittest.TestCase):
                        tied.replace("expanded balances 75 0", "expanded balances 25 0"),
                        tied.replace("expanded repeat blocked", ""), tied.replace("1930", "1929"),
                        tied.replace("1 January", "2 January"),
+                       tied.replace("ministry retained", ""), tied.replace("ministry handoff", ""),
+                       tied.replace("replacement Chamberlain", "replacement Balfour"),
                        tied.replace("silk off", "silk on"), tied.replace("repeat blocked", "")):
             self.assertTrue(check(1929, broken))
 
@@ -141,3 +161,43 @@ class ParliamentTests(unittest.TestCase):
         self.assertEqual(1, read(PROBE).count(reset))
         self.assertNotIn(reset, read(EFFECTS) + events + read(DECISION))
         self.assertNotIn("w20c_before_gold", read(EFFECTS))
+
+    def test_confidence_is_once_per_commons_defeat_without_new_supply(self):
+        self.assertIn("var:w20c_supply_passed = 0 var:w20c_ayes <= 16",
+                      self.effects["w20c_parliament_check_defeat_effect"])
+        triggers = dict(blocks(read(TRIGGERS)))
+        self.assertIn("has_variable = w20c_confidence_pending", triggers["w20c_parliament_open_trigger"])
+        self.assertIn("w20c_parliament_crown_trigger = yes", triggers["w20c_parliament_challenge_trigger"])
+        challenge = self.events["w20c_parliament.0003"]
+        self.assertIn("is_ai = no", dict(blocks(challenge))["trigger"])
+        for effect in ("challenge", "resignation"):
+            key = f"w20c_parliament_{effect}_effect"
+            self.assertIn(key, challenge)
+            self.assertIn("limit = { w20c_parliament_challenge_trigger = yes }", self.effects[key])
+        for effect in ("challenge", "resignation", "confidence_return", "replace"):
+            body = self.effects[f"w20c_parliament_{effect}_effect"]
+            self.assertNotRegex(body, r"add_gold|add_prestige|change_title_holder|w20c_supply_closed|w20c_supply_grant")
+        self.assertIn("remove_variable = w20c_confidence_pending", self.effects["w20c_parliament_confidence_return_effect"])
+        self.assertIn("remove_variable = w20c_confidence_pending", self.effects["w20c_parliament_resignation_effect"])
+        self.assertNotRegex(self.events["w20c_parliament.0004"], r"challenge_effect|resignation_effect|set_variable")
+        self.assertIn("var:w20c_confidence_ayes > var:w20c_confidence_noes",
+                      self.effects["w20c_parliament_confidence_return_effect"])
+
+    def test_confidence_counts_ordinary_mps_and_a_casting_vote_only(self):
+        challenge = self.effects["w20c_parliament_challenge_effect"]
+        self.assertNotIn("w20c_contents", challenge)
+        self.assertNotIn("w20c_ayes", challenge)
+        title = dict(blocks(dict(blocks(challenge))["if"]))["title:e_britannia"]
+        early, late = [body for key, body in blocks(title) if key in ("if", "else")]
+        groups = [body for key, body in blocks(early) if key in ("if", "else")]
+        other = sum(int(scalar(body, "SEATS")) for key, body in blocks(early)
+                    if key == "w20c_parliament_bench_effect")
+        self.assertEqual(13, other)
+        for group, extra in ((groups[0], other), (groups[1], other), (late, 0)):
+            tally = sum(int(scalar(body, "SEATS")) for key, body in blocks(group)
+                        if key == "w20c_parliament_bench_effect")
+            fixed = group.count("name = w20c_confidence_noes add = 1")
+            self.assertEqual(32, tally + fixed + extra)
+        resolution = self.effects["w20c_parliament_confidence_return_effect"]
+        self.assertIn("var:w20c_confidence_noes = 16", resolution)
+        self.assertIn("change_variable = { name = w20c_confidence_noes add = 1 }", resolution)

@@ -1,0 +1,33 @@
+﻿# The Crown uses the same eligibility rules as Westminster at both starts.
+w20c_royal_tour_ready_trigger = {
+	w20c_parliament_crown_trigger = yes
+	is_at_war = no
+	is_available_adult = yes
+	gold >= 35
+	custom_description = {
+		text = w20c_royal_tour_interval
+		NOT = { title:e_britannia = { has_variable = w20c_royal_tour_closed } }
+	}
+}
+
+# County scope. Check the actual ruler, including indirectly held counties.
+w20c_royal_tour_stop_trigger = {
+	exists = holder
+	OR = {
+		holder = title:e_britannia.holder
+		holder.top_liege = title:e_britannia.holder
+	}
+	NOT = { has_county_modifier = w20c_royal_tour_modifier }
+}
+
+w20c_royal_tour_north_trigger = {
+	title:c_north_riding = { w20c_royal_tour_stop_trigger = yes }
+	title:c_durham = { w20c_royal_tour_stop_trigger = yes }
+	title:c_lothian = { w20c_royal_tour_stop_trigger = yes }
+}
+
+w20c_royal_tour_west_trigger = {
+	title:c_gloucestershire = { w20c_royal_tour_stop_trigger = yes }
+	title:c_monmouthshire = { w20c_royal_tour_stop_trigger = yes }
+	title:c_glamorgan = { w20c_royal_tour_stop_trigger = yes }
+}

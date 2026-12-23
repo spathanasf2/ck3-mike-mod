@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 import zipfile
 
-from . import parliament_probe, realm_check, royal_probe, switch_check
+from . import parliament_probe, realm_check, royal_probe, royal_tour_probe, switch_check
 from .script import read
 from .validate import HUMAN, ROOT, SOURCE, version
 
@@ -42,6 +42,7 @@ def prepare(game, year, release, succession=False, without_silk=False):
                         + switch_check.generate(profile / folder, year, realm_seats(year))
                         + royal_probe.generate(profile / folder, year)
                         + "\n" + read(probe.with_name("zz_w20c_parliament_probe.txt"))
+                        + "\n" + read(probe.with_name("zz_w20c_royal_tour_probe.txt"))
                         + "\n" + extra).encode("utf-8-sig"))
     return profile
 
@@ -100,6 +101,7 @@ def analyze(profile, year, release, succession=False):
             issues.append(f"{key} missing {sorted(missing)}")
     issues.extend(royal_probe.check(mod, year, debug))
     issues.extend(parliament_probe.check(year, debug))
+    issues.extend(royal_tour_probe.check(year, debug))
     britain = re.findall(r": W20C_BRITAIN (.+)", debug)
     issues.extend(realm_check.check_britain(year, britain))
     if json.loads(read(profile / "dlc_load.json"))["disabled_dlcs"] and "W20C_PARLIAMENT silk off" not in debug:
@@ -107,12 +109,13 @@ def analyze(profile, year, release, succession=False):
     transfer = re.findall(r": W20C_SUCCESSION (.+)", debug)
     if succession:
         for expected in ("BEGIN", "monarch died", "heir inherited", "independent playable",
-                         "London retained", "parliament retained", "END"):
+                         "London retained", "parliament retained", "ministry retained", "tour retained", "END"):
             if expected not in transfer:
                 issues.append("Succession missing " + expected)
     report = {"release": release, "year": year, "probes": probes,
               "succession": transfer, "distinct_rulers": len(set(rulers.values())),
               "parliament": re.findall(r": W20C_PARLIAMENT (.+)", debug),
+              "tour": re.findall(r": W20C_TOUR (.+)", debug),
               "britain": britain,
               "royal_checks": debug.count("W20C_ROYAL "),
               "rulers": {key: sorted(flags) for key, flags in switches.items()},
@@ -137,7 +140,8 @@ def run(game, year, release, succession=False, without_silk=False):
                     "-shutdown_after_history", "-suppress_error_log", "-disable_ai",
                     "-random_seed=12345", "-gdpr-compliant", "-play=e_britannia",
                     f"-bookmark=bm_w20c_{key}"], cwd=exe.parent, startupinfo=startup,
-                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=420, check=True)
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=420, check=True,
+                   creationflags=subprocess.BELOW_NORMAL_PRIORITY_CLASS)
     return analyze(profile, year, release, succession)
 
 

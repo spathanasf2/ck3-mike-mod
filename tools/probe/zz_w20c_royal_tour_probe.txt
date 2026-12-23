@@ -1,0 +1,73 @@
+﻿# Disposable test only. Run after any opening balance checks and before succession.
+on_game_start = { on_actions = { w20c_royal_tour_probe } }
+
+w20c_royal_tour_probe = {
+	effect = {
+		debug_log = "W20C_TOUR BEGIN"
+		title:e_britannia.holder ?= {
+			save_scope_value_as = { name = w20c_tour_start value = gold }
+			if = { limit = { gold > 34 } remove_short_term_gold = { value = gold subtract = 34 } }
+			else_if = { limit = { gold < 34 } add_gold = { value = 34 subtract = gold } }
+			w20c_royal_tour_north_effect = yes
+			if = {
+				limit = {
+					gold = 34
+					w20c_royal_tour_ready_trigger = no
+					w20c_royal_tour_north_trigger = yes
+					w20c_royal_tour_west_trigger = yes
+					NOT = { title:e_britannia = { has_variable = w20c_royal_tour_closed } }
+				}
+				debug_log = "W20C_TOUR insufficient funds blocked"
+			}
+
+			# Start with exactly enough for the northern journey.
+			add_gold = 1
+			w20c_royal_tour_north_effect = yes
+			if = {
+				limit = {
+					gold = 0
+					title:e_britannia = { var:w20c_royal_tour_closed = 1 }
+					title:c_north_riding = { has_county_modifier = w20c_royal_tour_modifier }
+					title:c_durham = { has_county_modifier = w20c_royal_tour_modifier }
+					title:c_lothian = { has_county_modifier = w20c_royal_tour_modifier }
+					w20c_royal_tour_west_trigger = yes
+				}
+				debug_log = "W20C_TOUR north paid three"
+			}
+
+			# The second itinerary is affordable and clear, but both share one timer.
+			add_gold = 35
+			w20c_royal_tour_west_effect = yes
+			if = {
+				limit = {
+					gold = 35
+					title:e_britannia = { var:w20c_royal_tour_closed = 1 }
+					w20c_royal_tour_ready_trigger = no
+					w20c_royal_tour_west_trigger = yes
+				}
+				debug_log = "W20C_TOUR repeat blocked"
+			}
+
+			# Only this diagnostic can reopen the programme immediately.
+			title:e_britannia = { remove_variable = w20c_royal_tour_closed }
+			w20c_royal_tour_west_effect = yes
+			if = {
+				limit = {
+					gold = 0
+					title:e_britannia = { var:w20c_royal_tour_closed = 2 }
+					title:c_gloucestershire = { has_county_modifier = w20c_royal_tour_modifier }
+					title:c_monmouthshire = { has_county_modifier = w20c_royal_tour_modifier }
+					title:c_glamorgan = { has_county_modifier = w20c_royal_tour_modifier }
+					title:c_dublin = { NOT = { has_county_modifier = w20c_royal_tour_modifier } }
+					title:c_ulster = { NOT = { has_county_modifier = w20c_royal_tour_modifier } }
+				}
+				debug_log = "W20C_TOUR west paid three"
+				debug_log = "W20C_TOUR eligible [GetCurrentDateWithDiff( GetVarTimeRemaining( GetTitleByKey('e_britannia').MakeScope, 'w20c_royal_tour_closed' ) )]"
+			}
+			if = { limit = { gold < scope:w20c_tour_start } add_gold = { value = scope:w20c_tour_start subtract = gold } }
+			else_if = { limit = { gold > scope:w20c_tour_start } remove_short_term_gold = { value = gold subtract = scope:w20c_tour_start } }
+			if = { limit = { gold = scope:w20c_tour_start } debug_log = "W20C_TOUR balance restored" }
+		}
+		debug_log = "W20C_TOUR END"
+	}
+}

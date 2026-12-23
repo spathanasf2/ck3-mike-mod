@@ -1,5 +1,12 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.18 — 23 December 2026
+
+- Let the Commons challenge the ministry after refusing supply. Adjourn, call a vote or accept the resignation. A 16–16 tie keeps the ministry. The Lords have no say on confidence.
+- Added Arthur Balfour and Neville Chamberlain as alternative premiers in the two starts. Their programme shifts support towards smaller grants. The 40 seats, hereditary Crown and annual supply deadline stay in place.
+- Added two optional royal train routes. Pay 35 gold for +10 popular opinion in three counties for two years. Both routes then close for three years. The benefits take effect immediately.
+- Separated the first day with a player from longer observer checks. Added tests for the change of ministry, both trains, succession and timers. See PlaytestResults.txt for coverage.
+
 0.1.17 — 23 December 2026
 
 - Put 13 Scottish and Welsh county holders under their existing dukes in 1901. Victoria has 58 of 60 vassals counting against the cap. Suffolk remains directly under the Crown in 1901 and under Norfolk in 1929.

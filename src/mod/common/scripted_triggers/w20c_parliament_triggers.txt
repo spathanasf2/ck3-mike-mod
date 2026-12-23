@@ -12,6 +12,18 @@ w20c_parliament_crown_trigger = {
 w20c_parliament_open_trigger = {
 	w20c_parliament_crown_trigger = yes
 	NOT = { title:e_britannia = { has_variable = w20c_supply_closed } }
+	NOT = { title:e_britannia = { has_variable = w20c_confidence_pending } }
+}
+
+w20c_parliament_challenge_trigger = {
+	w20c_parliament_crown_trigger = yes
+	title:e_britannia = { has_variable = w20c_confidence_pending }
+}
+
+# Title scope. Only the opening Unionist leadership governs from the Lords.
+w20c_parliament_premier_in_lords_trigger = {
+	game_start_date = 1901.1.1
+	NOT = { has_variable = w20c_alternate_ministry }
 }
 
 w20c_parliament_member_trigger = {

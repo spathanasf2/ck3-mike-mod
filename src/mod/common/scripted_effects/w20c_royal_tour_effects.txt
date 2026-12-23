@@ -1,0 +1,40 @@
+﻿# Character scope. The title remembers the route across succession.
+w20c_royal_tour_book_effect = {
+	remove_short_term_gold = 35
+	title:e_britannia = {
+		set_variable = { name = w20c_royal_tour_closed value = $ROUTE$ years = 3 }
+	}
+}
+
+w20c_royal_tour_visit_effect = {
+	add_county_modifier = { modifier = w20c_royal_tour_modifier years = 2 }
+}
+
+# Recheck the whole itinerary before paying, even if the event was already open.
+w20c_royal_tour_north_effect = {
+	if = {
+		limit = {
+			w20c_royal_tour_ready_trigger = yes
+			w20c_royal_tour_north_trigger = yes
+		}
+		w20c_royal_tour_book_effect = { ROUTE = 1 }
+		title:c_north_riding = { w20c_royal_tour_visit_effect = yes }
+		title:c_durham = { w20c_royal_tour_visit_effect = yes }
+		title:c_lothian = { w20c_royal_tour_visit_effect = yes }
+		if = { limit = { is_ai = no } trigger_event = w20c_royal_tour.0002 }
+	}
+}
+
+w20c_royal_tour_west_effect = {
+	if = {
+		limit = {
+			w20c_royal_tour_ready_trigger = yes
+			w20c_royal_tour_west_trigger = yes
+		}
+		w20c_royal_tour_book_effect = { ROUTE = 2 }
+		title:c_gloucestershire = { w20c_royal_tour_visit_effect = yes }
+		title:c_monmouthshire = { w20c_royal_tour_visit_effect = yes }
+		title:c_glamorgan = { w20c_royal_tour_visit_effect = yes }
+		if = { limit = { is_ai = no } trigger_event = w20c_royal_tour.0002 }
+	}
+}

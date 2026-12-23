@@ -4,6 +4,8 @@ w20ccontinuity.1 = {
 	hidden = yes
 	immediate = {
 		debug_log = "W20C_CONTINUITY date [GetCurrentDate.GetString]"
+		if = { limit = { is_ai = yes } debug_log = "W20C_CONTINUITY observer" }
+		else = { debug_log = "W20C_CONTINUITY player" }
 		if = {
 			limit = {
 				this = title:e_britannia.holder
@@ -29,10 +31,60 @@ w20ccontinuity.1 = {
 		}
 		if = {
 			limit = {
+				title:e_britannia = {
+					var:w20c_ministry_term = 2
+					has_variable = w20c_alternate_ministry
+					NOT = { has_variable = w20c_confidence_pending }
+				}
+			}
+			debug_log = "W20C_CONTINUITY ministry"
+		}
+		if = {
+			limit = {
+				title:e_britannia = { var:w20c_royal_tour_closed = 2 }
+				title:c_glamorgan = { has_county_modifier = w20c_royal_tour_modifier }
+			}
+			debug_log = "W20C_CONTINUITY tour"
+		}
+		if = {
+			limit = {
 				title:e_russia.holder = { is_playable_character = yes is_independent_ruler = yes }
 				title:h_china.holder = { is_playable_character = yes is_independent_ruler = yes }
 			}
 			debug_log = "W20C_CONTINUITY destinations"
+		}
+		# Exercise real changes of player only in the short run. Never
+		# interrupt the unattended calendar or transfer an AI ruler.
+		if = {
+			limit = { is_ai = no this = title:e_britannia.holder }
+			set_player_character = title:e_russia.holder
+			title:e_russia.holder ?= {
+				if = {
+					limit = { is_ai = no title:e_britannia.holder = { is_ai = yes } }
+					debug_log = "W20C_CONTINUITY playing Russia"
+					set_player_character = title:h_china.holder
+				}
+			}
+			title:h_china.holder ?= {
+				if = {
+					limit = { is_ai = no title:e_russia.holder = { is_ai = yes } }
+					debug_log = "W20C_CONTINUITY playing China"
+					set_player_character = title:e_britannia.holder
+				}
+			}
+			if = {
+				limit = {
+					is_ai = no
+					title:h_china.holder = { is_ai = yes }
+					title:e_britannia = {
+						var:w20c_supply_grant = 75 has_variable = w20c_supply_closed
+						var:w20c_test_ayes = var:w20c_ayes
+						var:w20c_ministry_term = 2 has_variable = w20c_alternate_ministry
+						var:w20c_royal_tour_closed = 2
+					}
+				}
+				debug_log = "W20C_CONTINUITY returned to Britain"
+			}
 		}
 		debug_log = "W20C_CONTINUITY first day"
 	}
@@ -89,7 +141,67 @@ w20ccontinuity.4 = {
 					title:e_britannia = { has_variable = w20c_supply_closed var:w20c_supply_grant = 25 }
 				}
 				debug_log = "W20C_CONTINUITY new record"
+				# Force pending motions only here, after the live anniversary vote.
+				save_scope_value_as = { name = gold_before_motion value = gold }
+				save_scope_value_as = { name = prestige_before_motion value = prestige }
+				title:e_britannia = { set_variable = { name = w20c_confidence_pending value = 1 } }
+				w20c_parliament_challenge_effect = yes
+				title:e_britannia = {
+					if = {
+						limit = {
+							NOT = { has_variable = w20c_confidence_pending }
+							OR = {
+								AND = { var:w20c_confidence_result = 1 var:w20c_confidence_noes >= 17 var:w20c_ministry_term = 2 }
+								AND = { var:w20c_confidence_result = 2 var:w20c_confidence_ayes >= 17 var:w20c_ministry_term = 3 }
+							}
+						}
+						debug_log = "W20C_CONTINUITY motion decided"
+					}
+					save_scope_value_as = { name = next_term value = { value = var:w20c_ministry_term add = 1 } }
+					set_variable = { name = w20c_confidence_pending value = 1 }
+				}
+				w20c_parliament_resignation_effect = yes
+				w20c_parliament_resignation_effect = yes
+				if = {
+					limit = {
+						gold = scope:gold_before_motion prestige = scope:prestige_before_motion
+						title:e_britannia = {
+							var:w20c_confidence_result = 3 var:w20c_ministry_term = scope:next_term
+							NOT = { has_variable = w20c_confidence_pending }
+							has_variable = w20c_supply_closed var:w20c_supply_grant = 25
+							var:w20c_royal_tour_closed = 2
+						}
+						title:c_glamorgan = { has_county_modifier = w20c_royal_tour_modifier }
+					}
+					debug_log = "W20C_CONTINUITY resigned once"
+				}
 			}
+		}
+	}
+}
+w20ccontinuity.5 = {
+	type = character_event
+	hidden = yes
+	immediate = {
+		debug_log = "W20C_CONTINUITY two years [GetCurrentDate.GetString]"
+		if = {
+			limit = {
+				title:e_britannia = { var:w20c_royal_tour_closed = 2 }
+				title:c_north_riding = { NOT = { has_county_modifier = w20c_royal_tour_modifier } }
+				title:c_glamorgan = { NOT = { has_county_modifier = w20c_royal_tour_modifier } }
+			}
+			debug_log = "W20C_CONTINUITY visits expired"
+		}
+	}
+}
+w20ccontinuity.6 = {
+	type = character_event
+	hidden = yes
+	immediate = {
+		debug_log = "W20C_CONTINUITY three years [GetCurrentDate.GetString]"
+		if = {
+			limit = { title:e_britannia = { NOT = { has_variable = w20c_royal_tour_closed } } }
+			debug_log = "W20C_CONTINUITY tour timer expired"
 		}
 		debug_log = "W20C_CONTINUITY END"
 	}

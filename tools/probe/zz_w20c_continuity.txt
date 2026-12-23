@@ -14,10 +14,10 @@ w20c_snapshot = {
 	}
 }
 
-on_game_start_after_lobby = { on_actions = { w20c_after_lobby } }
-w20c_after_lobby = {
+# Observer runs skip on_game_start_after_lobby. Schedule these before serialization.
+on_game_start = { on_actions = { w20c_schedule } }
+w20c_schedule = {
 	effect = {
-		debug_log = "W20C_CONTINUITY lobby"
 		title:e_britannia.holder ?= {
 			trigger_event = { id = w20ccontinuity.1 days = 1 }
 		}
@@ -26,6 +26,8 @@ w20c_after_lobby = {
 			trigger_event = { id = w20ccontinuity.2 days = 364 }
 			trigger_event = { id = w20ccontinuity.3 days = 365 }
 			trigger_event = { id = w20ccontinuity.4 days = 366 }
+			trigger_event = { id = w20ccontinuity.5 days = 731 }
+			trigger_event = { id = w20ccontinuity.6 days = 1095 }
 		}
 	}
 }

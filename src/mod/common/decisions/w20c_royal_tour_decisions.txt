@@ -1,0 +1,30 @@
+﻿# The household takes payment only after the sovereign chooses a route.
+w20c_royal_tour_decision = {
+	decision_group_type = realm
+	ai_check_interval = 0
+	should_create_alert = { always = no }
+	picture = { reference = "gfx/interface/illustrations/activity_splash_screens/tour_arrival_western_welcome.dds" }
+
+	is_shown = {
+		is_ai = no
+		w20c_parliament_crown_trigger = yes
+	}
+	is_valid = {
+		w20c_royal_tour_ready_trigger = yes
+		custom_description = {
+			text = w20c_royal_tour_route_available
+			OR = {
+				w20c_royal_tour_north_trigger = yes
+				w20c_royal_tour_west_trigger = yes
+			}
+		}
+	}
+	effect = {
+		custom_tooltip = w20c_royal_tour_decision_effect
+		if = {
+			limit = { title:e_britannia = { has_variable = w20c_royal_tour_closed } }
+			custom_tooltip = w20c_royal_tour_next
+		}
+		hidden_effect = { trigger_event = w20c_royal_tour.0001 }
+	}
+}

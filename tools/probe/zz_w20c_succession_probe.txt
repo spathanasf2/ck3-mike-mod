@@ -32,6 +32,23 @@ w20c_succession_probe = {
 				}
 				debug_log = "W20C_SUCCESSION parliament retained"
 			}
+			if = {
+				limit = {
+					title:e_britannia = {
+						var:w20c_ministry_term = 2
+						has_variable = w20c_alternate_ministry
+						NOT = { has_variable = w20c_confidence_pending }
+					}
+				}
+				debug_log = "W20C_SUCCESSION ministry retained"
+			}
+			if = {
+				limit = {
+					title:e_britannia = { var:w20c_royal_tour_closed = 2 }
+					title:c_glamorgan = { has_county_modifier = w20c_royal_tour_modifier }
+				}
+				debug_log = "W20C_SUCCESSION tour retained"
+			}
 		}
 		debug_log = "W20C_SUCCESSION END"
 	}

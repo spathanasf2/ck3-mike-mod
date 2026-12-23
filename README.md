@@ -2,7 +2,9 @@
 
 CK3 conversion for 1 January 1901 and 1 January 1929. This checkout targets
 CK3 1.21.2 and Roads to Power. Silk & Silver adds member opinion and
-ministerial preparation to the [Parliament vote](human/Parliament.txt).
+ministerial preparation to [Westminster](human/Parliament.txt).
+In 0.1.18, a Commons defeat opens a confidence motion. A peacetime
+sovereign can also [arrange a royal tour](human/RoyalStanding.txt).
 See [player instructions](human/PlayerGuide.txt), [ruler switching](human/RulerSwitching.txt),
 [royal standing](human/RoyalStanding.txt) and [current priorities](human/WarMaster.txt).
 
@@ -48,22 +50,23 @@ process for each date with no graphics and exits after history setup. Add
 `--year 1901` or `--year 1929` for a single start. Each run has a new user
 directory under `build/`, its own logs and a `result.json`. The diagnostic
 on-action is added only to the test copy. It checks British rule, territorial
-rulers' playability, royal standing and Parliament votes. The optional
+rulers' playability, royal standing, Parliament and tours. The optional
 succession test then simulates the death of the British monarch and checks
-the Crown, capital, playability and supply restriction on the successor.
+the successor's Crown, capital, playability, ministry and both timers.
 The DLC switch affects only the temporary profile.
 
 `tools.continuity` lets CK3 serialize the initial state and load it internally.
-It checks that the vote totals, result and restriction survive through
-2 January, and that the Crown and both switch destinations remain playable.
-Use `--first-day` for that short check. The default attempts the next
-annual division with AI enabled and checks the day before and after it.
-A five-minute limit or 55 seconds of log inactivity stops the test.
-The extended run currently stalls before the anniversary. See
-[reproduction details](human/PlaytestResults.txt). This mode does not
-check a named save or click through the UI. Review engine messages
-separately even when checks pass. A profile uses roughly 400 MB
-and can be discarded after reviewing its results.
+Use `--first-day` to select Britain and check the division, ministry,
+tour and player changes to Russia, China and back on 2 January.
+The longer run uses observer mode
+to avoid waiting for a human response. It checks the supply restriction
+before, on and after the anniversary, then exercises a no-confidence
+motion and a resignation. It observes the county benefits expiring and
+the Crown's tour timer ending. A five-minute limit or 55 seconds of log
+inactivity stops the test. See [results](human/PlaytestResults.txt) for
+limitations. Use a normal campaign to check named saves and the UI.
+Review engine messages separately even when checks pass. A profile uses
+several hundred MB and can be discarded after reviewing its results.
 
 ## Editing guide
 

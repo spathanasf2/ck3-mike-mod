@@ -1,5 +1,7 @@
 # The Wars of the 20th Century
 
+For quick feedback, use [Playtest notes](PlaytestNotes.txt). Everything on that page stays out of the ZIP.
+
 **Edit the text files here.** These are the working originals. On a new
 line, type `>>` before each comment you want to keep out of the release.
 Use as many lines as you like, each starting with `>>`. For example,
@@ -12,9 +14,9 @@ and new files you create here stay out of the ZIP. Comments remain in
 the shared project, including its Git history.
 
 For this round, start with [the three roadmap questions](WarMaster.txt),
-[the supply bill](Parliament.txt) and [the Dublin boundary](MapChanges.txt).
+[confidence votes](Parliament.txt) and [the royal train](RoyalStanding.txt).
 Those guides start with the latest changes. For a quick comparison, open
-[the local shortcuts](../releases/Compare) and choose a 0.1.17 start.
+[the local shortcuts](../releases/Compare) and choose a 0.1.18 start. The 0.1.17 shortcuts still work.
 
 ## What to review
 
@@ -22,8 +24,8 @@ Those guides start with the latest changes. For a quick comparison, open
 | --- | --- |
 | What to build next | [WarMaster](WarMaster.txt) starts with the roadmap. The detailed research follows. |
 | How to play and what to try | [Player guide](PlayerGuide.txt) and [British playtest](BritishPlaytest.txt) |
-| The 40 seats, party balance, grants and the Lords | [Parliament](Parliament.txt) |
-| Family status and five proposed perks | [Royal standing](RoyalStanding.txt) |
+| The 40 seats, grants and confidence votes | [Parliament](Parliament.txt) |
+| Family status, royal tours and four proposed perks | [Royal standing](RoyalStanding.txt) |
 | British succession and the royal families | [British royal family](BritishRoyalFamily.txt), [Habsburgs and Romanovs](HabsburgRomanovFamilies.txt) and [Title succession](TitleSuccession.txt) |
 | Borders, capitals and changing rulers | [Map changes](MapChanges.txt) and [Ruler switching](RulerSwitching.txt) |
 | What passed and what still needs a player | [Playtest results](PlaytestResults.txt) and [Changelog](Changelog.txt) |

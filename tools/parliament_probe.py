@@ -9,6 +9,9 @@ def check(year: int, debug: str) -> list[str]:
     required = ["BEGIN", "tie rejected", "both passed", "repeat blocked", "expanded repeat blocked", "END"]
     required.extend(["proposer Salisbury", "lords veto"] if year == 1901 else
                     ["proposer Baldwin", "lords override"])
+    required.extend(["challenge opened", "peers excluded", "ministry retained", "ministry changed once",
+                     "ministry persisted", "ministry handoff",
+                     "replacement Balfour" if year == 1901 else "replacement Chamberlain"])
     issues = [f"Parliament expected one {label}" for label in required if lines.count(label) != 1]
     silk = [s for s in lines if s.startswith("silk ")]
     if silk not in (["silk on"], ["silk off"]) or lines.count("preparation active") != silk.count("silk on"):
@@ -45,7 +48,10 @@ def _division(year, grant, lines):
         issues.append("Commons total or Speaker's casting vote incorrect")
     if contents + opposed != (7 if ayes > 16 else 0):
         issues.append("Unexpected number of peers voting")
-    if (year == 1929 and not votes[0]) or (year == 1901 and ayes > 16 and not contents):
+    # The controlled change between rounds places a Unionist MP in office
+    # instead of Lord Salisbury. Both Conservative premiers sit in the Commons.
+    premier_is_peer = year == 1901 and grant == 25
+    if (not premier_is_peer and not votes[0]) or (premier_is_peer and ayes > 16 and not contents):
         issues.append("Missing minister's vote")
     success = ayes > 16 and (contents >= 4 or year == 1929)
     result = "result granted" if success else "result refused"

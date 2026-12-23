@@ -15,6 +15,10 @@ w20c_parliament_decision = {
 	effect = {
 		custom_tooltip = w20c_parliament_decision_effect
 		if = {
+			limit = { w20c_parliament_challenge_trigger = yes }
+			custom_tooltip = w20c_parliament.0001.pending
+		}
+		if = {
 			limit = { title:e_britannia = { has_variable = w20c_supply_closed } }
 			custom_tooltip = w20c_parliament.0001.closed
 		}

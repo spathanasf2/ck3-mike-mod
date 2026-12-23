@@ -1,0 +1,28 @@
+﻿PLAYTEST NOTES • Local to this project
+
+Write anywhere on this page. It stays out of the player ZIP.
+A date, ruler and the exact words from a confusing tooltip help most.
+
+0.1.17 • Victoria • 1 January 1901
+DLC and other mods
+London, Albert Edward, dynasty splendor 8 and vassals 58/60
+Amount requested, Commons and Lords votes, gold and prestige changes
+Read the vote again, then check it after a save and reload
+Switch to Russia or China and back
+Next supply date and any unexpected pauses
+
+Notes
+
+
+0.1.18 • Westminster and the royal train
+Start, ruler and DLC
+Did the Commons deny supply? What happened to the ministry?
+After adjourning or accepting a resignation, what did the record show?
+Did the annual deadline stay the same?
+Train route, gold spent and which counties got Royal Visit
+Anything unclear, too strong or missing
+
+Notes
+
+
+Other rulers, bugs or ideas for later

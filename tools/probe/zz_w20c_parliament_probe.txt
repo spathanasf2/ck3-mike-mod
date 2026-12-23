@@ -12,6 +12,12 @@ w20c_parliament_probe = {
 			set_variable = { name = w20c_ayes value = 16 }
 			set_variable = { name = w20c_contents value = 0 }
 			w20c_parliament_return_effect = yes
+			w20c_parliament_check_defeat_effect = yes
+			if = {
+				limit = { has_variable = w20c_confidence_pending }
+				debug_log = "W20C_PARLIAMENT challenge opened"
+				remove_variable = w20c_confidence_pending
+			}
 			if = {
 				limit = { var:w20c_noes = 17 var:w20c_supply_passed = 0 var:w20c_not_contents = 0 }
 				debug_log = "W20C_PARLIAMENT tie rejected"
@@ -19,6 +25,11 @@ w20c_parliament_probe = {
 			set_variable = { name = w20c_ayes value = 17 }
 			set_variable = { name = w20c_contents value = 3 }
 			w20c_parliament_return_effect = yes
+			w20c_parliament_check_defeat_effect = yes
+			if = {
+				limit = { NOT = { has_variable = w20c_confidence_pending } }
+				debug_log = "W20C_PARLIAMENT peers excluded"
+			}
 			if = {
 				limit = { game_start_date = 1901.1.1 var:w20c_supply_passed = 0 var:w20c_not_contents = 4 }
 				debug_log = "W20C_PARLIAMENT lords veto"
@@ -86,12 +97,64 @@ w20c_parliament_probe = {
 			}
 			else = { debug_log = "W20C_PARLIAMENT ERROR no division" }
 		}
+		# Controlled confidence divisions, independent of the randomly chosen
+		# supply result. No changes to the actual supply return or balances.
+		title:e_britannia = {
+			set_variable = { name = w20c_confidence_pending value = 1 }
+			set_variable = { name = w20c_confidence_noes value = 16 }
+			w20c_parliament_confidence_return_effect = yes
+			if = {
+				limit = {
+					var:w20c_confidence_ayes = 16 var:w20c_confidence_noes = 17
+					var:w20c_confidence_result = 1 var:w20c_ministry_term = 1
+					NOT = { has_variable = w20c_confidence_pending }
+				}
+				debug_log = "W20C_PARLIAMENT ministry retained"
+			}
+			set_variable = { name = w20c_confidence_pending value = 1 }
+			set_variable = { name = w20c_confidence_noes value = 15 }
+			w20c_parliament_confidence_return_effect = yes
+		}
+		title:e_britannia.holder ?= {
+			# Attempts to reopen the motion or resign twice must do nothing.
+			w20c_parliament_challenge_effect = yes
+			w20c_parliament_resignation_effect = yes
+			w20c_parliament_ministry_effect = yes
+			if = {
+				limit = {
+					gold = scope:w20c_before_gold prestige = scope:w20c_before_prestige
+					w20c_parliament_challenge_trigger = no
+					title:e_britannia = {
+						var:w20c_confidence_ayes = 17 var:w20c_confidence_noes = 15
+						var:w20c_confidence_result = 2 var:w20c_ministry_term = 2
+						has_variable = w20c_alternate_ministry
+						var:w20c_supply_grant = 25 has_variable = w20c_supply_closed
+					}
+				}
+				debug_log = "W20C_PARLIAMENT ministry changed once"
+			}
+			if = {
+				limit = { exists = scope:proposer scope:proposer ?= character:1300000022 }
+				debug_log = "W20C_PARLIAMENT replacement Balfour"
+			}
+			else_if = {
+				limit = { exists = scope:proposer scope:proposer ?= character:1300000339 }
+				debug_log = "W20C_PARLIAMENT replacement Chamberlain"
+			}
+		}
 		# Disposable test profile only. Open a second round without moving time.
 		title:e_britannia = { remove_variable = w20c_supply_closed }
 		title:e_britannia.holder ?= {
 			save_scope_value_as = { name = w20c_before_gold value = gold }
 			save_scope_value_as = { name = w20c_before_prestige value = prestige }
 			w20c_parliament_vote_effect = { GRANT = 75 RESISTANCE = 20 }
+			if = {
+				limit = {
+					scope:w20c_government_base = 85
+					title:e_britannia = { var:w20c_ministry_term = 2 has_variable = w20c_alternate_ministry }
+				}
+				debug_log = "W20C_PARLIAMENT ministry persisted"
+			}
 			save_scope_value_as = { name = w20c_gold_delta value = { value = gold subtract = scope:w20c_before_gold } }
 			save_scope_value_as = { name = w20c_prestige_delta value = { value = prestige subtract = scope:w20c_before_prestige } }
 			if = {
@@ -125,6 +188,23 @@ w20c_parliament_probe = {
 				debug_log = "W20C_PARLIAMENT expanded benches [GetTitleByKey('e_britannia').MakeScope.Var('w20c_government_ayes').GetValue|0] [GetTitleByKey('e_britannia').MakeScope.Var('w20c_opposition_ayes').GetValue|0] [GetTitleByKey('e_britannia').MakeScope.Var('w20c_other_ayes').GetValue|0]"
 				if = { limit = { var:w20c_supply_passed = 1 } debug_log = "W20C_PARLIAMENT expanded result granted" }
 				else = { debug_log = "W20C_PARLIAMENT expanded result refused" }
+			}
+		}
+		# Leave the second supply timer intact for the continuity probe. If
+		# this bill lost, resolve its challenge before the next annual vote.
+		title:e_britannia = {
+			if = {
+				limit = { has_variable = w20c_confidence_pending }
+				set_variable = { name = w20c_confidence_noes value = 17 }
+				w20c_parliament_confidence_return_effect = yes
+			}
+			if = {
+				limit = {
+					var:w20c_ministry_term = 2 has_variable = w20c_alternate_ministry
+					has_variable = w20c_supply_closed var:w20c_supply_grant = 75
+					NOT = { has_variable = w20c_confidence_pending }
+				}
+				debug_log = "W20C_PARLIAMENT ministry handoff"
 			}
 		}
 		debug_log = "W20C_PARLIAMENT END"

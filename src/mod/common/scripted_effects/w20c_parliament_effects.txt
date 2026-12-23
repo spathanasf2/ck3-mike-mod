@@ -3,6 +3,10 @@
 w20c_parliament_ministry_effect = {
 	if = { limit = { exists = scope:proposer } clear_saved_scope = proposer }
 	if = {
+		limit = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
+		w20c_parliament_alternate_effect = yes
+	}
+	else_if = {
 		limit = { game_start_date = 1901.1.1 }
 		character:1300000174 ?= {
 			if = {
@@ -17,6 +21,46 @@ w20c_parliament_ministry_effect = {
 				limit = { w20c_parliament_member_trigger = yes }
 				save_scope_as = proposer # Baldwin, Commons
 			}
+		}
+	}
+}
+
+w20c_parliament_alternate_effect = {
+	if = {
+		limit = { game_start_date = 1901.1.1 }
+		character:1300000022 ?= {
+			if = {
+				limit = { w20c_parliament_member_trigger = yes }
+				save_scope_as = proposer # Arthur Balfour
+			}
+		}
+	}
+	else = {
+		character:1300000339 ?= {
+			if = {
+				limit = { w20c_parliament_member_trigger = yes }
+				save_scope_as = proposer # Neville Chamberlain
+			}
+		}
+	}
+}
+
+# Character scope. The alternative ministry favours economy. The trade-off
+# applies only to its own Commons bench and works with either DLC setting.
+w20c_parliament_supply_policy_effect = {
+	save_scope_value_as = { name = w20c_government_base value = 88 }
+	title:e_britannia = {
+		if = {
+			limit = { NOT = { has_variable = w20c_ministry_term } }
+			set_variable = { name = w20c_ministry_term value = 1 }
+		}
+		if = {
+			limit = { has_variable = w20c_alternate_ministry }
+			if = {
+				limit = { scope:w20c_resistance > 0 }
+				save_scope_value_as = { name = w20c_government_base value = 85 }
+			}
+			else = { save_scope_value_as = { name = w20c_government_base value = 91 } }
 		}
 	}
 }
@@ -114,6 +158,7 @@ w20c_parliament_vote_effect = {
 			}
 		}
 		save_scope_value_as = { name = w20c_resistance value = $RESISTANCE$ }
+		w20c_parliament_supply_policy_effect = yes
 		title:e_britannia = {
 			set_variable = { name = w20c_supply_closed value = 1 years = 1 }
 			set_variable = { name = w20c_supply_grant value = $GRANT$ }
@@ -125,14 +170,22 @@ w20c_parliament_vote_effect = {
 			if = {
 				limit = { game_start_date = 1901.1.1 }
 				# Unionists, Liberals and others, Irish Nationalists.
-				w20c_parliament_bench_effect = { MEMBER = 1300000022 SEATS = 19 BASE = 88 TALLY = w20c_government_ayes }
+				if = {
+					limit = { w20c_parliament_premier_in_lords_trigger = yes }
+					w20c_parliament_bench_effect = { MEMBER = 1300000022 SEATS = 19 BASE = scope:w20c_government_base TALLY = w20c_government_ayes }
+				}
+				else = {
+					# Balfour votes as one of 19. Sample Joseph Chamberlain for the other 18.
+					change_variable = { name = w20c_government_ayes add = 1 }
+					w20c_parliament_bench_effect = { MEMBER = 1300000116 SEATS = 18 BASE = scope:w20c_government_base TALLY = w20c_government_ayes }
+				}
 				w20c_parliament_bench_effect = { MEMBER = 1300000240 SEATS = 9 BASE = 30 TALLY = w20c_opposition_ayes }
 				w20c_parliament_bench_effect = { MEMBER = 1300000115 SEATS = 4 BASE = 24 TALLY = w20c_other_ayes }
 			}
 			else = {
 				# Conservatives (including the PM), Labour, Liberals and others.
 				change_variable = { name = w20c_government_ayes add = 1 }
-				w20c_parliament_bench_effect = { MEMBER = 1300000394 SEATS = 20 BASE = 88 TALLY = w20c_government_ayes }
+				w20c_parliament_bench_effect = { MEMBER = 1300000394 SEATS = 20 BASE = scope:w20c_government_base TALLY = w20c_government_ayes }
 				w20c_parliament_bench_effect = { MEMBER = 1300000358 SEATS = 8 BASE = 22 TALLY = w20c_opposition_ayes }
 				w20c_parliament_bench_effect = { MEMBER = 1300000240 SEATS = 3 BASE = 32 TALLY = w20c_other_ayes }
 			}
@@ -148,7 +201,7 @@ w20c_parliament_vote_effect = {
 				limit = { var:w20c_ayes > 16 }
 				save_scope_value_as = { name = w20c_opinion value = 0 }
 				if = {
-					limit = { game_start_date = 1901.1.1 }
+					limit = { w20c_parliament_premier_in_lords_trigger = yes }
 					change_variable = { name = w20c_contents add = 1 } # PM
 					w20c_parliament_ballots_effect = { SEATS = 6 BASE = 80 TALLY = w20c_contents }
 				}
@@ -157,11 +210,102 @@ w20c_parliament_vote_effect = {
 				}
 			}
 			w20c_parliament_return_effect = yes
+			w20c_parliament_check_defeat_effect = yes
 		}
 		if = {
 			limit = { title:e_britannia = { var:w20c_supply_passed = 1 } }
 			add_gold = $GRANT$
 		}
 		else = { add_prestige = -25 }
+	}
+}
+
+# Title scope. A Lords objection cannot dislodge a ministry. A Commons defeat
+# permits exactly one challenge. The previous supply and its timer stand.
+w20c_parliament_check_defeat_effect = {
+	if = {
+		limit = { var:w20c_supply_passed = 0 var:w20c_ayes <= 16 }
+		set_variable = { name = w20c_confidence_pending value = 1 }
+	}
+}
+
+# Title scope. No elections or title transfers. The majority may ask its
+# earlier leader to return on a later defeat. Reopens no financial authority.
+w20c_parliament_replace_effect = {
+	if = {
+		limit = { has_variable = w20c_alternate_ministry }
+		remove_variable = w20c_alternate_ministry
+	}
+	else = { set_variable = { name = w20c_alternate_ministry value = 1 } }
+	change_variable = { name = w20c_ministry_term add = 1 }
+}
+
+# Title scope. Count Noes in support of the existing ministry. On a tied
+# motion of no confidence the Speaker's casting No preserves the status quo.
+w20c_parliament_confidence_return_effect = {
+	if = {
+		limit = { has_variable = w20c_confidence_pending }
+		remove_variable = w20c_confidence_pending
+		set_variable = {
+			name = w20c_confidence_ayes
+			value = { value = 32 subtract = var:w20c_confidence_noes }
+		}
+		if = {
+			limit = { var:w20c_confidence_noes = 16 }
+			change_variable = { name = w20c_confidence_noes add = 1 }
+		}
+		if = {
+			limit = { var:w20c_confidence_ayes > var:w20c_confidence_noes }
+			set_variable = { name = w20c_confidence_result value = 2 }
+			w20c_parliament_replace_effect = yes
+		}
+		else = { set_variable = { name = w20c_confidence_result value = 1 } }
+	}
+}
+
+# Character scope. Reuse the per-seat ballots and the MPs' opinion of the
+# current premier. Do not reapply supply resistance or a preparation bonus.
+w20c_parliament_challenge_effect = {
+	if = {
+		limit = { w20c_parliament_challenge_trigger = yes }
+		w20c_parliament_ministry_effect = yes
+		save_scope_value_as = { name = w20c_resistance value = 0 }
+		save_scope_value_as = { name = w20c_preparation value = 0 }
+		title:e_britannia = {
+			set_variable = { name = w20c_confidence_noes value = 0 }
+			if = {
+				limit = { game_start_date = 1901.1.1 }
+				if = {
+					limit = { w20c_parliament_premier_in_lords_trigger = yes }
+					w20c_parliament_bench_effect = { MEMBER = 1300000022 SEATS = 19 BASE = 78 TALLY = w20c_confidence_noes }
+				}
+				else = {
+					change_variable = { name = w20c_confidence_noes add = 1 }
+					w20c_parliament_bench_effect = { MEMBER = 1300000116 SEATS = 18 BASE = 78 TALLY = w20c_confidence_noes }
+				}
+				w20c_parliament_bench_effect = { MEMBER = 1300000240 SEATS = 9 BASE = 8 TALLY = w20c_confidence_noes }
+				w20c_parliament_bench_effect = { MEMBER = 1300000115 SEATS = 4 BASE = 15 TALLY = w20c_confidence_noes }
+			}
+			else = {
+				change_variable = { name = w20c_confidence_noes add = 1 }
+				w20c_parliament_bench_effect = { MEMBER = 1300000394 SEATS = 20 BASE = 74 TALLY = w20c_confidence_noes }
+				w20c_parliament_bench_effect = { MEMBER = 1300000358 SEATS = 8 BASE = 8 TALLY = w20c_confidence_noes }
+				w20c_parliament_bench_effect = { MEMBER = 1300000240 SEATS = 3 BASE = 15 TALLY = w20c_confidence_noes }
+			}
+			w20c_parliament_confidence_return_effect = yes
+		}
+	}
+}
+
+w20c_parliament_resignation_effect = {
+	if = {
+		limit = { w20c_parliament_challenge_trigger = yes }
+		title:e_britannia = {
+			remove_variable = w20c_confidence_pending
+			set_variable = { name = w20c_confidence_result value = 3 }
+			set_variable = { name = w20c_confidence_ayes value = 0 }
+			set_variable = { name = w20c_confidence_noes value = 0 }
+			w20c_parliament_replace_effect = yes
+		}
 	}
 }

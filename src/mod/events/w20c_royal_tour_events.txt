@@ -1,0 +1,59 @@
+﻿namespace = w20c_royal_tour
+
+w20c_royal_tour.0001 = {
+	type = character_event
+	theme = realm
+	title = w20c_royal_tour.0001.t
+	desc = w20c_royal_tour.0001.desc
+	left_portrait = { character = root animation = personality_rational }
+	trigger = {
+		is_ai = no
+		w20c_royal_tour_ready_trigger = yes
+	}
+
+	option = {
+		name = w20c_royal_tour.0001.north
+		trigger = {
+			is_ai = no
+			w20c_royal_tour_ready_trigger = yes
+			w20c_royal_tour_north_trigger = yes
+		}
+		custom_tooltip = w20c_royal_tour.0001.north.tt
+		hidden_effect = { w20c_royal_tour_north_effect = yes }
+	}
+	option = {
+		name = w20c_royal_tour.0001.west
+		trigger = {
+			is_ai = no
+			w20c_royal_tour_ready_trigger = yes
+			w20c_royal_tour_west_trigger = yes
+		}
+		custom_tooltip = w20c_royal_tour.0001.west.tt
+		hidden_effect = { w20c_royal_tour_west_effect = yes }
+	}
+	option = { name = w20c_royal_tour.0001.decline }
+}
+
+w20c_royal_tour.0002 = {
+	type = character_event
+	theme = realm
+	title = w20c_royal_tour.0002.t
+	left_portrait = { character = root animation = personality_honorable }
+	trigger = {
+		is_ai = no
+		w20c_parliament_crown_trigger = yes
+		title:e_britannia = { has_variable = w20c_royal_tour_closed }
+	}
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { title:e_britannia = { var:w20c_royal_tour_closed = 1 } }
+				desc = w20c_royal_tour.0002.north
+			}
+			desc = w20c_royal_tour.0002.west
+		}
+		desc = w20c_royal_tour.0002.cost
+		desc = w20c_royal_tour_next
+	}
+	option = { name = w20c_royal_tour.0002.close }
+}
