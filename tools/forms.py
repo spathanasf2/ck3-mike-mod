@@ -1,0 +1,61 @@
+"""Word each state by its real form of government on each date.
+
+CK3 cannot tell 1901 from 1929 when it names a title. A quiet realm law can.
+data/map/forms.csv gives every state its form. The law changes nothing else.
+"""
+from collections import defaultdict
+
+LAWS = "common/laws/04_w20c_state_forms.txt"
+GROUP = "common/law_groups/04_w20c_state_forms.txt"
+WORDS = "common/flavorization/w20c_state_forms.txt"
+EFFECT = "common/scripted_effects/w20c_state_forms.txt"
+ENGLISH = "localization/english/w20c_state_forms_l_english.yml"
+COMMON = {
+    "republic": ("Republic", "President", "President"),
+    "soviet": ("Union", "Chairman", "Chairwoman"),
+    "kingdom": ("Kingdom", "King", "Queen"),
+}
+TIER = {"h": "hegemony", "e": "empire", "k": "kingdom", "d": "duchy"}
+
+
+def generate(rows, slug):
+    """Return the runtime files. rows come from forms.csv."""
+    forms, titles, start = {}, defaultdict(set), defaultdict(list)
+    for r in rows:
+        words = COMMON[r["law"]] if r["law"] else (r["realm"], r["ruler"], r["ruler_f"])
+        key = "w20c_form_" + (r["law"] or slug("_".join(words[:2])))
+        if forms.setdefault(key, words) != words:
+            raise ValueError(f"two wordings for {key}")
+        titles[key].add(r["title"])
+        for year in ((1901, 1929) if r["year"] == "both" else (int(r["year"]),)):
+            start[year].append((r["title"], key))
+    group = ("# Names only. No flag, so the laws stay out of the My Realm window.\n"
+             "w20c_state_form = {\n\tdefault = w20c_form_ordinary\n}\n")
+    laws = "".join(f"{k} = {{\n\tlaw_group_type = w20c_state_form\n\tindex = {i}\n\tcan_have = {{ always = yes }}\n"
+                   f"\tcan_pass = {{ always = no }}\n\tshould_start_with = {{ always = {'yes' if not i else 'no'} }}\n}}\n\n"
+                   for i, k in enumerate(["w20c_form_ordinary", *sorted(forms)]))
+    script, words = [], {}
+    for key in sorted(forms):
+        realm, ruler, lady = forms[key]
+        for rank, tier in TIER.items():
+            here = sorted(t for t in titles[key] if t[0] == rank)
+            if not here:
+                continue
+            common = (f"\ttier = {tier}\n\tpriority = 600\n\trealm_laws = {{ {key} }}\n\ttitles = {{ {' '.join(here)} }}\n"
+                      "\tflavourization_rules = {\n\t\ttop_liege = no\n\t\tignore_top_liege_government = yes\n\t}\n}\n")
+            name = f"{key}_{tier}"
+            script += [f"{name}_ruler = {{\n\ttype = character\n\tgender = male\n\tspecial = holder\n" + common,
+                       f"{name}_lady = {{\n\ttype = character\n\tgender = female\n\tspecial = holder\n" + common,
+                       f"{name}_realm = {{\n\ttype = title\n" + common]
+            words.update({f"{name}_ruler": ruler, f"{name}_lady": lady, f"{name}_realm": realm})
+    effect = ["# Set at the start of a game, and kept by whoever inherits the state.\nw20c_state_forms_effect = {\n"]
+    for year, entries in sorted(start.items()):
+        effect.append(f"\tif = {{\n\t\tlimit = {{ game_start_date = {year}.1.1 }}\n")
+        effect += [f"\t\ttitle:{t}.holder ?= {{ if = {{ limit = {{ NOT = {{ has_realm_law = {k} }} }} "
+                   f"add_realm_law_skip_effects = {k} }} }}\n" for t, k in entries]
+        effect.append("\t}\n")
+    effect.append("\t# States are named after their land, never after the ruling family.\n"
+                  "\tevery_ruler = {\n\t\tevery_held_title = {\n\t\t\tlimit = { tier >= tier_duchy }\n"
+                  "\t\t\tset_can_be_named_after_dynasty = no\n\t\t}\n\t}\n}\n")
+    yml = "l_english:\n" + "".join(f' {k}:0 "{v}"\n' for k, v in sorted(words.items()))
+    return {GROUP: group, LAWS: laws, WORDS: "\n".join(script), EFFECT: "".join(effect), ENGLISH: yml}

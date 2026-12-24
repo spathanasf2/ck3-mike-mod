@@ -16,6 +16,7 @@ from pathlib import Path
 import re
 import unicodedata
 
+from . import forms
 from .script import blocks, read, scalar
 from .validate import HUMAN, RANK, ROOT, SOURCE
 
@@ -30,6 +31,8 @@ YEARS = (1901, 1929)
 ISLES = {"e_britannia", "k_scotland", "k_ireland", "k_wales", "d_cornwall"}
 NORTHERN = {"c_orkney", "c_shetland", "d_northern_isles"}      # CK3 files them under Norway
 UNFROZEN = {(1929, "c_oriel")}
+# Ladakh was the Maharaja of Kashmir's, and the Beja country part of the Sudan.
+JOINED = {"k_maryul": "k_kashmir", "k_blemmyia": "k_nubia"}
 # People without a state: each local group keeps its own chief.
 STATELESS = {"NONE", "SOM"}
 # Church offices whose medieval overlord has no modern successor.
@@ -76,7 +79,8 @@ class Atlas:
             a.size[r["county"]] = int(r["size"])
             a.place[r["county"]] = int(r["x"]), int(r["y"])
             for low, high in zip(a.chain[r["county"]], a.chain[r["county"]][1:]):
-                a.parent[low] = high
+                if low not in JOINED:
+                    a.parent[low] = JOINED.get(high, high)
         a.counties = {r["county"]: r for r in table("counties.csv")}
         a.people = {r["name"]: r["id"] for r in table("people.csv")}
         a.baronies = {r["barony"]: r["county"] for r in table("ck3_baronies.csv")}
@@ -103,6 +107,12 @@ class Realms:
         self.reserved = {t: o for o, t in self.top.items()}
         self.frozen = {c for c, up in atlas.chain.items() if up and up[-1] in ISLES and (year, c) not in UNFROZEN}
         self.frozen |= {t for c in list(self.frozen) for t in atlas.chain[c]} | NORTHERN
+        # Parliament's own duchies differ from CK3's. Keep whatever those counties use.
+        for t in list(self.frozen):
+            while t in atlas.base:
+                self.frozen.add(t)
+                t = next((up for up in (atlas.base[t][year]["dejure"], atlas.base[t][year]["liege"]) if up and up != "0"), None)
+        self.frozen -= {t for t in self.frozen if t[0] == "c" and (year, t) in UNFROZEN}
         # Religious offices, noble houses and other titles without land stay as they are.
         self.land = set(atlas.chain) | {t for up in atlas.chain.values() for t in up} | set(self.reserved)
         self.seats = {r["title"]: r[f"county_{year}"] for r in seats() if r[f"county_{year}"]}
@@ -287,6 +297,9 @@ class Realms:
                 continue
             o = self.kinglead.get(t) if t[0] == "k" else self.lead.get(t) if t[0] == "d" else None
             named = h.startswith("13")
+            if t in JOINED:
+                hold[t] = "0"
+                continue
             if t[0] in "eh":
                 if not named:
                     hold[t] = "0"
@@ -416,13 +429,18 @@ class Realms:
         for t, h in hold.items():
             if h != "0" and t[0] in "hekdc" and t not in self.frozen:
                 owned[h].append(t)
+        landed = {hold[c] for c in self.a.chain}
         for h, titles in owned.items():
             if all(t in self.offices for t in titles):
+                titles.sort(key=lambda t: not t.startswith("d_cd_"))
                 for t in titles:
                     lord = self.a.base[t][self.year]["liege"]
+                    if t.startswith("d_cd_") and h not in landed:       # churches in Rome
+                        lord = self.top["ITA"]
                     if lord in OFFICES and hold.get(lord, "0") == "0":
                         lord = self.top[OFFICES[lord][YEARS.index(self.year)]]
-                    self.liege[t] = lord if hold.get(lord, "0") != "0" else None
+                    first = self.liege.get(titles[0])
+                    self.liege[t] = first or (lord if hold.get(lord, "0") != "0" else None)
                 continue
             titles.sort(key=lambda t: (rank(t), t))
             if h in self.heads:
@@ -639,7 +657,8 @@ def outputs(atlas, years):
     history, places = render(atlas, years, read(TITLES))
     people, dynasties, houses, families = rulers(atlas, years)
     yml = lambda words: "l_english:\n" + "".join(f' {k}:0 "{v}"\n' for k, v in sorted(words.items()))
-    return {TITLES: history, PLACES: yml(places), RULERS: people,
+    wording = {MOD / path: text for path, text in forms.generate(table("forms.csv"), slug).items()}
+    return {**wording, TITLES: history, PLACES: yml(places), RULERS: people,
             MOD / "common/dynasties/04_w20c_map_rulers.txt": dynasties,
             MOD / "common/dynasty_houses/04_w20c_map_rulers.txt": houses,
             MOD / "localization/english/w20c_map_rulers_l_english.yml": yml(families)}

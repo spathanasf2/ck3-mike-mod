@@ -201591,14 +201591,14 @@ d_baltic_cistercians = {
 d_baltiyul = {
 	1901.1.1 = {
 		holder = 1100003691
-		liege = k_maryul
-		de_jure_liege = k_maryul
+		liege = k_kashmir
+		de_jure_liege = k_kashmir
 		name = w20c_region_d_baltiyul_1901
 	}
 	1929.1.1 = {
 		holder = 1200003691
-		liege = k_maryul
-		de_jure_liege = k_maryul
+		liege = k_kashmir
+		de_jure_liege = k_kashmir
 		name = w20c_region_d_baltiyul_1929
 	}
 }
@@ -201621,13 +201621,13 @@ d_bambuk = {
 d_baqlin = {
 	1901.1.1 = {
 		holder = 1100003451
-		liege = k_blemmyia
-		de_jure_liege = k_blemmyia
+		liege = k_nubia
+		de_jure_liege = k_nubia
 		name = w20c_region_d_baqlin_1901
 	}
 	1929.1.1 = {
 		holder = 1200003451
-		liege = k_blemmyia
+		liege = k_nubia
 		de_jure_liege = k_egypt
 		name = w20c_region_d_baqlin_1929
 	}
@@ -201801,13 +201801,13 @@ d_bavaria = {
 d_bazin = {
 	1901.1.1 = {
 		holder = 1100004137
-		liege = k_blemmyia
-		de_jure_liege = k_blemmyia
+		liege = k_nubia
+		de_jure_liege = k_nubia
 		name = w20c_region_d_bazin_1901
 	}
 	1929.1.1 = {
 		holder = 1200004137
-		liege = k_blemmyia
+		liege = k_nubia
 		de_jure_liege = k_egypt
 		name = w20c_region_d_bazin_1929
 	}
@@ -202888,12 +202888,12 @@ d_cd_san_lorenzo = {
 d_cd_san_marcello = {
 	1901.1.1 = {
 		holder = 1100002436
-		liege = 0
+		liege = e_italy
 		de_jure_liege = 0
 	}
 	1929.1.1 = {
 		holder = 1200002436
-		liege = 0
+		liege = e_italy
 		de_jure_liege = 0
 	}
 }
@@ -202940,12 +202940,12 @@ d_cd_san_pietro = {
 d_cd_san_sisto = {
 	1901.1.1 = {
 		holder = 1100003387
-		liege = e_spain
+		liege = e_italy
 		de_jure_liege = 0
 	}
 	1929.1.1 = {
 		holder = 1200003387
-		liege = e_spain
+		liege = e_italy
 		de_jure_liege = 0
 	}
 }
@@ -202979,12 +202979,12 @@ d_cd_san_teodoro = {
 d_cd_san_vitale = {
 	1901.1.1 = {
 		holder = 1100002275
-		liege = 0
+		liege = e_italy
 		de_jure_liege = 0
 	}
 	1929.1.1 = {
 		holder = 1200002275
-		liege = 0
+		liege = e_italy
 		de_jure_liege = 0
 	}
 }
@@ -202992,12 +202992,12 @@ d_cd_san_vitale = {
 d_cd_santa_agata = {
 	1901.1.1 = {
 		holder = 1100002931
-		liege = e_germany
+		liege = e_italy
 		de_jure_liege = 0
 	}
 	1929.1.1 = {
 		holder = 1200002931
-		liege = e_germany
+		liege = e_italy
 		de_jure_liege = 0
 	}
 }
@@ -203122,12 +203122,12 @@ d_cd_santa_prassede = {
 d_cd_santa_prisca = {
 	1901.1.1 = {
 		holder = 1100004672
-		liege = k_france
+		liege = e_italy
 		de_jure_liege = 0
 	}
 	1929.1.1 = {
 		holder = 1200004672
-		liege = k_france
+		liege = e_italy
 		de_jure_liege = 0
 	}
 }
@@ -203135,12 +203135,12 @@ d_cd_santa_prisca = {
 d_cd_santa_pudenziana = {
 	1901.1.1 = {
 		holder = 1100003318
-		liege = k_france
+		liege = e_italy
 		de_jure_liege = 0
 	}
 	1929.1.1 = {
 		holder = 1200003318
-		liege = k_france
+		liege = e_italy
 		de_jure_liege = 0
 	}
 }
@@ -203213,12 +203213,12 @@ d_cd_santi_cosma_e_damiano = {
 d_cd_santi_giovanni_e_paolo = {
 	1901.1.1 = {
 		holder = 1100000712
-		liege = k_england
+		liege = e_italy
 		de_jure_liege = 0
 	}
 	1929.1.1 = {
 		holder = 1200000712
-		liege = k_england
+		liege = e_italy
 		de_jure_liege = 0
 	}
 }
@@ -206054,12 +206054,12 @@ d_et_tingitana = {
 d_et_toledo = {
 	1901.1.1 = {
 		holder = 1100003387
-		liege = e_spain
+		liege = e_italy
 		de_jure_liege = 0
 	}
 	1929.1.1 = {
 		holder = 1200003387
-		liege = e_spain
+		liege = e_italy
 		de_jure_liege = 0
 	}
 }
@@ -207314,8 +207314,8 @@ d_hadramawt = {
 	}
 	1929.1.1 = {
 		holder = 1200004292
-		liege = k_blemmyia
-		de_jure_liege = k_blemmyia
+		liege = k_nubia
+		de_jure_liege = k_nubia
 		name = w20c_region_d_hadramawt_1929
 	}
 }
@@ -209160,14 +209160,14 @@ d_kinai = {
 d_kinnaur = {
 	1901.1.1 = {
 		holder = 1100000316
-		liege = k_maryul
-		de_jure_liege = k_maryul
+		liege = k_kashmir
+		de_jure_liege = k_kashmir
 		name = w20c_region_d_kinnaur_1901
 	}
 	1929.1.1 = {
 		holder = 1200000316
-		liege = k_maryul
-		de_jure_liege = k_maryul
+		liege = k_kashmir
+		de_jure_liege = k_kashmir
 		name = w20c_region_d_kinnaur_1929
 	}
 }
@@ -209629,13 +209629,13 @@ d_kurgan = {
 d_kurmanchal = {
 	1901.1.1 = {
 		holder = 1100000316
-		liege = k_maryul
+		liege = k_kashmir
 		de_jure_liege = k_delhi
 		name = w20c_region_d_kurmanchal_1901
 	}
 	1929.1.1 = {
 		holder = 1200000316
-		liege = k_maryul
+		liege = k_kashmir
 		de_jure_liege = k_delhi
 		name = w20c_region_d_kurmanchal_1929
 	}
@@ -210627,14 +210627,14 @@ d_laamp_ziyar = {
 d_ladakh = {
 	1901.1.1 = {
 		holder = 1100001046
-		liege = k_maryul
-		de_jure_liege = k_maryul
+		liege = k_kashmir
+		de_jure_liege = k_kashmir
 		name = w20c_region_d_ladakh_1901
 	}
 	1929.1.1 = {
 		holder = 1200001046
-		liege = k_maryul
-		de_jure_liege = k_maryul
+		liege = k_kashmir
+		de_jure_liege = k_kashmir
 		name = w20c_region_d_ladakh_1929
 	}
 }
@@ -211403,8 +211403,8 @@ d_mahra = {
 	}
 	1929.1.1 = {
 		holder = 1200003278
-		liege = k_blemmyia
-		de_jure_liege = k_blemmyia
+		liege = k_nubia
+		de_jure_liege = k_nubia
 		name = w20c_region_d_mahra_1929
 	}
 }
@@ -212284,13 +212284,13 @@ d_napoli = {
 d_naqis = {
 	1901.1.1 = {
 		holder = 1100001096
-		liege = k_blemmyia
-		de_jure_liege = k_blemmyia
+		liege = k_nubia
+		de_jure_liege = k_nubia
 		name = w20c_region_d_naqis_1901
 	}
 	1929.1.1 = {
 		holder = 1200001096
-		liege = k_blemmyia
+		liege = k_nubia
 		de_jure_liege = k_egypt
 		name = w20c_region_d_naqis_1929
 	}
@@ -212605,12 +212605,12 @@ d_northumberland = {
 	1901.1.1 = {
 		holder = 1100000681
 		liege = e_britannia
-		de_jure_liege = 0
+		de_jure_liege = k_england
 	}
 	1929.1.1 = {
 		holder = 1200000681
 		liege = k_england
-		de_jure_liege = 0
+		de_jure_liege = k_england
 	}
 }
 
@@ -214906,8 +214906,8 @@ d_socotra = {
 	}
 	1929.1.1 = {
 		holder = 1200000055
-		liege = k_blemmyia
-		de_jure_liege = k_blemmyia
+		liege = k_nubia
+		de_jure_liege = k_nubia
 		name = w20c_region_d_socotra_1929
 	}
 }
@@ -214931,12 +214931,12 @@ d_somerset = {
 	1901.1.1 = {
 		holder = 1100000463
 		liege = e_britannia
-		de_jure_liege = 0
+		de_jure_liege = k_england
 	}
 	1929.1.1 = {
 		holder = 1200000463
 		liege = k_england
-		de_jure_liege = 0
+		de_jure_liege = k_england
 	}
 }
 
@@ -215441,8 +215441,8 @@ d_taizz = {
 	}
 	1929.1.1 = {
 		holder = 1200002738
-		liege = k_blemmyia
-		de_jure_liege = k_blemmyia
+		liege = k_nubia
+		de_jure_liege = k_nubia
 		name = w20c_region_d_taizz_1929
 	}
 }
@@ -217942,14 +217942,14 @@ d_zangke = {
 d_zanskar = {
 	1901.1.1 = {
 		holder = 1100000649
-		liege = k_maryul
-		de_jure_liege = k_maryul
+		liege = k_kashmir
+		de_jure_liege = k_kashmir
 		name = w20c_region_d_zanskar_1901
 	}
 	1929.1.1 = {
 		holder = 1200000649
-		liege = k_maryul
-		de_jure_liege = k_maryul
+		liege = k_kashmir
+		de_jure_liege = k_kashmir
 		name = w20c_region_d_zanskar_1929
 	}
 }
@@ -219935,15 +219935,15 @@ k_bjarmaland = {
 
 k_blemmyia = {
 	1901.1.1 = {
-		holder = 1100001096
-		liege = e_britannia
-		de_jure_liege = e_britannia
+		holder = 0
+		liege = 0
+		de_jure_liege = 0
 		name = w20c_region_k_blemmyia_1901
 	}
 	1929.1.1 = {
-		holder = 1200001096
-		liege = e_britannia
-		de_jure_liege = e_britannia
+		holder = 0
+		liege = 0
+		de_jure_liege = 0
 		name = w20c_region_k_blemmyia_1929
 	}
 }
@@ -221815,15 +221815,15 @@ k_mann_the_isles = {
 
 k_maryul = {
 	1901.1.1 = {
-		holder = 1100001046
-		liege = e_britannia
-		de_jure_liege = e_britannia
+		holder = 0
+		liege = 0
+		de_jure_liege = 0
 		name = w20c_region_k_maryul_1901
 	}
 	1929.1.1 = {
-		holder = 1200001046
-		liege = e_britannia
-		de_jure_liege = e_britannia
+		holder = 0
+		liege = 0
+		de_jure_liege = 0
 		name = w20c_region_k_maryul_1929
 	}
 }

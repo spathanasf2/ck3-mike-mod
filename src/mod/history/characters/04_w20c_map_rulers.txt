@@ -717,7 +717,7 @@
 }
 
 1300031071 = {
-	name = "Thubten Gyatso, 13th Dalai Lama"
+	name = "Thubten Gyatso"
 	faith = vajrayana_faith
 	rite = lamaism
 	culture = "bodpa"

@@ -17,6 +17,14 @@ The map of 1901 and 1929
 - Counties, duchies and kingdoms carry the names of the date: Lemberg in
   1901 and Lwow in 1929, Christiania and then Oslo.
 
+Forms of government
+- States are named by their real form on each date: the Republic of France,
+  the Union of Soviet Republics, the Khedivate of Egypt. Their leaders are
+  presidents, chairmen, regents or kings. This changes names, not rules.
+- States take the name of their land and no longer that of the ruling family.
+- Chinese, Japanese, Korean, Vietnamese and Hungarian names no longer repeat
+  the family name.
+
 De jure land and disputes
 - De jure land follows the real states. A government has a de jure case only
   for land that it truly claimed on the start date. See MapReport.txt for all

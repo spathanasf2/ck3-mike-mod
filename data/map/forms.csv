@@ -1,0 +1,73 @@
+title,year,law,realm,ruler,ruler_f
+e_france,both,republic,,,
+e_germany,1929,republic,,,
+e_russia,1901,,Empire,Tsar,Tsarina
+e_russia,1929,soviet,,,
+e_italy,both,kingdom,,,
+e_spain,both,kingdom,,,
+e_nusantara,both,kingdom,,,
+k_portugal,1929,republic,,,
+d_luxembourg,both,,Grand Duchy,Grand Duke,Grand Duchess
+k_switzerland,both,republic,,,
+d_iceland,1929,kingdom,,,
+k_finland,1929,republic,,,
+k_esthonia,1929,republic,,,
+k_livonia,1929,republic,,,
+k_lithuania,1929,republic,,,
+k_poland,1929,republic,,,
+k_bohemia,1929,republic,,,
+k_austria,1929,republic,,,
+k_hungary,both,,Kingdom,Regent,Regent
+k_hellas,1901,kingdom,,,
+k_hellas,1929,republic,,,
+k_albania,1929,kingdom,,,
+k_anatolia,1929,republic,,,
+e_anatolia,1901,,Empire,Sultan,Sultana
+e_carpathia,1901,,Empire,Emperor,Empress
+k_egypt,1901,,Khedivate,Khedive,Khedive
+k_egypt,1929,kingdom,,,
+k_bulgaria,1901,,Principality,Prince,Princess
+k_bulgaria,1929,kingdom,,,
+d_duklja,1901,,Principality,Prince,Princess
+k_krete,1901,,Autonomous State,High Commissioner,High Commissioner
+d_bassa,both,republic,,,
+k_mesopotamia,1929,kingdom,,,
+k_syria,1929,,State,Head of State,Head of State
+d_lebanon,1929,republic,,,
+k_jerusalem,1929,,Mandate,High Commissioner,High Commissioner
+d_amman,1929,,Emirate,Emir,Emira
+k_arabia,1901,,Emirate,Emir,Emira
+k_arabia,1929,kingdom,,,
+k_yemen,1929,,Kingdom,Imam,Queen
+d_w20c_asir,1929,,Emirate,Emir,Emira
+d_w20c_kuwait,both,,Sheikhdom,Sheikh,Sheikha
+d_w20c_qatar,both,,Sheikhdom,Sheikh,Sheikha
+d_w20c_trucial,both,,Sheikhdoms,Sheikh,Sheikha
+d_bahrain,both,,Sheikhdom,Sheikh,Sheikha
+d_oman,both,,Sultanate,Sultan,Sultana
+e_persia,both,,Empire,Shah,Shahbanu
+k_kabulistan,1901,,Emirate,Emir,Emira
+k_kabulistan,1929,kingdom,,,
+k_transoxiana,1901,,Emirate,Emir,Emira
+d_khorezm,1901,,Khanate,Khan,Khatun
+k_himalaya,both,kingdom,,,
+d_bumthang,1901,,Country,Penlop,Penlop
+d_bumthang,1929,kingdom,,,
+e_tibet,both,,Country,Dalai Lama,Dalai Lama
+h_china,1901,,Empire,Emperor,Empress
+h_china,1929,republic,,,
+e_mongolia,1929,,People's Republic,Chairman,Chairwoman
+k_tuva,1929,,People's Republic,Chairman,Chairwoman
+e_japan,both,,Empire,Emperor,Empress
+e_goryeo,1901,,Empire,Emperor,Empress
+k_siam,both,kingdom,,,
+k_lusung,both,,Territory,Governor-General,Governor-General
+d_pomerelia,1929,,Free City,President,President
+d_w20c_saar,1929,,Territory,Chairman,Chairwoman
+k_maghreb,both,,Sultanate,Sultan,Sultana
+e_abyssinia,both,,Empire,Emperor,Empress
+k_hausaland,1901,,Caliphate,Caliph,Caliph
+k_kanem,1901,,Sultanate,Emir,Emira
+d_wadai,1901,,Sultanate,Sultan,Sultana
+k_darfur,1901,,Sultanate,Sultan,Sultana
+d_tibesti,1901,,Order,Sheikh,Sheikha

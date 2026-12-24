@@ -6,12 +6,12 @@ DEU,1901,e_germany,Germany,,,
 DEU,1929,e_germany,Germany,,,
 AUH,1901,e_carpathia,Austria-Hungary,,=k_austria,
 RUS,1901,e_russia,Russia,,,
-RUS,1929,e_russia,Soviet Union,,,
+RUS,1929,e_russia,Soviet Republics,,,
 ITA,both,e_italy,Italy,,,
 ESP,both,e_spain,Spain,,,
 PRT,both,k_portugal,Portugal,,,
 BEL,both,k_lotharingia,Belgium,,,
-NLD,both,e_nusantara,Netherlands,,=k_frisia,
+NLD,both,e_nusantara,the Netherlands,,=k_frisia,
 LUX,both,d_luxembourg,Luxembourg,,,
 CHE,both,k_switzerland,Switzerland,,,
 DNK,both,k_denmark,Denmark,,,
@@ -23,8 +23,8 @@ EST,1929,k_esthonia,Estonia,,,
 LVA,1929,k_livonia,Latvia,,,
 LTU,1929,k_lithuania,Lithuania,,,
 POL,1929,k_poland,Poland,,,
-DZG,1929,d_pomerelia,Free City of Danzig,,Heinrich Sahm,c_danzig
-SAA,1929,d_w20c_saar,Saar Basin,,Ernest Wilton,c_saarbrucken
+DZG,1929,d_pomerelia,Danzig,,Heinrich Sahm,c_danzig
+SAA,1929,d_w20c_saar,the Saar Basin,,Ernest Wilton,c_saarbrucken
 CSK,1929,k_bohemia,Czechoslovakia,,,
 AUT,1929,k_austria,Austria,,,
 HUN,1929,k_hungary,Hungary,,,
@@ -35,8 +35,8 @@ YUG,1929,k_serbia,"Serbs, Croats and Slovenes",,,
 ALB,1929,k_albania,Albania,,,
 BGR,both,k_bulgaria,Bulgaria,,,
 GRC,both,k_hellas,Greece,,,
-CRT,1901,k_krete,Cretan State,,Prince George of Greece and Denmark,c_chania
-OTT,1901,e_anatolia,Ottoman Empire,,=k_ottoman,
+CRT,1901,k_krete,Crete,,Prince George of Greece and Denmark,c_chania
+OTT,1901,e_anatolia,the Ottomans,,=k_ottoman,
 TUR,1929,k_anatolia,Turkey,,,
 EGY,1901,k_egypt,Egypt,GBR,,
 EGY,1929,k_egypt,Egypt,,,
@@ -48,8 +48,8 @@ SOK,1901,k_hausaland,Sokoto,,Abdurrahman dan Abi Bakar,c_sokoto
 BRN,1901,k_kanem,Bornu,,Fadlallah bin Rabih,c_bornu
 WAD,1901,d_wadai,Wadai,,Ibrahim of Wadai,c_wadai
 DAR,1901,k_darfur,Darfur,,Ali Dinar,c_el_fasher
-SAN,1901,d_tibesti,Borku,,Muhammad al-Mahdi as-Senussi,c_ain_galakka
-IRN,both,e_persia,Persia,,,
+SAN,1901,d_tibesti,the Sanusi,,Muhammad al-Mahdi as-Senussi,c_ain_galakka
+IRN,both,e_persia,Persian Empire,,,
 AFG,both,k_kabulistan,Afghanistan,,,
 BUK,1901,k_transoxiana,Bukhara,RUS,Abd al-Ahad Khan,c_bukhara
 KHV,1901,d_khorezm,Khiva,RUS,Muhammad Rahim Khan II,c_khiva
@@ -74,16 +74,16 @@ NPL,1901,k_himalaya,Nepal,,Prithvi Bir Bikram Shah,c_kathmandu
 NPL,1929,k_himalaya,Nepal,,Tribhuvan Bir Bikram Shah,c_kathmandu
 BTN,1901,d_bumthang,Bhutan,,Ugyen Wangchuck,c_trongsa
 BTN,1929,d_bumthang,Bhutan,,Jigme Wangchuck,c_trongsa
-TIB,1901,e_tibet,Tibet,CHN,"Thubten Gyatso, 13th Dalai Lama",c_lhasa
-TIB,1929,e_tibet,Tibet,,"Thubten Gyatso, 13th Dalai Lama",c_lhasa
-CHN,1901,h_china,Great Qing,,,
-CHN,1929,h_china,Republic of China,,,
+TIB,1901,e_tibet,Tibet,CHN,Thubten Gyatso,c_lhasa
+TIB,1929,e_tibet,Tibet,,Thubten Gyatso,c_lhasa
+CHN,1901,h_china,China,,,
+CHN,1929,h_china,China,,,
 MNG,1929,e_mongolia,Mongolia,,Jamtsangiin Damdinsüren,c_ulaanbaatar
 TUV,1929,k_tuva,Tannu Tuva,,Mongush Nimachap,c_arzhan
 JPN,both,e_japan,Japan,,,
 KOR,1901,e_goryeo,Korea,,,
 SIA,both,k_siam,Siam,,,
-USA,1901,k_lusung,Philippine Islands,,Arthur MacArthur Jr.,c_PHI_tondo
-USA,1929,k_lusung,Philippine Islands,,Henry L. Stimson,c_PHI_tondo
-TRU,1901,d_w20c_trucial,Trucial Coast,,Zayed bin Khalifa Al Nahyan,c_dhafra
-TRU,1929,d_w20c_trucial,Trucial Coast,,Shakhbut bin Sultan Al Nahyan,c_dhafra
+USA,1901,k_lusung,the Philippines,,Arthur MacArthur Jr.,c_PHI_tondo
+USA,1929,k_lusung,the Philippines,,Henry L. Stimson,c_PHI_tondo
+TRU,1901,d_w20c_trucial,the Trucial Coast,,Zayed bin Khalifa Al Nahyan,c_dhafra
+TRU,1929,d_w20c_trucial,the Trucial Coast,,Shakhbut bin Sultan Al Nahyan,c_dhafra

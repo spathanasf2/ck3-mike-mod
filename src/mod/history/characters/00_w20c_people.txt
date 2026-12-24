@@ -3596,7 +3596,7 @@
 }
 
 1300000151 = {
-	name = "Mozaffar Ad-Din Shah Qajar"
+	name = "Mozaffar ad-Din Qajar"
 	dynasty_house = house_w20c_qajar
 	faith = shia
 	rite = imami
@@ -5864,7 +5864,7 @@
 
 1300000246 = {
 	father = 1300000146
-	name = "Empress Zewditu"
+	name = "Zewditu"
 	female = yes
 	dynasty_house = house_w20c_solomonic
 	faith = miaphysitism
@@ -8404,7 +8404,7 @@
 }
 
 1300000360 = {
-	name = "Reza Shah Pahlavi"
+	name = "Reza Pahlavi"
 	dynasty_house = house_w20c_pahlavi
 	faith = shia
 	rite = imami
@@ -9318,7 +9318,7 @@
 1300000403 = {
 	mother = 1300000449
 	father = 1300000426
-	name = "Guangxu Emperor"
+	name = "Guangxu"
 	dynasty_house = house_w20c_aisin_gioro
 	faith = confucian_faith
 	rite = daoxue

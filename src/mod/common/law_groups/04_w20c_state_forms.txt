@@ -1,0 +1,4 @@
+﻿# Names only. No flag, so the laws stay out of the My Realm window.
+w20c_state_form = {
+	default = w20c_form_ordinary
+}

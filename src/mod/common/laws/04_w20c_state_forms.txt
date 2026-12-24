@@ -1,0 +1,240 @@
+﻿w20c_form_ordinary = {
+	law_group_type = w20c_state_form
+	index = 0
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = yes }
+}
+
+w20c_form_autonomous_state_high_commissioner = {
+	law_group_type = w20c_state_form
+	index = 1
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_caliphate_caliph = {
+	law_group_type = w20c_state_form
+	index = 2
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_country_dalai_lama = {
+	law_group_type = w20c_state_form
+	index = 3
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_country_penlop = {
+	law_group_type = w20c_state_form
+	index = 4
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_emirate_emir = {
+	law_group_type = w20c_state_form
+	index = 5
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_empire_emperor = {
+	law_group_type = w20c_state_form
+	index = 6
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_empire_shah = {
+	law_group_type = w20c_state_form
+	index = 7
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_empire_sultan = {
+	law_group_type = w20c_state_form
+	index = 8
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_empire_tsar = {
+	law_group_type = w20c_state_form
+	index = 9
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_free_city_president = {
+	law_group_type = w20c_state_form
+	index = 10
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_grand_duchy_grand_duke = {
+	law_group_type = w20c_state_form
+	index = 11
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_khanate_khan = {
+	law_group_type = w20c_state_form
+	index = 12
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_khedivate_khedive = {
+	law_group_type = w20c_state_form
+	index = 13
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom = {
+	law_group_type = w20c_state_form
+	index = 14
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_imam = {
+	law_group_type = w20c_state_form
+	index = 15
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_regent = {
+	law_group_type = w20c_state_form
+	index = 16
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_mandate_high_commissioner = {
+	law_group_type = w20c_state_form
+	index = 17
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_order_sheikh = {
+	law_group_type = w20c_state_form
+	index = 18
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_people_s_republic_chairman = {
+	law_group_type = w20c_state_form
+	index = 19
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_principality_prince = {
+	law_group_type = w20c_state_form
+	index = 20
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_republic = {
+	law_group_type = w20c_state_form
+	index = 21
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sheikhdom_sheikh = {
+	law_group_type = w20c_state_form
+	index = 22
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sheikhdoms_sheikh = {
+	law_group_type = w20c_state_form
+	index = 23
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_soviet = {
+	law_group_type = w20c_state_form
+	index = 24
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_state_head_of_state = {
+	law_group_type = w20c_state_form
+	index = 25
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sultanate_emir = {
+	law_group_type = w20c_state_form
+	index = 26
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sultanate_sultan = {
+	law_group_type = w20c_state_form
+	index = 27
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_territory_chairman = {
+	law_group_type = w20c_state_form
+	index = 28
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_territory_governor_general = {
+	law_group_type = w20c_state_form
+	index = 29
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+

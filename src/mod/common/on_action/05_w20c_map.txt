@@ -1,4 +1,5 @@
-﻿# Clear claims that no longer mean anything on the start date. See Documentation/MapReport.txt.
+﻿# Clear claims that no longer mean anything on the start date, and word each
+# state by its real form of government. See Documentation/MapReport.txt.
 on_game_start = { on_actions = { w20c_old_claims } }
 
 w20c_old_claims = {
@@ -8,5 +9,8 @@ w20c_old_claims = {
 			game_start_date = 1929.1.1
 		}
 	}
-	effect = { w20c_clear_old_claims_effect = yes }
+	effect = {
+		w20c_clear_old_claims_effect = yes
+		w20c_state_forms_effect = yes
+	}
 }
