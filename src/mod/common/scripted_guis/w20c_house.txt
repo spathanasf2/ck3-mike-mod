@@ -1,0 +1,134 @@
+﻿# 1929 panel. Game state belongs to e_britannia, view state to GetVariableSystem.
+w20c_house_access = {
+    scope = character
+    is_shown = { is_ai = no game_start_date = 1929.1.1 w20c_parliament_reader_trigger = yes }
+}
+w20c_house_alternate = {
+    scope = character
+    is_shown = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
+}
+w20c_house_acting = {
+    scope = character
+    is_shown = {
+        trigger_if = {
+            limit = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
+            NOT = { character:1300000339 = { w20c_parliament_member_trigger = yes } }
+        }
+        trigger_else = { NOT = { character:1300000373 = { w20c_parliament_member_trigger = yes } } }
+    }
+}
+w20c_house_open = {
+    scope = character
+    is_shown = { w20c_parliament_open_trigger = yes }
+}
+w20c_house_reader = {
+    scope = character
+    is_shown = { w20c_parliament_backbench_trigger = yes }
+}
+w20c_house_cooldown = {
+    scope = character
+    is_shown = {
+        w20c_parliament_executive_trigger = yes
+        title:e_britannia = { has_variable = w20c_supply_closed NOT = { has_variable = w20c_confidence_pending } }
+    }
+}
+w20c_house_supply = {
+    scope = character
+    is_shown = {
+        title:e_britannia = {
+            has_variable = w20c_vote_01 has_variable = w20c_vote_02 has_variable = w20c_vote_03
+            has_variable = w20c_vote_04 has_variable = w20c_vote_05 has_variable = w20c_vote_06
+            has_variable = w20c_vote_07 has_variable = w20c_vote_08 has_variable = w20c_vote_09
+            has_variable = w20c_vote_10 has_variable = w20c_vote_11 has_variable = w20c_vote_12
+            has_variable = w20c_vote_13 has_variable = w20c_vote_14 has_variable = w20c_vote_15
+            has_variable = w20c_vote_16 has_variable = w20c_vote_17 has_variable = w20c_vote_18
+            has_variable = w20c_vote_19 has_variable = w20c_vote_20 has_variable = w20c_vote_21
+            has_variable = w20c_vote_22 has_variable = w20c_vote_23 has_variable = w20c_vote_24
+            has_variable = w20c_vote_25 has_variable = w20c_vote_26 has_variable = w20c_vote_27
+            has_variable = w20c_vote_28 has_variable = w20c_vote_29 has_variable = w20c_vote_30
+            has_variable = w20c_vote_31 has_variable = w20c_vote_32 has_variable = w20c_vote_33
+            has_variable = w20c_vote_34 has_variable = w20c_vote_35 has_variable = w20c_vote_36
+            has_variable = w20c_vote_37 has_variable = w20c_vote_38 has_variable = w20c_vote_39
+            has_variable = w20c_vote_40
+        }
+    }
+}
+w20c_house_lords = {
+    scope = character
+    is_shown = { title:e_britannia = { has_variable = w20c_vote_34 var:w20c_vote_34 > 0 } }
+}
+w20c_house_pending = {
+    scope = character
+    is_shown = { title:e_britannia = { has_variable = w20c_confidence_pending } }
+}
+w20c_house_challenge = {
+    scope = character
+    is_shown = { w20c_parliament_challenge_trigger = yes }
+}
+w20c_house_motion = {
+    scope = character
+    is_shown = {
+        title:e_britannia = {
+            NOT = { has_variable = w20c_confidence_pending }
+            has_variable = w20c_motion_01 has_variable = w20c_motion_02 has_variable = w20c_motion_03
+            has_variable = w20c_motion_04 has_variable = w20c_motion_05 has_variable = w20c_motion_06
+            has_variable = w20c_motion_07 has_variable = w20c_motion_08 has_variable = w20c_motion_09
+            has_variable = w20c_motion_10 has_variable = w20c_motion_11 has_variable = w20c_motion_12
+            has_variable = w20c_motion_13 has_variable = w20c_motion_14 has_variable = w20c_motion_15
+            has_variable = w20c_motion_16 has_variable = w20c_motion_17 has_variable = w20c_motion_18
+            has_variable = w20c_motion_19 has_variable = w20c_motion_20 has_variable = w20c_motion_21
+            has_variable = w20c_motion_22 has_variable = w20c_motion_23 has_variable = w20c_motion_24
+            has_variable = w20c_motion_25 has_variable = w20c_motion_26 has_variable = w20c_motion_27
+            has_variable = w20c_motion_28 has_variable = w20c_motion_29 has_variable = w20c_motion_30
+            has_variable = w20c_motion_31 has_variable = w20c_motion_32 has_variable = w20c_motion_33
+        }
+    }
+}
+w20c_house_resigned = {
+    scope = character
+    is_shown = {
+        title:e_britannia = { has_variable = w20c_confidence_result var:w20c_confidence_result >= 3 }
+    }
+}
+
+# Guard in script as well as the GUI. A stale click may never reroll a bill.
+w20c_house_session = {
+    scope = character
+    is_valid = { is_ai = no game_start_date = 1929.1.1 w20c_parliament_reader_trigger = yes }
+    effect = {
+        if = {
+            limit = { is_ai = no game_start_date = 1929.1.1 w20c_parliament_reader_trigger = yes }
+            trigger_event = w20c_parliament.0001
+        }
+    }
+}
+w20c_house_ordinary = {
+    scope = character
+    is_valid = { is_ai = no game_start_date = 1929.1.1 w20c_parliament_open_trigger = yes }
+    effect = {
+        if = {
+            limit = { is_ai = no game_start_date = 1929.1.1 w20c_parliament_open_trigger = yes }
+            w20c_parliament_vote_effect = { GRANT = 25 RESISTANCE = 0 }
+        }
+    }
+}
+w20c_house_expanded = {
+    scope = character
+    is_valid = { is_ai = no game_start_date = 1929.1.1 w20c_parliament_open_trigger = yes }
+    effect = {
+        if = {
+            limit = { is_ai = no game_start_date = 1929.1.1 w20c_parliament_open_trigger = yes }
+            w20c_parliament_vote_effect = { GRANT = 75 RESISTANCE = 20 }
+        }
+    }
+}
+w20c_house_divide = {
+    scope = character
+    is_valid = { is_ai = no game_start_date = 1929.1.1 w20c_parliament_challenge_trigger = yes }
+    effect = {
+        if = {
+            limit = { is_ai = no game_start_date = 1929.1.1 w20c_parliament_challenge_trigger = yes }
+            w20c_parliament_challenge_effect = yes
+        }
+    }
+}

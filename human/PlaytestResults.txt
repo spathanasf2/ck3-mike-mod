@@ -1,4 +1,44 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.19  |  23 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.20  |  23 December 2026
+Westminster on the map
+
+CK3 1.21.2 on Windows with Roads to Power. In a separate windowed test
+as Baldwin, a test script opened Westminster on arrival. All 40 seats
+fit. Clicking the 25-gold preview and Call division returned 23–9 in
+the Commons and 6–1 in the Lords. The panel showed individual votes,
+the next supply date and no confidence challenge.
+
+A second playtester used the regular 0.1.20 Baldwin shortcut. The map
+button opened Westminster and the X closed it. All 40 rows and the
+buttons were readable without clipping. Cancelling the 75-gold preview
+left no division on record. The second preview went to a vote and passed
+19–13 in the Commons and 5–2 in the Lords. Both counts survived closing
+and reopening Westminster.
+
+Recorded ballots in two further 1929 tests
+
+Silk & Silver    First bill    Lords    Stress bill    No confidence
+Enabled          24–8          6–1      1–31           17–15
+Disabled         19–13         5–2      2–30           14–18
+
+Each run checked 40 supply records twice and 33 confidence records.
+The individual ballots matched the Commons, Lords and party totals.
+Baldwin backed the first bill and Chamberlain backed the second after
+taking office. The test bypassed the annual wait and set unusually high
+resistance on the second bill. The peers correctly recorded no vote
+on either failed bill. These figures test the counting rules. They do not
+predict the chance of a 75-gold bill passing in normal play.
+
+The 1901 and 1929 royal succession tests retained London, the ministry,
+the parliamentary record and the tour restriction. A separate controlled
+confidence defeat kept the player with Baldwin until a deliberate switch
+to Chamberlain and back.
+
+Still to check in regular play
+Try a named save and reload. Check the record after changing premier
+and switching characters. Test other UI scales for cropping. The 1901
+start keeps the event interface.
+
+THE WARS OF THE 20TH CENTURY  |  0.1.19  |  23 December 2026
 Playing the person through a change of ministry
 
 Five release checks passed in CK3 1.21.2 on Windows with Roads to Power.

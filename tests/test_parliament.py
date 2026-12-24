@@ -13,6 +13,7 @@ MOD = ROOT / "src/mod"
 DECISION = MOD / "common/decisions/w20c_parliament_decisions.txt"
 TRIGGERS = MOD / "common/scripted_triggers/w20c_parliament_triggers.txt"
 EFFECTS = MOD / "common/scripted_effects/w20c_parliament_effects.txt"
+DIVISION = MOD / "common/scripted_effects/w20c_division_effects.txt"
 EVENTS = MOD / "events/w20c_parliament_events.txt"
 ENGLISH = MOD / "localization/english/w20c_parliament_l_english.yml"
 PROBE = ROOT / "tools/probe/zz_w20c_parliament_probe.txt"
@@ -62,6 +63,66 @@ class ParliamentTests(unittest.TestCase):
                 lords = int(scalar(peers[pm_in_commons], "SEATS")) + pm_peer
                 self.assertEqual(7, lords)
                 self.assertEqual(40, sum(expected) + 1 + lords)  # Speaker included
+
+    def test_1929_roll_uses_the_actual_ballot_without_rerolling(self):
+        roll = dict(blocks(read(DIVISION)))
+        self.assertNotRegex(read(DIVISION), r"random|change_variable|add_gold|add_prestige|supply_closed")
+        loop = dict(blocks(self.effects["w20c_parliament_ballots_effect"]))["while"]
+        self.assertEqual(["if", "random", "if"], [k for k, _ in blocks(loop)])
+        default, draw, commit = [b for _, b in blocks(loop)]
+        counted = dict(blocks(draw))["if"]
+        for branch in (default, counted, commit):
+            self.assertIn("game_start_date = 1929.1.1", dict(blocks(branch))["limit"])
+        self.assertIn("w20c_division_choice value = scope:w20c_division_dissent", default)
+        self.assertIn("name = $TALLY$ add = 1", draw)
+        self.assertIn("w20c_division_choice value = scope:w20c_division_loyal", counted)
+        self.assertIn("w20c_division_record_effect = yes", commit)
+        record = roll["w20c_division_record_effect"]
+        self.assertIn("value = scope:w20c_division_cursor add = 1", record)
+        self.assertIn("scope:w20c_division_loyal = 1", dict(blocks(record))["if"])
+        for effect, prefix, loyal, dissent in ((self.vote, "vote", 1, 2),
+                (self.effects["w20c_parliament_challenge_effect"], "motion", 2, 1)):
+            title = dict(blocks(dict(blocks(effect))["if"]))["title:e_britannia"]
+            early, late = [b for k, b in blocks(title) if k in ("if", "else")][:2]
+            self.assertNotIn("w20c_division_begin_effect", early)
+            self.assertIn(f"PREFIX = w20c_{prefix} LOYAL = {loyal} DISSENT = {dissent}", late)
+            benches = [b for k, b in blocks(late) if k == "w20c_parliament_bench_effect"]
+            self.assertEqual(["20", "8", "3"], [scalar(b, "SEATS") for b in benches])
+            branch = dict(blocks(record))["if" if loyal == 1 else "else"]
+            self.assertIn(f"PREFIX = w20c_{prefix}", branch)
+
+    def test_1929_seats_follow_the_ministry_and_skip_uncalled_members(self):
+        roll = dict(blocks(read(DIVISION)))
+        begin = roll["w20c_division_begin_effect"]
+        self.assertIn("w20c_division_cursor value = 2", begin)
+        self.assertIn("$PREFIX$_33 value = 0", begin)
+        switch = dict(blocks(roll["w20c_division_store_effect"]))["switch"]
+        self.assertEqual("scope:w20c_division_cursor", scalar(switch, "trigger"))
+        cases = list(blocks(switch))
+        self.assertEqual([*range(2, 33), *range(34, 41)], [int(k) for k, _ in cases])
+        for branch, pm, other in (("if", "02", "01"), ("else", "01", "02")):
+            fixed = dict(blocks(begin))[branch]
+            first = dict(blocks(cases[0][1]))[branch]
+            if branch == "if":
+                for choice in (fixed, first):
+                    self.assertIn("has_variable = w20c_alternate_ministry", choice)
+            self.assertIn(f"$PREFIX$_{pm} value = $LOYAL$", fixed)
+            self.assertIn(f"$PREFIX$_{other} value = scope:w20c_division_choice", first)
+        for key, body in cases[1:]:
+            prefix = "$PREFIX$" if int(key) <= 32 else "w20c_vote"
+            self.assertIn(f"{prefix}_{int(key):02d} value = scope:w20c_division_choice", body)
+        commons = roll["w20c_division_supply_commons_effect"]
+        self.assertRegex(commons, r"var:w20c_ayes = 16\s*}\s*set_variable = { name = w20c_vote_33 value = 2")
+        self.assertRegex(commons, r"var:w20c_ayes > 16\s*}\s*save_scope_value_as = { name = w20c_division_cursor value = 34")
+        self.assertEqual(list(range(34, 41)), [int(s) for s in re.findall(r"w20c_vote_(\d+) value = 0", commons)])
+        challenge = self.effects["w20c_parliament_challenge_effect"]
+        self.assertRegex(challenge, r"var:w20c_confidence_noes = 16\s*}\s*set_variable = { name = w20c_motion_33 value = 2")
+        clear = roll["w20c_division_clear_motion_effect"]
+        self.assertEqual([f"w20c_motion_{i:02d}" for i in range(1, 34)], re.findall(r"remove_variable = (\w+)", clear))
+        for path in ("resignation", "step_down"):
+            self.assertIn("w20c_division_clear_motion_effect = yes", self.effects[f"w20c_parliament_{path}_effect"])
+        for path in ("return", "confidence_return", "replace"):
+            self.assertNotIn("w20c_division_", self.effects[f"w20c_parliament_{path}_effect"])
 
     def test_history_and_assembly_inputs(self):
         people = dict(blocks(read(MOD / "history/characters/00_w20c_people.txt")))
@@ -115,7 +176,7 @@ class ParliamentTests(unittest.TestCase):
         variables = set(re.findall(r"\.Var\('(\w+)'\)", read(ENGLISH)))
         self.assertTrue(variables <= set(re.findall(r"name = (\w+)", read(EFFECTS))))
         self.assertIn("w20c_parliament_probe", dict(blocks(read(PROBE))))
-        for file in (DECISION, EFFECTS, EVENTS, TRIGGERS, ENGLISH):
+        for file in (DECISION, EFFECTS, DIVISION, EVENTS, TRIGGERS, ENGLISH):
             self.assertTrue(file.read_bytes().startswith(codecs.BOM_UTF8), file)
             self.assertNotRegex(read(file), r"debug_log|w20c_parliament_probe|on_game_start")
 

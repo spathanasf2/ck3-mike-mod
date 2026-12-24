@@ -1,0 +1,145 @@
+﻿# Title scope, 1929. Persist the last division of each kind on e_britannia.
+# 1 Aye or Content, 2 No or Not Content, 0 present on the roll but not voting.
+# The ministry occupies one of seats 01 and 02. Its vote is already fixed.
+w20c_division_begin_effect = {
+	save_scope_value_as = { name = w20c_division_cursor value = 2 }
+	save_scope_value_as = { name = w20c_division_loyal value = $LOYAL$ }
+	save_scope_value_as = { name = w20c_division_dissent value = $DISSENT$ }
+	set_variable = { name = $PREFIX$_33 value = 0 }
+	if = {
+		limit = { has_variable = w20c_alternate_ministry }
+		set_variable = { name = $PREFIX$_02 value = $LOYAL$ }
+	}
+	else = { set_variable = { name = $PREFIX$_01 value = $LOYAL$ } }
+}
+
+# Only the actual ballot loop calls this. The two kinds of division count
+# opposite sides, so the code for a ministry supporter identifies the roll.
+w20c_division_record_effect = {
+	if = {
+		limit = { scope:w20c_division_loyal = 1 }
+		w20c_division_store_effect = { PREFIX = w20c_vote }
+	}
+	else = { w20c_division_store_effect = { PREFIX = w20c_motion } }
+	save_scope_value_as = {
+		name = w20c_division_cursor
+		value = { value = scope:w20c_division_cursor add = 1 }
+	}
+}
+
+# The first ordinary draw belongs to the other senior Conservative. The
+# remaining draws follow bench order, skipping the Speaker in seat 33.
+w20c_division_store_effect = {
+	switch = {
+		trigger = scope:w20c_division_cursor
+		2 = {
+			if = {
+				limit = { has_variable = w20c_alternate_ministry }
+				set_variable = { name = $PREFIX$_01 value = scope:w20c_division_choice }
+			}
+			else = { set_variable = { name = $PREFIX$_02 value = scope:w20c_division_choice } }
+		}
+		3 = { set_variable = { name = $PREFIX$_03 value = scope:w20c_division_choice } }
+		4 = { set_variable = { name = $PREFIX$_04 value = scope:w20c_division_choice } }
+		5 = { set_variable = { name = $PREFIX$_05 value = scope:w20c_division_choice } }
+		6 = { set_variable = { name = $PREFIX$_06 value = scope:w20c_division_choice } }
+		7 = { set_variable = { name = $PREFIX$_07 value = scope:w20c_division_choice } }
+		8 = { set_variable = { name = $PREFIX$_08 value = scope:w20c_division_choice } }
+		9 = { set_variable = { name = $PREFIX$_09 value = scope:w20c_division_choice } }
+		10 = { set_variable = { name = $PREFIX$_10 value = scope:w20c_division_choice } }
+		11 = { set_variable = { name = $PREFIX$_11 value = scope:w20c_division_choice } }
+		12 = { set_variable = { name = $PREFIX$_12 value = scope:w20c_division_choice } }
+		13 = { set_variable = { name = $PREFIX$_13 value = scope:w20c_division_choice } }
+		14 = { set_variable = { name = $PREFIX$_14 value = scope:w20c_division_choice } }
+		15 = { set_variable = { name = $PREFIX$_15 value = scope:w20c_division_choice } }
+		16 = { set_variable = { name = $PREFIX$_16 value = scope:w20c_division_choice } }
+		17 = { set_variable = { name = $PREFIX$_17 value = scope:w20c_division_choice } }
+		18 = { set_variable = { name = $PREFIX$_18 value = scope:w20c_division_choice } }
+		19 = { set_variable = { name = $PREFIX$_19 value = scope:w20c_division_choice } }
+		20 = { set_variable = { name = $PREFIX$_20 value = scope:w20c_division_choice } }
+		21 = { set_variable = { name = $PREFIX$_21 value = scope:w20c_division_choice } }
+		22 = { set_variable = { name = $PREFIX$_22 value = scope:w20c_division_choice } }
+		23 = { set_variable = { name = $PREFIX$_23 value = scope:w20c_division_choice } }
+		24 = { set_variable = { name = $PREFIX$_24 value = scope:w20c_division_choice } }
+		25 = { set_variable = { name = $PREFIX$_25 value = scope:w20c_division_choice } }
+		26 = { set_variable = { name = $PREFIX$_26 value = scope:w20c_division_choice } }
+		27 = { set_variable = { name = $PREFIX$_27 value = scope:w20c_division_choice } }
+		28 = { set_variable = { name = $PREFIX$_28 value = scope:w20c_division_choice } }
+		29 = { set_variable = { name = $PREFIX$_29 value = scope:w20c_division_choice } }
+		30 = { set_variable = { name = $PREFIX$_30 value = scope:w20c_division_choice } }
+		31 = { set_variable = { name = $PREFIX$_31 value = scope:w20c_division_choice } }
+		32 = { set_variable = { name = $PREFIX$_32 value = scope:w20c_division_choice } }
+		34 = { set_variable = { name = w20c_vote_34 value = scope:w20c_division_choice } }
+		35 = { set_variable = { name = w20c_vote_35 value = scope:w20c_division_choice } }
+		36 = { set_variable = { name = w20c_vote_36 value = scope:w20c_division_choice } }
+		37 = { set_variable = { name = w20c_vote_37 value = scope:w20c_division_choice } }
+		38 = { set_variable = { name = w20c_vote_38 value = scope:w20c_division_choice } }
+		39 = { set_variable = { name = w20c_vote_39 value = scope:w20c_division_choice } }
+		40 = { set_variable = { name = w20c_vote_40 value = scope:w20c_division_choice } }
+	}
+}
+
+# A failed bill never reaches the Lords. Discard any earlier peer votes.
+w20c_division_supply_commons_effect = {
+	if = {
+		limit = { game_start_date = 1929.1.1 }
+		if = {
+			limit = { var:w20c_ayes = 16 }
+			set_variable = { name = w20c_vote_33 value = 2 }
+		}
+		if = {
+			limit = { var:w20c_ayes > 16 }
+			save_scope_value_as = { name = w20c_division_cursor value = 34 }
+		}
+		else = {
+			set_variable = { name = w20c_vote_34 value = 0 }
+			set_variable = { name = w20c_vote_35 value = 0 }
+			set_variable = { name = w20c_vote_36 value = 0 }
+			set_variable = { name = w20c_vote_37 value = 0 }
+			set_variable = { name = w20c_vote_38 value = 0 }
+			set_variable = { name = w20c_vote_39 value = 0 }
+			set_variable = { name = w20c_vote_40 value = 0 }
+		}
+	}
+}
+
+# Either kind of resignation supersedes the motion record without a vote.
+# The supply record is independent and remains readable across ministries.
+w20c_division_clear_motion_effect = {
+	if = {
+		limit = { game_start_date = 1929.1.1 has_variable = w20c_motion_01 }
+		remove_variable = w20c_motion_01
+		remove_variable = w20c_motion_02
+		remove_variable = w20c_motion_03
+		remove_variable = w20c_motion_04
+		remove_variable = w20c_motion_05
+		remove_variable = w20c_motion_06
+		remove_variable = w20c_motion_07
+		remove_variable = w20c_motion_08
+		remove_variable = w20c_motion_09
+		remove_variable = w20c_motion_10
+		remove_variable = w20c_motion_11
+		remove_variable = w20c_motion_12
+		remove_variable = w20c_motion_13
+		remove_variable = w20c_motion_14
+		remove_variable = w20c_motion_15
+		remove_variable = w20c_motion_16
+		remove_variable = w20c_motion_17
+		remove_variable = w20c_motion_18
+		remove_variable = w20c_motion_19
+		remove_variable = w20c_motion_20
+		remove_variable = w20c_motion_21
+		remove_variable = w20c_motion_22
+		remove_variable = w20c_motion_23
+		remove_variable = w20c_motion_24
+		remove_variable = w20c_motion_25
+		remove_variable = w20c_motion_26
+		remove_variable = w20c_motion_27
+		remove_variable = w20c_motion_28
+		remove_variable = w20c_motion_29
+		remove_variable = w20c_motion_30
+		remove_variable = w20c_motion_31
+		remove_variable = w20c_motion_32
+		remove_variable = w20c_motion_33
+	}
+}

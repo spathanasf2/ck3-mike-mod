@@ -102,7 +102,8 @@ w20c_parliament_bench_effect = {
 	w20c_parliament_ballots_effect = { SEATS = $SEATS$ BASE = $BASE$ TALLY = $TALLY$ }
 }
 
-# One independent ballot per ordinary seat. TALLY is a bench's count of Ayes.
+# One independent ballot per ordinary seat. TALLY counts Ayes for supply
+# or Noes on a confidence challenge. Record the same draw in the 1929 roll.
 w20c_parliament_ballots_effect = {
 	save_scope_value_as = {
 		name = w20c_support
@@ -117,9 +118,21 @@ w20c_parliament_ballots_effect = {
 	}
 	while = {
 		count = $SEATS$
+		if = {
+			limit = { game_start_date = 1929.1.1 }
+			save_scope_value_as = { name = w20c_division_choice value = scope:w20c_division_dissent }
+		}
 		random = {
 			chance = scope:w20c_support
 			change_variable = { name = $TALLY$ add = 1 }
+			if = {
+				limit = { game_start_date = 1929.1.1 }
+				save_scope_value_as = { name = w20c_division_choice value = scope:w20c_division_loyal }
+			}
+		}
+		if = {
+			limit = { game_start_date = 1929.1.1 }
+			w20c_division_record_effect = yes
 		}
 	}
 }
@@ -199,6 +212,7 @@ w20c_parliament_vote_effect = {
 			}
 			else = {
 				# Conservatives (including the PM), Labour, Liberals and others.
+				w20c_division_begin_effect = { PREFIX = w20c_vote LOYAL = 1 DISSENT = 2 }
 				change_variable = { name = w20c_government_ayes add = 1 }
 				w20c_parliament_bench_effect = { MEMBER = 1300000394 SEATS = 20 BASE = scope:w20c_government_base TALLY = w20c_government_ayes }
 				w20c_parliament_bench_effect = { MEMBER = 1300000358 SEATS = 8 BASE = 22 TALLY = w20c_opposition_ayes }
@@ -212,6 +226,7 @@ w20c_parliament_vote_effect = {
 					add = var:w20c_other_ayes
 				}
 			}
+			w20c_division_supply_commons_effect = yes
 			if = {
 				limit = { var:w20c_ayes > 16 }
 				save_scope_value_as = { name = w20c_opinion value = 0 }
@@ -313,10 +328,15 @@ w20c_parliament_challenge_effect = {
 				w20c_parliament_bench_effect = { MEMBER = 1300000115 SEATS = 4 BASE = 15 TALLY = w20c_confidence_noes }
 			}
 			else = {
+				w20c_division_begin_effect = { PREFIX = w20c_motion LOYAL = 2 DISSENT = 1 }
 				change_variable = { name = w20c_confidence_noes add = 1 }
 				w20c_parliament_bench_effect = { MEMBER = 1300000394 SEATS = 20 BASE = 74 TALLY = w20c_confidence_noes }
 				w20c_parliament_bench_effect = { MEMBER = 1300000358 SEATS = 8 BASE = 8 TALLY = w20c_confidence_noes }
 				w20c_parliament_bench_effect = { MEMBER = 1300000240 SEATS = 3 BASE = 15 TALLY = w20c_confidence_noes }
+				if = {
+					limit = { var:w20c_confidence_noes = 16 }
+					set_variable = { name = w20c_motion_33 value = 2 }
+				}
 			}
 			w20c_parliament_confidence_return_effect = yes
 		}
@@ -328,6 +348,7 @@ w20c_parliament_resignation_effect = {
 		limit = { w20c_parliament_challenge_trigger = yes }
 		title:e_britannia = {
 			remove_variable = w20c_confidence_pending
+			w20c_division_clear_motion_effect = yes
 			set_variable = { name = w20c_confidence_result value = 3 }
 			set_variable = { name = w20c_confidence_ayes value = 0 }
 			set_variable = { name = w20c_confidence_noes value = 0 }
@@ -348,6 +369,7 @@ w20c_parliament_step_down_effect = {
 			}
 		}
 		title:e_britannia = {
+			w20c_division_clear_motion_effect = yes
 			set_variable = { name = w20c_confidence_result value = 4 }
 			set_variable = { name = w20c_confidence_ayes value = 0 }
 			set_variable = { name = w20c_confidence_noes value = 0 }

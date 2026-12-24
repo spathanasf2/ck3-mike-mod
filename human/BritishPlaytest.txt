@@ -1,4 +1,20 @@
-﻿British realm playtest • 0.1.19
+﻿British realm playtest • 0.1.20
+
+A quick test of the new window
+Start as Baldwin in 1929. Open Westminster at the bottom of the map.
+1. Count 21 Conservatives, eight Labour MPs, three Liberals, the Speaker
+   and seven peers. Hover over Edward FitzRoy. Look for Daventry.
+2. Select the 75 gold bill and cancel. Check the treasury and switch
+   between Supply and Confidence. No vote should have taken place.
+3. Submit the bill once. Compare the names with the party tallies under
+   Ministry details. Reopen the panel. Check that you cannot vote twice.
+4. If the Commons refuses, inspect Confidence. The Speaker only breaks
+   ties. The Lords have no vote here. Record which ministry survived.
+5. Try resigning through Ministry details and switching back and forth.
+   Test a named save. Note any cut-off labels, the screen resolution
+   and your UI scale. The test sheet in human is outside the player ZIP.
+
+Previous checkpoint • 0.1.19
 
 Five minutes as Stanley Baldwin
 Choose 1929 → Europe Rulers 9 → Stanley Baldwin. Save while paused.

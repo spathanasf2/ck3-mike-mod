@@ -1,5 +1,12 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.20 — 23 December 2026
+
+- Added a movable Westminster window for the 1929 British sovereign, Stanley Baldwin and Neville Chamberlain. Only the Crown and sitting premier can call divisions.
+- Named all 40 seats. Hover over a member for the constituency or peerage. Review each ballot alongside the result.
+- Added previews of both supply bills, a separate Confidence tab and a link to Ministry details. Decisions remain available in both starts.
+- Kept the standard character picker and switching controls. The panel uses the same annual supply deadline and voting rules as the decision.
+
 0.1.19 — 23 December 2026
 
 - Enabled the 1929 premier to direct Westminster as Stanley Baldwin, or Neville Chamberlain after a handover. The Crown's finances and annual supply record remain shared.

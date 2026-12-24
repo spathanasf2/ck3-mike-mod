@@ -1,9 +1,9 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • THE PRIME MINISTER • 0.1.19
+WESTMINSTER • THE PRIME MINISTER • 0.1.20
 
 One ministry, two playable Conservatives
 
-On 1 January 1929 choose Stanley Baldwin in Europe Rulers 9. His personal family title makes him playable with Roads to Power. Open Decisions → Realm → Open the British Parliament. The King remains in London with his own heir and retains control of royal tours. A change of ministry does not transfer anyone's family title or player control.
+On 1 January 1929 choose Stanley Baldwin in Europe Rulers 9. His personal family title makes him playable with Roads to Power. Click Westminster at the bottom of the map. The King remains in London with his own heir and retains control of royal tours. A change of ministry does not transfer anyone's family title or player control.
 
 Role                         What you can do
 George V or his successor    Ask for supply, settle challenges, review the records and arrange royal tours.
@@ -14,18 +14,24 @@ Baldwin and Neville Chamberlain are the two eligible premiers in this first 1929
 
 Leaving office
 
-Choose Consider offering my resignation and review the proposed successor. Cancel to stay in office or confirm to return to the back benches. Another voluntary resignation is unavailable for a year after a change of ministry. A confidence challenge still takes priority. If a Commons defeat is unresolved, use its proceedings to resign or put the question to MPs.
+Open Ministry details. Choose Consider offering my resignation and review the proposed successor. Cancel to stay in office or confirm to return to the back benches. Another voluntary resignation is unavailable for a year after a change of ministry. A confidence challenge still takes priority. If a Commons defeat is unresolved, use its proceedings to resign or put the question to MPs.
 
 The same Conservative majority holds office after the handover. The displaced premier remains a playable MP. In a future election a party that loses power can move into opposition. Losing an office must never cause an automatic player switch. Ordinary CK3 death and family succession are separate.
 
-Where is the Assembly window?
+Reading the Westminster window
 
-This version still uses decisions and events. The trial measured whether Silk & Silver could seat 40 people under an experimental hereditary government. CK3 accepted the laws but returned zero native members. The stock republic comparison did return members. The trial stays in the development tools. A dedicated Westminster screen with individual Ayes, Noes and political negotiation is the next design goal.
+In the 1929 pilot, choose Supply. Preview 25 or 75 gold. Cancel to reconsider, or choose Call division to commit. The premier backs the bill. The other MPs are undecided until the division. Hover over a name for the constituency or peerage. The voting record shows how each seat voted, including the Speaker if the Commons tied. The peers wait until the Commons passes the bill.
+
+Confidence concerns a separate motion. An Aye removes the ministry. Look here after defeat in the Commons. Use Ministry details for resignation or to review party totals. Decisions → Realm → Open the British Parliament still works in both starts.
+
+This custom window reads the same British records as the decision. An experimental Silk & Silver Assembly under hereditary government accepted laws but returned zero native members. The stock republic comparison did return members. The experiment stays in development tools. Lobbying and hooks are planned for a later version.
+
+See WestminsterRoster.txt for the 40 historical representatives. Their starting seats stay fixed during play. Ten have separate characters in the mod. The names identify seats in this first version, so a historical label can outlast its character.
 
 
 If the Commons refuses supply
 
-Open the challenge from the division result or return through Open the British Parliament. The defeated bill costs the sovereign 25 prestige and pays nothing. You can adjourn without paying again. An unresolved challenge blocks the next supply bill even after the date shown.
+Select Confidence in the 1929 window or open the challenge through Open the British Parliament. The defeated bill costs the sovereign 25 prestige and pays nothing. You can adjourn without paying again. An unresolved challenge blocks the next supply bill even after the date shown.
 
 • Let the Commons divide. The motion says the House has NO confidence in the ministry. Seventeen Ayes bring it down. At 16–16 the Speaker votes No and the ministry survives. The seven peers have no vote here.
 • Accept the ministry's resignation. The majority changes its leader immediately without another division.

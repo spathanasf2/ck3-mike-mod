@@ -6,7 +6,7 @@ import re
 import tempfile
 import zipfile
 
-from . import markers, names
+from . import markers, names, westminster
 from .script import blocks, read, scalar
 from .validate import HUMAN, ROOT, SOURCE, RANK, check
 
@@ -58,6 +58,7 @@ def content():
             yield key, generated[key].encode("utf-8-sig") if key in generated else p.read_bytes()
     yield "localization/english/w20c_names_l_english.yml", labels.encode("utf-8-sig")
     yield from markers.generate(MOD)
+    yield from westminster.generate()
 
 
 def documentation(folder=HUMAN):

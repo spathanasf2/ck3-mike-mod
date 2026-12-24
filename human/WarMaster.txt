@@ -1,11 +1,13 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.19
+Document version 0.1.20
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
 CURRENT STATUS — 23 December 2026
 The British Isles are the playtesters' reference for future regional work. Keep both starts distinct. Test the personal domain, actual chain of command and succession alongside the appearance of each realm. There are 688 named people, 9,440 provisional map rulers and 138 cards for 136 leaders across 32 scenarios.
+
+0.1.20 adds a Westminster window on the 1929 map. Preview a supply bill and compare each of the 40 members' votes with the result. The Speaker and Prime Minister count towards the cap. See WestminsterRoster.txt for the people and their seats. The 1901 start keeps the decision and events.
 
 0.1.19 starts the 1929 pilot as Stanley Baldwin. The player keeps the character after leaving office. The next premier takes the role and inherits the supply deadline. This first change takes place within the Conservative Party. When elections arrive, losing a general election should leave the player with the outgoing politician in opposition.
 
@@ -16,6 +18,11 @@ Player choice is a standing design rule. Preserve CK3's Select Character and Swi
 0.1.17 gives Dublin its own playable executive under Cosgrave in 1929. The two British sovereigns now begin below the vassal limit. Parliament still has exactly 40 seats. The vote record shows the next opportunity to seek funds. The initial record survived CK3's internal save, load and first calendar day in both starts. See Parliament.txt, BritishPlaytest.txt, MapChanges.txt and PlaytestResults.txt.
 
 CURRENT REVIEW QUESTIONS
+1. Can you find Westminster on the map, close it and reopen it? Do all 40 rows fit at your UI scale?
+2. Is the cost of a defeat clear before you call the division? Can you tell when the Lords did not vote?
+3. What would you most want to know before asking an undecided MP for support?
+
+0.1.19 REVIEW QUESTIONS
 1. Can you find Baldwin through the normal 1929 picker? Can you switch freely after resigning?
 2. Is it clear who can bring a bill forward, who pays and what you keep after leaving office?
 3. In a dedicated Westminster window, what would you most want to know before approaching an undecided MP?
@@ -36,7 +43,6 @@ The automated calendar paused with a player assigned. Without a human player the
 NEXT PLAYABLE CHECKPOINTS
 Focus new work on Britain in 1929 and keep 1901 playable. Resolve playtest blockers first. Keep the 40-seat cap and a hereditary Crown while the premiership changes hands.
 
-0.1.20 proposal — A dedicated Westminster screen. Start with the sitting ministry, a clearly named roster, the motion and Ayes, Noes and undecided members. Keep the Speaker and the premier inside the 40. The first native Assembly experiment kept the succession but seated nobody under the trial government. See PlaytestResults.txt. Plan a custom interface around the working parliamentary rules.
 0.1.21 proposal — Laws, decrees, lobbying and hooks. Keep the voting thresholds appropriate to the proposal and constitution.
 0.1.22 proposal — Parties, general elections and an opposition career. Separate losing a party majority from handing office to someone in the same party.
 0.1.23 proposal — Balance powers of ministers, Parliament and the Crown.
