@@ -1,0 +1,4 @@
+﻿# Character scope. Each returning family has its own title before the election.
+w20c_return_family_trigger = {
+    has_title = $FAMILY$
+}

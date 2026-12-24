@@ -1,0 +1,62 @@
+﻿c_nf_w20c_return_10 = {
+	1929.1.1 = {
+		liege = e_britannia
+		holder = 1300029210
+		government = administrative_government
+		succession_laws = { noble_family_succession_law }
+	}
+}
+
+c_nf_w20c_return_11 = {
+	1929.1.1 = {
+		liege = e_britannia
+		holder = 1300029211
+		government = administrative_government
+		succession_laws = { noble_family_succession_law }
+	}
+}
+
+c_nf_w20c_return_12 = {
+	1929.1.1 = {
+		liege = e_britannia
+		holder = 1300029212
+		government = administrative_government
+		succession_laws = { noble_family_succession_law }
+	}
+}
+
+c_nf_w20c_return_16 = {
+	1929.1.1 = {
+		liege = e_britannia
+		holder = 1300029216
+		government = administrative_government
+		succession_laws = { noble_family_succession_law }
+	}
+}
+
+c_nf_w20c_return_17 = {
+	1929.1.1 = {
+		liege = e_britannia
+		holder = 1300029217
+		government = administrative_government
+		succession_laws = { noble_family_succession_law }
+	}
+}
+
+c_nf_w20c_return_20 = {
+	1929.1.1 = {
+		liege = e_britannia
+		holder = 1300029220
+		government = administrative_government
+		succession_laws = { noble_family_succession_law }
+	}
+}
+
+c_nf_w20c_return_21 = {
+	1929.1.1 = {
+		liege = e_britannia
+		holder = 1300029221
+		government = administrative_government
+		succession_laws = { noble_family_succession_law }
+	}
+}

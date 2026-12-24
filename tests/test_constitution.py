@@ -38,7 +38,7 @@ class ConstitutionTests(unittest.TestCase):
         for house, subset in (("commons", seats[:33]), ("lords", seats[33:])):
             self.assertEqual(re.findall(r"has_title = title:(\w+)",triggers[f"w20c_{house}_seat_trigger"]), subset)
         panel = next(westminster.generate())[1].decode("utf-8-sig")
-        self.assertEqual(panel.count("portrait_head_small ="),47)
+        self.assertEqual(panel.count("portrait_head_small ="),54)
         for title in seats:
             self.assertIn(f"ToggleFilteredCharacterInteractionMenu(GetTitleByKey('{title}').GetHolder,'assembly_interaction')", panel)
         for key, _, _ in government.CABINET:

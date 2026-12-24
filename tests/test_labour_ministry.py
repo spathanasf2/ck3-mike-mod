@@ -1,0 +1,118 @@
+"""Check the six elected Cabinet appointments and their succession rules."""
+import csv
+from pathlib import Path
+import re
+import unittest
+
+from tools.script import blocks, read, scalar
+from tools.westminster import ROSTER, seats
+
+
+MOD = Path(__file__).resolve().parents[1] / "src/mod"
+POSTS = {"steward", "chancellor", "marshal", "spymaster"}
+
+
+def definitions(directory, filename):
+    return dict(blocks(read(MOD / directory / filename)))
+
+
+def appointments(script):
+    return [(scalar(body, "OFFICE"), scalar(body, "MEMBER"))
+            for key, body in blocks(script) if key == "w20c_appoint_minister_effect"]
+
+
+class LabourMinistryTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.effects = definitions("common/scripted_effects", "w20c_ministers.txt")
+        cls.guards = definitions("common/scripted_triggers", "w20c_ministers.txt")
+        cls.changes = definitions("common/scripted_effects", "w20c_reshuffle.txt")
+        cls.eligibility = definitions("common/scripted_triggers", "w20c_reshuffle.txt")
+        cls.members = {row["seat"]: row["character_id"] for row in seats()}
+        with ROSTER.with_name("westminster_return_1929.csv").open(encoding="utf-8-sig", newline="") as f:
+            cls.members.update({row["seat"]: row["character_id"] for row in csv.DictReader(f)})
+
+    def test_labour_needs_both_the_new_house_and_the_commission(self):
+        gate = self.guards["w20c_labour_cabinet_trigger"]
+        self.assertIn("game_start_date = 1929.1.1", gate)
+        self.assertIn("has_variable = w20c_new_house", gate)
+        self.assertIn("has_variable = w20c_labour_ministry", gate)
+        cabinet = []
+        for key in ("w20c_install_prime_minister_effect", "w20c_ministers_install_effect"):
+            branches = dict(blocks(self.effects[key]))
+            self.assertIn("w20c_labour_cabinet_trigger = no", dict(blocks(branches["if"]))["limit"])
+            self.assertIn("w20c_labour_cabinet_trigger = yes", dict(blocks(branches["else_if"]))["limit"])
+            cabinet.extend(appointments(branches["else_if"]))
+        self.assertCountEqual(cabinet, [
+            ("w20c_councillor_prime_minister", self.members["22"]),
+            ("councillor_steward", self.members["26"]),
+            ("councillor_chancellor", self.members["23"]),
+            ("councillor_spymaster", self.members["10"]),
+            ("councillor_marshal", self.members["11"]),
+            ("w20c_councillor_health", self.members["12"]),
+        ])
+        self.assertNotRegex(str(self.effects) + str(self.changes), "set_player_character|change_title_holder")
+
+    def test_conservative_return_and_health_reservation(self):
+        main = dict(blocks(self.effects["w20c_ministers_install_effect"]))["if"]
+        elected = dict(blocks(main))["if"]
+        self.assertIn("has_variable = w20c_new_house", elected)
+        self.assertEqual(appointments(elected), [("councillor_marshal", self.members["05"])])
+        fallback = dict(blocks(elected))["if"]
+        self.assertIn("NOT = { exists = cp:councillor_marshal }", fallback)
+        self.assertEqual(appointments(fallback), [("councillor_marshal", self.members["08"])])
+        self.assertIn("w20c_elector_trigger = yes", self.guards["w20c_minister_available_trigger"])
+        rules = definitions("common/council_positions", "w20c_ministers.txt")
+        health = dict(blocks(rules["w20c_councillor_health"]))["valid_character"]
+        self.assertIn("this = character:" + self.members["12"], health)
+        self.assertIn("has_title = title:c_nf_w20c_return_12", health)
+        self.assertIn("w20c_parliament_backbench_trigger = yes", health)
+
+    def test_poll_prunes_ineligible_members_and_party_change_resets_posts(self):
+        for branch in dict(blocks(self.effects["w20c_ministers_install_effect"])).values():
+            self.assertLess(branch.index("w20c_prune_cabinet_effect"), branch.index("w20c_install_prime_minister_effect"))
+        prune = self.changes["w20c_prune_portfolio_effect"]
+        self.assertIn("w20c_saved_portfolio_valid_trigger", prune)
+        self.assertIn("w20c_elector_trigger = no", prune)
+        self.assertIn("always_fire_councillor = cp:councillor_$POST$", prune)
+        refresh = self.effects["w20c_refresh_elected_cabinet_effect"]
+        self.assertIn("w20c_restore_cabinet_effect = yes", refresh)
+        self.assertIn("w20c_commission_premier_effect = yes", refresh)
+        self.assertNotIn("w20c_forget_portfolio_effect", refresh)
+        change = self.effects["w20c_change_party_cabinet_effect"]
+        self.assertLess(change.rindex("w20c_forget_portfolio_effect"), change.index("w20c_refresh_elected_cabinet_effect"))
+        for body in (change, self.changes["w20c_prune_cabinet_effect"],
+                     self.changes["w20c_restore_cabinet_effect"], self.changes["w20c_reshuffle_effect"]):
+            self.assertCountEqual(re.findall(r"POST = ([a-z]+)", body), POSTS)
+
+    def test_nominee_and_saved_office_are_rechecked(self):
+        rule = self.eligibility["w20c_eligible_minister_trigger"]
+        self.assertIn("w20c_elector_trigger = yes", rule)
+        self.assertIn("w20c_parliament_premier_trigger = no", rule)
+        self.assertIn("this = character:" + self.members["12"], rule)
+        self.assertLess(rule.index("is_alive = yes"), rule.index("exists = liege"))
+        choice = self.eligibility["w20c_reshuffle_choice_trigger"]
+        self.assertIn("w20c_parliament_same_term_trigger = yes", choice)
+        for house in (1, 2):
+            self.assertIn(f"scope:w20c_review_house = {house}", choice)
+            self.assertIn(f"name = w20c_review_house value = {house}", self.changes["w20c_review_minister_effect"])
+        restore = self.eligibility["w20c_saved_portfolio_valid_trigger"]
+        self.assertIn("w20c_eligible_minister_trigger = yes", restore)
+        self.assertIn("can_be_$POST$_trigger", restore)
+        self.assertIn("w20c_has_saved_portfolio_trigger = no", self.effects["w20c_appoint_minister_effect"])
+        self.assertIn("w20c_saved_portfolio_valid_trigger", self.changes["w20c_restore_portfolio_effect"])
+
+    def test_vacancy_review_does_not_assume_a_dead_premier_has_a_liege(self):
+        actions = definitions("common/on_action", "01_w20c_ministry.txt")
+        for key in ("on_death", "on_imprison", "on_release_from_prison"):
+            self.assertIn("w20c_notify_ministry", actions[key])
+        notify = actions["w20c_notify_ministry"]
+        self.assertIn("this = character:" + self.members["22"], notify)
+        self.assertIn("w20c_labour_cabinet_trigger = yes", notify)
+        self.assertIn("id = w20cministry.1 days = 1", notify)
+        event = definitions("events", "w20c_ministry_events.txt")["w20cministry.1"]
+        immediate = dict(blocks(dict(blocks(event))["immediate"]))
+        self.assertIn("exists = scope:proposer", immediate["if"])
+        self.assertNotIn("w20c_parliament_replace_effect", immediate["if"])
+        self.assertIn("w20c_parliament_replace_effect = yes", immediate["else"])
+        self.assertEqual(immediate["else"].count("is_alive = yes"), 2)

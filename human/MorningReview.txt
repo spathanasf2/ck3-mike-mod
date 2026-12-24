@@ -1,4 +1,45 @@
-﻿0.1.26   •   Six careers on the Westminster page.
+﻿0.1.27   •   Choose the 1929 election and carry your career into a new House.
+
+First test • Start a fresh 1929 campaign as Baldwin or MacDonald.
+Open Westminster → Election → Review transfer. Try Back. Check that
+nothing changed. Choose Schedule for 5 June and try Cancel schedule.
+Schedule again. The national result should appear on 30 May.
+
+Save in a new slot on 4 June. On 6 June check MacDonald's Cabinet,
+the Families tab and your character. Compare the old supply ledger
+with the current roll. Reload the June 4 save and repeat. If a vote
+or regency delayed the change, return to Election to finish it.
+
+Second test • Open 0.1.27 - Election and try seat 10, J. R. Clynes.
+You should be a reader in January and Home Secretary after the
+transfer. Seat 10 in 0.1.27 - Parliament starts as William Bridgeman
+and follows the reverse journey. Neither start changes your character.
+
+The native Silk & Silver Assembly still needs an on-screen check.
+See Election.txt for the timing and the seven families.
+
+In a disposable campaign with the historical route selected, the
+Conservative ministry served through 4 June. MacDonald held office by
+6 June. All six Cabinet positions and seven new seats held into July.
+A separate roll check passed 213 observations across a startup reload
+and a monthly update. Clynes could declare only after entering the roll.
+Both 1901 and 1929 passed the Crown succession checks.
+
+Shorter fixtures advanced the formation boundary to January in test
+copies. Baldwin stayed playable. MacDonald retained his Cabinet on
+reload and under Edward. After resignation, Conservative ministers
+returned to the elected House. A funded order, both annual deadlines,
+old division totals, cash and Bridgeman's family survived the transfer.
+Roads, supply and confidence ran under Labour with Silk & Silver on
+and off. Normal AI was disabled in the focused fixtures.
+
+One human-controlled calendar paused after a simulated royal death.
+The immediate succession checks passed inside one event. A manual
+save and several days of ordinary play after succession remain open.
+No graphical session or existing user save was used.
+
+Earlier checkpoint
+0.1.26   •   Six careers on the Westminster page.
 
 Start here
 

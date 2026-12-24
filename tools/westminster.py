@@ -135,7 +135,9 @@ class Window:
         self.text(208, 16, 305, "ministry", "Prime Minister   #high [" +
                   choose(gui("acting"), "acting", "leader") + "]#!", h=30, font=18)
         self.loc("acting", "Acting minister")
-        self.loc("leader", "[" + choose(gui("alternate"), "nev", "stan") + "]")
+        self.loc("leader", "[" + choose(gui("labour"), "mac", "con_pm") + "]")
+        self.loc("mac", "Ramsay MacDonald")
+        self.loc("con_pm", "[" + choose(gui("alternate"), "nev", "stan") + "]")
         self.loc("nev", "Neville Chamberlain")
         self.loc("stan", "Stanley Baldwin")
         self.button(508, 15, 105, "tab_supply", "Supply", SWITCH, RESET, LEAVE_LAWS)
@@ -203,8 +205,13 @@ class Window:
         self.loc("casting", "Tie only")
         self.loc("fixed_yes", "#P Aye#!")
         self.loc("fixed_no", "#N No#!")
-        self.text(30,108,428,"gov_bench","#high Commons   /   Conservative   ·   21#!",font=18,h=28)
-        self.text(480,108,426,"opp_bench","#high Commons   /   Labour   ·   8      Liberal   ·   3#!",font=18,h=28)
+        from . import election
+        elected = election.register(status is not None)
+        arrivals = election.new_members()
+        self.text(30,108,428,"gov_bench","#high Commons   /   Conservative   ·   21#!",font=18,h=28,when=neg(elected))
+        self.text(480,108,426,"opp_bench","#high Commons   /   Labour   ·   8      Liberal   ·   3#!",font=18,h=28,when=neg(elected))
+        self.text(30,108,428,"new_bench","#high Elected Commons   /   Conservatives 14#!",font=17,h=28,when=elected)
+        self.text(480,108,426,"new_bench_two","#high Labour 15      Liberals 3      Speaker 1#!",font=17,h=28,when=elected)
         self.text(480,390,426,"lords_bench","#high House of Lords   /   7 peers#!",font=18,h=26)
         for seat in rows:
             n = int(seat["seat"])
@@ -214,9 +221,17 @@ class Window:
             self.group(x,y,442,21,dark=n % 2 == (1 if n <= 21 else 0))
             party = {"Conservative":"Con", "Labour":"Lab", "Liberal":"Lib",
                      "Speaker":"Chair", "Lords":"Lord"}[seat["group"]]
-            self.text(7,0,45,"party_"+party,party,h=21,font=14)
+            changed = idx in arrivals or idx in ("02", "22")
+            self.text(7,0,45,"party_"+party,party,h=21,font=14,when=neg(elected) if idx in arrivals else "")
             self.text(54,0,256,"name_"+idx,"#high "+seat["name"]+"#!",h=21,font=16,
-                      tip=f'{seat["group"]}   •   {seat["constituency"]}')
+                      tip=f'{seat["group"]}   •   {seat["constituency"]}',when=neg(elected) if changed else "")
+            if changed:
+                if idx in arrivals:
+                    self.text(7,0,45,"party_Lab","Lab",h=21,font=14,when=elected)
+                row = arrivals.get(idx,seat)
+                place = {"02":"Birmingham Edgbaston", "22":"Seaham"}.get(idx,row["constituency"])
+                self.text(54,0,256,"elected_name_"+idx,"#high "+row["name"]+"#!",h=21,font=16,
+                          tip=row["group"]+"   •   "+place,when=elected)
             (status or self.status)(idx, n)
             self.end()
 
@@ -234,8 +249,9 @@ class Window:
             self.loc(key+"_other", "["+choose(equals(key,2),nay,"silent")+"]")
             badge(key,"["+choose(equals(key,1),yea,key+"_other")+"]",both(tab,ballot))
             ready = both(tab,gui("pending")) if motion else both(tab,neg(ballot))
-            if n in (1,2):
-                fixed = neg(gui("alternate")) if n == 1 else gui("alternate")
+            if n in (1,2,22):
+                from .election import fixed as ministry_seat
+                fixed = ministry_seat(idx)
                 badge("promised_"+key,"["+choose(fixed,"fixed_no" if motion else "fixed_yes","undecided")+"]",ready)
             elif n == 33:
                 badge("casting","Tie only",ready)
@@ -265,7 +281,7 @@ class Window:
         self.text(328,0,360,"risk","Defeat costs the Crown #N 25 prestige#!.",h=50)
         self.end()
         self.end()
-        self.text(14,0,663,"reader","Member of Parliament   •   You can review the record.",h=50,when=gui("reader"))
+        self.text(14,0,663,"reader","Parliamentary records   •   Read only.",h=50,when=gui("reader"))
         self.button(9,8,282,"see_pending","Review no confidence","GetVariableSystem.Set('w20c_house_motion','yes')",RESET,
                     when=gui("challenge"))
         self.text(14,0,663,"timer","Next supply vote   #high [GetCurrentDateWithDiff( GetVarTimeRemaining( "+

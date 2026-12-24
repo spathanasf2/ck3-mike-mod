@@ -1,11 +1,25 @@
 ﻿# Retain the individual appointment on the Crown, never on a family title.
 w20c_review_minister_effect = {
     save_scope_value_as = { name = w20c_departure_term value = 1 }
+    save_scope_value_as = { name = w20c_review_house value = 1 }
     title:e_britannia = {
+        if = {
+            limit = { has_variable = w20c_new_house }
+            save_scope_value_as = { name = w20c_review_house value = 2 }
+        }
         if = {
             limit = { has_variable = w20c_ministry_term }
             save_scope_value_as = { name = w20c_departure_term value = var:w20c_ministry_term }
         }
+    }
+}
+
+# Title scope. A returning nominee may have held another portfolio before
+# leaving the council. Never save the same person in two different offices.
+w20c_forget_previous_post_effect = {
+    if = {
+        limit = { var:w20c_saved_councillor_$POST$ ?= scope:w20c_nominee }
+        remove_variable = w20c_saved_councillor_$POST$
     }
 }
 
@@ -31,10 +45,50 @@ w20c_reshuffle_effect = {
                 }
             }
             title:e_britannia = {
+                w20c_forget_previous_post_effect = { POST = steward }
+                w20c_forget_previous_post_effect = { POST = chancellor }
+                w20c_forget_previous_post_effect = { POST = marshal }
+                w20c_forget_previous_post_effect = { POST = spymaster }
                 set_variable = { name = w20c_saved_councillor_$POST$ value = scope:w20c_nominee }
             }
         }
     }
+}
+
+w20c_forget_portfolio_effect = {
+    if = {
+        limit = { has_variable = w20c_saved_councillor_$POST$ }
+        remove_variable = w20c_saved_councillor_$POST$
+    }
+}
+
+# Sovereign scope. Remove ineligible reservations before they can suppress
+# a default appointment, including at the first royal succession after a poll.
+w20c_prune_portfolio_effect = {
+    title:e_britannia = {
+        if = {
+            limit = {
+                has_variable = w20c_saved_councillor_$POST$
+                NOT = { w20c_saved_portfolio_valid_trigger = { POST = $POST$ } }
+            }
+            remove_variable = w20c_saved_councillor_$POST$
+        }
+    }
+    if = {
+        limit = {
+            title:e_britannia = { has_variable = w20c_new_house }
+            exists = cp:councillor_$POST$
+            cp:councillor_$POST$ ?= { w20c_elector_trigger = no }
+        }
+        always_fire_councillor = cp:councillor_$POST$
+    }
+}
+
+w20c_prune_cabinet_effect = {
+    w20c_prune_portfolio_effect = { POST = steward }
+    w20c_prune_portfolio_effect = { POST = chancellor }
+    w20c_prune_portfolio_effect = { POST = marshal }
+    w20c_prune_portfolio_effect = { POST = spymaster }
 }
 
 # Called after the default appointments when a royal succession creates a new council.
@@ -42,12 +96,7 @@ w20c_restore_portfolio_effect = {
     if = {
         limit = { has_variable = w20c_saved_councillor_$POST$ }
         if = {
-            limit = {
-                var:w20c_saved_councillor_$POST$ ?= {
-                    w20c_eligible_minister_trigger = yes
-                    can_be_$POST$_trigger = { COURT_OWNER = title:e_britannia.holder }
-                }
-            }
+            limit = { w20c_saved_portfolio_valid_trigger = { POST = $POST$ } }
             if = {
                 limit = {
                     var:w20c_saved_councillor_$POST$ = {
@@ -55,6 +104,14 @@ w20c_restore_portfolio_effect = {
                     }
                 }
                 holder = {
+                    if = {
+                        limit = {
+                            title:e_britannia.var:w20c_saved_councillor_$POST$ = {
+                                is_councillor_of = title:e_britannia.holder
+                            }
+                        }
+                        always_fire_councillor = title:e_britannia.var:w20c_saved_councillor_$POST$
+                    }
                     assign_councillor_type = {
                         type = councillor_$POST$
                         target = title:e_britannia.var:w20c_saved_councillor_$POST$

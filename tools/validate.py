@@ -15,8 +15,8 @@ HUMAN = ROOT / "human"
 YEARS = (1901, 1929)
 RANK = "hekdcb"
 EXPECTED = dict(bookmarks=33, cards_1901=56, cards_1929=87, leaders=141,
-                backgrounds=33, named=718, placeholders=9440, legacy=68158,
-                dynasties=513, houses=519, family_titles=417, base_titles=19698,
+                backgrounds=33, named=725, placeholders=9440, legacy=68158,
+                dynasties=520, houses=526, family_titles=424, base_titles=19698,
                 province_blocks=12125)
 
 

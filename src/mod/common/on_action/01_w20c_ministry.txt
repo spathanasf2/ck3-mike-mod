@@ -5,7 +5,17 @@ on_release_from_prison = { on_actions = { w20c_notify_ministry } }
 w20c_notify_ministry = {
     trigger = {
         game_start_date = 1929.1.1
-        OR = { this = character:1300000373 this = character:1300000339 }
+        OR = {
+            this = character:1300000373
+            this = character:1300000339
+            AND = {
+                w20c_labour_cabinet_trigger = yes
+                OR = {
+                    this = character:1300000358
+                    this = character:1300029212
+                }
+            }
+        }
     }
     effect = {
         title:e_britannia.holder ?= { trigger_event = { id = w20cministry.1 days = 1 } }

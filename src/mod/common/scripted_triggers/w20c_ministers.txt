@@ -10,9 +10,20 @@ w20c_minister_available_trigger = {
 	is_alive = yes
 	exists = liege
 	liege = title:e_britannia.holder
+	w20c_elector_trigger = yes
 	can_be_councillor_basics_trigger = yes
 	NOR = {
 		has_council_position = councillor_court_chaplain
 		has_council_position = councillor_spouse
+	}
+}
+
+# The return changes the eligible families before the Crown appoints a
+# ministry. Neither the poll alone nor a family succession grants office.
+w20c_labour_cabinet_trigger = {
+	game_start_date = 1929.1.1
+	title:e_britannia = {
+		has_variable = w20c_new_house
+		has_variable = w20c_labour_ministry
 	}
 }

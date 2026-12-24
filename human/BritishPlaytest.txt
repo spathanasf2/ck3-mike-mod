@@ -1,4 +1,25 @@
-﻿British realm playtest • 0.1.26
+﻿British realm playtest • 0.1.27
+
+First test • Start a fresh 1929 campaign as Baldwin or MacDonald.
+Open Westminster → Election → Review transfer. Try Back. Check that
+nothing changed. Choose Schedule for 5 June and try Cancel schedule.
+Schedule again. The national result should appear on 30 May.
+
+Save in a new slot on 4 June. On 6 June check MacDonald's Cabinet,
+the Families tab and your character. Compare the old supply ledger
+with the current roll. Reload the June 4 save and repeat. If a vote
+or regency delayed the change, return to Election to finish it.
+
+Second test • Open 0.1.27 - Election and try seat 10, J. R. Clynes.
+You should be a reader in January and Home Secretary after the
+transfer. Seat 10 in 0.1.27 - Parliament starts as William Bridgeman
+and follows the reverse journey. Neither start changes your character.
+
+The native Silk & Silver Assembly still needs an on-screen check.
+See Election.txt for the timing and the seven families.
+
+Earlier checks
+British realm playtest • 0.1.26
 
 Start here
 

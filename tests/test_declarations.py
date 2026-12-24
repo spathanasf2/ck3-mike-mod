@@ -5,6 +5,7 @@ import unittest
 from tools.build import MOD
 from tools.script import blocks, read, scalar
 from tools.government import titles
+from tools.return_probe import CONTESTED
 from tools.westminster import seats
 from tools.westminster_laws import MP
 
@@ -44,11 +45,17 @@ class DeclarationTests(unittest.TestCase):
             self.assertCountEqual(members, [self.titles[f"{i:02}"] for i in range(first, last+1)])
         ballots = self.statute["w20c_bill_commons_effect"] + self.statute["w20c_bill_lords_effect"]
         calls = re.findall(r"SEAT = w20c_bill_(\d+) [^{}]*FAMILY = (title:\w+)", ballots)
-        self.assertCountEqual(calls, [(n, title) for n, title in self.titles.items() if n != "33"])
+        # Both Conservatives also have an ordinary call under a Labour premier.
+        expected = [(n, title) for n, title in self.titles.items() if n != "33"]
+        expected.extend((n, self.titles[n]) for n in ("01", "02"))
+        expected.extend((n, "title:c_nf_w20c_return_" + n) for n in CONTESTED)
+        self.assertCountEqual(calls, expected)
         gate = self.rules["w20c_member_free_trigger"]
         branches = dict(blocks(gate))
         self.assertIn("has_variable = w20c_alternate_ministry", branches["trigger_if"])
         self.assertIn("NOT = { has_title = " + self.titles["02"] + " }", branches["trigger_if"])
+        self.assertIn("has_variable = w20c_labour_ministry", branches["trigger_else_if"])
+        self.assertIn("NOT = { has_title = " + self.titles["22"] + " }", branches["trigger_else_if"])
         self.assertIn("NOT = { has_title = " + self.titles["01"] + " }", branches["trigger_else"])
         self.assertEqual(scalar(branches["NOT"], "has_title"), self.titles["33"])
 

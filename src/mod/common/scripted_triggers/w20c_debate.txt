@@ -18,6 +18,7 @@ w20c_can_schedule_division_trigger = {
 	w20c_debate_active_trigger = no
 	OR = {
 		w20c_debate_leader_trigger = yes
+		character:1300000358 ?= { is_ai = yes w20c_debate_leader_trigger = yes }
 		character:1300000373 ?= { is_ai = yes w20c_debate_leader_trigger = yes }
 		character:1300000339 ?= { is_ai = yes w20c_debate_leader_trigger = yes }
 	}

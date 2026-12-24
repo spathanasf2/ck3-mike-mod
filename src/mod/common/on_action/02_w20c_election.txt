@@ -1,0 +1,9 @@
+﻿# 5 June is 155 days after 1 January 1929. The title stores the choice,
+# so a new sovereign can still complete a delayed transfer from the tab.
+on_game_start = { on_actions = { w20c_calendar_election } }
+w20c_calendar_election = {
+	trigger = { game_start_date = 1929.1.1 }
+	effect = {
+		title:e_britannia.holder ?= { trigger_event = { id = w20celection.1 days = 155 } }
+	}
+}

@@ -86,6 +86,8 @@ class ParliamentTests(unittest.TestCase):
             early, late = [b for k, b in blocks(title) if k in ("if", "else")][:2]
             self.assertNotIn("w20c_division_begin_effect", early)
             self.assertIn(f"PREFIX = w20c_{prefix} LOYAL = {loyal} DISSENT = {dissent}", late)
+            if prefix == "motion":
+                late = dict(blocks(late))["else"]  # opening Commons
             benches = [b for k, b in blocks(late) if k == "w20c_parliament_bench_effect"]
             self.assertEqual(["20", "8", "3"], [scalar(b, "SEATS") for b in benches])
             branch = dict(blocks(record))["if" if loyal == 1 else "else"]
@@ -99,16 +101,16 @@ class ParliamentTests(unittest.TestCase):
         switch = dict(blocks(roll["w20c_division_store_effect"]))["switch"]
         self.assertEqual("scope:w20c_division_cursor", scalar(switch, "trigger"))
         cases = list(blocks(switch))
-        self.assertEqual([*range(2, 33), *range(34, 41)], [int(k) for k, _ in cases])
+        self.assertEqual([*range(1, 33), *range(34, 41)], [int(k) for k, _ in cases])
         for branch, pm, other in (("if", "02", "01"), ("else", "01", "02")):
-            fixed = dict(blocks(begin))[branch]
-            first = dict(blocks(cases[0][1]))[branch]
+            fixed = dict(blocks(begin))["else_if" if branch == "if" else "else"]
+            first = dict(blocks(cases[1][1]))[branch]
             if branch == "if":
                 for choice in (fixed, first):
                     self.assertIn("has_variable = w20c_alternate_ministry", choice)
             self.assertIn(f"$PREFIX$_{pm} value = $LOYAL$", fixed)
             self.assertIn(f"$PREFIX$_{other} value = scope:w20c_division_choice", first)
-        for key, body in cases[1:]:
+        for key, body in cases[:1] + cases[2:]:
             prefix = "$PREFIX$" if int(key) <= 32 else "w20c_vote"
             self.assertIn(f"{prefix}_{int(key):02d} value = scope:w20c_division_choice", body)
         commons = roll["w20c_division_supply_commons_effect"]
@@ -127,7 +129,9 @@ class ParliamentTests(unittest.TestCase):
     def test_history_and_assembly_inputs(self):
         people = dict(blocks(read(MOD / "history/characters/00_w20c_people.txt")))
         ministry = self.effects["w20c_parliament_ministry_effect"]
-        self.assertEqual(["1300000174", "1300000373"], re.findall(r"character:(\d+)", ministry))
+        self.assertEqual(["1300000358", "1300000174", "1300000373"], re.findall(r"character:(\d+)", ministry))
+        self.assertEqual("Ramsay MacDonald", scalar(people["1300000358"], "name"))
+        self.assertIn("w20c_hiring_macdonald_trigger = yes", ministry)
         self.assertEqual("Robert Gascoyne-Cecil", scalar(people["1300000174"], "name"))
         self.assertEqual("Stanley Baldwin", scalar(people["1300000373"], "name"))
         alternate = self.effects["w20c_parliament_alternate_effect"]
@@ -257,10 +261,11 @@ class ParliamentTests(unittest.TestCase):
         other = sum(int(scalar(body, "SEATS")) for key, body in blocks(early)
                     if key == "w20c_parliament_bench_effect")
         self.assertEqual(13, other)
-        for group, extra in ((groups[0], other), (groups[1], other), (late, 0)):
+        opening = dict(blocks(late))["else"]
+        for group, extra in ((groups[0], other), (groups[1], other), (opening, 0)):
             tally = sum(int(scalar(body, "SEATS")) for key, body in blocks(group)
                         if key == "w20c_parliament_bench_effect")
-            fixed = group.count("name = w20c_confidence_noes add = 1")
+            fixed = (late if group == opening else group).count("name = w20c_confidence_noes add = 1")
             self.assertEqual(32, tally + fixed + extra)
         resolution = self.effects["w20c_parliament_confidence_return_effect"]
         self.assertIn("var:w20c_confidence_noes = 16", resolution)
@@ -275,7 +280,12 @@ class ParliamentTests(unittest.TestCase):
         self.assertIn("w20c_parliament_crown_trigger = yes", roster)
         for rule in ("is_alive = yes", "is_imprisoned = no", "top_liege = title:e_britannia.holder"):
             self.assertIn(rule, triggers["w20c_parliament_member_trigger"])
-        office = triggers["w20c_parliament_premier_trigger"]
+        premier = dict(blocks(triggers["w20c_parliament_premier_trigger"]))
+        self.assertIn("has_variable = w20c_labour_ministry", dict(blocks(premier["trigger_if"]))["limit"])
+        self.assertIn("w20c_hiring_macdonald_trigger = yes", premier["trigger_if"])
+        self.assertIn("w20c_parliament_crown_trigger = yes", premier["trigger_if"])
+        self.assertIn("w20c_conservative_office_trigger = yes", premier["trigger_else"])
+        office = triggers["w20c_conservative_office_trigger"]
         self.assertIn("w20c_parliament_conservative_trigger = yes", office)
         branches = dict(blocks(office))
         self.assertIn("has_variable = w20c_alternate_ministry", branches["trigger_if"])

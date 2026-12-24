@@ -1,0 +1,65 @@
+﻿SEVEN LABOUR FAMILIES IN THE 1929 ELECTION
+
+These seven families have titles from 1 January. They enter the game's
+40-member Parliament only when the election changes the roster. The
+numbers below identify places in the sample. A place can change both
+its representative and the constituency shown beside the name.
+
+Three returning MPs
+
+Clynes, Alexander and Greenwood already sat in the real Commons in
+January. All three retained their seats and joined Ramsay MacDonald's
+Cabinet in June. Their arrival in the game sample makes room for the
+Home Secretary, First Lord of the Admiralty and Minister of Health.
+
+10  John Robert Clynes • Manchester Platting • Home Office
+    27 March 1869 to 23 October 1949
+https://rowntree.exeter.ac.uk/items/show/599
+https://api.parliament.uk/historic-hansard/people/mr-john-clynes/index.html
+
+11  Albert Victor Alexander • Sheffield Hillsborough • Admiralty
+    1 May 1885 to 11 January 1965
+https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579425321
+https://api.parliament.uk/historic-hansard/people/mr-albert-alexander/index.html
+
+12  Arthur Greenwood • Nelson and Colne • Health
+    8 February 1880 to 9 June 1954
+https://rowntree.exeter.ac.uk/items/show/38
+https://api.parliament.uk/historic-hansard/people/mr-arthur-greenwood/index.html
+
+Four changes at the polls on 30 May
+
+Riley defeated Harold Macmillan in Stockton-on-Tees. Oldham elected
+two MPs, Gordon Lang and James Wilson. The London Gazette records
+both men on the same return. Alpass succeeded Thomas Inskip in
+Bristol Central.
+
+16  Frederick Fox Riley • Stockton-on-Tees
+    17 August 1869 to 3 February 1934
+https://www.ukelections.info/candidateprofile.php?candid=26452
+https://api.parliament.uk/uk-general-elections/elections/12982
+
+17  Gordon Lang • Oldham
+    25 February 1893 to 20 June 1981
+https://www.biography.wales/article/s6-LANG-GOR-1893.html
+https://api.parliament.uk/historic-hansard/people/reverend-gordon-lang/index.html
+
+20  James Wilson • Oldham
+    24 August 1879 to 15 August 1943
+https://www.ukelections.info/candidateprofile.php?candid=26160
+https://www.thegazette.co.uk/London/issue/33508/page/4113/data.pdf
+https://api.parliament.uk/historic-hansard/constituencies/oldham
+
+21  Joseph Herbert Alpass • Bristol Central
+    2 February 1873 to 31 May 1969
+https://www.ukelections.info/leigh_rayment/Bcommons6.htm
+https://api.parliament.uk/historic-hansard/people/mr-joseph-alpass/index.html
+https://api.parliament.uk/historic-hansard/constituencies/bristol-central
+
+How to read the profiles
+
+The dates above are the dates in character history. All seven use full
+birth and death dates. The game uses Welsh culture for Lang and English
+for the other six. The Christian faith is a broad approximation. Skills
+and traits are estimates. The shields are fictional designs made with
+CK3 symbols. These households have no scripted spouses or descendants.

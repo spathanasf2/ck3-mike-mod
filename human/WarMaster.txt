@@ -1,10 +1,12 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.26
+Document version 0.1.27
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
 CURRENT STATUS — 24 December 2026
+0.1.27 Choose the 1929 election and carry your career into a new House.
+
 0.1.26 Six careers on the Westminster page.
 
 0.1.25 Play a Roads debate from the opposition benches.
@@ -13,7 +15,7 @@ CURRENT STATUS — 24 December 2026
 
 0.1.23 Baldwin can reshuffle the Cabinet.
 
-The British Isles are the playtesters' reference for future regional work. Keep both starts distinct. Test the personal domain, actual chain of command and succession alongside the appearance of each realm. There are 718 named people, 9,440 provisional map rulers and 143 cards for 141 leaders across 33 scenarios.
+The British Isles are the playtesters' reference for future regional work. Keep both starts distinct. Test the personal domain, actual chain of command and succession alongside the appearance of each realm. There are 725 named people, 9,440 provisional map rulers and 143 cards for 141 leaders across 33 scenarios.
 
 0.1.22 gives George V the hereditary title and Baldwin the premiership of Britannia. Six Cabinet offices and all 40 playable family heads now participate in the 1929 government. Public accounts and London relief use native approval. Roads, supply and confidence keep their British division rules. Read Ministers.txt and ElectorFamilies.txt. The native Assembly screen and player saves are the first manual checks before expanding this system.
 
@@ -71,8 +73,8 @@ Test a Commons defeat, a Lords rejection, passage and a real order. Check saved 
 Current priorities
 1. Test the native Assembly from Baldwin and a family seat. Check the journey back to Westminster and manual reloads of the timed debate. Review the language of illness and revolt events. The historical pandemic flag and Cabinet authority are already in the January 1929 build.
 2. Check the six Westminster cards on screen and capture the missing portraits. Preserve the ordinary picker and Switch Character.
-3. Keep careers playable across an election. ElectionResearch.txt in the project compares the January families to the June ministry. A 40-seat sample reflecting the result needs seven incoming members. Keep displaced families playable outside the voting roll. Avoid a forced party change or automatic player switch.
-4. Test a change to Labour government before adding party factions or another bill. Give ministers distinct powers and preserve the King's legal title.
+3. Check manual saves around the 5 June transfer. Compare the old register and current families. Check outgoing and incoming careers. The election is optional. See Election.txt.
+4. Give members a personal vote on supply and confidence. Explore Liberal support for a minority government before expanding the bill list.
 
 Defer substantial art work until language and event conflicts are addressed and a change of government works through a saved game.
 

@@ -1,4 +1,4 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.26
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.27
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
 
 Start a fresh 1929 test campaign. Open Westminster at the bottom of
@@ -11,9 +11,9 @@ INSTALL ON WINDOWS
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.26.mod and
-   mod\20th_Century_Wars_0.1.26\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.26 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.1.27.mod and
+   mod\20th_Century_Wars_0.1.27\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.1.27 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
 
 CHOOSE A CAREER • 1929
@@ -30,6 +30,11 @@ Charles Cripps         As Lord Parmoor, vote in the upper House.
 Look for the name and role if you see a silhouette. You can still
 select other characters. George V is in Europe Rulers 4. The in-game
 Switch Character button remains available under the usual game rules.
+
+ELECTION • 1929
+Westminster → Election → Review transfer lets you schedule MacDonald's
+government for 5 June. A vote or a regency may delay it. See Election.txt
+and LabourMinistry.txt. Unscheduled campaigns keep the January House.
 
 THE OPPOSITION • 1929
 Play Ramsay MacDonald and open Westminster → Roads. Choose Offer local

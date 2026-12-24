@@ -1,0 +1,48 @@
+﻿c_nf_w20c_return_10 = {
+	color = { 159 57 77 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_return_11 = {
+	color = { 42 83 123 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_return_12 = {
+	color = { 164 73 96 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_return_16 = {
+	color = { 109 58 78 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_return_17 = {
+	color = { 74 111 102 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_return_20 = {
+	color = { 124 59 101 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_return_21 = {
+	color = { 82 121 85 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}

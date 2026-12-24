@@ -1,5 +1,6 @@
 ﻿# The seats are held by the heads of the listed families, not by every
 # unrelated noble family in Britain. The Crown itself has no vote.
+# Each contested group contributes one family per seat in either House of Commons.
 w20c_commons_seat_trigger = {
     OR = {
 		has_title = title:c_nf_w20c_1929_173
@@ -11,18 +12,58 @@ w20c_commons_seat_trigger = {
 		has_title = title:c_nf_w20c_westminster_07
 		has_title = title:c_nf_w20c_westminster_08
 		has_title = title:c_nf_w20c_westminster_09
-		has_title = title:c_nf_w20c_westminster_10
-		has_title = title:c_nf_w20c_westminster_11
-		has_title = title:c_nf_w20c_westminster_12
+		AND = {
+			trigger_if = {
+				limit = { title:e_britannia = { has_variable = w20c_new_house } }
+				OR = {
+					w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_10 }
+					w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_11 }
+					w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_12 }
+				}
+			}
+			trigger_else = {
+				OR = {
+					has_title = title:c_nf_w20c_westminster_10
+					has_title = title:c_nf_w20c_westminster_11
+					has_title = title:c_nf_w20c_westminster_12
+				}
+			}
+		}
 		has_title = title:c_nf_w20c_westminster_13
 		has_title = title:c_nf_w20c_westminster_14
 		has_title = title:c_nf_w20c_westminster_15
-		has_title = title:c_nf_w20c_westminster_16
-		has_title = title:c_nf_w20c_westminster_17
+		AND = {
+			trigger_if = {
+				limit = { title:e_britannia = { has_variable = w20c_new_house } }
+				OR = {
+					w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_16 }
+					w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_17 }
+				}
+			}
+			trigger_else = {
+				OR = {
+					has_title = title:c_nf_w20c_westminster_16
+					has_title = title:c_nf_w20c_westminster_17
+				}
+			}
+		}
 		has_title = title:c_nf_w20c_westminster_18
 		has_title = title:c_nf_w20c_westminster_19
-		has_title = title:c_nf_w20c_westminster_20
-		has_title = title:c_nf_w20c_westminster_21
+		AND = {
+			trigger_if = {
+				limit = { title:e_britannia = { has_variable = w20c_new_house } }
+				OR = {
+					w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_20 }
+					w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_21 }
+				}
+			}
+			trigger_else = {
+				OR = {
+					has_title = title:c_nf_w20c_westminster_20
+					has_title = title:c_nf_w20c_westminster_21
+				}
+			}
+		}
 		has_title = title:c_nf_w20c_1929_158
 		has_title = title:c_nf_w20c_1929_019
 		has_title = title:c_nf_w20c_1929_037

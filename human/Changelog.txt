@@ -1,5 +1,16 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.27 — 24 December 2026
+
+- Westminster → Election offers a voluntary historical handover on
+  5 June. The 30 May result is fixed on this route. Leave it off to
+  continue the January campaign. No character is moved automatically.
+- Seven families join the roll. Their predecessors keep their titles.
+  The two Houses still have 40 seats. Each division retains its own roll.
+- MacDonald chairs a six-person Labour Cabinet and needs support from
+  outside his party. Resignation or defeat can restore Conservative
+  ministers without reversing the election.
+
 0.1.26 — 24 December 2026
 
 - Added a recommended Westminster page to 1 January 1929. Baldwin moved

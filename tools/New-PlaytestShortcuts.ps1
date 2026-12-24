@@ -38,6 +38,22 @@ for ($i = 0; $i -lt $seats.Count; $i++) {
     $filename = "$($row.seat) - $($row.name) ($($row.group)).lnk"
     $starts[(Join-Path $bench $filename)] = $common + " -skip -bookmark=bm_w20c_1929_westminster -play=$key -random_seed=12345"
 }
+# The seven incoming families have careers in January but no vote until the poll.
+$returnedFolder = "$version - Election"
+$incoming = @(Import-Csv -LiteralPath (Join-Path $root 'data/westminster_return_1929.csv') -Encoding UTF8)
+$slots = @('10','11','12','16','17','20','21')
+if ($incoming.Count -ne $slots.Count) { throw "Expected seven incoming families" }
+$null = New-Item -ItemType Directory -Path (Join-Path $folder $returnedFolder) -Force
+for ($i = 0; $i -lt $incoming.Count; $i++) {
+    $row = $incoming[$i]
+    $key = "c_nf_w20c_return_$($slots[$i])"
+    if ($row.seat -ne $slots[$i] -or $row.character_id -ne "13000292$($slots[$i])" -or
+        $row.name.IndexOfAny([IO.Path]::GetInvalidFileNameChars()) -ge 0 -or !$rules.Contains("title:$key")) {
+        throw "Unexpected returning family at $i"
+    }
+    $filename = "$($row.seat) - $($row.name) (Labour).lnk"
+    $starts[(Join-Path $returnedFolder $filename)] = $common + " -skip -bookmark=bm_w20c_1929_westminster -play=$key -random_seed=12345"
+}
 $wsh = New-Object -ComObject WScript.Shell
 foreach ($name in $starts.Keys) {
     $path = Join-Path $folder $name

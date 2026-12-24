@@ -1,0 +1,34 @@
+﻿house_w20c_return_10 = {
+	name = "house_w20c_return_10"
+	dynasty = 1300029210
+}
+
+house_w20c_return_11 = {
+	name = "house_w20c_return_11"
+	dynasty = 1300029211
+}
+
+house_w20c_return_12 = {
+	name = "house_w20c_return_12"
+	dynasty = 1300029212
+}
+
+house_w20c_return_16 = {
+	name = "house_w20c_return_16"
+	dynasty = 1300029216
+}
+
+house_w20c_return_17 = {
+	name = "house_w20c_return_17"
+	dynasty = 1300029217
+}
+
+house_w20c_return_20 = {
+	name = "house_w20c_return_20"
+	dynasty = 1300029220
+}
+
+house_w20c_return_21 = {
+	name = "house_w20c_return_21"
+	dynasty = 1300029221
+}

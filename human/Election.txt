@@ -1,0 +1,50 @@
+﻿THE 1929 GENERAL ELECTION
+
+In the 1929 campaign, open Westminster → Election and review the
+transfer. This is a choice to follow one historical result. The game
+does not simulate a national campaign. Leave the choice alone if you
+want to continue with the January Parliament.
+
+Before 5 June you can schedule the handover or cancel the schedule.
+On 30 May the page shows the national result. From 5 June to the end
+of 1929 you can also choose Form government directly. The sovereign
+or sitting premier can make the choice. In a single-player game where
+both are computer controlled, a parliamentary family can choose it too.
+
+A division already in progress, a confidence challenge, a regency or
+an unavailable candidate can delay the change. If it does not happen
+on 5 June, settle the outstanding question, then use Review transfer
+and Form government before 1930. A missed date is never a second vote.
+
+Who occupies the seats?
+
+January        21 Conservative    8 Labour    3 Liberal
+After return   14 Conservative   15 Labour    3 Liberal
+
+The 32 ordinary MPs have one vote each. The Speaker breaks ties and
+seven peers sit in the Lords. The real Commons had 615 members. The
+smaller sample keeps play focused on named politicians. Numbers on
+the Families page identify slots in the sample, never permanent
+constituencies. Oldham returned two MPs. MacDonald now sits for Seaham
+and Neville Chamberlain for Birmingham Edgbaston.
+
+Bridgeman, Macmillan, Cooper and Inskip are outside the new Commons.
+Ormsby-Gore, Wood and Turnour leave the sample to make room for the
+incoming members. This rotation makes no claim that all seven lost
+at the polls. Their family titles and careers continue. A family
+outside the sample can read the registers but has no parliamentary vote.
+See IncomingFamilies.txt for evidence and the seven incoming careers.
+
+Forming a government
+
+The poll and appointment are separate. The handover brings the
+return and the new Cabinet into play together. George V keeps the
+Crown. See LabourMinistry.txt for ministers. MacDonald has only 15
+ordinary Labour votes including his own. Even unanimous support from
+his bench leaves him two short of 17. Seek support across the aisle.
+
+The transfer ends unvoted promises, offers and appointments. It cannot
+issue a grant, pay for roads, remove a funded county benefit or reopen
+a closed division. The names beside an old vote belong to its original
+roll. Families shows the current roll. Leaving office does not change
+the character you control. Normal CK3 death and succession still apply.

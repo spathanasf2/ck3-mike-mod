@@ -1,0 +1,46 @@
+﻿# Scheduling changes no law, record, seat or ministry. The one dated callback
+# and a manual retry both pass through the same title-level gate.
+w20c_schedule_election_effect = {
+	if = {
+		limit = { w20c_can_schedule_election_trigger = yes }
+		title:e_britannia = { set_variable = { name = w20c_election_requested value = 1 } }
+	}
+}
+w20c_cancel_election_effect = {
+	if = {
+		limit = { w20c_can_cancel_election_trigger = yes }
+		title:e_britannia = { remove_variable = w20c_election_requested }
+	}
+}
+w20c_form_government_effect = {
+	if = {
+		limit = { w20c_can_form_trigger = yes }
+		title:e_britannia = { w20c_election_transfer_effect = yes }
+	}
+}
+
+# Annual deadlines and completed divisions stay with Britannia.
+w20c_election_transfer_effect = {
+	if = {
+		limit = { w20c_election_ready_trigger = yes }
+		w20c_return_members_effect = yes
+		w20c_first_labour_ministry_effect = yes
+	}
+}
+
+w20c_first_labour_ministry_effect = {
+	if = {
+		limit = { has_variable = w20c_new_house NOT = { has_variable = w20c_labour_commissioned } }
+		set_variable = { name = w20c_labour_commissioned value = 1 }
+		if = { limit = { has_variable = w20c_election_requested } remove_variable = w20c_election_requested }
+		if = { limit = { has_variable = w20c_alternate_ministry } remove_variable = w20c_alternate_ministry }
+		set_variable = { name = w20c_labour_ministry value = 1 }
+		if = {
+			limit = { NOT = { has_variable = w20c_ministry_term } }
+			set_variable = { name = w20c_ministry_term value = 1 }
+		}
+		change_variable = { name = w20c_ministry_term add = 1 }
+		w20c_whips_clear_effect = yes
+		holder = { w20c_change_party_cabinet_effect = yes }
+	}
+}

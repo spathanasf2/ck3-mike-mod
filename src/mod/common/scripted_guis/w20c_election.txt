@@ -1,0 +1,47 @@
+﻿w20c_house_new_house = {
+	scope = character
+	is_shown = { title:e_britannia = { has_variable = w20c_new_house } }
+}
+w20c_house_bill_new_house = {
+	scope = character
+	is_shown = { title:e_britannia = { has_variable = w20c_bill_new_house } }
+}
+w20c_house_vote_new_house = {
+	scope = character
+	is_shown = { title:e_britannia = { has_variable = w20c_vote_new_house } }
+}
+w20c_house_motion_new_house = {
+	scope = character
+	is_shown = { title:e_britannia = { has_variable = w20c_motion_new_house } }
+}
+w20c_house_labour = {
+	scope = character
+	is_shown = { title:e_britannia = { has_variable = w20c_labour_ministry } }
+}
+w20c_house_poll_returned = {
+	scope = character
+	is_shown = { current_date >= 1929.5.30 }
+}
+w20c_house_formation_day = {
+	scope = character
+	is_shown = { current_date >= 1929.6.5 }
+}
+w20c_house_election_player = {
+	scope = character
+	is_shown = { w20c_election_player_trigger = yes }
+}
+w20c_house_schedule_election = {
+	scope = character
+	is_valid = { w20c_can_schedule_election_trigger = yes }
+	effect = { w20c_schedule_election_effect = yes }
+}
+w20c_house_cancel_election = {
+	scope = character
+	is_valid = { w20c_can_cancel_election_trigger = yes }
+	effect = { w20c_cancel_election_effect = yes }
+}
+w20c_house_form = {
+	scope = character
+	is_valid = { w20c_can_form_trigger = yes }
+	effect = { w20c_form_government_effect = yes }
+}

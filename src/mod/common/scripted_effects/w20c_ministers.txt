@@ -9,9 +9,9 @@ w20c_appoint_minister_effect = {
 			character:$MEMBER$ ?= {
 				w20c_minister_available_trigger = yes
 				NOT = { has_council_position = $OFFICE$ }
-                # If Westminster chose a successor, leave this portfolio
-                # open for restoration instead of appointing twice.
-                NOT = { title:e_britannia = { has_variable = w20c_saved_$OFFICE$ } }
+				# A saved appointment reserves both the job and its holder.
+				NOT = { title:e_britannia = { has_variable = w20c_saved_$OFFICE$ } }
+				w20c_has_saved_portfolio_trigger = no
 			}
 		}
 		if = {
@@ -26,11 +26,11 @@ w20c_appoint_minister_effect = {
 	}
 }
 
-# Call after the parliamentary term changes. The outgoing premier takes
-# Health in the alternate ministry. The other four appointments survive.
+# Call after the parliamentary term changes. The two Conservative leaders
+# exchange offices. Labour has its own premier and Minister of Health.
 w20c_install_prime_minister_effect = {
 	if = {
-		limit = { w20c_cabinet_owner_trigger = yes }
+		limit = { w20c_cabinet_owner_trigger = yes w20c_labour_cabinet_trigger = no }
 		if = {
 			limit = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
 			w20c_appoint_minister_effect = { OFFICE = w20c_councillor_prime_minister MEMBER = 1300000339 }
@@ -41,17 +41,74 @@ w20c_install_prime_minister_effect = {
 			w20c_appoint_minister_effect = { OFFICE = w20c_councillor_health MEMBER = 1300000339 }
 		}
 	}
+	else_if = {
+		limit = { w20c_cabinet_owner_trigger = yes w20c_labour_cabinet_trigger = yes }
+		w20c_appoint_minister_effect = { OFFICE = w20c_councillor_prime_minister MEMBER = 1300000358 }
+		w20c_appoint_minister_effect = { OFFICE = w20c_councillor_health MEMBER = 1300029212 }
+	}
 }
 
 # Opening Cabinet and royal succession. The regular council keeps its own
 # tasks, eligibility rules and names. Westminster shows the British offices.
 w20c_ministers_install_effect = {
 	if = {
-		limit = { w20c_cabinet_owner_trigger = yes }
+		limit = { w20c_cabinet_owner_trigger = yes w20c_labour_cabinet_trigger = no }
+		w20c_prune_cabinet_effect = yes
 		w20c_install_prime_minister_effect = yes
 		w20c_appoint_minister_effect = { OFFICE = councillor_chancellor MEMBER = 1300019204 } # Foreign Office
 		w20c_appoint_minister_effect = { OFFICE = councillor_steward MEMBER = 1300000394 } # Exchequer
 		w20c_appoint_minister_effect = { OFFICE = councillor_marshal MEMBER = 1300019210 } # Admiralty
 		w20c_appoint_minister_effect = { OFFICE = councillor_spymaster MEMBER = 1300019207 } # Home Office
+		# Bridgeman has no seat in the new House. Hoare is a game choice.
+		if = {
+			limit = { title:e_britannia = { has_variable = w20c_new_house } }
+			w20c_appoint_minister_effect = { OFFICE = councillor_marshal MEMBER = 1300019205 }
+			# Hoare may already have a different saved portfolio.
+			if = {
+				limit = { NOT = { exists = cp:councillor_marshal } }
+				w20c_appoint_minister_effect = { OFFICE = councillor_marshal MEMBER = 1300019208 }
+			}
+		}
+	}
+	else_if = {
+		limit = { w20c_cabinet_owner_trigger = yes w20c_labour_cabinet_trigger = yes }
+		w20c_prune_cabinet_effect = yes
+		w20c_install_prime_minister_effect = yes
+		w20c_appoint_minister_effect = { OFFICE = councillor_chancellor MEMBER = 1300000219 } # Henderson
+		w20c_appoint_minister_effect = { OFFICE = councillor_steward MEMBER = 1300000351 } # Snowden
+		w20c_appoint_minister_effect = { OFFICE = councillor_marshal MEMBER = 1300029211 } # Alexander
+		w20c_appoint_minister_effect = { OFFICE = councillor_spymaster MEMBER = 1300029210 } # Clynes
+	}
+}
+
+# Sovereign scope, after the new roster becomes active. Preserve current,
+# eligible nominations if the existing government continues in office.
+w20c_refresh_elected_cabinet_effect = {
+	if = {
+		limit = {
+			w20c_cabinet_owner_trigger = yes
+			title:e_britannia = { has_variable = w20c_new_house }
+		}
+		w20c_ministers_install_effect = yes
+		w20c_restore_cabinet_effect = yes
+		w20c_commission_premier_effect = yes
+	}
+}
+
+# Sovereign scope after the parliamentary term and governing party change.
+# A new party forms its own Cabinet, including on a Conservative return.
+w20c_change_party_cabinet_effect = {
+	if = {
+		limit = {
+			w20c_cabinet_owner_trigger = yes
+			title:e_britannia = { has_variable = w20c_new_house }
+		}
+		title:e_britannia = {
+			w20c_forget_portfolio_effect = { POST = steward }
+			w20c_forget_portfolio_effect = { POST = chancellor }
+			w20c_forget_portfolio_effect = { POST = marshal }
+			w20c_forget_portfolio_effect = { POST = spymaster }
+		}
+		w20c_refresh_elected_cabinet_effect = yes
 	}
 }

@@ -28,7 +28,7 @@ class WestminsterStartTests(unittest.TestCase):
         self.assertEqual(len(bookmarks._cards(self.pages["bm_w20c_1929_europe_09"])), 4)
         self.assertFalse((MOD / "gui/frontend_bookmarks.gui").exists())
         launch = read(MOD.parents[1] / "tools/New-PlaytestShortcuts.ps1")
-        self.assertEqual(launch.count("-bookmark=" + bookmarks.WESTMINSTER + " "), 2)
+        self.assertEqual(launch.count("-bookmark=" + bookmarks.WESTMINSTER + " "), 3)
         self.assertRegex(launch, r'(?m)Choose a Character\.lnk" = \$common$')
 
     def test_each_career_has_a_history_family_and_first_move(self):

@@ -50,6 +50,10 @@ w20c_member_free_trigger = {
 		limit = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
 		NOT = { has_title = title:c_nf_w20c_1929_139 }
 	}
+	trigger_else_if = {
+		limit = { title:e_britannia = { has_variable = w20c_labour_ministry } }
+		NOT = { has_title = title:c_nf_w20c_1929_158 }
+	}
 	trigger_else = { NOT = { has_title = title:c_nf_w20c_1929_173 } }
 	NOT = { has_title = title:c_nf_w20c_westminster_33 }
 	w20c_member_declared_trigger = no

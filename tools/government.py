@@ -49,7 +49,7 @@ def name(panel, source, key, x, y, width, height=26, font=18):
 LIVE = gui("native_vote")
 
 
-def native_position(panel, source, seat):
+def native_position(panel, source, key):
     from .westminster_laws import select
     def vote(name):
         return (f"GetScriptedGui('w20c_house_native_{name}').IsShown("
@@ -59,10 +59,10 @@ def native_position(panel, source, seat):
     panel.loc("session_free", "Undecided")
     panel.loc("session_forced", "   •   Bound")
     panel.loc("session_empty", "")
-    panel.loc("session_other_"+seat, select(vote("no"), "session_no", "session_free"))
-    label = (select(vote("aye"), "session_yes", "session_other_"+seat)
+    panel.loc("session_other_"+key, select(vote("no"), "session_no", "session_free"))
+    label = (select(vote("aye"), "session_yes", "session_other_"+key)
              + select(vote("bound"), "session_forced", "session_empty"))
-    panel.text(99, 64, 174, "session_"+seat, label, h=25,
+    panel.text(99, 64, 174, "session_"+key, label, h=25,
                when=both(LIVE,source+".IsValid"),
                tip="Live Assembly vote. Use Interactions to see available ways to influence this member.")
 
@@ -84,15 +84,53 @@ def vote_status(panel, row):
                    "position_undecided")
     panel.loc("not_yes_"+seat, value)
     value = select(gui("ayes_"+seat), "position_content" if peer else "position_for", "not_yes_"+seat)
-    if seat in MP or seat in ("01", "02"):
+    if seat in MP or seat in ("01", "02", "22"):
         panel.loc("voluntary_"+seat, value)
-        automatic = {"01": neg(gui("alternate")), "02": gui("alternate")}.get(seat, gui("bound_"+seat))
+        if seat == "01":
+            automatic = both(neg(gui("alternate")), neg(gui("labour")))
+        elif seat == "02":
+            automatic = gui("alternate")
+        elif seat == "22":
+            automatic = f"Or({gui('labour')},{gui('bound_22')})"
+        else:
+            automatic = gui("bound_"+seat)
         value = select(automatic, "position_pledge", "voluntary_"+seat)
     panel.text(99, 64, 174, "position_"+seat, value, h=25, when=show,
                tip="This family's position on the next roads division. Pledges and declarations are binding.")
 
 
+def family_card(panel, n, row, title, when="", *, incoming=False):
+    """Keep the portrait, native vote and Interactions on the same live family head."""
+    from .westminster_laws import select
+    seat = row["seat"]
+    suffix = "_returned" if incoming else ""
+    source = f"GetTitleByKey('{title}').GetHolder"
+    i = n % 10
+    panel.group(451*(i//5), 98*(i%5), 441, 93, when, dark=True)
+    portrait(panel, source)
+    name(panel, source, f"holder_{n}{suffix}", 99, 0, 332, 24)
+    constituency = f"{seat}    {row['constituency']}"
+    moved = {"02": "Birmingham Edgbaston", "22": "Seaham"}
+    if seat in moved:
+        panel.loc("family_first_"+seat, constituency)
+        panel.loc("family_next_"+seat, f"{seat}    {moved[seat]}")
+        constituency = select(gui("new_house"), "family_next_"+seat, "family_first_"+seat)
+    panel.text(99, 23, 330, f"seat_{n}{suffix}", constituency, h=22)
+    panel.text(99, 44, 172, f"party_{n}{suffix}", row["group"], h=22)
+    # Roads declarations resolve by numbered seat. Native votes follow its current holder.
+    vote_status(panel, row)
+    native_position(panel, source, seat+suffix)
+    panel.button(274, 53, 157, "member_menu", "Interactions",
+                 f"ToggleFilteredCharacterInteractionMenu({source},'assembly_interaction')",
+                 valid=both(source+".IsValid", neg(source+".IsLocalPlayer")),
+                 tip="Show available parliamentary actions. Right-click the portrait for all interactions.")
+    panel.end()
+
+
 def family_roll(panel, rows):
+    from .election import new_members
+    incoming = new_members()
+    returned = gui("new_house")
     panel.group(0, 60, 940, 574, FAMILIES)
     panel.text(27, 0, 438, "family_roll", "#high Families#!    •    Roads vote", h=35, font=21, when=both(neg(gui("bill_wait")),neg(LIVE)))
     panel.text(27, 0, 438, "family_closed", "#high Families#!    •    Roads division closed", h=35, font=21, when=both(gui("bill_wait"),neg(LIVE)))
@@ -107,19 +145,12 @@ def family_roll(panel, rows):
         panel.group(24, 43, 892, 486, visible)
         for i, row in enumerate(rows[start:start+10]):
             n = start+i
-            source = f"GetTitleByKey('{seats[n]}').GetHolder"
-            panel.group(451*(i//5), 98*(i%5), 441, 93, dark=True)
-            portrait(panel, source)
-            name(panel, source, f"holder_{n}", 99, 0, 332, 24)
-            panel.text(99, 23, 330, f"seat_{n}", f"{row['seat']}    {row['constituency']}", h=22)
-            panel.text(99, 44, 172, f"party_{n}", row["group"], h=22)
-            vote_status(panel, row)
-            native_position(panel, source, row["seat"])
-            panel.button(274, 53, 157, "member_menu", "Interactions",
-                         f"ToggleFilteredCharacterInteractionMenu({source},'assembly_interaction')",
-                         valid=both(source+".IsValid", neg(source+".IsLocalPlayer")),
-                         tip="Show available parliamentary actions. Right-click the portrait for all interactions.")
-            panel.end()
+            seat = row["seat"]
+            if seat in incoming:
+                family_card(panel, n, row, seats[n], neg(returned))
+                family_card(panel, n, incoming[seat], "c_nf_w20c_return_"+seat, returned, incoming=True)
+            else:
+                family_card(panel, n, row, seats[n])
         panel.end()
     panel.text(27, 532, 890, "family_guide",
                "Use Interactions to lobby or appoint a minister. Change players with Switch Character in the pause menu.",
@@ -199,7 +230,10 @@ def native(tab):
 
 def draw(panel, rows):
     panel.group(0, 0, 940, 648, neg(RECORDS))
-    panel.text(26, 8, 326, "header", "#high British Government#!", h=45, font=27)
+    from . import election
+    panel.text(26, 8, 185, "header", "#high Westminster#!", h=45, font=25)
+    panel.button(208, 15, 141, "general_election", "Election", election.OPEN, election.RESET,
+                 tip="Review the general election and the changing ministry.")
     panel.button(355, 15, 161, "overview", "Overview", HOME)
     panel.button(522, 15, 169, "assembly", "Assembly", *native("assembly"), when=SILK,
                  tip="Open the Assembly. Use the Laws tab for Public accounts.")
@@ -209,4 +243,5 @@ def draw(panel, rows):
                  "GetVariableSystem.Set('w20c_house_page','families')", PAGES)
     overview(panel)
     family_roll(panel, rows)
+    election.draw(panel, rows)
     panel.end()

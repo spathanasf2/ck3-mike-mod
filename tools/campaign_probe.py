@@ -79,7 +79,7 @@ w20c_stage_test = {{
             issues.append(f"Order mismatch or missing {sorted(set(self.expected)-set(observed))}")
         # Only blame the declaring file. Vanilla events triggered by the
         # test may include our scenario further down their call stack.
-        faults = re.findall(r"^(?!\s+file:).*?(?:w20cdebate\.|w20c_(?:debate|trial|reshuffle|hiring|opposition|division_call|mandate|election|statute|declaration|parliament|cabinet|native_vote)|w20ctest\.|w20ccabinet\.).*$",errors,re.M)
+        faults = re.findall(r"^(?!\s+file:).*?(?:w20c(?:election|debate|ministry)\.|w20c_(?:return|debate|labour|minist|constitu|formation|trial|reshuffle|hiring|opposition|division_call|mandate|election|statute|declaration|parliament|cabinet|native_vote)|w20ctest\.|w20ccabinet\.).*$",errors,re.M)
         if faults:
             issues.append("Inspect CK3 errors " + repr(faults[:3]))
         report = dict(release=release, scenario=self.name, without_silk=without_silk,

@@ -3,6 +3,7 @@ from pathlib import Path
 import re
 import unittest
 
+from tests.test_return_ballots import active_calls
 from tools.script import blocks, read, scalar
 from tools.westminster_laws import MP
 
@@ -58,7 +59,7 @@ class LocalHiringTests(unittest.TestCase):
             self.assertIn("is_shown", dict(blocks(self.actions["w20c_house_hiring_" + key])))
 
     def test_only_uncommitted_members_get_new_enactment_odds(self):
-        commons = list(blocks(self.roads["w20c_bill_commons_effect"]))
+        commons = list(active_calls(self.roads["w20c_bill_commons_effect"], "01", returned=False))
         changes = {}
         for pos, (name, args) in enumerate(commons):
             if name != "w20c_bill_pledge_effect":

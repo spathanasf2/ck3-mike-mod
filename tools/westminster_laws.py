@@ -83,7 +83,13 @@ def bindings(rows):
         if i == 33:
             continue  # The Speaker cannot declare a vote.
         for vote in ("ayes", "noes"):
-            crown(f"{vote}_{i:02}", f"w20c_declared_vote_trigger = {{ LIST = w20c_declared_{vote} FAMILY = title:{title} }}")
+            from .election import ROTATED
+            test = f"w20c_declared_vote_trigger = {{ LIST = w20c_declared_{vote} FAMILY = title:{title} }}"
+            if f"{i:02}" in ROTATED:
+                incoming = test.replace(title, f"c_nf_w20c_return_{i:02}")
+                test = ("trigger_if = { limit = { has_variable = w20c_new_house } "+incoming+
+                        " } trigger_else = { "+test+" }")
+            crown(f"{vote}_{i:02}", test)
     return "\n".join(scripts) + "\n"
 
 
@@ -117,11 +123,17 @@ def lobby(panel, row, y):
     enact, repeal, reason = MP[idx]
     pledged = gui("bound_" + idx)
     declared = gui("declared_" + idx)
-    free = both(neg(pledged), neg(declared), gui("bill_ready"))
+    undecided = both(neg(pledged),neg(declared))
+    if idx == "22":
+        undecided = both(undecided,neg(gui("labour")))
+    free = both(undecided,gui("bill_ready"))
     panel.group(24, y, 892, 41, dark=(y-190) % 82 == 0)
+    if idx == "22":
+        panel.text(274,0,593,"minister_aye","#P Government Aye#!   •   The Prime Minister sponsors the bill.",
+                   h=41,when=gui("labour"))
     panel.text(12,0,49,"bench_"+idx,row["group"][:3],h=41,font=15)
     panel.text(65,0,204,"member_"+idx,"#high "+row["name"]+"#!",h=41,font=17,
-               tip=row["group"]+"   •   "+row["constituency"])
+               tip=row["group"]+"   •   "+("Aberavon, then Seaham" if idx == "22" else row["constituency"]))
     panel.loc("enact_"+idx, str(enact)+"%")
     panel.loc("repeal_"+idx, str(repeal)+"%")
     chance = "enact_"+idx
@@ -135,7 +147,7 @@ def lobby(panel, row, y):
         panel.loc(chance,select(hiring.ACCEPTED,"changed_"+idx,"unsettled_"+idx))
     panel.text(274,0,253,"lean_"+idx,
                select(ACT,"repeal_"+idx,chance)+"    "+reason,
-               h=41, when=both(neg(pledged),neg(declared)), tip="Base Aye chance before opinion and preparation. An arrow previews the local hiring proposal. A pledge guarantees an Aye.")
+               h=41, when=undecided, tip="Base Aye chance before opinion and preparation. An arrow previews the local hiring proposal. A pledge guarantees an Aye.")
     panel.text(274,0,253,"secured_"+idx,"#P Pledged Aye#!   "+
                select(equals("pledge_"+idx,2),"hooked","persuaded"), h=41,when=pledged)
     panel.button(534,3,207,"lobby_btn","Lobby · 10 prestige",gui("lobby_"+idx,"Execute"),

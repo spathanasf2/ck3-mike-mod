@@ -24,6 +24,17 @@ w20c_parliament_conservative_trigger = {
 }
 
 w20c_parliament_premier_trigger = {
+	trigger_if = {
+		limit = { title:e_britannia = { has_variable = w20c_labour_ministry } }
+		w20c_hiring_macdonald_trigger = yes
+		title:e_britannia.holder ?= { w20c_parliament_crown_trigger = yes }
+	}
+	trigger_else = {
+		w20c_conservative_office_trigger = yes
+	}
+}
+
+w20c_conservative_office_trigger = {
 	w20c_parliament_conservative_trigger = yes
 	trigger_if = {
 		limit = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
@@ -39,6 +50,7 @@ w20c_parliament_backbench_trigger = {
 
 w20c_parliament_reader_trigger = {
 	OR = {
+		w20c_constituency_family_trigger = yes
 		w20c_elector_trigger = yes
 		w20c_parliament_crown_trigger = yes
 		w20c_parliament_conservative_trigger = yes

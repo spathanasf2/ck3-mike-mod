@@ -7,6 +7,15 @@ w20c_parliament_ministry_effect = {
 		w20c_parliament_alternate_effect = yes
 	}
 	else_if = {
+		limit = { title:e_britannia = { has_variable = w20c_labour_ministry } }
+		character:1300000358 ?= {
+			if = {
+				limit = { is_alive = yes exists = liege w20c_hiring_macdonald_trigger = yes }
+				save_scope_as = proposer
+			}
+		}
+	}
+	else_if = {
 		limit = { game_start_date = 1901.1.1 }
 		character:1300000174 ?= {
 			if = {
@@ -210,6 +219,27 @@ w20c_parliament_vote_effect = {
 				w20c_parliament_bench_effect = { MEMBER = 1300000240 SEATS = 9 BASE = 30 TALLY = w20c_opposition_ayes }
 				w20c_parliament_bench_effect = { MEMBER = 1300000115 SEATS = 4 BASE = 24 TALLY = w20c_other_ayes }
 			}
+			else_if = {
+				limit = { has_variable = w20c_new_house }
+				set_variable = { name = w20c_vote_new_house value = 1 }
+				w20c_division_begin_effect = { PREFIX = w20c_vote LOYAL = 1 DISSENT = 2 }
+				change_variable = { name = w20c_government_ayes add = 1 }
+				if = {
+					limit = { has_variable = w20c_labour_ministry }
+					set_variable = { name = w20c_vote_labour value = 1 }
+					w20c_return_benches_effect = {
+						CON = w20c_opposition_ayes LAB = w20c_government_ayes LIB = w20c_other_ayes
+						CBASE = 18 LBASE = scope:w20c_government_base LIBBASE = 56
+					}
+				}
+				else = {
+					if = { limit = { has_variable = w20c_vote_labour } remove_variable = w20c_vote_labour }
+					w20c_return_benches_effect = {
+						CON = w20c_government_ayes LAB = w20c_opposition_ayes LIB = w20c_other_ayes
+						CBASE = scope:w20c_government_base LBASE = 22 LIBBASE = 32
+					}
+				}
+			}
 			else = {
 				# Conservatives (including the PM), Labour, Liberals and others.
 				w20c_division_begin_effect = { PREFIX = w20c_vote LOYAL = 1 DISSENT = 2 }
@@ -263,10 +293,22 @@ w20c_parliament_check_defeat_effect = {
 	}
 }
 
-# Title scope. No elections or title transfers. The majority may ask its
-# earlier leader to return on a later defeat. Reopens no financial authority.
+# After a Labour resignation or defeat, try a Conservative ministry
+# in the elected House. Keep the division, family titles and deadlines.
 w20c_parliament_replace_effect = {
 	if = {
+		limit = { has_variable = w20c_labour_ministry }
+		remove_variable = w20c_labour_ministry
+		if = {
+			limit = {
+				NOT = { character:1300000373 ?= { w20c_parliament_conservative_trigger = yes } }
+				character:1300000339 ?= { w20c_parliament_conservative_trigger = yes }
+			}
+			set_variable = { name = w20c_alternate_ministry value = 1 }
+		}
+		save_scope_value_as = { name = w20c_party_changed value = yes }
+	}
+	else_if = {
 		limit = { has_variable = w20c_alternate_ministry }
 		remove_variable = w20c_alternate_ministry
 	}
@@ -280,8 +322,15 @@ w20c_parliament_replace_effect = {
 		limit = { game_start_date = 1929.1.1 }
 		w20c_end_debate_effect = yes
 		holder = {
-			w20c_install_prime_minister_effect = yes
-			w20c_commission_premier_effect = yes
+			if = {
+				limit = { exists = scope:w20c_party_changed }
+				w20c_change_party_cabinet_effect = yes
+				clear_saved_scope = w20c_party_changed
+			}
+			else = {
+				w20c_install_prime_minister_effect = yes
+				w20c_commission_premier_effect = yes
+			}
 		}
 		w20c_whips_clear_effect = yes # Commitments belong to the outgoing ministry.
 		set_variable = { name = w20c_resignation_closed value = 1 years = 1 }
@@ -337,9 +386,28 @@ w20c_parliament_challenge_effect = {
 			else = {
 				w20c_division_begin_effect = { PREFIX = w20c_motion LOYAL = 2 DISSENT = 1 }
 				change_variable = { name = w20c_confidence_noes add = 1 }
-				w20c_parliament_bench_effect = { MEMBER = 1300000394 SEATS = 20 BASE = 74 TALLY = w20c_confidence_noes }
-				w20c_parliament_bench_effect = { MEMBER = 1300000358 SEATS = 8 BASE = 8 TALLY = w20c_confidence_noes }
-				w20c_parliament_bench_effect = { MEMBER = 1300000240 SEATS = 3 BASE = 15 TALLY = w20c_confidence_noes }
+				if = {
+					limit = { has_variable = w20c_new_house }
+					set_variable = { name = w20c_motion_new_house value = 1 }
+					if = {
+						limit = { has_variable = w20c_labour_ministry }
+						w20c_return_benches_effect = {
+							CON = w20c_confidence_noes LAB = w20c_confidence_noes LIB = w20c_confidence_noes
+							CBASE = 8 LBASE = 88 LIBBASE = 52
+						}
+					}
+					else = {
+						w20c_return_benches_effect = {
+							CON = w20c_confidence_noes LAB = w20c_confidence_noes LIB = w20c_confidence_noes
+							CBASE = 86 LBASE = 8 LIBBASE = 30
+						}
+					}
+				}
+				else = {
+					w20c_parliament_bench_effect = { MEMBER = 1300000394 SEATS = 20 BASE = 74 TALLY = w20c_confidence_noes }
+					w20c_parliament_bench_effect = { MEMBER = 1300000358 SEATS = 8 BASE = 8 TALLY = w20c_confidence_noes }
+					w20c_parliament_bench_effect = { MEMBER = 1300000240 SEATS = 3 BASE = 15 TALLY = w20c_confidence_noes }
+				}
 				if = {
 					limit = { var:w20c_confidence_noes = 16 }
 					set_variable = { name = w20c_motion_33 value = 2 }

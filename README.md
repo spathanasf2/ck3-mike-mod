@@ -3,7 +3,8 @@
 CK3 conversion for 1 January 1901 and 1 January 1929. This checkout targets
 CK3 1.21.2 with Roads to Power. Add Silk & Silver for Assembly laws and decrees.
 
-For **0.1.26**, choose **New Game → 1929 → Westminster**.
+For **0.1.27**, choose **New Game → 1929 → Westminster**.
+Open **Westminster → Election** for the [optional June handover](human/Election.txt).
 Try **Stanley Baldwin** for the Cabinet or **Ramsay MacDonald** to
 negotiate from opposition. Baldwin moved here from Europe Rulers 9.
 Open **Westminster** at the bottom of the map. Use **Families → Interactions**
@@ -72,6 +73,11 @@ python -m tools.debate_probe --game "$game" --case member
 python -m tools.debate_probe --game "$game" --case reload
 python -m tools.debate_probe --game "$game" --case confidence
 python -m tools.debate_probe --game "$game" --case handover
+python -m tools.return_probe --game "$game"
+python -m tools.labour_cabinet_probe --game "$game"
+python -m tools.election_probe --game "$game" --case calendar
+python -m tools.election_probe --game "$game" --case votes
+python -m tools.election_probe --game "$game" --case continuity
 python -m tools.portfolio_probe --game "$game"
 python -m tools.ministry_probe --game "$game"
 python -m tools.elector_probe --game "$game"

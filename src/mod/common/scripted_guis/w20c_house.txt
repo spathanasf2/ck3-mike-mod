@@ -22,6 +22,10 @@ w20c_house_acting = {
             limit = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
             NOT = { character:1300000339 = { w20c_parliament_member_trigger = yes } }
         }
+        trigger_else_if = {
+            limit = { title:e_britannia = { has_variable = w20c_labour_ministry } }
+            NOT = { character:1300000358 = { w20c_hiring_macdonald_trigger = yes } }
+        }
         trigger_else = { NOT = { character:1300000373 = { w20c_parliament_member_trigger = yes } } }
     }
 }

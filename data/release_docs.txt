@@ -8,10 +8,13 @@ Conflicts.txt
 ConsolidationManifest.txt
 CountyChecks.csv
 Debate.txt
+Election.txt
 ElectorFamilies.txt
 Events.txt
 HabsburgRomanovFamilies.txt
 MapChanges.txt
+IncomingFamilies.txt
+LabourMinistry.txt
 LocalHiring.txt
 Ministers.txt
 Nations01.txt

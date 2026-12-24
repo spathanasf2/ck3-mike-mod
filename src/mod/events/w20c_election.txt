@@ -1,0 +1,8 @@
+﻿namespace = w20celection
+
+w20celection.1 = {
+	type = character_event
+	hidden = yes
+	trigger = { title:e_britannia = { has_variable = w20c_election_requested } }
+	immediate = { title:e_britannia = { w20c_election_transfer_effect = yes } }
+}

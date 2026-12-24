@@ -14,6 +14,7 @@ w20c_pledge_available_trigger = {
 	exists = character:$MEMBER$
 	character:$MEMBER$ ?= {
 		w20c_mp_$SEAT$_trigger = yes
+		w20c_parliament_premier_trigger = no
 		w20c_parliament_member_trigger = yes
 		w20c_member_declared_trigger = no
 	}

@@ -1,0 +1,25 @@
+﻿# Title scope. Keep both registers in seat order as the seven new MPs
+# take their places. Seat 22 votes with a Labour government automatically.
+w20c_return_benches_effect = {
+	if = {
+		limit = { has_variable = w20c_labour_ministry }
+		w20c_parliament_bench_effect = { MEMBER = 1300000394 SEATS = 9 BASE = $CBASE$ TALLY = $CON$ }
+	}
+	else = {
+		w20c_parliament_bench_effect = { MEMBER = 1300000394 SEATS = 8 BASE = $CBASE$ TALLY = $CON$ }
+	}
+	w20c_parliament_bench_effect = { MEMBER = 1300000351 SEATS = 3 BASE = $LBASE$ TALLY = $LAB$ }
+	w20c_parliament_bench_effect = { MEMBER = 1300000394 SEATS = 3 BASE = $CBASE$ TALLY = $CON$ }
+	w20c_parliament_bench_effect = { MEMBER = 1300000351 SEATS = 2 BASE = $LBASE$ TALLY = $LAB$ }
+	w20c_parliament_bench_effect = { MEMBER = 1300000394 SEATS = 2 BASE = $CBASE$ TALLY = $CON$ }
+	w20c_parliament_bench_effect = { MEMBER = 1300000351 SEATS = 2 BASE = $LBASE$ TALLY = $LAB$ }
+	if = {
+		limit = { has_variable = w20c_labour_ministry }
+		save_scope_value_as = { name = w20c_division_cursor value = 23 }
+		w20c_parliament_bench_effect = { MEMBER = 1300000351 SEATS = 7 BASE = $LBASE$ TALLY = $LAB$ }
+	}
+	else = {
+		w20c_parliament_bench_effect = { MEMBER = 1300000351 SEATS = 8 BASE = $LBASE$ TALLY = $LAB$ }
+	}
+	w20c_parliament_bench_effect = { MEMBER = 1300000240 SEATS = 3 BASE = $LIBBASE$ TALLY = $LIB$ }
+}

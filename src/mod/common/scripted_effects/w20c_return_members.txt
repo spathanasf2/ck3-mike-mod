@@ -1,0 +1,14 @@
+﻿# Title scope. The election caller settles pending business before seating MPs.
+# CK3 refreshes the Assembly on the sovereign after the title changes its roll.
+w20c_return_members_effect = {
+    if = {
+        limit = {
+            this = title:e_britannia
+            game_start_date = 1929.1.1
+            NOT = { has_variable = w20c_new_house }
+            holder = { ongoing_voting_session = no }
+        }
+        set_variable = { name = w20c_new_house value = 1 }
+        holder = { update_assembly = yes }
+    }
+}

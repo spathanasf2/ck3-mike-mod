@@ -10,12 +10,40 @@ w20c_can_reshuffle_trigger = {
 }
 
 w20c_eligible_minister_trigger = {
+    is_alive = yes
+    exists = liege
     w20c_elector_trigger = yes
     w20c_minister_available_trigger = yes
     is_ceremonial_liege = no
     is_imprisoned = no
     NOT = { has_title = title:c_nf_w20c_westminster_33 }
     w20c_parliament_conservative_trigger = no
+    w20c_parliament_premier_trigger = no
+    NAND = {
+        w20c_labour_cabinet_trigger = yes
+        this = character:1300029212
+    }
+}
+
+# An existing portfolio reserves its holder when the Crown changes hands.
+w20c_has_saved_portfolio_trigger = {
+    title:e_britannia = {
+        OR = {
+            var:w20c_saved_councillor_steward ?= prev
+            var:w20c_saved_councillor_chancellor ?= prev
+            var:w20c_saved_councillor_marshal ?= prev
+            var:w20c_saved_councillor_spymaster ?= prev
+        }
+    }
+}
+
+# Title scope. Recheck the actual person and office before restoring them.
+w20c_saved_portfolio_valid_trigger = {
+    exists = var:w20c_saved_councillor_$POST$
+    var:w20c_saved_councillor_$POST$ ?= {
+        w20c_eligible_minister_trigger = yes
+        can_be_$POST$_trigger = { COURT_OWNER = title:e_britannia.holder }
+    }
 }
 
 w20c_cabinet_candidate_trigger = {
@@ -32,6 +60,13 @@ w20c_cabinet_candidate_trigger = {
 w20c_reshuffle_choice_trigger = {
     w20c_can_reshuffle_trigger = yes
     w20c_parliament_same_term_trigger = yes
+    exists = scope:w20c_review_house
+    trigger_if = {
+        limit = { title:e_britannia = { has_variable = w20c_new_house } }
+        scope:w20c_review_house = 2
+    }
+    trigger_else = { scope:w20c_review_house = 1 }
+    exists = scope:w20c_nominee
     scope:w20c_nominee ?= {
         w20c_cabinet_candidate_trigger = yes
         can_be_$POST$_trigger = { COURT_OWNER = title:e_britannia.holder }

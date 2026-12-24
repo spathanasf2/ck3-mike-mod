@@ -5,6 +5,7 @@ import re
 import unittest
 from pathlib import Path
 
+from tests.test_return_ballots import active_calls
 from tools.script import blocks, read, scalar
 from tools.westminster_laws import MP
 
@@ -45,22 +46,27 @@ class StatuteTests(unittest.TestCase):
         roster = list(csv.DictReader(read(ROOT / "data/westminster_1929.csv").splitlines()))
         commons = self.effects["w20c_bill_commons_effect"]
         self.assertIn("name = w20c_bill_ayes value = 1", commons)
-        self.assertIn("has_variable = w20c_alternate_ministry", dict(blocks(commons))["if"])
-        for branch, pm, other in (("if", "02", "01"), ("else", "01", "02")):
-            body = dict(blocks(commons))[branch]
-            self.assertIn(f"name = w20c_bill_{pm} value = 1", body)
-            self.assertIn(f"SEAT = w20c_bill_{other} TALLY = w20c_bill_ayes", body)
+        for pm in ("01", "02"):
+            with self.subTest(pm=pm):
+                self.check_opening_commons(commons, roster, pm)
+        lords = dict(blocks(self.effects["w20c_bill_lords_effect"]))["if"]
+        self.assertIn("var:w20c_bill_ayes > 16", dict(blocks(lords))["limit"])
+        self.assertEqual([r["seat"] for r in roster[33:]],
+                         re.findall(r"SEAT = w20c_bill_(\d+) TALLY = w20c_bill_contents", lords))
+
+    def check_opening_commons(self, commons, roster, pm):
         bench = None
         bases = None
         parties = {"Conservative": ("1300000394", "68"), "Labour": ("1300000358", "20"),
                    "Liberal": ("1300000240", "34")}
         seats = []
-        for key, body in blocks(commons):
+        fixed = []
+        for key, body in active_calls(commons, pm, returned=False):
             if key == "w20c_bill_bench_effect":
                 bench = scalar(body, "MEMBER")
                 bases = (scalar(body, "BASE"), scalar(body, "REPEAL"))
-            elif key in ("if", "else"):
-                self.assertEqual(("68", "68"), bases)
+            elif key == "set_variable" and scalar(body, "name") != "w20c_bill_ayes":
+                fixed.append((scalar(body, "name"), scalar(body, "value")))
             elif key in ("w20c_bill_ballot_effect", "w20c_bill_pledge_effect"):
                 seat = scalar(body, "SEAT").removeprefix("w20c_bill_")
                 member = roster[int(seat)-1]
@@ -75,11 +81,8 @@ class StatuteTests(unittest.TestCase):
                     self.assertEqual((base, base), bases)
                     self.assertEqual("w20c_bill_ayes", scalar(body, "TALLY"))
                 seats.append(seat)
-        self.assertEqual([r["seat"] for r in roster[2:32]], seats)
-        lords = dict(blocks(self.effects["w20c_bill_lords_effect"]))["if"]
-        self.assertIn("var:w20c_bill_ayes > 16", dict(blocks(lords))["limit"])
-        self.assertEqual([r["seat"] for r in roster[33:]],
-                         re.findall(r"SEAT = w20c_bill_(\d+) TALLY = w20c_bill_contents", lords))
+        self.assertEqual([("w20c_bill_" + pm, "1")], fixed)
+        self.assertEqual([r["seat"] for r in roster[:32] if r["seat"] != pm], seats)
 
     def test_one_declaration_draw_or_pledge(self):
         bench = self.effects["w20c_bill_bench_effect"]

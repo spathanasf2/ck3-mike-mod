@@ -1,0 +1,133 @@
+﻿# All fourteen rotating families can consult the record, including when
+# they have no vote. Political access is separate from the electoral roll.
+w20c_constituency_family_trigger = {
+	game_start_date = 1929.1.1
+	exists = liege
+	liege = title:e_britannia.holder
+	OR = {
+		has_title = title:c_nf_w20c_westminster_10
+		has_title = title:c_nf_w20c_westminster_11
+		has_title = title:c_nf_w20c_westminster_12
+		has_title = title:c_nf_w20c_westminster_16
+		has_title = title:c_nf_w20c_westminster_17
+		has_title = title:c_nf_w20c_westminster_20
+		has_title = title:c_nf_w20c_westminster_21
+		has_title = title:c_nf_w20c_return_10
+		has_title = title:c_nf_w20c_return_11
+		has_title = title:c_nf_w20c_return_12
+		has_title = title:c_nf_w20c_return_16
+		has_title = title:c_nf_w20c_return_17
+		has_title = title:c_nf_w20c_return_20
+		has_title = title:c_nf_w20c_return_21
+	}
+}
+
+# The player may opt into the historical route. In a member's solo game
+# the AI Crown and ministry allow the same choice from the Election tab.
+w20c_election_player_trigger = {
+	is_ai = no
+	game_start_date = 1929.1.1
+	current_date < 1930.1.1
+	w20c_parliament_reader_trigger = yes
+	is_imprisoned = no
+	title:e_britannia = { NOT = { has_variable = w20c_new_house } }
+	OR = {
+		w20c_parliament_executive_trigger = yes
+		AND = {
+			title:e_britannia.holder = { is_ai = yes }
+			NOR = {
+				character:1300000373 ?= { is_ai = no w20c_parliament_premier_trigger = yes }
+				character:1300000339 ?= { is_ai = no w20c_parliament_premier_trigger = yes }
+			}
+		}
+	}
+}
+
+w20c_can_schedule_election_trigger = {
+	w20c_election_player_trigger = yes
+	current_date < 1929.6.5
+	title:e_britannia = { NOT = { has_variable = w20c_election_requested } }
+}
+
+w20c_can_cancel_election_trigger = {
+	w20c_election_player_trigger = yes
+	title:e_britannia = { has_variable = w20c_election_requested }
+}
+
+# Title scope. A vote already on the floor or an unresolved challenge
+# postpones formation. Respect ordinary regencies, even in June.
+w20c_election_clear_trigger = {
+	game_start_date = 1929.1.1
+	this = title:e_britannia
+	NOR = {
+		has_variable = w20c_new_house
+		has_variable = w20c_confidence_pending
+		has_variable = w20c_debate_id
+	}
+	exists = holder
+	holder = {
+		w20c_parliament_crown_trigger = yes
+		is_adult = yes
+		is_incapable = no
+		is_imprisoned = no
+		OR = { has_active_diarchy = no has_diarchy_type = w20c_premiership }
+		ongoing_voting_session = no
+	}
+}
+
+w20c_election_candidates_trigger = {
+	character:1300000358 ?= {
+		w20c_parliament_member_trigger = yes
+		w20c_elector_trigger = yes
+		w20c_mp_22_trigger = yes
+		is_adult = yes
+		is_incapable = no
+	}
+	character:1300029210 ?= {
+		w20c_parliament_member_trigger = yes
+		liege = title:e_britannia.holder
+		has_title = title:c_nf_w20c_return_10
+	}
+	character:1300029211 ?= {
+		w20c_parliament_member_trigger = yes
+		liege = title:e_britannia.holder
+		has_title = title:c_nf_w20c_return_11
+	}
+	character:1300029212 ?= {
+		w20c_parliament_member_trigger = yes
+		liege = title:e_britannia.holder
+		has_title = title:c_nf_w20c_return_12
+	}
+	character:1300029216 ?= {
+		w20c_parliament_member_trigger = yes
+		liege = title:e_britannia.holder
+		has_title = title:c_nf_w20c_return_16
+	}
+	character:1300029217 ?= {
+		w20c_parliament_member_trigger = yes
+		liege = title:e_britannia.holder
+		has_title = title:c_nf_w20c_return_17
+	}
+	character:1300029220 ?= {
+		w20c_parliament_member_trigger = yes
+		liege = title:e_britannia.holder
+		has_title = title:c_nf_w20c_return_20
+	}
+	character:1300029221 ?= {
+		w20c_parliament_member_trigger = yes
+		liege = title:e_britannia.holder
+		has_title = title:c_nf_w20c_return_21
+	}
+}
+
+w20c_election_ready_trigger = {
+	current_date >= 1929.6.5
+	current_date < 1930.1.1
+	w20c_election_clear_trigger = yes
+	w20c_election_candidates_trigger = yes
+}
+
+w20c_can_form_trigger = {
+	w20c_election_player_trigger = yes
+	title:e_britannia = { w20c_election_ready_trigger = yes }
+}

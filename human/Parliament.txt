@@ -1,5 +1,5 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • THE PRIME MINISTER • 0.1.26
+WESTMINSTER • THE PRIME MINISTER • 0.1.27
 
 Who governs Britain?
 
@@ -23,6 +23,11 @@ ordinary illness and unrest in place. The minimum level blocks the
 authority condition for the medieval liberty demand. The change adds
 no permission to revoke titles or retract vassals. It has no effect on
 Victoria in 1901.
+
+The optional historical route replaces the January roster on formation
+of the June ministry. See Election.txt for timing, LabourMinistry.txt
+for the Cabinet and IncomingFamilies.txt for biographies. All January
+bench figures below describe the opening House.
 
 Which voting rules apply?
 
