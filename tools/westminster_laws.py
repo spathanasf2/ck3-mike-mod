@@ -1,4 +1,5 @@
 """The Laws tab and its restricted CK3 actions. The vote lives on the Crown."""
+from . import hiring
 from .westminster import LAWS, TITLE, both, choose, equals, gui, neg, value
 
 # Simulated voting motives and starting chances. Tests check these values against
@@ -96,9 +97,11 @@ def until(key):
 
 def order(panel, x, y):
     active = both(ACT, neg(gui("works")))
-    panel.button(x, y, 245, "order_pay", "Order works · 20 gold", gui("order", "Execute"),
+    panel.loc("standard_order", "Order works · 20 gold")
+    panel.loc("local_order", "Local order · 25 gold")
+    panel.button(x, y, 245, "order_pay", select(hiring.DUE, "local_order", "standard_order"), gui("order", "Execute"),
                  when=both(active,gui("premier")), valid=gui("order","IsValid"),
-                 tip="Spend 20 Crown gold now. Requires British control of Middlesex and a settled ministry. One order per year.")
+                 tip="Spend Crown gold on one year of Middlesex works. Local hiring adds 5 gold and 10 popular opinion on the first order.")
     panel.text(x, y, 245, "order_reader", "Orders require the premier", when=both(active,neg(gui("premier"))),
                h=34, align="center")
     panel.text(x-38, y, 290, "funded", "#P Funded#! until " + until("order_closed"),
@@ -117,9 +120,18 @@ def lobby(panel, row, y):
                tip=row["group"]+"   •   "+row["constituency"])
     panel.loc("enact_"+idx, str(enact)+"%")
     panel.loc("repeal_"+idx, str(repeal)+"%")
+    chance = "enact_"+idx
+    if idx in hiring.IMPACT:
+        result = hiring.IMPACT[idx]
+        color = "#P" if result > enact else "#N"
+        panel.loc("changed_"+idx, f"{color} {result}%#!")
+        panel.loc("preview_"+idx, f"{enact} → {color} {result}%#!")
+        panel.loc("unsettled_"+idx,select(hiring.PENDING,"preview_"+idx,"enact_"+idx))
+        chance = "proposal_"+idx
+        panel.loc(chance,select(hiring.ACCEPTED,"changed_"+idx,"unsettled_"+idx))
     panel.text(274,0,253,"lean_"+idx,
-               select(ACT,"repeal_"+idx,"enact_"+idx)+"    "+reason,
-               h=41, when=both(neg(pledged),neg(declared)), tip="Chance of an Aye before ministerial preparation and opinion. This MP is undecided. A pledge guarantees an Aye.")
+               select(ACT,"repeal_"+idx,chance)+"    "+reason,
+               h=41, when=both(neg(pledged),neg(declared)), tip="Base Aye chance before opinion and preparation. An arrow previews the local hiring proposal. A pledge guarantees an Aye.")
     panel.text(274,0,253,"secured_"+idx,"#P Pledged Aye#!   "+
                select(equals("pledge_"+idx,2),"hooked","persuaded"), h=41,when=pledged)
     panel.button(534,3,207,"lobby_btn","Lobby · 10 prestige",gui("lobby_"+idx,"Execute"),
@@ -143,7 +155,9 @@ def business(panel, rows):
     panel.text(12,2,565,"bill_title","#high "+select(ACT,"repeal_title","enact_title")+"#!",h=33,font=21)
     panel.loc("enact_info","Authorises 20-gold road orders in Middlesex. Each adds 20% to prosperity growth for one year.")
     panel.loc("repeal_info","Repeal stops new orders. Existing Middlesex works keep their 20% prosperity growth bonus.")
-    panel.text(12,35,866,"law_info",select(ACT,"repeal_info","enact_info"),h=30,font=16)
+    panel.loc("amended_info","First order costs 25 gold for one year of +10 popular opinion and +20% prosperity growth.")
+    panel.loc("first_price",select(hiring.ACCEPTED,"amended_info","enact_info"))
+    panel.text(12,35,866,"law_info",select(ACT,"repeal_info","first_price"),h=30,font=16)
     order(panel,634,2)
     panel.end()
 
@@ -161,8 +175,7 @@ def business(panel, rows):
     panel.loc("persuaded","Lobbied")
     for i, idx in enumerate(MP):
         lobby(panel, rows[int(idx)-1], 190 + i*41)
-    panel.text(35,522,875,"why","Undeclared, unpledged MPs can vote either way. Silk & Silver adjusts the odds for opinion and preparation.",h=26)
-    panel.text(35,549,875,"terms","Your prestige or a hook guarantees one Aye. A new ministry ends all pledges without a refund.",h=26)
+    hiring.negotiation(panel)
     panel.group(24,583,892,50,dark=True)
     ready = gui("bill_ready")
     panel.button(10,8,210,"review_law","Review division","GetVariableSystem.Set('w20c_house_review','yes')",
@@ -199,7 +212,9 @@ def record(panel, rows):
     panel.group(24,57,892,48,dark=True)
     panel.loc("adopted","#P Passed#!")
     panel.loc("blocked","#N Failed#!")
-    panel.loc("roads_bill","Road Improvement Bill")
+    panel.loc("base_bill","Road Improvement Bill")
+    panel.loc("local_bill","Roads   •   Local hiring")
+    panel.loc("roads_bill",select(gui("hiring_last"),"local_bill","base_bill"))
     panel.loc("repeal_vote","Roads repeal")
     panel.loc("lords_totals","#P "+count("bill_contents")+"#! / #N "+count("bill_not_contents")+"#!")
     panel.text(12,0,870,"last_law","#high "+select(equals("bill_repeal",1),"repeal_vote","roads_bill")+
@@ -218,7 +233,13 @@ def record(panel, rows):
     panel.group(24,583,892,50,dark=True)
     panel.loc("act_on","#P Act in force#!   •   Middlesex orders grant +20% prosperity growth for one year.")
     panel.loc("act_off","No Act in force   •   New road orders are unavailable.")
-    panel.text(12,0,600,"status_law",select(ACT,"act_on","act_off"),h=25,font=16)
+    panel.loc("local_due","First order   •   25 gold buys +10 popular opinion and +20% growth.")
+    panel.loc("local_active","#P Local works#!   •   +10 opinion and +20% growth in Middlesex.")
+    panel.loc("local_repealed","Act repealed   •   Local works continue until expiry.")
+    panel.loc("base_result",select(ACT,"act_on","act_off"))
+    panel.loc("active_result",select(ACT,"local_active","local_repealed"))
+    panel.loc("order_result",select(hiring.ACTIVE,"active_result","base_result"))
+    panel.text(12,0,600,"status_law",select(hiring.DUE,"local_due","order_result"),h=25,font=16)
     panel.text(12,24,585,"next_bill","Next bill   #high "+until("bill_closed")+"#!",h=24,when=WAIT)
     panel.button(638,8,238,"back_law","Back to bill",BACK,when=neg(WAIT))
     panel.group(0,0,892,50,WAIT)

@@ -1,0 +1,45 @@
+﻿# Human actor scope. One answer per bill. These actions leave every
+# declaration, paid pledge and hook exactly as it was.
+w20c_hiring_offer_effect = {
+	if = {
+		limit = { w20c_can_offer_hiring_trigger = yes }
+		title:e_britannia = { set_variable = { name = w20c_hiring_offer value = 1 } }
+	}
+}
+w20c_hiring_accept_effect = {
+	if = {
+		limit = { w20c_can_accept_hiring_trigger = yes }
+		title:e_britannia = { set_variable = { name = w20c_hiring_offer value = 2 } }
+	}
+}
+w20c_hiring_reject_effect = {
+	if = {
+		limit = { w20c_can_reject_hiring_trigger = yes }
+		title:e_britannia = { set_variable = { name = w20c_hiring_offer value = 3 } }
+	}
+}
+
+# Title scope after the division. By now a successful enactment has already
+# set w20c_roads_act, so use the recorded proposal and result. An unsuccessful
+# repeal leaves any outstanding obligation in place.
+w20c_hiring_record_effect = {
+	if = {
+		limit = { has_variable = w20c_hiring_last }
+		remove_variable = w20c_hiring_last
+	}
+	if = {
+		limit = { var:w20c_bill_repeal = 1 }
+		if = {
+			limit = { var:w20c_bill_passed = 1 has_variable = w20c_hiring_due }
+			remove_variable = w20c_hiring_due
+		}
+	}
+	else_if = {
+		limit = { has_variable = w20c_hiring_offer var:w20c_hiring_offer = 2 }
+		set_variable = { name = w20c_hiring_last value = 1 }
+		if = {
+			limit = { var:w20c_bill_passed = 1 }
+			set_variable = { name = w20c_hiring_due value = 1 }
+		}
+	}
+}

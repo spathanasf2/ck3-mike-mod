@@ -16,7 +16,13 @@ w20c_order_open_trigger = {
 		has_variable = w20c_roads_act
 		NOT = { has_variable = w20c_confidence_pending }
 		NOT = { has_variable = w20c_order_closed }
-		holder = { gold >= 20 }
+		holder = {
+			trigger_if = {
+				limit = { title:e_britannia = { has_variable = w20c_hiring_due } }
+				gold >= 25
+			}
+			trigger_else = { gold >= 20 }
+		}
 	}
 	title:c_middlesex = {
 		exists = holder

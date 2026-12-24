@@ -36,6 +36,20 @@ class LawsTabTests(unittest.TestCase):
                 self.assertIn(f"w20c_{action}_effect", handler)
         self.assertEqual(target, {"03", "22", "23", "24", "25", "26", "27", "30"})
 
+    def test_hiring_preview_matches_the_executable_vote(self):
+        for seat, (base, _, _) in laws.MP.items():
+            match = re.search(rf"SEAT = w20c_bill_{seat} [^}}]+HIRING = (\d+)", self.effects)
+            self.assertIsNotNone(match)
+            hiring = int(match[1])
+            if hiring == base:
+                self.assertNotIn(f"w20c_house_preview_{seat}:", self.labels)
+                continue
+            color = "#P" if hiring > base else "#N"
+            self.assertIn(f'w20c_house_preview_{seat}:0 "{base} → {color} {hiring}%#!"', self.labels)
+            self.assertIn(f'w20c_house_changed_{seat}:0 "{color} {hiring}%#!"', self.labels)
+        self.assertIn("Local order · 25 gold", self.labels)
+        self.assertIn("First order costs 25 gold", self.labels)
+
     def test_every_action_rechecks_authority(self):
         handlers = [body for body in self.guards.values() if "is_valid" in body]
         self.assertEqual(len(handlers), 18)

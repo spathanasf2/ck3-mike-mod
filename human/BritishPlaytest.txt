@@ -1,4 +1,21 @@
-﻿British realm playtest • 0.1.23
+﻿British realm playtest • 0.1.24
+
+Try this as Stanley Baldwin in a fresh 1929 game.
+
+1. Open Westminster → Roads. Lobby Churchill before choosing Hear
+   MacDonald. His Aye should stay pledged while four other rows show
+   arrows. Check that each percentage and reason fits beside the name.
+2. Accept the clause. Compare the new chances with LocalHiring.txt.
+   Try Review division, then Call division. A defeat should leave the
+   clause on the division record and disable orders.
+3. If both Houses agree, look for Local order · 25 gold. Save, reload
+   and place one order. Inspect both modifiers in Middlesex. Reload
+   after paying and check that the button stays unavailable.
+4. In a fresh start try rejecting the offer. No second proposal should
+   appear. If the ordinary bill passes, the price should be 20 gold.
+
+Earlier checks
+British realm playtest • 0.1.23
 
 Start 0.1.23 as Stanley Baldwin and pause on 1 January 1929.
 Open Westminster → Families → 11–20. Find Robert Horne in seat 18.

@@ -1,5 +1,5 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • THE PRIME MINISTER • 0.1.23
+WESTMINSTER • THE PRIME MINISTER • 0.1.24
 
 Who governs Britain?
 
@@ -57,6 +57,11 @@ the government issue orders for works in Middlesex. Once the Act is in
 force, the next proposal is repeal. Parliament can consider the question
 once a year, regardless of the outcome. The supply vote has its own clock.
 
+Before enactment, choose Hear MacDonald to consider a local hiring
+clause. As MacDonald choose Offer local hiring. Arrows preview changes
+to five starting chances. LocalHiring.txt lists them. No pledge or
+declaration changes when the government accepts his terms.
+
 Lobbying before the division
 
 The premier supplies one Aye. Eight named MPs will negotiate. Any seat
@@ -102,7 +107,8 @@ Seventeen Commons Ayes send the bill to the Lords. A 16–16 tie brings a
 casting No from the Speaker. Four Contents pass it in the Lords. A defeat
 in either chamber leaves the existing law in place and does not itself
 open a confidence challenge. With the Act in force, Order works spends
-20 gold from the Crown on Middlesex, up to once a year. The county must
+20 Crown gold up to once a year. With local hiring, the first order
+costs 25 gold and adds 10 popular opinion for the year. The county must
 be in the realm. Middlesex Road Works adds 20% to prosperity growth for
 one year. Repeal prevents new orders. Work already funded runs to expiry.
 

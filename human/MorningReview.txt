@@ -1,4 +1,36 @@
-﻿0.1.23   •   Baldwin can reshuffle the Cabinet.
+﻿0.1.24   •   MacDonald can bargain over Middlesex jobs.
+
+Try this as Stanley Baldwin in a fresh 1929 game.
+
+1. Open Westminster → Roads. Lobby Churchill before choosing Hear
+   MacDonald. His Aye should stay pledged while four other rows show
+   arrows. Check that each percentage and reason fits beside the name.
+2. Accept the clause. Compare the new chances with LocalHiring.txt.
+   Try Review division, then Call division. A defeat should leave the
+   clause on the division record and disable orders.
+3. If both Houses agree, look for Local order · 25 gold. Save, reload
+   and place one order. Inspect both modifiers in Middlesex. Reload
+   after paying and check that the button stays unavailable.
+4. In a fresh start try rejecting the offer. No second proposal should
+   appear. If the ordinary bill passes, the price should be 20 gold.
+
+CK3 automated checks in disposable 1929 campaigns
+
+The bargaining scenario passed with Silk & Silver both enabled and
+disabled. A controlled roll took the amended bill through both Houses, including a
+Lords defeat and a 17 Aye, 4 Content passage. Paid pledges and a declared
+No stood. A ministry change cleared an offer and preserved an enacted
+obligation. Failed repeal left the first order due. Repeal cancelled it.
+24 gold was insufficient. At 25 the order funded both county benefits.
+The next ordinary order used the standard price.
+
+Three independent startup reloads recovered the agreement, unpaid
+obligation and paid works respectively. The fixtures seed the initial
+agreement and control the division numbers. These checks cover engine
+state. On-screen arrows and manual save-slot checks remain open.
+
+Earlier checkpoint
+0.1.23   •   Baldwin can reshuffle the Cabinet.
 
 Start 0.1.23 as Stanley Baldwin and pause on 1 January 1929.
 Open Westminster → Families → 11–20. Find Robert Horne in seat 18.

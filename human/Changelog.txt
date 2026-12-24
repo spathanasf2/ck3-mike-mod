@@ -1,5 +1,14 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.24 — 24 December 2026
+
+- Added one opposition proposal on the Road Improvement Bill. The premier
+  can hear it from MacDonald and accept or decline. MacDonald can make
+  it in person without committing his vote.
+- Preview five changes to MPs' chances. Secured votes stay binding.
+- An amended first order costs 25 Crown gold for one year of road works
+  and 10 extra points of popular opinion in Middlesex.
+
 0.1.23 — 24 December 2026
 
 - Replaced the 1929 Crown Authority group with a fixed constitutional minimum. The law grants no additional power to revoke titles, retract vassals, take tributaries or alter partition.

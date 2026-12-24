@@ -1,0 +1,4 @@
+﻿w20c_hiring_modifier = {
+	icon = county_modifier_opinion_positive
+	popular_opinion_add = 10
+}

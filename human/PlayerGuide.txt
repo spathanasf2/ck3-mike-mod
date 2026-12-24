@@ -1,4 +1,4 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.23
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.24
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
 
 Start a fresh 1929 test campaign. Open Westminster at the bottom of
@@ -11,9 +11,9 @@ INSTALL ON WINDOWS
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.23.mod and
-   mod\20th_Century_Wars_0.1.23\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.23 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.1.24.mod and
+   mod\20th_Century_Wars_0.1.24\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.1.24 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
 
 THE ROAD IMPROVEMENT BILL • 1929
@@ -23,10 +23,14 @@ THE ROAD IMPROVEMENT BILL • 1929
    spends 10 personal prestige to guarantee an Aye, up to three times
    per bill. Use hook spends your usable CK3 hook on the selected MP.
    Both take effect immediately. A change of ministry ends the pledges.
-3. Choose Review division and then Call division. The bill needs 17
+3. Choose Hear MacDonald for a local hiring proposal. Arrows show
+   how undecided votes could change. Accept or reject the terms.
+   Choose Review division and then Call division. The bill needs 17
    Commons Ayes and four Lords Contents. Failure leaves supply available.
 4. On passage, Order works spends 20 Crown gold and boosts prosperity
    growth in Middlesex by 20% for one year. Inspect the county modifier.
+   With local hiring the first order costs 25 gold and also gives
+   10 popular opinion for a year. See LocalHiring.txt.
    Next year you can propose repeal. The supply deadline is separate.
    Try BritishPlaytest.txt for the full save and reload checks.
 

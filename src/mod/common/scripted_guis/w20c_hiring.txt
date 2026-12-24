@@ -1,0 +1,45 @@
+﻿# Recheck every action inside the effect as well as on its button.
+w20c_house_hiring_offer = {
+	scope = character
+	is_valid = { w20c_can_offer_hiring_trigger = yes }
+	effect = { w20c_hiring_offer_effect = yes }
+}
+w20c_house_hiring_accept = {
+	scope = character
+	is_valid = { w20c_can_accept_hiring_trigger = yes }
+	effect = { w20c_hiring_accept_effect = yes }
+}
+w20c_house_hiring_reject = {
+	scope = character
+	is_valid = { w20c_can_reject_hiring_trigger = yes }
+	effect = { w20c_hiring_reject_effect = yes }
+}
+
+w20c_house_hiring_macdonald = {
+	scope = character
+	is_shown = { is_ai = no w20c_hiring_macdonald_trigger = yes }
+}
+w20c_house_hiring_pending = {
+	scope = character
+	is_shown = { title:e_britannia = { has_variable = w20c_hiring_offer var:w20c_hiring_offer = 1 } }
+}
+w20c_house_hiring_accepted = {
+	scope = character
+	is_shown = { title:e_britannia = { w20c_hiring_accepted_trigger = yes } }
+}
+w20c_house_hiring_rejected = {
+	scope = character
+	is_shown = { title:e_britannia = { has_variable = w20c_hiring_offer var:w20c_hiring_offer = 3 } }
+}
+w20c_house_hiring_last = {
+	scope = character
+	is_shown = { title:e_britannia = { has_variable = w20c_hiring_last } }
+}
+w20c_house_hiring_due = {
+	scope = character
+	is_shown = { title:e_britannia = { has_variable = w20c_hiring_due } }
+}
+w20c_house_hiring_active = {
+	scope = character
+	is_shown = { title:c_middlesex = { has_county_modifier = w20c_hiring_modifier } }
+}

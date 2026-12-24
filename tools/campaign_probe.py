@@ -69,6 +69,12 @@ w20c_stage_test = {{
                          for name in ("debug.log","error.log")]
         observed = re.findall(r": W20C_CHECK (.+)",debug)
         issues = [stop] if stop else []
+        if self.setup:
+            timeline = [debug.find(marker) for marker in ("W20C_CHECK before ", "Savegame time",
+                        "Setting idler 'Load Save'", "CGameState::InitPostRead", "Setting idler 'In Game'",
+                        "W20C_CHECK after ")]
+            if min(timeline) < 0 or timeline != sorted(timeline):
+                issues.append("Missing startup reload between the two observations")
         if observed != self.expected + ["END"]:
             issues.append(f"Order mismatch or missing {sorted(set(self.expected)-set(observed))}")
         # Only blame the declaring file. Vanilla events triggered by the

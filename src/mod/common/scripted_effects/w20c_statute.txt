@@ -21,10 +21,15 @@ w20c_bill_bench_effect = {
 			}
 		}
 	}
+	w20c_bill_support_effect = { BASE = scope:w20c_bill_base }
+}
+
+# Use the same preparation, opinion and bounds for both versions of the bill.
+w20c_bill_support_effect = {
 	save_scope_value_as = {
 		name = w20c_bill_support
 		value = {
-			value = scope:w20c_bill_base
+			value = $BASE$
 			add = scope:w20c_bill_preparation
 			add = scope:w20c_bill_opinion
 			min = 2
@@ -62,7 +67,18 @@ w20c_bill_pledge_effect = {
 		set_variable = { name = $SEAT$ value = 1 }
 		change_variable = { name = w20c_bill_ayes add = 1 }
 	}
-	else = { w20c_bill_ballot_effect = { SEAT = $SEAT$ TALLY = w20c_bill_ayes FAMILY = $FAMILY$ } }
+	else = {
+		# These bases apply to individual undecided MPs only. In particular
+		# Churchill and MacDonald also represent benches with unchanged odds.
+		if = {
+			limit = {
+				w20c_hiring_accepted_trigger = yes
+				NOT = { w20c_declared_seat_trigger = { FAMILY = $FAMILY$ } }
+			}
+			w20c_bill_support_effect = { BASE = $HIRING$ }
+		}
+		w20c_bill_ballot_effect = { SEAT = $SEAT$ TALLY = w20c_bill_ayes FAMILY = $FAMILY$ }
+	}
 }
 
 w20c_bill_commons_effect = {
@@ -79,7 +95,7 @@ w20c_bill_commons_effect = {
 		w20c_bill_ballot_effect = { SEAT = w20c_bill_02 TALLY = w20c_bill_ayes FAMILY = title:c_nf_w20c_1929_139 }
 	}
 	w20c_bill_bench_effect = { MEMBER = 1300000394 BASE = 55 REPEAL = 78 }
-	w20c_bill_pledge_effect = { SEAT = w20c_bill_03 PLEDGE = w20c_pledge_03 FAMILY = title:c_nf_w20c_1929_194 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_03 PLEDGE = w20c_pledge_03 FAMILY = title:c_nf_w20c_1929_194 HIRING = 40 }
 	w20c_bill_bench_effect = { MEMBER = 1300000394 BASE = 68 REPEAL = 68 }
 	w20c_bill_ballot_effect = { SEAT = w20c_bill_04 TALLY = w20c_bill_ayes FAMILY = title:c_nf_w20c_westminster_04 }
 	w20c_bill_ballot_effect = { SEAT = w20c_bill_05 TALLY = w20c_bill_ayes FAMILY = title:c_nf_w20c_westminster_05 }
@@ -101,23 +117,23 @@ w20c_bill_commons_effect = {
 	w20c_bill_ballot_effect = { SEAT = w20c_bill_21 TALLY = w20c_bill_ayes FAMILY = title:c_nf_w20c_westminster_21 }
 
 	w20c_bill_bench_effect = { MEMBER = 1300000358 BASE = 18 REPEAL = 21 }
-	w20c_bill_pledge_effect = { SEAT = w20c_bill_22 PLEDGE = w20c_pledge_22 FAMILY = title:c_nf_w20c_1929_158 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_22 PLEDGE = w20c_pledge_22 FAMILY = title:c_nf_w20c_1929_158 HIRING = 48 }
 	w20c_bill_bench_effect = { MEMBER = 1300000219 BASE = 43 REPEAL = 14 }
-	w20c_bill_pledge_effect = { SEAT = w20c_bill_23 PLEDGE = w20c_pledge_23 FAMILY = title:c_nf_w20c_1929_019 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_23 PLEDGE = w20c_pledge_23 FAMILY = title:c_nf_w20c_1929_019 HIRING = 68 }
 	w20c_bill_bench_effect = { MEMBER = 1300000237 BASE = 25 REPEAL = 35 }
-	w20c_bill_pledge_effect = { SEAT = w20c_bill_24 PLEDGE = w20c_pledge_24 FAMILY = title:c_nf_w20c_1929_037 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_24 PLEDGE = w20c_pledge_24 FAMILY = title:c_nf_w20c_1929_037 HIRING = 25 }
 	w20c_bill_bench_effect = { MEMBER = 1300000258 BASE = 46 REPEAL = 12 }
-	w20c_bill_pledge_effect = { SEAT = w20c_bill_25 PLEDGE = w20c_pledge_25 FAMILY = title:c_nf_w20c_1929_058 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_25 PLEDGE = w20c_pledge_25 FAMILY = title:c_nf_w20c_1929_058 HIRING = 71 }
 	w20c_bill_bench_effect = { MEMBER = 1300000351 BASE = 12 REPEAL = 45 }
-	w20c_bill_pledge_effect = { SEAT = w20c_bill_26 PLEDGE = w20c_pledge_26 FAMILY = title:c_nf_w20c_1929_151 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_26 PLEDGE = w20c_pledge_26 FAMILY = title:c_nf_w20c_1929_151 HIRING = 7 }
 	w20c_bill_bench_effect = { MEMBER = 1300000344 BASE = 48 REPEAL = 15 }
-	w20c_bill_pledge_effect = { SEAT = w20c_bill_27 PLEDGE = w20c_pledge_27 FAMILY = title:c_nf_w20c_1929_144 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_27 PLEDGE = w20c_pledge_27 FAMILY = title:c_nf_w20c_1929_144 HIRING = 48 }
 	w20c_bill_bench_effect = { MEMBER = 1300000358 BASE = 20 REPEAL = 20 }
 	w20c_bill_ballot_effect = { SEAT = w20c_bill_28 TALLY = w20c_bill_ayes FAMILY = title:c_nf_w20c_westminster_28 }
 	w20c_bill_ballot_effect = { SEAT = w20c_bill_29 TALLY = w20c_bill_ayes FAMILY = title:c_nf_w20c_westminster_29 }
 
 	w20c_bill_bench_effect = { MEMBER = 1300000240 BASE = 50 REPEAL = 20 }
-	w20c_bill_pledge_effect = { SEAT = w20c_bill_30 PLEDGE = w20c_pledge_30 FAMILY = title:c_nf_w20c_1929_040 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_30 PLEDGE = w20c_pledge_30 FAMILY = title:c_nf_w20c_1929_040 HIRING = 50 }
 	w20c_bill_bench_effect = { MEMBER = 1300000240 BASE = 34 REPEAL = 34 }
 	w20c_bill_ballot_effect = { SEAT = w20c_bill_31 TALLY = w20c_bill_ayes FAMILY = title:c_nf_w20c_westminster_31 }
 	w20c_bill_ballot_effect = { SEAT = w20c_bill_32 TALLY = w20c_bill_ayes FAMILY = title:c_nf_w20c_westminster_32 }
@@ -184,6 +200,7 @@ w20c_bill_return_effect = {
 		}
 		else = { set_variable = { name = w20c_roads_act value = 1 } }
 	}
+	w20c_hiring_record_effect = yes
 	w20c_whips_clear_effect = yes
 }
 
@@ -216,7 +233,17 @@ w20c_roads_order_effect = {
 	if = {
 		limit = { w20c_order_open_trigger = yes }
 		title:e_britannia = {
-			holder = { remove_short_term_gold = 20 }
+			holder = {
+				if = {
+					limit = { title:e_britannia = { has_variable = w20c_hiring_due } }
+					remove_short_term_gold = 25
+					title:c_middlesex = {
+						add_county_modifier = { modifier = w20c_hiring_modifier years = 1 }
+					}
+					title:e_britannia = { remove_variable = w20c_hiring_due }
+				}
+				else = { remove_short_term_gold = 20 }
+			}
 			set_variable = { name = w20c_order_closed value = 1 years = 1 }
 		}
 		title:c_middlesex = {

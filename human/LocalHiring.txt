@@ -1,0 +1,51 @@
+LOCAL HIRING IN MIDDLESEX
+
+In the 1929 start, open Westminster and choose Roads. Before Parliament
+passes the Road Improvement Bill, Ramsay MacDonald can ask the government
+to give local workers first claim on the jobs. This bargain and the voting
+chances below are hypothetical game rules.
+
+Making the offer
+
+Play MacDonald to offer the clause. You can declare an Aye or a No, or
+leave your vote undecided. The offer itself makes no promise about your
+vote. If you are playing the Prime Minister and the computer controls
+MacDonald, you can bring his proposal forward yourself. He must still be
+eligible to sit for Aberavon.
+
+The Prime Minister can accept or reject the offer once. Calling the
+division without answering leaves the clause out. Only the Prime Minister
+can call that vote. If a confidence challenge is pending, settle it first.
+A new ministry ends the negotiation, including an agreement still awaiting
+a vote. The new Prime Minister can seek a fresh offer on an open bill.
+
+How the vote changes
+
+The extra cost makes the Treasury less willing to support the bill.
+Members seeking jobs and relief for their constituents see more reason
+to vote Aye. These are the five changes to the base chance of an Aye.
+
+Seat   MP                      Original bill    With local hiring
+03     Winston Churchill             55%              40%
+22     Ramsay MacDonald              18%              48%
+23     Arthur Henderson              43%              68%
+25     George Lansbury               46%              71%
+26     Philip Snowden                12%               7%
+
+Only undecided votes can change. A previous declaration, lobbying pledge
+or hook remains binding. Silk & Silver still adjusts the chances for
+opinion and ministerial preparation. The peers and the repeal vote keep
+their usual rules. The last division records whether the Houses considered
+the clause, even on defeat.
+
+Funding the first order
+
+Both Houses must approve the amended bill. No gold changes hands on the
+vote. The first funded order then costs the Crown 25 gold. Middlesex gets
+the usual 20% increase in prosperity growth and 10 extra points of popular
+opinion for one year. Later orders cost 20 gold and provide the ordinary
+road works benefit.
+
+An unfunded order stays due through a change of ministry or a failed
+repeal. A successful repeal cancels the obligation. If work has already
+begun, both county benefits run to the end of their year.

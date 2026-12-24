@@ -71,7 +71,7 @@ class WhipsTests(unittest.TestCase):
         self.assertIn("name = $COUNTER$ add = 1", existing["change_variable"])
         self.assertIn("name = $COUNTER$ value = 1", dict(blocks(increment["else"]))["set_variable"])
         expected = [f"w20c_pledge_{seat}" for seat, _ in self.members]
-        expected.extend(["w20c_pledge_count", "w20c_paid_count"])
+        expected.extend(["w20c_pledge_count", "w20c_paid_count", "w20c_hiring_offer"])
         clear = self.effects["w20c_whips_clear_effect"]
         self.assertCountEqual(expected, re.findall(r"remove_variable\s*=\s*(\w+)", clear))
         for key, body in blocks(clear):

@@ -1,0 +1,50 @@
+﻿# Actor scope. MacDonald can make an offer even if he has already voted.
+# The premier can request it on his behalf only when he is AI controlled.
+w20c_hiring_macdonald_trigger = {
+	w20c_elector_trigger = yes
+	w20c_mp_22_trigger = yes
+	w20c_parliament_member_trigger = yes
+}
+
+w20c_can_offer_hiring_trigger = {
+	is_ai = no
+	game_start_date = 1929.1.1
+	exists = character:1300000358
+	character:1300000358 ?= { w20c_hiring_macdonald_trigger = yes }
+	title:e_britannia = {
+		NOT = { has_variable = w20c_roads_act }
+		NOT = { has_variable = w20c_hiring_offer }
+		# The bill must still be open under the sitting premier.
+		trigger_if = {
+			limit = { has_variable = w20c_alternate_ministry }
+			character:1300000339 = { w20c_bill_open_trigger = yes }
+		}
+		trigger_else = { character:1300000373 = { w20c_bill_open_trigger = yes } }
+	}
+	OR = {
+		this = character:1300000358
+		AND = {
+			w20c_parliament_premier_trigger = yes
+			character:1300000358 = { is_ai = yes }
+		}
+	}
+}
+
+w20c_can_answer_hiring_trigger = {
+	is_ai = no
+	w20c_bill_open_trigger = yes
+	title:e_britannia = {
+		NOT = { has_variable = w20c_roads_act }
+		has_variable = w20c_hiring_offer
+		var:w20c_hiring_offer = 1
+	}
+}
+w20c_can_accept_hiring_trigger = { w20c_can_answer_hiring_trigger = yes }
+w20c_can_reject_hiring_trigger = { w20c_can_answer_hiring_trigger = yes }
+
+# Title scope. Only the current enactment proposal can change voting odds.
+w20c_hiring_accepted_trigger = {
+	NOT = { has_variable = w20c_roads_act }
+	has_variable = w20c_hiring_offer
+	var:w20c_hiring_offer = 2
+}
