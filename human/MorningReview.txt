@@ -1,4 +1,4 @@
-﻿0.1.34   •   The real borders of 1901 and 1929.
+﻿0.1.35   •   The real borders of 1901 and 1929.
 
 What changed since 0.1.33
 
@@ -10,7 +10,7 @@ What changed since 0.1.33
 
 START HERE   •   New games in both years, no earlier saves needed
 
-Choose 0.1.34 - Choose a Character in releases\Compare. Use a new save name.
+Choose 0.1.35 - Choose a Character in releases\Compare. Use a new save name.
 
 1   Does the map look right?
     Open 1901, then 1929, in the realms map mode. Look first at the part of
@@ -38,9 +38,10 @@ CK3 itself confirmed the right government and de jure liege for all 3,549
 counties in both starts. All 49 automated checks passed on this build, and
 Parliament still works on the new map.
 
-Nobody has looked at the new map on screen yet. Colours, coats of arms and
-the length of names on the map need eyes. So do the items in the 0.1.33
-list below. See PlaytestResults.txt.
+We looked at both starts on screen in 0.1.34 and fixed what we saw. See the
+changelog. The Westminster button and its Overview, Families and Election
+pages also look right. Clicking through them, Escape and a save you make
+yourself still need a player. See PlaytestResults.txt.
 
 Earlier checkpoint
 0.1.33   •   The government runs its own business.

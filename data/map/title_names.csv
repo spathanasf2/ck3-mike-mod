@@ -74,6 +74,7 @@ d_al-wahat,Libyan Desert,Western Desert,geographical region; unit in 1929
 d_ala_tau,Tomsk,Tomsk,unit 1901; main town 1929
 d_alakol,Lepsinsk,Lepsinsk,main town
 d_alania,Ciscaucasia,Ciscaucasia,geographical region
+d_albany,Eastern Scotland,Eastern Scotland,region
 d_aleppo,Aleppo,Aleppo,unit 1901; main town 1929
 d_alexandria,Alexandria,Alexandria,main town
 d_aley,Zmeinogorsk,Rubtsovsk,main town
@@ -140,6 +141,7 @@ d_basra,Basra,Basra,unit
 d_batang,Batang,Batang,main town
 d_bavaria,Upper Bavaria,Upper Bavaria,part of unit
 d_bazin,Suakin,Port Sudan,"unit and main town 1901, main town 1929"
+d_bedford,the Home Counties,the Home Counties,region
 d_beja,Lisbon and Alemtejo,Lisbon and Alentejo,main town and historical region
 d_bejaia,Lesser Kabylia,Lesser Kabylia,historical region
 d_benevento,Molise,Molise,historical region
@@ -177,6 +179,7 @@ d_calabria,Calabria,Calabria,historical region
 d_canarias,Canary Islands,Canary Islands,unit
 d_cangjing,Tsangchow,Tsanghsien,main town
 d_cantabria,Santander,Santander,main town
+d_canterbury,South-East England,South-East England,region
 d_cappadocia,Nigde,Nigde,main town
 d_capua,Naples,Naples,main town
 d_carinthia,Carinthia,Carinthia,unit
@@ -203,8 +206,10 @@ d_cibyrrhaeot,Adalia,Adalia,main town
 d_cilicia,Adana,Adana,unit 1901; main town 1929
 d_ciscaucasia,Daghestan,Daghestan,historical region 1901; unit 1929
 d_coimbra,Beira,Beira,historical region
+d_connacht,Connaught,Connaught,region
 d_conyi,Changtang,Changtang,unit
 d_cordoba,Cordova,Cordova,main town
+d_cornwall,Devon and Cornwall,Devon and Cornwall,region
 d_corsica,Corsica,Corsica,unit
 d_courland,Courland,Courland,unit 1901; historical region 1929
 d_crimea,Crimea,Crimea,historical region 1901; unit 1929
@@ -232,6 +237,7 @@ d_dawaro,Arussi,Arussi,unit
 d_daylam,Gilan,Gilan,unit of the main town
 d_dege,Derge,Derge,main town
 d_degelen,Degelen,Degelen,main place
+d_deheubarth,South Wales,South Wales,region
 d_delta,Lower Egypt,Lower Egypt,historical region
 d_dendi,Zinder,Niamey,"main town, seat of the military territory 1901 and capital of Niger 1929"
 d_devagiri,Aurangabad,Aurangabad,main town
@@ -287,6 +293,7 @@ d_gabes,Sfax,Sfax,main town
 d_gaeseong,Songdo,Kaijo,"main town, Japanese reading 1929"
 d_gainlho,Labrang,Labrang,main town
 d_galicia,Galicia,Galicia,historical region
+d_galloway,Glasgow and Galloway,Glasgow and Galloway,region
 d_gandhara,Rawalpindi and Peshawar,Rawalpindi and Peshawar,main towns
 d_gangavadi,Mysore,Mysore,unit
 d_gansu,Suchow,Kiuchuan,main town
@@ -300,6 +307,7 @@ d_georgia,Tiflis,Tiflis,unit 1901; main town 1929
 d_ghat,Ghat and Ghadames,Ghat,main towns
 d_ghur,Ghor,Ghor,historical region
 d_giemajohka,Lapland,Finnish Lapland,historical region
+d_gloucester,Oxford and Gloucester,Oxford and Gloucester,region
 d_gobi_altai,Gobi Altai,Gobi Altai,mountain region
 d_gobi_dadaels,Eastern Gobi,Eastern Gobi,geographical region
 d_gobi_ongi,Central Gobi,Central Gobi,geographical region
@@ -319,6 +327,7 @@ d_gurbantunggut,Kobuk,Kobuk,main town
 d_gurgan,Atrek,Atrek,river region
 d_gurjara_mandala,Ahmedabad,Ahmedabad,main town
 d_gwangju,Kyonggi,Keiki,"unit, Japanese reading 1929"
+d_gwynedd,North Wales,North Wales,region
 d_gyalrong,Sungpan,Sungpan,main town
 d_gyaman,Bondoukou,Bondoukou,main town
 d_gyeongju,North Kyongsang,North Keisho,"unit, Japanese reading 1929"
@@ -336,6 +345,7 @@ d_haripunjaya,Chiengmai,Chiengmai,main town
 d_haritanaka,Hissar,Hissar,main town
 d_hedong,Taiyuan,Taiyuan,main town
 d_herat,Herat,Herat,unit
+d_hereford,the Midlands,the Midlands,region
 d_hesse,Hesse-Nassau,Hesse-Nassau,unit
 d_hexi,Liangchow,Wuwei,main town
 d_heyang,Weihwei,Weihwei,main town
@@ -459,6 +469,7 @@ d_kwararafa,Bauchi,Bauchi,unit; main town
 d_ladakh,Ladakh,Ladakh,historical region
 d_lahore,Lahore,Lahore,main town
 d_lam_tay,Upper Tonkin,Upper Tonkin,part of the unit
+d_lancaster,Lancashire and Cheshire,Lancashire and Cheshire,region
 d_langshan,Western Ordos,Western Ordos,geographical region
 d_languedoc,Languedoc,Languedoc,historical region
 d_lanikaz,Omsk,Omsk,main town
@@ -468,6 +479,7 @@ d_latgalians,Lettish Livonia,Vidzeme,historical region
 d_latium,Latium,Latium,historical region
 d_lausitz,Lusatia,Lusatia,historical region
 d_lebanon,Beirut,,unit
+d_leinster,Leinster,Leinster,region
 d_lena,Upper Lena,Upper Lena,river region
 d_leon,Leon,Leon,historical region
 d_lesser_poland,Lesser Poland,Lesser Poland,historical region
@@ -491,6 +503,7 @@ d_loma,Kissidougou,Kissidougou,main town
 d_lombardia,Lombardy,Lombardy,historical region
 d_longyou,Lanchow,Lanchow,main town
 d_lop_buri,Bangkok,Bangkok,main town
+d_lothian,the Lothians,the Lothians,region
 d_loulan,Lop Desert,Lop Desert,geographical region
 d_lower_bosna,Northern Bosnia,Northern Bosnia,geographical region
 d_lower_gurma,Gurma,Gurma,historical region
@@ -516,6 +529,7 @@ d_maru,Jodhpur,Jodhpur,unit
 d_masuria,Masuria,Masuria,historical region
 d_mathura,Agra,Agra,main town
 d_mazovia,Warsaw,Warsaw,unit
+d_meath,Dublin and Meath,Dublin and Meath,region
 d_mecca,Mecca,Mecca,main town
 d_medapata,Udaipur,Udaipur,unit
 d_medina,Medina,Medina,main town
@@ -532,11 +546,13 @@ d_mongnai,Shan States,Shan States,unit
 d_monyul,Monyul,Monyul,historical region
 d_mora,Aussa,Aussa,unit
 d_moravia,Moravia,Moravia-Silesia,unit
+d_moray,the Highlands,the Highlands,region
 d_mordvinia,Morshansk,Morshansk,main town
 d_muang_sua,Luang Prabang,Luang Prabang,main town and native kingdom
 d_mugodzhar_hills,Mugodzhar,Mugodzhar,hill region
 d_mukdahan,Udon,Udon,unit
 d_multan,Multan,Multan,main town
+d_munster,Munster,Munster,region
 d_muntenia,Muntenia,Muntenia,historical region
 d_murcia,Murcia,Murcia,historical region
 d_muyunkum,Muyun-Kum,Muyun-Kum,desert region
@@ -563,9 +579,12 @@ d_nizhny_novgorod,Nizhny Novgorod,Nizhny Novgorod,main town
 d_nobatia,Lower Nubia,Lower Nubia,historical region
 d_nordgau,Upper Palatinate,Upper Palatinate,historical region
 d_nordmark,Mecklenburg,Mecklenburg,unit
+d_norfolk,East Anglia,East Anglia,region
 d_normandy,Normandy,Normandy,historical region
 d_norrland,Västernorrland,Västernorrland,unit
 d_north_saikaido,Fukuoka,Fukuoka,unit
+d_northern_isles,Orkney and Shetland,Orkney and Shetland,region
+d_northumberland,Northumberland,Northumberland,region
 d_novgorod,Novgorod,Novgorod,unit; 1929 historical region
 d_novosil,Mtsensk,Mtsensk,main town
 d_nulambavadi,Bellary,Bellary,main town
@@ -617,6 +636,7 @@ d_polotsk,Vitebsk,Vitebsk,unit
 d_pomerelia,West Prussia,,unit
 d_pommerania,Stettin,Stettin,main town
 d_porto,Oporto,Oporto,main town
+d_powys,Mid Wales,Mid Wales,region
 d_provence,Provence,Provence,historical region
 d_prussia,East Prussia,East Prussia,unit
 d_purang,Purang,Purang,district of Taklakot
@@ -701,6 +721,7 @@ d_smaland,Småland,Småland,historical region
 d_smolensk,Smolensk,Smolensk,unit
 d_socotra,Socotra,Socotra,unit
 d_soghd,Bukhara,Samarkand,"unit 1901, main town 1929"
+d_somerset,Southern England,Southern England,region
 d_somogy,Southern Transdanubia,Southern Transdanubia,geographical region
 d_sous,Sus,Draa,"unit 1901, geographical region 1929"
 d_south_saikaido,Kagoshima,Kagoshima,unit
@@ -782,6 +803,7 @@ d_ubsunur_hollow,Ubsa Nor,Ubsa Nor,lake region
 d_uda_valley,Verkhneudinsk,Verkhneudinsk,main town
 d_udayagiri,Guntur,Guntur,main town
 d_udmurtia,Vyatka,Vyatka,unit
+d_ulster,Ulster,Ulster,region
 d_ungvar,Kassa,Eastern Slovakia,"town of the larger part 1901, part of unit 1929"
 d_upper_burgundy,Franche-Comté,Franche-Comté,historical region
 d_upper_gurma,Liptako,Liptako,historical region
@@ -836,6 +858,7 @@ d_west_darfur,Dar Masalit,Western Darfur,sultanate 1901; part of unit 1929
 d_west_franconia,Hesse-Darmstadt,Hesse,unit
 d_west_sanindo,Shimane,Shimane,unit
 d_west_sanyodo,Hiroshima,Hiroshima,main town
+d_western_isles,the Western Isles,the Western Isles,region
 d_western_sayan,Western Sayan,Western Sayan,mountain region
 d_westfalen,Westphalia,Westphalia,unit
 d_wielkopolska,Posen,Poznań,unit
@@ -871,6 +894,7 @@ d_yinsheng,Puerh,Puerh,main town
 d_yongchang,Yungchang,Paoshan,main town
 d_yongguan,Nanning,Nanning,main town
 d_yongxing,Sian,Sian,main town
+d_york,Yorkshire,Yorkshire,region
 d_youzhou,Peking,Peiping,main town
 d_yukju,North Pyongan,North Heian,"unit, Japanese reading 1929"
 d_yuncao,Western Shantung,Western Shantung,part of unit

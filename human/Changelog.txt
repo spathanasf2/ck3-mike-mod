@@ -1,5 +1,15 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.35 — 24 December 2026
+
+Fixes from the first look at the new map on screen
+- British and Irish regions have modern names. Mercia, Wessex and Hwicce
+  are the Midlands, Southern England, and Oxford and Gloucester.
+- Rulers no longer carry their father's name as well, as in Alfonso XIII
+  Alfonso XII of Spainez.
+- Nepal, Romania and Turkey have their own colours. They matched Tibet,
+  Austria-Hungary and Britain.
+
 0.1.34 — 24 December 2026
 
 The map of 1901 and 1929

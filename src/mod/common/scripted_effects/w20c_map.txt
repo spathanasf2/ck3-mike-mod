@@ -11,3 +11,10 @@ w20c_clear_old_claims_effect = {
 		}
 	}
 }
+
+# These states kept CK3's medieval colours, which match a neighbour's.
+w20c_map_colours_effect = {
+	title:k_himalaya = { set_title_color = { 110 80 150 } }		# Nepal, beside Tibet
+	title:k_dacia = { set_title_color = { 70 95 170 } }		# Romania, beside Austria-Hungary
+	title:k_anatolia = { set_title_color = { 222 208 170 } }	# Turkey, beside British Iraq
+}

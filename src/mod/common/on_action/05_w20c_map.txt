@@ -12,5 +12,6 @@ w20c_old_claims = {
 	effect = {
 		w20c_clear_old_claims_effect = yes
 		w20c_state_forms_effect = yes
+		w20c_map_colours_effect = yes
 	}
 }

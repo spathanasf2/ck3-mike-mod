@@ -1,4 +1,8 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.34  |  24 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.35  |  24 December 2026
+@@RESULTS@@
+
+Previous checkpoint
+THE WARS OF THE 20TH CENTURY  |  0.1.34  |  24 December 2026
 All 49 CK3 checks in the project README passed on this build. Each ran in
 its own disposable campaign without graphics. One of them, a debate check,
 paused on an ordinary CK3 event three times and passed with two other
