@@ -1,0 +1,194 @@
+﻿1300031001 = {
+	name = "dynn_w20c_map_al_idrisi"
+	culture = "yemeni"
+}
+
+1300031002 = {
+	name = "dynn_w20c_map_al_khalifa"
+	culture = "bedouin"
+}
+
+1300031004 = {
+	name = "dynn_w20c_map_al_kanemi"
+	culture = "kanuri"
+}
+
+1300031007 = {
+	name = "dynn_w20c_map_wangchuck"
+	culture = "lhomon"
+}
+
+1300031009 = {
+	name = "dynn_w20c_map_manghit"
+	culture = "karluk"
+}
+
+1300031011 = {
+	name = "dynn_w20c_map_keira"
+	culture = "daju"
+}
+
+1300031012 = {
+	name = "dynn_w20c_map_sahm"
+	culture = "german"
+}
+
+1300031013 = {
+	name = "dynn_w20c_map_gobroon"
+	culture = "somali"
+}
+
+1300031016 = {
+	name = "dynn_w20c_map_al_rashid"
+	culture = "bedouin"
+}
+
+1300031017 = {
+	name = "dynn_w20c_map_qungrat"
+	culture = "karluk"
+}
+
+1300031018 = {
+	name = "dynn_w20c_map_al_sabah"
+	culture = "bedouin"
+}
+
+1300031021 = {
+	name = "dynn_w20c_map_gibson"
+	culture = "english"
+}
+
+1300031022 = {
+	name = "dynn_w20c_map_king"
+	culture = "english"
+}
+
+1300031023 = {
+	name = "dynn_w20c_map_petrovic_njegos"
+	culture = "serbian"
+}
+
+1300031027 = {
+	name = "dynn_w20c_map_kel_ghela"
+	culture = "butr"
+}
+
+1300031029 = {
+	name = "dynn_w20c_map_tomagra"
+	culture = "zaghawa"
+}
+
+1300031033 = {
+	name = "dynn_w20c_map_sayf_al_nasr"
+	culture = "bedouin"
+}
+
+1300031034 = {
+	name = "dynn_w20c_map_al_habili"
+	culture = "yemeni"
+}
+
+1300031036 = {
+	name = "dynn_w20c_map_rana"
+	culture = "nepali"
+}
+
+1300031037 = {
+	name = "dynn_w20c_map_shah_of_nepal"
+	culture = "nepali"
+}
+
+1300031041 = {
+	name = "dynn_w20c_map_al_khalili"
+	culture = "bedouin"
+}
+
+1300031043 = {
+	name = "dynn_w20c_map_chancellor"
+	culture = "scottish"
+}
+
+1300031044 = {
+	name = "dynn_w20c_map_al_thani"
+	culture = "bedouin"
+}
+
+1300031046 = {
+	name = "dynn_w20c_map_wilton"
+	culture = "english"
+}
+
+1300031048 = {
+	name = "dynn_w20c_map_senussi"
+	culture = "bedouin"
+}
+
+1300031050 = {
+	name = "dynn_w20c_map_dan_fodio"
+	culture = "pulaar"
+}
+
+1300031053 = {
+	name = "dynn_w20c_map_dabo"
+	culture = "pulaar"
+}
+
+1300031056 = {
+	name = "dynn_w20c_map_nagwamatse"
+	culture = "pulaar"
+}
+
+1300031064 = {
+	name = "dynn_w20c_map_clement_grandcourt"
+	culture = "french"
+}
+
+1300031065 = {
+	name = "dynn_w20c_map_schoeffler"
+	culture = "french"
+}
+
+1300031066 = {
+	name = "dynn_w20c_map_durieux"
+	culture = "french"
+}
+
+1300031067 = {
+	name = "dynn_w20c_map_al_hasani"
+	culture = "levantine"
+}
+
+1300031068 = {
+	name = "dynn_w20c_map_khon"
+	culture = "tsangpa"
+}
+
+1300031069 = {
+	name = "dynn_w20c_map_kanam"
+	culture = "bodpa"
+}
+
+1300031073 = {
+	name = "dynn_w20c_map_al_qasimi"
+	culture = "bedouin"
+}
+
+1300031074 = {
+	name = "dynn_w20c_map_al_nahyan"
+	culture = "bedouin"
+}
+
+1300031077 = {
+	name = "dynn_w20c_map_mongush"
+	culture = "uriankhai"
+}
+
+1300031078 = {
+	name = "dynn_w20c_map_macarthur"
+	culture = "english"
+}
+
+1300031079 = {
+	name = "dynn_w20c_map_stimson"
+	culture = "english"
+}

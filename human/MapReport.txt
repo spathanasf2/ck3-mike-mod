@@ -1,0 +1,2236 @@
+﻿MAP REPORT
+The borders, names and disputes of 1 January 1901 and 1 January 1929
+
+What this is
+
+Every one of the 3,549 counties was checked for both dates: its name, who
+governed it and the province it lay in. A second reader then checked each
+region again. The full table is data/map/counties.csv, with a note for
+every hard case. To overrule a border, change the owner there and tell us,
+or mark this file with a line that begins with >>.
+
+How disputes work in the game
+
+De jure land now follows the real states. If a government truly claimed
+land that it did not hold on the start date, that land is de jure its own,
+so CK3 offers a de jure war. Nobody else gets one. A claim always covers a
+whole county, so disputes over a village, an islet or a river bank are
+listed below but left out of the game.
+
+Counties cut by a real border go to the state that held most of the land,
+or the capital. Danzig, Kuwait and Doha stand for their states although
+their counties are larger than they were.
+
+
+1901: DISPUTES IN THE GAME
+
+Britain claims from Bornu   [R07-17a]
+  Geidam, Maiduguri
+  Inside the protectorate of 1 January 1900. British troops came in 1902.
+
+Britain claims from Bornu   [R07-17b]
+  Dikwa, Nguru
+  Nguru and Kukawa lay in the British protectorate. The Munio corner was
+  French and the Dikwa side German.
+
+Britain claims from Bornu   [R07-N1]
+  Garumele
+  By the convention of 1898 the land south of 14 N was British. Britain
+  ceded it to France in 1904.
+
+Britain claims from Darfur under Ali Dinar   [R07-23]
+  Dara, El Fasher, Kobbe, Malha, Umm Keddada
+  Britain counted Darfur as part of the Sudan and Ali Dinar as a tribute
+  payer, but left him alone until 1916.
+
+Britain claims from Sokoto   [R07-15]
+  Bauchi, Bida, Birnin Gwari, Birnin Kebbi, Gombe, Kano, Katagum, Katsina,
+  Keffi, Kontagora, Koton Karifi, Kuta, Rano, Sokoto and 1 more
+  Protectorate proclaimed on 1 January 1900. The conquest began the same
+  winter with Bida and Kontagora.
+
+Britain claims from Somali rulers   [R07-38]
+  Afmadu, Lorian
+  Province of the East Africa Protectorate in open revolt. Jenner was killed
+  on 13 November 1900 and the punitive force was on its way.
+
+Britain claims from Somali rulers   [R07-39]
+  Nugal Valley
+  Inside the protectorate line at 49 E. Britain was raising troops for the
+  campaign of May 1901.
+
+Britain claims from Somali rulers   [R07-N7]
+  Lugh
+  The Marehan land west of the Juba was part of British Jubaland on paper
+  until 1925.
+
+Britain claims from local rulers   [R07-43]
+  Idoma
+  Inside the two Nigerian protectorates of 1 January 1900. Occupied from
+  about 1908.
+
+Britain claims from local rulers   [R10-N3]
+  Hkamti Long
+  In 1898 Britain told Peking that it took the N'Maikha and Salween
+  watershed north of 25 degrees 35 minutes as the border. All of Hkamti Long
+  lies on the British side of it. No administration before 1910 to 1914.
+
+Britain claims from local rulers   [R07-31]
+  El Wak, Marsabit
+  Part of the East Africa Protectorate on paper since 1895. First posts in
+  1909-1912.
+
+China claims from Russia   [R05-01]
+  Pamirsky Post
+  China claimed the eastern Pamir (Alichur, Murghab, Rangkul, about two
+  thirds of the county) and never accepted the Russian line. The 1894 notes
+  only froze the troops where they stood. No active pressure in 1901, so the
+  lowest strength.
+
+China claims from Tibet   [R08-N1]
+  Amdo, Argog, Aso, Chamdo, Damshung, Draya, Dzogang, Garco, Garkung,
+  Gartok, Gegyai, Gertse, Gomo Tso, Gonjo and 48 more (inside the Qing realm
+  already)
+  Missed by the first reader. Peking counted Tibet as part of the empire,
+  kept an Amban and a small garrison at Lhasa, and turned the title into
+  direct rule by force in 1910. There was no open quarrel on 1 January 1901.
+  If the game already makes Tibet a subject or tributary of China in 1901,
+  that tie covers the case and this row is not needed.
+
+China claims from local rulers   [R08-05a]
+  Chungtash
+  In December 1896 Macartney passed on the objection of the Chinese
+  provincial governor to a map that showed Aksai Chin as British. Britain
+  itself offered the land north of the Laktsang hills to China in 1899.
+  Nobody held it, so China has the best claim. Lingzi Tang in the south was
+  the British part. Not pressed further.
+
+China claims from local rulers   [R08-05b]
+  Aksai Chin
+  As R08-05a. The whole county lies on the side offered to China in 1899.
+  Not pressed further.
+
+China claims from local rulers   [R08-16]
+  Amne Machin, Golok, Mado, Serta
+  The Qing listed Golok headmen as native chiefs under Sungpan, but kept no
+  officials and took no revenue. A paper title that no other government
+  contested.
+
+Darfur under Ali Dinar claims from local rulers   [R07-N3a]
+  Dar Masalit
+  Ali Dinar set out to restore the old Darfur. His armies fought and lost at
+  Kabkabiya in 1900 and 1901.
+
+Darfur under Ali Dinar claims from local rulers   [R07-N3b]
+  Kulbus
+  Qimr was an old Darfur dependency and Ali Dinar took it soon after 1901.
+  Tama was tied to Wadai.
+
+Ethiopia claims from Somali rulers   [R07-36a]
+  Dagahbur
+  The treaties of 1897 gave Ethiopia the Ogaden. Its army marched there
+  against the Dervishes in 1901. Hargeisa was British.
+
+Ethiopia claims from Somali rulers   [R07-36b]
+  Gode, Imi
+  The treaties of 1897 gave Ethiopia the Ogaden. Its army marched there
+  against the Dervishes in 1901.
+
+Ethiopia claims from Somali rulers   [R07-36c]
+  Dolo, Kelafo
+  On the Ethiopian side of Menelik's line of 1897, though the exact end on
+  the Juba was open.
+
+Ethiopia claims from local rulers   [R07-30a]
+  Moyale
+  Boran country, claimed by Menelik in 1891 and raided by his governors. No
+  British post before 1909.
+
+France claims from Sultanate of Morocco   [R07-02a]
+  Timmi
+  Paris decided in March 1900 to take all the south-western oases. Serviere
+  entered Adrar on 30 July 1900 and left a garrison in January 1901.
+
+France claims from Sultanate of Morocco   [R07-02b]
+  Beni Abbes
+  Same decision of March 1900. Igli was taken on 5 April 1900. The rest of
+  the valley followed in 1901.
+
+France claims from Wadai   [R07-14]
+  Abeshr, Bokoro, Fitri, Goz Beida, Mongo, Salamat
+  The declaration of 1899 gave Wadai to France. No French move against it
+  before the war of 1906-1911.
+
+France claims from local rulers   [R07-07a]
+  Akjoujt, Portendick, Tagant, Trarza
+  Paris had Coppolani's plan for these emirates since 1899. Troops moved in
+  from December 1902.
+
+France claims from local rulers   [R07-08a]
+  Agadez, Ahaggar, Arawan, In Gall, Kidal, Taoudeni, Tessalit
+  British-French declarations of 1890 and 1899. France was already moving
+  towards these lands from In Salah, Timbuktu and Zinder.
+
+France claims from local rulers   [R07-21]
+  Konni
+  Changed. The circle of 100 miles round Sokoto and the 14th parallel left
+  Gobir proper, three quarters of the county, on the French side. Only Konni
+  was British.
+
+France claims from local rulers   [R07-42]
+  Boron, Daloa, Guiglo, Man
+  Part of the Ivory Coast colony on paper since 1893. Conquered between
+  about 1906 and 1915. The county of the upper Cavally is added after the
+  owner change.
+
+France claims from local rulers   [R07-44a]
+  Boa, Laï, Melfi, Tahoua
+  Inside the French military territories of Niger and Chad set up in late
+  1900. Occupation was next.
+
+France claims from local rulers   [R07-07b]
+  Atar, Chinguetti, El Hodh, Oualata, Tichitt, Timbedra
+  French sphere on paper. Adrar was taken only in 1909 and Oualata in 1912.
+
+France claims from the Sanusi order   [R07-13a]
+  Mao, Nguigmi
+  Part of the Military Territory of Chad on paper since September 1900. Bir
+  Alali fell on 20 January 1902.
+
+France claims from the Sanusi order   [R07-13b]
+  Ain Galakka, Koro Toro
+  French sphere of 1899. Borku was taken only in 1913.
+
+Germany claims from Bornu   [R07-18a]
+  Mora
+  Mandara lay in the German sphere of 15 November 1893. Its sultan submitted
+  in April 1902.
+
+Germany claims from France   [R07-20]
+  Kusseri, Logone-Birni
+  The treaty of 1894 gave Germany all the land up to the Chari, also between
+  the two rivers. French troops stayed there after Rabih's defeat until
+  1902.
+
+Germany claims from Sokoto   [R07-16a]
+  Marua
+  German sphere since 1893-1894. German troops took the land in 1901-1902.
+
+Germany claims from Sokoto   [R07-16b]
+  Garua
+  German sphere since 1893-1894, except the western strip that lay on the
+  British side.
+
+Germany claims from local rulers   [R07-N2]
+  Musgu
+  German sphere between Logone and Chari from 1894 to 1911.
+
+Kingdom of Italy and colonies claims from Somali rulers   [R07-37a]
+  Baidoa, Belet Uen, El Bur
+  Italian sphere by the protocols of 1891 and 1894. Occupied between 1905
+  and the 1920s.
+
+Kingdom of Italy and colonies claims from Somali rulers   [R07-37b]
+  Bardera
+  Italian sphere up to the Juba. The west bank was British on paper.
+
+Korean Empire claims from China   [R10-01]
+  Chientao
+  Korea had asked for the land beyond the Tumen since the surveys of 1885
+  and 1887 and never accepted the Chinese reading. It set up police for the
+  district in 1901. The matter was closed only in 1909, by Japan and China.
+  The four baronies are the heart of Gando.
+
+Liberia claims from local rulers   [R07-40]
+  Ganta
+  The treaty of 8 December 1892 left this land to Liberia, but Liberia did
+  not govern it.
+
+Liberia claims from local rulers   [R07-N5]
+  Macenta
+  South of the Tembikounda parallel, so Liberian by the treaty of 8 December
+  1892. Lost to France in 1907.
+
+Netherlands and Dutch East Indies claims from local rulers   [R10-N1]
+  South New Guinea
+  The Netherlands claimed all land west of the 141st meridian, and Britain
+  accepted it by the boundary treaty of 1895. Districts were set up on paper
+  in 1898, but the south had no post until Merauke in February 1902. British
+  complaints about raids were pressing the Dutch to act.
+
+Netherlands and Dutch East Indies claims from local rulers   [R10-N2]
+  Kwantan
+  In the Sumatra treaty of 1871 Britain dropped all objections to Dutch rule
+  in any part of the island. The Kwantan and Batang Hari districts were
+  still counted as independent, and their submission declarations date from
+  1905 to 1908.
+
+Ottoman Empire claims from Austria-Hungary   [R03-01a]
+  Banjaluka, Bihać, Bosanska Dubica, Doboj, Dolnja Tuzla, Gacko, Jajce,
+  Mostar, Serajevo, Travnik
+  The provinces were legally Ottoman until 1908: the Treaty of Berlin gave
+  Austria-Hungary occupation and administration only. The Porte did not
+  press the matter in 1901. c_podrinje and c_travunia are left out because
+  the corrected table gives them to OTT and MNE
+
+Ottoman Empire claims from Austria-Hungary   [R03-01b]
+  Livno
+  As R03-01a for Livno, Glamoč and Duvno, 73 percent of the county. Imotski
+  is Dalmatia and was never claimed
+
+Ottoman Empire claims from Bahrain   [R06-03]
+  Bahrain
+  Correction: not only symbolic. In 1893 the Porte claimed Bahrainis abroad
+  as its subjects, in 1895 settlers under the Turkish flag at Zubara
+  gathered a fleet against the islands until British ships destroyed it, and
+  in 1898 the Porte asked that a British vice-consul in Bahrain take an
+  Ottoman licence. Britain refused each time. Weakest of the three Gulf
+  claims on the date.
+
+Ottoman Empire claims from Britain   [R03-02]
+  Famagusta, Nicosia
+  Britain governed the island in the Sultan's name under the convention of
+  1878. Ottoman sovereignty lasted until 5 November 1914. Not pressed in
+  1901
+
+Ottoman Empire claims from Bulgaria   [R03-03a]
+  Burgas, Philippopolis, Slivno, Stara Zagora
+  Eastern Rumelia was still an Ottoman province in law, with the Bulgarian
+  prince as its governor-general, until 1908. Not pressed in 1901
+
+Ottoman Empire claims from Bulgaria   [R03-03b]
+  Aitos
+  Aytos and Ktenia, about 60 percent, were in Eastern Rumelia. Provadia was
+  in the principality
+
+Ottoman Empire claims from Cretan State   [R03-04]
+  Candia, Canea
+  The Sultan stayed suzerain of the Cretan State by the act of the four
+  powers, and the loss was accepted only in 1913. Strength is a judgement:
+  the island had just left Ottoman hands in 1898
+
+Ottoman Empire claims from Kuwait   [R06-01]
+  Kuwait
+  The Porte held Kuwait to be a district of Basra. In 1901 it prepared an
+  expedition against it with Ibn Rashid and gave it up only when Britain
+  warned it off.
+
+Ottoman Empire claims from Qatar   [R06-02]
+  El Bida
+  Ottoman kaza with a garrison at Doha until 1915. The claim covered the
+  whole county, Uqair included, and was given up only in the convention of
+  1913.
+
+Ottoman Empire claims from local rulers   [R06-07]
+  Najran
+  The Yemen vilayet was reckoned up to about 20 N and 45 E, which takes in
+  Sada and Najran, but neither was under Ottoman rule: Sada was a base of
+  the rebel Zaydi Imam. A real unfinished conquest. The Najran half is a
+  claim on paper.
+
+Ottoman Empire claims from local rulers   [R07-09a]
+  Bardai, Bilma, Dirku, Djado
+  The Porte counted these oases as hinterland of Tripoli and protested in
+  1890 and 1899. It had made Bardai a district in 1879 and put a garrison in
+  Bilma in 1902.
+
+Sultanate of Morocco claims from France   [R07-01]
+  In Salah
+  The sultan protested by letter in January and March 1900 and gave way only
+  in the protocol of July 1901.
+
+Sultanate of Morocco claims from local rulers   [R07-05]
+  Smara
+  Morocco relied on the agreement of 1895 and on the sultan's sheikh at
+  Smara. No other state claimed the Saguia el-Hamra in January 1901.
+
+
+1901: CHECKED AND LEFT OUT
+
+Portugal and colonies and Spain and colonies   [R01-01, part, title]
+  Real and official: Lisbon held the cession of 1801 to be void and let the
+  border survey stop because of Olivenza, last in the 1890s. But only the
+  barony of Olivenza (27 percent of the county) is meant; the city of
+  Badajoz and Llerena were never claimed. A war for the whole county would
+  be wrong
+
+Spain and colonies and Britain   [R01-03, sliver, title]
+  Strip of the isthmus only, which Spain says was never ceded. Gibraltar has
+  no county on this map. No formal demand found for this date
+
+France and Britain   [R01-08, sliver, title]
+  France had claimed the Ecrehos in 1886 and the Minquiers in 1888. Reefs
+  without a county on this map; Jersey itself was not claimed
+
+Kingdom of Italy and colonies and France   [R01-12a, whole, title]
+  Exiles and newspapers only. The Italian state had ceded Savoy by treaty in
+  1860 and made no claim
+
+Kingdom of Italy and colonies and France   [R01-12b, most, title]
+  As R01-12a. The lands ceded in 1860 are about 61 percent of c_nice (Grasse
+  was French before) and 53 percent of c_savoie (Belley was French before)
+
+Spain and colonies and France   [R01-14, most, title]
+  Settled since 1659 and marked out by 1868. Spain made no claim. Perpignan
+  and Prades are 62 percent of the county; Roses, the rest, was Spanish
+  without dispute
+
+Switzerland and France   [R01-N1, whole, occupation]
+  Missed for this date. The treaties of 1815 let Switzerland put troops into
+  Chablais and Faucigny if war threatened. It was a right to guard, never
+  used, not a claim to own. Switzerland had tried and failed to get the land
+  in 1860. Ended by the Versailles settlement, finally in 1928
+
+Switzerland and France   [R01-N2, part, occupation]
+  The same neutral zone reached the north of this county, to Aix-les-Bains
+  and the Lac du Bourget. Chambéry itself was outside
+
+Portugal and colonies and Spain and colonies   [R01-N3, sliver, line]
+  South of the Cuncos the border was not fixed until 1926. The shared
+  pastures of Villanueva del Fresno and Valencia de Mombuey were still
+  undivided. The largest one, at Moura and Aroche, had been divided in 1893
+
+Kingdom of Italy and colonies and France   [R01-N4, sliver, line]
+  Top of Mont Blanc. French maps since 1865 put the summit in France,
+  Italian maps draw the line across it. Well under one square km. No
+  exchange between the governments found for this date
+
+France and Spain and colonies   [R01-N6, part, title]
+  Andorra, 23 percent of the county, was shared by the Bishop of Urgell and
+  the French head of state. Under Bishop Casañas (to 1901) the see openly
+  contested the French rights. France claimed a share in Andorra, not the
+  Spanish rest of the county
+
+Belgium and Germany   [R02-01, sliver, title]
+  Real, but only Neutral Moresnet: 3.5 sq km under joint Belgian and
+  Prussian rule. The talks never ended in an agreement. A war for Aachen
+  would be absurd.
+
+Ottoman Empire and Austria-Hungary   [R02-02, sliver, title]
+  Real, but only the islet of Ada Kaleh, under 1 sq km. It was still legally
+  Ottoman in 1901. Nothing else in the county was Ottoman or claimed.
+
+Sweden and Germany   [R02-03, whole, title]
+  The county is exactly the land pledged in 1803 (Wismar, Poel, Neukloster).
+  The right to buy it back could be used only from June 1903, and Sweden
+  then gave it up. No Swedish government claimed the land in 1901, so the
+  claim was not alive.
+
+France and Germany   [R02-04a, most, title]
+  France ceded the land in the treaty of 1871 and I found no French
+  government of 1901 that claimed it. Revenge was a public mood, and a weak
+  one around 1900. Pont-à-Mousson in c_metz was French already. This is the
+  best known grievance on the 1901 map, so it is a design choice whether to
+  add it by event before 1914.
+
+France and Germany   [R02-04b, part, title]
+  France ceded the land in the treaty of 1871 and I found no French
+  government of 1901 that claimed it. Revenge was a public mood, and a weak
+  one around 1900. Only Mülhausen and Ferrette (42 percent) were ceded land.
+  Montbéliard was French and Porrentruy Swiss.
+
+Romania and Austria-Hungary   [R02-05, whole, title]
+  A public movement only. Romania had been the secret ally of
+  Austria-Hungary since 1883 and its government made no claim before the
+  First World War.
+
+Kingdom of Italy and colonies and Austria-Hungary   [R02-06a, whole, title]
+  Italy was allied to Austria-Hungary and asked for the Brenner line only in
+  1915. In 1901 it was the private campaign of Tolomei.
+
+Kingdom of Italy and colonies and Austria-Hungary   [R02-06b, part, title]
+  As R02-06a. Only the Meran barony (24 percent) lies south of the Brenner
+  line. Innsbruck itself was never claimed.
+
+Netherlands and Dutch East Indies and Germany   [R02-N4, sliver, line]
+  The line through the Ems and Dollart estuary was never agreed: the Dutch
+  put it in the middle of the water, the Germans in the deep channel close
+  to the Dutch shore. It was about water, not land.
+
+Romania and Russia   [R02-N6, most, title]
+  Southern Bessarabia (Cahul, Bolgrad, Ismail), which Romania had to hand
+  back to Russia in 1878 in exchange for northern Dobruja. A bitter memory,
+  but I found no government claim for 1901.
+
+Greece and Cretan State   [R03-05, second claimant]
+  Union was formally asked of the powers by Prince George in 1900 and
+  refused in February 1901, so it was open on the date. The Ottoman right
+  was the stronger one in law, and Athens backed union only indirectly
+
+Persia and Ottoman Empire   [R03-06, sliver, line]
+  Only a border strip near Ararat and Kotur was undrawn. Van and Bayazid
+  were never in question
+
+Romania and Bulgaria   [R03-07, sliver, line]
+  River islands in the Danube only
+
+Austria-Hungary and Ottoman Empire   [R03-08a, most, occupation]
+  Austro-Hungarian troops stood at Plevlje, Prijepolje and Priboj, all in
+  this county after the correction. A treaty right to garrison, with Ottoman
+  administration recognised
+
+Austria-Hungary and Ottoman Empire   [R03-08b, part, occupation]
+  The treaty right reached the Ottoman part (58 percent), but no troops
+  stood at Novi Pazar or Berane
+
+Bulgaria and Ottoman Empire   [R03-09, most, title]
+  No government claim on this date was found. Committees asked for autonomy
+  or union, and the government acted against their leaders in 1901
+
+Serbia and Ottoman Empire   [R03-10, most, title]
+  No government claim on this date was found. School and church work only
+
+Greece and Ottoman Empire   [R03-11, most, title]
+  No government claim on this date was found. Greece had made peace in 1897
+  and dissolved the National Society in 1900
+
+Kingdom of Italy and colonies and Austria-Hungary   [R03-12, most, title]
+  No government claim on this date was found. Italy was the ally of
+  Austria-Hungary and held the movement back
+
+Greece and Britain   [R03-13, whole, title]
+  No government claim on this date was found. Petitions by Cypriots
+
+Kingdom of Italy and colonies and France   [R03-14, whole, title]
+  No government claim on this date was found. Irredentist writing only
+
+Ottoman Empire and Bulgaria   [R03-N1, part, title]
+  Mesembria, 19 percent, was in Eastern Rumelia. Varna and Balchik were in
+  the principality, so no right to the whole county
+
+Denmark and Germany   [R04-05, part, title]
+  Only North Schleswig, about 35 to 40 percent of the county, had been
+  promised a vote in 1866. Austria and Prussia cancelled the clause in 1878.
+  It was the demand of the Danish minority and not of the government in
+  Copenhagen, which confirmed the border in 1907.
+
+Sweden and Norway   [R04-14, sliver, line]
+  A sea boundary at the Grisbadarna fishing banks. No land of the county was
+  in question.
+
+Denmark and Britain   [R04-N1, whole, title]
+  New row, so that nobody adds it later as a living claim. The islands were
+  pledged to Scotland in 1468 and 1469 and Danish kings asked to redeem them
+  until the seventeenth century. No Danish government claim in 1901 was
+  found.
+
+Russia and China   [R05-02, whole, occupation]
+  Russian troops were present from August 1900, but St Petersburg assured
+  London in February 1901 that it did not mean to keep Manchuria. An
+  occupation, not a claim. c_EM_yujuelu is taken out because it is now
+  Russian in the table. Keep in step with the Manchurian row R10-03.
+
+Afghanistan and Emirate of Bukhara   [R05-03, sliver, title]
+  Afghanistan claimed one river island, Urta-Tagai, not Kulyab. Far too
+  small for a war over the whole county.
+
+Britain and Russia   [R05-04, part, sphere]
+  Settled by the agreement of 11 March 1895. Britain never claimed the land
+  for itself.
+
+Afghanistan and Russia   [R05-05, part, title]
+  Settled in 1895-1896: Afghanistan gave up right-bank Shughnan and Rushan.
+  They are only a small western part of this county.
+
+Russia and China   [R05-06, whole, occupation]
+  Over since the handover of 1882-1883.
+
+Russia and China   [R05-07, whole, sphere]
+  No Russian claim in 1901. The protectorate came in April 1914.
+
+Japan and Russia   [R05-08, whole, title]
+  Given up by treaty in 1875. No government claim in 1901.
+
+China and Russia   [R05-09, whole, title]
+  Ceded by the treaties of 1858 and 1860. The Qing government made no claim
+  to the provinces. The 64 villages east of the Zeya, seized in 1900, lie
+  outside every county.
+
+Russia and China   [R05-N1, whole, sphere]
+  The Russian draft agreement on Manchuria of February 1901 would have
+  barred other powers from concessions in Mongolia and Chinese Turkestan
+  too. It came after 1 January, asked for concession rights and not for
+  land, and was dropped after China refused.
+
+Emirate of Bukhara and Russia   [R05-N2, part, title]
+  Shughnan and Rushan were nominally Bukharan from the 1895-1896 settlement
+  until Russia took over direct rule in 1905. That is the western strip
+  only, and Russia was the protector of Bukhara.
+
+Persia and Bahrain   [R06-04, whole, title]
+  The Shah asserted the claim in 1869 and 1886 without pressing it and it
+  was next revived in September 1906. Dormant in January 1901.
+
+Persia and Trucial sheikhdoms   [R06-05, sliver, title]
+  Three small islands. Raised in 1887 and again only in 1904. Persia did not
+  claim the mainland county.
+
+Ottoman Empire and Britain   [R06-06, part, line]
+  Only the undrawn hinterland border of the Aden tribes was open (Haushabi,
+  Subaihi). Nobody claimed Aden. A war for the whole county would be wrong.
+
+Ottoman Empire and Persia   [R06-08a, part, line]
+  Lahijan and Vazna on the western edge only. The Ottoman occupation came
+  from 1905.
+
+Ottoman Empire and Persia   [R06-08b, sliver, line]
+  Winter pastures along the edge of Pusht-i-Kuh. The Porte did not claim the
+  province.
+
+Persia and Ottoman Empire   [R06-09a, part, line]
+  Tracts at Baksai and Saifi, already covered by a local agreement of 1873.
+
+Persia and Ottoman Empire   [R06-09b, sliver, line]
+  Zohab was divided by treaty in 1847. Persia already held Qasr-i-Shirin and
+  did not claim Khanikin.
+
+Persia and Afghanistan   [R06-10, part, line]
+  The question was which bed of the Helmand was the border after the flood
+  of 1896. Persia did not claim Chakhansur itself.
+
+Persia and Afghanistan   [R06-11, sliver, line]
+  Undrawn desert edge. No town or district was claimed.
+
+Afghanistan and Persia   [R06-12a, sliver, line]
+  One hamlet, Musabad, in the gap left by the award of 1891.
+
+Afghanistan and Persia   [R06-12b, part, line]
+  Yazdan and the salt lake. Undrawn border, not a claim to the Zirkuh
+  district.
+
+Ottoman Empire and Egypt   [R06-13, part, line]
+  Only the coast near Sollum, a third of the county, was open. The quarrel
+  begins with the Ottoman post of 1902. Mersa Matruh was not in question in
+  January 1901.
+
+Ottoman Empire and Egypt   [R06-14, whole, title]
+  The Porte left Sinai out of the firman of 1892 and in 1906 asked for a
+  line Rafah-Suez-Aqaba, which would take the whole county. Between those
+  years the question slept and Egypt ran the land undisturbed, so it was not
+  alive on this date. Good material for an event in 1906.
+
+Kuwait and Jabal Shammar   [R06-15, whole, title]
+  Not a Kuwaiti claim. It was the personal claim of the exiled Al Saud, who
+  have no state in the registry on this date. Give it to the person, not to
+  Kuwait.
+
+Britain and Persia   [R06-16, sliver, line]
+  Mirjawa post only, and the quarrel starts in 1902.
+
+Ottoman Empire and Jabal Shammar   [R06-N1, whole, title]
+  The Sultan was overlord of Nejd and the Rashidi emir accepted it, took his
+  salary and fought beside his troops. A loyal vassal, not contested land,
+  so no reason for war. Better shown as a suzerain tie.
+
+Ottoman Empire and Egypt   [R06-N2, whole, title]
+  Egypt was a tributary state under the Sultan in law and under British
+  occupation in fact. Both sides accepted the tie and tribute was paid. Same
+  treatment as the principality of Bulgaria in the south-east table. Better
+  shown as a suzerain tie.
+
+Kingdom of Italy and colonies and Ottoman Empire   [R06-N3, second claimant]
+  Missed. Italy and France exchanged letters about Morocco and Tripolitania
+  on 14 and 16 December 1900, two weeks before the start, and in 1902 France
+  agreed not to oppose an Italian claim if Ottoman North Africa were
+  divided. A secret, conditional sphere; the Ottoman title is clearly
+  stronger. The same row is needed for Tripolitania in the Africa table.
+
+Britain and Ottoman Empire   [R06-N4, sliver, line]
+  Other side of R06-06: Dhala and the Amiri country, under British treaty
+  and entered by Turkish posts. Line drawn in 1902-04. Britain did not claim
+  Taiz.
+
+Ottoman Empire and local rulers   [R06-N5, most, title]
+  Tathlith falls inside the vague outer limit of the Yemen vilayet, but no
+  Ottoman post, tax or demand there was found. In September 1900 Ibn Rashid
+  raided the tribes east of Asir as free tribes.
+
+Sultanate of Morocco and France   [R07-03, part, line]
+  Morocco's right covered the oasis of Figuig, not Ain Sefra or Mecheria,
+  which make up more than half of the land. Only the line was open.
+
+Spain and colonies and Sultanate of Morocco   [R07-04, sliver, title]
+  A treaty right to one fishing station on the coast. The county reaches far
+  inland.
+
+Spain and colonies and local rulers   [R07-06, part, sphere]
+  The line of 27 June 1900 cuts the county. Bir Moghrein lay on the French
+  side. Both powers accepted the line.
+
+France and local rulers   [R07-07c, part, sphere]
+  The line of 27 June 1900 cuts the county and Spain had the other side. No
+  French move before 1934.
+
+Ottoman Empire and local rulers   [R07-09b, part, title]
+  The Porte's interest was in Djanet and the Ajjer, about two fifths of the
+  county. The Ahaggar was never claimed in earnest.
+
+Ottoman Empire and the Sanusi order   [R07-10, second claimant]
+  Covered by the protests of 1890 and 1899, but no Ottoman force came before
+  1911. The Sanusi held the land and France had the treaty title.
+
+Ottoman Empire and France   [R07-11, second claimant]
+  The Porte never recognised the treaty of 1881, but it took no step to
+  recover Tunis. France held the country with the bey's consent.
+
+Ottoman Empire and France   [R07-12a, part, line]
+  No line between Tunisia and Tripoli before 19 May 1910. Only the desert
+  south of Dehibat was open.
+
+Ottoman Empire and France   [R07-12b, sliver, line]
+  Only the strip between Ben Gardane and the coast was open. Djerba and
+  Zarzis were not.
+
+Germany and Bornu   [R07-18b, part, sphere]
+  Only Dikwa and its surroundings, about a third of the county, lay on the
+  German side of the line.
+
+France and Bornu   [R07-19, part, sphere]
+  First table is wrong on the line. The convention of 1898 runs along 13 deg
+  20 min N and then 14 N, so France had only Munio and the land north of 14
+  N.
+
+Britain and local rulers   [R07-22, part, sphere]
+  Only Konni lay inside the circle of 100 miles round Sokoto. Britain never
+  went there and ceded it in 1904.
+
+Britain and local rulers   [R07-24a, second claimant]
+  The declaration of 1899 promised Britain the old province of Darfur. In
+  1901 Ali Dinar had the stronger claim (R07-N3).
+
+Britain and local rulers   [R07-24b, second claimant]
+  Same declaration. Tama in the west was tied to Wadai, not to Darfur.
+
+France and local rulers   [R07-25, part, sphere]
+  The French claim rested on Wadai's past rule and was raised only after
+  Abeshr fell in 1909. In 1901 it could touch Tama at most.
+
+Ethiopia and Britain   [R07-26, sliver, line]
+  The great claims of 1891 were no longer the issue. Menelik accepted a
+  tentative line on the map in early 1899. Talks went on about the exact
+  course only.
+
+Britain and Ethiopia   [R07-27, part, line]
+  Only the plain of Wad Abu Nahl lay on the Sudan side. Wolkait and Wegera
+  were never claimed by Britain.
+
+Britain and Ethiopia   [R07-28, sliver, line]
+  Britain accepted in 1899 that Beni Shangul was Ethiopian. Only outlying
+  hills were discussed.
+
+Britain and Ethiopia   [R07-29a, second claimant]
+  The British sphere of 1891 reached 6 N on paper. Ethiopia had held Borana
+  since 1897 and kept it in 1907.
+
+Britain and Ethiopia   [R07-29b, part, sphere]
+  Only the lower Omo lay south of 6 N.
+
+Ethiopia and local rulers   [R07-30b, part, title]
+  Menelik's claim reached only the Boran pastures in the north. The Rendille
+  and Gurreh land was raided, not claimed.
+
+Kingdom of Italy and colonies and Ethiopia   [R07-32, part, line]
+  Only the depth of the Italian coast strip was open. In 1908 it was set at
+  60 km.
+
+Ethiopia and Kingdom of Italy and colonies   [R07-33, sliver, line]
+  Same open line. Ethiopia did not claim the coast at Edd.
+
+Ethiopia and Kingdom of Italy and colonies   [R07-34, whole, title]
+  Menelik gave up this land in the treaties of 1896 and 1900.
+
+Ethiopia and Somali rulers   [R07-35, part, title]
+  Menelik claimed the town and forced Ferrandi out in April 1897. Holder
+  changed to SOM. The land west of the Juba was not in his demand.
+
+Kingdom of Italy and colonies and Somali rulers   [R07-37c, part, sphere]
+  Only the Rahanweyn south lay in the Italian sphere. Kelafo was on the
+  Ethiopian side of the line of 1897.
+
+France and local rulers   [R07-41a, second claimant]
+  France pushed south from Beyla, but by its own treaty of 1892 the land
+  south of the Tembikounda parallel was Liberian until 1907.
+
+France and local rulers   [R07-41b, part, sphere]
+  Only the Guerze north was sought by France.
+
+France and local rulers   [R07-44b, part, occupation]
+  Wrong in the first table. The land between Logone and Chari was German by
+  treaty until 4 November 1911. French troops only passed through.
+
+Germany and Britain   [R07-45, part, title]
+  Turned round after the owner change. Germany got Yendi, a third of the
+  county, by the treaty of 14 November 1899. Both sides had accepted the
+  split.
+
+France and Britain   [R07-46, sliver, occupation]
+  Ended in 1898-1899. France gave up the Nile basin on 21 March 1899.
+
+Ottoman Empire and Britain   [R07-47, whole, title]
+  The press of January 1899 expected a formal Ottoman protest. I found no
+  text of one and no later step to recover the Sudan.
+
+Spain and colonies and Sultanate of Morocco   [R07-48, sliver, title]
+  Turned round after the owner change. Spain's right covers the town and
+  about 12 square km, which Morocco accepted by treaty.
+
+Sultanate of Morocco and local rulers   [R07-N10, whole, title]
+  Moroccan writers say the caids were named through Tafilalt, without dates.
+  The town had been deserted since 1895. No act of the sultan's government
+  is shown for 1901.
+
+France and Bornu   [R07-N11, part, occupation]
+  A French column entered Dikwa on 31 December 1900. The place lay in the
+  German sphere and France did not mean to keep it.
+
+Britain and Sokoto   [R07-N12, part, sphere]
+  Only the western strip towards Yola lay on the British side of the line of
+  1893.
+
+Kingdom of Italy and colonies and Ottoman Empire   [R07-N13, whole, sphere]
+  Italy sounded out France in secret letters of 14 and 16 December 1900. It
+  put no claim to the Porte before 1911.
+
+Wadai and France   [R07-N16, whole, title]
+  Baguirmi paid tribute to Wadai until Rabih came in 1893. It took French
+  protection in 1897. No Wadai demand is known for 1901.
+
+Ottoman Empire and the Sanusi order   [R07-N18, whole, title]
+  The Porte counted Kanem as hinterland of Tripoli in a general way. No
+  Ottoman act there is known.
+
+Liberia and France   [R07-N6, second claimant]
+  South of the Tembikounda parallel, so Liberian by the treaty of 1892.
+  Liberia never governed it and France had its posts to the north.
+
+Kingdom of Italy and colonies and Somali rulers   [R07-N8, part, title]
+  Italy kept its flag and an agent in the town, but had no claim west of the
+  Juba.
+
+Britain and Somali rulers   [R07-N9, part, title]
+  Only the barony Hargeisa lay in British Somaliland.
+
+Tibet and Britain   [R08-01, sliver, line]
+  Only the Giagong pastures at the northern tip of Sikkim were in question.
+  Tibet did not claim Gangtok or Kalimpong.
+
+Afghanistan and Britain   [R08-02, sliver, line]
+  Only the Khyber and Mohmand stretch of the line was unmarked. Kabul had
+  accepted the Durand Agreement and did not claim Peshawar.
+
+China and Britain   [R08-03, part, title]
+  China claimed Hunza, the Baltit barony, a quarter of the county, and had
+  left the British note of March 1899 unanswered. It never claimed Gilgit
+  town. The Tashkurgan barony (41 percent) was plain Chinese ground that the
+  county shape swallows, not disputed land. A war reason for the whole
+  county would overstate the case.
+
+Britain and local rulers   [R08-04a, part, line]
+  The British note of 14 March 1899 kept only the Lingzi Tang plains, the
+  southern part of this county, and offered the land farther north to China.
+
+Britain and local rulers   [R08-04b, whole, line]
+  Thaldat lies north of the hills that the 1899 note took as the border.
+  Britain had offered this land to China and treated that line as the
+  boundary until at least 1908, so no British claim was alive.
+
+China and Tibet   [R08-17, whole, title]
+  Closed before the start date: the throne gave Nyarong back to the Dalai
+  Lama in 1898. The general Qing title is in R08-N1.
+
+Afghanistan and Britain   [R08-21, part, title]
+  The Amir gave up Waziristan and Dawar in article 3 of the agreement of
+  1893. No open claim in 1901.
+
+Britain and local rulers   [R08-N2, whole, sphere]
+  Britain sent punitive expeditions and paid allowances, but its own Outer
+  Line put these hills outside British jurisdiction, and in November 1911
+  ministers still said that no frontier had been defined. A British claim
+  fits from 1911-1914, not in 1901.
+
+Britain and Tibet   [R08-N3, sliver, title]
+  Kashmir taxed the single village of Minsar near Kailash under the treaty
+  of 1684. One village, not the county, and no open quarrel over it was
+  found for this date.
+
+Britain and China   [R08-N8, sliver, title]
+  Hunza claimed the Raskam valley south of Karghalik. In March 1899 Britain
+  offered that Hunza would give up most of this if China dropped its claim
+  to Hunza. Only the thinly used upper valley is concerned; the other tract,
+  the Taghdumbash Pamir, lies in c_gilgit on this map.
+
+Germany and China   [R09-01a, whole, occupation]
+  Troops of eight powers under Waldersee held it while the peace was
+  negotiated. No power claimed the land and China stayed the sovereign, so
+  it must not give anyone a right to war. Peking and Chochow lay entirely
+  inside the lines.
+
+Germany and China   [R09-01b, most, occupation]
+  Troops of eight powers under Waldersee held it while the peace was
+  negotiated. No power claimed the land and China stayed the sovereign, so
+  it must not give anyone a right to war. The southern line ran north of
+  Hochien, so only the edge of the Paoting county was free.
+
+Germany and China   [R09-01c, part, occupation]
+  Troops of eight powers under Waldersee held it while the peace was
+  negotiated. No power claimed the land and China stayed the sovereign, so
+  it must not give anyone a right to war. The Tientsin government covered
+  the city and the river down to Taku; Jizhou and Zunhua in the north lay
+  outside the line Pinggu-Sanhe.
+
+Germany and China   [R09-02, sliver, occupation]
+  Two garrison towns outside the leased land, inside the 50 km zone where
+  Germany had only a right of passage and China kept its sovereignty.
+
+Portugal and colonies and China   [R09-03, sliver, line]
+  A few islands beside Macau in the Xiangshan barony, left open by the
+  treaty of 1887. Canton itself was never claimed, so a claim on the whole
+  county would be false.
+
+China and Germany   [R09-04, sliver, title]
+  Lease signed in 1898 and not contested in 1901. No county is German in the
+  table.
+
+China and Britain   [R09-05, sliver, title]
+  One small fort inside British territory. Real protest, but far below
+  county size; no county is British here.
+
+China and Britain   [R09-06, sliver, title]
+  Lease signed in 1898 and not contested in 1901; part of one barony.
+
+China and France   [R09-07, sliver, title]
+  Limits agreed on 16 November 1899 and ratified on 5 January 1900; nothing
+  open.
+
+Japan and China   [R09-08, whole, sphere]
+  China only promised not to cede Fukien to another power. Japan told
+  Washington in 1900 that it had no territorial designs, so no claim to the
+  land existed.
+
+China and France   [R09-09, sliver, line]
+  Line agreed in 1887 and 1895 and marked in the 1890s. China gave up its
+  suzerainty over Vietnam in 1885.
+
+Siam and France   [R09-10, whole, title]
+  Claim dead: Siam renounced the whole left bank of the Mekong by treaty on
+  3 October 1893.
+
+Russia and China   [R09-N1, sliver, title]
+  Russia took the left bank of the river opposite the British and German
+  settlements at Tientsin in 1900 and had its concession confirmed on 9
+  November 1900; the limits at the railway station were still in dispute
+  with Britain. A town quarter, not a county.
+
+Russia and China   [R09-N2, sliver, occupation]
+  Russian troops held the railway from Tongku to Shanhaikwan in autumn 1900
+  and other allies stood at its end. Only the line through Tangshan and
+  Lanchow was held and no land was claimed. Date of handover to the Germans
+  early in 1901 not confirmed; source read as a search extract.
+
+Germany and China   [R09-N3, part, occupation]
+  Waldersee's line of May 1901 ran south of Sinlo and north of Hochien, so
+  Tingchow and Ichow lay inside it. A garrison on 1 January 1901 itself was
+  not confirmed. No land was claimed.
+
+Russia and China   [R10-03, whole, occupation]
+  Troops only. Russia never claimed the land as its own, and the convention
+  of 1902 calls Manchuria an integral part of the Chinese Empire.
+
+China and Russia   [R10-05, part, title]
+  The lease itself was not contested in 1901. What China wanted back was the
+  north of the county (about 44 percent), which was only under Russian
+  military occupation and counts here as Russian through the way the county
+  is cut.
+
+Britain and China   [R10-09, part, line]
+  Only the barony of Wa (45 percent) lay in the disputed zone. The
+  commissioners of 1899 to 1900 could not agree where the line of the 1894
+  and 1897 conventions ran.
+
+Britain and China   [R10-11, part, line]
+  Britain proposed the watershed between the N'Maikha and the Salween in
+  July 1898. The Chinese foreign office refused on 25 March 1900 and claimed
+  the land up to the N'Maikha. That covers the baronies of Sawlaw and
+  Chipwi, 37 percent. British troops fought Chinese border posts at Hpare in
+  February 1900.
+
+Britain and China   [R10-14, whole, sphere]
+  Britain gave up Kenghung in 1894 and the upper Mekong in 1896. No claim
+  was alive in 1901.
+
+France and Siam   [R10-15, sliver, occupation]
+  A garrison in Chantabun town as a pledge for the treaty of 1893. Siam
+  governed the province and France did not claim it.
+
+France and Siam   [R10-16, most, sphere]
+  No French claim to these lands was found for 1 January 1901. In the talks
+  of 1899 and 1901 France asked for land across the Mekong, which meant the
+  side facing Luang Prabang. Bassac and Melouprey first appear in the
+  convention of October 1902 and the coast in 1904.
+
+France and Siam   [R10-17, most, sphere]
+  In 1897 the French foreign minister named Battambang and Angkor as the
+  price of a settlement, but Siam's right rested on the treaty of 1867 with
+  France and the talks of 1899 and 1901 left the provinces out. They came
+  back as a demand in 1904 to 1907.
+
+Britain and Siam   [R10-20, whole, sphere]
+  London treated these states as dependencies of Siam in the secret
+  convention of 1897, in the boundary agreement of 1899 and again in October
+  1902. The wish to take them came from Singapore and not from the
+  government.
+
+Netherlands and Dutch East Indies and Portugal and colonies   [R10-21, part, line]
+  The enclave of Noimuti and the line around Dutch Insana, together 37
+  percent. The larger part with Dili was Portuguese without question.
+
+Britain and Britain   [R10-23, part, title]
+  A real grievance of the sultan over Limbang, but it lies between two
+  protected states inside the British realm, so there is no foreign
+  claimant.
+
+Netherlands and Dutch East Indies and Britain   [R10-24a, sliver, line]
+  Settled by the convention of 1891. Later surveys only marked the line.
+
+Britain and Netherlands and Dutch East Indies   [R10-24b, part, line]
+  The county is Dutch after correction. The north with Keningau was British
+  by the convention of 1891, and neither side asked for the other's part.
+
+United States and Britain   [R10-26, whole, title]
+  The United States made no claim to North Borneo.
+
+Spain and colonies and United States   [R10-29, sliver, title]
+  Sibutu and Cagayan de Sulu were sold by the treaty of 7 November 1900.
+  Spain pressed nothing.
+
+United States and Netherlands and Dutch East Indies   [R10-30, sliver, title]
+  One small island, and the question was raised only in 1906.
+
+Japan and Korean Empire   [R10-32, sliver, title]
+  The rocks are not part of the county, and the Japanese step came in 1905.
+
+China and Japan   [R10-33, whole, title]
+  China had protested in 1879 but let the matter rest after 1895.
+
+Siam and France   [R10-N11, part, title]
+  Siam still held the right bank with Sainyabuli (32 percent) until 1904,
+  and France had asked for it since 1899. It counts as French here only
+  through the way the county is cut.
+
+France and Siam   [R10-N12, part, sphere]
+  The 25 km zone along the Mekong where Siam could keep no troops under the
+  treaty of 1893. Officials in Hanoi wanted the plateau, but the French
+  government made no claim to it.
+
+China and Russia   [R10-N13, whole, title]
+  Ceded in 1860. The Qing government did not reopen the matter.
+
+China and local rulers   [R10-N4, part, title]
+  The Chinese answer of 25 March 1900 claimed land only up to the N'Maikha,
+  which takes in the eastern barony of Hkawlanghu (37 percent) and not the
+  Putao plain.
+
+Korean Empire and China   [R10-N6, part, title]
+  Korean settlers and police districts reached the river side opposite
+  Kyongwon, but the claim centred on Yenki and Helong.
+
+Britain and China   [R10-N8, part, occupation]
+  Six powers, Britain first, held the forts and gate of Shanhaiguan from the
+  autumn of 1900. The claimant column can name only one of them.
+
+China and Britain   [R10-N9, sliver, title]
+  Namwan tract, 85 square miles, held by Britain on perpetual lease from
+  1897 with Chinese title kept. The matching county is the closest one on
+  the map.
+
+
+1929: DISPUTES IN THE GAME
+
+Britain claims from local rulers   [R06-N12]
+  Thamud
+  Missed. 87 per cent lies on the British side of the line ratified in 1914,
+  which marked spheres of influence, not rule. No British officer had been
+  there. Harmless empty land; drop it first if the list must be shortened.
+
+China claims from Britain   [R10-13]
+  Fort Hertz
+  The Republic of China claimed all of Burma north of a line from Myitkyina
+  to India. The frontier north of 25 degrees 35 minutes was never agreed,
+  and Nanking offered boundary talks in 1929 that Britain brushed aside.
+
+China claims from Japan   [R10-04]
+  Dairen
+  China held full title to the unleased north, and its note of 10 March 1923
+  called the 1915 extension void and asked for the return of Port Arthur and
+  Dairen. Japan refused and stayed. The Nationalists kept the call to end
+  such treaties in July 1928, but no new demand for Dairen on 1 January 1929
+  was found.
+
+China claims from Mongolian People's Republic   [R05-10a]
+  Achit Nur, Arvai-Kheer, Barun Urt, Bayan Tumen, Bombogor, Buir Nor, Bulgan
+  Gol, Burkhan Khaldun, Choir, Darkhad, Delgerekh, Egin Gol, Erdene Zuu,
+  Gurvan Saikhan and 31 more
+  The Republic claimed all Outer Mongolia, refused to recognise the
+  Mongolian state, and had Soviet acknowledgement of its sovereignty in the
+  1924 agreement. The new Nanking government set up a commission for
+  Mongolian and Tibetan affairs on 1 February 1929. It held no power there
+  and took no action on the date, so not 3.
+
+China claims from Mongolian People's Republic   [R05-10b]
+  Altan-Bulag, Dadal, Dayan Derkh, Khentei, Tabyn-Bogdo, Uldza, Zelter
+  Same claim. These border counties also hold some Soviet land that China
+  did not claim. c_karatsagaan is added because it is Mongolian after the
+  correction.
+
+China claims from Mongolian People's Republic   [R10-06]
+  Tamsag Bulak
+  The Chinese government counted Outer Mongolia as Chinese land until 1946
+  and did not recognise the People's Republic. The claim was formal and
+  alive but not pressed with force in January 1929.
+
+China claims from Tannu Tuva   [R05-11]
+  Bii-Khem, Kara-Khol, Khemchik, Kyzyl, Mongun-Taiga, Samagaltai, Sut-Khol,
+  Todzha, Turan
+  China never recognised the Tuvan state and signed no cession. Peking
+  protested in 1921, and a Chinese press history says Nanking raised the
+  claim with Moscow several times from the late 1920s on, without an answer.
+  No dated note of 1928-1929 was found.
+
+China claims from Tibet   [R08-10]
+  Chamdo, Dengko, Derge, Draya, Dzachuka, Dzogang, Gonjo, Lhatok, Markham,
+  Pasho, Pelyul, Rima, Shopando, Tsawarong
+  The decree of 17 September 1928 made Xikang a province, on paper also west
+  of the Yangtze, and the truce of 1918 was only provisional. The most
+  active Chinese claim in the region; war followed in 1930-1932.
+
+China claims from Tibet   [R08-09]
+  Amdo, Argog, Aso, Bachen, Damshung, Garco, Garkung, Gartok, Gegyai,
+  Gertse, Gomo Tso, Gyamda, Gyantse, Gyatsa and 42 more
+  The Republic took over the Qing title to all Tibet and never gave it up;
+  the Mongolian and Tibetan Affairs Commission was being formed in the
+  winter of 1928-1929. Lhasa expelled the Chinese in 1912-1913 and ruled
+  alone. No troops or officials were sent on this date.
+
+China claims from local rulers   [R08-15]
+  Amne Machin, Golok, Mado, Serta
+  Nanking placed the Golok lands in Qinghai and Serta in Xikang in September
+  1928, and the Ma family had fought the tribes since about 1917 without
+  lasting control. No other state governed there.
+
+Egypt claims from Britain   [R07-49]
+  Abu Hamed, Atbara, Butana, Delgo, Dongola, El Fasher, El Obeid, En Nahud,
+  Gebeit, Gedaref, Geneina, Halaib, Kadugli, Kassala and 24 more
+  Egypt never gave up its share in the Sudan. Britain kept the question open
+  in 1922, and the treaty talks of 1930 broke down over it.
+
+France claims from local rulers   [R07-53]
+  Bardai
+  French by the treaties of 1899 and 1919. A French force entered in
+  December 1928 and took Bardai in early November 1929.
+
+France claims from local rulers   [R07-55a]
+  Draa, Tafilalt
+  French Protectorate of Morocco since 1912. The last free zones were ringed
+  by posts and taken in 1932-1934.
+
+France claims from local rulers   [R07-55b]
+  Goulimine
+  French Protectorate zone, except the Spanish enclave of Ifni on the coast.
+  Taken in early 1934.
+
+France claims from local rulers   [R07-58a]
+  Tindouf
+  On the French side of every line. Taken in March 1934.
+
+Germany claims from Poland   [R02-11a]
+  Tczew, Toruń, Świecie
+  Ceded in 1920 without a vote. German governments refused in public to
+  accept the border, again at Königsberg in December 1927, and the Foreign
+  Office counted the Corridor among the lands it could regain. It wanted
+  this by peaceful means and did not press it in January 1929. All three
+  counties were West Prussian before 1919.
+
+Germany claims from Poland   [R02-11b]
+  Chojnice
+  Ceded in 1920 without a vote. German governments refused in public to
+  accept the border, again at Königsberg in December 1927, and the Foreign
+  Office counted the Corridor among the lands it could regain. It wanted
+  this by peaceful means and did not press it in January 1929. The Konitz
+  half that Poland held was West Prussian. The Schlochau half was German
+  already.
+
+Germany claims from Poland   [R02-12]
+  Katowice
+  The Katowice and Lubliniec area, given to Poland in 1921-1922. A Foreign
+  Office paper for the envoy in Warsaw names Danzig, the Corridor and the
+  northern part of Upper Silesia as the lands to regain, and this county is
+  that northern part. Beuthen town was German already.
+
+Germany claims from the Saar   [R02-14]
+  Saarbrücken
+  Germany gave up only the government of the Saar for 15 years, until a
+  vote. An early return was one of the first aims of Stresemann's policy,
+  and talks with France opened in November 1929. All land under the League
+  commission was meant. Bitsch in this county was French and not claimed.
+
+Kingdom of Hejaz and Nejd claims from Transjordan mandate   [R06-17a]
+  Maan
+  Ibn Saud inherited the Hejaz claim to Maan and Aqaba. His letter of 21 May
+  1927 kept the status quo without giving the claim up. Quiet but standing
+  until 1965.
+
+Kingdom of Hungary claims from Czechoslovakia   [R02-16a]
+  Banská Štiavnica, Košice, Mukačevo, Rimavská Sobota
+  Budapest never named a line in public. Its set formula at the end of the
+  1920s was: land with a Magyar majority back at once, a vote in the rest.
+  In June 1928 Bethlen told the Italian envoy that he wanted Upper Hungary,
+  all Ruthenia and parts of the eastern lands, but not Croatia or historic
+  Transylvania. I take a county only when it was named in 1928 and Magyar
+  speakers were its largest group in 1910. Magyar speakers in 1910: Hont 55,
+  Nógrád 76, Gömör 58, Abaúj-Torna 77 and Bereg 48 percent. c_bereg is the
+  closest call: Ruthenians followed with 43 percent, but its towns lay in
+  the Magyar plain and all Ruthenia was named in 1928.
+
+Kingdom of Hungary claims from Romania   [R02-17a]
+  Oradea, Satu Mare
+  Budapest never named a line in public. Its set formula at the end of the
+  1920s was: land with a Magyar majority back at once, a vote in the rest.
+  In June 1928 Bethlen told the Italian envoy that he wanted Upper Hungary,
+  all Ruthenia and parts of the eastern lands, but not Croatia or historic
+  Transylvania. I take a county only when it was named in 1928 and Magyar
+  speakers were its largest group in 1910. These two are the eastern lands
+  on the border outside historic Transylvania. Magyar speakers in 1910:
+  Bihar 57 and Szatmár 68 percent.
+
+Kingdom of Hungary claims from Yugoslavia   [R02-18a]
+  Subotica
+  Northern Bácska with Subotica and Senta, the Magyar part of Bács-Bodrog
+  county. It falls under the formula for Magyar land, but the summary of
+  Bethlen's list of June 1928 does not name it and Budapest did not press
+  it, so strength 1.
+
+Kingdom of Italy and colonies claims from France   [R07-51a]
+  Djado
+  France itself offered Djado to Italy on 21 December 1928. Mussolini asked
+  for more on 29 June 1929.
+
+Kingdom of Italy and colonies claims from local rulers   [R07-54]
+  Ghat, Murzuk, Sebha, Zuila
+  Italian by the peace of 1912 and the treaty of Lausanne. The conquest ran
+  from November 1929 to February 1930.
+
+Lithuania claims from Poland   [R02-07]
+  Brasław, Oszmiana, Wilno
+  Lithuania held to the line of its treaty with Soviet Russia of 12 July
+  1920, which gave it Vilnius, Oshmyany and Braslav. The constitution of May
+  1928 names Vilnius as capital and there were no diplomatic relations. All
+  land that Poland really held in these three counties was claimed; the
+  Utena, Ukmergė and Kėdainiai parts were Lithuanian already. c_grodno
+  belongs to the same claim and stands in the northeast list (R04-02).
+
+Lithuania claims from Poland   [R04-02]
+  Grodno
+  Grodno and Lida were both given to Lithuania by the treaty with Soviet
+  Russia of 12 July 1920. Lithuania held between the wars that its legal
+  borders were those of this treaty, kept no relations with Poland and had
+  the treaty confirmed in the pact with Moscow of 28 September 1926.
+  Pressure was on Vilnius first, so strength 2. Belongs with R02-07.
+
+Mutawakkilite Kingdom of Yemen claims from Britain   [R06-21a]
+  Ahwar
+  The Imam claimed all of south-western Arabia and refused the line of 1914.
+  His troops held half of the Audhali country and parts of Upper Yafa.
+
+Mutawakkilite Kingdom of Yemen claims from Idrisid Emirate of Asir   [R06-23]
+  Jizan
+  In the talks at Sanaa from June 1927 and at Mecca in June 1928 the Imam's
+  envoys called the Idrisid land a part of Yemen. He already held Midi,
+  Harad and Luhaiya. Unsettled on the date.
+
+Mutawakkilite Kingdom of Yemen claims from local rulers   [R06-N10]
+  Marib
+  Missed. Imam Yahya held himself ruler of all Yemen, had put down the Jauf
+  tribes in 1924 and was extending his rule to the east; Marib fell a few
+  years later. Nobody else governed the land.
+
+Persia claims from Bahrain   [R06-18]
+  Bahrain
+  Formal protests to Britain and the League of Nations in November 1927 and
+  August 1928 for the whole sheikhdom.
+
+Soviet Union claims from Romania   [R02-09a]
+  Cahul, Cetatea Albă, Chișinău, Ismail, Orhei, Soroca
+  Moscow never accepted the union of 1918 and still refused to do so when it
+  signed the protocol of 9 February 1929. The same claim is listed as
+  R04-01, so keep one of the two.
+
+Spain and colonies claims from local rulers   [R07-57]
+  Smara
+  Spanish by the conventions of 1904 and 1912 and claimed by no other state.
+  Spain kept to the coast until 1934.
+
+Tibet claims from China   [R08-11a]
+  Nyarong
+  Lhasa ruled Nyarong directly from 1865, with the throne's consent
+  confirmed in 1898, until Zhao Erfeng drove its officials out in 1911. The
+  truce of 1918 left it to China only until a final settlement, and Tibetan
+  troops came back in the war of 1930-1932.
+
+Tibet claims from China   [R08-11b]
+  Kanze
+  The truce of 1918 gave Kanze to China for the time being. The larger
+  barony, Axu, was Derge pasture on the Tibetan side. Lhasa claimed Beri
+  next to Kanze, and its army took Beri and much of Kanze district in 1930.
+
+
+1929: CHECKED AND LEFT OUT
+
+Portugal and colonies and Spain and colonies   [R01-02, part, title]
+  As in 1901. The convention of 29 June 1926 left out the stretch from the
+  Caia to the Cuncos because Portugal would not give up Olivenza. Still only
+  27 percent of the county
+
+Spain and colonies and Britain   [R01-04, sliver, title]
+  Primo de Rivera had once wished to exchange Ceuta for Gibraltar, but no
+  formal demand by his government was found. Gibraltar has no county on this
+  map
+
+Irish Free State and Britain   [R01-05a, whole, title]
+  Not alive on this date. The Free State signed the agreement of 3 December
+  1925 that kept the border as it was, and lodged it with the League itself.
+  The constitutional claim dates from 1937
+
+Irish Free State and Britain   [R01-05b, most, title]
+  As for c_ulster. About two thirds of the county was in Northern Ireland;
+  Dundalk, Ardee and Monaghan were already in the Free State
+
+Irish Free State and Britain   [R01-06, sliver, line]
+  Who controlled the water of Lough Foyle was left open by partition.
+  Fishing rights only, no land
+
+Switzerland and France   [R01-07, sliver, line]
+  Actively before the Permanent Court, but only over where the French
+  customs line stood. Switzerland did not claim the land. The small Savoy
+  zone of 1816 was about 151 square km
+
+France and Britain   [R01-09, sliver, title]
+  Still unsettled in 1929, when Britain protested about a Frenchman building
+  on the Minquiers. Reefs without a county on this map
+
+Belgium and Netherlands and Dutch East Indies   [R01-10a, sliver, title]
+  Wrong county for this claim: Zeelandic Flanders lies south of the Scheldt
+  and on this map is the barony of Hulst, already inside Belgian c_gent.
+  c_zeeland holds Middelburg, Bergen op Zoom and Brielle. The powers ruled
+  out a transfer of land on 4 June 1919 and the 1925 treaty asked for none
+
+Belgium and Netherlands and Dutch East Indies   [R01-10b, whole, title]
+  Dutch Limburg, the other half of the Belgian demand of 1919, is this
+  county. Not alive on this date: refused in 1919, and the 1925 treaty dealt
+  with waterways only. Time magazine still wrote of a Belgian claim in
+  August 1928, but no formal demand was found
+
+Netherlands and Dutch East Indies and Belgium   [R01-11, sliver, line]
+  The Wielingen channel off Zeebrugge. Both governments claimed the water;
+  no land in the county. The central region has the same quarrel from the
+  Belgian side as R02-34
+
+Kingdom of Italy and colonies and France   [R01-13a, whole, title]
+  Press and party talk. No claim by the Italian government found for this
+  date; the public demands came in November 1938
+
+Kingdom of Italy and colonies and France   [R01-13b, most, title]
+  As R01-13a. Share of the lands ceded in 1860 as in R01-12b
+
+Spain and colonies and France   [R01-15, most, title]
+  As in 1901. Not Spanish policy
+
+Kingdom of Italy and colonies and France   [R01-N5, sliver, line]
+  As R01-N4: the maps still differed, no exchange between the governments
+  found for this date
+
+Lithuania and Poland   [R02-08, most, title]
+  The treaty of 1920 stopped short of the Suwałki side and left it open. I
+  found no separate government demand for Sejny or Suwałki near January
+  1929, so the claim was not pressed as title.
+
+Soviet Union and Romania   [R02-09b, part, title]
+  Same live claim, but only the Khotin barony (43 percent) was Bessarabian.
+  Czernowitz and the rest were Austrian until 1918 and outside the claim.
+
+Poland and Latvia   [R02-10, part, title]
+  Real and still open on 1 January 1929, but it covered only Grīva and six
+  parishes next to it, by my estimate well under a third of the county.
+  Poland accepted the existing border in 1929.
+
+Germany and Poland   [R02-11c, part, title]
+  The Polish land here (Nakel, Znin, Bromberg, Inowrazlaw) had been in the
+  Prussian province of Posen, not in West Prussia, and Włocławek had been
+  Russian. In June 1926 Stresemann held the old border without Posen to be
+  the most he could get. I found no source of the time that names these
+  counties as a German demand.
+
+Germany and Free City of Danzig   [R02-13, whole, title]
+  I change the first reader's no. Danzig comes first in Stresemann's list of
+  September 1925 and in the Foreign Office paper for Warsaw, next to the
+  Corridor, and no other state claimed the city. Strength 1 because Berlin
+  said this in private and did not press it in January 1929. The Polish
+  coast in this county (Gdynia, Puck) belongs to the Corridor claim.
+
+France and the Saar   [R02-15, most, title]
+  France owned the mines and stood on the ballot, but its government did not
+  claim the territory in 1929.
+
+Kingdom of Hungary and Czechoslovakia   [R02-16b, part, title]
+  Budapest never named a line in public. Its set formula at the end of the
+  1920s was: land with a Magyar majority back at once, a vote in the rest.
+  In June 1928 Bethlen told the Italian envoy that he wanted Upper Hungary,
+  all Ruthenia and parts of the eastern lands, but not Croatia or historic
+  Transylvania. I take a county only when it was named in 1928 and Magyar
+  speakers were its largest group in 1910. The Magyar belt (Csallóköz and
+  the Galanta plain) is about half of the land and does not hold Bratislava,
+  the capital of Slovakia. Slovak speakers were the largest group of the
+  county in 1910, 43 to 42 percent. Not enough for a war over the whole
+  county.
+
+Kingdom of Hungary and Czechoslovakia   [R02-16c, part, title]
+  Budapest never named a line in public. Its set formula at the end of the
+  1920s was: land with a Magyar majority back at once, a vote in the rest.
+  In June 1928 Bethlen told the Italian envoy that he wanted Upper Hungary,
+  all Ruthenia and parts of the eastern lands, but not Croatia or historic
+  Transylvania. I take a county only when it was named in 1928 and Magyar
+  speakers were its largest group in 1910. Only the southern edge had a
+  Magyar majority, by my sketch a quarter of c_ungvar and an eighth of
+  c_bars. In Ung county Ruthenian speakers were the largest group in 1910
+  (38 to 33 percent). The town of Ungvár was mostly Magyar, so an event may
+  still raise it later.
+
+Kingdom of Hungary and Czechoslovakia   [R02-16d, sliver, title]
+  Budapest never named a line in public. Its set formula at the end of the
+  1920s was: land with a Magyar majority back at once, a vote in the rest.
+  In June 1928 Bethlen told the Italian envoy that he wanted Upper Hungary,
+  all Ruthenia and parts of the eastern lands, but not Croatia or historic
+  Transylvania. I take a county only when it was named in 1928 and Magyar
+  speakers were its largest group in 1910. Slovak and Ruthenian land.
+  Budapest asked for a vote here, not for the land outright, and a tenth of
+  a county at most lay in the Magyar belt.
+
+Kingdom of Hungary and Romania   [R02-17b, part, title]
+  Budapest never named a line in public. Its set formula at the end of the
+  1920s was: land with a Magyar majority back at once, a vote in the rest.
+  In June 1928 Bethlen told the Italian envoy that he wanted Upper Hungary,
+  all Ruthenia and parts of the eastern lands, but not Croatia or historic
+  Transylvania. I take a county only when it was named in 1928 and Magyar
+  speakers were its largest group in 1910. Magyar speakers were strong in
+  some towns, such as Arad, but not in the land around them. In Arad county
+  they were 30 percent in 1910 against 58 percent Romanian.
+
+Kingdom of Hungary and Romania   [R02-17c, whole, title]
+  Historic Transylvania. Bethlen told the Italian envoy in June 1928 that he
+  did not ask for its return but wanted it to be an independent state. This
+  also covers the Magyar Székely counties. Hungary demanded them only later.
+
+Kingdom of Hungary and Yugoslavia   [R02-18b, part, title]
+  Southern Bačka and the western Banat. Serbs, Germans and Romanians
+  outnumbered Magyars, and I found no government statement of 1928 that
+  names this land.
+
+Kingdom of Hungary and Republic of Austria   [R02-19, most, title]
+  Bethlen said at Sopron in October 1928 that Hungary had never given up
+  Burgenland of its own will, but he dropped the matter after the Austrian
+  protest and told Seipel so in December. By 1 January 1929 it was in fact
+  given up. The main town, Wiener Neustadt, was never Hungarian.
+
+Republic of Austria and Kingdom of Hungary   [R02-20, part, title]
+  Settled by the vote of December 1921. Only Burgenland politicians still
+  spoke of Sopron.
+
+Germany and Belgium   [R02-21, sliver, title]
+  The ceded land (Eupen, Malmedy, St Vith) lies on the map in c_aachen,
+  which Germany holds, so there is no Belgian county to claim. Germany
+  guaranteed this border at Locarno, and the secret talks on a paid return
+  failed in 1926.
+
+Germany and France   [R02-22a, most, title]
+  Settled: Germany guaranteed the border at Locarno in 1925 and its
+  government claimed nothing here in 1929. The unrest in Alsace in 1928 was
+  about home rule.
+
+Germany and France   [R02-22b, part, title]
+  Settled: Germany guaranteed the border at Locarno in 1925 and its
+  government claimed nothing here in 1929. Only 42 percent of the county had
+  been German.
+
+France and Germany   [R02-23a, most, occupation]
+  Garrison under Article 429 of the Treaty of Versailles with a fixed end.
+  France did not claim the land. In c_mainz the British held Wiesbaden.
+
+France and Germany   [R02-23b, part, occupation]
+  Garrison under Article 429 of the Treaty of Versailles with a fixed end.
+  France did not claim the land. Only the land west of the Rhine was
+  occupied here. Lorsch, Heidelberg and Hockenheim were free.
+
+Belgium and Germany   [R02-24, most, occupation]
+  Garrison of the second zone until November 1929, without a claim to the
+  land.
+
+Germany and Lithuania   [R02-25, part, title]
+  The Memel Territory is about 40 percent of the county; Tauragė was never
+  German. Germany signed a border treaty with Lithuania on 29 January 1928
+  on the basis of Versailles. Its diplomats kept a later return in mind but
+  no claim was made.
+
+Poland and Czechoslovakia   [R02-26a, part, title]
+  Divided on 28 July 1920, and the last quarrel, Javorina, was closed in
+  1924.
+
+Poland and Czechoslovakia   [R02-26b, sliver, title]
+  The Czech side of Teschen lies on the map in c_cieszyn, which Poland
+  holds, and hardly touches c_opava. The Polish government took the question
+  up again only in the 1930s.
+
+Republic of Austria and Kingdom of Italy and colonies   [R02-27, whole, title]
+  Vienna protested about the treatment of the German speakers but told
+  Mussolini in July 1928 that the area was an Italian matter.
+
+Soviet Union and Poland   [R02-28, whole, title]
+  In the Riga treaty of 1921 Russia and Ukraine gave up all claims west of
+  the border, and I found no formal Soviet claim in 1929. The land was taken
+  in 1939.
+
+Yugoslavia and Republic of Austria   [R02-29, part, title]
+  Settled by the vote of 10 October 1920, which Belgrade accepted. Only the
+  southern strip had been claimed.
+
+Yugoslavia and Romania   [R02-30, part, title]
+  Settled by the protocol of 24 November 1923 and the exchange of villages
+  in 1924.
+
+Poland and Germany   [R02-31, most, title]
+  Settled by the votes of 11 July 1920. No Polish government claim in 1929.
+
+Germany and Czechoslovakia   [R02-32a, part, title]
+  Often assumed because of 1938. The land had been Austrian, not German, and
+  Berlin did not claim it in 1929.
+
+Germany and Czechoslovakia   [R02-32b, sliver, title]
+  The small Hultschin district was the only land that Germany lost to
+  Czechoslovakia. No government demand for it in 1929 was found.
+
+Germany and Republic of Austria   [R02-33, whole, title]
+  A union of two states that both sides talked of, barred by the peace
+  treaties. It was not a claim against Austria and should not give a reason
+  for war.
+
+Belgium and Netherlands and Dutch East Indies   [R02-34, sliver, line]
+  A dispute between governments over the Wielingen channel, that is over sea
+  water. No land was claimed.
+
+Soviet Union and Romania   [R02-N1, part, title]
+  Fălești and Ungheni east of the Prut are 59 percent of the pixels and fell
+  under the Bessarabian claim. The county stands for the city of Iași and
+  its district west of the river, the old capital of Moldavia, which Moscow
+  never claimed. Iași alone had about 103,000 people in 1930 and the claimed
+  part holds no large town. Judged as part on purpose, so that nobody gets a
+  legal war for Iași.
+
+Poland and Free City of Danzig   [R02-N2, most, title]
+  Not a real quarrel but a flaw of the map. Gdynia and Puck, more than half
+  of this county, were Polish land by treaty, and the county goes to Danzig
+  because of the city. Poland had port and railway rights in Danzig and did
+  not claim the city. Give Poland its access to the sea in another way than
+  by a reason for war.
+
+Germany and Poland   [R02-N3, most, title]
+  The rest of the former province of Posen. Stresemann left Posen out of
+  what he hoped to regain, and the Foreign Office was ready to leave it to
+  Poland.
+
+Netherlands and Dutch East Indies and Germany   [R02-N5, sliver, line]
+  As R02-N4. Still open in 1929.
+
+Bulgaria and Greece   [R03-15, part, title]
+  Real and still open, but the treaty promised only an economic outlet, and
+  the last demand found (1919-1924) was for access through a strip of land
+  to a port. No demand for the whole county in 1928-1929 was found
+
+Persia and Turkey   [R03-16, sliver, line]
+  Pressed hard in early 1929, but only over strips by Little Ararat and
+  Kotur. Settled in 1932
+
+Turkey and Kingdom of Italy and colonies   [R03-17, sliver, title]
+  Tiny islets off Castellorizo and Bodrum. Turkey had given up Rhodes and
+  the other main islands
+
+Bulgaria and Yugoslavia   [R03-18a, part, title]
+  Only the Strumica part (at most 38 percent) had been Bulgarian. Ceded by
+  treaty, and no demand by the government of 1929 was found
+
+Bulgaria and Yugoslavia   [R03-18b, sliver, title]
+  Only Tsaribrod beside Pirot. Niš and Pirot were not in question
+
+Bulgaria and Yugoslavia   [R03-18c, part, title]
+  Bosilegrad, ceded in 1920, is about a fifth of the county. Kyustendil was
+  Bulgarian anyway and is in a Yugoslav county only because the map cannot
+  split it
+
+Bulgaria and Yugoslavia   [R03-19, most, title]
+  No government claim on this date was found. The campaign was that of an
+  armed organisation and its stated aim was autonomy
+
+Bulgaria and Romania   [R03-20a, whole, title]
+  No government claim on this date was found. Northern Dobruja, Romanian
+  since 1878
+
+Bulgaria and Romania   [R03-20b, most, title]
+  Southern Dobruja was the best founded Bulgarian grievance and came back in
+  1940, but Bulgaria had signed the Treaty of Neuilly and no formal demand
+  by the government of 1929 was found. The Varna side was Bulgarian anyway
+
+Greece and Albania   [R03-21, part, title]
+  Northern Epirus here means Argyrokastro and Këlcyrë (32 percent of
+  c_antipatreia) and Himara (36 percent of c_avlonas). Awarded to Albania in
+  1921, and no formal Greek claim in 1929 was found. Korçë lies in c_ohrid,
+  which is Yugoslav
+
+Greece and Kingdom of Italy and colonies   [R03-22, whole, title]
+  No government claim on this date was found. Greece signed a treaty of
+  friendship with Italy on 23 September 1928
+
+Greece and Britain   [R03-23, whole, title]
+  Asked for by Cypriots. The Greek government stayed out of it
+
+Greece and Turkey   [R03-24, most, title]
+  Settled at Lausanne in 1923. No claim was left
+
+Kingdom of Italy and colonies and Yugoslavia   [R03-25a, most, title]
+  Promised to Italy in 1915 but given up at Rapallo in 1920 apart from Zara
+  city. The Nettuno conventions were ratified in 1928
+
+Kingdom of Italy and colonies and Yugoslavia   [R03-25b, part, title]
+  Split and Dubrovnik were not even in the promise of 1915, only islands
+  such as Hvar. Press claims only
+
+Yugoslavia and Kingdom of Italy and colonies   [R03-26, most, title]
+  No government claim on this date was found. Yugoslavia had signed the
+  treaties of 1920 and 1924. c_gacka is left out because the corrected table
+  gives it to YUG
+
+Republic of Austria and Kingdom of Italy and colonies   [R03-27, part, title]
+  Only the Bolzano part, 27 percent, is South Tyrol. Protests over the
+  minority, no claim to the land
+
+Albania and Yugoslavia   [R03-28, most, title]
+  The title King of the Albanians taken in September 1928 hinted at Kosovo,
+  but the frontier had been agreed in 1926 and no formal claim was made
+
+Kingdom of Hungary and Yugoslavia   [R03-29, whole, title]
+  No government claim on this date was found. Hungarian revision aimed at
+  Magyar-peopled land outside these counties
+
+Kingdom of Italy and colonies and France   [R03-30, whole, title]
+  The first public demand came on 30 November 1938
+
+Kingdom of Italy and colonies and Britain   [R03-31, whole, title]
+  No government claim on this date was found. A language quarrel in Maltese
+  politics
+
+Soviet Union and Turkey   [R03-32, most, title]
+  Settled in 1921. Raised again only in 1945
+
+Yugoslavia and Greece   [R03-N2, sliver, line]
+  Missed by the first reader's table. Yugoslavia pressed for control of its
+  free zone in the port of Salonica until the settlement of March to October
+  1929. A transit right with Greek sovereignty kept, not a claim to the city
+
+Germany and Denmark   [R04-03, part, title]
+  About 40 percent of c_ribe (the Tonder and Hojer side) is land ceded in
+  1920; Ribe, Varde and Esbjerg were Danish all along. Berlin declined to
+  recognise the line in the early 1920s, but no demand for a new border by
+  the government of January 1929 was found; its revision aims were in the
+  east.
+
+Denmark and Germany   [R04-04, part, title]
+  A wish of Danish circles for Flensburg and Central Schleswig in 1919 to
+  1920. The Danish government kept to the plebiscite line. North Schleswig,
+  about a third of the county, was already Danish and is only drawn inside a
+  German county.
+
+Finland and Soviet Union   [R04-06, whole, title]
+  Aim of the Academic Karelia Society. The Finnish state had accepted the
+  border in the Treaty of Tartu and asked only for the promised autonomy.
+
+Soviet Union and Finland   [R04-07a, whole, title]
+  Fixed by the Treaty of Tartu. No Soviet claim in 1929; the demands for
+  this land came in 1938 to 1940.
+
+Soviet Union and Finland   [R04-07b, part, title]
+  Petsamo, the Suonikyla lands and eastern Salla are only parts of these
+  counties. No Soviet claim in 1929; the demands came in 1939 to 1944.
+
+Sweden and Finland   [R04-08, whole, title]
+  Closed by the League Council in June 1921 and the convention of October
+  1921. Sweden accepted and did not reopen it.
+
+Soviet Union and Poland   [R04-09, whole, title]
+  Moscow gave up the land west of the line in the Treaty of Riga. Union with
+  Soviet Belarus was a party slogan in 1929, not a claim of the government.
+
+Poland and Soviet Union   [R04-10, whole, title]
+  Poland accepted the line in the Treaty of Riga. The parts of these
+  counties that Poland really held (Molodechno, Glebokie, Miory,
+  Mikaszewicze) are Polish land drawn inside Soviet counties, not a dispute.
+
+Soviet Union and Estonia   [R04-11, sliver, title]
+  Settled in 1920 and not contested by Moscow in 1929. Almost all of the
+  Petseri and Ivangorod strip is drawn in c_pskov and c_vodi, so hardly any
+  of these two counties is touched.
+
+Soviet Union and Latvia   [R04-12, sliver, title]
+  Settled in 1920 and not contested by Moscow in 1929. Pytalovo is drawn in
+  c_pskov, so hardly any of c_aluksne is touched.
+
+Romania and Soviet Union   [R04-13a, part, title]
+  Only about a third of the county (Balta and Birzula) was in the Moldavian
+  ASSR. Romania made no claim beyond the Dniester in 1929.
+
+Romania and Soviet Union   [R04-13b, sliver, title]
+  Only the Tiraspol corner was in the Moldavian ASSR. Romania made no claim
+  beyond the Dniester in 1929.
+
+Norway and Denmark   [R04-15, whole, title]
+  Norwegian feeling about the Treaty of Kiel was alive, but the government
+  pressed only East Greenland. No claim to the Faroes was found.
+
+China and Soviet Union   [R05-12, most, title]
+  Same Pamir claim as in 1901. China had still signed no line there and its
+  maps showed the sector as undefined. No Chinese demand of the 1920s was
+  found, so this is the weakest of the kept claims.
+
+Mongolian People's Republic and Tannu Tuva   [R05-13, sliver, line]
+  Only the exact line on the Tannu-Ola and the Tes was open. Mongolia
+  recognised Tuva in the treaty of 16 August 1926.
+
+Tannu Tuva and Mongolian People's Republic   [R05-14, sliver, line]
+  The same open line from the Tuvan side. Tuva gained the Dus-Dag salt area
+  in 1932, not the county.
+
+Mongolian People's Republic and Tannu Tuva   [R05-15, whole, title]
+  Dropped at state level: Ulan Bator recognised the Tuvan government in
+  autumn 1925 and by treaty in August 1926, under Soviet pressure.
+
+Mongolian People's Republic and China   [R05-16, whole, title]
+  A movement, not a government claim. c_EM_yujuelu is taken out because it
+  is now Russian in the table.
+
+Mongolian People's Republic and China   [R05-17, part, line]
+  An unmarked line in empty hills. The armed dispute dates from 1946-1948.
+
+Mongolian People's Republic and China   [R05-18a, whole, title]
+  The Mongolian government demanded the Altai district in writing on 20 May
+  1924 and the demand is described as standing from then on; nothing found
+  shows that it was withdrawn. No step of 1928-1929 was found, so the lowest
+  strength.
+
+Mongolian People's Republic and China   [R05-18b, most, title]
+  Same demand. The western edge of the county was Soviet.
+
+Soviet Union and Afghanistan   [R05-19, sliver, title]
+  One river island, handed back in February 1926 and recognised as Afghan in
+  August 1926.
+
+Soviet Union and Japan   [R05-20, whole, title]
+  The convention of 20 January 1925 kept the Treaty of Portsmouth in force.
+  The Soviet claim belongs to 1945.
+
+Japan and Soviet Union   [R05-21, whole, occupation]
+  Ended in May 1925. Japan kept only oil and coal concessions.
+
+Soviet Union and Japan   [R05-22, whole, title]
+  No Soviet claim before 1945. Japanese since 1855.
+
+China and Soviet Union   [R05-23, whole, title]
+  No claim by the Chinese government. The 1924 agreement left the existing
+  borders in place until a new marking.
+
+China and Soviet Union   [R05-N3, sliver, line]
+  China repudiated the border protocol of 1911 for the Manzhouli and Argun
+  sector. Only channels, islets and the exact land line were open.
+
+China and Soviet Union   [R05-N4, sliver, title]
+  Bolshoi Ussuriysky and Yinlong islands at the mouth of the Ussuri, claimed
+  by China as part of Fuyuan county. Soviet troops took them only in the
+  fighting of late 1929. Two islands, not Khabarovsk.
+
+Kingdom of Hejaz and Nejd and Palestine mandate   [R06-17b, sliver, title]
+  After the correction c_negev is the Palestine Negev, which Ibn Saud never
+  claimed. Only the place name Aila (Aqaba) links it to his claim.
+
+Persia and Trucial sheikhdoms   [R06-19, sliver, title]
+  Real and pressed, but for the Tunbs and Abu Musa only. Persia did not
+  claim Sharjah, Dubai or Abu Dhabi. A war for the whole county would be
+  wrong.
+
+Persia and Kingdom of Iraq   [R06-20, sliver, title]
+  Persia wanted the middle of the Shatt al-Arab, not Basra. Recognition of
+  Iraq followed in April 1929.
+
+Mutawakkilite Kingdom of Yemen and Britain   [R06-21b, second claimant]
+  Same claim to the tribal hinterland; his troops held Dhala until summer
+  1928 and a strip of Subaihi land. Britain has the clearly stronger case
+  here: Aden town was British soil since 1839 and Lahej a treaty state.
+
+Britain and Mutawakkilite Kingdom of Yemen   [R06-22, part, title]
+  Dhala and the Audhali plateau, about a quarter of the county, were under
+  British treaties. Britain never claimed Taiz.
+
+Kingdom of Hejaz and Nejd and Mutawakkilite Kingdom of Yemen   [R06-24, second claimant]
+  Rewritten: after the correction Yemen is the holder, so the claimant is
+  Ibn Saud. In May 1928 he told the British envoy Antonius that Najran was
+  his by inheritance, and the Idrisi had recognised this in 1920. It covers
+  the oasis (65 per cent), never Sada, and he left Najran alone until 1932.
+  Yemen has the stronger case to the county as a whole. If the county stays
+  NONE, give Yemen dejure and Ibn Saud claim.
+
+French mandate of Syria and Turkey   [R06-25, part, line]
+  Duck's Bill: only the land south of the old road (Barqaid, a quarter of
+  the county). Nusaybin and Cizre were not claimed.
+
+French mandate of Syria and Kingdom of Iraq   [R06-26, part, line]
+  Two readings of the line of 1920 through the Sinjar hills. About half of
+  the map county was already on the Syrian side. A League commission decided
+  in 1932.
+
+French mandate of Syria and Transjordan mandate   [R06-27a, sliver, line]
+  Line of 1920 not marked on the ground near Deraa.
+
+French mandate of Syria and Transjordan mandate   [R06-27b, part, line]
+  Azraq side only. Amman and Zerqa were not in question.
+
+Transjordan mandate and French mandate of Syria   [R06-28, sliver, line]
+  Strip south of the Jebel Druze, settled by the protocol of 1931.
+
+Turkey and Persia   [R06-29, sliver, line]
+  The contested points (Qotur, Little Ararat, Bazhergah) lie on the edge or
+  outside this county. Nobody claimed Urmia. New agreements in April 1929.
+
+Persia and Soviet Union   [R06-30, sliver, title]
+  One village, Firuza.
+
+Persia and Afghanistan   [R06-31, sliver, line]
+  Undrawn desert edge, settled by the award of 1934-35.
+
+Afghanistan and Persia   [R06-32a, sliver, line]
+  Musabad only.
+
+Afghanistan and Persia   [R06-32b, part, line]
+  Yazdan and the salt lake. Undrawn border, not a claim to the district.
+
+French mandate of Syria and Greater Lebanon   [R06-33, second claimant]
+  Raised from no. The elected Constituent Assembly of the State of Syria
+  voted in August 1928 that the detached Syrian lands were one unit, and
+  this article was one of the six still in dispute with France on 1 January
+  1929. The government of 1926 also had Syrian unity in its programme.
+  Lebanon has the stronger case: the 1920 decree and its own constitution.
+  The sources found do not name Tripoli or the Bekaa one by one, so check
+  before use.
+
+Turkey and French mandate of Syria   [R06-34, most, title]
+  Turkey had signed the frontier in 1921 and 1926. The demand came in 1936.
+  Common mistake to have it open in 1929.
+
+Turkey and Kingdom of Iraq   [R06-35, whole, title]
+  Settled by the treaty of 5 June 1926, which Turkey kept. No open demand in
+  1929.
+
+Kingdom of Hejaz and Nejd and Kingdom of Iraq   [R06-36, sliver, line]
+  A quarrel over police posts, not over land. Ibn Saud accepted the frontier
+  of December 1922.
+
+Kingdom of Hejaz and Nejd and Kuwait   [R06-37, part, line]
+  Settled at Uqair in 1922. About three quarters of the map county was in
+  truth Nejd or neutral zone, which Kuwait did not dispute; this comes from
+  the shape of the county, not from a claim.
+
+Kingdom of Hejaz and Nejd and Trucial sheikhdoms   [R06-38, part, title]
+  First formal Saudi statement in 1935, Buraimi in 1949.
+
+Kingdom of Hejaz and Nejd and Muscat and Oman   [R06-39, part, title]
+  Claim of 1949-55.
+
+Kingdom of Hejaz and Nejd and Qatar   [R06-40, part, line]
+  Undrawn southern limit of Qatar. The land south of the peninsula was
+  already under Hasa. No formal demand before 1935.
+
+Kingdom of Iraq and Kuwait   [R06-41, whole, title]
+  Iraqi claims to Kuwait date from the late 1930s. The government confirmed
+  the border in 1932.
+
+Bahrain and Qatar   [R06-42, sliver, title]
+  Zubara, a ruin on the west coast. Family quarrel, open conflict in 1937.
+
+Kingdom of Iraq and Persia   [R06-43, whole, title]
+  No Iraqi claim before 1958.
+
+Afghanistan and Soviet Union   [R06-44, most, title]
+  The clause of 1921 about a vote in Panjdeh was dropped by 1926. No demand
+  found for 1929.
+
+Afghanistan and Britain   [R06-45, sliver, line]
+  Two villages on the Kunar. Afghanistan did not claim Chitral.
+
+Persia and Afghanistan   [R06-46, part, line]
+  Line settled in 1903-05. Only the water was in dispute.
+
+Egypt and Kingdom of Italy and colonies   [R06-47, sliver, line]
+  Jaghbub, which has no county here. Egypt had signed it away in 1925 and
+  never claimed Tobruk.
+
+Britain and local rulers   [R06-N11, part, sphere]
+  The line of 1914 left Beihan and Shabwa, 36 per cent of the county by
+  position, on the British side. Marib and the Jauf were never claimed by
+  Britain.
+
+Mutawakkilite Kingdom of Yemen and Britain   [R06-N13, whole, title]
+  The Imam's words covered all of southern Arabia, but no demand, troops or
+  envoys for the Hadramaut were found for this date.
+
+the Sanusi order and Kingdom of Italy and colonies   [R06-N14, whole, title]
+  Missed. Idris al-Sanusi was made Emir of Cyrenaica in 1920 and the Sanusi
+  under Omar al-Mukhtar were at war with Italy in these very counties.
+  Awjila and Jalu had been lost only in early 1928. The Sanusi hold no
+  county on the 1929 map (Kufra is wasteland), so this needs a landless
+  claimant or a revolt.
+
+French mandate of Syria and Palestine mandate   [R06-N15, whole, title]
+  The Damascus assembly's constitution of August 1928 named Palestine among
+  the lands Syria hoped to absorb. A declaration, never a demand by a
+  government.
+
+French mandate of Syria and Transjordan mandate   [R06-N16, whole, title]
+  Same declaration of August 1928, which also named Transjordan.
+
+Mutawakkilite Kingdom of Yemen and Kingdom of Hejaz and Nejd   [R06-N7, second claimant]
+  Missed. At Sanaa in 1927 and Mecca in 1928 the Imam's envoys called Asir a
+  part of Yemen and refused to accept the state of affairs there. Ibn Saud
+  has the clearly stronger case: he had held Abha since 1920-23 and Yemen
+  never ruled it.
+
+Mutawakkilite Kingdom of Yemen and Kingdom of Hejaz and Nejd   [R06-N8, part, title]
+  Only the southern quarter around Shuqaiq was Idrisid land. Qunfudha
+  belonged to the Hejaz.
+
+Kingdom of Hejaz and Nejd and Mutawakkilite Kingdom of Yemen   [R06-N9, part, title]
+  In 1927 the Saudi envoys asked for the Idrisid coast down to Zabid and
+  Mocha. In May 1928 Ibn Saud told the British that Hodeida was the Imam's
+  by right. Dropped by the start date.
+
+Egypt and Britain   [R07-50, whole, title]
+  No separate Egyptian demand for Halaib before 1958. Already covered by
+  R07-49.
+
+Kingdom of Italy and colonies and France   [R07-51b, second claimant]
+  Italy's programme of March 1928 took in most of Borku. France held it
+  since 1913 and refused.
+
+Kingdom of Italy and colonies and France   [R07-51c, part, title]
+  Mostly south of the line that Italy set as its minimum in 1928.
+
+Kingdom of Italy and colonies and local rulers   [R07-52, second claimant]
+  Italy pressed for Tibesti as former Ottoman land in 1921-1929. France had
+  the treaties of 1899 and 1919 and troops on the way.
+
+Spain and colonies and local rulers   [R07-56, sliver, title]
+  The treaty of 1912 gave Spain an enclave of about 1,500 square km. The
+  county is many times larger.
+
+France and local rulers   [R07-58b, part, sphere]
+  The line of 1900 cuts the county. Bir Moghrein was French and taken in
+  1934. Both powers accepted the line.
+
+Kingdom of Italy and colonies and Ethiopia   [R07-59a, part, line]
+  The line of 1908 was never marked. Only the land south of Kelafo was
+  doubtful.
+
+Kingdom of Italy and colonies and Ethiopia   [R07-59b, sliver, line]
+  The line of 1908 was never marked. Italy did not claim the Ogaden itself.
+
+Ethiopia and Kingdom of Italy and colonies   [R07-60, sliver, line]
+  The line of 1908 was never marked. Ethiopia did not claim these towns.
+
+Ethiopia and Britain   [R07-61, sliver, line]
+  Only the wells of Gaddaduma and small shifts of Gwynn's line were in
+  doubt.
+
+Britain and Ethiopia   [R07-62, sliver, line]
+  Only the wells of Gaddaduma were in doubt.
+
+Ethiopia and Britain   [R07-63, sliver, line]
+  The treaty of 1902 was in force and Ethiopia raised no demand in 1929.
+
+Ethiopia and Kingdom of Italy and colonies   [R07-64, sliver, line]
+  The treaty of 1902 was in force and Ethiopia raised no demand in 1929.
+
+Germany and France   [R07-65a, whole, title]
+  Germany made no formal demand for its colonies in January 1929.
+
+Germany and France   [R07-65b, most, title]
+  Germany made no formal demand for its colonies in January 1929.
+
+Germany and France   [R07-65c, part, title]
+  Germany made no formal demand in January 1929. It had itself ceded the
+  land between the rivers in 1911.
+
+Germany and Britain   [R07-66a, whole, title]
+  Germany opposed a merger of Tanganyika with Kenya but made no demand for
+  its return in January 1929.
+
+Germany and Britain   [R07-66b, part, title]
+  Only Yendi had been German. No demand in January 1929.
+
+Germany and Britain   [R07-66c, most, title]
+  Vumba Kuu lies on the Kenya side of the old border. No demand in January
+  1929.
+
+Kingdom of Italy and colonies and France   [R07-67, whole, title]
+  The Italian government asked only about the status of its settlers. The
+  call for Tunis came in 1938.
+
+France and Liberia   [R07-68, sliver, line]
+  The line of 1907-1911 was accepted and being marked in 1926-1929.
+
+France and Britain   [R07-69, sliver, line]
+  Settled by the convention of 1919 and ratified in 1924.
+
+Ethiopia and Britain   [R07-70, sliver, line]
+  Both governments accepted the treaty of 1897. The marking followed in
+  1931-1934.
+
+Kingdom of Italy and colonies and France   [R07-N14a, second claimant]
+  Italy's minimum programme of March 1928 took in most of Kawar. France held
+  it since 1906 and offered only Djado.
+
+Kingdom of Italy and colonies and France   [R07-N14b, second claimant]
+  Italy's minimum programme of March 1928 named Bilma. The road south of 18
+  N was left to France.
+
+Spain and colonies and local rulers   [R07-N15, part, sphere]
+  The line of 1900 cuts the county and both powers accepted it.
+
+France and Spain and colonies   [R07-N17, part, title]
+  Only the Tangier zone, run by an international body in the sultan's name
+  under the statute of 1923 as changed on 25 July 1928.
+
+Britain and local rulers   [R08-06, whole, line]
+  British India dropped the Johnson line in 1927 and only its maps were not
+  redrawn. No post, no patrol and no demand in 1929.
+
+China and local rulers   [R08-07, whole, line]
+  The official Postal Atlas of China, printed 1917 to 1933, drew the border
+  on the Johnson line and so left this plateau outside China. No government
+  pressed a claim in 1929.
+
+China and Britain   [R08-08, part, title]
+  As R08-03: only Hunza, a quarter of the county. The Mir still sent
+  tribute, but China took no step in 1929.
+
+Tibet and China   [R08-11c, second claimant]
+  Lhasa claimed all Kham at Simla in 1913, but these districts had been
+  under Sichuan since the 1720s, Tibet gave way on Tachienlu during the
+  talks of 1914, and the truce of 1918 left them to China. China has the
+  clearly stronger case.
+
+Tibet and China   [R08-12, second claimant]
+  Lhasa claimed the Tibetan lands of Kokonor at Simla. The truce of 1918
+  left the Kokonor border unchanged for the present. Sining had held
+  Nangchen and Jyekundo since the eighteenth century and had a garrison
+  there, so China has the clearly stronger case. Tibet attacked here in
+  1932.
+
+Tibet and Britain   [R08-13, sliver, line]
+  Only the Nilang and Jadhang valley, under a tenth of the county. The
+  inquiry of 1926 ended without agreement. Nobody claimed Srinagar, Tehri or
+  Dehra Dun.
+
+Tibet and Britain   [R08-14, part, line]
+  Winter pastures round Khurnak, under a third of the county. The meeting of
+  1924 reached no agreement and Britain let the matter rest.
+
+Britain and Tibet   [R08-18, most, title]
+  A treaty title of March 1914 that Britain left asleep. It took no step
+  before the mid-1930s, and Tawang stayed under Tibet until 1951. Not alive
+  on 1 January 1929; a scripted British claim from about 1936-1938 would be
+  right.
+
+China and Britain   [R08-19, part, line]
+  China had rejected the Simla line and its men put up markers near Walong
+  in 1910-1912, but no Nanking claim to these hills by name was found for
+  1929.
+
+Afghanistan and Britain   [R08-20, whole, title]
+  Kabul accepted the Durand Line again in the treaties of 1919 and November
+  1921. The claim came back only when British rule ended in 1947.
+
+Britain and Portugal and colonies   [R08-22, part, title]
+  An Indian nationalist aim, not a claim of the British government, which
+  accepted Portuguese rule. The row now covers Goa only, because c_daman
+  goes to Britain in the corrections.
+
+Nepal and Britain   [R08-23, whole, title]
+  Nepal had accepted these losses in the treaty of Sagauli and confirmed the
+  old treaties in December 1923. No claim in 1929.
+
+Tibet and Britain   [R08-24, sliver, line]
+  One pasture on the Garhwal border and an old customs quarrel. No open
+  claim found for 1929.
+
+China and Bhutan   [R08-25, whole, sphere]
+  An old Qing view of Bhutan as a feudatory. No claim by the Nanking
+  government in 1929 was found, and Bhutan's foreign affairs were guided by
+  Britain from 1910.
+
+Britain and Tibet   [R08-N4, sliver, title]
+  As R08-N3. Kashmir officials still collected the revenue of Minsar in the
+  1930s and 1940s.
+
+Tibet and Britain   [R08-N5, sliver, line]
+  Lhasa and Kashmir differed over where the border crossed Demchok, and
+  nothing was settled before 1947. Hanle and Chushul were not in question.
+
+Britain and Tibet   [R08-N6, part, title]
+  The line agreed with Tibet in March 1914 put the southern barony,
+  Yingkiong (38 percent), on the British side. Britain hardly governed it
+  and did not ask for Medog.
+
+Tibet and local rulers   [R08-N7, whole, title]
+  The Tibetan claim of 1913 to all Tibetan-speaking land took in the Goloks
+  in principle, but no step by Lhasa in 1929 was found and the tribes obeyed
+  nobody. The same holds for the rest of Kokonor.
+
+Japan and China   [R09-11, part, occupation]
+  Japan held Tsinan city and the ground round it, claimed no sovereignty and
+  was negotiating its withdrawal. Most of the country round the city was
+  free.
+
+Japan and China   [R09-12a, part, occupation]
+  Only the railway with a belt of 20 li on each side was closed to Chinese
+  troops. Japan claimed no land and left in spring 1929.
+
+Japan and China   [R09-12b, sliver, occupation]
+  Only the port of Tsingtao and the start of the railway. Japan had handed
+  Tsingtao back in 1922 and claimed no land.
+
+Portugal and colonies and China   [R09-13, sliver, line]
+  Same few islands beside Macau as in 1901, held by China, with no talks
+  running. Canton itself was never claimed.
+
+China and Britain   [R09-14, sliver, title]
+  Britain had agreed in principle in 1922 to give Weihaiwei back; it is part
+  of one barony and no county is British here.
+
+China and France   [R09-15, sliver, title]
+  Real demand of 1921 for a leased bay smaller than a barony; no county is
+  French here outside Indochina.
+
+China and Britain   [R09-16, sliver, title]
+  Real demand of 1921 for the leased territory, but only the Tunmen barony,
+  a quarter of the county of Tungkun, which is Chinese in the table. Use it
+  only if Hong Kong gets its own county.
+
+China and Portugal and colonies   [R09-17, sliver, title]
+  The new treaty of 19 December 1928 left Portuguese rule in Macau as it
+  was; smaller than any county.
+
+Germany and China   [R09-18, sliver, title]
+  Claim dead: Germany renounced the lease at Versailles in 1919.
+
+Japan and China   [R09-19, sliver, title]
+  Claim dead: Japan gave the lease back by the treaty of 4 February 1922.
+  The troops of 1928-29 are listed in R09-12.
+
+China and France   [R09-20, sliver, line]
+  Line settled in 1887 and 1895; Nanking raised no claim to Tonkin.
+
+Mongolian People's Republic and China   [R09-21, whole, title]
+  A wish of parts of a party in Inner Mongolia. No claim by the Mongolian
+  government itself was found, so it is not a government claim.
+
+Tibet and China   [R09-N4, part, title]
+  At Simla in 1913 Lhasa argued from tax records for all Kham as far as
+  Tachienlu, which lies just west of this county. The truce of 19 August
+  1918 names the Luting bridge among the places left to China until a final
+  settlement. Only the Luting barony (a quarter of the county) was ever in
+  question and Lhasa did not press it in 1929.
+
+Japan and China   [R10-02, sliver, occupation]
+  Japan recognised Chinese sovereignty in 1909. Consular police were present
+  but no land was claimed.
+
+Mongolian People's Republic and China   [R10-07, whole, title]
+  A local rising for autonomy. Neither Mongolia nor the Soviet Union claimed
+  the land.
+
+Soviet Union and China   [R10-08, sliver, occupation]
+  A quarrel over the management of a railway strip that broke out later in
+  1929. No claim to land.
+
+Britain and China   [R10-10, part, line]
+  Still only the Wa barony. The line was fixed in 1941.
+
+Britain and China   [R10-12, part, title]
+  Britain governed Hpimaw and the N'Maikha side from 1911. These are Sawlaw
+  and Chipwi, 37 percent. Tengyueh and the rest were never claimed.
+
+Siam and France   [R10-18, most, title]
+  Bangkok kept the treaties. The campaign for the lost lands belongs to the
+  later 1930s.
+
+Siam and Britain   [R10-19, whole, title]
+  Given up by treaty in 1909 and not reopened.
+
+Netherlands and Dutch East Indies and Portugal and colonies   [R10-22, part, line]
+  Settled by the award of 1914 and the exchange of 1916.
+
+Britain and Netherlands and Dutch East Indies   [R10-25, sliver, line]
+  Settled in 1915 and 1928. Malinau (c_BOR_nabawan) added after its change
+  of owner.
+
+United States and Britain   [R10-27, whole, title]
+  A claim of 1962. None was made by the United States.
+
+United States and Britain   [R10-28, sliver, line]
+  Small islands off the coast, in friendly talks that ended on 2 January
+  1930.
+
+United States and Netherlands and Dutch East Indies   [R10-31, sliver, title]
+  Decided on 4 April 1928.
+
+China and Japan   [R10-34, whole, title]
+  Taiwan was ceded in 1895. The official wish to recover it dates from the
+  Second World War.
+
+China and Britain   [R10-N10, sliver, title]
+  Namwan tract, 85 square miles, held by Britain on perpetual lease from
+  1897 with Chinese title kept. The matching county is the closest one on
+  the map.
+
+China and Soviet Union   [R10-N14, whole, title]
+  Ceded in 1860. Called an unequal treaty in Chinese public debate, with no
+  claim by the government.
+
+China and Britain   [R10-N5, part, title]
+  The Chinese claim north of Myitkyina touched the Triangle and Sumpra Bum
+  (32 percent). The wider claim to the Hukawng valley is recorded for the
+  Republic without a date, and the town was never claimed.
+
+Japan and China   [R10-N7, sliver, occupation]
+  South Manchuria Railway zone with Japanese guards and town settlements
+  under the treaties of 1905 and 1915. A strip of railway land and not a
+  claim to the province.
+
+
+IN NUMBERS
+
+Counties that changed state between the starts: 752
+Counties that changed name: 717
+Counties where the evidence is thin on at least one date: 156
+Counties in dispute: 193 in 1901, 218 in 1929

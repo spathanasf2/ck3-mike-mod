@@ -19,12 +19,14 @@ class RealmSeatTests(unittest.TestCase):
         errors = []
         check_seats(self.titles, errors)
         self.assertEqual(errors, [])
-        for year, count in [(1901, 36), (1929, 51)]:
+        for year, count in [(1901, 53), (1929, 63)]:
             roster = targets(MOD, year)
             seats = realm_seats(year)
             self.assertEqual(len(seats), count)
             self.assertEqual(len(set(seats.values())), count)
-            self.assertEqual({roster[k] for k in seats}, set(roster.values()))
+            # Local rulers who hold only a county need no separate seat.
+            crowned = {holder for title, holder in roster.items() if title[0] != "c"}
+            self.assertEqual({roster[k] for k in seats}, crowned)
             self.assertEqual(generate(MOD, year, seats).count(" missing_seat"), count)
 
     def test_regression_in_any_link_fails_validation(self):

@@ -13,7 +13,8 @@ from .validate import HUMAN, ROOT, SOURCE, RANK, check
 MOD = SOURCE / "mod"
 TITLES = "history/titles/00_w20c_consolidated_title_history.txt"
 PEOPLE = ["history/characters/00_w20c_people.txt", "history/characters/01_w20c_placeholders.txt",
-          "history/characters/02_w20c_electors.txt", "history/characters/03_w20c_return.txt"]
+          "history/characters/02_w20c_electors.txt", "history/characters/03_w20c_return.txt",
+          "history/characters/04_w20c_map_rulers.txt"]
 
 
 def exclusions():

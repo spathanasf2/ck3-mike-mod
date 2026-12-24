@@ -1,0 +1,30 @@
+﻿# Small states that CK3 has no duchy for. Their county joins them in title history.
+d_w20c_saar = {
+	color = { 90 110 140 }
+	capital = c_saarbrucken
+	definite_form = no
+}
+
+d_w20c_asir = {
+	color = { 60 140 90 }
+	capital = c_tihamat-al-yamani
+	definite_form = no
+}
+
+d_w20c_kuwait = {
+	color = { 170 60 60 }
+	capital = c_samman
+	definite_form = no
+}
+
+d_w20c_qatar = {
+	color = { 130 40 80 }
+	capital = c_uqayr
+	definite_form = no
+}
+
+d_w20c_trucial = {
+	color = { 200 60 70 }
+	capital = c_dhafra
+	definite_form = no
+}

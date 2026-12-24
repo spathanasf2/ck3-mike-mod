@@ -1,0 +1,688 @@
+"""Build the political map of 1901 and 1929 from the researched tables in data/map.
+
+    python -m tools.realms            report what would change
+    python -m tools.realms --write    rewrite the title history, place names and rulers
+
+counties.csv says who governed each county. This module gives every state one
+top title, regroups CK3's duchies and kingdoms inside the real borders, and
+then lays the disputes that were open on each date over the de jure map.
+It always starts from base_titles.csv, so running it twice changes nothing.
+"""
+import argparse
+from collections import Counter, defaultdict
+import csv
+from dataclasses import dataclass, field
+from pathlib import Path
+import re
+import unicodedata
+
+from .script import blocks, read, scalar
+from .validate import HUMAN, RANK, ROOT, SOURCE
+
+DATA = ROOT / "data/map"
+MOD = SOURCE / "mod"
+TITLES = MOD / "history/titles/00_w20c_consolidated_title_history.txt"
+RULERS = MOD / "history/characters/04_w20c_map_rulers.txt"
+CUSTOM = MOD / "common/landed_titles/04_w20c_states.txt"
+PLACES = MOD / "localization/english/w20c_places_l_english.yml"
+YEARS = (1901, 1929)
+# Parliament reads the shape of these realms. Only Oriel moves, in 1929.
+ISLES = {"e_britannia", "k_scotland", "k_ireland", "k_wales", "d_cornwall"}
+UNFROZEN = {(1929, "c_oriel")}
+# People without a state: each local group keeps its own chief.
+STATELESS = {"NONE", "SOM"}
+# Church offices whose medieval overlord has no modern successor.
+OFFICES = {"k_papal_state": ("ITA", "ITA"), "e_west_slavia": ("DEU", "DEU"), "e_maghreb": ("EGY", "EGY"),
+           "e_arabia": ("OTT", "EGY"), "k_badajoz": ("ESP", "ESP")}
+# Real in some papers, too thin for a war. See human/MapReport.txt.
+LEFT_OUT = {"R02-13", "R05-12", "R05-18a", "R05-18b", "R06-N14"}
+
+
+def table(name):
+    with (DATA / name).open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def seats():
+    with (HUMAN / "RealmSeats.csv").open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def rank(title):
+    return RANK.index(title[0])
+
+
+@dataclass
+class Atlas:
+    """The inputs that both years share."""
+    chain: dict = field(default_factory=dict)      # county -> CK3's own duchy, kingdom, empire
+    near: dict = field(default_factory=dict)
+    size: dict = field(default_factory=dict)
+    place: dict = field(default_factory=dict)
+    counties: dict = field(default_factory=dict)
+    parent: dict = field(default_factory=dict)     # CK3's own nesting above the county
+    people: dict = field(default_factory=dict)     # ruler name -> character id
+    baronies: dict = field(default_factory=dict)
+    capital: dict = field(default_factory=dict)
+    base: dict = field(default_factory=dict)
+
+    @classmethod
+    def load(cls):
+        a = cls()
+        for r in table("ck3_counties.csv"):
+            a.chain[r["county"]] = r["chain"].split()
+            a.near[r["county"]] = r["neighbours"].split()
+            a.size[r["county"]] = int(r["size"])
+            a.place[r["county"]] = int(r["x"]), int(r["y"])
+            for low, high in zip(a.chain[r["county"]], a.chain[r["county"]][1:]):
+                a.parent[low] = high
+        a.counties = {r["county"]: r for r in table("counties.csv")}
+        a.people = {r["name"]: r["id"] for r in table("people.csv")}
+        a.baronies = {r["barony"]: r["county"] for r in table("ck3_baronies.csv")}
+        with (ROOT / "data/baronies.csv").open(encoding="utf-8", newline="") as f:
+            a.capital = {r["managed_by"]: r["barony"] for r in csv.DictReader(f) if r["managed_by"].startswith("c_")}
+        for r in table("base_titles.csv"):
+            a.base[r["title"]] = {y: {k: r[f"{k}_{y}"] for k in ("holder", "liege", "dejure")} for y in YEARS}
+        for key, _ in blocks(read(CUSTOM)):
+            a.base[key] = {y: dict.fromkeys(("holder", "liege", "dejure"), "0") for y in YEARS}
+        return a
+
+
+class Realms:
+    """One start date."""
+
+    def __init__(self, atlas, year):
+        self.a, self.year = atlas, year
+        self.owner = {c: r[f"owner_{year}"] for c, r in atlas.counties.items()}
+        self.group = {c: (o, atlas.counties[c][f"local_{year}"]) if o in STATELESS else (o, "")
+                      for c, o in self.owner.items()}
+        self.holder = {t: b[year]["holder"] or "0" for t, b in atlas.base.items()}
+        self.states = {r["owner"]: r for r in table("states.csv") if r["year"] in ("both", str(year))}
+        self.top = {o: s["title"] for o, s in self.states.items()}
+        self.reserved = {t: o for o, t in self.top.items()}
+        self.frozen = {c for c, up in atlas.chain.items() if up and up[-1] in ISLES and (year, c) not in UNFROZEN}
+        self.frozen |= {t for c in list(self.frozen) for t in atlas.chain[c]}
+        # Religious offices, noble houses and other titles without land stay as they are.
+        self.land = set(atlas.chain) | {t for up in atlas.chain.values() for t in up} | set(self.reserved)
+        self.seats = {r["title"]: r[f"county_{year}"] for r in seats() if r[f"county_{year}"]}
+        self.offices = {t for t in atlas.base if t[0] in "hekd" and t not in self.land and t not in self.seats}
+        self.fresh = []
+        self.regroup()
+        self.assign()
+        self.lieges()
+        self.disputes()
+
+    # --- de jure as it really was -------------------------------------------------
+
+    def leading(self, members, key):
+        """The state holding most of a duchy or kingdom, by county and then by land."""
+        votes = Counter()
+        for c in members:
+            votes[key(c)] += 1 + self.a.size[c] / 1e7
+        return votes.most_common(1)[0][0] if votes else None
+
+    def regroup(self):
+        a, own = self.a, self.owner
+        by_duchy = defaultdict(list)
+        for c, up in a.chain.items():
+            by_duchy[up[0] if up else None].append(c)
+        self.lead = {d: self.leading(cs, own.get) for d, cs in by_duchy.items() if d}
+        for t, o in self.reserved.items():
+            if t[0] == "d":
+                self.lead[t] = o
+        self.duchy = {}
+        for d, cs in by_duchy.items():
+            for c in cs:
+                if d and own[c] == self.lead[d]:
+                    self.duchy[c] = d
+        # A county on the wrong side of a border joins a duchy of its own state.
+        for _ in range(12):
+            loose = [c for c in a.chain if c not in self.duchy]
+            moves = {}
+            for c in sorted(loose):
+                options = Counter()
+                for i, n in enumerate(a.near[c]):
+                    if n in self.duchy and own[n] == own[c] and self.lead[self.duchy[n]] == own[c]:
+                        same = len(a.chain[n]) > 1 and a.chain[c][1:2] == a.chain[n][1:2]
+                        options[self.duchy[n]] += (12 - i) + 6 * same
+                if options:
+                    moves[c] = min(options, key=lambda d: (-options[d], d))
+            if not moves:
+                break
+            self.duchy.update(moves)
+        # Islands and exclaves go to the nearest one, or to an empty duchy close by.
+        used = set(self.duchy.values())
+        for c in sorted(a.chain):
+            if c in self.duchy:
+                continue
+            o, top = own[c], self.top.get(own[c])
+            if top and top[0] == "d":
+                d = top
+            else:
+                choices = [d for d in used if self.lead.get(d) == o and d not in self.reserved]
+                if o in STATELESS:
+                    choices = [d for d in choices if self.distance(c, by_duchy[d]) < 400]
+                if not choices:
+                    continue        # a stateless area; the power that claimed it supplies one below
+                d = min(choices, key=lambda d: (self.distance(c, by_duchy[d]), d))
+                self.lead[d] = o
+            self.duchy[c] = d
+            used.add(d)
+        members = defaultdict(list)
+        for c, d in self.duchy.items():
+            members[d].append(c)
+        self.members = members
+        # Kingdoms, then empires, by the same rule. A reserved title is the state itself.
+        kingdoms = defaultdict(list)
+        for d in members:
+            k = a.parent.get(d)
+            if k and k[0] == "k":
+                kingdoms[k].append(d)
+        self.kinglead = {k: self.reserved.get(k) or self.leading([c for d in ds for c in members[d]], own.get)
+                         for k, ds in kingdoms.items()}
+        # A crown with a real wearer belongs to the state around his seat.
+        for k, c in self.seats.items():
+            if k in self.kinglead and k not in self.reserved and self.holder.get(k, "0")[:2] == "13":
+                self.kinglead[k] = own[c]
+        self.kingland = {k: [c for d in ds if self.lead[d] == self.kinglead[k] for c in members[d]] for k, ds in kingdoms.items()}
+        empires = defaultdict(list)
+        for k, o in self.kinglead.items():
+            e = a.parent.get(k)
+            if e and e[0] == "e":
+                empires[e].append(k)
+        self.emplead = {e: self.reserved.get(e) or Counter(self.kinglead[k] for k in ks).most_common(1)[0][0]
+                        for e, ks in empires.items()}
+        self.empland = {e: [c for k in ks for c in self.kingland[k]] for e, ks in empires.items()}
+        # CK3 rejects a de jure link that skips a rank. Every step goes up by one.
+        self.dejure = dict(self.duchy)
+        for d, cs in members.items():
+            k = a.parent.get(d)
+            o = self.lead[d]
+            natural = k and k[0] == "k" and self.kinglead.get(k) == o and (k not in self.reserved or self.top[o] == k)
+            top = self.top.get(o, "")
+            self.dejure[d] = k if natural and top[:1] in ("e", "h") and k not in self.reserved else self.lift(d, o, cs)
+        for k, cs in self.kingland.items():
+            e = a.parent.get(k)
+            o = self.kinglead[k]
+            natural = self.top.get(o, "")[:1] == "h" and e and self.emplead.get(e) == o and e not in self.reserved
+            self.dejure[k] = e if natural else self.lift(k, o, cs)
+        for e, o in self.emplead.items():
+            self.dejure[e] = self.top[o] if self.top.get(o, "")[:1] == "h" and e not in self.reserved else None
+        for o, t in self.top.items():
+            lord = self.states[o]["overlord"]
+            self.dejure[t] = self.top[lord] if lord == "CHN" else None
+        for t in self.frozen:
+            self.dejure[t] = self.a.base[t][self.year]["dejure"].replace("0", "") or None if t in a.base else None
+        self.real = dict(self.dejure)
+
+    def distance(self, c, others):
+        """How far a county lies from the nearest of some others, in map pixels."""
+        x, y = self.a.place[c]
+        return min((abs(x - self.a.place[n][0]) + abs(y - self.a.place[n][1]) for n in others), default=10**6)
+
+    def lift(self, title, owner, lands):
+        """The title one rank higher that belongs to a state and lies closest."""
+        want = RANK[rank(title) - 1]
+        top = self.top.get(owner)
+        if not top or rank(top) >= rank(title):
+            return None
+        if top[0] == want:
+            return top
+        pool = {"d": self.members, "k": self.kingland, "e": self.empland}[want]
+        lead = {"d": self.lead, "k": self.kinglead, "e": self.emplead}[want]
+        choices = [t for t in pool if lead.get(t) == owner and t not in self.reserved and t not in self.frozen and pool[t]]
+        if not choices:
+            raise ValueError(f"{self.year} {owner}: no {want}_ title above {title}")
+        inside = {c for c in lands}
+        touching = Counter(t for t in choices for c in pool[t] if inside & set(self.a.near[c]))
+        if touching:
+            return min(touching, key=lambda t: (-touching[t], t))
+        middle = sorted(lands, key=lambda c: self.a.place[c])[len(lands) // 2]
+        return min(choices, key=lambda t: (self.distance(middle, pool[t]), t))
+
+    def above(self, title):
+        """Titles over this one inside its own state, nearest first."""
+        seen = []
+        while (title := self.real.get(title)) and title not in seen:
+            seen.append(title)
+        return seen
+
+    # --- who holds what ------------------------------------------------------------
+
+    def person(self, name):
+        return name if name.isdigit() else self.a.people[name]
+
+    def assign(self):
+        a, year, hold = self.a, self.year, self.holder
+        stand_in = "11" if year == 1901 else "12"
+        self.rulers = {}
+        claimed = {}
+        for o, s in self.states.items():
+            t, r = s["title"], s["ruler"]
+            if r.startswith("="):
+                r = hold[r[1:]]
+            elif r:
+                r = self.person(r)
+            else:
+                r = hold[t]
+            if r == "0" or not r:
+                raise ValueError(f"{year} {o}: {t} has no ruler")
+            self.rulers[o] = r
+            for c in filter(None, s["seat"].split("|")):
+                claimed[c] = r
+            if t[0] != "c":
+                # A person who led another title before keeps only the new one.
+                for other in [x for x, h in hold.items() if h == r and s["ruler"] and not s["ruler"].startswith("=")]:
+                    hold[other] = "0"
+                hold[t] = r
+        for r in table("local_rulers.csv"):
+            if int(r["year"]) == year:
+                for c in r["counties"].split():
+                    claimed[c] = self.person(r["person"])
+        heads = set(self.rulers.values())
+        # Medieval crowns under a state of the same rank, or across a border, fall vacant.
+        for t, h in list(hold.items()):
+            if t[0] not in "hekd" or t in self.offices or h == "0" or t in self.frozen or self.reserved.get(t) and hold[t] in heads:
+                continue
+            o = self.kinglead.get(t) if t[0] == "k" else self.lead.get(t) if t[0] == "d" else None
+            named = h.startswith("13")
+            if t[0] in "eh":
+                if not named:
+                    hold[t] = "0"
+                continue
+            top = self.top.get(o)
+            if not named and (not top or rank(top) >= rank(t) or t in self.reserved):
+                hold[t] = "0"
+            elif t[0] == "d" and t not in self.members and not named:
+                hold[t] = "0"
+        landed = {hold[c] for c in a.chain}
+        for t in self.offices:
+            if t[0] in "ek" and hold[t][:2] in ("11", "12") and hold[t] in landed:
+                hold[t] = "0"      # a medieval crown worn by a stand-in, not an office
+        for c, h in claimed.items():
+            hold[c] = h
+        # A lord cannot sit on both sides of a border. Work out where each one belongs.
+        lands = defaultdict(list)
+        for c in a.chain:
+            lands[hold[c]].append(c)
+        home = {}
+        for h, cs in lands.items():
+            if h in heads:
+                home[h] = next((o, "") for o, r in self.rulers.items() if r == h)
+                continue
+            votes = Counter()
+            for c in cs:
+                votes[self.group[c]] += 1
+            for t, x in hold.items():
+                if x == h and t[0] in "kd":
+                    lead = self.kinglead.get(t) if t[0] == "k" else self.lead.get(t)
+                    for g in votes:
+                        if g[0] == lead:
+                            votes[g] += 2 + 2 * (t[0] == "k")
+            home[h] = min(votes, key=lambda g: (-votes[g], g))
+        unions = defaultdict(set)      # one crowned head, several states
+        for o, r in self.rulers.items():
+            unions[r].add(o)
+        def settled(c):
+            h, g = hold[c], self.group[c]
+            return h != "0" and (home[h] == g or g[0] in unions.get(h, ()))
+        frozen_or_fixed = lambda c: c in self.frozen or c in claimed
+        for c in sorted(a.chain):
+            if frozen_or_fixed(c) or settled(c):
+                continue
+            g = self.group[c]
+            options = []
+            for t in self.above(c):
+                h = hold.get(t, "0")
+                if t[0] in "dk" and h != "0" and h not in heads and home.get(h) == g and not h.startswith("13"):
+                    options.append(h)
+            for n in a.near[c]:
+                h = hold[n]
+                if self.group[n] == g and h not in heads and h != "0" and home.get(h) == g and not h.startswith("13"):
+                    options.append(h)
+            # Spread the moved land instead of piling it on one lord.
+            options = [h for h in options if len(lands[h]) < 5]
+            if options:
+                new = options[0]
+            else:
+                new = f"{stand_in}{9500 + len(self.fresh):08d}"
+                self.fresh.append((new, c))
+                home[new] = g
+            if hold[c] in lands and c in lands[hold[c]]:
+                lands[hold[c]].remove(c)
+            hold[c] = new
+            lands[new].append(c)
+        # Duchies follow their own state. Vacant ones go to the lord with most land there.
+        for d, cs in self.members.items():
+            if d in self.frozen or d in self.reserved:
+                continue
+            h, o = hold.get(d, "0"), self.lead[d]
+            top = self.top.get(o)
+            if h.startswith("13") and home.get(h, ("",))[0] == o:
+                continue
+            if h != "0" and home.get(h, ("",))[0] == o and h not in heads and top and rank(top) < rank("d_"):
+                continue
+            hold[d] = "0"
+            if o in STATELESS or not top or rank(top) >= rank("d_"):
+                continue
+            votes = Counter(hold[c] for c in cs if hold[c] not in heads and not hold[c].startswith("13")
+                            and home[hold[c]][0] == o)
+            taken = {x for t, x in hold.items() if t[0] == "d"}
+            votes = Counter({h: n for h, n in votes.items() if h not in taken}) or votes
+            if votes:
+                hold[d] = min(votes, key=lambda h: (-votes[h], h))
+        for k, o in self.kinglead.items():
+            h = hold.get(k, "0")
+            if k in self.frozen or k in self.reserved or h == "0":
+                continue
+            if home.get(h, ("",))[0] != o and h not in heads:
+                hold[k] = "0"
+        # Large empires need governors between the capital and dozens of dukes.
+        for o, top in self.top.items():
+            if rank(top) > rank("e_") or sum(self.lead[d] == o for d in self.members) < 45:
+                continue
+            for k in sorted(k for k, x in self.kinglead.items() if x == o and hold.get(k, "0") == "0"
+                            and k not in self.frozen and k not in self.reserved and k in a.base):
+                dukes = {d: hold.get(d, "0") for d, up in self.real.items() if up == k and d[0] == "d"}
+                votes = Counter(hold[c] for d in dukes for c in self.members[d])
+                votes = {h: votes[h] for h in dukes.values() if h[:2] in ("11", "12") and h not in
+                         {x for t, x in hold.items() if t[0] == "k"} and home.get(h, ("",))[0] == o}
+                if len(dukes) >= 2 and votes:
+                    hold[k] = min(votes, key=lambda h: (-votes[h], h))
+        # A stand-in king keeps his crown only with land beneath it.
+        landed = {hold[c] for c in a.chain}
+        for t, h in list(hold.items()):
+            if t[0] in "kd" and h != "0" and h[:2] in ("11", "12") and h not in landed and t not in self.frozen | self.offices:
+                hold[t] = "0"
+        self.home, self.heads, self.unions = home, heads, unions
+        # Every county's own seat is held by its count. Other holdings stay local.
+        for b, c in a.baronies.items():
+            if c not in a.chain or b not in hold or c in self.frozen:
+                continue
+            h = hold[b]
+            if b == a.capital.get(c):
+                hold[b] = hold[c]
+            elif h != "0" and h != hold[c] and h in home and home[h] != self.group[c]:
+                hold[b] = hold[c]
+            elif h != "0" and h[:2] == "13" and h != hold[c]:
+                hold[b] = hold[c]
+
+    # --- who answers to whom ---------------------------------------------------------
+
+    def lieges(self):
+        hold, self.liege = self.holder, {}
+        owned = defaultdict(list)
+        for t, h in hold.items():
+            if h != "0" and t[0] in "hekdc" and t not in self.frozen:
+                owned[h].append(t)
+        for h, titles in owned.items():
+            if all(t in self.offices for t in titles):
+                for t in titles:
+                    lord = self.a.base[t][self.year]["liege"]
+                    if lord in OFFICES and hold.get(lord, "0") == "0":
+                        lord = self.top[OFFICES[lord][YEARS.index(self.year)]]
+                    self.liege[t] = lord if hold.get(lord, "0") != "0" else None
+                continue
+            titles.sort(key=lambda t: (rank(t), t))
+            if h in self.heads:
+                states = [o for o in self.unions[h]]
+                tops = [self.top[o] for o in states]
+                for t in titles:
+                    if t in tops:
+                        lord = self.states[self.reserved[t]]["overlord"]
+                        self.liege[t] = self.top[lord] if lord else None
+                    else:
+                        # The state this land belongs to, for a crown that wears two.
+                        o = self.owner.get(t) or (self.kinglead.get(t) if t[0] == "k" else self.lead.get(t))
+                        top = self.top.get(o) if o in states else tops[0]
+                        self.liege[t] = top if rank(top) < rank(t) else None
+                continue
+            first = next(t for t in titles if t not in self.offices)
+            home = self.home.get(h, ("",))[0]
+            chain = self.above(first) or []
+            highest = min(map(rank, titles))
+            lord = next((t for t in chain if rank(t) < highest and hold.get(t, "0") not in ("0", h)
+                         and (hold[t] in self.heads or self.home.get(hold[t], ("",))[0] == home)), None)
+            top = self.top.get(home)
+            if not lord and top and rank(top) < highest:
+                lord = top
+            for t in titles:
+                own = next((x for x in self.above(t) if hold.get(x) == h), None)
+                self.liege[t] = own or (lord if lord and rank(lord) < rank(t) else None)
+        for crown, seat in self.seats.items():
+            if seat not in self.frozen and hold.get(crown) == hold[seat] and crown in self.liege:
+                self.liege[seat] = crown
+
+    # --- what was still in dispute ------------------------------------------------------
+
+    def disputes(self):
+        self.contested, claimed = [], {}
+        rows = []
+        for path in sorted((DATA / "review").glob("*_dispute_review.csv")):
+            with path.open(encoding="utf-8-sig", newline="") as f:
+                rows += [r for r in csv.DictReader(f) if r["year"] == str(self.year) and r["verdict"] == "dejure"]
+        rows.sort(key=lambda r: (-int(r["strength"]), r["kind"] != "title", r["id"]))
+        for r in rows:
+            if r["id"] in LEFT_OUT or r["claimant"] not in self.top:
+                continue
+            for c in r["counties"].split():
+                if self.owner[c] != r["claimant"] and c not in claimed and c not in self.frozen:
+                    claimed[c] = r["claimant"]
+                    self.contested.append((c, r["claimant"], self.owner[c], r["id"]))
+        self.claimed = claimed
+        # A whole country in dispute keeps its own shape and moves in one piece.
+        lands = defaultdict(list)
+        for c, o in self.owner.items():
+            lands[o].append(c)
+        for o, top in self.top.items():
+            wanted = {claimed.get(c) for c in lands[o]}
+            if len(wanted) == 1 and None not in wanted:
+                lord = self.lift(top, *wanted, lands[o])
+                if lord:
+                    self.dejure[top] = lord
+                    for c in lands[o]:
+                        claimed.pop(c)
+        for d, cs in self.members.items():
+            wanted = {claimed.get(c) for c in cs}
+            if len(wanted) == 1 and None not in wanted and d not in self.reserved:
+                lord = self.lift(d, *wanted, cs)
+                if lord:
+                    self.dejure[d] = lord
+                    for c in cs:
+                        claimed.pop(c)
+        for c, o in claimed.items():
+            lord = self.lift(c, o, [c])
+            if not lord:
+                raise ValueError(f"{self.year} {o} has no title that can claim {c}")
+            self.dejure[c] = lord
+        for c, up in self.a.chain.items():
+            if not self.dejure.get(c) and c not in self.frozen:
+                self.dejure[c] = up[0]
+        for t, lord in self.dejure.items():
+            if lord and t not in self.frozen and rank(lord) != rank(t) - 1:
+                raise ValueError(f"{self.year} {t} -> {lord} skips a rank")
+
+
+def record(old, fields):
+    """Rewrite one dated entry. Keep anything this module does not manage."""
+    extra = re.findall(r"(?<!\S)(?!(?:holder|liege|de_jure_liege|name)\b)(\w+)\s*=\s*([^\s{}]+)", old)
+    if "{" in old:
+        raise ValueError("nested title history")
+    lines = [("holder", fields["holder"])]
+    lines += [(k, fields[k]) for k in ("liege", "de_jure_liege", "name") if k in fields]
+    return "".join(f"\t\t{k} = {v}\n" for k, v in lines + extra)
+
+
+def build():
+    atlas = Atlas.load()
+    years = {y: Realms(atlas, y) for y in YEARS}
+    return atlas, years
+
+
+def slug(text):
+    plain = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "_", plain).strip("_")
+
+
+def rulers(atlas, years):
+    """The people who govern the new states, and nameless lords for land that changed hands."""
+    people, houses, words, used = [], {}, {}, {}
+    for r in table("people.csv"):
+        house = r["house"]
+        if house and not house.startswith("house_"):
+            key = f"house_w20c_map_{slug(house)}"
+            if key not in houses:
+                houses[key] = (r["id"], r["culture"])
+                words[key], words[key.replace("house_", "dynn_", 1)] = house, house
+            house = key
+        body = [f'name = "{r["name"]}"']
+        body += [f"dynasty_house = {house}"] if house else []
+        body += [f'faith = {r["faith"]}'] + ([f'rite = {r["rite"]}'] if r["rite"] else [])
+        body += [f'culture = "{r["culture"]}"', "disallow_random_traits = yes",
+                 f'{r["birth"]} = {{ birth = yes }}', f'{r["death"]} = {{ death = yes }}']
+        people.append(f'{r["id"]} = {{\n' + "".join(f"\t{line}\n" for line in body) + "}\n")
+    crowd = {}
+    source = read(MOD / "history/characters/01_w20c_placeholders.txt")
+    for key, body in blocks(source):
+        crowd[key] = {f: scalar(body, f) for f in ("name", "culture", "faith", "rite")}
+        crowd[key]["female"] = scalar(body, "female")
+    by_culture = defaultdict(list)
+    for key in sorted(crowd):
+        if not crowd[key]["female"]:
+            by_culture[key[:2], crowd[key]["culture"]].append(crowd[key]["name"])
+    for y, r in years.items():
+        for new, c in r.fresh:
+            old = next((crowd[h] for h in (atlas.base[c][y]["holder"], *(atlas.base[n][y]["holder"] for n in atlas.near[c]))
+                        if h in crowd))
+            pool = by_culture[new[:2], old["culture"]]
+            i = used[new[:2], old["culture"]] = used.get((new[:2], old["culture"]), -1) + 1
+            body = [f'name = "{pool[(i * 7 + 3) % len(pool)]}"', f'culture = "{old["culture"]}"', f'faith = {old["faith"]}']
+            body += [f'rite = {old["rite"]}'] if old["rite"] else []
+            body += [f"{y - 30 - (i * 5) % 21}.{1 + i % 12}.{1 + (i * 3) % 27} = {{ birth = yes }}"]
+            people.append(f"{new} = {{\n" + "".join(f"\t{line}\n" for line in body) + "}\n")
+    dynasties = "\n".join(f'{i} = {{\n\tname = "{k.replace("house_", "dynn_", 1)}"\n\tculture = "{c}"\n}}\n' for k, (i, c) in houses.items())
+    lines = "\n".join(f'{k} = {{\n\tname = "{k}"\n\tdynasty = {i}\n}}\n' for k, (i, _) in houses.items())
+    return "\n".join(people), dynasties, lines, words
+
+
+def names(atlas, years):
+    """One key per county and name. A name that never changed is set once."""
+    text, use = {}, {y: {} for y in YEARS}
+    for c, r in sorted(atlas.counties.items()):
+        for y in YEARS:
+            key = f"w20c_place_{slug(c[2:])}_{y}"
+            if y == 1929 and r["name_1929"] == r["name_1901"]:
+                key = use[1901][c]
+            use[y][c] = key
+            text[key] = r[f"name_{y}"]
+    titles = {(r["title"], y): r for r in table("title_names.csv") for y in YEARS} if (DATA / "title_names.csv").is_file() else {}
+    for y in YEARS:
+        for o, s in years[y].states.items():
+            if s["name"]:
+                key = f"w20c_state_{o.lower()}_{y}"
+                use[y][s["title"]], text[key] = key, s["name"]
+        for (t, year), r in titles.items():
+            if year == y and t not in use[y] and r[f"name_{y}"]:
+                key = f"w20c_region_{slug(t)}_{y}"
+                use[y][t], text[key] = key, r[f"name_{y}"]
+    return use, text
+
+
+def render(atlas, years, text):
+    use, words = names(atlas, years)
+    out, last = [], 0
+    pattern = re.compile(r"^([hekdcb]_\S+) = \{\n(.*?)^\}\n", re.M | re.S)
+    for m in pattern.finditer(text):
+        key = m[1]
+        if key not in atlas.base:
+            family = m[0]
+            for y in YEARS:
+                r = years[y]
+                entry = re.search(rf"^\t{y}\.1\.1 = \{{\n(.*?)^\t\}}", family, re.M | re.S)
+                held = entry and re.search(r"holder = (\d+)", entry[1])
+                liege = entry and re.search(r"liege = (\S+)", entry[1])
+                states = [r.top[o] for o in r.unions.get(held[1], ())] if held else []
+                if liege and states and r.holder.get(liege[1]) != held[1]:
+                    fixed = entry[0].replace(liege[0], f"liege = {min(states, key=rank)}")
+                    family = family.replace(entry[0], fixed)
+            if family != m[0]:
+                out += [text[last:m.start()], family]
+                last = m.end()
+            continue
+        body = []
+        dated = dict(re.findall(r"^\t(\d+\.\d+\.\d+) = \{\n(.*?)^\t\}\n", m[2], re.M | re.S))
+        if set(dated) != {"1901.1.1", "1929.1.1"}:
+            raise ValueError(f"{key}: unexpected dates")
+        for y in YEARS:
+            r, fields = years[y], {}
+            fields["holder"] = r.holder[key]
+            if key[0] != "b":
+                if key in r.frozen:
+                    base = atlas.base[key][y]
+                    for a, b in (("liege", "liege"), ("de_jure_liege", "dejure")):
+                        if base[b]:
+                            fields[a] = base[b]
+                else:
+                    fields["liege"] = r.liege.get(key) or "0"
+                    fields["de_jure_liege"] = r.dejure.get(key) or "0"
+                if key in use[y]:
+                    fields["name"] = use[y][key]
+            body.append(f"\t{y}.1.1 = {{\n{record(dated[f'{y}.1.1'], fields)}\t}}\n")
+        out += [text[last:m.start()], f"{key} = {{\n{''.join(body)}}}\n"]
+        last = m.end()
+    return "".join(out) + text[last:], words
+
+
+def outputs(atlas, years):
+    """Every generated file. A test compares these with what is on disk."""
+    history, places = render(atlas, years, read(TITLES))
+    people, dynasties, houses, families = rulers(atlas, years)
+    yml = lambda words: "l_english:\n" + "".join(f' {k}:0 "{v}"\n' for k, v in sorted(words.items()))
+    return {TITLES: history, PLACES: yml(places), RULERS: people,
+            MOD / "common/dynasties/04_w20c_map_rulers.txt": dynasties,
+            MOD / "common/dynasty_houses/04_w20c_map_rulers.txt": houses,
+            MOD / "localization/english/w20c_map_rulers_l_english.yml": yml(families)}
+
+
+def barony_exceptions(years):
+    """Keep the packager's list of skipped baronies in step with their new holders."""
+    path = ROOT / "data/baronies.csv"
+    with path.open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    for r in rows:
+        for y in YEARS:
+            r[f"holder_{y}"] = years[y].holder[r["barony"]]
+    with path.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def report(atlas, years):
+    for y, r in years.items():
+        print(f"\n{y}")
+        tops = Counter()
+        for c in atlas.chain:
+            tops[r.owner[c]] += 1
+        direct = Counter()
+        for t, lord in r.liege.items():
+            h = r.holder[t]
+            if lord and r.holder[lord] != h and lord in r.reserved:
+                direct[r.reserved[lord], h] = 1
+        direct = Counter(o for o, _ in direct)
+        print("  direct vassals", direct.most_common(14))
+        print("  new local lords", len(r.fresh), "| contested counties", len(r.contested), Counter((a, b) for _, a, b, _ in r.contested).most_common(40))
+        print("  held kingdoms", sorted((t, r.kinglead.get(t) or r.reserved.get(t)) for t, h in r.holder.items() if t[0] == "k" and h != "0"))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--write", action="store_true")
+    options = parser.parse_args()
+    atlas, years = build()
+    report(atlas, years)
+    if options.write:
+        for path, text in outputs(atlas, years).items():
+            path.write_bytes(("\ufeff" + text).encode())
+        barony_exceptions(years)
+        print("\nwritten")

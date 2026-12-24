@@ -1,0 +1,89 @@
+owner,year,title,name,overlord,ruler,seat
+GBR,both,e_britannia,,,,
+IRL,1929,k_ireland,,GBR,,
+FRA,both,e_france,France,,,
+DEU,1901,e_germany,Germany,,,
+DEU,1929,e_germany,Germany,,,
+AUH,1901,e_carpathia,Austria-Hungary,,=k_austria,
+RUS,1901,e_russia,Russia,,,
+RUS,1929,e_russia,Soviet Union,,,
+ITA,both,e_italy,Italy,,,
+ESP,both,e_spain,Spain,,,
+PRT,both,k_portugal,Portugal,,,
+BEL,both,k_lotharingia,Belgium,,,
+NLD,both,e_nusantara,Netherlands,,=k_frisia,
+LUX,both,d_luxembourg,Luxembourg,,,
+CHE,both,k_switzerland,Switzerland,,,
+DNK,both,k_denmark,Denmark,,,
+ISL,1929,d_iceland,Iceland,,,
+SWE,both,k_sweden,Sweden,,,
+NOR,both,k_norway,Norway,,,
+FIN,1929,k_finland,Finland,,,
+EST,1929,k_esthonia,Estonia,,,
+LVA,1929,k_livonia,Latvia,,,
+LTU,1929,k_lithuania,Lithuania,,,
+POL,1929,k_poland,Poland,,,
+DZG,1929,d_pomerelia,Free City of Danzig,,Heinrich Sahm,c_danzig
+SAA,1929,d_w20c_saar,Saar Basin,,Ernest Wilton,c_saarbrucken
+CSK,1929,k_bohemia,Czechoslovakia,,,
+AUT,1929,k_austria,Austria,,,
+HUN,1929,k_hungary,Hungary,,,
+ROU,both,k_dacia,Romania,,,
+SRB,1901,k_serbia,Serbia,,,
+MNE,1901,d_duklja,Montenegro,,Nikola I of Montenegro,c_pomorje
+YUG,1929,k_serbia,"Serbs, Croats and Slovenes",,,
+ALB,1929,k_albania,Albania,,,
+BGR,both,k_bulgaria,Bulgaria,,,
+GRC,both,k_hellas,Greece,,,
+CRT,1901,k_krete,Cretan State,,Prince George of Greece and Denmark,c_chania
+OTT,1901,e_anatolia,Ottoman Empire,,=k_ottoman,
+TUR,1929,k_anatolia,Turkey,,,
+EGY,1901,k_egypt,Egypt,GBR,,
+EGY,1929,k_egypt,Egypt,,,
+MAR,1901,k_maghreb,Morocco,,,
+ETH,both,e_abyssinia,Ethiopia,,,
+LBR,1901,d_bassa,Liberia,,Garretson W. Gibson,c_gola
+LBR,1929,d_bassa,Liberia,,Charles D. B. King,c_gola
+SOK,1901,k_hausaland,Sokoto,,Abdurrahman dan Abi Bakar,c_sokoto
+BRN,1901,k_kanem,Bornu,,Fadlallah bin Rabih,c_bornu
+WAD,1901,d_wadai,Wadai,,Ibrahim of Wadai,c_wadai
+DAR,1901,k_darfur,Darfur,,Ali Dinar,c_el_fasher
+SAN,1901,d_tibesti,Borku,,Muhammad al-Mahdi as-Senussi,c_ain_galakka
+IRN,both,e_persia,Persia,,,
+AFG,both,k_kabulistan,Afghanistan,,,
+BUK,1901,k_transoxiana,Bukhara,RUS,Abd al-Ahad Khan,c_bukhara
+KHV,1901,d_khorezm,Khiva,RUS,Muhammad Rahim Khan II,c_khiva
+IRQ,1929,k_mesopotamia,Iraq,GBR,,
+SYR,1929,k_syria,Syria,FRA,Taj al-Din al-Hasani,c_damascus
+LBN,1929,d_lebanon,Lebanon,FRA,1300000231,c_beirut
+PAL,1929,k_jerusalem,Palestine,GBR,John Chancellor,c_jerusalem
+TRJ,1929,d_amman,Transjordan,GBR,1300000203,c_balqa
+HJN,1929,k_arabia,Hejaz and Nejd,,,
+JSH,1901,k_arabia,Jabal Shammar,,Abdulaziz bin Mutaib Al Rashid,c_hail
+YEM,1929,k_yemen,Yemen,,,
+ASR,1929,d_w20c_asir,Asir,,Hasan bin Ali al-Idrisi,c_tihamat-al-yamani
+OMN,1901,d_oman,Muscat and Oman,,Faisal bin Turki,c_muscat
+OMN,1929,d_oman,Muscat and Oman,,Taimur bin Faisal,c_muscat
+KWT,1901,d_w20c_kuwait,Kuwait,,Mubarak Al Sabah,c_samman
+KWT,1929,d_w20c_kuwait,Kuwait,,Ahmad al-Jaber Al Sabah,c_samman
+BHR,1901,d_bahrain,Bahrain,,Isa bin Ali Al Khalifa,c_uwal
+BHR,1929,d_bahrain,Bahrain,,Hamad bin Isa Al Khalifa,c_uwal
+QAT,1901,d_w20c_qatar,Qatar,,Jassim bin Mohammed Al Thani,c_uqayr
+QAT,1929,d_w20c_qatar,Qatar,,Abdullah bin Jassim Al Thani,c_uqayr
+NPL,1901,k_himalaya,Nepal,,Prithvi Bir Bikram Shah,c_kathmandu
+NPL,1929,k_himalaya,Nepal,,Tribhuvan Bir Bikram Shah,c_kathmandu
+BTN,1901,d_bumthang,Bhutan,,Ugyen Wangchuck,c_trongsa
+BTN,1929,d_bumthang,Bhutan,,Jigme Wangchuck,c_trongsa
+TIB,1901,e_tibet,Tibet,CHN,"Thubten Gyatso, 13th Dalai Lama",c_lhasa
+TIB,1929,e_tibet,Tibet,,"Thubten Gyatso, 13th Dalai Lama",c_lhasa
+CHN,1901,h_china,Great Qing,,,
+CHN,1929,h_china,Republic of China,,,
+MNG,1929,e_mongolia,Mongolia,,Jamtsangiin Damdinsüren,c_ulaanbaatar
+TUV,1929,k_tuva,Tannu Tuva,,Mongush Nimachap,c_arzhan
+JPN,both,e_japan,Japan,,,
+KOR,1901,e_goryeo,Korea,,,
+SIA,both,k_siam,Siam,,,
+USA,1901,k_lusung,Philippine Islands,,Arthur MacArthur Jr.,c_PHI_tondo
+USA,1929,k_lusung,Philippine Islands,,Henry L. Stimson,c_PHI_tondo
+TRU,1901,d_w20c_trucial,Trucial Coast,,Zayed bin Khalifa Al Nahyan,c_dhafra
+TRU,1929,d_w20c_trucial,Trucial Coast,,Shakhbut bin Sultan Al Nahyan,c_dhafra

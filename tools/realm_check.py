@@ -6,7 +6,7 @@ from tools.script import blocks, read
 
 
 FREE_STATE = set("""c_ailech c_athlone c_breifne c_connacht c_desmond c_dublin c_ennis
-                    c_leinster c_mayo c_oriel c_ormond c_ossory c_thomond""".split())
+                    c_leinster c_mayo c_ormond c_ossory c_thomond""".split())
 
 
 def check_britain(year, lines):

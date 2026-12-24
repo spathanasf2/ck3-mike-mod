@@ -15,8 +15,8 @@ HUMAN = ROOT / "human"
 YEARS = (1901, 1929)
 RANK = "hekdcb"
 EXPECTED = dict(bookmarks=33, cards_1901=56, cards_1929=87, leaders=141,
-                backgrounds=33, named=725, placeholders=9440, legacy=68158,
-                dynasties=520, houses=526, family_titles=424, base_titles=19698,
+                backgrounds=33, named=806, placeholders=9486, legacy=68158,
+                dynasties=559, houses=565, family_titles=429, base_titles=19698,
                 province_blocks=12125)
 
 
@@ -216,7 +216,7 @@ def validate(mod: Path, game: Path | None = None):
                 errors.append(f"{key}: repeated friendship with {target}")
             friends.add(pair)
     records = indexed(mod / "history/titles", errors)
-    custom = {t for t in records if t.startswith("c_nf_w20c_")}
+    custom = {t for t in records if t.startswith(("c_nf_w20c_", "d_w20c_"))}
     for key in sorted(custom ^ family.keys()):
         errors.append(f"{key}: family definition and history must match")
     for key, body in family.items():

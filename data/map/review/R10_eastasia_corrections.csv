@@ -1,0 +1,43 @@
+county,field,old,new,reason,source
+c_BOR_nabawan,owner_1901,GBR,NLD,"The southern barony Selamban is the old name of Malinau and holds 58 percent of the land, south of the line of 1891 (4 degrees 10 minutes on the coast, 4 degrees 20 minutes inland). Keningau is a small post and not a famous town, so most of the land decides.",https://en.wikipedia.org/wiki/Malinau_Regency
+c_BOR_nabawan,unit_1901,North Borneo,South and East Borneo,Follows the change of owner. Malinau lay in the Dutch residency.,https://api.parliament.uk/uk-treaties/treaties/10818
+c_BOR_nabawan,local_1901,Chartered company,Sultan of Bulungan,The Tidung country west of Tarakan was counted under Bulungan. Same wording as the Tarakan county.,https://en.wikipedia.org/wiki/Sultanate_of_Bulungan
+c_BOR_nabawan,name_1901,Keningau,Tidoeng Lands,Dutch name of the district around Malinau (Tidoengsche Landen).,https://natuurtijdschriften.nl/pub/510883/TN1931020012001.pdf
+c_BOR_nabawan,owner_1929,GBR,NLD,As in 1901. The agreements of 1915 and 1928 marked the line in detail and did not move Malinau.,https://en.wikipedia.org/wiki/Indonesia%E2%80%93Malaysia_border
+c_BOR_nabawan,unit_1929,North Borneo,South and East Borneo,Follows the change of owner.,https://en.wikipedia.org/wiki/Malinau_Regency
+c_BOR_nabawan,local_1929,Chartered company,Sultan of Bulungan,Follows the change of owner.,https://en.wikipedia.org/wiki/Sultanate_of_Bulungan
+c_BOR_nabawan,name_1929,Keningau,Malinau,Selamban was renamed Malinau under Dutch rule.,https://en.wikipedia.org/wiki/Malinau_Regency
+c_BOR_nabawan,conf_1901,low,medium,The barony is now identified.,https://en.wikipedia.org/wiki/Malinau_Regency
+c_BOR_nabawan,note,Interior of North Borneo. The larger southern barony of Selamban lay in Dutch Borneo below the 1891 line. The title and main posts were in North Borneo.,"Malinau (formerly Selamban) and the Tidung country in Dutch Borneo, 58 percent of the land. The northern barony of Dusun with Keningau lay in North Borneo beyond the 1891 line.",Text matches the new owner.,https://en.wikipedia.org/wiki/Malinau_Regency
+c_prea_vihear,unit_1929,Laos,Cambodia,"Two baronies out of four and 52 percent of the land (Preah Vihear and Choam Khsant) were in Cambodia, where the temple area belonged to Kompong Thom. Champassak has 29 percent. The owner stays FRA.",https://icj-cij.org/node/104032
+c_prea_vihear,local_1929,Chao Ratsadanai as governor,King Monivong,Follows the change of unit.,https://icj-cij.org/node/104032
+c_prea_vihear,name_1929,Champassak,Cheom Ksan,Main place of the Cambodian part (barony Choam Khsant). Champassak was in Laos.,https://en.wikipedia.org/wiki/Cheom_Ksan
+c_prea_vihear,note,"Right bank Champassak, Choam Khsant and Preah Vihear. Siamese until 1904. In 1929 Champassak was in Laos and the rest in Cambodia, while Sisaket stayed Siamese.","Right bank Champassak, Choam Khsant and Preah Vihear. Siamese until 1904. In 1929 Choam Khsant and Preah Vihear were in Cambodia, Champassak (29 percent) was in Laos under Chao Ratsadanai as governor, and Sisaket stayed Siamese.",Text matches the new unit.,https://icj-cij.org/node/104032
+c_PHI_taytay,note,"Northern Palawan, Cuyo and Calamianes under a governor of the Philippine Republic until 1901. Ceded by Spain to the United States in 1898.","Northern Palawan and the Calamianes under a governor of the Philippine Republic until 1901. Cuyo, the smallest barony, had been occupied by American forces in 1900. Ceded by Spain to the United States in 1898.","The old note put Cuyo outside American control, but it was occupied in 1900.","https://en.wikipedia.org/wiki/Cuyo,_Palawan"
+c_BAL_heuksu_anwon,unit_1901,Primorskaya Oblast,Maritime Oblast,Same province spelled Maritime Oblast in 14 counties of R05_innerasia.,https://en.wikipedia.org/wiki/Primorsky_Krai
+c_BAL_heuksu_anwon,unit_1929,Russian SFSR,Russian SFSR: Far Eastern Krai,Other regions name the krai or republic. 29 neighbouring counties of R05_innerasia use this form.,https://en.wikipedia.org/wiki/Far_Eastern_Krai
+c_BAL_ningzhou,unit_1901,Primorskaya Oblast,Maritime Oblast,Same province spelled Maritime Oblast in 14 counties of R05_innerasia.,https://en.wikipedia.org/wiki/Primorsky_Krai
+c_BAL_ningzhou,unit_1929,Russian SFSR,Russian SFSR: Far Eastern Krai,Other regions name the krai or republic. 29 neighbouring counties of R05_innerasia use this form.,https://en.wikipedia.org/wiki/Far_Eastern_Krai
+c_BAL_north_anwon,unit_1901,Primorskaya Oblast,Maritime Oblast,Same province spelled Maritime Oblast in 14 counties of R05_innerasia.,https://en.wikipedia.org/wiki/Primorsky_Krai
+c_BAL_north_anwon,unit_1929,Russian SFSR,Russian SFSR: Far Eastern Krai,Other regions name the krai or republic. 29 neighbouring counties of R05_innerasia use this form.,https://en.wikipedia.org/wiki/Far_Eastern_Krai
+c_BAL_supin,unit_1901,Primorskaya Oblast,Maritime Oblast,Same province spelled Maritime Oblast in 14 counties of R05_innerasia.,https://en.wikipedia.org/wiki/Primorsky_Krai
+c_BAL_supin,unit_1929,Russian SFSR,Russian SFSR: Far Eastern Krai,Other regions name the krai or republic. 29 neighbouring counties of R05_innerasia use this form.,https://en.wikipedia.org/wiki/Far_Eastern_Krai
+c_BAL_anbyeon,unit_1901,Primorskaya Oblast,Maritime Oblast,Same province spelled Maritime Oblast in 14 counties of R05_innerasia.,https://en.wikipedia.org/wiki/Primorsky_Krai
+c_BAL_anbyeon,unit_1929,Russian SFSR,Russian SFSR: Far Eastern Krai,Other regions name the krai or republic. 29 neighbouring counties of R05_innerasia use this form.,https://en.wikipedia.org/wiki/Far_Eastern_Krai
+c_BAL_jeongni,unit_1901,Primorskaya Oblast,Maritime Oblast,Same province spelled Maritime Oblast in 14 counties of R05_innerasia.,https://en.wikipedia.org/wiki/Primorsky_Krai
+c_BAL_jeongni,unit_1929,Russian SFSR,Russian SFSR: Far Eastern Krai,Other regions name the krai or republic. 29 neighbouring counties of R05_innerasia use this form.,https://en.wikipedia.org/wiki/Far_Eastern_Krai
+c_BAL_north_anbyeon,unit_1901,Primorskaya Oblast,Maritime Oblast,Same province spelled Maritime Oblast in 14 counties of R05_innerasia.,https://en.wikipedia.org/wiki/Primorsky_Krai
+c_BAL_north_anbyeon,unit_1929,Russian SFSR,Russian SFSR: Far Eastern Krai,Other regions name the krai or republic. 29 neighbouring counties of R05_innerasia use this form.,https://en.wikipedia.org/wiki/Far_Eastern_Krai
+c_BAL_solbin,unit_1901,Primorskaya Oblast,Maritime Oblast,Same province spelled Maritime Oblast in 14 counties of R05_innerasia.,https://en.wikipedia.org/wiki/Primorsky_Krai
+c_BAL_solbin,unit_1929,Russian SFSR,Russian SFSR: Far Eastern Krai,Other regions name the krai or republic. 29 neighbouring counties of R05_innerasia use this form.,https://en.wikipedia.org/wiki/Far_Eastern_Krai
+c_LIAO_dading,unit_1901,Zhili,Chihli,Same province spelled Chihli in 22 counties of R09_china. One unit needs one spelling.,https://en.wikipedia.org/wiki/Zhili_(province)
+c_lxj_yuyidong,unit_1901,Zhili,Chihli,Same province spelled Chihli in 22 counties of R09_china. One unit needs one spelling.,https://en.wikipedia.org/wiki/Zhili_(province)
+c_lzj_chengde,unit_1901,Zhili,Chihli,Same province spelled Chihli in 22 counties of R09_china. One unit needs one spelling.,https://en.wikipedia.org/wiki/Zhili_(province)
+c_lzj_chengdexi,unit_1901,Zhili,Chihli,Same province spelled Chihli in 22 counties of R09_china. One unit needs one spelling.,https://en.wikipedia.org/wiki/Zhili_(province)
+c_LIAO_chaoyang,unit_1901,Zhili,Chihli,Same province spelled Chihli in 22 counties of R09_china. One unit needs one spelling.,https://en.wikipedia.org/wiki/Zhili_(province)
+c_lnj_liaoxi,unit_1901,Zhili,Chihli,Same province spelled Chihli in 22 counties of R09_china. One unit needs one spelling.,https://en.wikipedia.org/wiki/Zhili_(province)
+c_lnj_liaoxi,unit_1929,Hebei,Hopeh,Same province spelled Hopeh in 17 counties of R09_china.,https://en.wikipedia.org/wiki/Hebei
+c_lnj_liaoxibei,unit_1901,Zhili,Chihli,Same province spelled Chihli in 22 counties of R09_china. One unit needs one spelling.,https://en.wikipedia.org/wiki/Zhili_(province)
+c_lxj_huanzhou,unit_1901,Zhili,Chihli,Same province spelled Chihli in 22 counties of R09_china. One unit needs one spelling.,https://en.wikipedia.org/wiki/Zhili_(province)
+c_lxj_yangchengzhou,unit_1901,Zhili,Chihli,Same province spelled Chihli in 22 counties of R09_china. One unit needs one spelling.,https://en.wikipedia.org/wiki/Zhili_(province)
+c_SW_zhongcheziguo,unit_1929,Khan Khentii Uul Aimag,Khan Khentii Uul aimag,Same aimag spelled with a small letter in 10 counties of R05_innerasia.,https://statoids.com/umn.html

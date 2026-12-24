@@ -1,0 +1,1165 @@
+﻿1300031001 = {
+	name = "Hasan bin Ali al-Idrisi"
+	dynasty_house = house_w20c_map_al_idrisi
+	faith = sunni
+	culture = "yemeni"
+	disallow_random_traits = yes
+	1883.1.1 = { birth = yes }
+	1949.1.1 = { death = yes }
+}
+
+1300031002 = {
+	name = "Isa bin Ali Al Khalifa"
+	dynasty_house = house_w20c_map_al_khalifa
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1848.11.27 = { birth = yes }
+	1932.12.9 = { death = yes }
+}
+
+1300031003 = {
+	name = "Hamad bin Isa Al Khalifa"
+	dynasty_house = house_w20c_map_al_khalifa
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1872.2.6 = { birth = yes }
+	1942.2.20 = { death = yes }
+}
+
+1300031004 = {
+	name = "Abubakar Garbai"
+	dynasty_house = house_w20c_map_al_kanemi
+	faith = sunni
+	rite = maliki
+	culture = "kanuri"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1922.1.1 = { death = yes }
+}
+
+1300031005 = {
+	name = "Fadlallah bin Rabih"
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1876.1.1 = { birth = yes }
+	1901.8.23 = { death = yes }
+}
+
+1300031006 = {
+	name = "Umar Adjara"
+	faith = sunni
+	rite = maliki
+	culture = "sao"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031007 = {
+	name = "Ugyen Wangchuck"
+	dynasty_house = house_w20c_map_wangchuck
+	faith = vajrayana_faith
+	rite = lamaism
+	culture = "lhomon"
+	disallow_random_traits = yes
+	1862.6.11 = { birth = yes }
+	1926.8.26 = { death = yes }
+}
+
+1300031008 = {
+	name = "Jigme Wangchuck"
+	dynasty_house = house_w20c_map_wangchuck
+	faith = vajrayana_faith
+	rite = lamaism
+	culture = "lhomon"
+	disallow_random_traits = yes
+	1905.1.1 = { birth = yes }
+	1952.3.30 = { death = yes }
+}
+
+1300031009 = {
+	name = "Abd al-Ahad Khan"
+	dynasty_house = house_w20c_map_manghit
+	faith = sunni
+	rite = hanafi
+	culture = "karluk"
+	disallow_random_traits = yes
+	1859.3.26 = { birth = yes }
+	1910.12.23 = { death = yes }
+}
+
+1300031010 = {
+	name = "Prince George of Greece and Denmark"
+	dynasty_house = house_w20c_glucksburg_greek
+	faith = orthodox
+	culture = "greek"
+	disallow_random_traits = yes
+	1869.6.24 = { birth = yes }
+	1957.11.25 = { death = yes }
+}
+
+1300031011 = {
+	name = "Ali Dinar"
+	dynasty_house = house_w20c_map_keira
+	faith = sunni
+	rite = maliki
+	culture = "daju"
+	disallow_random_traits = yes
+	1865.1.1 = { birth = yes }
+	1916.11.6 = { death = yes }
+}
+
+1300031012 = {
+	name = "Heinrich Sahm"
+	dynasty_house = house_w20c_map_sahm
+	faith = christian_faith
+	culture = "german"
+	disallow_random_traits = yes
+	1877.9.12 = { birth = yes }
+	1939.10.3 = { death = yes }
+}
+
+1300031013 = {
+	name = "Osman Ahmed of the Geledi"
+	dynasty_house = house_w20c_map_gobroon
+	faith = sunni
+	rite = shafii
+	culture = "somali"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031014 = {
+	name = "Osman Mahamuud"
+	faith = sunni
+	rite = shafii
+	culture = "somali"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031015 = {
+	name = "Yusuf Ali Kenadid"
+	faith = sunni
+	rite = shafii
+	culture = "somali"
+	disallow_random_traits = yes
+	1837.1.1 = { birth = yes }
+	1911.9.28 = { death = yes }
+}
+
+1300031016 = {
+	name = "Abdulaziz bin Mutaib Al Rashid"
+	dynasty_house = house_w20c_map_al_rashid
+	faith = sunni
+	rite = hanbali
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1870.1.1 = { birth = yes }
+	1906.4.12 = { death = yes }
+}
+
+1300031017 = {
+	name = "Muhammad Rahim Khan II"
+	dynasty_house = house_w20c_map_qungrat
+	faith = sunni
+	rite = hanafi
+	culture = "karluk"
+	disallow_random_traits = yes
+	1847.1.1 = { birth = yes }
+	1910.1.1 = { death = yes }
+}
+
+1300031018 = {
+	name = "Mubarak Al Sabah"
+	dynasty_house = house_w20c_map_al_sabah
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1837.1.1 = { birth = yes }
+	1915.11.28 = { death = yes }
+}
+
+1300031019 = {
+	name = "Ahmad al-Jaber Al Sabah"
+	dynasty_house = house_w20c_map_al_sabah
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1885.1.1 = { birth = yes }
+	1950.1.29 = { death = yes }
+}
+
+1300031021 = {
+	name = "Garretson W. Gibson"
+	dynasty_house = house_w20c_map_gibson
+	faith = christian_faith
+	culture = "english"
+	disallow_random_traits = yes
+	1832.5.20 = { birth = yes }
+	1910.4.26 = { death = yes }
+}
+
+1300031022 = {
+	name = "Charles D. B. King"
+	dynasty_house = house_w20c_map_king
+	faith = christian_faith
+	culture = "english"
+	disallow_random_traits = yes
+	1875.3.12 = { birth = yes }
+	1961.9.4 = { death = yes }
+}
+
+1300031023 = {
+	name = "Nikola I of Montenegro"
+	dynasty_house = house_w20c_map_petrovic_njegos
+	faith = orthodox
+	culture = "serbian"
+	disallow_random_traits = yes
+	1841.10.7 = { birth = yes }
+	1921.3.1 = { death = yes }
+}
+
+1300031024 = {
+	name = "Jamtsangiin Damdinsüren"
+	faith = vajrayana_faith
+	rite = lamaism
+	culture = "mongol"
+	disallow_random_traits = yes
+	1898.1.1 = { birth = yes }
+	1938.1.1 = { death = yes }
+}
+
+1300031025 = {
+	name = "Abbakr Ismail"
+	faith = sunni
+	rite = maliki
+	culture = "daju"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031026 = {
+	name = "Ahmed Saloum wuld Ali"
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1905.4.18 = { death = yes }
+}
+
+1300031027 = {
+	name = "Attici ag Amellal"
+	dynasty_house = house_w20c_map_kel_ghela
+	faith = sunni
+	rite = maliki
+	culture = "butr"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031028 = {
+	name = "Bakkar wuld Suwayd Ahmad"
+	faith = sunni
+	rite = maliki
+	culture = "baranis"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1905.4.1 = { death = yes }
+}
+
+1300031029 = {
+	name = "Chahai Bogar-mi"
+	dynasty_house = house_w20c_map_tomagra
+	faith = sunni
+	rite = maliki
+	culture = "zaghawa"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1938.1.1 = { death = yes }
+}
+
+1300031030 = {
+	name = "Ma al-Aynayn"
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1830.2.10 = { birth = yes }
+	1910.10.23 = { death = yes }
+}
+
+1300031031 = {
+	name = "Muhammad al-Baqiri Sufu"
+	faith = sunni
+	rite = maliki
+	culture = "butr"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031032 = {
+	name = "Mukhtar wuld Aida"
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031033 = {
+	name = "Ahmad Sayf al-Nasr"
+	dynasty_house = house_w20c_map_sayf_al_nasr
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1876.1.1 = { birth = yes }
+	1954.1.1 = { death = yes }
+}
+
+1300031034 = {
+	name = "Ahmad bin Muhsin al-Habili"
+	dynasty_house = house_w20c_map_al_habili
+	faith = sunni
+	rite = shafii
+	culture = "yemeni"
+	disallow_random_traits = yes
+	1883.1.1 = { birth = yes }
+	1949.1.1 = { death = yes }
+}
+
+1300031035 = {
+	name = "Merebbi Rebbo"
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1883.1.1 = { birth = yes }
+	1949.1.1 = { death = yes }
+}
+
+1300031036 = {
+	name = "Bir Shumsher Jung Bahadur Rana"
+	dynasty_house = house_w20c_map_rana
+	faith = smartism
+	culture = "nepali"
+	disallow_random_traits = yes
+	1852.12.10 = { birth = yes }
+	1901.3.5 = { death = yes }
+}
+
+1300031037 = {
+	name = "Prithvi Bir Bikram Shah"
+	dynasty_house = house_w20c_map_shah_of_nepal
+	faith = smartism
+	culture = "nepali"
+	disallow_random_traits = yes
+	1875.8.18 = { birth = yes }
+	1911.12.11 = { death = yes }
+}
+
+1300031038 = {
+	name = "Chandra Shumsher Jung Bahadur Rana"
+	dynasty_house = house_w20c_map_rana
+	faith = smartism
+	culture = "nepali"
+	disallow_random_traits = yes
+	1863.7.8 = { birth = yes }
+	1929.11.26 = { death = yes }
+}
+
+1300031039 = {
+	name = "Tribhuvan Bir Bikram Shah"
+	dynasty_house = house_w20c_map_shah_of_nepal
+	faith = smartism
+	culture = "nepali"
+	disallow_random_traits = yes
+	1906.6.30 = { birth = yes }
+	1955.3.13 = { death = yes }
+}
+
+1300031040 = {
+	name = "Faisal bin Turki"
+	dynasty_house = house_w20c_al_busaid
+	faith = kharijite
+	rite = ibadi
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1864.6.8 = { birth = yes }
+	1913.10.4 = { death = yes }
+}
+
+1300031041 = {
+	name = "Muhammad bin Abdullah al-Khalili"
+	dynasty_house = house_w20c_map_al_khalili
+	faith = kharijite
+	rite = ibadi
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1882.1.1 = { birth = yes }
+	1954.5.3 = { death = yes }
+}
+
+1300031042 = {
+	name = "Taimur bin Faisal"
+	dynasty_house = house_w20c_al_busaid
+	faith = kharijite
+	rite = ibadi
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1886.1.1 = { birth = yes }
+	1965.1.28 = { death = yes }
+}
+
+1300031043 = {
+	name = "John Chancellor"
+	dynasty_house = house_w20c_map_chancellor
+	faith = christian_faith
+	culture = "scottish"
+	disallow_random_traits = yes
+	1870.10.20 = { birth = yes }
+	1952.7.31 = { death = yes }
+}
+
+1300031044 = {
+	name = "Jassim bin Mohammed Al Thani"
+	dynasty_house = house_w20c_map_al_thani
+	faith = sunni
+	rite = hanbali
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1825.1.1 = { birth = yes }
+	1913.7.17 = { death = yes }
+}
+
+1300031045 = {
+	name = "Abdullah bin Jassim Al Thani"
+	dynasty_house = house_w20c_map_al_thani
+	faith = sunni
+	rite = hanbali
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1871.2.11 = { birth = yes }
+	1957.4.25 = { death = yes }
+}
+
+1300031046 = {
+	name = "Ernest Wilton"
+	dynasty_house = house_w20c_map_wilton
+	faith = christian_faith
+	culture = "english"
+	disallow_random_traits = yes
+	1870.2.6 = { birth = yes }
+	1952.12.28 = { death = yes }
+}
+
+1300031047 = {
+	name = "Muhammad Djerab"
+	faith = sunni
+	rite = maliki
+	culture = "kanuri"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1901.2.1 = { death = yes }
+}
+
+1300031048 = {
+	name = "Muhammad al-Mahdi as-Senussi"
+	dynasty_house = house_w20c_map_senussi
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1844.1.1 = { birth = yes }
+	1902.6.2 = { death = yes }
+}
+
+1300031049 = {
+	name = "Abd al-Qadir II dan Muhamman Hajji"
+	faith = sunni
+	rite = maliki
+	culture = "pulaar"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1905.5.1 = { death = yes }
+}
+
+1300031050 = {
+	name = "Abdurrahman dan Abi Bakar"
+	dynasty_house = house_w20c_map_dan_fodio
+	faith = sunni
+	rite = maliki
+	culture = "pulaar"
+	disallow_random_traits = yes
+	1828.1.1 = { birth = yes }
+	1902.10.10 = { death = yes }
+}
+
+1300031051 = {
+	name = "Abu Bakr dan Ibrahim"
+	faith = sunni
+	rite = maliki
+	culture = "pulaar"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031052 = {
+	name = "Abu Bakr dan Masaba"
+	faith = sunni
+	rite = maliki
+	culture = "pulaar"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1919.1.1 = { death = yes }
+}
+
+1300031053 = {
+	name = "Aliyu Babba"
+	dynasty_house = house_w20c_map_dabo
+	faith = sunni
+	rite = maliki
+	culture = "pulaar"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1926.1.1 = { death = yes }
+}
+
+1300031054 = {
+	name = "Bayaro dan Aliyu"
+	dynasty_house = house_w20c_map_dan_fodio
+	faith = sunni
+	rite = maliki
+	culture = "pulaar"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1903.5.1 = { death = yes }
+}
+
+1300031055 = {
+	name = "Ibrahim Iyalai dan Jatau"
+	faith = sunni
+	rite = maliki
+	culture = "hausa"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1902.8.1 = { death = yes }
+}
+
+1300031056 = {
+	name = "Ibrahim Nagwamatse"
+	dynasty_house = house_w20c_map_nagwamatse
+	faith = sunni
+	rite = maliki
+	culture = "pulaar"
+	disallow_random_traits = yes
+	1857.1.1 = { birth = yes }
+	1929.1.1 = { death = yes }
+}
+
+1300031057 = {
+	name = "Ibrahim dan Abdullahi"
+	faith = sunni
+	rite = maliki
+	culture = "pulaar"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031058 = {
+	name = "Muhammad Lawal Kwassau"
+	faith = sunni
+	rite = maliki
+	culture = "pulaar"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031059 = {
+	name = "Umaru dan Muhammadu"
+	faith = sunni
+	rite = maliki
+	culture = "pulaar"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1922.1.1 = { death = yes }
+}
+
+1300031060 = {
+	name = "Umaru dan Salmanu"
+	faith = sunni
+	rite = maliki
+	culture = "pulaar"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031061 = {
+	name = "Zubayru bi Adama"
+	faith = sunni
+	rite = maliki
+	culture = "pulaar"
+	disallow_random_traits = yes
+	1836.1.1 = { birth = yes }
+	1903.1.1 = { death = yes }
+}
+
+1300031062 = {
+	name = "Ahmed Margan"
+	faith = sunni
+	rite = shafii
+	culture = "somali"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031063 = {
+	name = "Mohammed Abdullah Hassan"
+	faith = sunni
+	rite = shafii
+	culture = "somali"
+	disallow_random_traits = yes
+	1856.4.7 = { birth = yes }
+	1920.12.21 = { death = yes }
+}
+
+1300031064 = {
+	name = "Abel Clément-Grandcourt"
+	dynasty_house = house_w20c_map_clement_grandcourt
+	faith = catholic
+	culture = "french"
+	disallow_random_traits = yes
+	1873.1.1 = { birth = yes }
+	1948.1.1 = { death = yes }
+}
+
+1300031065 = {
+	name = "Ernest Schoeffler"
+	dynasty_house = house_w20c_map_schoeffler
+	faith = catholic
+	culture = "french"
+	disallow_random_traits = yes
+	1877.1.1 = { birth = yes }
+	1952.1.1 = { death = yes }
+}
+
+1300031066 = {
+	name = "Pierre Durieux"
+	dynasty_house = house_w20c_map_durieux
+	faith = catholic
+	culture = "french"
+	disallow_random_traits = yes
+	1884.1.1 = { birth = yes }
+	1947.1.1 = { death = yes }
+}
+
+1300031067 = {
+	name = "Taj al-Din al-Hasani"
+	dynasty_house = house_w20c_map_al_hasani
+	faith = sunni
+	culture = "levantine"
+	disallow_random_traits = yes
+	1885.1.1 = { birth = yes }
+	1943.1.17 = { death = yes }
+}
+
+1300031068 = {
+	name = "Dzamling Chegu Wangdu"
+	dynasty_house = house_w20c_map_khon
+	faith = vajrayana_faith
+	rite = lamaism
+	culture = "tsangpa"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1919.1.1 = { death = yes }
+}
+
+1300031069 = {
+	name = "Pema Tsewang of Powo"
+	dynasty_house = house_w20c_map_kanam
+	faith = vajrayana_faith
+	rite = lamaism
+	culture = "bodpa"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031070 = {
+	name = "Thubten Choekyi Nyima, 9th Panchen Lama"
+	faith = vajrayana_faith
+	rite = lamaism
+	culture = "bodpa"
+	disallow_random_traits = yes
+	1883.2.19 = { birth = yes }
+	1937.12.1 = { death = yes }
+}
+
+1300031071 = {
+	name = "Thubten Gyatso, 13th Dalai Lama"
+	faith = vajrayana_faith
+	rite = lamaism
+	culture = "bodpa"
+	disallow_random_traits = yes
+	1876.2.12 = { birth = yes }
+	1933.12.17 = { death = yes }
+}
+
+1300031072 = {
+	name = "Dragshul Trinley Rinchen"
+	dynasty_house = house_w20c_map_khon
+	faith = vajrayana_faith
+	rite = lamaism
+	culture = "tsangpa"
+	disallow_random_traits = yes
+	1871.1.1 = { birth = yes }
+	1936.1.1 = { death = yes }
+}
+
+1300031073 = {
+	name = "Saqr bin Khalid Al Qasimi"
+	dynasty_house = house_w20c_map_al_qasimi
+	faith = sunni
+	rite = hanbali
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1864.1.1 = { birth = yes }
+	1914.1.1 = { death = yes }
+}
+
+1300031074 = {
+	name = "Zayed bin Khalifa Al Nahyan"
+	dynasty_house = house_w20c_map_al_nahyan
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1835.1.1 = { birth = yes }
+	1909.5.19 = { death = yes }
+}
+
+1300031075 = {
+	name = "Shakhbut bin Sultan Al Nahyan"
+	dynasty_house = house_w20c_map_al_nahyan
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1905.6.1 = { birth = yes }
+	1989.2.11 = { death = yes }
+}
+
+1300031076 = {
+	name = "Sultan bin Saqr Al Qasimi"
+	dynasty_house = house_w20c_map_al_qasimi
+	faith = sunni
+	rite = hanbali
+	culture = "bedouin"
+	disallow_random_traits = yes
+	1883.1.1 = { birth = yes }
+	1951.1.1 = { death = yes }
+}
+
+1300031077 = {
+	name = "Mongush Nimachap"
+	dynasty_house = house_w20c_map_mongush
+	faith = vajrayana_faith
+	rite = lamaism
+	culture = "uriankhai"
+	disallow_random_traits = yes
+	1879.1.1 = { birth = yes }
+	1932.1.1 = { death = yes }
+}
+
+1300031078 = {
+	name = "Arthur MacArthur Jr."
+	dynasty_house = house_w20c_map_macarthur
+	faith = christian_faith
+	culture = "english"
+	disallow_random_traits = yes
+	1845.6.2 = { birth = yes }
+	1912.9.5 = { death = yes }
+}
+
+1300031079 = {
+	name = "Henry L. Stimson"
+	dynasty_house = house_w20c_map_stimson
+	faith = christian_faith
+	culture = "english"
+	disallow_random_traits = yes
+	1867.9.21 = { birth = yes }
+	1950.10.20 = { death = yes }
+}
+
+1300031080 = {
+	name = "Bakhit of Dar Sila"
+	faith = sunni
+	rite = maliki
+	culture = "daju"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1921.1.1 = { death = yes }
+}
+
+1300031081 = {
+	name = "Gadai of Fitri"
+	faith = sunni
+	rite = maliki
+	culture = "zaghawa"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1902.1.1 = { death = yes }
+}
+
+1300031082 = {
+	name = "Ibrahim of Wadai"
+	faith = sunni
+	rite = maliki
+	culture = "zaghawa"
+	disallow_random_traits = yes
+	1855.1.1 = { birth = yes }
+	1901.2.1 = { death = yes }
+}
+
+1100009500 = {
+	name = "Eshi"
+	culture = "buryat"
+	faith = vajrayana_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009501 = {
+	name = "Kumaran"
+	culture = "tamil"
+	faith = smartism
+	1871.1.1 = { birth = yes }
+}
+
+1100009502 = {
+	name = "Wan"
+	culture = "balhae"
+	faith = confucian_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009503 = {
+	name = "Aryeswara"
+	culture = "javanese"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009504 = {
+	name = "Aarif"
+	culture = "yemeni"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009505 = {
+	name = "Arjan"
+	culture = "butr"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009506 = {
+	name = "Sitobo"
+	culture = "marka"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009507 = {
+	name = "Eusebios"
+	culture = "greek"
+	faith = orthodox
+	1871.1.1 = { birth = yes }
+}
+
+1100009508 = {
+	name = "Bonyak"
+	culture = "kirghiz"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009509 = {
+	name = "Baram"
+	culture = "kanuri"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009510 = {
+	name = "Agor"
+	culture = "welayta"
+	faith = miaphysitism
+	1871.1.1 = { birth = yes }
+}
+
+1100009511 = {
+	name = "Mwinyihija"
+	culture = "swahili"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009512 = {
+	name = "Euprepius"
+	culture = "ethiopian"
+	faith = miaphysitism
+	1871.1.1 = { birth = yes }
+}
+
+1100009513 = {
+	name = "Oddur"
+	culture = "norwegian"
+	faith = christian_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009514 = {
+	name = "Alayemore"
+	culture = "yoruba"
+	faith = west_african_orisha_pagan
+	1871.1.1 = { birth = yes }
+}
+
+1100009515 = {
+	name = "Mawuli"
+	culture = "welayta"
+	faith = miaphysitism
+	1866.2.4 = { birth = yes }
+}
+
+1100009516 = {
+	name = "Chado"
+	culture = "nupe"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009517 = {
+	name = "Abd-al-Aziz"
+	culture = "yemeni"
+	faith = sunni
+	1866.2.4 = { birth = yes }
+}
+
+1100009518 = {
+	name = "al-Mustansir"
+	culture = "egyptian"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009519 = {
+	name = "Zdamir"
+	culture = "polish"
+	faith = catholic
+	1871.1.1 = { birth = yes }
+}
+
+1100009520 = {
+	name = "As-Samh"
+	culture = "butr"
+	faith = sunni
+	1866.2.4 = { birth = yes }
+}
+
+1100009521 = {
+	name = "Gil"
+	culture = "castilian"
+	faith = catholic
+	1871.1.1 = { birth = yes }
+}
+
+1100009522 = {
+	name = "Faro"
+	culture = "welayta"
+	faith = miaphysitism
+	1861.3.7 = { birth = yes }
+}
+
+1100009523 = {
+	name = "Baktmar"
+	culture = "egyptian"
+	faith = sunni
+	1866.2.4 = { birth = yes }
+}
+
+1100009524 = {
+	name = "Aialbert"
+	culture = "occitan"
+	faith = catholic
+	1871.1.1 = { birth = yes }
+}
+
+1100009525 = {
+	name = "Shujah"
+	culture = "yemeni"
+	faith = sunni
+	1861.3.7 = { birth = yes }
+}
+
+1100009526 = {
+	name = "Gil"
+	culture = "castilian"
+	faith = catholic
+	1866.2.4 = { birth = yes }
+}
+
+1100009527 = {
+	name = "Daguan"
+	culture = "han"
+	faith = confucian_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009528 = {
+	name = "Kuwk"
+	culture = "beja"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009529 = {
+	name = "Nicolesa"
+	culture = "catalan"
+	faith = catholic
+	1871.1.1 = { birth = yes }
+}
+
+1100009530 = {
+	name = "Ngyung"
+	culture = "qiang"
+	faith = vajrayana_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009531 = {
+	name = "Kenwa"
+	culture = "butr"
+	faith = sunni
+	1861.3.7 = { birth = yes }
+}
+
+1100009532 = {
+	name = "Arnaut-Raimond"
+	culture = "occitan"
+	faith = catholic
+	1866.2.4 = { birth = yes }
+}
+
+1100009533 = {
+	name = "Manhtee"
+	culture = "kru"
+	faith = west_african_pagan
+	1871.1.1 = { birth = yes }
+}
+
+1200009500 = {
+	name = "Qoshila"
+	culture = "buryat"
+	faith = vajrayana_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009501 = {
+	name = "Arulmolinangai"
+	culture = "tamil"
+	faith = smartism
+	1899.1.1 = { birth = yes }
+}
+
+1200009502 = {
+	name = "Al-Muqtadir"
+	culture = "yemeni"
+	faith = sunni
+	1899.1.1 = { birth = yes }
+}
+
+1200009503 = {
+	name = "Uzluk"
+	culture = "kirghiz"
+	faith = sunni
+	1899.1.1 = { birth = yes }
+}
+
+1200009504 = {
+	name = "Munan"
+	culture = "norwegian"
+	faith = christian_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009505 = {
+	name = "Mszczuj"
+	culture = "polish"
+	faith = catholic
+	1899.1.1 = { birth = yes }
+}
+
+1200009506 = {
+	name = "Isa"
+	culture = "butr"
+	faith = sunni
+	1899.1.1 = { birth = yes }
+}
+
+1200009507 = {
+	name = "Fadl"
+	culture = "yemeni"
+	faith = sunni
+	1894.2.4 = { birth = yes }
+}
+
+1200009508 = {
+	name = "Ihala"
+	culture = "karelian"
+	faith = orthodox
+	1899.1.1 = { birth = yes }
+}
+
+1200009509 = {
+	name = "Saneyori"
+	culture = "japanese"
+	faith = shinto_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009510 = {
+	name = "Udalard"
+	culture = "catalan"
+	faith = catholic
+	1899.1.1 = { birth = yes }
+}
+
+1200009511 = {
+	name = "Pyox"
+	culture = "qiang"
+	faith = vajrayana_faith
+	1899.1.1 = { birth = yes }
+}

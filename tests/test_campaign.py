@@ -57,8 +57,8 @@ W20C_CONTINUITY END"""
         self.assertTrue(check_britain(1901, early + ["vassals 71 limit 60"]))
         late = signals + ["date 1929", "vassals 55 limit 60", "contract protected", "ireland dominion",
                           "executive Cosgrave", "dublin Irish_domain"]
-        self.assertEqual(len(FREE_STATE), 13)
-        self.assertNotIn("c_ulster", FREE_STATE)
+        self.assertEqual(len(FREE_STATE), 12)
+        self.assertTrue({"c_ulster", "c_oriel"}.isdisjoint(FREE_STATE))
         counties = ["county " + key for key in sorted(FREE_STATE)]
         self.assertEqual(check_britain(1929, late + counties), [])
         for changed in [late + counties[1:], late + counties + ["county c_ulster"],
