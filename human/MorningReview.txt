@@ -1,4 +1,43 @@
-﻿0.1.27   •   Choose the 1929 election and carry your career into a new House.
+﻿0.1.28   •   Cast your own vote on supply and confidence.
+
+Try this in a fresh 1929 game as MacDonald, Churchill or Bondfield.
+
+1. Open Westminster → Supply. Choose No. Confirm that your name shows
+   a No and that you cannot reverse it. Choose Request 25 gold, then
+   Back. Review the request again and choose Book division.
+2. Save under a new name. After reloading, compare the Cabinet date
+   and your seat. Advance eight days and read both Houses. Passage
+   pays the Crown. Only a Commons defeat opens a challenge.
+3. If challenged, open Confidence. Aye removes the ministry. No keeps
+   it. Book the second sitting and check your seat after another week.
+4. Try a peer. Content and Not Content apply to supply. The Lords
+   cannot cast a confidence vote. See SupplyDebate.txt for timing.
+
+As Baldwin you can call an immediate division. The members' personal
+pledges apply to both the 25-gold and 75-gold choices. See Election.txt
+to repeat the test with Labour in office.
+
+Three controlled CK3 scenarios passed 366 observations. They exercised
+the 38 non-minister supply votes across both Houses and the 31 ordinary
+non-minister Commons votes on confidence. Under Chamberlain both tied
+questions drew a casting No. MacDonald's bill passed 17–15 and 4–3.
+Losing office cleared the pending challenge and kept the elected roll.
+
+MacDonald requested ordinary supply, voted against it, then requested
+and voted on confidence. This worked with and without Silk & Silver.
+A separate startup reload kept a live request and the family's No.
+Taking over the premiership prevented an automatic division.
+
+With Snowden barred, the election transfer waited. Restoring his eligibility
+allowed the six appointments. With Hoare barred on the Conservative return,
+Gilmour took the Admiralty and Alexander left office.
+
+Tests used disposable campaigns, scripted choices and controlled votes.
+The ordinary graphical picker, live Assembly controls, layout at different
+scales and manually named saves remain open for playtesting.
+
+Earlier checkpoint
+0.1.27   •   Choose the 1929 election and carry your career into a new House.
 
 First test • Start a fresh 1929 campaign as Baldwin or MacDonald.
 Open Westminster → Election → Review transfer. Try Back. Check that

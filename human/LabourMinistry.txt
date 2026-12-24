@@ -19,9 +19,10 @@ Seat   Minister             Office                         Council post
 Continuity and reshuffles
 
 The poll removes seven January families from the sample. Those families
-can no longer supply ministers. If the existing government continues,
-eligible appointments made through Westminster stay in place. A change
-of governing party starts a fresh Cabinet.
+can no longer be nominated through Westminster. The sovereign still has
+the ordinary CK3 Council controls. A change of governing party retires
+the previous Cabinet. If a designated Labour minister is unavailable,
+return to Election when all six can serve.
 
 As Prime Minister you can nominate an eligible member for the Exchequer,
 Foreign Office, Home Office or Admiralty. Settle any confidence challenge

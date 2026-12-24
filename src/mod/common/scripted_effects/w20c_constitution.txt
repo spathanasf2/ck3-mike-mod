@@ -36,6 +36,9 @@ w20c_open_parliament_effect = {
             limit = { NOT = { has_realm_law = w20c_parliamentary_majority } }
             add_realm_law_skip_effects = w20c_parliamentary_majority
         }
+        title:e_britannia = {
+            if = { limit = { has_variable = w20c_estimates_id } w20c_end_estimates_effect = yes }
+        }
         update_assembly = yes
         w20c_ministers_install_effect = yes
         w20c_restore_cabinet_effect = yes

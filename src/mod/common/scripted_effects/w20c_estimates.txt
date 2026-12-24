@@ -1,0 +1,77 @@
+﻿# Character scope. Each explicit request authorizes one kind of division.
+w20c_request_supply_effect = {
+	if = {
+		limit = { w20c_can_request_supply_trigger = yes }
+		w20c_schedule_estimates_effect = { KIND = 1 }
+	}
+}
+
+w20c_request_confidence_effect = {
+	if = {
+		limit = { w20c_can_request_confidence_trigger = yes }
+		w20c_schedule_estimates_effect = { KIND = 2 }
+	}
+}
+
+# Character scope. Keep all checks except player control on this scheduler
+# so it can also be exercised at campaign startup before seats are assigned
+# to players. Only the two player actions above book a sitting in play.
+w20c_schedule_estimates_effect = {
+	save_scope_value_as = { name = w20c_estimates_request value = $KIND$ }
+	if = {
+		limit = {
+			OR = {
+				AND = { scope:w20c_estimates_request = 1 w20c_can_schedule_supply_trigger = yes }
+				AND = { scope:w20c_estimates_request = 2 w20c_can_schedule_confidence_trigger = yes }
+			}
+		}
+		save_scope_as = w20c_estimates_member
+		w20c_parliament_ministry_effect = yes
+		scope:proposer ?= {
+			if = {
+				limit = { w20c_estimates_premier_trigger = yes }
+				title:e_britannia = {
+					w20c_end_estimates_effect = yes
+					if = {
+						limit = { has_variable = w20c_estimates_sequence }
+						change_variable = { name = w20c_estimates_sequence add = 1 }
+					}
+					else = { set_variable = { name = w20c_estimates_sequence value = 1 } }
+					save_scope_value_as = { name = w20c_estimates_session value = var:w20c_estimates_sequence }
+					# Retain the guards throughout division day. A lost event
+					# leaves no lock or queued vote after the eighth day.
+					set_variable = { name = w20c_estimates_vote_day value = 1 days = 7 }
+					set_variable = { name = w20c_estimates_id value = scope:w20c_estimates_session days = 8 }
+					set_variable = { name = w20c_estimates_kind value = $KIND$ days = 8 }
+					set_variable = { name = w20c_estimates_crown value = title:e_britannia.holder days = 8 }
+					set_variable = { name = w20c_estimates_requester value = scope:w20c_estimates_member days = 8 }
+					set_variable = { name = w20c_estimates_premier value = scope:proposer days = 8 }
+					if = {
+						limit = { has_variable = w20c_labour_ministry }
+						set_variable = { name = w20c_estimates_labour value = 1 days = 8 }
+					}
+					if = {
+						limit = { has_variable = w20c_ministry_term }
+						set_variable = { name = w20c_estimates_term value = var:w20c_ministry_term days = 8 }
+					}
+					else = { set_variable = { name = w20c_estimates_term value = 1 days = 8 } }
+					holder = { trigger_event = { id = w20cestimates.2 days = 1 } }
+				}
+				trigger_event = { id = w20cestimates.1 days = 7 }
+			}
+		}
+	}
+}
+
+# Title scope. Keep the sequence counter across ministries. No change to
+# the annual deadline, the outstanding challenge or any member's vote.
+w20c_end_estimates_effect = {
+	if = { limit = { has_variable = w20c_estimates_id } remove_variable = w20c_estimates_id }
+	if = { limit = { has_variable = w20c_estimates_kind } remove_variable = w20c_estimates_kind }
+	if = { limit = { has_variable = w20c_estimates_vote_day } remove_variable = w20c_estimates_vote_day }
+	if = { limit = { has_variable = w20c_estimates_term } remove_variable = w20c_estimates_term }
+	if = { limit = { has_variable = w20c_estimates_labour } remove_variable = w20c_estimates_labour }
+	if = { limit = { has_variable = w20c_estimates_premier } remove_variable = w20c_estimates_premier }
+	if = { limit = { has_variable = w20c_estimates_crown } remove_variable = w20c_estimates_crown }
+	if = { limit = { has_variable = w20c_estimates_requester } remove_variable = w20c_estimates_requester }
+}

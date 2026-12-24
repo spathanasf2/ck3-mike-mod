@@ -17,12 +17,14 @@ def negotiation(panel):
     panel.group(24, 520, 892, 61)
     panel.loc("request_proposal", "Hear MacDonald")
     panel.loc("my_proposal", "Offer local hiring")
-    panel.button(6, 3, 204, "offer_clause", select(gui("hiring_macdonald"),"my_proposal","request_proposal"),
+    panel.loc("own_clause", "Propose local jobs")
+    panel.loc("offer_caption",select(gui("labour"),"own_clause","my_proposal"))
+    panel.button(6, 3, 204, "offer_clause", select(gui("hiring_macdonald"),"offer_caption","request_proposal"),
                  gui("hiring_offer","Execute"),CANCEL,when=offer,valid=offer,
                  tip="Bring forward a local hiring clause. No votes are pledged by making an offer.")
     panel.text(224,0,660,"proposal_trade","Local hiring   •   First order costs 5 more gold for +10 popular opinion.",h=40,when=offer)
     panel.button(6,3,151,"accept_clause","Accept clause",gui("hiring_accept","Execute"),CANCEL,
-                 when=answer,valid=answer,tip="Accept the higher first cost. Five MPs reconsider unless already committed.")
+                 when=answer,valid=answer,tip="Accept the higher first cost. Up to five MPs reconsider unless already committed.")
     panel.button(162,3,130,"reject_clause","Reject",gui("hiring_reject","Execute"),CANCEL,
                  when=answer,valid=gui("hiring_reject","IsValid"),tip="Keep the 20-gold order. The offer cannot be reopened on this bill.")
     panel.text(306,0,578,"awaiting_reply","Arrows show likely shifts. First order costs 25 gold for +10 opinion.",h=40,when=answer)

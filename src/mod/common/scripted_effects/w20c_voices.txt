@@ -1,0 +1,127 @@
+﻿# Character scope. Recheck eligibility at execution and bind the family
+# title, so a successor cannot reverse the same seat's commitment.
+w20c_declare_supply_effect = {
+	if = {
+		limit = { w20c_can_declare_supply_trigger = yes }
+		every_held_title = {
+			limit = { is_noble_family_title = yes }
+			title:e_britannia = { add_to_variable_list = { name = $LIST$ target = prev } }
+		}
+	}
+}
+
+w20c_declare_confidence_effect = {
+	if = {
+		limit = { w20c_can_declare_confidence_trigger = yes }
+		every_held_title = {
+			limit = { is_noble_family_title = yes }
+			title:e_britannia = { add_to_variable_list = { name = $LIST$ target = prev } }
+		}
+	}
+}
+
+# Title scope. Closing one division leaves other business untouched.
+w20c_clear_supply_voices_effect = {
+	if = { limit = { has_variable_list = w20c_supply_voice_ayes } clear_variable_list = w20c_supply_voice_ayes }
+	if = { limit = { has_variable_list = w20c_supply_voice_noes } clear_variable_list = w20c_supply_voice_noes }
+}
+
+w20c_clear_confidence_voices_effect = {
+	if = { limit = { has_variable_list = w20c_confidence_voice_ayes } clear_variable_list = w20c_confidence_voice_ayes }
+	if = { limit = { has_variable_list = w20c_confidence_voice_noes } clear_variable_list = w20c_confidence_voice_noes }
+}
+
+# The register codes are 1 for Aye or Content and 2 for No or Not Content.
+# The loyal side identifies which pair of lists belongs to this ballot.
+w20c_read_division_voice_effect = {
+	if = {
+		limit = { scope:w20c_division_loyal = 1 }
+		w20c_read_voice_lists_effect = { AYES = w20c_supply_voice_ayes NOES = w20c_supply_voice_noes }
+	}
+	else = {
+		w20c_read_voice_lists_effect = { AYES = w20c_confidence_voice_ayes NOES = w20c_confidence_voice_noes }
+	}
+}
+
+w20c_read_voice_lists_effect = {
+	if = {
+		limit = { OR = { has_variable_list = $AYES$ has_variable_list = $NOES$ } }
+		w20c_voice_family_effect = yes
+		if = {
+			limit = { exists = scope:w20c_voice_family }
+			if = {
+				limit = { w20c_declared_vote_trigger = { LIST = $AYES$ FAMILY = scope:w20c_voice_family } }
+				save_scope_value_as = { name = w20c_voice_choice value = 1 }
+			}
+			else_if = {
+				limit = { w20c_declared_vote_trigger = { LIST = $NOES$ FAMILY = scope:w20c_voice_family } }
+				save_scope_value_as = { name = w20c_voice_choice value = 2 }
+			}
+			clear_saved_scope = w20c_voice_family
+		}
+	}
+}
+
+w20c_voice_constituency_effect = {
+	if = {
+		limit = { has_variable = w20c_new_house }
+		title:c_nf_w20c_return_$SEAT$ = { save_scope_as = w20c_voice_family }
+	}
+	else = {
+		title:c_nf_w20c_westminster_$SEAT$ = { save_scope_as = w20c_voice_family }
+	}
+}
+
+# Mirror w20c_division_store_effect before it advances the cursor. Chamberlain
+# moves Baldwin to draw 2. Under MacDonald the cursor starts at 1 and skips 22.
+# The Speaker is never drawn. The separate Lords reading starts at 34.
+w20c_voice_family_effect = {
+	switch = {
+		trigger = scope:w20c_division_cursor
+		1 = { title:c_nf_w20c_1929_173 = { save_scope_as = w20c_voice_family } }
+		2 = {
+			if = {
+				limit = { has_variable = w20c_alternate_ministry }
+				title:c_nf_w20c_1929_173 = { save_scope_as = w20c_voice_family }
+			}
+			else = { title:c_nf_w20c_1929_139 = { save_scope_as = w20c_voice_family } }
+		}
+		3 = { title:c_nf_w20c_1929_194 = { save_scope_as = w20c_voice_family } }
+		4 = { title:c_nf_w20c_westminster_04 = { save_scope_as = w20c_voice_family } }
+		5 = { title:c_nf_w20c_westminster_05 = { save_scope_as = w20c_voice_family } }
+		6 = { title:c_nf_w20c_westminster_06 = { save_scope_as = w20c_voice_family } }
+		7 = { title:c_nf_w20c_westminster_07 = { save_scope_as = w20c_voice_family } }
+		8 = { title:c_nf_w20c_westminster_08 = { save_scope_as = w20c_voice_family } }
+		9 = { title:c_nf_w20c_westminster_09 = { save_scope_as = w20c_voice_family } }
+		10 = { w20c_voice_constituency_effect = { SEAT = 10 } }
+		11 = { w20c_voice_constituency_effect = { SEAT = 11 } }
+		12 = { w20c_voice_constituency_effect = { SEAT = 12 } }
+		13 = { title:c_nf_w20c_westminster_13 = { save_scope_as = w20c_voice_family } }
+		14 = { title:c_nf_w20c_westminster_14 = { save_scope_as = w20c_voice_family } }
+		15 = { title:c_nf_w20c_westminster_15 = { save_scope_as = w20c_voice_family } }
+		16 = { w20c_voice_constituency_effect = { SEAT = 16 } }
+		17 = { w20c_voice_constituency_effect = { SEAT = 17 } }
+		18 = { title:c_nf_w20c_westminster_18 = { save_scope_as = w20c_voice_family } }
+		19 = { title:c_nf_w20c_westminster_19 = { save_scope_as = w20c_voice_family } }
+		20 = { w20c_voice_constituency_effect = { SEAT = 20 } }
+		21 = { w20c_voice_constituency_effect = { SEAT = 21 } }
+		22 = { title:c_nf_w20c_1929_158 = { save_scope_as = w20c_voice_family } }
+		23 = { title:c_nf_w20c_1929_019 = { save_scope_as = w20c_voice_family } }
+		24 = { title:c_nf_w20c_1929_037 = { save_scope_as = w20c_voice_family } }
+		25 = { title:c_nf_w20c_1929_058 = { save_scope_as = w20c_voice_family } }
+		26 = { title:c_nf_w20c_1929_151 = { save_scope_as = w20c_voice_family } }
+		27 = { title:c_nf_w20c_1929_144 = { save_scope_as = w20c_voice_family } }
+		28 = { title:c_nf_w20c_westminster_28 = { save_scope_as = w20c_voice_family } }
+		29 = { title:c_nf_w20c_westminster_29 = { save_scope_as = w20c_voice_family } }
+		30 = { title:c_nf_w20c_1929_040 = { save_scope_as = w20c_voice_family } }
+		31 = { title:c_nf_w20c_westminster_31 = { save_scope_as = w20c_voice_family } }
+		32 = { title:c_nf_w20c_westminster_32 = { save_scope_as = w20c_voice_family } }
+		34 = { title:c_nf_w20c_westminster_34 = { save_scope_as = w20c_voice_family } }
+		35 = { title:c_nf_w20c_westminster_35 = { save_scope_as = w20c_voice_family } }
+		36 = { title:c_nf_w20c_westminster_36 = { save_scope_as = w20c_voice_family } }
+		37 = { title:c_nf_w20c_westminster_37 = { save_scope_as = w20c_voice_family } }
+		38 = { title:c_nf_w20c_westminster_38 = { save_scope_as = w20c_voice_family } }
+		39 = { title:c_nf_w20c_westminster_39 = { save_scope_as = w20c_voice_family } }
+		40 = { title:c_nf_w20c_westminster_40 = { save_scope_as = w20c_voice_family } }
+	}
+}

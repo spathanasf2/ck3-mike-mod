@@ -12,7 +12,7 @@ def definitions(directory):
 
 def appointments(body):
     return [(scalar(args, "OFFICE"), scalar(args, "MEMBER"))
-            for key, args in blocks(body) if key == "w20c_appoint_minister_effect"]
+            for key, args in blocks(body) if key in ("w20c_appoint_minister_effect", "w20c_fill_portfolio_effect")]
 
 
 class MinistersTests(unittest.TestCase):

@@ -183,7 +183,8 @@ def overview(panel):
     panel.text(460, 101, 422, "business", "#high Parliamentary business#!", h=39, font=22)
     panel.group(452, 143, 440, 416, dark=True)
     panel.text(15, 6, 410, "roll", "House of Commons   #high 33#!      Lords   #high 7#!", h=34, font=18)
-    base = (SWITCH, RESET, SMALL, LEAVE_LAWS, PAPERS)
+    from . import voices
+    base = (SWITCH, RESET, SMALL, LEAVE_LAWS, PAPERS, voices.RESET, voices.CLEAR)
     panel.button(13, 46, 200, "grants", "Supply", *base)
     panel.button(224, 46, 202, "motions", "Confidence", *base,
                  "GetVariableSystem.Set('w20c_house_motion','yes')")
@@ -193,17 +194,24 @@ def overview(panel):
                  "GetVariableSystem.Clear('w20c_house_timetable')",
                  "GetVariableSystem.Set('w20c_house_laws','yes')")
     from .westminster_laws import DEBATE, WAIT, select, until
+    idle = both(neg(voices.ACTIVE),neg(gui("pending")))
     panel.text(17, 127, 408, "supply_note", "The Commons votes first. Peers review bills.",
-               h=30, when=both(neg(DEBATE),neg(WAIT)))
+               h=30, when=both(neg(DEBATE),neg(WAIT),idle))
+    panel.loc("short_motion", "Confidence")
+    panel.loc("short_supply", "Supply")
+    panel.text(17,127,408,"estimates_notice",select(voices.MOTION,"short_motion","short_supply")+
+               "    •    #high "+until("estimates_vote_day")+"#!",h=30, when=voices.ACTIVE)
+    panel.text(17,127,408,"confidence_notice","#N Confidence challenged#!   •   See Confidence.",
+               h=30,when=both(gui("pending"),neg(voices.ACTIVE)))
     panel.text(17, 127, 408, "roads_date", "Roads division    •    #high "+until("debate_vote_day")+"#!",
-               h=30, when=DEBATE)
+               h=30, when=both(DEBATE,idle))
     panel.loc("bill_short","Roads bill")
     panel.loc("repeal_short","Roads repeal")
     panel.loc("yes_short","#P carried#!")
     panel.loc("no_short","#N defeated#!")
     panel.text(17, 127, 408, "roads_return", select(equals("bill_repeal",1),"repeal_short","bill_short")+
                "   •   "+select(equals("bill_passed",1),"yes_short","no_short")+"     See division",
-               h=30, when=WAIT)
+               h=30, when=both(WAIT,idle))
     panel.text(15, 170, 415, "assembly_header", "#high Assembly   •   Laws and decrees#!", h=33, font=20)
     panel.button(13, 213, 413, "assembly_laws", "Public accounts   •   Assembly laws",
                  *native("assembly"), "GetVariableSystem.Set('government_republic_assembly','laws')",

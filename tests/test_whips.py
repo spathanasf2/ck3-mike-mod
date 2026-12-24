@@ -26,7 +26,7 @@ class WhipsTests(unittest.TestCase):
         self.assertEqual("yes", scalar(gate, "w20c_bill_open_trigger"))
         self.assertEqual("character:$MEMBER$", scalar(gate, "exists"))
         self.assertIn("character:$MEMBER$ ?= { w20c_mp_$SEAT$_trigger = yes w20c_parliament_premier_trigger = no "
-                      "w20c_parliament_member_trigger = yes w20c_member_declared_trigger = no }",
+                      "w20c_parliament_member_trigger = yes w20c_elector_trigger = yes w20c_member_declared_trigger = no }",
                       " ".join(gate.split()))
         title = dict(blocks(gate))["title:e_britannia"]
         self.assertEqual("w20c_pledge_$SEAT$", scalar(dict(blocks(title))["NOT"], "has_variable"))

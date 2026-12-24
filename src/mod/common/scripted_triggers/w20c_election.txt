@@ -44,6 +44,7 @@ w20c_election_player_trigger = {
 }
 
 w20c_can_schedule_election_trigger = {
+	w20c_estimates_active_trigger = no
 	w20c_election_player_trigger = yes
 	current_date < 1929.6.5
 	title:e_britannia = { NOT = { has_variable = w20c_election_requested } }
@@ -57,6 +58,7 @@ w20c_can_cancel_election_trigger = {
 # Title scope. A vote already on the floor or an unresolved challenge
 # postpones formation. Respect ordinary regencies, even in June.
 w20c_election_clear_trigger = {
+	w20c_estimates_active_trigger = no
 	game_start_date = 1929.1.1
 	this = title:e_britannia
 	NOR = {
@@ -75,44 +77,79 @@ w20c_election_clear_trigger = {
 	}
 }
 
+# All six members of the historical Cabinet must be available. Three
+# are still outside the January sample when this is evaluated.
+w20c_transition_candidate_trigger = {
+	is_alive = yes
+	exists = liege
+	liege = title:e_britannia.holder
+	can_be_councillor_basics_trigger = yes
+	NOR = {
+		has_council_position = councillor_court_chaplain
+		has_council_position = councillor_spouse
+	}
+}
+
 w20c_election_candidates_trigger = {
+	exists = character:1300000351
+	character:1300000351 ?= {
+		w20c_transition_candidate_trigger = yes
+		w20c_elector_trigger = yes
+	}
+	exists = character:1300000219
+	character:1300000219 ?= {
+		w20c_transition_candidate_trigger = yes
+		w20c_elector_trigger = yes
+	}
+	exists = character:1300000358
 	character:1300000358 ?= {
+		w20c_transition_candidate_trigger = yes
 		w20c_parliament_member_trigger = yes
 		w20c_elector_trigger = yes
 		w20c_mp_22_trigger = yes
 		is_adult = yes
 		is_incapable = no
 	}
+	exists = character:1300029210
 	character:1300029210 ?= {
+		w20c_transition_candidate_trigger = yes
 		w20c_parliament_member_trigger = yes
 		liege = title:e_britannia.holder
 		has_title = title:c_nf_w20c_return_10
 	}
+	exists = character:1300029211
 	character:1300029211 ?= {
+		w20c_transition_candidate_trigger = yes
 		w20c_parliament_member_trigger = yes
 		liege = title:e_britannia.holder
 		has_title = title:c_nf_w20c_return_11
 	}
+	exists = character:1300029212
 	character:1300029212 ?= {
+		w20c_transition_candidate_trigger = yes
 		w20c_parliament_member_trigger = yes
 		liege = title:e_britannia.holder
 		has_title = title:c_nf_w20c_return_12
 	}
+	exists = character:1300029216
 	character:1300029216 ?= {
 		w20c_parliament_member_trigger = yes
 		liege = title:e_britannia.holder
 		has_title = title:c_nf_w20c_return_16
 	}
+	exists = character:1300029217
 	character:1300029217 ?= {
 		w20c_parliament_member_trigger = yes
 		liege = title:e_britannia.holder
 		has_title = title:c_nf_w20c_return_17
 	}
+	exists = character:1300029220
 	character:1300029220 ?= {
 		w20c_parliament_member_trigger = yes
 		liege = title:e_britannia.holder
 		has_title = title:c_nf_w20c_return_20
 	}
+	exists = character:1300029221
 	character:1300029221 ?= {
 		w20c_parliament_member_trigger = yes
 		liege = title:e_britannia.holder

@@ -90,6 +90,12 @@ def bindings(rows):
                 test = ("trigger_if = { limit = { has_variable = w20c_new_house } "+incoming+
                         " } trigger_else = { "+test+" }")
             crown(f"{vote}_{i:02}", test)
+            for kind in ("supply","confidence"):
+                if kind == "confidence" and i > 33:
+                    continue
+                side = "yes" if vote == "ayes" else "no"
+                crown(f"{kind}_{i:02}_{side}", test.replace("LIST = w20c_declared_", f"LIST = w20c_{kind}_voice_"))
+    crown("supply_again", "has_variable = w20c_supply_grant NOR = { has_variable = w20c_supply_closed has_variable = w20c_confidence_pending }")
     return "\n".join(scripts) + "\n"
 
 

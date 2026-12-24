@@ -30,7 +30,8 @@ class ParliamentTests(unittest.TestCase):
         ballot = self.effects["w20c_parliament_ballots_effect"]
         loop = dict(blocks(ballot))["while"]
         self.assertEqual("$SEATS$", scalar(loop, "count"))
-        self.assertEqual("scope:w20c_support", scalar(dict(blocks(loop))["random"], "chance"))
+        draw = dict(blocks(dict(blocks(loop))["else"]))["random"]
+        self.assertEqual("scope:w20c_support", scalar(draw, "chance"))
         self.assertIn("name = $TALLY$ add = 1", loop)
         title = dict(blocks(dict(blocks(self.vote))["if"]))["title:e_britannia"]
         forks = [body for key, body in blocks(title) if key in ("if", "else")]
@@ -68,8 +69,18 @@ class ParliamentTests(unittest.TestCase):
         roll = dict(blocks(read(DIVISION)))
         self.assertNotRegex(read(DIVISION), r"random|change_variable|add_gold|add_prestige|supply_closed")
         loop = dict(blocks(self.effects["w20c_parliament_ballots_effect"]))["while"]
-        self.assertEqual(["if", "random", "if"], [k for k, _ in blocks(loop)])
-        default, draw, commit = [b for _, b in blocks(loop)]
+        self.assertEqual(["if", "if", "else", "if"], [k for k, _ in blocks(loop)])
+        default, declared, undecided, commit = [b for _, b in blocks(loop)]
+        self.assertIn("w20c_read_division_voice_effect = yes", default)
+        self.assertIn("exists = scope:w20c_voice_choice", dict(blocks(declared))["limit"])
+        self.assertIn("name = w20c_division_choice value = scope:w20c_voice_choice", declared)
+        self.assertIn("clear_saved_scope = w20c_voice_choice", declared)
+        tally = dict(blocks(declared))["if"]
+        self.assertIn("scope:w20c_division_choice = scope:w20c_division_loyal", dict(blocks(tally))["limit"])
+        self.assertIn("name = $TALLY$ add = 1", tally)
+        self.assertNotIn("random", declared)
+        self.assertEqual(1, loop.count("random ="))
+        draw = dict(blocks(undecided))["random"]
         counted = dict(blocks(draw))["if"]
         for branch in (default, counted, commit):
             self.assertIn("game_start_date = 1929.1.1", dict(blocks(branch))["limit"])

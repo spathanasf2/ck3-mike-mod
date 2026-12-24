@@ -1,5 +1,5 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • THE PRIME MINISTER • 0.1.27
+WESTMINSTER • THE PRIME MINISTER • 0.1.28
 
 Who governs Britain?
 
@@ -28,6 +28,10 @@ The optional historical route replaces the January roster on formation
 of the June ministry. See Election.txt for timing, LabourMinistry.txt
 for the Cabinet and IncomingFamilies.txt for biographies. All January
 bench figures below describe the opening House.
+
+SupplyDebate.txt covers personal votes on supply and confidence. The
+Speaker breaks ties. Peers are eligible on supply only if it reaches
+them. A vote on confidence belongs to the Commons alone.
 
 Which voting rules apply?
 
@@ -147,15 +151,15 @@ On 1 January 1929 choose Stanley Baldwin in Westminster. His personal family tit
 Role                         What you can do
 George V or his successor    Ask for supply, settle challenges, review the records and arrange royal tours.
 Sitting Prime Minister       Lead legislation, seek supply, settle challenges and offer a resignation.
-Other MP or peer             Review business, schedule debate under an AI premier and declare a roads vote if eligible.
+Other MP or peer             Review business, request a sitting and cast personal votes when eligible.
 
-Baldwin and Neville Chamberlain are the two eligible premiers in this first 1929 trial. They share the Crown's record and annual deadline. Winning a vote pays the Crown. A failed grant costs the sovereign prestige. Switching characters provides no additional grant. The 1901 start retains the original Crown controls.
+Baldwin and Neville Chamberlain can lead the opening Conservative ministry. The optional June handover brings Ramsay MacDonald to office. They share the Crown's record and annual deadline. Winning a vote pays the Crown. A failed grant costs the sovereign prestige. Switching characters provides no additional grant. The 1901 start retains the original Crown controls.
 
 Leaving office
 
-Open Ministry details. Choose Consider offering my resignation and review the proposed successor. Cancel to stay in office or confirm the handover. An eligible outgoing premier takes Health. Another voluntary resignation is unavailable for a year after a change of ministry. A confidence challenge still takes priority. If a Commons defeat is unresolved, use its proceedings to resign or put the question to MPs.
+Open Ministry details. Choose Consider offering my resignation and review the proposed successor. Cancel to stay in office or confirm the handover. In a Conservative reshuffle an eligible outgoing premier takes Health. Another voluntary resignation is unavailable for a year after a change of ministry. A confidence challenge still takes priority. If a Commons defeat is unresolved, use its proceedings to resign or put the question to MPs.
 
-The same Conservative majority holds office after the handover. The displaced premier remains a playable MP. In a future election a party that loses power can move into opposition. Losing an office must never cause an automatic player switch. Ordinary CK3 death and family succession are separate.
+The opening majority can change leaders. After June, a Labour resignation brings back a Conservative government in the same elected House. The displaced premier remains playable. You keep your character through a change of office. Ordinary CK3 death and family succession are separate.
 
 Reading the Westminster window
 
@@ -176,7 +180,7 @@ If the Commons refuses supply
 Select Confidence in the 1929 window or open the challenge through Open the British Parliament. The defeated bill costs the sovereign 25 prestige and pays nothing. You can adjourn without paying again. An unresolved challenge blocks the next supply bill even after the date shown.
 
 • Let the Commons divide. The motion says the House has NO confidence in the ministry. Seventeen Ayes bring it down. At 16–16 the Speaker votes No and the ministry survives. The seven peers have no vote here.
-• Accept the ministry's resignation. The majority changes its leader immediately without another division.
+• Accept the ministry's resignation. The next government takes office immediately without another division.
 • Read the confidence record again at Westminster. Check the ministry number and the name of the premier. A change of ministry costs no more prestige, pays no gold and leaves the annual deadline alone.
 
 A rejection by the Lords alone never opens a confidence vote. The two Houses still have 40 seats between them. A change of government does not affect the Crown, its succession or the seat totals.
@@ -187,11 +191,11 @@ Start     First premier              Alternative                 Commons seat
 1901      Lord Salisbury, Lords      Arthur Balfour              One of 19 Unionists
 1929      Stanley Baldwin, Commons   Neville Chamberlain         One of 21 Conservatives
 
-The alternative government puts economy first. Its MPs are three percentage points more likely to support ordinary supply and three points less likely to support expanded supply. The earlier leadership can return after another change. An unavailable premier leaves an acting minister in the same seat. There is no election or automatic change on a historical date.
+Balfour and Chamberlain put economy first. Their MPs are three percentage points more likely to support ordinary supply and three points less likely to support expanded supply. An unavailable premier leaves an acting minister in the same seat. See Election.txt for the optional 1929 election and LabourMinistry.txt for MacDonald's Cabinet.
 
 Historical basis and design choices
 
-The Commons can withdraw its support from a ministry and a loss of supply can be a matter of confidence. This scenario gives the player a specific motion after every Commons supply defeat and models resignation. It leaves dissolution and general elections for a later version. In office from 1902 and 1937 respectively, Balfour and Chamberlain are plausible successors. Appointing them early, the spending preferences and the automatic return option are game choices.
+The Commons can withdraw its support from a ministry and a loss of supply can be a matter of confidence. This scenario gives the player a specific motion after every Commons supply defeat and models resignation. The optional 1929 result is fixed. There is no recurring election cycle or early dissolution. In office from 1902 and 1937 respectively, Balfour and Chamberlain are plausible successors. Appointing them early, the spending preferences and the automatic return option are game choices.
 
 House of Commons Library, Commanding confidence
 https://commonslibrary.parliament.uk/research-briefings/cbp-10915/

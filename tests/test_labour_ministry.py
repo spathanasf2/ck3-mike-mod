@@ -18,7 +18,7 @@ def definitions(directory, filename):
 
 def appointments(script):
     return [(scalar(body, "OFFICE"), scalar(body, "MEMBER"))
-            for key, body in blocks(script) if key == "w20c_appoint_minister_effect"]
+            for key, body in blocks(script) if key in ("w20c_appoint_minister_effect", "w20c_fill_portfolio_effect")]
 
 
 class LabourMinistryTests(unittest.TestCase):
@@ -52,6 +52,20 @@ class LabourMinistryTests(unittest.TestCase):
             ("w20c_councillor_health", self.members["12"]),
         ])
         self.assertNotRegex(str(self.effects) + str(self.changes), "set_player_character|change_title_holder")
+
+    def test_party_transfer_requires_a_full_incoming_cabinet_and_vacates_outgoing_posts(self):
+        election = definitions("common/scripted_triggers", "w20c_election.txt")
+        gate = election["w20c_election_candidates_trigger"]
+        for seat in ("22", "26", "23", "10", "11", "12", "16", "17", "20", "21"):
+            self.assertIn("exists = character:" + self.members[seat], gate)
+        self.assertEqual(gate.count("w20c_transition_candidate_trigger = yes"), 6)
+        self.assertIn("can_be_councillor_basics_trigger = yes", election["w20c_transition_candidate_trigger"])
+        change = self.effects["w20c_change_party_cabinet_effect"]
+        self.assertLess(change.index("w20c_retire_cabinet_effect"), change.index("w20c_refresh_elected_cabinet_effect"))
+        retire = self.effects["w20c_retire_cabinet_effect"]
+        self.assertCountEqual(re.findall(r"always_fire_councillor = cp:(\w+)", retire),
+                              ["councillor_" + post for post in POSTS] +
+                              ["w20c_councillor_prime_minister", "w20c_councillor_health"])
 
     def test_conservative_return_and_health_reservation(self):
         main = dict(blocks(self.effects["w20c_ministers_install_effect"]))["if"]

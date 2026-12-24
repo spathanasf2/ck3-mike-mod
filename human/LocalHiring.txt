@@ -11,7 +11,8 @@ Play MacDonald to offer the clause. You can declare an Aye or a No, or
 leave your vote undecided. The offer itself makes no promise about your
 vote. If you are playing the Prime Minister and the computer controls
 MacDonald, you can bring his proposal forward yourself. He must still be
-eligible to sit for Aberavon.
+eligible to sit for Aberavon or, after the election, Seaham. As Prime
+Minister he can bring forward the clause himself and votes Aye.
 
 The Prime Minister can accept or reject the offer once. Calling the
 division without answering leaves the clause out. As MacDonald you can

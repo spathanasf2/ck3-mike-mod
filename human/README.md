@@ -13,20 +13,21 @@ Unmarked edits to the listed guides appear in the next ZIP. This index
 and new files you create here stay out of the ZIP. Comments remain in
 the shared project, including its Git history.
 
-For 0.1.27, open [the local shortcuts](../releases/Compare). Choose
+For 0.1.28, open [the local shortcuts](../releases/Compare). Choose
 **Stanley Baldwin 1929** for a quick start or **Choose a Character** for
 CK3's main menu and the normal New Game picker. Choose **1929 → Westminster**.
 Baldwin moved here from Europe Rulers 9. Both shortcuts use the same profile.
-**0.1.27 - Parliament** has a direct start for each member. The earlier
+**0.1.28 - Parliament** has a direct start for each member. The earlier
 shortcuts remain available. [Morning review](MorningReview.txt) lists
 checks that still need eyes on the screen.
 
 See [portrait export notes](PortraitExport.txt) for the missing selector portraits.
 Read [the Cabinet guide](Ministers.txt) and [the 40 families](ElectorFamilies.txt).
+Try [supply and confidence](SupplyDebate.txt) as a member.
 Try [a 14-day debate](Debate.txt) with [the local hiring clause](LocalHiring.txt).
 Read [the election guide](Election.txt), [the incoming families](IncomingFamilies.txt)
 and [the Labour Cabinet](LabourMinistry.txt). The [original election proposal](ElectionResearch.txt)
-records the sources. **0.1.27 - Election** has the seven incoming starts.
+records the sources. **0.1.28 - Election** has the seven incoming starts.
 Try [the road bill](BritishPlaytest.txt), check [the roster](WestminsterRoster.txt)
 and review [the roadmap](WarMaster.txt).
 Check [the results](PlaytestResults.txt) and the [period audit](PeriodAudit.txt).

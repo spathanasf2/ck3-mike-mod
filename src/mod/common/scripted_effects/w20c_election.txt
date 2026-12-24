@@ -23,7 +23,10 @@ w20c_form_government_effect = {
 w20c_election_transfer_effect = {
 	if = {
 		limit = { w20c_election_ready_trigger = yes }
+		w20c_end_estimates_effect = yes
 		w20c_return_members_effect = yes
+		w20c_clear_supply_voices_effect = yes
+		w20c_clear_confidence_voices_effect = yes
 		w20c_first_labour_ministry_effect = yes
 	}
 }

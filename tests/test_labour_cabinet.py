@@ -36,7 +36,7 @@ class LabourCabinetTests(unittest.TestCase):
             branch = dict(blocks(ministers[key]))["else_if"]
             self.assertIn("w20c_labour_cabinet_trigger = yes", dict(blocks(branch))["limit"])
             appointments.extend((scalar(args, "OFFICE"), scalar(args, "MEMBER"))
-                                for action, args in blocks(branch) if action == "w20c_appoint_minister_effect")
+                                for action, args in blocks(branch) if action in ("w20c_appoint_minister_effect", "w20c_fill_portfolio_effect"))
         self.assertCountEqual(appointments, expected.items())
         health = script("council_positions", "ministers")["w20c_councillor_health"]
         valid = dict(blocks(health))["valid_character"]

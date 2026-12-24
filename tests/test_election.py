@@ -47,5 +47,5 @@ class ElectionTests(unittest.TestCase):
         for old in (True, False):
             self.assertIn(election.register(old), panel)
         for key in ("schedule_election", "cancel_election", "form"):
-            self.assertEqual(panel.count(westminster.gui(key,"Execute")), 1)
+            self.assertEqual(panel.count(westminster.gui(key,"Execute")), 2 if key == "cancel_election" else 1)
         self.assertIn("GetVariableSystem.Clear('w20c_election_review')", panel)

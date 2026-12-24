@@ -111,8 +111,8 @@ w20c_parliament_bench_effect = {
 	w20c_parliament_ballots_effect = { SEATS = $SEATS$ BASE = $BASE$ TALLY = $TALLY$ }
 }
 
-# One independent ballot per ordinary seat. TALLY counts Ayes for supply
-# or Noes on a confidence challenge. Record the same draw in the 1929 roll.
+# TALLY counts Ayes for supply or Noes on a confidence challenge.
+# A declared seat uses its own choice. All other seats get one draw.
 w20c_parliament_ballots_effect = {
 	save_scope_value_as = {
 		name = w20c_support
@@ -130,13 +130,25 @@ w20c_parliament_ballots_effect = {
 		if = {
 			limit = { game_start_date = 1929.1.1 }
 			save_scope_value_as = { name = w20c_division_choice value = scope:w20c_division_dissent }
+			w20c_read_division_voice_effect = yes
 		}
-		random = {
-			chance = scope:w20c_support
-			change_variable = { name = $TALLY$ add = 1 }
+		if = {
+			limit = { exists = scope:w20c_voice_choice }
+			save_scope_value_as = { name = w20c_division_choice value = scope:w20c_voice_choice }
+			clear_saved_scope = w20c_voice_choice
 			if = {
-				limit = { game_start_date = 1929.1.1 }
-				save_scope_value_as = { name = w20c_division_choice value = scope:w20c_division_loyal }
+				limit = { scope:w20c_division_choice = scope:w20c_division_loyal }
+				change_variable = { name = $TALLY$ add = 1 }
+			}
+		}
+		else = {
+			random = {
+				chance = scope:w20c_support
+				change_variable = { name = $TALLY$ add = 1 }
+				if = {
+					limit = { game_start_date = 1929.1.1 }
+					save_scope_value_as = { name = w20c_division_choice value = scope:w20c_division_loyal }
+				}
 			}
 		}
 		if = {
@@ -197,6 +209,7 @@ w20c_parliament_vote_effect = {
 		save_scope_value_as = { name = w20c_resistance value = $RESISTANCE$ }
 		w20c_parliament_supply_policy_effect = yes
 		title:e_britannia = {
+			w20c_end_estimates_effect = yes
 			set_variable = { name = w20c_supply_closed value = 1 years = 1 }
 			set_variable = { name = w20c_supply_grant value = $GRANT$ }
 			set_variable = { name = w20c_government_ayes value = 0 }
@@ -270,6 +283,7 @@ w20c_parliament_vote_effect = {
 				}
 			}
 			w20c_parliament_return_effect = yes
+			w20c_clear_supply_voices_effect = yes
 			w20c_parliament_check_defeat_effect = yes
 		}
 		# One state balance even if the player is the Prime Minister.
@@ -296,6 +310,7 @@ w20c_parliament_check_defeat_effect = {
 # After a Labour resignation or defeat, try a Conservative ministry
 # in the elected House. Keep the division, family titles and deadlines.
 w20c_parliament_replace_effect = {
+	w20c_end_estimates_effect = yes
 	if = {
 		limit = { has_variable = w20c_labour_ministry }
 		remove_variable = w20c_labour_ministry
@@ -320,6 +335,8 @@ w20c_parliament_replace_effect = {
 	change_variable = { name = w20c_ministry_term add = 1 }
 	if = {
 		limit = { game_start_date = 1929.1.1 }
+		w20c_clear_supply_voices_effect = yes
+		w20c_clear_confidence_voices_effect = yes
 		w20c_end_debate_effect = yes
 		holder = {
 			if = {
@@ -343,6 +360,7 @@ w20c_parliament_confidence_return_effect = {
 	if = {
 		limit = { has_variable = w20c_confidence_pending }
 		remove_variable = w20c_confidence_pending
+		w20c_clear_confidence_voices_effect = yes
 		set_variable = {
 			name = w20c_confidence_ayes
 			value = { value = 32 subtract = var:w20c_confidence_noes }
@@ -369,6 +387,7 @@ w20c_parliament_challenge_effect = {
 		save_scope_value_as = { name = w20c_resistance value = 0 }
 		save_scope_value_as = { name = w20c_preparation value = 0 }
 		title:e_britannia = {
+			w20c_end_estimates_effect = yes
 			set_variable = { name = w20c_confidence_noes value = 0 }
 			if = {
 				limit = { game_start_date = 1901.1.1 }
@@ -422,6 +441,7 @@ w20c_parliament_resignation_effect = {
 	if = {
 		limit = { w20c_parliament_challenge_trigger = yes }
 		title:e_britannia = {
+			w20c_end_estimates_effect = yes
 			remove_variable = w20c_confidence_pending
 			w20c_division_clear_motion_effect = yes
 			set_variable = { name = w20c_confidence_result value = 3 }

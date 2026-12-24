@@ -118,8 +118,26 @@ def baldwin():
     return test
 
 
+def vacancy():
+    test = JanuaryFormation("Unavailable nominees", cutoff="1929.1.2")
+    check = test.expect
+    # Use the base game's council hiring restriction in this disposable copy.
+    test.step(f"""
+        character:1300000351 = {{ set_variable = {{ name = block_hire_councillor value = title:e_britannia.holder }} }}
+        w20c_form_government_effect = yes
+        {check("Snowden barred", "w20c_can_form_trigger = no w20c_parliament_premier_trigger = yes character:1300000394 = { has_council_position = councillor_steward } title:e_britannia = { NOT = { has_variable = w20c_new_house } }")}
+        character:1300000351 = {{ remove_variable = block_hire_councillor }}
+        w20c_form_government_effect = yes
+        {snapshot(test,"available", GEORGE)}
+        character:1300019205 = {{ set_variable = {{ name = block_hire_councillor value = title:e_britannia.holder }} }}
+        character:1300000358 = {{ w20c_parliament_step_down_effect = yes }}
+        {check("fallback", "w20c_parliament_premier_trigger = yes character:1300019208 = { has_council_position = councillor_marshal } character:1300029211 = { NOT = { is_councillor_of = title:e_britannia.holder } }")}
+    """)
+    return test
+
+
 if __name__ == "__main__":
-    cases = {"reload": reload_cabinet, "baldwin": baldwin}
+    cases = {"vacancy": vacancy, "reload": reload_cabinet, "baldwin": baldwin}
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--game", type=Path, required=True)
     parser.add_argument("--without-silk", action="store_true")

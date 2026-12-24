@@ -1,0 +1,24 @@
+﻿w20c_house_request_supply = {
+	scope = character
+	is_valid = { w20c_can_request_supply_trigger = yes }
+	effect = { w20c_request_supply_effect = yes }
+}
+
+w20c_house_request_confidence = {
+	scope = character
+	is_valid = { w20c_can_request_confidence_trigger = yes }
+	effect = { w20c_request_confidence_effect = yes }
+}
+
+w20c_house_estimates_active = {
+	scope = character
+	is_shown = { w20c_estimates_active_trigger = yes }
+}
+
+w20c_house_estimates_confidence = {
+	scope = character
+	is_shown = {
+		w20c_estimates_active_trigger = yes
+		title:e_britannia = { var:w20c_estimates_kind = 2 }
+	}
+}

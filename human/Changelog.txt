@@ -1,5 +1,18 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.28 — 24 December 2026
+
+- The handover waits for all six incoming ministers. Changing parties
+  now vacates the outgoing Cabinet before appointing replacements.
+- Paid lobbying requires a current British elector.
+- A sitting family can commit its own vote on the next supply bill.
+  Ordinary MPs can also vote on an outstanding confidence motion.
+  The Speaker breaks ties and the ministry votes for itself.
+- When the computer holds both executive offices, a member can request
+  a division in seven days. A player taking office cancels the timer.
+- The Cabinet page reports the date and any challenge. The supply page
+  separates a previous division from the next set of commitments.
+
 0.1.27 — 24 December 2026
 
 - Westminster → Election offers a voluntary historical handover on

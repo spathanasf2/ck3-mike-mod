@@ -1,4 +1,25 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.27  |  24 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.28  |  24 December 2026
+Three controlled CK3 scenarios passed 366 observations. They exercised
+the 38 non-minister supply votes across both Houses and the 31 ordinary
+non-minister Commons votes on confidence. Under Chamberlain both tied
+questions drew a casting No. MacDonald's bill passed 17–15 and 4–3.
+Losing office cleared the pending challenge and kept the elected roll.
+
+MacDonald requested ordinary supply, voted against it, then requested
+and voted on confidence. This worked with and without Silk & Silver.
+A separate startup reload kept a live request and the family's No.
+Taking over the premiership prevented an automatic division.
+
+With Snowden barred, the election transfer waited. Restoring his eligibility
+allowed the six appointments. With Hoare barred on the Conservative return,
+Gilmour took the Admiralty and Alexander left office.
+
+Tests used disposable campaigns, scripted choices and controlled votes.
+The ordinary graphical picker, live Assembly controls, layout at different
+scales and manually named saves remain open for playtesting.
+
+Previous checkpoint
+THE WARS OF THE 20TH CENTURY  |  0.1.27  |  24 December 2026
 In a disposable campaign with the historical route selected, the
 Conservative ministry served through 4 June. MacDonald held office by
 6 June. All six Cabinet positions and seven new seats held into July.

@@ -29,10 +29,11 @@ def fixed(seat):
 
 def register(roads):
     """Use the roll at the time of each vote, including before the election."""
-    from .westminster import MOTION, PICKED
+    from .westminster import MOTION
+    from .voices import RECORD
     if roads:
         return gui("bill_new_house")
-    old_supply = both(gui("supply"), neg(both(PICKED,gui("open"))), neg(gui("vote_new_house")))
+    old_supply = both(RECORD, neg(gui("vote_new_house")))
     old_motion = both(gui("motion"), neg(gui("motion_new_house")))
     return both(NEW, neg(both(MOTION,old_motion)), neg(both(neg(MOTION),old_supply)))
 
@@ -89,6 +90,9 @@ def draw(panel, rows):
                h=50,font=15,when=both(blocked,gui("election_player")))
     panel.text(14,94,862,"poll_reader","Formation is available in 1929 to the executive or, under AI leadership, a parliamentary family.",
                h=48,font=15,when=both(blocked,neg(gui("election_player"))))
-    panel.text(14,141,862,"poll_date","The ministry can change from 5 June until the end of 1929.",h=24,font=15,when=neg(NEW))
+    failed = both(cancel,CUTOFF,neg(form))
+    panel.text(14,141,658,"poll_date","The ministry can change from 5 June until the end of 1929.",h=24,font=15,when=neg(NEW))
+    panel.button(664,134,211,"poll_late_cancel","Clear schedule",gui("cancel_election","Execute"),RESET,
+                 when=failed,valid=cancel)
     panel.end()
     panel.end()

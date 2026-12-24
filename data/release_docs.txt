@@ -25,6 +25,7 @@ PlaytestResults.txt
 RealmSeats.csv
 RoyalStanding.txt
 RulerSwitching.txt
+SupplyDebate.txt
 TitleSuccession.txt
 TraitsAndModifiers.txt
 UnsupportedLieges.csv

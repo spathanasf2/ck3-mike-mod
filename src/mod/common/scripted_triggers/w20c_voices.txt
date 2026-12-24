@@ -1,0 +1,47 @@
+﻿# Character scope. The acting ministry still occupies its reserved seat.
+# One family title per player prevents a single click binding multiple seats.
+w20c_voice_member_trigger = {
+	game_start_date = 1929.1.1
+	is_ai = no
+	is_imprisoned = no
+	w20c_elector_trigger = yes
+	any_held_title = { count = 1 is_noble_family_title = yes }
+	w20c_parliament_premier_trigger = no
+	NOT = { has_title = title:c_nf_w20c_westminster_33 }
+	trigger_if = {
+		limit = { title:e_britannia = { has_variable = w20c_labour_ministry } }
+		NOT = { has_title = title:c_nf_w20c_1929_158 }
+	}
+	trigger_else_if = {
+		limit = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
+		NOT = { has_title = title:c_nf_w20c_1929_139 }
+	}
+	trigger_else = { NOT = { has_title = title:c_nf_w20c_1929_173 } }
+}
+
+# Both grant sizes use the next supply declaration. Peers are called only
+# when the Commons passes supply, and all commitments expire at the return.
+w20c_can_declare_supply_trigger = {
+	w20c_voice_member_trigger = yes
+	title:e_britannia = {
+		NOR = {
+			has_variable = w20c_supply_closed
+			has_variable = w20c_confidence_pending
+		}
+	}
+	NOR = {
+		w20c_member_vote_trigger = { LIST = w20c_supply_voice_ayes }
+		w20c_member_vote_trigger = { LIST = w20c_supply_voice_noes }
+	}
+}
+
+# An Aye removes the ministry. A No supports the incumbent.
+w20c_can_declare_confidence_trigger = {
+	w20c_voice_member_trigger = yes
+	w20c_commons_seat_trigger = yes
+	title:e_britannia = { has_variable = w20c_confidence_pending }
+	NOR = {
+		w20c_member_vote_trigger = { LIST = w20c_confidence_voice_ayes }
+		w20c_member_vote_trigger = { LIST = w20c_confidence_voice_noes }
+	}
+}

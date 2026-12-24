@@ -1,0 +1,133 @@
+﻿# Character scope. A seat can ask for a sitting even when its holder has
+# already declared a vote or holds the Speaker's chair.
+w20c_estimates_member_trigger = {
+	game_start_date = 1929.1.1
+	w20c_elector_trigger = yes
+	w20c_parliament_member_trigger = yes
+	w20c_parliament_executive_trigger = no
+}
+
+w20c_estimates_premier_trigger = {
+	is_ai = yes
+	is_alive = yes
+	is_adult = yes
+	is_incapable = no
+	exists = liege
+	w20c_parliament_premier_trigger = yes
+}
+
+# Title scope. Check the sitting itself without consulting either scheduler.
+# An election booked in the spring still leaves time for earlier divisions.
+w20c_estimates_floor_trigger = {
+	game_start_date = 1929.1.1
+	NOT = { has_variable = w20c_debate_id }
+	OR = {
+		NOT = { has_variable = w20c_election_requested }
+		current_date < 1929.6.5
+		current_date >= 1930.1.1
+	}
+	exists = holder
+	holder ?= {
+		is_ai = yes
+		w20c_parliament_crown_trigger = yes
+		is_adult = yes
+		is_incapable = no
+		is_imprisoned = no
+		OR = { has_active_diarchy = no has_diarchy_type = w20c_premiership }
+		ongoing_voting_session = no
+	}
+}
+
+# Shared by the buttons and the scheduler. The May cutoff leaves the whole
+# seventh day free before the Crown forms a government on 5 June.
+w20c_can_schedule_estimates_trigger = {
+	w20c_estimates_member_trigger = yes
+	w20c_estimates_active_trigger = no
+	title:e_britannia = {
+		w20c_estimates_floor_trigger = yes
+		OR = {
+			NOT = { has_variable = w20c_election_requested }
+			current_date < 1929.5.28
+			current_date >= 1930.1.1
+		}
+	}
+	OR = {
+		character:1300000373 ?= { w20c_estimates_premier_trigger = yes }
+		character:1300000339 ?= { w20c_estimates_premier_trigger = yes }
+		character:1300000358 ?= { w20c_estimates_premier_trigger = yes }
+	}
+}
+
+w20c_can_schedule_supply_trigger = {
+	w20c_can_schedule_estimates_trigger = yes
+	title:e_britannia = {
+		NOR = {
+			has_variable = w20c_confidence_pending
+			has_variable = w20c_supply_closed
+		}
+	}
+}
+
+w20c_can_schedule_confidence_trigger = {
+	w20c_can_schedule_estimates_trigger = yes
+	title:e_britannia = { has_variable = w20c_confidence_pending }
+}
+
+w20c_can_request_supply_trigger = {
+	is_ai = no
+	w20c_can_schedule_supply_trigger = yes
+}
+
+w20c_can_request_confidence_trigger = {
+	is_ai = no
+	w20c_can_schedule_confidence_trigger = yes
+}
+
+# Usable from a character or the title. Recheck eligibility throughout the
+# week. A takeover immediately frees the human executive's manual controls.
+w20c_estimates_active_trigger = {
+	title:e_britannia = {
+		has_variable = w20c_estimates_id
+		w20c_estimates_floor_trigger = yes
+		exists = var:w20c_estimates_crown
+		var:w20c_estimates_crown = title:e_britannia.holder
+		exists = var:w20c_estimates_requester
+		var:w20c_estimates_requester ?= { w20c_estimates_member_trigger = yes }
+		exists = var:w20c_estimates_premier
+		var:w20c_estimates_premier ?= { w20c_estimates_premier_trigger = yes }
+		trigger_if = {
+			limit = { has_variable = w20c_ministry_term }
+			var:w20c_estimates_term = var:w20c_ministry_term
+		}
+		trigger_else = { var:w20c_estimates_term = 1 }
+		trigger_if = {
+			limit = { has_variable = w20c_labour_ministry }
+			has_variable = w20c_estimates_labour
+		}
+		trigger_else = { NOT = { has_variable = w20c_estimates_labour } }
+		OR = {
+			AND = {
+				var:w20c_estimates_kind = 1
+				var:w20c_estimates_premier ?= { w20c_parliament_open_trigger = yes }
+			}
+			AND = {
+				var:w20c_estimates_kind = 2
+				var:w20c_estimates_premier ?= { w20c_parliament_challenge_trigger = yes }
+			}
+		}
+	}
+}
+
+# Compare the saved number before touching the current title state.
+w20c_estimates_session_trigger = {
+	exists = scope:w20c_estimates_session
+	title:e_britannia = {
+		has_variable = w20c_estimates_id
+		var:w20c_estimates_id = scope:w20c_estimates_session
+	}
+}
+
+w20c_estimates_recipient_trigger = {
+	w20c_estimates_session_trigger = yes
+	title:e_britannia = { var:w20c_estimates_premier = prev }
+}

@@ -10,7 +10,6 @@ w20c_appoint_minister_effect = {
 				w20c_minister_available_trigger = yes
 				NOT = { has_council_position = $OFFICE$ }
 				# A saved appointment reserves both the job and its holder.
-				NOT = { title:e_britannia = { has_variable = w20c_saved_$OFFICE$ } }
 				w20c_has_saved_portfolio_trigger = no
 			}
 		}
@@ -23,6 +22,14 @@ w20c_appoint_minister_effect = {
 			target = character:$MEMBER$
 			remove_existing_councillor = yes
 		}
+	}
+}
+
+# Only these four appointive offices have saved nominations.
+w20c_fill_portfolio_effect = {
+	if = {
+		limit = { NOT = { title:e_britannia = { has_variable = w20c_saved_$OFFICE$ } } }
+		w20c_appoint_minister_effect = { OFFICE = $OFFICE$ MEMBER = $MEMBER$ }
 	}
 }
 
@@ -55,18 +62,18 @@ w20c_ministers_install_effect = {
 		limit = { w20c_cabinet_owner_trigger = yes w20c_labour_cabinet_trigger = no }
 		w20c_prune_cabinet_effect = yes
 		w20c_install_prime_minister_effect = yes
-		w20c_appoint_minister_effect = { OFFICE = councillor_chancellor MEMBER = 1300019204 } # Foreign Office
-		w20c_appoint_minister_effect = { OFFICE = councillor_steward MEMBER = 1300000394 } # Exchequer
-		w20c_appoint_minister_effect = { OFFICE = councillor_marshal MEMBER = 1300019210 } # Admiralty
-		w20c_appoint_minister_effect = { OFFICE = councillor_spymaster MEMBER = 1300019207 } # Home Office
+		w20c_fill_portfolio_effect = { OFFICE = councillor_chancellor MEMBER = 1300019204 } # Foreign Office
+		w20c_fill_portfolio_effect = { OFFICE = councillor_steward MEMBER = 1300000394 } # Exchequer
+		w20c_fill_portfolio_effect = { OFFICE = councillor_marshal MEMBER = 1300019210 } # Admiralty
+		w20c_fill_portfolio_effect = { OFFICE = councillor_spymaster MEMBER = 1300019207 } # Home Office
 		# Bridgeman has no seat in the new House. Hoare is a game choice.
 		if = {
 			limit = { title:e_britannia = { has_variable = w20c_new_house } }
-			w20c_appoint_minister_effect = { OFFICE = councillor_marshal MEMBER = 1300019205 }
+			w20c_fill_portfolio_effect = { OFFICE = councillor_marshal MEMBER = 1300019205 }
 			# Hoare may already have a different saved portfolio.
 			if = {
 				limit = { NOT = { exists = cp:councillor_marshal } }
-				w20c_appoint_minister_effect = { OFFICE = councillor_marshal MEMBER = 1300019208 }
+				w20c_fill_portfolio_effect = { OFFICE = councillor_marshal MEMBER = 1300019208 }
 			}
 		}
 	}
@@ -74,10 +81,10 @@ w20c_ministers_install_effect = {
 		limit = { w20c_cabinet_owner_trigger = yes w20c_labour_cabinet_trigger = yes }
 		w20c_prune_cabinet_effect = yes
 		w20c_install_prime_minister_effect = yes
-		w20c_appoint_minister_effect = { OFFICE = councillor_chancellor MEMBER = 1300000219 } # Henderson
-		w20c_appoint_minister_effect = { OFFICE = councillor_steward MEMBER = 1300000351 } # Snowden
-		w20c_appoint_minister_effect = { OFFICE = councillor_marshal MEMBER = 1300029211 } # Alexander
-		w20c_appoint_minister_effect = { OFFICE = councillor_spymaster MEMBER = 1300029210 } # Clynes
+		w20c_fill_portfolio_effect = { OFFICE = councillor_chancellor MEMBER = 1300000219 } # Henderson
+		w20c_fill_portfolio_effect = { OFFICE = councillor_steward MEMBER = 1300000351 } # Snowden
+		w20c_fill_portfolio_effect = { OFFICE = councillor_marshal MEMBER = 1300029211 } # Alexander
+		w20c_fill_portfolio_effect = { OFFICE = councillor_spymaster MEMBER = 1300029210 } # Clynes
 	}
 }
 
@@ -95,6 +102,17 @@ w20c_refresh_elected_cabinet_effect = {
 	}
 }
 
+# Vacate the outgoing posts even if an incoming nominee cannot serve.
+# A vacant portfolio must not silently retain the outgoing party's minister.
+w20c_retire_cabinet_effect = {
+	if = { limit = { exists = cp:w20c_councillor_prime_minister } always_fire_councillor = cp:w20c_councillor_prime_minister }
+	if = { limit = { exists = cp:w20c_councillor_health } always_fire_councillor = cp:w20c_councillor_health }
+	if = { limit = { exists = cp:councillor_marshal } always_fire_councillor = cp:councillor_marshal }
+	if = { limit = { exists = cp:councillor_steward } always_fire_councillor = cp:councillor_steward }
+	if = { limit = { exists = cp:councillor_chancellor } always_fire_councillor = cp:councillor_chancellor }
+	if = { limit = { exists = cp:councillor_spymaster } always_fire_councillor = cp:councillor_spymaster }
+}
+
 # Sovereign scope after the parliamentary term and governing party change.
 # A new party forms its own Cabinet, including on a Conservative return.
 w20c_change_party_cabinet_effect = {
@@ -109,6 +127,7 @@ w20c_change_party_cabinet_effect = {
 			w20c_forget_portfolio_effect = { POST = marshal }
 			w20c_forget_portfolio_effect = { POST = spymaster }
 		}
+		w20c_retire_cabinet_effect = yes
 		w20c_refresh_elected_cabinet_effect = yes
 	}
 }

@@ -1,0 +1,46 @@
+﻿namespace = w20cestimates
+
+# On day seven only the premier who received this request may act. Clear
+# the session before the existing vote, which can itself change government.
+w20cestimates.1 = {
+	type = character_event
+	hidden = yes
+	trigger = { w20c_estimates_recipient_trigger = yes }
+	immediate = {
+		if = {
+			limit = {
+				w20c_estimates_active_trigger = yes
+				title:e_britannia = { var:w20c_estimates_kind = 1 }
+			}
+			title:e_britannia = { w20c_end_estimates_effect = yes }
+			w20c_parliament_vote_effect = { GRANT = 25 RESISTANCE = 0 }
+		}
+		else_if = {
+			limit = {
+				w20c_estimates_active_trigger = yes
+				title:e_britannia = { var:w20c_estimates_kind = 2 }
+			}
+			title:e_britannia = { w20c_end_estimates_effect = yes }
+			w20c_parliament_challenge_effect = yes
+		}
+		else = { title:e_britannia = { w20c_end_estimates_effect = yes } }
+	}
+}
+
+# A daily check on the sovereign notices an absent premier or a human
+# taking over either office. This short chain can only cancel a request.
+w20cestimates.2 = {
+	type = character_event
+	hidden = yes
+	trigger = { w20c_estimates_session_trigger = yes }
+	immediate = {
+		if = {
+			limit = { w20c_estimates_active_trigger = no }
+			title:e_britannia = { w20c_end_estimates_effect = yes }
+		}
+		else_if = {
+			limit = { title:e_britannia = { has_variable = w20c_estimates_vote_day } }
+			trigger_event = { id = w20cestimates.2 days = 1 }
+		}
+	}
+}

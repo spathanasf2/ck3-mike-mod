@@ -1,10 +1,12 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.27
+Document version 0.1.28
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
 CURRENT STATUS — 24 December 2026
+0.1.28 Cast your own vote on supply and confidence.
+
 0.1.27 Choose the 1929 election and carry your career into a new House.
 
 0.1.26 Six careers on the Westminster page.
@@ -74,7 +76,7 @@ Current priorities
 1. Test the native Assembly from Baldwin and a family seat. Check the journey back to Westminster and manual reloads of the timed debate. Review the language of illness and revolt events. The historical pandemic flag and Cabinet authority are already in the January 1929 build.
 2. Check the six Westminster cards on screen and capture the missing portraits. Preserve the ordinary picker and Switch Character.
 3. Check manual saves around the 5 June transfer. Compare the old register and current families. Check outgoing and incoming careers. The election is optional. See Election.txt.
-4. Give members a personal vote on supply and confidence. Explore Liberal support for a minority government before expanding the bill list.
+4. Test family votes in both Houses. Check whether a member can put pressure on other MPs without overriding earlier commitments. Explore Liberal support for a minority government.
 
 Defer substantial art work until language and event conflicts are addressed and a change of government works through a saved game.
 

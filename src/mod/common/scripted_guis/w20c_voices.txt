@@ -1,0 +1,34 @@
+﻿# A free seat can act. The two choice indicators report its binding vote.
+w20c_house_supply_free = {
+	scope = character
+	is_shown = { w20c_can_declare_supply_trigger = yes }
+}
+w20c_house_supply_yes = {
+	scope = character
+	is_shown = { w20c_member_vote_trigger = { LIST = w20c_supply_voice_ayes } }
+	is_valid = { w20c_can_declare_supply_trigger = yes }
+	effect = { w20c_declare_supply_effect = { LIST = w20c_supply_voice_ayes } }
+}
+w20c_house_supply_no = {
+	scope = character
+	is_shown = { w20c_member_vote_trigger = { LIST = w20c_supply_voice_noes } }
+	is_valid = { w20c_can_declare_supply_trigger = yes }
+	effect = { w20c_declare_supply_effect = { LIST = w20c_supply_voice_noes } }
+}
+
+w20c_house_confidence_free = {
+	scope = character
+	is_shown = { w20c_can_declare_confidence_trigger = yes }
+}
+w20c_house_confidence_yes = {
+	scope = character
+	is_shown = { w20c_member_vote_trigger = { LIST = w20c_confidence_voice_ayes } }
+	is_valid = { w20c_can_declare_confidence_trigger = yes }
+	effect = { w20c_declare_confidence_effect = { LIST = w20c_confidence_voice_ayes } }
+}
+w20c_house_confidence_no = {
+	scope = character
+	is_shown = { w20c_member_vote_trigger = { LIST = w20c_confidence_voice_noes } }
+	is_valid = { w20c_can_declare_confidence_trigger = yes }
+	effect = { w20c_declare_confidence_effect = { LIST = w20c_confidence_voice_noes } }
+}

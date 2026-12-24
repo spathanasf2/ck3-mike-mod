@@ -117,7 +117,8 @@ class Window:
             size = {{ 166 34 }} position = {{ 0 -12 }}
             {show(both(access, neg(OPEN)))}
         ''')
-        self.button(0, 0, 166, "entry", "Westminster", RESET, SWITCH, SMALL, LEAVE_LAWS, government.HOME,
+        from . import voices
+        self.button(0, 0, 166, "entry", "Westminster", voices.RESET, voices.CLEAR, RESET, SWITCH, SMALL, LEAVE_LAWS, government.HOME,
                     "CloseGameView('government_republic')",
                     "GetVariableSystem.Toggle('w20c_house_open')",
                     tip="Meet the House of Ministers, inspect the parliamentary families and review business in both Houses.")
@@ -140,8 +141,8 @@ class Window:
         self.loc("con_pm", "[" + choose(gui("alternate"), "nev", "stan") + "]")
         self.loc("nev", "Neville Chamberlain")
         self.loc("stan", "Stanley Baldwin")
-        self.button(508, 15, 105, "tab_supply", "Supply", SWITCH, RESET, LEAVE_LAWS)
-        self.button(619, 15, 142, "tab_confidence", "Confidence",
+        self.button(508, 15, 105, "tab_supply", "Supply", SWITCH, RESET, LEAVE_LAWS, voices.RESET, voices.CLEAR)
+        self.button(619, 15, 142, "tab_confidence", "Confidence", voices.RESET,
                     "GetVariableSystem.Set('w20c_house_motion','yes')", RESET, LEAVE_LAWS)
         self.button(767, 15, 103, "tab_laws", "Roads", SWITCH, RESET,
                     "GetVariableSystem.Clear('w20c_house_last')",
@@ -156,29 +157,33 @@ class Window:
 
     def summary(self):
         self.group(0, 0, 894, 48, neg(MOTION))
+        from . import voices
+        voices.supply_toggle(self)
         preview = both(PICKED, gui("open"))
+        self.text(12,0,673,"next_supply_live","#high Next supply#!     Commitments cover either grant. The Commons needs 17 Ayes.",
+                  h=48,font=16,when=voices.LIVE)
         self.text(12, 0, 870, "draft",
                   "#high Supply#!    [" + choose(LARGE,"large","small") +
-                  "]      •      1 pledged Aye       31 undecided       17 Ayes needed",
+                  "]      •      The Commons needs 17 Ayes",
                   h=48, font=19, when=preview)
         self.loc("small","25 gold")
         self.loc("large","75 gold")
         self.text(12, 0, 870, "unread",
-                  "#high Supply#!     No division yet     •     1 pledged Aye       31 undecided       17 Ayes needed",
+                  "#high Supply#!     No division yet     •     The Commons needs 17 Ayes",
                   h=48, font=18, when=both(neg(preview), neg(gui("supply"))))
-        self.text(12, 0, 870, "bill",
+        self.text(12, 0, 687, "bill",
                   "#high Supply   [" + value("supply_grant") + "|0] gold#!     [" +
                   choose(equals("supply_passed", 1),"won","lost") +
                   "]       Commons    #P [" + value("ayes") + "|0] Ayes#!    #N [" +
                   value("noes") + "|0] Noes#!        Lords    [" + choose(gui("lords"),"peers","stopped") + "]",
-                  h=48, font=18, when=both(neg(preview), gui("supply")))
+                  h=48, font=16, when=voices.RECORD)
         self.loc("won", "#P Granted#!")
         self.loc("lost", "#N Refused#!")
         self.loc("peers", "#P [" + value("contents") + "|0]#!  /  #N [" + value("not_contents") + "|0]#!")
         self.loc("stopped", "No vote")
         self.end()
         self.group(0, 0, 894, 48, MOTION)
-        self.text(12, 0, 870, "pending", "#high No confidence#!     17 Ayes remove the ministry    •    1 pledged No       31 undecided",
+        self.text(12, 0, 870, "pending", "#high No confidence#!     17 Ayes remove the ministry    •    A tie keeps it",
                   h=48, font=18, when=gui("pending"))
         self.text(12, 0, 870, "motion",
                   "#high No confidence#!      #P [" + value("confidence_ayes") + "|0] Ayes#!      #N [" +
@@ -243,22 +248,17 @@ class Window:
                 badge("peers_out","No vote",MOTION)
                 continue
             tab = MOTION if motion else neg(MOTION)
-            ballot = gui("motion") if motion else both(gui("supply"), neg(both(PICKED,gui("open"))))
+            from . import voices
+            ballot = gui("motion") if motion else voices.RECORD
             key = ("motion_" if motion else "vote_") + idx
             yea, nay = ("content","not_content") if n > 33 else ("aye","no")
             self.loc(key+"_other", "["+choose(equals(key,2),nay,"silent")+"]")
             badge(key,"["+choose(equals(key,1),yea,key+"_other")+"]",both(tab,ballot))
             ready = both(tab,gui("pending")) if motion else both(tab,neg(ballot))
-            if n in (1,2,22):
-                from .election import fixed as ministry_seat
-                fixed = ministry_seat(idx)
-                badge("promised_"+key,"["+choose(fixed,"fixed_no" if motion else "fixed_yes","undecided")+"]",ready)
-            elif n == 33:
+            if n == 33:
                 badge("casting","Tie only",ready)
-            elif n > 33:
-                badge("waiting","Awaiting MPs",ready)
             else:
-                badge("undecided","Undecided",ready)
+                badge("promised_"+key,voices.pending_badge(self,idx,motion),ready)
 
     def footer(self):
         self.group(24,583,892,50,dark=True)
@@ -281,7 +281,8 @@ class Window:
         self.text(328,0,360,"risk","Defeat costs the Crown #N 25 prestige#!.",h=50)
         self.end()
         self.end()
-        self.text(14,0,663,"reader","Parliamentary records   •   Read only.",h=50,when=gui("reader"))
+        from . import voices
+        voices.member(self,"supply")
         self.button(9,8,282,"see_pending","Review no confidence","GetVariableSystem.Set('w20c_house_motion','yes')",RESET,
                     when=gui("challenge"))
         self.text(14,0,663,"timer","Next supply vote   #high [GetCurrentDateWithDiff( GetVarTimeRemaining( "+
@@ -292,7 +293,9 @@ class Window:
                     when=gui("challenge"),valid=gui("divide","IsValid"),
                     tip="Resolve the no-confidence motion now. A tie keeps the ministry in office.")
         self.text(225,0,455,"motion_hint","Aye removes the ministry. A tie keeps it.",h=50,when=gui("challenge"))
-        self.text(14,0,664,"record","Commons only   •   The Speaker breaks ties with a No.",h=50,when=neg(gui("challenge")))
+        self.text(14,0,664,"record","Commons only   •   The Speaker breaks ties with a No.",h=50,
+                  when=both(neg(gui("challenge")),neg(gui("reader"))))
+        voices.member(self,"confidence")
         self.end()
         self.end()
         self.end()
