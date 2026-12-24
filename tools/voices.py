@@ -32,6 +32,11 @@ def pending_badge(panel, idx, motion):
     yes, no = ("content","not_content") if peer else ("aye","no")
     panel.loc(target+"_opposed",choice(gui(target+"_no"), no,"waiting" if peer else "undecided"))
     label = choice(gui(target+"_yes"),yes,target+"_opposed")
+    for key, caption in (("aye","Aye"), ("no","No"), ("content","Content"), ("not_content","Not Content")):
+        panel.loc(key+"_hook",caption+"*")
+    panel.loc(target+"_unforced", label)
+    panel.loc(target+"_forced", choice(gui(target+"_yes"),yes+"_hook",no+"_hook"))
+    label = choice(gui(target+"_bound"),target+"_forced",target+"_unforced")
     if idx in ("01","02","22"):
         panel.loc(target+"_voice",label)
         label = choice(fixed(idx),"fixed_no" if motion else "fixed_yes",target+"_voice")

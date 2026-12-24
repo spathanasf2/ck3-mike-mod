@@ -1,5 +1,5 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • THE PRIME MINISTER • 0.1.28
+WESTMINSTER • THE PRIME MINISTER • 0.1.29
 
 Who governs Britain?
 
@@ -31,7 +31,9 @@ bench figures below describe the opening House.
 
 SupplyDebate.txt covers personal votes on supply and confidence. The
 Speaker breaks ties. Peers are eligible on supply only if it reaches
-them. A vote on confidence belongs to the Commons alone.
+them. A vote on confidence belongs to the Commons alone. See Pressure.txt
+for using a hook through Families. An asterisk beside a pending vote
+means a hook secured it. The live Assembly has its own voting rules.
 
 Which voting rules apply?
 

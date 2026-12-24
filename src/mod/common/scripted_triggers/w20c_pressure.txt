@@ -1,0 +1,86 @@
+﻿# Actor scope. The PM may call in favours, as may members of either House.
+w20c_pressure_actor_trigger = {
+	game_start_date = 1929.1.1
+	is_ai = no
+	is_imprisoned = no
+	w20c_elector_trigger = yes
+	NOT = { this = title:e_britannia.holder }
+	NOT = { has_title = title:c_nf_w20c_westminster_33 }
+}
+
+# Recipient scope. These windows follow the personal declaration rules.
+w20c_pressure_supply_window_trigger = {
+	title:e_britannia = {
+		NOR = {
+			has_variable = w20c_confidence_pending
+			has_variable = w20c_supply_closed
+		}
+	}
+}
+
+w20c_pressure_confidence_window_trigger = {
+	w20c_commons_seat_trigger = yes
+	title:e_britannia = { has_variable = w20c_confidence_pending }
+}
+
+# The acting ministry retains its reserved seat even if its nominal head
+# has changed. A declaration by a previous title holder remains binding.
+w20c_pressure_target_trigger = {
+	is_ai = yes
+	is_imprisoned = no
+	w20c_elector_trigger = yes
+	any_held_title = { count = 1 is_noble_family_title = yes }
+	w20c_parliament_premier_trigger = no
+	NOT = { has_title = title:c_nf_w20c_westminster_33 }
+	trigger_if = {
+		limit = { title:e_britannia = { has_variable = w20c_labour_ministry } }
+		NOT = { has_title = title:c_nf_w20c_1929_158 }
+	}
+	trigger_else_if = {
+		limit = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
+		NOT = { has_title = title:c_nf_w20c_1929_139 }
+	}
+	trigger_else = { NOT = { has_title = title:c_nf_w20c_1929_173 } }
+
+	w20c_pressure_$DIVISION$_window_trigger = yes
+	NOR = {
+		w20c_member_vote_trigger = { LIST = w20c_$DIVISION$_voice_ayes }
+		w20c_member_vote_trigger = { LIST = w20c_$DIVISION$_voice_noes }
+		w20c_member_vote_trigger = { LIST = w20c_$DIVISION$_pressure }
+	}
+}
+
+# Actor scope. The same recipient is checked, charged and bound.
+w20c_pressure_pair_trigger = {
+	w20c_pressure_actor_trigger = yes
+	exists = scope:recipient
+	NOT = { this = scope:recipient }
+	scope:recipient = { w20c_pressure_target_trigger = { DIVISION = $DIVISION$ } }
+}
+
+w20c_can_pressure_trigger = {
+	w20c_pressure_pair_trigger = { DIVISION = $DIVISION$ }
+	has_usable_hook = scope:recipient
+}
+
+# Each question has a separate pair of flags. A Supply choice left open
+# through a defeat cannot count as an instruction to dismiss the ministry.
+w20c_pressure_choice_trigger = {
+	calc_true_if = {
+		amount = 1
+		scope:w20c_pressure_supply_yes = yes
+		scope:w20c_pressure_supply_no = yes
+		scope:w20c_pressure_confidence_yes = yes
+		scope:w20c_pressure_confidence_no = yes
+	}
+	trigger_if = {
+		limit = {
+			OR = {
+				scope:w20c_pressure_supply_yes = yes
+				scope:w20c_pressure_supply_no = yes
+			}
+		}
+		w20c_can_pressure_trigger = { DIVISION = supply }
+	}
+	trigger_else = { w20c_can_pressure_trigger = { DIVISION = confidence } }
+}

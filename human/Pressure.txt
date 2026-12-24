@@ -1,0 +1,44 @@
+﻿USING A HOOK AT WESTMINSTER
+
+In the 1929 start, a sitting MP, peer or Prime Minister can use a hook on
+a computer-controlled member to bind one family vote. The Crown and the
+Speaker cannot make a demand. The Prime Minister's seat and the Speaker's
+casting vote are protected.
+
+Open Westminster → Families. Find the member whose vote you want and
+choose Interactions → Use a Hook to Bind a Vote. Select one side and
+confirm. You need a usable hook on that specific member. CK3 spends a
+weak hook or puts a strong hook on cooldown. Each further demand needs
+a usable hook on a different eligible member.
+
+Supply
+
+An Aye supports the next grant, whether it is 25 or 75 gold. A No opposes
+it. In the Lords the same choices are Content and Not Content. The Lords
+vote only if the Commons approves supply. A hook used on a peer is spent
+even if the Commons defeats the grant.
+
+You can secure the vote before a date is set or during the seven-day
+debate. Once supply has been decided, wait for the annual deadline before
+seeking another supply commitment.
+
+Confidence
+
+After a Commons defeat on supply, a pending no-confidence motion replaces
+the supply choices. An Aye seeks to remove the ministry. A No keeps it
+in office. Only MPs can be pressed on confidence. A peer can still use a
+hook on an MP.
+
+An asterisk beside a pending vote means a hook secured it. Hover over
+the vote for a reminder. The final register records how each member voted.
+
+What remains binding
+
+A personal declaration or an earlier demand locks that family's vote for
+the question. Changing the head of the family cannot reverse it. The
+commitment expires when the division is settled or the ministry changes.
+Using a hook leaves your own vote, Roads pledges and Assembly votes alone.
+
+If the action is missing, check the current roll and the question before
+the House. A family outside Parliament has no vote. Human players choose
+their own votes. An imprisoned member cannot make or receive a demand.

@@ -242,7 +242,9 @@ class Window:
 
     def status(self, idx, n):
         def badge(key, label, when):
-            self.text(311,0,121,key,label,when=when,align="right",h=21,font=15)
+            hint = "An asterisk marks a vote secured with a hook. Both kinds of commitment are binding."
+            self.text(311,0,121,key,label,when=when,align="right",h=21,font=15,
+                      tip=hint if key.startswith("promised_") else "")
         for motion in (False, True):
             if motion and n > 33:
                 badge("peers_out","No vote",MOTION)

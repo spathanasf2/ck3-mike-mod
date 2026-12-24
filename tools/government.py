@@ -123,7 +123,7 @@ def family_card(panel, n, row, title, when="", *, incoming=False):
     panel.button(274, 53, 157, "member_menu", "Interactions",
                  f"ToggleFilteredCharacterInteractionMenu({source},'assembly_interaction')",
                  valid=both(source+".IsValid", neg(source+".IsLocalPlayer")),
-                 tip="Show available parliamentary actions. Right-click the portrait for all interactions.")
+                 tip="Use a hook to bind an eligible member on supply or confidence. Right-click for all interactions.")
     panel.end()
 
 
@@ -153,7 +153,7 @@ def family_roll(panel, rows):
                 family_card(panel, n, row, seats[n])
         panel.end()
     panel.text(27, 532, 890, "family_guide",
-               "Use Interactions to lobby or appoint a minister. Change players with Switch Character in the pause menu.",
+               "Use Interactions to lobby, bind a vote or appoint a minister. A * beside a pending vote means a hook was used.",
                h=35, align="center")
     panel.end()
 

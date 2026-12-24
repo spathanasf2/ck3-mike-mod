@@ -1,0 +1,83 @@
+﻿# One portrait action offers the two choices for the live division.
+w20c_pressure_interaction = {
+	category = interaction_category_diplomacy
+	filter_tags = { assembly_interaction }
+	common_interaction = yes
+	icon = hook_icon
+	desc = w20c_pressure_interaction_desc
+	auto_accept = yes
+	use_diplomatic_range = no
+
+	is_available = { w20c_pressure_actor_trigger = yes }
+	is_shown = {
+		scope:actor = {
+			OR = {
+				w20c_pressure_pair_trigger = { DIVISION = supply }
+				w20c_pressure_pair_trigger = { DIVISION = confidence }
+			}
+		}
+	}
+	is_valid_showing_failures_only = {
+		custom_description = {
+			text = w20c_pressure_hook_required
+			scope:actor = { has_usable_hook = scope:recipient }
+		}
+	}
+
+	options_heading = w20c_pressure_choose
+	send_options_exclusive = yes
+	send_option = {
+		is_shown = { scope:recipient = { w20c_pressure_supply_window_trigger = yes } }
+		flag = w20c_pressure_supply_yes
+		localization = w20c_pressure_supply_yes
+	}
+	send_option = {
+		is_shown = { scope:recipient = { w20c_pressure_supply_window_trigger = yes } }
+		flag = w20c_pressure_supply_no
+		localization = w20c_pressure_supply_no
+	}
+	send_option = {
+		is_shown = { scope:recipient = { w20c_pressure_confidence_window_trigger = yes } }
+		flag = w20c_pressure_confidence_yes
+		localization = w20c_pressure_confidence_yes
+	}
+	send_option = {
+		is_shown = { scope:recipient = { w20c_pressure_confidence_window_trigger = yes } }
+		flag = w20c_pressure_confidence_no
+		localization = w20c_pressure_confidence_no
+	}
+	can_send = {
+		custom_description = {
+			text = w20c_pressure_choice_required
+			scope:actor = { w20c_pressure_choice_trigger = yes }
+		}
+	}
+
+	on_accept = {
+		scope:actor = {
+			if = {
+				limit = { w20c_pressure_choice_trigger = yes }
+				if = {
+					limit = { scope:w20c_pressure_supply_yes = yes }
+					custom_tooltip = w20c_pressure_supply_yes_result
+					hidden_effect = { w20c_pressure_effect = { DIVISION = supply SIDE = ayes } }
+				}
+				else_if = {
+					limit = { scope:w20c_pressure_supply_no = yes }
+					custom_tooltip = w20c_pressure_supply_no_result
+					hidden_effect = { w20c_pressure_effect = { DIVISION = supply SIDE = noes } }
+				}
+				else_if = {
+					limit = { scope:w20c_pressure_confidence_yes = yes }
+					custom_tooltip = w20c_pressure_confidence_yes_result
+					hidden_effect = { w20c_pressure_effect = { DIVISION = confidence SIDE = ayes } }
+				}
+				else_if = {
+					limit = { scope:w20c_pressure_confidence_no = yes }
+					custom_tooltip = w20c_pressure_confidence_no_result
+					hidden_effect = { w20c_pressure_effect = { DIVISION = confidence SIDE = noes } }
+				}
+			}
+		}
+	}
+}

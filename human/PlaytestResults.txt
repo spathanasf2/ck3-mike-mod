@@ -1,4 +1,23 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.28  |  24 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.29  |  24 December 2026
+In two disposable CK3 campaigns the same 39 checks passed with and
+without Silk & Silver. The test gave weak hooks to specific members.
+A weak hook secured one vote. A second demand failed without charge,
+a personal No held, and a protected player kept control of their vote.
+The change of ministry cleared promises. Clynes's No counted on supply
+and a peer could influence an MP on confidence. A peer could not cast
+that vote. Existing Roads commitments and lobbying expenses held.
+
+A separate CK3 startup save carried a strong hook on cooldown and
+a seeded family No through an internal reload. That No helped force a
+16–16 tie. The Speaker opposed the grant. The spent hook could not be
+used again on confidence. An unused strong hook on Churchill worked
+and went on cooldown. Both strong hooks remained with Baldwin.
+
+The tests set the option flags and called the actual checks and effects.
+They did not click the portrait menu or validate a manually named save.
+
+Previous checkpoint
+THE WARS OF THE 20TH CENTURY  |  0.1.28  |  24 December 2026
 Three controlled CK3 scenarios passed 366 observations. They exercised
 the 38 non-minister supply votes across both Houses and the 31 ordinary
 non-minister Commons votes on confidence. Under Chamberlain both tied

@@ -29,6 +29,20 @@ class MemberControlsTests(unittest.TestCase):
                     total += 1
                 self.assertEqual(total,count)
 
+    def test_pressure_markers_follow_the_active_family_and_question(self):
+        for kind in ("supply","confidence"):
+            for seat,title in enumerate(titles(),1):
+                key = f"w20c_house_{kind}_{seat:02}_bound"
+                if seat == 33 or (kind == "confidence" and seat > 33):
+                    self.assertNotIn(key,self.actions)
+                    continue
+                self.assertIn(f"LIST = w20c_{kind}_pressure FAMILY = title:{title}",self.actions[key])
+                if f"{seat:02}" in election.ROTATED:
+                    self.assertIn(f"w20c_{kind}_pressure FAMILY = title:c_nf_w20c_return_{seat:02}",self.actions[key])
+                self.assertIn(key,self.labels)
+        self.assertIn("Not Content*",self.labels)
+        self.assertIn("An asterisk marks",self.labels)
+
     def test_booking_confirmation_and_access_to_previous_votes(self):
         for kind in ("supply","confidence"):
             self.assertEqual(self.panel.count(westminster.gui("request_"+kind,"Execute")),1)

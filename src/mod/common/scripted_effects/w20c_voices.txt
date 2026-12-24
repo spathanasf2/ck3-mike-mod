@@ -22,11 +22,13 @@ w20c_declare_confidence_effect = {
 
 # Title scope. Closing one division leaves other business untouched.
 w20c_clear_supply_voices_effect = {
+	if = { limit = { has_variable_list = w20c_supply_pressure } clear_variable_list = w20c_supply_pressure }
 	if = { limit = { has_variable_list = w20c_supply_voice_ayes } clear_variable_list = w20c_supply_voice_ayes }
 	if = { limit = { has_variable_list = w20c_supply_voice_noes } clear_variable_list = w20c_supply_voice_noes }
 }
 
 w20c_clear_confidence_voices_effect = {
+	if = { limit = { has_variable_list = w20c_confidence_pressure } clear_variable_list = w20c_confidence_pressure }
 	if = { limit = { has_variable_list = w20c_confidence_voice_ayes } clear_variable_list = w20c_confidence_voice_ayes }
 	if = { limit = { has_variable_list = w20c_confidence_voice_noes } clear_variable_list = w20c_confidence_voice_noes }
 }

@@ -1,4 +1,4 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.28
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.29
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
 
 Start a fresh 1929 test campaign. Open Westminster at the bottom of
@@ -11,9 +11,9 @@ INSTALL ON WINDOWS
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.28.mod and
-   mod\20th_Century_Wars_0.1.28\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.28 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.1.29.mod and
+   mod\20th_Century_Wars_0.1.29\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.1.29 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
 
 CHOOSE A CAREER • 1929
@@ -41,6 +41,8 @@ Open Westminster → Supply. Aye supports a grant, No opposes it.
 A request brings ordinary supply to a vote in seven days under an
 AI executive. On Confidence, Aye removes the government and No keeps
 it. See SupplyDebate.txt for the rules on family commitments.
+Use Families → Interactions to call in a favour from another member.
+An asterisk marks a vote secured with a hook. See Pressure.txt.
 
 THE OPPOSITION • 1929
 Play Ramsay MacDonald and open Westminster → Roads. Choose Offer local

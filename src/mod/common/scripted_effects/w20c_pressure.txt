@@ -1,0 +1,17 @@
+﻿# Actor scope. CK3 spends a weak hook or starts a strong hook's cooldown.
+# The target holds exactly one family title. Both records follow that seat.
+w20c_pressure_effect = {
+	if = {
+		limit = { w20c_can_pressure_trigger = { DIVISION = $DIVISION$ } }
+		use_hook = scope:recipient
+		scope:recipient = {
+			every_held_title = {
+				limit = { is_noble_family_title = yes }
+				title:e_britannia = {
+					add_to_variable_list = { name = w20c_$DIVISION$_voice_$SIDE$ target = prev }
+					add_to_variable_list = { name = w20c_$DIVISION$_pressure target = prev }
+				}
+			}
+		}
+	}
+}

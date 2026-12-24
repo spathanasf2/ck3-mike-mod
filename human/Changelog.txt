@@ -1,5 +1,13 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.29 — 24 December 2026
+
+- Sitting members can call in a hook on a computer-controlled member
+  through Families → Interactions. Choose either side of the next grant
+  or a pending no-confidence motion. An asterisk marks a binding demand.
+- A previous commitment, a protected seat or a player-controlled family
+  blocks a demand. Closing the question clears its markers.
+
 0.1.28 — 24 December 2026
 
 - The handover waits for all six incoming ministers. Changing parties

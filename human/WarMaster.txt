@@ -1,10 +1,12 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.28
+Document version 0.1.29
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
 CURRENT STATUS — 24 December 2026
+0.1.29 Use a hook to secure a family vote.
+
 0.1.28 Cast your own vote on supply and confidence.
 
 0.1.27 Choose the 1929 election and carry your career into a new House.

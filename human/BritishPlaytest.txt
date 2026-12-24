@@ -1,4 +1,18 @@
-﻿British realm playtest • 0.1.28
+﻿British realm playtest • 0.1.29
+
+Try a fresh 1929 game as Baldwin or another sitting MP.
+
+1. Open Families and pick an ordinary MP. Look in Interactions for
+   Use a Hook to Bind a Vote. With no usable hook, check the explanation.
+2. If you have a usable hook, select one side. Cancel first and check
+   that the hook remains. Confirm once and look for Aye* or No* on
+   Supply. A second demand must leave that choice alone.
+3. Save under a new name, reload and check the same family. Call the
+   division if you are premier or book a sitting as a backbencher.
+   Compare the final vote with the promise. See Pressure.txt.
+
+Earlier checks
+British realm playtest • 0.1.28
 
 Try this in a fresh 1929 game as MacDonald, Churchill or Bondfield.
 
