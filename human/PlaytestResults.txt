@@ -14,6 +14,19 @@ left no division on record. The second preview went to a vote and passed
 19–13 in the Commons and 5–2 in the Lords. Both counts survived closing
 and reopening Westminster.
 
+Save, resignation and character choice • Passed in regular play
+
+The playtester saved and reloaded while paused on 1 January 1929. The
+75-gold grant still showed 19–13 and 5–2. The next supply date was
+1 January 1930.
+
+After one confirmed resignation, Neville Chamberlain became Prime
+Minister. The character sheet still marked Stanley Baldwin as “you”.
+Westminster and Read the last division showed the same result. Baldwin
+could review the division and ministry records but could not call a
+second vote. Switch Character opened the normal picker. The playtester
+chose Back without selecting another character.
+
 Recorded ballots in two further 1929 tests
 
 Silk & Silver    First bill    Lords    Stress bill    No confidence
@@ -33,10 +46,10 @@ the parliamentary record and the tour restriction. A separate controlled
 confidence defeat kept the player with Baldwin until a deliberate switch
 to Chamberlain and back.
 
-Still to check in regular play
-Try a named save and reload. Check the record after changing premier
-and switching characters. Test other UI scales for cropping. The 1901
-start keeps the event interface.
+Future regression checks
+After switching to Chamberlain, check the recorded vote and next supply
+date from his side. Try other UI scales for cropping. The 1901 start
+keeps the event interface.
 
 THE WARS OF THE 20TH CENTURY  |  0.1.19  |  23 December 2026
 Playing the person through a change of ministry
