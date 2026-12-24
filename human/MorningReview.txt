@@ -21,9 +21,8 @@ Use a fresh Baldwin start with Silk & Silver. Click Westminster → Assembly.
 This opens CK3's own government view. Look under Laws for Public accounts.
 Try proposing Select committee oversight. The automated test scored
 16 for, 3 against and 21 undecided before persuasion. The actual view
-may differ. Record any blank panel, missing
-proposal button, vote totals, time limit or disabled interaction. Try to
-bring an undecided member over. This route still needs visual confirmation.
+may differ. Record any blank panel, missing proposal button, vote totals,
+time limit or disabled interaction. Try to bring an undecided member over. This route still needs visual confirmation.
 As George V, check Fund London Relief and its approval requirement.
 
 3   Does an opposition family feel playable?
@@ -45,4 +44,24 @@ and a first look at the new windows are still valuable.
 Use PlaytestNotes.txt for feedback. The Cabinet list is in Ministers.txt.
 PeriodAudit.txt covers the historical pandemic rule and unresolved
 feudal politics. The next decision is how much political power to move
-from the sovereign's ordinary realm controls to the Cabinet.
+from the sovereign's ordinary realm controls to the Cabinet. See
+section 4 of PeriodAudit.txt. Simply removing Crown Authority made
+liberty demands easier by February. The narrow Cabinet law preserved
+all measured powers in the test. This remains a proposal.
+
+After the screen check   •   A proposal for the opposition
+
+Use the existing roads measure for a first political bargain. Let
+MacDonald propose a local hiring clause. If Baldwin accepts, the next
+funded order costs 25 gold instead of 20 and gives Middlesex a short
+popular opinion bonus alongside the existing works. Members who favour
+employment become more receptive. The Treasury becomes less receptive.
+These are hypothetical game rules. Nothing has changed in the build.
+
+A player controlling MacDonald should be able to offer the clause,
+withhold support, or vote against it. Baldwin should see which members
+changed their view before spending prestige. Existing pledges must
+stand. A change of ministry should end the offer. An adopted clause
+should survive a reload and attach to exactly one funded order. If
+that is fun from both sides, extend the same negotiation to elections
+and leadership changes.

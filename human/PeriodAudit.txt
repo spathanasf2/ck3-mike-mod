@@ -55,11 +55,49 @@ The default is crown_authority_1. In laws/00_realm_laws.txt that level
 also enables title revocation, vassal retraction, tributaries and changes
 to partition law. Dropping the flag can affect all four.
 
-Tomorrow, test removing the flag only from the mod government in a
-separate trial. In factions/00_factions.txt the liberty faction uses
-has_valid_realm_laws_for_liberty_faction_trigger. The trigger in
-scripted_triggers/00_faction_triggers.txt checks the initiator's authority
-and the target's laws. Missing authority flags need not count as the
-lowest level. Try forming a liberty faction as a feudal vassal. Check
-succession, Irish protections, cabinet and Westminster votes after a
-reload and a change of sovereign. Keep the other governments unchanged.
+4. What the engine did with Crown Authority
+
+I ran four 1929 campaigns from the same 0.1.22 ZIP in separate temporary
+profiles. Each test checked 3 January after the internal startup reload,
+10 February and the transfer of the Crown to Edward. The two authority
+flags the game actually read at the start were level 0 on and level 1
+off. The law group's default alone would have predicted the wrong result.
+
+Did a feudal vassal meet the liberty faction's realm-law requirement?
+
+Trial                                 Jan 3    Feb 10    After succession
+Released 0.1.22                       No       No        No
+Remove the Crown Authority flag       No       Yes       Yes
+Assign the lowest tier to Cabinet     No       No        No
+Cabinet plus two extra powers         No       No        No
+
+This tests one necessary condition for a liberty faction. It establishes
+neither the chance of a revolt nor the cause of an actual demand. Peasant
+and populist factions have separate rules. No war or ultimatum was forced.
+
+What changed?
+
+• Removing the government flag alone left the lowest tier in place for
+  the opening days. It disappeared by February. CK3 then allowed the
+  realm-law check for a liberty faction to pass.
+• Putting authority_level_0 on the permanent Cabinet law preserved the
+  restriction and matched every measured power in the release.
+• Giving that law can_have_tributaries and
+  can_change_partition_succession_laws also enabled both powers. The
+  released Crown lacked both. No variant enabled either title revocation
+  or vassal retraction through these law flags.
+
+All four kept Ireland's tax, levy and revocation protections and let the
+serving Prime Minister bring a roads bill. All passed the 40-seat roster,
+ministerial handover, royal succession and vacant premiership checks.
+
+Recommendation for the next build
+
+Test the Cabinet with the lowest tier alone. Keep the extra powers out
+unless the political design requires them. Inspect the realm law screen
+and the full liberty demand conditions before adopting it. These trials
+changed only temporary copies. The released rules remain in 0.1.22.
+
+Run the comparison from the project folder after building the ZIP.
+python -m tools.authority_probe --game "$game"
+The variable $game should contain the path to CK3's game folder.
