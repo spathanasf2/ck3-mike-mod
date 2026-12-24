@@ -1,0 +1,416 @@
+county,name_1901,owner_1901,unit_1901,local_1901,conf_1901,name_1929,owner_1929,unit_1929,local_1929,conf_1929,note
+c_BAL_east_amnok,Maoershan,CHN,Fengtian,Russian military occupation since 1900,medium,Linkiang,CHN,Fengtian,Zhang Xueliang (Fengtian clique),medium,Upper Yalu and Tianchi. The barony of Luzhou lies across the Yalu near Kanggye in Korea.
+c_BAL_east_jangryeong,Mopanshan,CHN,Jilin,Russian military occupation since 1900,medium,Panshih,CHN,Jilin,Zhang Xueliang (Fengtian clique),medium,"Panshi, Huadian and Huinan. Panshi became a county only in 1902."
+c_BAL_west_amnok,Tunghwa,CHN,Fengtian,Russian military occupation since 1900,high,Tunghwa,CHN,Fengtian,Zhang Xueliang (Fengtian clique),high,"Tonghua, Huanren, Kuandian and Ji'an on the Chinese bank of the Yalu."
+c_BAL_west_jangryeong,Hailungcheng,CHN,Fengtian,Russian military occupation since 1900,high,Hailung,CHN,Fengtian,Zhang Xueliang (Fengtian clique),high,"Hailong, Liuhe, Dongfeng and Qingyuan."
+c_BAL_changchun,Kwanchengtze,CHN,Jilin,Russian military occupation since 1900,high,Changchun,CHN,Jilin,Zhang Xueliang (Fengtian clique),high,In 1929 Changchun was also the northern end of the Japanese South Manchuria Railway zone.
+c_BAL_fuzhou,Changtu,CHN,Fengtian,Russian military occupation since 1900,high,Szepingkai,CHN,Fengtian,Zhang Xueliang (Fengtian clique),high,"Changtu, Lishu and Siping."
+c_BAL_xinzhou,Itungchow,CHN,Jilin,Russian military occupation since 1900,medium,Itung,CHN,Jilin,Zhang Xueliang (Fengtian clique),medium,Yitong.
+c_BAL_yizhou,Nungan,CHN,Jilin,Russian military occupation since 1900,high,Nungan,CHN,Jilin,Zhang Xueliang (Fengtian clique),high,Nong'an.
+c_BAL_makhil,Harbin,CHN,Jilin,Russian military occupation since 1900,high,Harbin,CHN,Jilin,Harbin Special District and Zhang Xueliang,high,"South bank of the Sungari with Harbin, Acheng, Shuangcheng and Wuchang. Harbin was founded by the Chinese Eastern Railway in 1898. In 1929 the railway settlements formed a Special District apart from Jilin."
+c_BAL_sokju,Kirin,CHN,Jilin,Russian military occupation since 1900,high,Kirin,CHN,Jilin,Zhang Xueliang (Fengtian clique),high,Jilin city (Yongji).
+c_BAL_west_makhil,Petuna,CHN,Jilin,Russian military occupation since 1900,high,Fuyu,CHN,Jilin,Zhang Xueliang (Fengtian clique),high,Between the two arms of the Sungari.
+c_BAL_dongju,Paitsaokow,CHN,Jilin,Russian military occupation since 1900,low,Wangtsing,CHN,Jilin,Zhang Xueliang (Fengtian clique),medium,Wangqing and Lake Jingpo. Wangqing became a county about 1910.
+c_BAL_east_hyeondeok,Chientao,CHN,Jilin,Russian military occupation since 1900,medium,Yenki,CHN,Jilin,Zhang Xueliang with Japanese consular police,high,"Yanji and Helong, the Gando of the Korean claim. Mostly Korean settlers. Japan recognised Chinese sovereignty in September 1909 and kept consular police there in 1929."
+c_BAL_west_hyeondeok,Tunhwa,CHN,Jilin,Russian military occupation since 1900,high,Tunhwa,CHN,Jilin,Zhang Xueliang (Fengtian clique),high,Dunhua and the upper Sungari with the Jiapigou gold field.
+c_BAL_yeongju,Hurka Valley,CHN,Jilin,Russian military occupation since 1900,low,Hurka Valley,CHN,Jilin,Zhang Xueliang (Fengtian clique),low,Lower Mudan (Hurka) valley around modern Linkou. No town of note on either date.
+c_BAL_yongcheon,Ninguta,CHN,Jilin,Russian military occupation since 1900,high,Ninguta,CHN,Jilin,Zhang Xueliang (Fengtian clique),high,Ning'an and Mudanjiang.
+c_BAL_fengzhou,Songjin,KOR,North Hamgyong,,high,Joshin,JPN,Chosen,,high,"Kilchu, Songjin and the hills toward Kapsan. Songjin opened as a port in 1899. Province: North Hamgyong. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading."
+c_BAL_namhae,Hamhung,KOR,South Hamgyong,,high,Kanko,JPN,Chosen,,high,Hamhung and Pukchong. Province: South Hamgyong. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_BAL_northyongwon,Hunchun,CHN,Jilin,Russian military occupation since 1900,high,Hunchun,CHN,Jilin,Zhang Xueliang (Fengtian clique),high,Hunchun and Tumen. The coastal barony around Posyet was Russian and later Soviet.
+c_BAL_southyongwon,Kyongsong,KOR,North Hamgyong,,high,Kyojo,JPN,Chosen,,high,Right bank of the lower Tumen down to Kyongsong and Chongjin. Seishin (Chongjin) opened as a port in 1908. Province: North Hamgyong. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_LIAO_diezhou,Antung,CHN,Fengtian,Russian military occupation since 1900,high,Antung,CHN,Fengtian,Zhang Xueliang (Fengtian clique),high,"Xiuyan, Zhuanghe and Dandong. In 1929 Antung had a Japanese railway settlement."
+c_LIAO_guidezhou,Fushun,CHN,Fengtian,Russian military occupation since 1900,high,Fushun,CHN,Fengtian,Zhang Xueliang (Fengtian clique),high,"Fushun, Benxi and Fengcheng. In 1929 the Fushun mines were run by the South Manchuria Railway."
+c_LIAO_shenyang,Mukden,CHN,Fengtian,Russian military occupation since 1900,high,Mukden,CHN,Fengtian,Zhang Xueliang (Fengtian clique),high,"Shenyang, Liaoyang, Haicheng and the port of Newchwang. A Japanese railway zone crossed it in 1929."
+c_LIAO_yinzhou,Tiehling,CHN,Fengtian,Russian military occupation since 1900,high,Tiehling,CHN,Fengtian,Zhang Xueliang (Fengtian clique),high,Tieling and Kaiyuan.
+c_LIAO_zhenzhou,Port Arthur,RUS,Kwantung Oblast,Admiral Alekseev,medium,Dairen,JPN,Kwantung Leased Territory,Kwantung governor and Kwantung Army,medium,"The south (Port Arthur, Dalny, Pikou) was leased to Russia in March 1898 and passed to Japan in 1905. The north (Gaizhou, Wafangdian) stayed Chinese, in 1901 under Russian occupation. About half the county each way, so the leased towns decide."
+c_LIAO_dalian,Dalai Nor,CHN,Inner Mongolia,Juu Uda League princes,medium,Kingpeng,CHN,Rehe,Tang Yulin (Fengtian clique),medium,"Keshigten banner of the Juu Uda League around the Dalai lake, not the port of Dalian."
+c_LIAO_heicaoan,Jarut,CHN,Inner Mongolia,Juu Uda League princes,medium,Lupeh,CHN,Rehe,Tang Yulin (Fengtian clique),medium,Jarud and Ar Khorchin banners of the Juu Uda League.
+c_LIAO_linhuang,East Barin,CHN,Inner Mongolia,Juu Uda League princes,medium,Lintung,CHN,Rehe,Tang Yulin (Fengtian clique),medium,Baarin Left banner of the Juu Uda League.
+c_LIAO_longhuazhou,Naiman,CHN,Inner Mongolia,Juu Uda League princes,medium,Kailu,CHN,Rehe,Tang Yulin (Fengtian clique),high,Naiman and Ongniud Left land of the Juu Uda League.
+c_LIAO_raozhou,West Barin,CHN,Inner Mongolia,Juu Uda League princes,medium,Linsi,CHN,Rehe,Tang Yulin (Fengtian clique),high,Baarin Right banner of the Juu Uda League. Linxi opened in 1908.
+c_LIAO_ulagaian,West Ujumchin,CHN,Inner Mongolia,Silingol League princes,medium,West Ujumchin,CHN,Chahar,Silingol princes under Yang Aiyuan (Shanxi),medium,Ujumchin banners of the Silingol League.
+c_LIAO_changchun,Chengkiatun,CHN,Inner Mongolia,Jerim League princes,medium,Liaoyuan,CHN,Fengtian,Zhang Xueliang (Fengtian clique),medium,"Khorchin and Gorlos pastures of the Jerim League, later Shuangliao, Changling and Da'an."
+c_LIAO_horqinan,Darkhan Khorchin,CHN,Inner Mongolia,Jerim League princes,medium,Tungliao,CHN,Fengtian,Zhang Xueliang (Fengtian clique),high,Khorchin Left Middle banner of the Jerim League. Tongliao was laid out from 1912.
+c_LIAO_ningzhou,Khorchin Right Front,CHN,Inner Mongolia,Jerim League princes,medium,Taonan,CHN,Fengtian,Zhang Xueliang (Fengtian clique),high,Jerim League. Taonan prefecture was founded in 1904.
+c_LIAO_taizhou,Jalait,CHN,Inner Mongolia,Jerim League princes,medium,Tailai,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),medium,"Jalaid banner of the Jerim League, later Tailai and Zhendong."
+c_LIAO_wuzhou,Kangping,CHN,Fengtian,Russian military occupation since 1900,high,Kangping,CHN,Fengtian,Zhang Xueliang (Fengtian clique),high,"Kangping, Faku, Zhangwu and the Kulun banner."
+c_BAL_heuksu_anwon,Samarga,RUS,Primorskaya Oblast,,medium,Samarga,RUS,Russian SFSR,,medium,Coast at the mouth of the Samarga. Ceded by China in 1860. In 1929 part of the Far Eastern Krai formed in January 1926.
+c_BAL_ningzhou,Iman,RUS,Primorskaya Oblast,,high,Iman,RUS,Russian SFSR,,high,"Iman, now Dalnerechensk. Ceded by China in 1860. In 1929 part of the Far Eastern Krai formed in January 1926."
+c_BAL_north_anwon,Bikin,RUS,Primorskaya Oblast,,medium,Bikin,RUS,Russian SFSR,,medium,Bikin and Khor valleys east of the Ussuri. Ceded by China in 1860. In 1929 part of the Far Eastern Krai formed in January 1926.
+c_BAL_supin,Spasskoye,RUS,Primorskaya Oblast,,high,Spassk,RUS,Russian SFSR,,high,East of Lake Khanka. Ceded by China in 1860. In 1929 part of the Far Eastern Krai formed in January 1926.
+c_BAL_delizhen,Fangchengpao,CHN,Jilin,Russian military occupation since 1900,low,Fangcheng,CHN,Jilin,Zhang Xueliang (Fengtian clique),medium,South bank of the Sungari around Fangzheng.
+c_BAL_huligai,Sansing,CHN,Jilin,Russian military occupation since 1900,high,Ilan,CHN,Jilin,Zhang Xueliang (Fengtian clique),high,Yilan (Sanxing) and Boli.
+c_BAL_west_cheolli,Tatung (Sungari),CHN,Heilongjiang,Russian military occupation since 1900,low,Tungho,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),medium,North bank of the Sungari. The county was founded about 1905 as Datong and renamed Tonghe in 1914. The 1901 name is slightly early.
+c_BAL_dongpyeong_yizhou,Hulin,CHN,Jilin,Russian military occupation since 1900,medium,Hulin,CHN,Jilin,Zhang Xueliang (Fengtian clique),high,West bank of the Ussuri north of Lake Khanka.
+c_BAL_jixi,Mulin,CHN,Jilin,Russian military occupation since 1900,medium,Mishan,CHN,Jilin,Zhang Xueliang (Fengtian clique),medium,"Muling, Jixi and Mishan west of Lake Khanka."
+c_BAL_central_hoewon,Lahasusu,CHN,Jilin,Russian military occupation since 1900,high,Tungkiang,CHN,Jilin,Zhang Xueliang (Fengtian clique),high,Mouth of the Sungari.
+c_BAL_dazhou,Tangyuan,CHN,Heilongjiang,Russian military occupation since 1900,low,Tangyuan,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),medium,North bank of the lower Sungari with Suibin and Luobei. Tangyuan became a county about 1905.
+c_BAL_east_hoewon,Noro,CHN,Jilin,Russian military occupation since 1900,low,Jaoho,CHN,Jilin,Zhang Xueliang (Fengtian clique),medium,Naoli river and Raohe west of the Ussuri. The smaller eastern barony lies on the Russian bank.
+c_BAL_ilanshan,Kwanyinshan,CHN,Heilongjiang,Russian military occupation since 1900,low,Lopei,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),medium,Gold fields by the Amur below the Lesser Khingan.
+c_BAL_south_hoewon,Kiamusu,CHN,Jilin,Russian military occupation since 1900,medium,Kiamusze,CHN,Jilin,Zhang Xueliang (Fengtian clique),high,"Jiamusi, Huachuan and Fujin."
+c_BAL_anbyeon,Olga,RUS,Primorskaya Oblast,,medium,Olga,RUS,Russian SFSR,,medium,Olga Bay and Tetyukhe on the coast. Ceded by China in 1860. In 1929 part of the Far Eastern Krai formed in January 1926.
+c_BAL_jeongni,Vladivostok,RUS,Primorskaya Oblast,,high,Vladivostok,RUS,Russian SFSR,,high,"Vladivostok, Shkotovo and Suchan. Ceded by China in 1860. In 1929 part of the Far Eastern Krai formed in January 1926."
+c_BAL_north_anbyeon,Terney Bay,RUS,Primorskaya Oblast,,medium,Ternei,RUS,Russian SFSR,,medium,Sikhote-Alin coast. Ceded by China in 1860. In 1929 part of the Far Eastern Krai formed in January 1926.
+c_BAL_solbin,Nikolskoye,RUS,Primorskaya Oblast,,high,Nikolsk-Ussuriisk,RUS,Russian SFSR,,high,Modern Ussuriysk and the plain south of Lake Khanka. Ceded by China in 1860. In 1929 part of the Far Eastern Krai formed in January 1926.
+c_LIAO_dading,Chihfeng,CHN,Zhili,,high,Chihfeng,CHN,Rehe,Tang Yulin (Fengtian clique),high,"Chifeng, Pingquan and Ningcheng."
+c_liao_fengzhou,Ongniut,CHN,Inner Mongolia,Juu Uda League princes,medium,Wutan,CHN,Rehe,Tang Yulin (Fengtian clique),medium,Ongniud banner of the Juu Uda League.
+c_lxj_yuyidong,Weichang,CHN,Zhili,,high,Weichang,CHN,Rehe,Tang Yulin (Fengtian clique),high,Former imperial hunting park.
+c_lzj_chengde,Jehol,CHN,Zhili,,high,Jehol,CHN,Rehe,Tang Yulin (Fengtian clique),high,Chengde with the summer palace.
+c_lzj_chengdexi,Fengning,CHN,Zhili,,medium,Fengning,CHN,Rehe,Tang Yulin (Fengtian clique),medium,Fengning and Luanping.
+c_woye,Aohan,CHN,Inner Mongolia,Juu Uda League princes,medium,Kienping,CHN,Rehe,Tang Yulin (Fengtian clique),high,Aohan banner of the Juu Uda League. Jianping became a county in 1903.
+c_LIAO_chaoyang,Chaoyang,CHN,Zhili,,high,Chaoyang,CHN,Rehe,Tang Yulin (Fengtian clique),high,Chaoyang and Fuxin.
+c_LIAO_jinzhou,Chinchow,CHN,Fengtian,Russian military occupation since 1900,high,Chinchow,CHN,Fengtian,Zhang Xueliang (Fengtian clique),high,Jinzhou. Russia held the railway here from September 1900 until 1902.
+c_LIAO_liaozhou,Sinminting,CHN,Fengtian,Russian military occupation since 1900,high,Sinmin,CHN,Fengtian,Zhang Xueliang (Fengtian clique),high,Xinmin west of the Liao.
+c_LIAO_xianzhou,Kwangning,CHN,Fengtian,Russian military occupation since 1900,high,Pehchen,CHN,Fengtian,Zhang Xueliang (Fengtian clique),high,"Guangning, renamed Beizhen in 1914."
+c_lnj_liaoxi,Shanhaikwan,CHN,Zhili,Allied occupation force,high,Shanhaikwan,CHN,Hebei,Shang Zhen (Shanxi) with a Fengtian garrison,medium,"Yongping, Qinhuangdao and Shanhaiguan. In January 1901 British, Russian, Japanese, French, German and Italian troops held the forts and the gate. Zhili was renamed Hebei in June 1928."
+c_lnj_liaoxibei,Kienchang,CHN,Zhili,,high,Lingyuan,CHN,Rehe,Tang Yulin (Fengtian clique),high,"Jianchang county, renamed Lingyuan in 1914."
+c_lxj_huanzhou,Dolonnor,CHN,Zhili,,medium,Dolonnor,CHN,Chahar,Yang Aiyuan (Shanxi clique),medium,Duolun. Under Zhili's Koubei circuit in 1901.
+c_lxj_yangchengzhou,Tushihkow,CHN,Zhili,,medium,Kuyuan,CHN,Chahar,Yang Aiyuan (Shanxi clique),medium,"Guyuan and Dushikou outside the Great Wall, amid Chahar banner pasture."
+c_SW_ergunia,Jilalin,CHN,Heilongjiang,Russian military occupation since 1900,medium,Shihwei,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),medium,Right bank of the Argun with the frontier posts of Shiwei and Qiqian.
+c_SW_hailar,Yakoshih,CHN,Heilongjiang,Russian military occupation since 1900,medium,Yakoshih,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),medium,North side of the upper Hailar river and the upper Gen.
+c_SW_heiergun,Moho,CHN,Heilongjiang,Russian military occupation since 1900,high,Moho,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),high,Mohe gold fields at the northern tip of China.
+c_SW_mengwuo,Ilkhuri Alin,CHN,Heilongjiang,Russian military occupation since 1900,low,Ilkhuri Alin,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),low,"Forest between Mohe and the Huma river, opposite Albazin. Almost empty."
+c_SW_pibeihe,Genho,CHN,Heilongjiang,Russian military occupation since 1900,medium,Three Rivers,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),medium,Between the Argun and the Hailar. In 1929 many Russian emigrants lived in the Three Rivers district.
+c_SW_dongcheziguo,East Ujumchin,CHN,Inner Mongolia,Silingol League princes,medium,East Ujumchin,CHN,Chahar,Silingol princes under Yang Aiyuan (Shanxi),medium,East Ujumchin banner of the Silingol League on the Khalkha frontier.
+c_SW_hongxingan,Solun,CHN,Inner Mongolia,Jerim League princes,low,Solun,CHN,Fengtian,Zhang Xueliang (Fengtian clique),low,Upper Tao'er in the Khorchin Right banners. A reclamation army under Mukden settled here from 1928.
+c_SW_hulunbuir,Hailar,CHN,Heilongjiang,Russian military occupation since 1900,high,Hailar,CHN,Heilongjiang,Zhang Xueliang with a Barga deputy office,high,Hulunbuir with Hailar. Autonomy ended in 1920. A Barga rising led by Merse broke out in August 1928 and was settled with Mukden.
+c_SW_zhongcheziguo,Tamsag Bulak,CHN,Outer Mongolia,Setsen Khan Aimag princes,medium,Tamsag Bulak,MNG,Khan Khentii Uul Aimag,,medium,South of the Khalkhin Gol and Lake Buir in the eastern tip of Khalkha. China still claimed Outer Mongolia in 1929.
+c_SW_heiheguo,Kumara,CHN,Heilongjiang,Russian military occupation since 1900,medium,Huma,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),medium,North side of the Huma river to the Amur.
+c_SW_lingxiguo,Huma Valley,CHN,Heilongjiang,Russian military occupation since 1900,low,Huma Valley,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),low,South side of the Huma river. Oroqen hunting ground.
+c_SW_powoguo,Upper Nonni,CHN,Heilongjiang,Russian military occupation since 1900,low,Upper Nonni,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),low,Between the Gan and the headwaters of the Nen. Oroqen hunting ground.
+c_SW_damoguo,Mergen,CHN,Heilongjiang,Russian military occupation since 1900,high,Nunkiang,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),high,Nenjiang.
+c_SW_heilonghean,Aigun,CHN,Heilongjiang,Russian military occupation since 1900,high,Taheiho,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),high,Right bank of the Amur opposite Blagoveshchensk. Aigun was burnt in August 1900.
+c_SW_puyuzhou,Uyun Kholdongi,CHN,Heilongjiang,Russian military occupation since 1900,low,Lungchen,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),medium,"Bei'an, Kedong and the volcanoes of Wudalianchi."
+c_SW_shanbeiguo,Nemor,CHN,Heilongjiang,Russian military occupation since 1900,low,Noho,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),high,Nehe on the Nemor river.
+c_SW_huangtouguo,Butha,CHN,Heilongjiang,Russian military occupation since 1900,medium,Puhsi,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),medium,"Right bank of the Nen around Nirji (Buxi), seat of the Butha banners."
+c_SW_luotuoguo,Chalantun,CHN,Heilongjiang,Russian military occupation since 1900,medium,Chalantun,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),medium,Zhalantun on the Chinese Eastern Railway and the Yalu river of the Nen.
+c_SW_nabeiguo,Arun,CHN,Heilongjiang,Russian military occupation since 1900,low,Arun,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),low,Arun river and Gannan west of the Nen.
+c_SW_xinghuangtou,Gan River,CHN,Heilongjiang,Russian military occupation since 1900,low,Gan River,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),low,South side of the Gan river. Forest.
+c_SW_xingnabei,Nomin,CHN,Heilongjiang,Russian military occupation since 1900,low,Nomin,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),low,Nuomin river on the east slope of the Greater Khingan.
+c_SW_dongruzhe,Anta,CHN,Heilongjiang,Russian military occupation since 1900,medium,Anta,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),high,"Anda on the Chinese Eastern Railway, partly Dorbod banner land in 1901."
+c_SW_jiqin_hari,Tsitsihar,CHN,Heilongjiang,Russian military occupation since 1900,high,Tsitsihar,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),high,"Qiqihar, seat of the province, and the Dorbod banner."
+c_SW_ruzhejiang,Gorlos Rear Banner,CHN,Inner Mongolia,Jerim League princes,medium,Chaochow,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),high,Zhaozhou and Zhaoyuan north of the Sungari bend.
+c_SW_fancao,Bayansusu,CHN,Heilongjiang,Russian military occupation since 1900,high,Payen,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),high,Bayan and Mulan north of the Sungari.
+c_SW_gonghejiang,Hulan,CHN,Heilongjiang,Russian military occupation since 1900,high,Hulan,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),high,Hulan and Suihua north of Harbin.
+c_SW_heilonglin,Hsunho,CHN,Heilongjiang,Russian military occupation since 1900,low,Wuyun,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),low,Right bank of the Amur between Aigun and the Lesser Khingan.
+c_SW_lupingyuan,Tiehshanpao,CHN,Heilongjiang,Russian military occupation since 1900,medium,Tiehli,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),medium,Tieli and Suiling.
+c_SW_suihua,Tangwang,CHN,Heilongjiang,Russian military occupation since 1900,low,Tangwang,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),low,"Tangwang river forest around modern Yichun, not the town of Suihua."
+c_cheongju,Chongju,KOR,North Chungchong,,high,Seishu,JPN,Chosen,,high,Province: North Chungchong. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_chungju,Chungju,KOR,North Chungchong,,high,Chushu,JPN,Chosen,,high,Province: North Chungchong. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_gongju,Kongju,KOR,South Chungchong,,high,Koshu,JPN,Chosen,,high,Seat of the province until 1932. Province: South Chungchong. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_hongju,Hongju,KOR,South Chungchong,,high,Kojo (Chusei),JPN,Chosen,,high,Hongju was joined to Kyolsong as Hongsong in 1914 (Japanese Kojo). Province: South Chungchong. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_jeonju,Chonju,KOR,North Cholla,,high,Zenshu,JPN,Chosen,,high,Kunsan was its open port from 1899. Province: North Cholla. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_jillye,Kumsan,KOR,North Cholla,,high,Kinzan,JPN,Chosen,,high,"Chillye is modern Kumsan, then in North Cholla, with Muju. Province: North Cholla. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading."
+c_namwon,Namwon,KOR,North Cholla,,high,Nangen,JPN,Chosen,,high,Province: North Cholla. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_boseong,Sunchon,KOR,South Cholla,,high,Junten,JPN,Chosen,,high,Posong and Sunchon. Province: South Cholla. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_jangheung,Changhung,KOR,South Cholla,,high,Choko,JPN,Chosen,,high,Changhung and Chindo. Province: South Cholla. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_naju,Mokpo,KOR,South Cholla,,high,Moppo,JPN,Chosen,,high,"Naju, Yongam and the provincial capital Kwangju. The treaty port Mokpo opened in 1897 and was the name atlases showed. Province: South Cholla. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading."
+c_tamna,Quelpart,KOR,South Cholla,,high,Saishu,JPN,Chosen,,high,Cheju island. A rising against Catholic converts broke out later in 1901. Province: South Cholla. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_seogyeong,Pyeng-yang,KOR,South Pyongan,,high,Heijo,JPN,Chosen,,high,With the open port Chinnampo. Province: South Pyongan. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_seongju,Songchon,KOR,South Pyongan,,high,Seisen,JPN,Chosen,,high,Province: South Pyongan. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_yeongwon,Yongwon,KOR,South Pyongan,,high,Neien,JPN,Chosen,,high,"Yongwon, Tokchon and Maengsan. Province: South Pyongan. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading."
+c_gaeseong,Songdo,KOR,Kyonggi,,high,Kaijo,JPN,Chosen,,high,Kaesong and Kanghwa. Province: Kyonggi. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_gokju,Koksan,KOR,Hwanghae,,high,Kokuzan,JPN,Chosen,,high,Province: Hwanghae. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_pyeongju,Pyongsan,KOR,Hwanghae,,high,Heizan,JPN,Chosen,,high,Province: Hwanghae. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_dangseong,Suwon,KOR,Kyonggi,,high,Suigen,JPN,Chosen,,high,"Namyang, Suwon and Ansong. Province: Kyonggi. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading."
+c_gwangju,Kwangju,KOR,Kyonggi,,high,Koshu (Keiki),JPN,Chosen,,high,"Kwangju near Seoul, not the Cholla city. Keiki is Japanese for Kyonggi. Province: Kyonggi. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading."
+c_yangju,Seoul,KOR,Kyonggi,,high,Keijo,JPN,Chosen,,high,Yangju is medieval Seoul. Seat of the Korean emperor in 1901 and of the Japanese governor-general in 1929. Province: Kyonggi. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_chunju,Chunchon,KOR,Kangwon,,high,Shunsen,JPN,Chosen,,high,Province: Kangwon. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_dongju,Chorwon,KOR,Kangwon,,high,Tetsugen,JPN,Chosen,,high,Province: Kangwon. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_gyoju,Hoeyang,KOR,Kangwon,,high,Waiyo,JPN,Chosen,,high,Province: Kangwon. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_inje,Inje,KOR,Kangwon,,high,Rintei,JPN,Chosen,,high,Province: Kangwon. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_haeju,Haeju,KOR,Hwanghae,,high,Kaishu,JPN,Chosen,,high,Province: Hwanghae. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_hwangju,Hwangju,KOR,Hwanghae,,high,Shariin,JPN,Chosen,,high,The railway town Sariwon (Shariin) outgrew Hwangju after 1905. Province: Hwanghae. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_pungju,Changyon,KOR,Hwanghae,,high,Choen,JPN,Chosen,,high,Province: Hwanghae. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_gwiju,Sonchon,KOR,North Pyongan,,high,Sensen,JPN,Chosen,,high,"Kusong, Sonchon and Kasan. Province: North Pyongan. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading."
+c_jangjeong,Sakchu,KOR,North Pyongan,,high,Sakushu,JPN,Chosen,,high,Sakchu and the Yalu bank upstream of Uiju. The American Unsan gold concession lay nearby. Province: North Pyongan. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_taeju,Yongbyon,KOR,North Pyongan,,high,Neihen,JPN,Chosen,,high,Province: North Pyongan. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_uiju,Wiju,KOR,North Pyongan,,high,Shingishu,JPN,Chosen,,high,"Wiju was the frontier town. Shingishu, built for the railway from 1904, became the seat of the province. Province: North Pyongan. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading."
+c_deungju,Wonsan,KOR,South Hamgyong,,high,Gensan,JPN,Chosen,,high,Wonsan was a treaty port from 1880. Province: South Hamgyong. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_goseong,Kosong,KOR,Kangwon,,high,Kojo,JPN,Chosen,,high,With the Diamond Mountains. Province: Kangwon. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_myeongju,Kangnung,KOR,Kangwon,,high,Koryo,JPN,Chosen,,high,Province: Kangwon. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_ulleong,Dagelet Island,KOR,Kangwon,,high,Utsuryo Island,JPN,Chosen,,high,Imperial Ordinance 41 of October 1900 made Ullung a county of Kangwon. Moved to North Kyongsang later. No county stands for the Liancourt Rocks. Province: Kangwon. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_wonju,Wonju,KOR,Kangwon,,high,Genshu,JPN,Chosen,,high,Province: Kangwon. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_andong,Andong,KOR,North Kyongsang,,high,Anto,JPN,Chosen,,high,Province: North Kyongsang. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_gyeongju,Kyongju,KOR,North Kyongsang,,high,Keishu,JPN,Chosen,,high,Province: North Kyongsang. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_ilseon,Taiku,KOR,North Kyongsang,,high,Taikyu,JPN,Chosen,,high,"Ilson, Kumchon and Yongchon around the provincial capital Taegu. Province: North Kyongsang. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading."
+c_sangju,Sangju,KOR,North Kyongsang,,high,Shoshu,JPN,Chosen,,high,Province: North Kyongsang. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_guemju,Masampo,KOR,South Kyongsang,,high,Masan,JPN,Chosen,,high,"Kimhae and the open port Masampo, where Russia and Japan competed for land in 1899 and 1900. Province: South Kyongsang. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading."
+c_hamyang,Hamyang,KOR,South Kyongsang,,high,Kanyo,JPN,Chosen,,high,Province: South Kyongsang. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_jinju,Chinju,KOR,South Kyongsang,,high,Shinshu,JPN,Chosen,,high,Seat of South Kyongsang until 1925. Province: South Kyongsang. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading.
+c_ulju,Fusan,KOR,South Kyongsang,,high,Fusan,JPN,Chosen,,high,"Ulsan, Kijang and Miryang around the port of Pusan, seat of the province from 1925. Province: South Kyongsang. Annexed by Japan on 29 August 1910. The 1929 name is the official Japanese reading."
+c_hitachi,Mito,JPN,Ibaraki Prefecture,,high,Mito,JPN,Ibaraki Prefecture,,high,Hitachi province.
+c_kazusa,Kisarazu,JPN,Chiba Prefecture,,high,Kisarazu,JPN,Chiba Prefecture,,high,Kazusa and Awa on the Boso peninsula.
+c_shimosa,Chiba,JPN,Chiba Prefecture,,high,Chiba,JPN,Chiba Prefecture,,high,Shimosa province.
+c_shimotsuke,Utsunomiya,JPN,Tochigi Prefecture,,high,Utsunomiya,JPN,Tochigi Prefecture,,high,Shimotsuke province.
+c_echigo,Niigata,JPN,Niigata Prefecture,,high,Niigata,JPN,Niigata Prefecture,,high,Echigo and Sado.
+c_echizen,Fukui,JPN,Fukui Prefecture,,high,Fukui,JPN,Fukui Prefecture,,high,Echizen and Wakasa.
+c_etchu,Toyama,JPN,Toyama Prefecture,,high,Toyama,JPN,Toyama Prefecture,,high,Etchu province.
+c_kaga,Kanazawa,JPN,Ishikawa Prefecture,,high,Kanazawa,JPN,Ishikawa Prefecture,,high,Kaga province.
+c_noto,Nanao,JPN,Ishikawa Prefecture,,high,Nanao,JPN,Ishikawa Prefecture,,high,Noto peninsula.
+c_ise,Tsu,JPN,Mie Prefecture,,high,Tsu,JPN,Mie Prefecture,,high,"Ise, Iga and Shima."
+c_mikawa,Toyohashi,JPN,Aichi Prefecture,,high,Toyohashi,JPN,Aichi Prefecture,,high,Mikawa province. Toyohashi became a city in 1906.
+c_owari,Nagoya,JPN,Aichi Prefecture,,high,Nagoya,JPN,Aichi Prefecture,,high,Owari province.
+c_suruga,Shizuoka,JPN,Shizuoka Prefecture,,high,Shizuoka,JPN,Shizuoka Prefecture,,high,Suruga province.
+c_totomi,Hamamatsu,JPN,Shizuoka Prefecture,,high,Hamamatsu,JPN,Shizuoka Prefecture,,high,Totomi province.
+c_hida,Takayama,JPN,Gifu Prefecture,,high,Takayama,JPN,Gifu Prefecture,,high,Hida province.
+c_kai,Kofu,JPN,Yamanashi Prefecture,,high,Kofu,JPN,Yamanashi Prefecture,,high,Kai province.
+c_mino,Gifu,JPN,Gifu Prefecture,,high,Gifu,JPN,Gifu Prefecture,,high,Mino province.
+c_omi,Otsu,JPN,Shiga Prefecture,,high,Otsu,JPN,Shiga Prefecture,,high,Omi province.
+c_shinano,Nagano,JPN,Nagano Prefecture,,high,Nagano,JPN,Nagano Prefecture,,high,Shinano province.
+c_izu,Shimoda,JPN,Shizuoka Prefecture,,high,Shimoda,JPN,Shizuoka Prefecture,,high,Izu peninsula. The Izu islands belonged to Tokyo.
+c_kozuke,Maebashi,JPN,Gunma Prefecture,,high,Maebashi,JPN,Gunma Prefecture,,high,Kozuke province.
+c_musashi,Tokyo,JPN,Tokyo Prefecture,,high,Tokyo,JPN,Tokyo Prefecture,,high,Musashi province. Its north formed Saitama prefecture.
+c_sagami,Yokohama,JPN,Kanagawa Prefecture,,high,Yokohama,JPN,Kanagawa Prefecture,,high,Sagami province. Yokohama itself stood just over the old Musashi border but was the seat of the prefecture.
+c_bungo,Oita,JPN,Oita Prefecture,,high,Oita,JPN,Oita Prefecture,,high,Bungo province.
+c_buzen,Kokura,JPN,Fukuoka Prefecture,,high,Kokura,JPN,Fukuoka Prefecture,,high,Buzen province. Its south around Usa lay in Oita prefecture.
+c_chikugo,Kurume,JPN,Fukuoka Prefecture,,high,Kurume,JPN,Fukuoka Prefecture,,high,Chikugo province.
+c_chikuzen,Fukuoka,JPN,Fukuoka Prefecture,,high,Fukuoka,JPN,Fukuoka Prefecture,,high,Chikuzen province with Hakata.
+c_hizen,Nagasaki,JPN,Nagasaki Prefecture,,high,Nagasaki,JPN,Nagasaki Prefecture,,high,Hizen province with the Goto islands. Its east formed Saga prefecture.
+c_tsushima,Tsushima,JPN,Nagasaki Prefecture,,high,Tsushima,JPN,Nagasaki Prefecture,,high,"Tsushima island, main town Izuhara."
+c_higo,Kumamoto,JPN,Kumamoto Prefecture,,high,Kumamoto,JPN,Kumamoto Prefecture,,high,Higo province.
+c_hyuga,Miyazaki,JPN,Miyazaki Prefecture,,high,Miyazaki,JPN,Miyazaki Prefecture,,high,Hyuga province.
+c_osumi,Kanoya,JPN,Kagoshima Prefecture,,high,Kanoya,JPN,Kagoshima Prefecture,,high,Osumi province with Tanegashima.
+c_satsuma,Kagoshima,JPN,Kagoshima Prefecture,,high,Kagoshima,JPN,Kagoshima Prefecture,,high,Satsuma province.
+c_inaba,Tottori,JPN,Tottori Prefecture,,high,Tottori,JPN,Tottori Prefecture,,high,Inaba province.
+c_tajima,Toyooka,JPN,Hyogo Prefecture,,high,Toyooka,JPN,Hyogo Prefecture,,high,Tajima province.
+c_tanba,Fukuchiyama,JPN,Kyoto Prefecture,,high,Fukuchiyama,JPN,Kyoto Prefecture,,high,Tamba province. Its west (Hikami) lay in Hyogo.
+c_tango,Maizuru,JPN,Kyoto Prefecture,,high,Maizuru,JPN,Kyoto Prefecture,,high,Tango province. Maizuru naval district opened in October 1901.
+c_bitchu,Kurashiki,JPN,Okayama Prefecture,,high,Kurashiki,JPN,Okayama Prefecture,,high,Bitchu province.
+c_bizen,Okayama,JPN,Okayama Prefecture,,high,Okayama,JPN,Okayama Prefecture,,high,Bizen province.
+c_harima,Himeji,JPN,Hyogo Prefecture,,high,Himeji,JPN,Hyogo Prefecture,,high,Harima province.
+c_mimasaka,Tsuyama,JPN,Okayama Prefecture,,high,Tsuyama,JPN,Okayama Prefecture,,high,Mimasaka province.
+c_kawachi,Sakai,JPN,Osaka Prefecture,,high,Sakai,JPN,Osaka Prefecture,,high,Kawachi and Izumi.
+c_settsu,Osaka,JPN,Osaka Prefecture,,high,Osaka,JPN,Osaka Prefecture,,high,Settsu province. Its west with Kobe lay in Hyogo.
+c_yamashiro,Kyoto,JPN,Kyoto Prefecture,,high,Kyoto,JPN,Kyoto Prefecture,,high,Yamashiro province.
+c_yamato,Nara,JPN,Nara Prefecture,,high,Nara,JPN,Nara Prefecture,,high,Yamato province.
+c_awa,Tokushima,JPN,Tokushima Prefecture,,high,Tokushima,JPN,Tokushima Prefecture,,high,Awa province on Shikoku.
+c_awaji,Sumoto,JPN,Hyogo Prefecture,,high,Sumoto,JPN,Hyogo Prefecture,,high,Awaji island.
+c_iyo,Matsuyama,JPN,Ehime Prefecture,,high,Matsuyama,JPN,Ehime Prefecture,,high,Iyo province.
+c_kii,Wakayama,JPN,Wakayama Prefecture,,high,Wakayama,JPN,Wakayama Prefecture,,high,Kii province.
+c_sanuki,Takamatsu,JPN,Kagawa Prefecture,,high,Takamatsu,JPN,Kagawa Prefecture,,high,Sanuki province.
+c_tosa,Kochi,JPN,Kochi Prefecture,,high,Kochi,JPN,Kochi Prefecture,,high,Tosa province.
+c_hoki,Yonago,JPN,Tottori Prefecture,,high,Yonago,JPN,Tottori Prefecture,,high,Hoki province.
+c_iwami,Hamada,JPN,Shimane Prefecture,,high,Hamada,JPN,Shimane Prefecture,,high,Iwami province.
+c_izumo,Matsue,JPN,Shimane Prefecture,,high,Matsue,JPN,Shimane Prefecture,,high,Izumo province.
+c_oki,Oki Islands,JPN,Shimane Prefecture,,high,Oki Islands,JPN,Shimane Prefecture,,high,"Oki islands. Japan put the Liancourt Rocks under Oki in February 1905, but no county stands for them."
+c_aki,Hiroshima,JPN,Hiroshima Prefecture,,high,Hiroshima,JPN,Hiroshima Prefecture,,high,Aki province.
+c_bingo,Onomichi,JPN,Hiroshima Prefecture,,high,Onomichi,JPN,Hiroshima Prefecture,,high,Bingo province.
+c_nagato,Shimonoseki,JPN,Yamaguchi Prefecture,,high,Shimonoseki,JPN,Yamaguchi Prefecture,,high,Nagato province. The city was officially Akamagaseki until 1902 but atlases already used Shimonoseki.
+c_suo,Yamaguchi,JPN,Yamaguchi Prefecture,,high,Yamaguchi,JPN,Yamaguchi Prefecture,,high,Suo province.
+c_indrapura,Faifo,FRA,Annam,Emperor Thanh Thai,high,Faifo,FRA,Annam,Emperor Bao Dai under a regency,high,Quang Nam and Quang Ngai. Tourane was a French concession town.
+c_ma_linh,Dong-Hoi,FRA,Annam,Emperor Thanh Thai,high,Dong-Hoi,FRA,Annam,Emperor Bao Dai under a regency,high,Quang Binh and Vinh Linh.
+c_simhapura,Hué,FRA,Annam,Emperor Thanh Thai,high,Hué,FRA,Annam,Emperor Bao Dai under a regency,high,Seat of the emperor.
+c_kauthara,Nha-Trang,FRA,Annam,Emperor Thanh Thai,high,Nha-Trang,FRA,Annam,Emperor Bao Dai under a regency,high,Khanh Hoa and Phu Yen.
+c_panduranga,Phan-Rang,FRA,Annam,Emperor Thanh Thai,high,Phan-Rang,FRA,Annam,Emperor Bao Dai under a regency,high,Ninh Thuan and Binh Thuan.
+c_vijaya,Qui-Nhon,FRA,Annam,Emperor Thanh Thai,high,Qui-Nhon,FRA,Annam,Emperor Bao Dai under a regency,high,Binh Dinh.
+c_canasha,Chaiyaphum,SIA,Monthon Nakhon Ratchasima,,high,Chaiyaphum,SIA,Monthon Nakhon Ratchasima,,high,Chaiyaphum and Phimai.
+c_ku_kaeo,Nongkhai,SIA,Monthon Udon,,high,Udon,SIA,Monthon Udon,,high,"Udon, Nong Khai and Loei. The 25 km zone closed to Siamese troops ran along the Mekong until 1904."
+c_muang_fa_daet,Khon Kaen,SIA,Monthon Udon,,medium,Khon Kaen,SIA,Monthon Udon,,medium,"Khon Kaen, Maha Sarakham and Kalasin. The east lay in Isan in 1901 and Nakhon Ratchasima in 1929."
+c_mukdahan,Sakon Nakhon,SIA,Monthon Udon,,high,Sakon Nakhon,SIA,Monthon Udon,,high,"Sakon Nakhon, Mukdahan and Bueng Kan."
+c_ubon_ratchathani,Ubon,SIA,Monthon Isan,,high,Ubon,SIA,Monthon Nakhon Ratchasima,,medium,Centre of the holy man rising of 1901 and 1902. Sources differ on whether Monthon Ubon was merged into Nakhon Ratchasima in the reform of 1925 to 1926 or only in 1932.
+c_salo_tai,Savannakhet,FRA,Laos,,high,Savannakhet,FRA,Laos,,high,"Savannakhet, Thakhek and Borikhan on the left bank."
+c_sanasomboon,Saravane,FRA,Laos,,high,Saravane,FRA,Laos,,high,Saravane and Attapeu.
+c_vien_chan,Vientiane,FRA,Laos,,high,Vientiane,FRA,Laos,,high,Vientiane and Xieng Khouang.
+c_angkor,Siemrap,SIA,Monthon Burapha,,high,Siem Reap,FRA,Cambodia,King Monivong,high,Siem Reap and Sisophon. Siamese until the treaty of 23 March 1907.
+c_dong_si_mahosot,Korat,SIA,Monthon Nakhon Ratchasima,,high,Korat,SIA,Monthon Nakhon Ratchasima,,high,"Khorat, Surin and Prachinburi."
+c_koh_ker,Melouprey,SIA,Monthon Isan,,low,Kompong Thom,FRA,Cambodia,King Monivong,high,"Koh Ker lay in Melouprey, Siamese until the convention of 13 February 1904. The smaller barony of Phnom Dek was already Cambodian."
+c_prea_vihear,Bassac,SIA,Monthon Isan,Ratsadanai of Champassak,high,Champassak,FRA,Laos,Chao Ratsadanai as governor,medium,"Right bank Champassak, Choam Khsant and Preah Vihear. Siamese until 1904. In 1929 Champassak was in Laos and the rest in Cambodia, while Sisaket stayed Siamese."
+c_sambhupura,Kompong Cham,FRA,Cambodia,King Norodom,high,Kompong Cham,FRA,Cambodia,King Monivong,high,Kompong Cham and the land east of the Tonle Sap.
+c_angkor_borey,Pnom-Penh,FRA,Cambodia,King Norodom,high,Pnom-Penh,FRA,Cambodia,King Monivong,high,"Phnom Penh, Takeo and Kampot."
+c_botum_sakor,Koh Kong,SIA,Monthon Prachinburi,,medium,Koh Kong,FRA,Cambodia,King Monivong,high,The Siamese province of Prachan Khiri Khet until 1904. The barony of Kompong Som was already Cambodian and the exact old line on the coast is not certain.
+c_mueang_phra_rot,Chantabun,SIA,Monthon Prachinburi,French garrison in Chantabun town,high,Chantaburi,SIA,Monthon Chanthaburi,,high,"Trat, Rayong, Chonburi and Chachoengsao. France garrisoned Chantabun town from 1893 until 9 January 1905 while Siam governed the province. Trat was French from December 1904 to 1907."
+c_pursat,Battambang,SIA,Monthon Burapha,Phraya Kathathon (Chhum),medium,Battambang,FRA,Cambodia,King Monivong,high,"Battambang and Sa Kaeo outweigh Pursat and Kompong Chhnang, which were already French Cambodia in 1901. Battambang passed to France in 1907. Sa Kaeo stayed Siamese."
+c_baigaur,Saigon,FRA,Cochinchina,,high,Saigon,FRA,Cochinchina,,high,"Saigon, Go Cong, My Tho and Baria."
+c_binh_dai,Ben-Tre,FRA,Cochinchina,,high,Ben-Tre,FRA,Cochinchina,,high,Ben Tre in the Mekong delta.
+c_ca_mau,Soctrang,FRA,Cochinchina,,high,Soctrang,FRA,Cochinchina,,high,"Ca Mau, Soc Trang and Rach Gia."
+c_pleiku,Kontum,FRA,Laos,,low,Pleiku,FRA,Annam,Emperor Bao Dai under a regency,high,Central highlands. Attached to Laos until the plateaus were moved to Annam in 1904 and 1905. In 1901 much of the Jarai land was not under French control.
+c_ratanakiri,Lomphat,FRA,Laos,,medium,Lomphat,FRA,Cambodia,King Monivong,medium,North-east Cambodia and western Darlac. Moved from Laos in 1904. The barony of Ea Sup went to Annam.
+c_stung_treng,Stung-Treng,FRA,Laos,,high,Stung-Treng,FRA,Cambodia,King Monivong,high,Stung Treng went from Laos to Cambodia in 1904. Sambor was always Cambodian and Pakse stayed in Laos.
+c_binh_long,Bien-Hoa,FRA,Cochinchina,,high,Bien-Hoa,FRA,Cochinchina,,high,Bien Hoa and Binh Long. The Mnong hills inland were barely controlled.
+c_kracheh_nokor,Kratie,FRA,Cambodia,King Norodom,medium,Kratie,FRA,Cambodia,King Monivong,medium,Kratie and western Mondulkiri. The barony of Tay Ninh was Cochinchina.
+c_vyadhapura,Prey-Veng,FRA,Cambodia,King Norodom,high,Prey-Veng,FRA,Cambodia,King Monivong,high,Prey Veng and Svay Rieng. The south around Cao Lanh was Cochinchina.
+c_PHI_butuan,Butuan,USA,Philippine Islands,US military government,medium,Butuan,USA,Philippine Islands,,high,Agusan. American troops held only a few coast towns of Mindanao in 1901. Ceded by Spain to the United States in 1898.
+c_PHI_calagan,Surigao,USA,Philippine Islands,US military government,high,Surigao,USA,Philippine Islands,,high,Ceded by Spain to the United States in 1898.
+c_PHI_mandaya,Davao,USA,Philippine Islands,US military government,medium,Davao,USA,Philippine Islands,,high,Davao Gulf and Mati. American garrison from December 1899. Ceded by Spain to the United States in 1898.
+c_PHI_sarangani,Sarangani,USA,Philippine Islands,Moro and Bilaan datus,medium,Sarangani,USA,Philippine Islands,,high,Ceded by Spain to the United States in 1898.
+c_PHI_cotabato,Malaybalay,USA,Philippine Islands,Bukidnon and Moro datus,medium,Malaybalay,USA,Philippine Islands,,high,Bukidnon and the upper Pulangi. No American post inland in 1901. Ceded by Spain to the United States in 1898.
+c_PHI_lanao,Marahui,USA,Philippine Islands,Maranao sultans and datus,medium,Dansalan,USA,Philippine Islands,,high,Lake Lanao. The Americans held Iligan on the coast from 1900 but not the lake until 1902 and 1903. Ceded by Spain to the United States in 1898.
+c_PHI_maguindanao,Cotabato,USA,Philippine Islands,Datu Piang and Datu Ali,high,Cotabato,USA,Philippine Islands,,high,American garrison at Cotabato from December 1899. Ceded by Spain to the United States in 1898.
+c_PHI_sulu,Jolo,USA,Philippine Islands,Sultan Jamalul Kiram II,high,Jolo,USA,Philippine Islands,,high,Sulu archipelago with Basilan and Tawi-Tawi. The Bates agreement of August 1899 kept the sultan's rule under American sovereignty. He gave up temporal power in 1915. Ceded by Spain to the United States in 1898.
+c_PHI_zamboanga,Zamboanga,USA,Philippine Islands,Datu Mandi,high,Zamboanga,USA,Philippine Islands,,high,American garrison from late 1899. Ceded by Spain to the United States in 1898.
+c_PHI_bool_and_cebu,Cebu,USA,Philippine Islands,US military government,high,Cebu,USA,Philippine Islands,,high,"Cebu, Bohol and Siquijor. Guerrillas under Maxilom and Samson fought on in 1901. Ceded by Spain to the United States in 1898."
+c_PHI_buglas,Bacolod,USA,Philippine Islands,Civil government of Negros,high,Bacolod,USA,Philippine Islands,,high,Negros had its own civil government under American military oversight from 1899. Ceded by Spain to the United States in 1898.
+c_PHI_panay,Iloilo,USA,Philippine Islands,US military government,high,Iloilo,USA,Philippine Islands,,high,Martin Delgado's guerrillas surrendered in February 1901. Ceded by Spain to the United States in 1898.
+c_PHI_samar,Catbalogan,USA,Philippine Islands,Vicente Lukban's guerrillas inland,medium,Catbalogan,USA,Philippine Islands,,high,American garrisons held only the main ports. Ceded by Spain to the United States in 1898.
+c_PHI_tandaya,Tacloban,USA,Philippine Islands,US military government,high,Tacloban,USA,Philippine Islands,,high,Leyte. Ceded by Spain to the United States in 1898.
+c_amis,Karenko,JPN,Taiwan,Indigenous peoples beyond the guard line,medium,Karenko,JPN,Taiwan,,high,East coast of Formosa (Hualien and Yilan). In 1901 the high mountains were still outside Japanese control. Prefectures were redrawn in November 1901 and 1920.
+c_hoanya,Taihoku,JPN,Taiwan,,high,Taihoku,JPN,Taiwan,,high,"North and west of Formosa (Taipei, Miaoli, Changhua)."
+c_siraya,Tainan,JPN,Taiwan,,high,Tainan,JPN,Taiwan,,high,"South-west of Formosa (Tainan, Takao, Pingtung)."
+c_PHI_cagayan_valley,Tuguegarao,USA,Philippine Islands,US military government,high,Tuguegarao,USA,Philippine Islands,,high,Ceded by Spain to the United States in 1898.
+c_PHI_kasiguranin,Baler,USA,Philippine Islands,Emilio Aguinaldo at Palanan,medium,Baler,USA,Philippine Islands,,high,Aguinaldo ran what was left of the Philippine Republic from Palanan from September 1900 until his capture on 23 March 1901. The registry has no id for the Republic. Ceded by Spain to the United States in 1898.
+c_PHI_igorot,Bontoc,USA,Philippine Islands,US military government,medium,Baguio,USA,Philippine Islands,,high,Cordillera. Baguio became the summer capital. Mountain Province existed in 1929. Ceded by Spain to the United States in 1898.
+c_PHI_ivatan,Aparri,USA,Philippine Islands,US military government,high,Aparri,USA,Philippine Islands,,high,Aparri and the Babuyan and Batanes islands. Ceded by Spain to the United States in 1898.
+c_PHI_pangasinan,Dagupan,USA,Philippine Islands,US military government,high,Dagupan,USA,Philippine Islands,,high,"Pangasinan, Zambales and northern Nueva Ecija. Ceded by Spain to the United States in 1898."
+c_PHI_samtoy,Vigan,USA,Philippine Islands,US military government,high,Vigan,USA,Philippine Islands,,high,Ilocos. Manuel Tinio's guerrillas surrendered in spring 1901. Ceded by Spain to the United States in 1898.
+c_PHI_south_palawan,Puerto Princesa,USA,Philippine Islands,Rufo Sandoval and Moro datus,low,Puerto Princesa,USA,Philippine Islands,,high,The Americans took Puerto Princesa only in May 1901. Until then a governor named by the Philippine Republic ran the north and Moro datus the south. Ceded by Spain to the United States in 1898.
+c_PHI_taytay,Taytay,USA,Philippine Islands,Rufo Sandoval,low,Taytay,USA,Philippine Islands,,high,"Northern Palawan, Cuyo and Calamianes under a governor of the Philippine Republic until 1901. Ceded by Spain to the United States in 1898."
+c_PHI_ibalong,Nueva Caceres,USA,Philippine Islands,US military government,high,Naga,USA,Philippine Islands,,high,Bicol peninsula. Ceded by Spain to the United States in 1898.
+c_PHI_kalilayan,Tayabas,USA,Philippine Islands,US military government,high,Tayabas,USA,Philippine Islands,,high,"Tayabas, eastern Laguna and Marinduque. A guerrilla stronghold in 1901. Ceded by Spain to the United States in 1898."
+c_PHI_ma-i,Calapan,USA,Philippine Islands,Filipino revolutionary local rule,low,Calapan,USA,Philippine Islands,,high,Mindoro. No lasting American garrison before mid 1901. Ceded by Spain to the United States in 1898.
+c_PHI_masbate,Masbate,USA,Philippine Islands,US military government,high,Masbate,USA,Philippine Islands,,high,"Masbate, Ticao and Romblon. Ceded by Spain to the United States in 1898."
+c_PHI_tondo,Manila,USA,Philippine Islands,General Arthur MacArthur,high,Manila,USA,Philippine Islands,,high,"Manila, Bulacan, Pampanga, Cavite and Batangas. Malvar's guerrillas held the Batangas hills. Ceded by Spain to the United States in 1898."
+c_IDO_galiyao,Alor,NLD,Timor,Rajas of Alor,high,Kalabahi,NLD,Timor,Rajas of Alor,high,"Lembata, Pantar and Alor."
+c_IDO_humba,Waingapoe,NLD,Timor,Rajas of Sumba,high,Waingapoe,NLD,Timor,Rajas of Sumba,high,Sumba and Savu. Inland Sumba was subdued after 1906.
+c_IDO_nusa_nipa,Larantoeka,NLD,Timor,Raja of Larantuka,high,Endeh,NLD,Timor,Rajas of Flores,high,Flores. The interior was subdued in 1907.
+c_IDO_barat_daya,Timorlaut,NLD,Amboina,,medium,Tanimbar,NLD,Moluccas,,high,"Wetar, Babar and Tanimbar. Little Dutch presence before about 1910."
+c_IDO_sonba_i,Koepang,NLD,Timor,Sonbai and other rajas,high,Koepang,NLD,Timor,Self-governing rajas,high,West Timor and Roti. Upland Sonbai resisted until 1906.
+c_IDO_wehale,Dilly,PRT,Portuguese Timor,Liurai chiefs,high,Dili,PRT,Portuguese Timor,,high,East Timor. The barony of Insana was Dutch. Noimuti was a Portuguese enclave until the exchange of 1916.
+c_SuMa_bacan,Batjan,NLD,Ternate,Sultan of Bacan,high,Batjan,NLD,Moluccas,Sultan of Bacan,high,"Bacan, Obi and south Halmahera."
+c_SuMa_ternate,Ternate,NLD,Ternate,Sultan of Ternate,high,Ternate,NLD,Moluccas,,high,North Halmahera with Ternate. The sultan was exiled in 1915 and a successor was installed later in 1929.
+c_SuMa_tidore,Tidore,NLD,Ternate,Sultan of Tidore,high,Tidore,NLD,Moluccas,,high,The sultan's seat stood empty from 1905 to 1947.
+c_SuMa_buru-sula,Boeroe,NLD,Amboina,,medium,Boeroe,NLD,Moluccas,,high,Buru was in Amboina and the Sula islands under Ternate.
+c_SuMa_raja_ampat,Waigeo,NLD,Ternate,Rajas under Tidore,high,Radja Ampat,NLD,Moluccas,,high,"Waigeo and Misool, dependencies of Tidore."
+c_SuMa_seram,Amboina,NLD,Amboina,,high,Amboina,NLD,Moluccas,,high,Ambon and Ceram. The interior of Ceram was not under control in 1901.
+c_aru,Dobo,NLD,Amboina,,high,Dobo,NLD,Moluccas,,high,Aru islands.
+c_kepala_burung,Manokwari,NLD,Ternate,,medium,Manokwari,NLD,Moluccas,,high,Bird's Head of New Guinea. A Dutch post stood at Manokwari from 1898. Inland was unexplored.
+c_papua_selatan,South New Guinea,NONE,Unadministered territory,"Asmat, Marind and other peoples",medium,Merauke,NLD,Moluccas,,medium,"Claimed by the Netherlands and divided from British New Guinea in 1895, but the first Dutch post in the south, Merauke, dates from February 1902. In 1929 Asmat was still outside real control. Boven Digoel camp dates from 1927."
+c_sran,Fakfak,NLD,Ternate,,medium,Fakfak,NLD,Moluccas,,high,South-west New Guinea with Kaimana. A Dutch post stood at Fakfak from 1898.
+c_amami,Amami Oshima,JPN,Kagoshima Prefecture,,high,Amami Oshima,JPN,Kagoshima Prefecture,,high,"Amami islands, part of Kagoshima since 1879."
+c_ucinaa,Naha,JPN,Okinawa Prefecture,,high,Naha,JPN,Okinawa Prefecture,,high,Okinawa main island. Japan abolished the Ryukyu kingdom in 1879.
+c_SuMa_butun,Boeton,NLD,Celebes,Sultan of Buton,high,Boeton,NLD,Celebes,Sultan of Buton,high,"Buton, Muna and the Tukangbesi islands. Autonomy was cut back by the contract of 1906."
+c_SuMa_konawe,Kendari,NLD,Celebes,Raja of Laiwui,high,Kendari,NLD,Celebes,Raja of Laiwui,high,Kendari and Kolaka. Dutch rule became effective after 1905.
+c_SuMa_moronene,Poleang,NLD,Celebes,Sultan of Buton,medium,Poleang,NLD,Celebes,Sultan of Buton,medium,"Poleang, Rumbia and Kabaena, dependencies of Buton."
+c_SuMa_tamboeko,Tomboekoe,NLD,Ternate,Raja of Tobungku under Ternate,high,Boengkoe,NLD,Menado,Raja of Bungku,medium,"The sultan of Ternate gave up Banggai, Bungku and Mori in March 1907. Moved from Celebes to Menado in 1924."
+c_SuMa_ajatappareng,Pare-Pare,NLD,Celebes,Rulers of Sidenreng and Wajo,high,Pare-Pare,NLD,Celebes,Rulers of Sidenreng and Wajo,high,Allied states until the Dutch conquest of 1905.
+c_SuMa_luwu,Palopo,NLD,Celebes,Datu of Luwu,high,Palopo,NLD,Celebes,Datu Andi Kambo of Luwu,high,Allied state until 1905.
+c_SuMa_sampaga,Mamoedjoe,NLD,Celebes,Mandar rajas,high,Mamoedjoe,NLD,Celebes,Mandar rajas,high,Mandar and Mamuju.
+c_SuMa_siang,Macassar,NLD,Celebes,Rulers of Gowa and Bone,high,Makassar,NLD,Celebes,,high,Seat of the Government of Celebes. Bone and Gowa were allied states until 1905 and had no ruler in 1929.
+c_SuMa_banawa,Donggala,NLD,Menado,Rajas of Banawa and Parigi,medium,Donggala,NLD,Menado,Rajas of Banawa and Parigi,high,Parigi and Tolitoli were in Menado. The Donggala coast may still have been under Celebes in 1901.
+c_SuMa_gorontalo,Gorontalo,NLD,Menado,,high,Gorontalo,NLD,Menado,,high,Gorontalo and Buol.
+c_SuMa_wenang,Menado,NLD,Menado,,high,Menado,NLD,Menado,,high,"Minahasa, Bolaang Mongondow and Sangihe. Miangas (Palmas) was awarded to the Netherlands on 4 April 1928."
+c_SuMa_banggai,Banggai,NLD,Ternate,Raja of Banggai under Ternate,high,Loewoek,NLD,Menado,Raja of Banggai,high,"Separated from Ternate in 1907 to 1908, under Celebes until 1924, then Menado."
+c_SuMa_banggai_utara,Todjo,NLD,Menado,Raja of Tojo,medium,Todjo,NLD,Menado,Raja of Tojo,high,Tojo and the Togian islands.
+c_SuMa_mori,Posso,NLD,Menado,To Raja and Mori chiefs,medium,Poso,NLD,Menado,Raja of Mori,high,A Dutch controleur sat at Poso from the 1890s. Mori was conquered in 1907.
+c_BOR_brunei,Brunei,GBR,Brunei,Sultan Hashim Jalilul Alam,high,Brunei,GBR,Brunei,Sultan Ahmad Tajuddin,high,Protected state from 1888 with a resident from 1906. Papar was in North Borneo and the Baram and Limbang in Sarawak. The sultan never accepted Sarawak's seizure of Limbang in 1890.
+c_BOR_kudat,Sandakan,GBR,North Borneo,Chartered company,high,Sandakan,GBR,North Borneo,Chartered company,high,"Kudat, Marudu and Kinabatangan. British North Borneo Company under a protectorate of 1888."
+c_BOR_lahad_datu,Lahad Datu,GBR,North Borneo,Chartered company,high,Lahad Datu,GBR,North Borneo,Chartered company,high,Lahad Datu and Tawau. Sibutu island was ceded by Spain to the United States in November 1900.
+c_BOR_menjelutung,Tarakan,NLD,South and East Borneo,Sultan of Bulungan,medium,Tarakan,NLD,South and East Borneo,Sultan of Bulungan,high,Tarakan and the Tidung lands. The smaller northern barony was in North Borneo beyond the 1891 line.
+c_BOR_nabawan,Keningau,GBR,North Borneo,Chartered company,low,Keningau,GBR,North Borneo,Chartered company,medium,Interior of North Borneo. The larger southern barony of Selamban lay in Dutch Borneo below the 1891 line. The title and main posts were in North Borneo.
+c_BOR_berau,Berouw,NLD,South and East Borneo,Sultans of Bulungan and Berau,high,Tandjoengselor,NLD,South and East Borneo,Sultans of Bulungan and Berau,high,"Bulungan, Gunung Tabur and Sambaliung."
+c_BOR_kutai_jauh,Melak,NLD,South and East Borneo,Sultan Alimuddin of Kutai,high,Melak,NLD,South and East Borneo,Sultan Parikesit of Kutai,high,Upper Mahakam.
+c_BOR_kutai_utara,Sangkoelirang,NLD,South and East Borneo,Sultan Alimuddin of Kutai,high,Sangkoelirang,NLD,South and East Borneo,Sultan Parikesit of Kutai,high,North-east coast of the Kutai sultanate.
+c_BOR_martapura,Samarinda,NLD,South and East Borneo,Sultan Alimuddin of Kutai,high,Samarinda,NLD,South and East Borneo,Sultan Parikesit of Kutai,high,"Lower Mahakam, not the town of Martapura near Banjarmasin."
+c_BOR_banjar,Bandjermasin,NLD,South and East Borneo,Banjar claimants in revolt upriver,high,Bandjermasin,NLD,South and East Borneo,,high,The last Banjar claimants fought on up the Barito until 1905.
+c_BOR_sampit,Sampit,NLD,South and East Borneo,,high,Sampit,NLD,South and East Borneo,,high,Sampit and Pembuang rivers under direct Dutch rule.
+c_BOR_tabalung,Pasir,NLD,South and East Borneo,Sultan of Pasir,high,Balikpapan,NLD,South and East Borneo,,high,Pasir and Balikpapan. The oil port grew from 1897 and belonged to Kutai.
+c_BOR_taiao,Poeloe Laoet,NLD,South and East Borneo,,high,Kotabaroe,NLD,South and East Borneo,,high,Tanah Laut and Laut island.
+c_BOR_iban,Sibu,GBR,Sarawak,Rajah Charles Brooke,high,Sibu,GBR,Sarawak,Rajah Vyner Brooke,high,"Sibu, Bintulu and Miri. Oil was struck at Miri in 1910."
+c_BOR_rajang,Kapit,GBR,Sarawak,Rajah Charles Brooke,high,Kapit,GBR,Sarawak,Rajah Vyner Brooke,high,Upper Rajang.
+c_BOR_santubong,Kuching,GBR,Sarawak,Rajah Charles Brooke,high,Kuching,GBR,Sarawak,Rajah Vyner Brooke,high,Kuching and the Batang Lupar.
+c_BOR_tanah_taman,Poetoessibau,NLD,West Borneo,,high,Poetoessibau,NLD,West Borneo,,high,Upper Kapuas.
+c_BOR_sambas,Pontianak,NLD,West Borneo,Sultans of Pontianak and Sambas,high,Pontianak,NLD,West Borneo,Sultans of Pontianak and Sambas,high,"Sambas, Mempawah, Landak and Sanggau around Pontianak."
+c_BOR_sintang,Sintang,NLD,West Borneo,Panembahan of Sintang,high,Sintang,NLD,West Borneo,Panembahan of Sintang,high,Middle Kapuas.
+c_BOR_sukadana,Soekadana,NLD,West Borneo,Panembahan of Matan,high,Ketapang,NLD,West Borneo,Panembahan of Matan,high,"Sukadana, Simpang and Matan."
+c_BOR_waringin,Kotawaringin,NLD,South and East Borneo,Sultan of Kotawaringin,high,Kotawaringin,NLD,South and East Borneo,Sultan of Kotawaringin,high,The only state of Borneo's south coast left with its own sultan.
+c_MAL_kedah,Alor Star,SIA,Monthon Syburi,Sultan Abdul Hamid of Kedah,high,Alor Star,GBR,Kedah,Sultan Abdul Hamid,high,Kedah ruled itself under Siamese suzerainty until the treaty of 10 March 1909. Satun stayed Siamese. Penang and Province Wellesley were British on both dates but are not a county.
+c_MAL_kelantan,Kota Bharu,SIA,Kelantan,Raja Muhammad IV of Kelantan,medium,Kota Bharu,GBR,Kelantan,Sultan Ismail,high,"Kelantan and, in two of three baronies, Terengganu under Sultan Zainal Abidin III, who denied Siam's overlordship. Britain treated both as Siamese and Siam gave up its rights in 1909."
+c_MAL_patani,Patani,SIA,Monthon Nakhon Si Thammarat,Malay rajas of the seven provinces,high,Patani,SIA,Monthon Pattani,,high,Siam broke up the Malay principalities in 1902 after arresting the raja. A separate monthon existed from 1906 to 1932.
+c_THAI_takua_pa,Takuapa,SIA,Monthon Phuket,,high,Puket,SIA,Monthon Phuket,,high,"Phuket, Takua Pa, Ranong and Krabi. Chaiya lay in Monthon Chumphon in 1901."
+c_THAI_tambralinga,Ligor,SIA,Monthon Nakhon Si Thammarat,,high,Nakhon Si Thammarat,SIA,Monthon Nakhon Si Thammarat,,high,"Nakhon Si Thammarat (Ligor), Phatthalung, Songkhla and Trang."
+c_MAL_gangganegara,Kuala Lumpur,GBR,Federated Malay States,Sultans of Perak and Selangor,high,Kuala Lumpur,GBR,Federated Malay States,Sultans of Perak and Selangor,high,"Perak, Selangor and Negeri Sembilan, federated in 1896."
+c_MAL_gelanggi,Muar,GBR,Johor,Sultan Ibrahim,high,Muar,GBR,Johor,Sultan Ibrahim,high,Johor was a sovereign sultanate whose foreign affairs Britain held under the 1885 treaty. A British general adviser came in 1914.
+c_MAL_johor,Singapore,GBR,Straits Settlements,,high,Singapore,GBR,Straits Settlements,,high,"Singapore island and Johor Bahru, seat of the sultan of Johor."
+c_MAL_pahang,Kuala Lipis,GBR,Federated Malay States,Sultan Ahmad of Pahang,high,Kuala Lipis,GBR,Federated Malay States,Sultan Abdullah of Pahang,high,Kuala Lipis was the administrative seat and Pekan the royal town.
+c_MAL_semantan,Temerloh,GBR,Federated Malay States,Sultan Ahmad of Pahang,high,Temerloh,GBR,Federated Malay States,Sultan Abdullah of Pahang,high,Inland Pahang. The barony of Segamat lay in Johor.
+c_riau,Natuna Islands,NLD,Riouw,Sultan Abdul Rahman of Riau-Lingga,high,Natuna Islands,NLD,Riouw,,high,Natuna and Anambas. The sultanate was abolished in 1911 to 1913.
+c_SUM_barus,Singkel,NLD,Sumatra's West Coast,,medium,Singkel,NLD,Atjeh,,medium,"Barus and Singkil were in the Tapanoeli residency in 1901, with Aceh's west coast still at war. Trumon and Singkil moved to Atjeh in 1902 and 1904. Barus stayed in Tapanoeli."
+c_SUM_lambri,Kota Radja,NLD,Atjeh,Sultan Muhammad Daud Syah in revolt,high,Kota Radja,NLD,Atjeh,,high,North Aceh. The Aceh War was still on. The Dutch held the coast and Pedir and the sultan surrendered in January 1903.
+c_SUM_panai,Tandjoengbalai,NLD,East Coast of Sumatra,Sultan of Asahan,high,Tandjoengbalai,NLD,East Coast of Sumatra,Sultan of Asahan,high,"Asahan, Batubara and Panai."
+c_SUM_perlak,Medan,NLD,East Coast of Sumatra,Sultan Ma'mun Al Rashid of Deli,high,Medan,NLD,East Coast of Sumatra,Sultan Amaluddin of Deli,high,"Deli, Langkat and Tamiang. Perlak belonged to Aceh."
+c_SUM_dharmasraya,Kwantan,NONE,Unadministered territory,Minangkabau village leagues,low,Taloek,NLD,Riouw,Self-governing Kwantan districts,medium,Kuantan and Batang Hari districts. The Dutch themselves counted them as independent. Their chiefs signed submission declarations between 1905 and 1908. Use NLD if the mod prefers claimed zones.
+c_SUM_indragiri,Rengat,NLD,Riouw,Sultan Isa of Indragiri,high,Rengat,NLD,Riouw,Sultan Mahmud of Indragiri,high,Lower Indragiri.
+c_SUM_jambi,Djambi,NLD,Palembang,,high,Djambi,NLD,Djambi,,high,The Dutch left the sultan's seat empty and put Djambi under the resident of Palembang about 1901. A residency of its own from 1906.
+c_SUM_karang_brahi,Moeara Tebo,NLD,Palembang,Sultan Taha of Jambi in revolt,medium,Moeara Tebo,NLD,Djambi,,high,"Upper Jambi, where Taha held out until he was killed in 1904."
+c_SUM_lingga,Riouw,NLD,Riouw,Sultan Abdul Rahman of Riau-Lingga,high,Tandjoengpinang,NLD,Riouw,,high,Bintan and Lingga. The sultanate was abolished in 1911 to 1913.
+c_SUM_bengkulu,Benkoelen,NLD,Benkoelen,,high,Benkoelen,NLD,Benkoelen,,high,Bengkulu and Krui coast.
+c_SUM_minangkabau,Padang,NLD,Sumatra's West Coast,,high,Padang,NLD,Sumatra's West Coast,,high,Padang lowlands.
+c_SUM_riak_nan_berbedur,Moko-Moko,NLD,Benkoelen,,high,Moko-Moko,NLD,Benkoelen,,high,Indrapura in the north belonged to Sumatra's West Coast.
+c_SUM_bangka-belitung,Muntok,NLD,Banka,,high,Pangkalpinang,NLD,Banka,,high,Billiton was an assistant residency of its own in 1901.
+c_SUM_east_sumatra,Kajoeagoeng,NLD,Palembang,,high,Kajoeagoeng,NLD,Palembang,,high,Lowlands around Mesuji.
+c_SUM_lampung,Telokbetong,NLD,Lampong Districts,,high,Telokbetong,NLD,Lampong Districts,,high,Southern tip of Sumatra.
+c_SUM_palembang,Palembang,NLD,Palembang,,high,Palembang,NLD,Palembang,,high,Palembang and the lower Musi.
+c_SUM_pasemah,Batoeradja,NLD,Palembang,,medium,Batoeradja,NLD,Palembang,,medium,Southern Palembang. The south-west corner reached into the Lampongs and Krui.
+c_SUM_kampar,Siak,NLD,East Coast of Sumatra,Sultan Hashim of Siak,high,Siak,NLD,East Coast of Sumatra,Sultan Kasim II of Siak,high,With Pelalawan on the lower Kampar.
+c_SUM_meranti,Selatpandjang,NLD,East Coast of Sumatra,Sultan Hashim of Siak,high,Selatpandjang,NLD,East Coast of Sumatra,Sultan Kasim II of Siak,high,"Padang, Merbau and Rangsang islands of Siak."
+c_SUM_muara_takus,Fort de Kock,NLD,Sumatra's West Coast,,high,Fort de Kock,NLD,Sumatra's West Coast,,high,Padang highlands. Parts of the upper Kampar were still outside Dutch rule in 1901.
+c_SUM_pekanbaru,Pakanbaroe,NLD,East Coast of Sumatra,Sultan Hashim of Siak,high,Pakanbaroe,NLD,East Coast of Sumatra,Sultan Kasim II of Siak,high,Upper Siak and the Rokan.
+c_SUM_rokan,Bengkalis,NLD,East Coast of Sumatra,Sultan Hashim of Siak,high,Bengkalis,NLD,East Coast of Sumatra,Sultan Kasim II of Siak,high,Bengkalis and the lower Rokan.
+c_andamans,Port Blair,GBR,Andaman and Nicobar Islands,,high,Port Blair,GBR,Andaman and Nicobar Islands,,high,British Indian penal settlement under a chief commissioner.
+c_nakkavaram,Nicobar Islands,GBR,Andaman and Nicobar Islands,,high,Nicobar Islands,GBR,Andaman and Nicobar Islands,,high,Occupied by British India in 1869.
+c_mentawai,Siberoet,NLD,Sumatra's West Coast,Mentawai clans,medium,Siberoet,NLD,Sumatra's West Coast,,high,Mentawai and Batu islands. Claimed and visited by the Dutch but without a permanent post in 1901.
+c_nias,Goenoengsitoli,NLD,Sumatra's West Coast,Chiefs of south Nias,medium,Goenoengsitoli,NLD,Tapanoeli,,high,Only the north of Nias was controlled in 1901. Simeulue belonged to Atjeh.
+c_IDO_bali,Boeleleng,NLD,Bali and Lombok,"Rajas of Badung, Tabanan and Klungkung",high,Singaradja,NLD,Bali and Lombok,,high,Buleleng and Jembrana were under direct rule and Gianyar and Karangasem had submitted. The southern kingdoms kept their independence under treaty until 1906 to 1908.
+c_IDO_lombok_and_sumbawa,Bima,NLD,Celebes,Sultan Ibrahim of Bima,medium,Bima,NLD,Timor,Sultan Muhammad Salahuddin of Bima,high,"Two of three baronies are on Sumbawa, moved from the Government of Celebes to the Timor residency about 1909. Lombok belonged to the residency of Bali and Lombok."
+c_JAV_madura,Pamekasan,NLD,Madoera,,high,Pamekasan,NLD,East Java,,medium,Madura and Kangean.
+c_JAV_janggala,Soerabaja,NLD,Soerabaja,,high,Soerabaja,NLD,East Java,,medium,East Java became a province under a 1928 ordinance that took effect about 1 January 1929.
+c_JAV_kalingga,Semarang,NLD,Semarang,,high,Semarang,NLD,Semarang,,medium,North coast of Central Java. The province of Central Java began in 1930.
+c_JAV_lumajang,Pasoeroean,NLD,Pasoeroean,,high,Malang,NLD,East Java,,medium,"Pasuruan, Malang and Besuki."
+c_JAV_mataram,Djokjakarta,NLD,Djokjakarta,Sultan Hamengkubuwono VII,high,Djokjakarta,NLD,Djokjakarta,Sultan Hamengkubuwono VIII,high,"With Kedu, Bagelen and Madiun. Surakarta was the neighbouring princely land."
+c_JAV_cimanuk,Bandoeng,NLD,Preanger,,high,Bandoeng,NLD,West Java,,high,"Bandung, Krawang and the Cimanuk."
+c_JAV_galuh,Cheribon,NLD,Cheribon,,high,Cheribon,NLD,West Java,,high,Purwokerto in the east lay in Banjoemas.
+c_JAV_sunda,Batavia,NLD,Batavia,,high,Batavia,NLD,West Java,,high,"Batavia, Bantam and Buitenzorg. West Java became a province in 1926."
+c_haripunjaya,Chiengmai,SIA,Monthon Phayap,Inthawarorot of Chiengmai,high,Chiengmai,SIA,Monthon Phayap,Kaeo Nawarat of Chiengmai,high,Chiang Mai and Lamphun. The monthon took the name Phayap about 1900 or 1901.
+c_hlaingbwe,Raheng,SIA,Monthon Nakhon Sawan,,medium,Raheng,SIA,Monthon Nakhon Sawan,,medium,Tak and Mae Sot. The barony of Hlaingbwe was in British Burma.
+c_mae_hong_son,Mehongson,SIA,Monthon Phayap,,medium,Mehongson,SIA,Monthon Phayap,,medium,Mae Hong Son and Pai. The third barony was the Karenni States under British protection.
+c_khu_bua,Ratburi,SIA,Monthon Ratchaburi,,high,Ratburi,SIA,Monthon Ratchaburi,,high,Ratchaburi and Kanchanaburi. Uthai Thani lay in Nakhon Sawan.
+c_lop_buri,Lopburi,SIA,Monthon Krung Kao,,high,Lopburi,SIA,Monthon Ayutthaya,,high,Krung Kao was renamed Ayutthaya.
+c_nakhon_pathom,Bangkok,SIA,Monthon Krung Thep,,high,Bangkok,SIA,Monthon Krung Thep,,medium,"Bangkok, Ayutthaya and Nakhon Pathom. Sources differ on when the capital monthon lost its separate status."
+c_chiang_khaeng,Houei-Sai,FRA,Laos,,high,Houei-Sai,FRA,Laos,,high,Upper Mekong left bank. Britain gave up its claim to Muang Sing by the declaration of 15 January 1896.
+c_luang_prabang,Luang Prabang,FRA,Laos,King Zakarine,high,Luang Prabang,FRA,Laos,King Sisavang Vong,high,Protected kingdom. The barony of Sainyabuli on the right bank was Siamese until 1904.
+c_nan_asia,Nan,SIA,Monthon Phayap,Suriyaphong Phalidet of Nan,high,Nan,SIA,Monthon Phayap,Maha Phrom Surathada of Nan,high,Nan with its own ruling prince.
+c_ngoenyang,Chieng Rai,SIA,Monthon Phayap,,medium,Chieng Rai,SIA,Monthon Phayap,,high,Chiang Rai and Chiang Saen. The barony of Mong Hang was a British Shan state. In 1901 Siam could keep no troops within 25 km of the Mekong.
+c_chiang_rung,Kenghung,CHN,Yunnan,Chao Phaendin of Sipsong Panna,high,Cheli,CHN,Yunnan,Long Yun over the Chao Phaendin,high,"Sipsong Panna west and north of the Mekong, tributary to China. Britain dropped its claim in 1894 on condition that China cede it to no other power."
+c_moeng_long,Ibang,CHN,Yunnan,Sipsong Panna chiefs,low,Chenyueh,CHN,Yunnan,Long Yun,low,East of the Mekong. Two of four baronies stayed Chinese. Muang U went to France in 1895 and Muang Sing in 1896.
+c_chakangrao,Paknampo,SIA,Monthon Nakhon Sawan,,high,Nakhon Sawan,SIA,Monthon Nakhon Sawan,,high,Kamphaeng Phet and Nakhon Sawan.
+c_lampang,Lakhon,SIA,Monthon Phayap,Bunyawat Wongmanit of Lampang,high,Lampang,SIA,Monthon Phayap,,high,"Lampang, Phrae and Phayao. Phrae lost its prince after the Shan rising of 1902."
+c_phetchabun,Pitsanulok,SIA,Monthon Phitsanulok,,high,Pitsanulok,SIA,Monthon Phitsanulok,,high,"Phitsanulok, Phichit and Phetchabun. Phetchabun was a monthon of its own for some years after 1899."
+c_sukhothai,Sawankalok,SIA,Monthon Phitsanulok,,high,Sawankalok,SIA,Monthon Phitsanulok,,high,"Sawankhalok, Sukhothai and Uttaradit."
+c_THAI_phetchaburi,Petchaburi,SIA,Monthon Ratchaburi,,high,Petchaburi,SIA,Monthon Ratchaburi,,high,Phetchaburi to Prachuap. Chumphon in the south was a monthon of its own until 1925.
+c_THAI_tenasserim,Mergui,GBR,Burma,,high,Mergui,GBR,Burma,,high,Mergui and Tenasserim. The barony of Kra Buri was Siamese. Burma was a province of British India on both dates.
+c_thanbyuzayat,Tavoy,GBR,Burma,,high,Tavoy,GBR,Burma,,high,Ye and Tavoy. Burma was a province of British India on both dates.
+c_ramu,Chittagong,GBR,Bengal,,high,Chittagong,GBR,Bengal,,high,Chittagong and Cox's Bazar in British India. In Eastern Bengal and Assam from 1905 to 1912.
+c_sandoway,Sandoway,GBR,Burma,,high,Sandoway,GBR,Burma,,high,Sandoway and Kyaukpyu. Burma was a province of British India on both dates.
+c_thabeik_taung,Bandarban,GBR,Bengal,Bohmong chief,medium,Bandarban,GBR,Bengal,Bohmong chief,medium,Chittagong Hill Tracts on the Matamuhuri. The smaller southern barony lay in Burma's Arakan Hill Tracts.
+c_vaisali,Akyab,GBR,Burma,,high,Akyab,GBR,Burma,,high,Arakan. Burma was a province of British India on both dates.
+c_hsenwi,Lashio,GBR,Shan States,Sawbwas of Hsenwi and Hsipaw,high,Lashio,GBR,Federated Shan States,Sawbwas of Hsenwi and Hsipaw,high,Northern Shan States with Mongmit. Lashio was the seat of the British superintendent. The Federated Shan States were formed in October 1922.
+c_mongnai,Mongnai,GBR,Shan States,Sawbwa of Mongnai,high,Mongnai,GBR,Federated Shan States,Sawbwa of Mongnai,high,Southern Shan States. The Federated Shan States were formed in October 1922.
+c_nyaungshwe,Taunggyi,GBR,Shan States,Sao Mawng of Yawnghwe,high,Taunggyi,GBR,Federated Shan States,Sao Shwe Thaik of Yawnghwe,high,"Yawnghwe, Laihka, Mongkung and Mong Pai. Taunggyi was the seat of the southern superintendent. The Federated Shan States were formed in October 1922."
+c_ava,Mandalay,GBR,Burma,,high,Mandalay,GBR,Burma,,high,"Ava, Pinya and Mandalay. Burma was a province of British India on both dates."
+c_kyaukse,Kyaukse,GBR,Burma,,high,Kyaukse,GBR,Burma,,high,Kyaukse and the edge of the Shan hills. Burma was a province of British India on both dates.
+c_minbu,Minbu,GBR,Burma,,high,Minbu,GBR,Burma,,high,Burma was a province of British India on both dates.
+c_pagan,Myingyan,GBR,Burma,,high,Myingyan,GBR,Burma,,high,"Pagan, Nyaung-U and Mount Popa. Burma was a province of British India on both dates."
+c_sagaing,Sagaing,GBR,Burma,,high,Sagaing,GBR,Burma,,high,Burma was a province of British India on both dates.
+c_yamethin,Yamethin,GBR,Burma,,high,Yamethin,GBR,Burma,,high,Burma was a province of British India on both dates.
+c_dagon,Rangoon,GBR,Burma,,high,Rangoon,GBR,Burma,,high,Capital of the province. Burma was a province of British India on both dates.
+c_kusumi,Bassein,GBR,Burma,,high,Bassein,GBR,Burma,,high,Burma was a province of British India on both dates.
+c_pegu,Pegu,GBR,Burma,,high,Pegu,GBR,Burma,,high,Burma was a province of British India on both dates.
+c_sittaung,Shwegyin,GBR,Burma,,high,Shwegyin,GBR,Burma,,high,Burma was a province of British India on both dates.
+c_thaton,Moulmein,GBR,Burma,,high,Moulmein,GBR,Burma,,high,Burma was a province of British India on both dates.
+c_hinthada,Henzada,GBR,Burma,,high,Henzada,GBR,Burma,,high,Burma was a province of British India on both dates.
+c_magwe,Magwe,GBR,Burma,,high,Magwe,GBR,Burma,,high,Burma was a province of British India on both dates.
+c_sriksetra,Prome,GBR,Burma,,high,Prome,GBR,Burma,,high,Prome and Thayetmyo. Burma was a province of British India on both dates.
+c_toungoo,Toungoo,GBR,Burma,,high,Toungoo,GBR,Burma,,high,Burma was a province of British India on both dates.
+c_hanlan,Monywa,GBR,Burma,,high,Monywa,GBR,Burma,,high,Lower Chindwin. Burma was a province of British India on both dates.
+c_kale,Kalewa,GBR,Burma,,medium,Kalewa,GBR,Burma,,medium,"Upper Chindwin, Kale state and the Chin Hills. The small states of Kale and Thaungdut had their own sawbwas. Burma was a province of British India on both dates."
+c_madaya,Mogok,GBR,Burma,,high,Mogok,GBR,Burma,,high,"Madaya, Singu and the Ruby Mines. Burma was a province of British India on both dates."
+c_takon,Katha,GBR,Burma,,high,Katha,GBR,Burma,,high,Katha and Wuntho. Burma was a province of British India on both dates.
+c_momauk,Bhamo,GBR,Burma,,high,Bhamo,GBR,Burma,,high,Burma was a province of British India on both dates.
+c_monyin,Mogaung,GBR,Burma,,high,Mogaung,GBR,Burma,,high,Burma was a province of British India on both dates.
+c_myitkyina,Myitkyina,GBR,Burma,,high,Myitkyina,GBR,Burma,,high,In 1901 only the south was administered. The Hukawng valley came under direct rule in the later 1920s. Burma was a province of British India on both dates.
+c_nandian,Tengyueh,CHN,Yunnan,Nandian and other native chiefs,medium,Tengyueh,CHN,Yunnan,Long Yun,medium,"Tengchong and Nandian were Chinese. Chipwi, Sawlaw and Kokang were on the British side. Kokang was ceded to Britain in 1897. The N'Mai valley was undelimited and Britain occupied it from about 1911."
+c_putao,Hkamti Long,NONE,Unadministered territory,Hkamti Shan chiefs,medium,Fort Hertz,GBR,Burma,,high,Putao. Within British and Chinese claims but governed by neither until Britain set up a post in 1914. Named Fort Hertz in 1925. China did not accept the frontier in 1929.
+c_moeng_laem,Kengtung,GBR,Shan States,Sao Kawng Kiao Intaleng,medium,Kengtung,GBR,Federated Shan States,Sao Kawng Kiao Intaleng,medium,Two baronies in Kengtung state. The barony of Moeng Laem (Menglian) was Chinese under the 1894 convention. The Federated Shan States were formed in October 1922.
+c_yongchang_jingmadian,Kengma,CHN,Yunnan,Dai and Wa chiefs,medium,Kengma,CHN,Yunnan,Long Yun,medium,"Gengma was a Chinese tributary chiefdom. The barony of Wa lay in the Wa States, where the 1899 to 1900 joint commission failed and no line was agreed on either date."
+c_yongchang_yongchang,Yungchang,CHN,Yunnan,,high,Paoshan,CHN,Yunnan,Long Yun,high,"Baoshan, called Yongchang prefecture until 1913."

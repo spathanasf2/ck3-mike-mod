@@ -1,0 +1,302 @@
+county,name_1901,owner_1901,unit_1901,local_1901,conf_1901,name_1929,owner_1929,unit_1929,local_1929,conf_1929,note
+c_cornwall,Cornwall,GBR,England,,high,Cornwall,GBR,England,,high,Administrative county of Cornwall
+c_devon,Devonshire,GBR,England,,high,Devon,GBR,England,,high,Administrative county of Devon; Exeter and Plymouth were county boroughs
+c_dorset,Dorsetshire,GBR,England,,high,Dorset,GBR,England,,high,Administrative county of Dorset
+c_hampton,Hampshire,GBR,England,,high,Hampshire,GBR,England,,high,Administrative county of Southampton (the official name of Hampshire); holds Southampton and Portsmouth
+c_isle_of_wight,Isle of Wight,GBR,England,,high,Isle of Wight,GBR,England,,high,Separate administrative county since 1890
+c_somerset,Somersetshire,GBR,England,,high,Somerset,GBR,England,,high,Administrative county of Somerset; Bath was a county borough
+c_kent,Kent,GBR,England,,high,Kent,GBR,England,,high,Administrative county of Kent
+c_surrey,Surrey,GBR,England,,high,Surrey,GBR,England,,high,Administrative county of Surrey; its north-east had gone to the County of London in 1889
+c_sussex,Sussex,GBR,England,,high,Sussex,GBR,England,,high,Administrative counties of East Sussex and West Sussex
+c_berkshire,Berkshire,GBR,England,,high,Berkshire,GBR,England,,high,Administrative county of Berkshire
+c_gloucestershire,Gloucestershire,GBR,England,,high,Gloucestershire,GBR,England,,high,Administrative county of Gloucestershire; Bristol was a city and county of itself
+c_oxfordshire,Oxfordshire,GBR,England,,high,Oxfordshire,GBR,England,,high,Administrative county of Oxford
+c_wiltshire,Wiltshire,GBR,England,,high,Wiltshire,GBR,England,,high,Administrative county of Wiltshire
+c_huntingdonshire,Huntingdonshire,GBR,England,,high,Huntingdonshire,GBR,England,,high,Administrative county of Huntingdonshire
+c_leicestershire,Leicestershire,GBR,England,,high,Leicestershire,GBR,England,,high,"Includes Rutland, a separate administrative county"
+c_northamptonshire,Northamptonshire,GBR,England,,high,Northamptonshire,GBR,England,,high,"Includes the Soke of Peterborough, a separate administrative county"
+c_nottinghamshire,Nottinghamshire,GBR,England,,high,Nottinghamshire,GBR,England,,high,Administrative county of Nottinghamshire
+c_shropshire,Shropshire,GBR,England,,high,Shropshire,GBR,England,,high,The county council used the name Salop
+c_staffordshire,Staffordshire,GBR,England,,high,Staffordshire,GBR,England,,high,Administrative county of Stafford
+c_warwickshire,Warwickshire,GBR,England,,high,Warwickshire,GBR,England,,high,"Holds Birmingham, a city and county borough"
+c_worcestershire,Worcestershire,GBR,England,,high,Worcestershire,GBR,England,,high,Administrative county of Worcester
+c_cheshire,Cheshire,GBR,England,,high,Cheshire,GBR,England,,high,Administrative county of Chester
+c_derby,Derbyshire,GBR,England,,high,Derbyshire,GBR,England,,high,Administrative county of Derby
+c_lancashire,Lancashire,GBR,England,,high,Lancashire,GBR,England,,high,"Administrative county of Lancaster; Manchester, Liverpool and Salford were county boroughs in it"
+c_westmorland,Westmorland,GBR,England,,high,Westmorland,GBR,England,,high,Administrative county of Westmorland
+c_cambridgeshire,Cambridgeshire,GBR,England,,high,Cambridgeshire,GBR,England,,high,"Includes the Isle of Ely, a separate administrative county"
+c_norfolk,Norfolk,GBR,England,,high,Norfolk,GBR,England,,high,Administrative county of Norfolk
+c_suffolk,Suffolk,GBR,England,,high,Suffolk,GBR,England,,high,Administrative counties of East Suffolk and West Suffolk
+c_east_riding,East Riding,GBR,England,,high,East Riding,GBR,England,,high,East Riding of Yorkshire; Hull was a county borough
+c_lincolnshire,Lincolnshire,GBR,England,,high,Lincolnshire,GBR,England,,high,"Three administrative counties: Lindsey, Kesteven and Holland"
+c_north_riding,North Riding,GBR,England,,high,North Riding,GBR,England,,high,North Riding of Yorkshire; the city of York is in this county on the map
+c_west_riding,West Riding,GBR,England,,high,West Riding,GBR,England,,high,"West Riding of Yorkshire; Leeds, Sheffield and Bradford"
+c_cumberland,Cumberland,GBR,England,,high,Cumberland,GBR,England,,high,Administrative county of Cumberland; the barony of Furness was in Lancashire
+c_durham,Durham,GBR,England,,high,Durham,GBR,England,,high,Administrative county of Durham
+c_northumberland,Northumberland,GBR,England,,high,Northumberland,GBR,England,,high,Administrative county of Northumberland; Newcastle upon Tyne
+c_bedford,Bedfordshire,GBR,England,,high,Bedfordshire,GBR,England,,high,Administrative county of Bedford
+c_buckinghamshire,Buckinghamshire,GBR,England,,high,Buckinghamshire,GBR,England,,high,Administrative county of Buckingham
+c_essex,Essex,GBR,England,,high,Essex,GBR,England,,high,Administrative county of Essex
+c_hertfordshire,Hertfordshire,GBR,England,,high,Hertfordshire,GBR,England,,high,Administrative county of Hertford
+c_middlesex,London,GBR,England,,high,London,GBR,England,,high,County of London (created 1889) and the administrative county of Middlesex
+c_angouleme,Angoulême,FRA,Charente Department,,high,Angoulême,FRA,Charente Department,,high,
+c_aunis,La Rochelle,FRA,Charente-Inférieure Department,,high,La Rochelle,FRA,Charente-Inférieure Department,,high,
+c_limousin,Limoges,FRA,Haute-Vienne Department,,high,Limoges,FRA,Haute-Vienne Department,,high,"Southern half (Ventadour, Turenne) was in Corrèze"
+c_perigord,Périgueux,FRA,Dordogne Department,,high,Périgueux,FRA,Dordogne Department,,high,
+c_saintonge,Saintes,FRA,Charente-Inférieure Department,,high,Saintes,FRA,Charente-Inférieure Department,,high,Jonzac and Royan too
+c_armagnac,Auch,FRA,Gers Department,,high,Auch,FRA,Gers Department,,high,
+c_bearn,Pau,FRA,Basses-Pyrénées Department,,high,Pau,FRA,Basses-Pyrénées Department,,high,
+c_bigorre,Tarbes,FRA,Hautes-Pyrénées Department,,high,Tarbes,FRA,Hautes-Pyrénées Department,,high,
+c_comminges,Saint-Gaudens,FRA,Haute-Garonne Department,,high,Saint-Gaudens,FRA,Haute-Garonne Department,,high,"Saint-Lizier is in Ariège, Astarac in Gers"
+c_auvergne,Aurillac,FRA,Cantal Department,,high,Aurillac,FRA,Cantal Department,,high,
+c_clermont_sur_allier,Clermont-Ferrand,FRA,Puy-de-Dôme Department,,high,Clermont-Ferrand,FRA,Puy-de-Dôme Department,,high,CK3 uses an invented fuller name; atlases have Clermont-Ferrand
+c_thiers,Thiers,FRA,Puy-de-Dôme Department,,high,Thiers,FRA,Puy-de-Dôme Department,,high,
+c_velay,Le Puy,FRA,Haute-Loire Department,,high,Le Puy,FRA,Haute-Loire Department,,high,
+c_bellac,Bellac,FRA,Haute-Vienne Department,,high,Bellac,FRA,Haute-Vienne Department,,high,La Trémouille is in Vienne
+c_bourbon,Montluçon,FRA,Allier Department,,high,Montluçon,FRA,Allier Department,,high,"Boussac is in Creuse, Orval in Cher"
+c_jaligny,Vichy,FRA,Allier Department,,high,Vichy,FRA,Allier Department,,high,Vichy falls inside this county when modern towns are placed on the map; Saint-Pourçain is the old centre
+c_la_marche,Guéret,FRA,Creuse Department,,high,Guéret,FRA,Creuse Department,,high,
+c_agenais,Agen,FRA,Lot-et-Garonne Department,,high,Agen,FRA,Lot-et-Garonne Department,,high,
+c_albret,Arcachon,FRA,Gironde Department,,medium,Arcachon,FRA,Gironde Department,,medium,"La Teste-de-Buch (by Arcachon) and Langon are in Gironde; Albret and Tartas, the other half, are in Landes"
+c_bordeaux,Bordeaux,FRA,Gironde Department,,high,Bordeaux,FRA,Gironde Department,,high,
+c_labourd,Bayonne,FRA,Basses-Pyrénées Department,,high,Bayonne,FRA,Basses-Pyrénées Department,,high,Dax and Mimizan are in Landes
+c_marsan,Mont-de-Marsan,FRA,Landes Department,,high,Mont-de-Marsan,FRA,Landes Department,,high,
+c_albi,Albi,FRA,Tarn Department,,high,Albi,FRA,Tarn Department,,high,Castelnaudary is in Aude
+c_beziers,Béziers,FRA,Hérault Department,,high,Béziers,FRA,Hérault Department,,high,
+c_carcassonne,Carcassonne,FRA,Aude Department,,high,Carcassonne,FRA,Aude Department,,high,Narbonne too
+c_foix,Foix,FRA,Ariège Department,,high,Foix,FRA,Ariège Department,,high,Borders Andorra
+c_montpellier,Montpellier,FRA,Hérault Department,,high,Montpellier,FRA,Hérault Department,,high,
+c_nimes,Nîmes,FRA,Gard Department,,high,Nîmes,FRA,Gard Department,,high,
+c_uses,Alais,FRA,Gard Department,,high,Alès,FRA,Gard Department,,high,The town was officially spelled Alais until 1926. Uzès is the old centre
+c_lusignan,Niort,FRA,Deux-Sèvres Department,,high,Niort,FRA,Deux-Sèvres Department,,high,
+c_montaigu,La Roche-sur-Yon,FRA,Vendée Department,,high,La Roche-sur-Yon,FRA,Vendée Department,,high,
+c_poitiers,Poitiers,FRA,Vienne Department,,high,Poitiers,FRA,Vienne Department,,high,
+c_thouars,Thouars,FRA,Deux-Sèvres Department,,high,Thouars,FRA,Deux-Sèvres Department,,high,Fontenay is in Vendée
+c_gevaudan,Mende,FRA,Lozère Department,,high,Mende,FRA,Lozère Department,,high,"Saint-Flour is in Cantal, Langeac in Haute-Loire"
+c_millau,Millau,FRA,Aveyron Department,,high,Millau,FRA,Aveyron Department,,high,
+c_quercy,Cahors,FRA,Lot Department,,high,Cahors,FRA,Lot Department,,high,"Montauban, a bigger town, is in Tarn-et-Garonne"
+c_rouergue,Rodez,FRA,Aveyron Department,,high,Rodez,FRA,Aveyron Department,,high,Marvejols is in Lozère
+c_toulouse,Toulouse,FRA,Haute-Garonne Department,,high,Toulouse,FRA,Haute-Garonne Department,,high,"Pamiers is in Ariège, Castelsarrasin in Tarn-et-Garonne"
+c_cornouaille,Quimper,FRA,Finistère Department,,high,Quimper,FRA,Finistère Department,,high,Lorient is in Morbihan
+c_french_leon,Brest,FRA,Finistère Department,,high,Brest,FRA,Finistère Department,,high,
+c_nantes,Nantes,FRA,Loire-Inférieure Department,,high,Nantes,FRA,Loire-Inférieure Department,,high,
+c_penthievre,Saint-Brieuc,FRA,Côtes-du-Nord Department,,high,Saint-Brieuc,FRA,Côtes-du-Nord Department,,high,Saint-Malo is in Ille-et-Vilaine
+c_rennes,Rennes,FRA,Ille-et-Vilaine Department,,high,Rennes,FRA,Ille-et-Vilaine Department,,high,
+c_vannes,Vannes,FRA,Morbihan Department,,high,Vannes,FRA,Morbihan Department,,high,
+c_diois,Die,FRA,Drôme Department,,high,Die,FRA,Drôme Department,,high,Saint-Marcellin is in Isère
+c_embrunais,Gap,FRA,Hautes-Alpes Department,,high,Gap,FRA,Hautes-Alpes Department,,high,Briançon and Embrun; borders Italy
+c_graisivaudan,Grenoble,FRA,Isère Department,,high,Grenoble,FRA,Isère Department,,high,
+c_valentinois,Valence,FRA,Drôme Department,,high,Valence,FRA,Drôme Department,,high,
+c_viennois,Vienne,FRA,Isère Department,,high,Vienne,FRA,Isère Department,,high,Romans is in Drôme
+c_forez,Saint-Étienne,FRA,Loire Department,,high,Saint-Étienne,FRA,Loire Department,,high,"Saint-Étienne, prefecture and industrial centre, falls inside this county on the map"
+c_lyon,Lyons,FRA,Rhône Department,,high,Lyons,FRA,Rhône Department,,high,Trévoux and Villars are in Ain
+c_viviers,Privas,FRA,Ardèche Department,,high,Privas,FRA,Ardèche Department,,high,
+c_arles,Arles,FRA,Bouches-du-Rhône Department,,high,Arles,FRA,Bouches-du-Rhône Department,,high,
+c_castellane,Digne,FRA,Basses-Alpes Department,,high,Digne,FRA,Basses-Alpes Department,,high,
+c_forcalquier,Forcalquier,FRA,Basses-Alpes Department,,high,Forcalquier,FRA,Basses-Alpes Department,,high,"Apt is in Vaucluse, Buis in Drôme"
+c_nice,Nice,FRA,Alpes-Maritimes Department,,high,Nice,FRA,Alpes-Maritimes Department,,high,"French since 1860. Monaco, a sovereign principality, sits on this coast but has no county of its own"
+c_provence,Marseilles,FRA,Bouches-du-Rhône Department,,high,Marseilles,FRA,Bouches-du-Rhône Department,,high,Toulon and Draguignan are in Var
+c_venaissin,Avignon,FRA,Vaucluse Department,,high,Avignon,FRA,Vaucluse Department,,high,
+c_aosta,Aosta,ITA,Turin Province,,low,Aosta,ITA,Aosta Province,,low,"SPLIT IN TWO. Aosta was Italian; Martigny in the Valais, slightly over half the area, was Swiss. Kept with Aosta because the county is named after it. It was never French in this period. Province of Aosta created by decree of 2 January 1927"
+c_faucigny,Chamonix,FRA,Haute-Savoie Department,,high,Chamonix,FRA,Haute-Savoie Department,,high,"Faucigny and Chablais, French since 1860. Switzerland held a treaty right of wartime occupation from 1815, given up in the 1919 settlement"
+c_geneva,Geneva,CHE,Canton of Geneva,,medium,Geneva,CHE,Canton of Geneva,,medium,"Follows its main town. Annecy and Rumilly, about three fifths of the area, were French (Haute-Savoie)"
+c_maurienne,Maurienne,FRA,Savoie Department,,high,Maurienne,FRA,Savoie Department,,high,French since 1860; borders Italy
+c_savoie,Chambéry,FRA,Savoie Department,,high,Chambéry,FRA,Savoie Department,,high,French since 1860. Belley is in Ain
+c_aargau,Lucerne,CHE,Canton of Lucerne,,high,Lucerne,CHE,Canton of Lucerne,,high,Biel (Bienne) is in the Canton of Berne
+c_bern,Berne,CHE,Canton of Berne,,high,Berne,CHE,Canton of Berne,,high,Lausanne is in Vaud
+c_neuchatel,Neuchâtel,CHE,Canton of Neuchâtel,,medium,Neuchâtel,CHE,Canton of Neuchâtel,,medium,"Pontarlier, half of the area, was French (Doubs)"
+c_besancon,Besançon,FRA,Doubs Department,,high,Besançon,FRA,Doubs Department,,high,
+c_bresse,Bourg,FRA,Ain Department,,high,Bourg,FRA,Ain Department,,high,The form Bourg-en-Bresse became official only later
+c_dole,Dole,FRA,Jura Department,,high,Dole,FRA,Jura Department,,high,"Lons-le-Saunier, the prefecture, is also here"
+c_luxeuil,Vesoul,FRA,Haute-Saône Department,,high,Vesoul,FRA,Haute-Saône Department,,high,
+c_salins,Saint-Claude,FRA,Jura Department,,high,Saint-Claude,FRA,Jura Department,,high,"Salins, Arbois and Saint-Claude"
+c_anjou,Angers,FRA,Maine-et-Loire Department,,high,Angers,FRA,Maine-et-Loire Department,,high,
+c_maine,Le Mans,FRA,Sarthe Department,,high,Le Mans,FRA,Sarthe Department,,high,
+c_sable,Laval,FRA,Mayenne Department,,high,Laval,FRA,Mayenne Department,,high,Sablé itself is in Sarthe; Laval and Mayenne are in Mayenne
+c_saumur,Saumur,FRA,Maine-et-Loire Department,,high,Saumur,FRA,Maine-et-Loire Department,,high,Cholet is here too
+c_artois,Arras,FRA,Pas-de-Calais Department,,high,Arras,FRA,Pas-de-Calais Department,,high,
+c_boulogne,Boulogne,FRA,Pas-de-Calais Department,,high,Boulogne,FRA,Pas-de-Calais Department,,high,Abbeville is in Somme
+c_guines,Calais,FRA,Pas-de-Calais Department,,high,Calais,FRA,Pas-de-Calais Department,,high,Gravelines and Cassel are in Nord
+c_berry,Châteauroux,FRA,Indre Department,,high,Châteauroux,FRA,Indre Department,,high,
+c_blois,Blois,FRA,Loir-et-Cher Department,,high,Blois,FRA,Loir-et-Cher Department,,high,
+c_issoudun,Bourges,FRA,Cher Department,,high,Bourges,FRA,Cher Department,,high,Issoudun and Valençay are in Indre; Bourges is the main town
+c_tourraine,Tours,FRA,Indre-et-Loire Department,,high,Tours,FRA,Indre-et-Loire Department,,high,
+c_auxerre,Auxerre,FRA,Yonne Department,,high,Auxerre,FRA,Yonne Department,,high,Donzy is in Nièvre
+c_avalois,Avallon,FRA,Yonne Department,,high,Avallon,FRA,Yonne Department,,high,Vézelay too
+c_chalon,Chalon-sur-Saône,FRA,Saône-et-Loire Department,,high,Chalon-sur-Saône,FRA,Saône-et-Loire Department,,high,Beaune and Cîteaux are in Côte-d'Or
+c_dijon,Dijon,FRA,Côte-d'Or Department,,high,Dijon,FRA,Côte-d'Or Department,,high,Gray is in Haute-Saône
+c_langres,Langres,FRA,Haute-Marne Department,,high,Langres,FRA,Haute-Marne Department,,high,
+c_macon,Mâcon,FRA,Saône-et-Loire Department,,high,Mâcon,FRA,Saône-et-Loire Department,,high,
+c_nevers,Nevers,FRA,Nièvre Department,,high,Nevers,FRA,Nièvre Department,,high,Moulins is in Allier
+c_tonnerrois,Tonnerre,FRA,Yonne Department,,high,Tonnerre,FRA,Yonne Department,,high,Montbard is in Côte-d'Or
+c_chalons,Châlons-sur-Marne,FRA,Marne Department,,high,Châlons-sur-Marne,FRA,Marne Department,,high,Saint-Dizier is in Haute-Marne. The name Châlons-en-Champagne is modern
+c_coulommiers,Provins,FRA,Seine-et-Marne Department,,high,Provins,FRA,Seine-et-Marne Department,,high,
+c_joinville,Joinville,FRA,Haute-Marne Department,,high,Joinville,FRA,Haute-Marne Department,,high,Ligny is in Meuse
+c_meaux,Meaux,FRA,Seine-et-Marne Department,,high,Meaux,FRA,Seine-et-Marne Department,,high,
+c_reims,Rheims,FRA,Marne Department,,high,Reims,FRA,Marne Department,,high,Château-Thierry is in Aisne. English usage was moving from Rheims to Reims
+c_rethel,Mézières,FRA,Ardennes Department,,high,Mézières,FRA,Ardennes Department,,high,Mézières was the prefecture beside Charleville
+c_sens,Sens,FRA,Yonne Department,,high,Sens,FRA,Yonne Department,,high,Nogent and Bar-sur-Seine are in Aube
+c_troyes,Troyes,FRA,Aube Department,,high,Troyes,FRA,Aube Department,,high,
+c_brugge,Bruges,BEL,West Flanders Province,,high,Bruges,BEL,West Flanders Province,,high,Ostend and Zeebrugge coast
+c_gent,Ghent,BEL,East Flanders Province,,high,Ghent,BEL,East Flanders Province,,high,"The barony of Hulst (about a fifth of the county) was Dutch: Zeelandic Flanders, province of Zeeland"
+c_lille,Lille,FRA,Nord Department,,medium,Lille,FRA,Nord Department,,medium,"Lille and Douai, the main towns and over half the area, were French. Courtrai and Tournai in the same county were Belgian"
+c_yperen,Ypres,BEL,West Flanders Province,,medium,Ypres,BEL,West Flanders Province,,medium,"Ypres, Furnes and Dixmude were Belgian. Dunkirk, about a quarter of the area and the biggest town, was French (Nord)"
+c_alencon,Alençon,FRA,Orne Department,,high,Alençon,FRA,Orne Department,,high,Mortain is in Manche
+c_avranches,Cherbourg,FRA,Manche Department,,high,Cherbourg,FRA,Manche Department,,high,
+c_bayeux,Caen,FRA,Calvados Department,,high,Caen,FRA,Calvados Department,,high,
+c_eu,Le Havre,FRA,Seine-Inférieure Department,,high,Le Havre,FRA,Seine-Inférieure Department,,high,Le Havre falls in the barony of Fécamp on the map; Dieppe and Eu are here too
+c_evreux,Évreux,FRA,Eure Department,,high,Évreux,FRA,Eure Department,,high,
+c_lisieux,Lisieux,FRA,Calvados Department,,high,Lisieux,FRA,Calvados Department,,high,Sées is in Orne
+c_rouen,Rouen,FRA,Seine-Inférieure Department,,high,Rouen,FRA,Seine-Inférieure Department,,high,Gisors and Harcourt are in Eure
+c_chartres,Chartres,FRA,Eure-et-Loir Department,,high,Chartres,FRA,Eure-et-Loir Department,,high,Mortagne is in Orne
+c_montargis,Montargis,FRA,Loiret Department,,high,Montargis,FRA,Loiret Department,,high,
+c_orleans,Orléans,FRA,Loiret Department,,high,Orléans,FRA,Loiret Department,,high,Vierzon is in Cher
+c_sancerre,Sancerre,FRA,Cher Department,,high,Sancerre,FRA,Cher Department,,high,Sully is in Loiret
+c_vendome,Vendôme,FRA,Loir-et-Cher Department,,high,Vendôme,FRA,Loir-et-Cher Department,,high,Châteaudun is in Eure-et-Loir
+c_amiens,Amiens,FRA,Somme Department,,high,Amiens,FRA,Somme Department,,high,
+c_beaumont,Beauvais,FRA,Oise Department,,high,Beauvais,FRA,Oise Department,,high,"Mantes, Montfort and Beaumont are in Seine-et-Oise"
+c_brie_francaise,Melun,FRA,Seine-et-Marne Department,,high,Melun,FRA,Seine-et-Marne Department,,high,Fontainebleau is here too
+c_clermont,Saint-Quentin,FRA,Aisne Department,,medium,Saint-Quentin,FRA,Aisne Department,,medium,"Saint-Quentin is the main town. Clermont and Noyon, most of the area, are in Oise"
+c_ile_de_france,Paris,FRA,Seine Department,,high,Paris,FRA,Seine Department,,high,Versailles and Étampes were in Seine-et-Oise
+c_valois,Senlis,FRA,Oise Department,,high,Senlis,FRA,Oise Department,,high,Coucy is in Aisne; Compiègne lies on the edge of this county
+c_vermandois,Laon,FRA,Aisne Department,,high,Laon,FRA,Aisne Department,,high,
+c_almader,Almadén,ESP,Ciudad Real Province,,high,Almadén,ESP,Ciudad Real Province,,high,The mercury mines. The old site of Alarcos is beside Ciudad Real
+c_andujar,Jaén,ESP,Jaén Province,,high,Jaén,ESP,Jaén Province,,high,
+c_calatrava,Ciudad Real,ESP,Ciudad Real Province,,high,Ciudad Real,ESP,Ciudad Real Province,,high,Ciudad Real falls here on the map; Valdepeñas too
+c_cordoba,Cordova,ESP,Córdoba Province,,high,Cordova,ESP,Córdoba Province,,high,Cantillana is in Seville province
+c_almeria,Almería,ESP,Almería Province,,high,Almería,ESP,Almería Province,,high,"Lorca is in Murcia, Baza in Granada"
+c_cabra,Cabra,ESP,Córdoba Province,,medium,Cabra,ESP,Córdoba Province,,medium,"Cabra and Lucena in Córdoba province, slightly over half; Antequera is in Málaga province"
+c_granada,Granada,ESP,Granada Province,,high,Granada,ESP,Granada Province,,high,
+c_malaga,Malaga,ESP,Málaga Province,,high,Malaga,ESP,Málaga Province,,high,Motril is in Granada
+c_algeciras,Algeciras,ESP,Cádiz Province,,high,Algeciras,ESP,Cádiz Province,,high,Morón is in Seville province. British Gibraltar lies off this county and has no county of its own
+c_cadiz,Cadiz,ESP,Cádiz Province,,high,Cadiz,ESP,Cádiz Province,,high,Jerez and Tarifa
+c_moura,Moura,PRT,Beja District,,high,Moura,PRT,Beja District,,high,"Portuguese, on the left bank of the Guadiana with Serpa. CK3 files it under Seville. The shared pasture called the Contienda was divided with Spain by the convention of 27 March 1893"
+c_niebla,Huelva,ESP,Huelva Province,,high,Huelva,ESP,Huelva Province,,high,
+c_sevilla,Seville,ESP,Seville Province,,high,Seville,ESP,Seville Province,,high,
+c_cuenca,Cuenca,ESP,Cuenca Province,,high,Cuenca,ESP,Cuenca Province,,high,Zorita is in Guadalajara
+c_madrid,Madrid,ESP,Madrid Province,,high,Madrid,ESP,Madrid Province,,high,Guadalajara is a separate province
+c_malagon,Malagón,ESP,Ciudad Real Province,,medium,Malagón,ESP,Ciudad Real Province,,medium,"Malagón and Cabañeros, slightly over half; La Jara and La Puebla de Montalbán are in Toledo"
+c_molina,Sigüenza,ESP,Guadalajara Province,,high,Sigüenza,ESP,Guadalajara Province,,high,Medinaceli is in Soria
+c_mora,Ocaña,ESP,Toledo Province,,high,Ocaña,ESP,Toledo Province,,high,Uclés is in Cuenca
+c_toledo,Toledo,ESP,Toledo Province,,high,Toledo,ESP,Toledo Province,,high,
+c_albarracin,Albarracín,ESP,Teruel Province,,high,Albarracín,ESP,Teruel Province,,high,Belchite is in Saragossa
+c_alcaniz,Alcañiz,ESP,Teruel Province,,high,Alcañiz,ESP,Teruel Province,,high,Caspe is in Saragossa
+c_alto_aragon,Jaca,ESP,Huesca Province,,high,Jaca,ESP,Huesca Province,,high,Uncastillo is in Saragossa
+c_calatayud,Calatayud,ESP,Saragossa Province,,high,Calatayud,ESP,Saragossa Province,,high,Daroca too
+c_fraga,Fraga,ESP,Huesca Province,,high,Fraga,ESP,Huesca Province,,high,
+c_huesca,Huesca,ESP,Huesca Province,,high,Huesca,ESP,Huesca Province,,high,
+c_sobrarbe,Sobrarbe,ESP,Huesca Province,,high,Sobrarbe,ESP,Huesca Province,,high,Historical district with Ribagorza
+c_zaragoza,Saragossa,ESP,Saragossa Province,,high,Saragossa,ESP,Saragossa Province,,high,
+c_barcelona,Barcelona,ESP,Barcelona Province,,high,Barcelona,ESP,Barcelona Province,,high,The Catalan Mancomunitat (1914-25) was gone by 1929
+c_girona,Gerona,ESP,Gerona Province,,high,Gerona,ESP,Gerona Province,,high,
+c_lleida,Lérida,ESP,Lérida Province,,high,Lérida,ESP,Lérida Province,,high,
+c_pallas,Tremp,ESP,Lérida Province,,high,Tremp,ESP,Lérida Province,,high,Pallars and the Val d'Aran (Viella)
+c_puigcerda,Puigcerdá,ESP,Gerona Province,,high,Puigcerdá,ESP,Gerona Province,,high,Spanish Cerdagne with the exclave of Llivia inside France
+c_rossello,Perpignan,FRA,Pyrénées-Orientales Department,,medium,Perpignan,FRA,Pyrénées-Orientales Department,,medium,"French since 1659. Perpignan and Prades, about three fifths of the area, are French; Roses (Rosas) is Spanish, in Gerona"
+c_tarragona,Tarragona,ESP,Tarragona Province,,high,Tarragona,ESP,Tarragona Province,,high,Tortosa too
+c_urgell,Seo de Urgel,ESP,Lérida Province,Bishop Salvador Casañas (co-prince of Andorra),high,Seo de Urgel,ESP,Lérida Province,Bishop Justí Guitart (co-prince of Andorra),high,The barony of Andorra (about a quarter of the county) was not Spanish: a co-principality of the Bishop of Urgel and the French head of state. The rest is Spain
+c_faro,Faro,PRT,Faro District,,high,Faro,PRT,Faro District,,high,Mértola is in Beja
+c_silves,Silves,PRT,Faro District,,high,Silves,PRT,Faro District,,high,Lagos too; Ourique is in Beja
+c_badajoz,Badajoz,ESP,Badajoz Province,,high,Badajoz,ESP,Badajoz Province,,high,The barony of Olivenza (about a quarter) was claimed by Portugal; see disputes
+c_caceres,Cáceres,ESP,Cáceres Province,,high,Cáceres,ESP,Cáceres Province,,high,
+c_medellin,Medellín,ESP,Badajoz Province,,high,Medellín,ESP,Badajoz Province,,high,
+c_merida,Mérida,ESP,Badajoz Province,,high,Mérida,ESP,Badajoz Province,,high,Trujillo is in Cáceres
+c_plasencia,Plasencia,ESP,Cáceres Province,,high,Plasencia,ESP,Cáceres Province,,high,
+c_alcacer_do_sal,Alcácer do Sal,PRT,Lisbon District,,medium,Alcácer do Sal,PRT,Setúbal District,,medium,"In Lisbon District until Setúbal District was cut out of it in 1926. Montemor-o-Novo and Viana, about half of the area, were in Évora District"
+c_beja,Evora,PRT,Évora District,,high,Évora,PRT,Évora District,,high,"Beja, over half the area, is its own district"
+c_elvas,Elvas,PRT,Portalegre District,,high,Elvas,PRT,Portalegre District,,high,
+c_lisboa,Lisbon,PRT,Lisbon District,,high,Lisbon,PRT,Lisbon District,,high,Setúbal became a separate district in 1926; Santarém is another
+c_amaya,Miranda de Ebro,ESP,Burgos Province,,high,Miranda de Ebro,ESP,Burgos Province,,high,
+c_asturias_de_santillana,Santander,ESP,Santander Province,,high,Santander,ESP,Santander Province,,high,
+c_burgos,Burgos,ESP,Burgos Province,,high,Burgos,ESP,Burgos Province,,high,Palencia is a separate province
+c_cuellar,Segovia,ESP,Segovia Province,,high,Segovia,ESP,Segovia Province,,high,
+c_olmedo,Olmedo,ESP,Valladolid Province,,high,Olmedo,ESP,Valladolid Province,,high,
+c_soria,Soria,ESP,Soria Province,,high,Soria,ESP,Soria Province,,high,
+c_valladolid,Valladolid,ESP,Valladolid Province,,high,Valladolid,ESP,Valladolid Province,,high,
+c_asturias_de_oviedo,Oviedo,ESP,Oviedo Province,,high,Oviedo,ESP,Oviedo Province,,high,Gijón too; the Asturian coalfield
+c_pravia,Luarca,ESP,Oviedo Province,,high,Luarca,ESP,Oviedo Province,,high,Western Asturias; Cangas del Narcea was called Cangas de Tineo until the 1920s
+c_avila,Ávila,ESP,Ávila Province,,high,Ávila,ESP,Ávila Province,,high,Medina del Campo is in Valladolid
+c_benavente,Benavente,ESP,Zamora Province,,high,Benavente,ESP,Zamora Province,,high,
+c_leon,Leon,ESP,León Province,,high,Leon,ESP,León Province,,high,
+c_salamanca,Salamanca,ESP,Salamanca Province,,high,Salamanca,ESP,Salamanca Province,,high,
+c_zamora,Zamora,ESP,Zamora Province,,high,Zamora,ESP,Zamora Province,,high,
+c_najera,Logroño,ESP,Logroño Province,,high,Logroño,ESP,Logroño Province,,high,
+c_navarra,Pamplona,ESP,Navarre Province,,high,Pamplona,ESP,Navarre Province,,high,Navarre kept its own tax arrangement with Madrid
+c_tudela,Tudela,ESP,Navarre Province,,high,Tudela,ESP,Navarre Province,,high,
+c_ipuskoa,San Sebastián,ESP,Guipúzcoa Province,,high,San Sebastián,ESP,Guipúzcoa Province,,high,Basque province with a tax agreement (concierto económico)
+c_viscaya,Bilbao,ESP,Vizcaya Province,,high,Bilbao,ESP,Vizcaya Province,,high,"Álava (Vitoria), a separate province, is over half the area. Both had tax agreements with Madrid"
+c_aveiro,Aveiro,PRT,Aveiro District,,high,Aveiro,PRT,Aveiro District,,high,Lamego and Cinfães are in Viseu District
+c_castelo_branco,Castello Branco,PRT,Castelo Branco District,,high,Castelo Branco,PRT,Castelo Branco District,,high,Abrantes is in Santarém District
+c_coimbra,Coimbra,PRT,Coimbra District,,high,Coimbra,PRT,Coimbra District,,high,Leiria and Óbidos are in Leiria District
+c_viseu,Vizeu,PRT,Viseu District,,high,Viseu,PRT,Viseu District,,high,Trancoso is in Guarda District
+c_braganza,Braganza,PRT,Bragança District,,high,Braganza,PRT,Bragança District,,high,Vila Real is a separate district
+c_porto,Oporto,PRT,Porto District,,high,Oporto,PRT,Porto District,,high,Braga is a separate district
+c_astorga,Lugo,ESP,Lugo Province,,medium,Lugo,ESP,Lugo Province,,medium,"Lugo and Monforte are in Lugo province; Orense, Astorga and Ponferrada are in others"
+c_coruna,Corunna,ESP,Corunna Province,,high,Corunna,ESP,Corunna Province,,high,Ferrol too; Mondoñedo is in Lugo
+c_monterrei,Verín,ESP,Orense Province,,high,Verín,ESP,Orense Province,,high,District of Monterrey
+c_santiago,Santiago de Compostela,ESP,Corunna Province,,high,Santiago de Compostela,ESP,Corunna Province,,high,
+c_tui,Vigo,ESP,Pontevedra Province,,high,Vigo,ESP,Pontevedra Province,,high,
+c_iviza,Iviza,ESP,Balearic Islands Province,,high,Ibiza,ESP,Balearic Islands Province,,high,
+c_mallorca,Majorca,ESP,Balearic Islands Province,,high,Majorca,ESP,Balearic Islands Province,,high,
+c_menorca,Minorca,ESP,Balearic Islands Province,,high,Minorca,ESP,Balearic Islands Province,,high,
+c_alarcon,Alarcón,ESP,Cuenca Province,,high,Alarcón,ESP,Cuenca Province,,high,
+c_alcaraz,Albacete,ESP,Albacete Province,,high,Albacete,ESP,Albacete Province,,high,
+c_murcia,Murcia,ESP,Murcia Province,,high,Murcia,ESP,Murcia Province,,high,Cartagena naval base
+c_alicante,Alicante,ESP,Alicante Province,,high,Alicante,ESP,Alicante Province,,high,
+c_castellon,Castellón de la Plana,ESP,Castellón Province,,high,Castellón de la Plana,ESP,Castellón Province,,high,Amposta is in Tarragona
+c_denia,Denia,ESP,Alicante Province,,high,Denia,ESP,Alicante Province,,high,Játiva is in Valencia province
+c_teruel,Teruel,ESP,Teruel Province,,high,Teruel,ESP,Teruel Province,,high,
+c_valencia,Valencia,ESP,Valencia Province,,high,Valencia,ESP,Valencia Province,,high,
+c_breifne,Cavan,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Cavan,IRL,County Cavan,,high,"Cavan, Leitrim and Longford, all in the Free State. Only the barony of Belcoo (Fermanagh, about a seventh of the county) was in Northern Ireland"
+c_connacht,Galway,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Galway,IRL,County Galway,,high,Galway with southern Roscommon
+c_mayo,Mayo,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Mayo,IRL,County Mayo,,high,Mayo with Sligo and northern Roscommon
+c_leinster,Wexford,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Wexford,IRL,County Wexford,,high,Wexford and Carlow
+c_ossory,Kilkenny,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Kilkenny,IRL,County Kilkenny,,high,Kilkenny and part of Kildare and Queen's County (Leix after independence)
+c_athlone,Athlone,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Athlone,IRL,County Westmeath,,high,Westmeath and King's County (renamed Offaly); Birr was often called Parsonstown in 1901
+c_dublin,Dublin,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Dublin,IRL,County Dublin,,high,"Dublin, Wicklow, Kildare, Meath and Drogheda. Seat of the Irish government on both dates"
+c_desmond,Cork,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Cork,IRL,County Cork,,high,Cork and Kerry. In 1929 Britain still kept harbour forts at Berehaven and Queenstown (Cobh) under the 1921 Treaty; the land was Free State territory
+c_ennis,Clare,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Clare,IRL,County Clare,,high,Clare
+c_ormond,Waterford,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Waterford,IRL,County Waterford,,high,Waterford and south Tipperary
+c_thomond,Limerick,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Limerick,IRL,County Limerick,,high,Limerick and north Tipperary
+c_ailech,Donegal,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Donegal,IRL,County Donegal,,medium,"SPLIT BY THE 1920-25 BORDER. Three of four baronies, about three quarters of the area, are Donegal in the Free State. The city of Londonderry, the biggest town, was in Northern Ireland. Britain kept the Lough Swilly forts until 1938"
+c_oriel,Armagh,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Armagh,GBR,Northern Ireland,Government of Northern Ireland (Viscount Craigavon),medium,"SPLIT BY THE 1920-25 BORDER. Armagh, Dungannon and most of Clogher (about seven tenths) were in Northern Ireland; Dundalk and Ardee (County Louth) and Monaghan town were in the Free State"
+c_ulster,Belfast,GBR,Ireland,Lord Lieutenant Earl Cadogan,high,Belfast,GBR,Northern Ireland,Government of Northern Ireland (Viscount Craigavon),high,"Antrim and Down, wholly in Northern Ireland"
+c_angus,Forfarshire,GBR,Scotland,,high,Angus,GBR,Scotland,,high,The county was officially Forfarshire until 1928 and Angus after that. Dundee is its main town
+c_atholl,Atholl,GBR,Scotland,,high,Atholl,GBR,Scotland,,high,District of Perthshire
+c_fife,Fife,GBR,Scotland,,high,Fife,GBR,Scotland,,high,County of Fife
+c_gowrie,Perth,GBR,Scotland,,high,Perth,GBR,Scotland,,high,St Johnston is the old name of Perth. County of Perth
+c_mearns,Aberdeen,GBR,Scotland,,high,Aberdeen,GBR,Scotland,,high,Aberdeenshire and Kincardineshire (the Mearns)
+c_strathearn,Stirling,GBR,Scotland,,high,Stirling,GBR,Scotland,,high,"Stirlingshire, with Clackmannanshire and south-west Perthshire"
+c_annandale,Dumfries,GBR,Scotland,,high,Dumfries,GBR,Scotland,,high,Dumfriesshire
+c_ayrshire,Ayrshire,GBR,Scotland,,high,Ayrshire,GBR,Scotland,,high,County of Ayr; the barony of Strathgryte is Renfrewshire
+c_carrick,Carrick,GBR,Scotland,,high,Carrick,GBR,Scotland,,high,Southern district of Ayrshire: Maybole and Girvan
+c_galloway,Galloway,GBR,Scotland,,high,Galloway,GBR,Scotland,,high,Wigtownshire and the Stewartry of Kirkcudbright
+c_lennox,Glasgow,GBR,Scotland,,high,Glasgow,GBR,Scotland,,high,Glasgow was a county of a city; the rest is Dunbartonshire
+c_dunbar,Berwickshire,GBR,Scotland,,medium,Berwickshire,GBR,Scotland,,medium,Dunbar itself was in Haddingtonshire (East Lothian from 1921). Berwick-upon-Tweed was administered with Northumberland in England
+c_lanarkshire,Lanarkshire,GBR,Scotland,,high,Lanarkshire,GBR,Scotland,,high,County of Lanark
+c_linlithgowshire,Linlithgowshire,GBR,Scotland,,high,West Lothian,GBR,Scotland,,high,Renamed West Lothian in the early 1920s (sources give 1921 or 1924); Falkirk was in Stirlingshire
+c_lothian,Edinburgh,GBR,Scotland,,high,Edinburgh,GBR,Scotland,,high,Edinburghshire (Midlothian) and western East Lothian
+c_teviotdale,Roxburghshire,GBR,Scotland,,high,Roxburghshire,GBR,Scotland,,high,Roxburghshire and Selkirkshire
+c_buchan,Banff,GBR,Scotland,,high,Banff,GBR,Scotland,,high,Banffshire and north-east Aberdeenshire (Peterhead)
+c_caithness,Caithness,GBR,Scotland,,high,Caithness,GBR,Scotland,,high,County of Caithness
+c_inverness,Inverness,GBR,Scotland,,high,Inverness,GBR,Scotland,,high,Inverness-shire
+c_moray,Elginshire,GBR,Scotland,,medium,Moray,GBR,Scotland,,medium,Elginshire or Moray. The county council had taken the name Moray by the 1920s but sources disagree on the date (1918 or 1930)
+c_ross,Ross and Cromarty,GBR,Scotland,,high,Ross and Cromarty,GBR,Scotland,,high,County of Ross and Cromarty
+c_sutherland,Sutherland,GBR,Scotland,,high,Sutherland,GBR,Scotland,,high,County of Sutherland
+c_isle_of_man,Isle of Man,GBR,Isle of Man,Lieutenant Governor Lord Henniker,high,Isle of Man,GBR,Isle of Man,Lieutenant Governor Sir Claude Hill,high,"Crown dependency, not part of the United Kingdom; its own parliament, Tynwald. The Channel Islands have no county on this map"
+c_argyll,Argyllshire,GBR,Scotland,,high,Argyllshire,GBR,Scotland,,high,County of Argyll
+c_inner_hebrides,Inner Hebrides,GBR,Scotland,,high,Inner Hebrides,GBR,Scotland,,high,Islay and Iona in Argyllshire; Arran in Buteshire
+c_outer_hebrides,Outer Hebrides,GBR,Scotland,,high,Outer Hebrides,GBR,Scotland,,high,Skye and the Uists in Inverness-shire; Lewis in Ross and Cromarty
+c_brecknockshire,Brecknockshire,GBR,Wales,,high,Brecknockshire,GBR,Wales,,high,Administrative county of Brecknock; county town Brecon
+c_carmarthenshire,Carmarthenshire,GBR,Wales,,high,Carmarthenshire,GBR,Wales,,high,Administrative county of Carmarthen
+c_glamorgan,Glamorganshire,GBR,Wales,,high,Glamorgan,GBR,Wales,,high,Cardiff and Swansea; the largest population in Wales
+c_monmouthshire,Monmouthshire,GBR,England,,medium,Monmouthshire,GBR,England,,medium,"Law still counted it an English county until 1974, though it was often grouped as Wales and Monmouthshire. Use Wales if you group by culture or administration"
+c_pembrokeshire,Pembrokeshire,GBR,Wales,,high,Pembrokeshire,GBR,Wales,,high,Administrative county of Pembroke
+c_anglesey,Anglesey,GBR,Wales,,high,Anglesey,GBR,Wales,,high,Administrative county of Anglesey
+c_caernarfonshire,Carnarvonshire,GBR,Wales,,high,Caernarvonshire,GBR,Wales,,high,Official spelling changed on 1 July 1926; the form Caernarfonshire is later
+c_cardiganshire,Cardiganshire,GBR,Wales,,high,Cardiganshire,GBR,Wales,,high,Administrative county of Cardigan
+c_denbighshire,Denbighshire,GBR,Wales,,high,Denbighshire,GBR,Wales,,high,Includes most of Flintshire (Tegeingl) on this map
+c_merioneth,Merionethshire,GBR,Wales,,high,Merionethshire,GBR,Wales,,high,Administrative county of Merioneth
+c_hereford,Herefordshire,GBR,England,,high,Herefordshire,GBR,England,,high,An English county throughout; CK3 files it under Wales only because of Powys
+c_maldwyn,Montgomeryshire,GBR,Wales,,high,Montgomeryshire,GBR,Wales,,high,Administrative county of Montgomery
+c_sir_faesyfed,Radnorshire,GBR,Wales,,high,Radnorshire,GBR,Wales,,high,Administrative county of Radnor

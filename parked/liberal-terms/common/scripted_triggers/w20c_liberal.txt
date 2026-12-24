@@ -1,0 +1,37 @@
+# Character scope. The bargain is with Lloyd George, not with his family's
+# seat. A successor or a prisoner cannot promise the Liberal vote.
+w20c_liberal_leader_trigger = {
+	w20c_mp_30_trigger = yes
+	is_alive = yes
+	is_imprisoned = no
+	is_incapable = no
+	w20c_elector_trigger = yes
+}
+
+# Any scope. Neither party has a majority in the House elected in May 1929.
+w20c_liberal_open_trigger = {
+	game_start_date = 1929.1.1
+	title:e_britannia = {
+		has_variable = w20c_new_house
+		NOR = {
+			has_variable = w20c_liberal_pact
+			has_variable = w20c_liberal_closed
+		}
+	}
+}
+
+# Premier scope. Works are always a promise. The inquiry is paid at once.
+w20c_liberal_can_pay_reform_trigger = { prestige >= 40 }
+
+# Title scope. Seats 30 and 32 follow Lloyd George. Simon, at 31, never does.
+# The support lasts exactly a year and dies with the man who promised it.
+w20c_liberal_pact_trigger = {
+	has_variable = w20c_liberal_pact
+	has_variable = w20c_liberal_term
+	has_variable = w20c_new_house
+	w20c_liberal_leader_lives_trigger = yes
+}
+w20c_liberal_leader_lives_trigger = {
+	exists = character:1300000240
+	character:1300000240 ?= { is_alive = yes }
+}

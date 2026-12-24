@@ -1,0 +1,158 @@
+# A minority premier can look for support across the aisle. The odds are the
+# interaction's own acceptance breakdown.
+w20c_liberal_terms_interaction = {
+	category = interaction_category_diplomacy
+	filter_tags = { assembly_interaction }
+	common_interaction = yes
+	icon = alliance
+	desc = w20c_liberal_terms_interaction_desc
+	use_diplomatic_range = no
+	popup_on_receive = yes
+	pause_on_receive = yes
+
+	is_shown = {
+		scope:actor = { is_ai = no w20c_parliament_premier_trigger = yes }
+		scope:recipient = { w20c_liberal_leader_trigger = yes }
+		title:e_britannia = { has_variable = w20c_new_house }
+	}
+	is_valid_showing_failures_only = {
+		custom_description = {
+			text = w20c_liberal_unavailable
+			w20c_liberal_open_trigger = yes
+		}
+	}
+	options_heading = w20c_liberal_choose
+	send_options_exclusive = yes
+	send_option = {
+		is_valid = { always = yes }
+		flag = w20c_liberal_works
+		localization = w20c_liberal_works
+	}
+	send_option = {
+		is_valid = { scope:actor = { w20c_liberal_can_pay_reform_trigger = yes } }
+		flag = w20c_liberal_reform
+		localization = w20c_liberal_reform
+	}
+	can_send = {
+		custom_description = {
+			text = w20c_liberal_choice_required
+			OR = {
+				scope:w20c_liberal_works ?= yes
+				scope:w20c_liberal_reform ?= yes
+			}
+		}
+	}
+
+	ai_accept = {
+		base = 15
+		opinion_modifier = {
+			who = scope:recipient
+			opinion_target = scope:actor
+			multiplier = 0.5
+		}
+		modifier = {
+			add = 25
+			desc = w20c_liberal_act_reason
+			scope:w20c_liberal_works ?= yes
+			title:e_britannia = { has_variable = w20c_roads_act }
+		}
+		modifier = {
+			add = 20
+			desc = w20c_liberal_reform_reason
+			scope:w20c_liberal_reform ?= yes
+		}
+	}
+	on_accept = {
+		if = {
+			limit = { scope:w20c_liberal_works ?= yes }
+			custom_tooltip = w20c_liberal_works_result
+			hidden_effect = { scope:actor = { w20c_liberal_works_effect = yes } }
+		}
+		else = {
+			custom_tooltip = w20c_liberal_reform_result
+			hidden_effect = { scope:actor = { w20c_liberal_reform_effect = yes } }
+		}
+		hidden_effect = { w20c_announce_liberal_effect = { EVENT = w20cliberal.1 } }
+	}
+	on_decline = {
+		title:e_britannia = { set_variable = { name = w20c_liberal_closed value = 1 days = 90 } }
+	}
+}
+
+# Lloyd George can name the price himself.
+w20c_liberal_offer_interaction = {
+	category = interaction_category_diplomacy
+	filter_tags = { assembly_interaction }
+	common_interaction = yes
+	icon = alliance
+	desc = w20c_liberal_offer_interaction_desc
+	use_diplomatic_range = no
+	popup_on_receive = yes
+	pause_on_receive = yes
+
+	is_shown = {
+		scope:actor = { is_ai = no w20c_liberal_leader_trigger = yes }
+		scope:recipient = { w20c_parliament_premier_trigger = yes }
+		title:e_britannia = { has_variable = w20c_new_house }
+	}
+	is_valid_showing_failures_only = {
+		custom_description = {
+			text = w20c_liberal_unavailable
+			w20c_liberal_open_trigger = yes
+		}
+	}
+	options_heading = w20c_liberal_choose
+	send_options_exclusive = yes
+	send_option = {
+		flag = w20c_liberal_works
+		localization = w20c_liberal_works
+	}
+	send_option = {
+		is_valid = { scope:recipient = { w20c_liberal_can_pay_reform_trigger = yes } }
+		flag = w20c_liberal_reform
+		localization = w20c_liberal_reform
+	}
+	can_send = {
+		custom_description = {
+			text = w20c_liberal_choice_required
+			OR = {
+				scope:w20c_liberal_works ?= yes
+				scope:w20c_liberal_reform ?= yes
+			}
+		}
+	}
+	ai_accept = {
+		base = 20
+		opinion_modifier = {
+			who = scope:recipient
+			opinion_target = scope:actor
+			multiplier = 0.5
+		}
+		modifier = {
+			add = 30
+			desc = w20c_liberal_need_reason
+			title:e_britannia = { has_variable = w20c_confidence_pending }
+		}
+		modifier = {
+			add = -25
+			desc = w20c_liberal_price_reason
+			scope:w20c_liberal_reform ?= yes
+			scope:recipient = { prestige < 100 }
+		}
+	}
+	on_accept = {
+		if = {
+			limit = { scope:w20c_liberal_works ?= yes }
+			custom_tooltip = w20c_liberal_works_result
+			hidden_effect = { scope:recipient = { w20c_liberal_works_effect = yes } }
+		}
+		else = {
+			custom_tooltip = w20c_liberal_reform_result
+			hidden_effect = { scope:recipient = { w20c_liberal_reform_effect = yes } }
+		}
+		hidden_effect = { w20c_announce_liberal_effect = { EVENT = w20cliberal.1 } }
+	}
+	on_decline = {
+		title:e_britannia = { set_variable = { name = w20c_liberal_closed value = 1 days = 90 } }
+	}
+}

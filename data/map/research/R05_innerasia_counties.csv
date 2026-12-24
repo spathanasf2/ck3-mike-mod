@@ -1,0 +1,409 @@
+county,name_1901,owner_1901,unit_1901,local_1901,conf_1901,name_1929,owner_1929,unit_1929,local_1929,conf_1929,note
+c_eman_murkonno,Mikhailo-Semenovskaya,RUS,Amur Oblast,,high,Birobidzhan,RUS,Russian SFSR: Far Eastern Krai,,high,Future Jewish Autonomous Oblast. In 1929 the station was still Tikhonkaya; Biro-Bidzhan was the name of the district set aside for Jewish settlement in March 1928.
+c_eman_nimen,Innokentyevskaya,RUS,Amur Oblast,,high,Arkhara,RUS,Russian SFSR: Far Eastern Krai,,high,"Left bank of the Amur just below the Bureya mouth, so Russian, not Chinese. The Blagoveshchensk and Zeya district (with the former 64 villages) is impassable land on this map."
+c_eman_urmi,Urmi,RUS,Amur Oblast,,medium,Urmi,RUS,Russian SFSR: Far Eastern Krai,,medium,"River name. The Amur-Maritime oblast line ran roughly straight from the upper Bureya to Khabarovsk, just east of here."
+c_eman_vanda,Radde,RUS,Amur Oblast,,high,Obluchye,RUS,Russian SFSR: Far Eastern Krai,,high,Cossack village Radde on the Amur in 1901; railway town Obluchye in 1929. Lesser Khingan.
+c_eman_boli,Khabarovsk,RUS,Maritime Oblast,,high,Khabarovsk,RUS,Russian SFSR: Far Eastern Krai,,high,Seat of the Priamur Governor-General in 1901 and of the Far Eastern Krai in 1929.
+c_eman_choripi,Kur,RUS,Amur Oblast,,medium,Volochayevka,RUS,Russian SFSR: Far Eastern Krai,,high,On the 1901 oblast line itself; the Kur is counted with Amur Oblast. Volochayevka station became known through the battle of 1922.
+c_eman_mohean,Khor,RUS,Maritime Oblast,,high,Khor,RUS,Russian SFSR: Far Eastern Krai,,high,Ussuri right bank south of Khabarovsk.
+c_eman_molihewen,Troitskoye,RUS,Maritime Oblast,,high,Troitskoye,RUS,Russian SFSR: Far Eastern Krai,,high,Main village on the Amur between Khabarovsk and Komsomolsk.
+c_eman_birija,Chekunda,RUS,Amur Oblast,,medium,Chekunda,RUS,Russian SFSR: Far Eastern Krai,,medium,Upper Bureya.
+c_eman_turma,Tyrma,RUS,Amur Oblast,,medium,Tyrma,RUS,Russian SFSR: Far Eastern Krai,,medium,"River district; name follows the Tyrma, a Bureya tributary."
+c_eman_urehokto,Upper Urmi,RUS,Amur Oblast,,medium,Upper Urmi,RUS,Russian SFSR: Far Eastern Krai,,medium,Thinly settled taiga; river name.
+c_eman_amgun,Nikolayevsk,RUS,Maritime Oblast,,high,Nikolayevsk-on-Amur,RUS,Russian SFSR: Far Eastern Krai,,high,Destroyed in 1920 and rebuilt; okrug centre in 1929.
+c_eman_nurgan,Sofiysk,RUS,Maritime Oblast,,high,Sofiysk,RUS,Russian SFSR: Far Eastern Krai,,high,Lower Amur right bank with Mariinsk and De-Kastri.
+c_eman_tugur,Tugur,RUS,Maritime Oblast,,high,Tugur,RUS,Russian SFSR: Far Eastern Krai,,high,Udsk district on the Sea of Okhotsk.
+c_eman_kerin,Permskoye,RUS,Maritime Oblast,,high,Permskoye,RUS,Russian SFSR: Far Eastern Krai,,high,Village on the site of Komsomolsk (founded 1932).
+c_eman_khadul,Kerbi,RUS,Maritime Oblast,,medium,Kerbi,RUS,Russian SFSR: Far Eastern Krai,,medium,Gold field centre on the Amgun.
+c_eman_tudali,Evoron,RUS,Maritime Oblast,,medium,Evoron,RUS,Russian SFSR: Far Eastern Krai,,medium,Lake Evoron.
+c_eman_yam_alin,Dusse-Alin,RUS,Maritime Oblast,,medium,Dusse-Alin,RUS,Russian SFSR: Far Eastern Krai,,medium,Mountain name. The Yam-Alin ridge formed the edge of Amur Oblast.
+c_eman_beihean,Nizhne-Tambovskoye,RUS,Maritime Oblast,,high,Nizhne-Tambovskoye,RUS,Russian SFSR: Far Eastern Krai,,high,Right bank of the lower Amur.
+c_eman_heishuiyang,Tumnin,RUS,Maritime Oblast,,high,Tumnin,RUS,Russian SFSR: Far Eastern Krai,,high,Tatar Strait coast north of Imperial Harbour.
+c_eman_wuguihai,Imperial Harbour,RUS,Maritime Oblast,,high,Sovetskaya Gavan,RUS,Russian SFSR: Far Eastern Krai,,high,"Imperatorskaya Gavan, renamed Sovetskaya Gavan in the early 1920s."
+c_eman_yerenhe,Sikhote-Alin,RUS,Maritime Oblast,,medium,Sikhote-Alin,RUS,Russian SFSR: Far Eastern Krai,,medium,"Upper Khor valley, almost uninhabited; mountain name."
+c_chupka,Etorofu,JPN,Hokkaido,,high,Etorofu,JPN,Hokkaido,,high,"Kunashiri and Etorofu, Japanese by the Treaty of Shimoda (1855)."
+c_menas,Obihiro,JPN,Hokkaido,,high,Obihiro,JPN,Hokkaido,,high,Tokachi and Hidaka coast.
+c_simenas,Kushiro,JPN,Hokkaido,,high,Kushiro,JPN,Hokkaido,,high,With Nemuro and Shiretoko.
+c_soya,Wakkanai,JPN,Hokkaido,,high,Wakkanai,JPN,Hokkaido,,high,With Nayoro and Mombetsu.
+c_kusunkotan,Korsakovsk,RUS,Sakhalin Island,Military Governor of Sakhalin (penal colony),high,Toyohara,JPN,Karafuto,,high,Russian from 1875 to 1905. In 1929 Toyohara was the capital of Karafuto; Kusunkotan itself is Otomari (Korsakov).
+c_pogibi,Alexandrovsk,RUS,Sakhalin Island,Military Governor of Sakhalin (penal colony),high,Alexandrovsk,RUS,Russian SFSR: Far Eastern Krai,,high,North of 50 N. Japan evacuated it in May 1925 and kept only oil and coal concessions.
+c_tarayka,Tikhmenevsk,RUS,Sakhalin Island,Military Governor of Sakhalin (penal colony),high,Shikuka,JPN,Karafuto,,high,"Just south of 50 N, so Japanese after the Treaty of Portsmouth (1905), but Russian in 1901."
+c_ioci,Otaru,JPN,Hokkaido,,high,Otaru,JPN,Hokkaido,,high,
+c_iskar,Sapporo,JPN,Hokkaido,,high,Sapporo,JPN,Hokkaido,,high,Seat of the Hokkaido government; includes Asahikawa and Rumoi.
+c_sum,Muroran,JPN,Hokkaido,,high,Muroran,JPN,Hokkaido,,high,
+c_uskes,Hakodate,JPN,Hokkaido,,high,Hakodate,JPN,Hokkaido,,high,
+c_isawa,Morioka,JPN,Iwate Prefecture,,high,Morioka,JPN,Iwate Prefecture,,high,
+c_iwaki,Taira,JPN,Fukushima Prefecture,,high,Taira,JPN,Fukushima Prefecture,,high,The Iwaki district; Taira was its town.
+c_iwase,Fukushima,JPN,Fukushima Prefecture,,high,Fukushima,JPN,Fukushima Prefecture,,high,With Aizu and Koriyama.
+c_korehari,Sendai,JPN,Miyagi Prefecture,,high,Sendai,JPN,Miyagi Prefecture,,high,
+c_tsugaru,Aomori,JPN,Aomori Prefecture,,high,Aomori,JPN,Aomori Prefecture,,high,
+c_nushiro,Akita,JPN,Akita Prefecture,,high,Akita,JPN,Akita Prefecture,,high,
+c_tokisara,Yamagata,JPN,Yamagata Prefecture,,high,Yamagata,JPN,Yamagata Prefecture,,high,
+c_kada,Cheremkhovo,RUS,Irkutsk Governorate,,high,Cheremkhovo,RUS,Russian SFSR: Siberian Krai,,high,Cheremkhovo coal field and the Alar steppe. The Alar aimak was Buryat-Mongol ASSR land in 1929.
+c_kitoi,Usolye,RUS,Irkutsk Governorate,,high,Usolye,RUS,Russian SFSR: Siberian Krai,,high,Salt town on the Angara.
+c_kymyl_tey,Zima,RUS,Irkutsk Governorate,,high,Zima,RUS,Russian SFSR: Siberian Krai,,high,
+c_okangara,Balagansk,RUS,Irkutsk Governorate,,high,Balagansk,RUS,Russian SFSR: Siberian Krai,,high,Between the Oka and the Angara.
+c_bratsk,Bratsk,RUS,Irkutsk Governorate,,high,Bratsk,RUS,Russian SFSR: Siberian Krai,,high,Bratsky Ostrog.
+c_chuna,Taishet,RUS,Irkutsk Governorate,,high,Taishet,RUS,Russian SFSR: Siberian Krai,,high,Railway station opened in 1897.
+c_tulun,Tulun,RUS,Irkutsk Governorate,,high,Tulun,RUS,Russian SFSR: Siberian Krai,,high,
+c_gatsuurgazar,Ust-Kut,RUS,Irkutsk Governorate,,medium,Ust-Kut,RUS,Russian SFSR: Siberian Krai,,medium,Upper Lena.
+c_ilga,Zhigalovo,RUS,Irkutsk Governorate,,medium,Zhigalovo,RUS,Russian SFSR: Siberian Krai,,medium,Upper Lena and Ilim.
+c_lena,Kirensk,RUS,Irkutsk Governorate,,high,Kirensk,RUS,Russian SFSR: Siberian Krai,,high,Between the Lena and the Kirenga.
+c_kansk,Kansk,RUS,Yenisei Governorate,,high,Kansk,RUS,Russian SFSR: Siberian Krai,,high,
+c_krasnoyarsk,Krasnoyarsk,RUS,Yenisei Governorate,,high,Krasnoyarsk,RUS,Russian SFSR: Siberian Krai,,high,
+c_mana,Klyukvennaya,RUS,Yenisei Governorate,,high,Klyukvennaya,RUS,Russian SFSR: Siberian Krai,,high,"Railway station, now Uyar."
+c_shishina,Taseyevo,RUS,Yenisei Governorate,,high,Taseyevo,RUS,Russian SFSR: Siberian Krai,,high,
+c_tagul,Irbeyskoye,RUS,Yenisei Governorate,,high,Irbeyskoye,RUS,Russian SFSR: Siberian Krai,,high,
+c_baigaluuls,Baikalskoye,RUS,Irkutsk Governorate,,medium,Baikalskoye,RUS,Russian SFSR: Siberian Krai,,low,North-west shore of Baikal and upper Chaya. The Baikal shore strip was probably already Buryat-Mongol ASSR land in 1929.
+c_uulynkhol,Kazachinskoye,RUS,Irkutsk Governorate,,medium,Kazachinskoye,RUS,Russian SFSR: Siberian Krai,,medium,"Kirenga valley, Kirensk uezd and okrug."
+c_chuya,Chuya,RUS,Irkutsk Governorate,,medium,Chuya,RUS,Russian SFSR: Siberian Krai,,low,"Right bank of the Lena near Vitim, Kirensk uezd. The later transfer of Vitim to Yakutia could not be dated."
+c_karabaigal,Mama,RUS,Irkutsk Governorate,,medium,Mama,RUS,Russian SFSR: Siberian Krai,,medium,"Mica district, Kirensk uezd and okrug."
+c_kotera,Dushkachan,RUS,Transbaikal Oblast,,medium,Nizhneangarsk,RUS,Russian SFSR: Buryat-Mongol ASSR,,medium,"Upper Angara at the north tip of Baikal, Barguzin okrug. The Mama valley in the north of the county was Irkutsk land."
+c_vitim,Bodaibo,RUS,Yakutsk Oblast,,medium,Bodaibo,RUS,Russian SFSR: Siberian Krai,,medium,Lena gold field. In 1901 it lay in the Olekminsk okrug of Yakutsk Oblast; a town only from 1903. Under the Siberian Krai (Kirensk okrug) by 1929.
+c_bargajan,Barguzin,RUS,Transbaikal Oblast,,high,Barguzin,RUS,Russian SFSR: Buryat-Mongol ASSR,,high,
+c_kotokel,Kabansk,RUS,Transbaikal Oblast,,high,Kabansk,RUS,Russian SFSR: Buryat-Mongol ASSR,,high,
+c_muya,Muya,RUS,Transbaikal Oblast,,medium,Muya,RUS,Russian SFSR: Buryat-Mongol ASSR,,medium,Upper Vitim and Muya valley.
+c_yera,Yeravna,RUS,Transbaikal Oblast,,high,Yeravna,RUS,Russian SFSR: Buryat-Mongol ASSR,,high,Lake district east of Verkhneudinsk.
+c_irkutsk,Irkutsk,RUS,Irkutsk Governorate,,high,Irkutsk,RUS,Russian SFSR: Siberian Krai,,high,The Bokhan and Ekhirit-Bulagat aimaks inside this county belonged to the Buryat-Mongol ASSR in 1929; the city did not.
+c_olkhon,Olkhon,RUS,Irkutsk Governorate,,high,Olkhon,RUS,Russian SFSR: Buryat-Mongol ASSR,,medium,Olkhon island and shore are taken as part of the Ekhirit-Bulagat aimak of the Buryat-Mongol ASSR in 1929; an Olkhon aimak was formed there in 1935. Kachug and Manzurka were Siberian Krai.
+c_ryty,Verkholensk,RUS,Irkutsk Governorate,,high,Verkholensk,RUS,Russian SFSR: Siberian Krai,,high,
+c_chikoy,Kyakhta,RUS,Transbaikal Oblast,,high,Kyakhta,RUS,Russian SFSR: Buryat-Mongol ASSR,,medium,"Lower Chikoy and Khilok. Kyakhta-Troitskosavsk stood at its south-west corner, on the Mongolian border opposite Maimaicheng. The upper Khilok (Petrovsk) was probably Far Eastern Krai land in 1929."
+c_ulan_ude,Verkhneudinsk,RUS,Transbaikal Oblast,,high,Verkhneudinsk,RUS,Russian SFSR: Buryat-Mongol ASSR,,high,Renamed Ulan-Ude in 1934; capital of the Buryat-Mongol ASSR.
+c_em_dutulun,Setsen Khan,CHN,Outer Mongolia,Setsen Khan aimag; Qing amban at Urga,high,Undurkhan,MNG,Khan Khentii Uul aimag,,high,"Kerulen bend, seat of the Setsen Khan."
+c_em_gobidada,Choir,CHN,Outer Mongolia,Tushiyetu Khan aimag; Qing amban at Urga,high,Choir,MNG,Bogd Khan Uul aimag,,high,Monastery on the Urga-Kalgan road.
+c_em_kherulendada,Munkhkhan,CHN,Outer Mongolia,Setsen Khan aimag; Qing amban at Urga,medium,Munkhkhan,MNG,Khan Khentii Uul aimag,,medium,No town of note then; name taken from the older map name of the district. South of the Kerulen.
+c_em_zhen,Manzushir,CHN,Outer Mongolia,Tushiyetu Khan aimag; Qing amban at Urga,high,Manzushir,MNG,Bogd Khan Uul aimag,,high,Monastery south of Urga; upper Kerulen.
+c_em_akhulun,New Barga,CHN,Heilongjiang,Russian military occupation since August 1900,medium,New Barga,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),high,"West and south of Lake Hulun. Hulunbuir had been self-governing in 1912-1920, then returned to Heilongjiang; a Barga rising at Hailar in August 1928 had failed."
+c_em_hepung,San Beise,CHN,Outer Mongolia,Setsen Khan aimag; Qing amban at Urga,high,Bayan Tumen,MNG,Khan Khentii Uul aimag,,high,"Lower Kerulen, now Choibalsan."
+c_em_karakopi,Barun Urt,CHN,Outer Mongolia,Setsen Khan aimag; Qing amban at Urga,medium,Barun Urt,MNG,Khan Khentii Uul aimag,,medium,"North edge of Dariganga, which was imperial pasture under Kalgan in 1901."
+c_em_khartereg,Buir Nor,CHN,Outer Mongolia,Setsen Khan aimag; Qing amban at Urga,high,Buir Nor,MNG,Khan Khentii Uul aimag,,high,South and west of Lake Buir. The Khalkha river line became a dispute only in the 1930s.
+c_em_dadaels,Delgerekh,CHN,Outer Mongolia,Setsen Khan aimag; Qing amban at Urga,medium,Delgerekh,MNG,Khan Khentii Uul aimag,,medium,"No town of note then; name taken from the older map name of the district. East Gobi, near the Tushiyetu line."
+c_gobi_ulaantatar,Khamar-un Khiid,CHN,Outer Mongolia,Tushiyetu Khan aimag; Qing amban at Urga,medium,Sain Shanda,MNG,Bogd Khan Uul aimag,,medium,East Gobi.
+c_gobi_ongi_gol,Ongiin Khiid,CHN,Outer Mongolia,Tushiyetu Khan aimag; Qing amban at Urga,high,Ongiin Khiid,MNG,Bogd Khan Uul aimag,,high,Monastery on the lower Ongi.
+c_gobi_ulaan_govi,Ulan Gobi,CHN,Outer Mongolia,Tushiyetu Khan aimag; Qing amban at Urga,medium,Ulan Gobi,MNG,Bogd Khan Uul aimag,,medium,Border desert; its south edge was Inner Mongolian (Urad).
+c_gobi_ulaan_nuur,Ulan Nor,CHN,Outer Mongolia,Tushiyetu Khan aimag; Qing amban at Urga,high,Shabarakh Usu,MNG,Bogd Khan Uul aimag,,high,Lake where the Ongi ends; Shabarakh Usu (Flaming Cliffs) became known through the Andrews expeditions of the 1920s.
+c_gobi_abakhai,Abakhanar,CHN,Inner Mongolia,Xilingol League,high,Abakhanar,CHN,Chahar,"Yang Aiyuan, chairman, for Yan Xishan",high,"Banner of Beizi-miao, now Xilinhot."
+c_gobi_abga,Abaga,CHN,Inner Mongolia,Xilingol League,high,Abaga,CHN,Chahar,"Yang Aiyuan, chairman, for Yan Xishan",high,Banners stayed under their princes.
+c_gobi_dorngovi,Iren Dabasu,CHN,Inner Mongolia,Xilingol League,medium,Iren Dabasu,CHN,Chahar,"Yang Aiyuan, chairman, for Yan Xishan",medium,Salt lake at Erlian; Sunit pastures. The north-west corner lay in Outer Mongolia.
+c_gobi_maominggan,Muminggan,CHN,Inner Mongolia,Ulanqab League,high,Bailingmiao,CHN,Suiyuan,"Xu Yongchang, chairman, for Yan Xishan",high,Suiyuan became a province in September 1928.
+c_gobi_sonkhot,West Sunit,CHN,Inner Mongolia,Xilingol League,high,West Sunit,CHN,Chahar,"Yang Aiyuan, chairman, for Yan Xishan",high,
+c_anja,Anzha,RUS,Yenisei Governorate,,medium,Anzha,RUS,Russian SFSR: Siberian Krai,,medium,Village district around present Aginskoye; river name used to avoid a clash with Aginskoye in Transbaikalia.
+c_kizir,Kuragino,RUS,Yenisei Governorate,,high,Kuragino,RUS,Russian SFSR: Siberian Krai,,high,
+c_kyzylkul,Minusinsk,RUS,Yenisei Governorate,,high,Minusinsk,RUS,Russian SFSR: Siberian Krai,,high,
+c_karauda,Nizhneudinsk,RUS,Irkutsk Governorate,,medium,Nizhneudinsk,RUS,Russian SFSR: Siberian Krai,,medium,Uda and Iya valleys.
+c_kropot,Golumet,RUS,Irkutsk Governorate,,medium,Golumet,RUS,Russian SFSR: Siberian Krai,,medium,Eastern Sayan foothills west of Cheremkhovo.
+c_monkh_saridag,Mondy,RUS,Irkutsk Governorate,,high,Mondy,RUS,Russian SFSR: Buryat-Mongol ASSR,,high,Russian side of Munku-Sardyk and the upper Oka.
+c_shityy,Orlik,RUS,Irkutsk Governorate,,medium,Orlik,RUS,Russian SFSR: Buryat-Mongol ASSR,,medium,"Upper Oka, Buryat land; Tunka aimak in 1929."
+c_burugu_aallar,Karagassia,RUS,Irkutsk Governorate,,medium,Karagassia,RUS,Russian SFSR: Siberian Krai,,medium,Land of the Karagas (Tofalar) in the Eastern Sayan.
+c_chagdy_aallar,Kazyr,RUS,Yenisei Governorate,,medium,Kazyr,RUS,Russian SFSR: Siberian Krai,,medium,"Upper Kazyr, north of the Sayan watershed."
+c_songuu_aallar,Usinskoye,RUS,Yenisei Governorate,,high,Usinskoye,RUS,Russian SFSR: Siberian Krai,,high,"Usinsk border district, the Russian outpost against Uriankhai."
+c_abakan,Ust-Abakanskoye,RUS,Yenisei Governorate,,high,Khakassk,RUS,Russian SFSR: Siberian Krai,,high,Renamed Khakassk in 1925 and Abakan in 1931; centre of the Khakass okrug.
+c_jerjul,Sisim,RUS,Yenisei Governorate,,medium,Sisim,RUS,Russian SFSR: Siberian Krai,,medium,Right bank of the Yenisei above Krasnoyarsk.
+c_julym,Balakhta,RUS,Yenisei Governorate,,high,Balakhta,RUS,Russian SFSR: Siberian Krai,,high,
+c_kuzbas,Kuznetsk,RUS,Tomsk Governorate,,high,Kuznetsk,RUS,Russian SFSR: Siberian Krai,,high,Kuznetsk okrug in 1929.
+c_shor,Kondoma,RUS,Tomsk Governorate,,high,Gornaya Shoria,RUS,Russian SFSR: Siberian Krai,,medium,A Shor national raion existed here from the mid-1920s.
+c_uul_chors,Abakansky Zavod,RUS,Yenisei Governorate,,medium,Abaza,RUS,Russian SFSR: Siberian Krai,,medium,Ironworks on the upper Abakan. The border pass Shabina-Dabaga lies near its southern edge.
+c_oigon,Oigon,CHN,Outer Mongolia,Zasagtu Khan aimag; Qing General at Uliasutai,high,Oigon,MNG,Khantaishir Uul aimag,,high,
+c_tarvagatai,Tariat,CHN,Outer Mongolia,Sain Noyon Khan aimag; Qing General at Uliasutai,high,Tariat,MNG,Tsetserleg Mandal Uul aimag,,high,
+c_telmen,Telmen,CHN,Outer Mongolia,Zasagtu Khan aimag; Qing General at Uliasutai,high,Telmen,MNG,Khantaishir Uul aimag,,high,
+c_sharga,Sharga,CHN,Outer Mongolia,Zasagtu Khan aimag; Qing General at Uliasutai,high,Sharga,MNG,Khantaishir Uul aimag,,high,
+c_tseel,Tseel,CHN,Outer Mongolia,Zasagtu Khan aimag; Qing General at Uliasutai,high,Tseel,MNG,Khantaishir Uul aimag,,high,
+c_zarman,Zarman,CHN,Outer Mongolia,Zasagtu Khan aimag; Qing General at Uliasutai,high,Zarman,MNG,Khantaishir Uul aimag,,high,Trans-Altai Gobi.
+c_harhiraa,Achit Nur,CHN,Kobdo,Qing amban at Kobdo,high,Achit Nur,MNG,Chandmani Uul aimag,,high,"North-west Mongolia, now Uvs and Bayan-Olgii. Not Russian on either date."
+c_tsambagarau,Kobdo,CHN,Kobdo,Qing amban at Kobdo,high,Kobdo,MNG,Chandmani Uul aimag,,high,Town of Kobdo (Khovd). Taken from the Chinese in 1912.
+c_darkhad_valley,Darkhad,CHN,Outer Mongolia,Sain Noyon Khan aimag; Qing General at Uliasutai,high,Darkhad,MNG,Tsetserleg Mandal Uul aimag,,high,In 1901 the Darkhad were subjects (shabi) of the Jebtsundamba Khutuktu.
+c_tomorbulag,Muren,CHN,Outer Mongolia,Sain Noyon Khan aimag; Qing General at Uliasutai,high,Muren,MNG,Tsetserleg Mandal Uul aimag,,high,Monastery Muren Khuree.
+c_ulantaiga,Ulan Taiga,CHN,Outer Mongolia,Sain Noyon Khan aimag; Qing General at Uliasutai,medium,Ulan Taiga,MNG,Tsetserleg Mandal Uul aimag,,medium,Mountain border with Uriankhai; Khovsgol Uriankhai herders.
+c_bombogor,Bombogor,CHN,Outer Mongolia,Sain Noyon Khan aimag; Qing General at Uliasutai,high,Bombogor,MNG,Tsetserleg Mandal Uul aimag,,high,
+c_gobi_gurvan_saikhan,Gurvan Saikhan,CHN,Outer Mongolia,Sain Noyon Khan aimag; Qing General at Uliasutai,high,Gurvan Saikhan,MNG,Tsetserleg Mandal Uul aimag,,high,South Gobi.
+c_ikh_bogd,Orog Nor,CHN,Outer Mongolia,Sain Noyon Khan aimag; Qing General at Uliasutai,high,Orog Nor,MNG,Tsetserleg Mandal Uul aimag,,high,
+c_khasagt_khairkhan,Khantaishir,CHN,Outer Mongolia,Zasagtu Khan aimag; Qing General at Uliasutai,high,Khantaishir,MNG,Khantaishir Uul aimag,,high,
+c_ongi,Ongi,CHN,Outer Mongolia,Sain Noyon Khan aimag; Qing General at Uliasutai,high,Ongi,MNG,Tsetserleg Mandal Uul aimag,,high,
+c_tovkhon,Arvai-Kheer,CHN,Outer Mongolia,Sain Noyon Khan aimag; Qing General at Uliasutai,high,Arvai-Kheer,MNG,Tsetserleg Mandal Uul aimag,,high,
+c_tesiin_gol,Tes,CHN,Kobdo,Qing amban at Kobdo,medium,Tes,MNG,Chandmani Uul aimag,,medium,Tes valley and Bor Els sands. The line with Uriankhai/Tuva here was unmarked and disputed.
+c_ulaangom,Ulangom,CHN,Kobdo,Qing amban at Kobdo,high,Ulangom,MNG,Chandmani Uul aimag,,high,Dorbet Mongols.
+c_uvs_nuur,Ubsa Nor,CHN,Kobdo,Qing amban at Kobdo,high,Ubsa Nor,MNG,Chandmani Uul aimag,,high,Dorbet Mongols; the eastern end was Zasagtu Khan land.
+c_khar_us,Khara Usu,CHN,Kobdo,Qing amban at Kobdo,high,Khara Usu,MNG,Chandmani Uul aimag,,high,Great Lakes basin.
+c_uliastai,Uliasutai,CHN,Outer Mongolia,Zasagtu Khan aimag; Qing General at Uliasutai,high,Uliasutai,MNG,Khantaishir Uul aimag,,high,Seat of the Qing General for all Outer Mongolia. Aimag centre in 1929.
+c_urgamal,Urgamal,CHN,Outer Mongolia,Zasagtu Khan aimag; Qing General at Uliasutai,high,Urgamal,MNG,Khantaishir Uul aimag,,high,
+c_EM_doodonon,Aginskoye,RUS,Transbaikal Oblast,,high,Aginskoye,RUS,Russian SFSR: Buryat-Mongol ASSR,,medium,Aga steppe between the Ingoda and the lower Onon. The Aga aimak was a detached part of the Buryat-Mongol ASSR in 1929.
+c_EM_jiangbian,Kerulen,CHN,Outer Mongolia,Setsen Khan aimag; Qing amban at Urga,high,Kerulen,MNG,Khan Khentii Uul aimag,,high,Left bank of the Kerulen.
+c_EM_kizilkhentii,Aksha,RUS,Transbaikal Oblast,,medium,Aksha,RUS,Russian SFSR: Far Eastern Krai,,medium,"Balj, upper Ingoda and left bank of the Onon."
+c_EM_ononum,Dadal,CHN,Outer Mongolia,Setsen Khan aimag; Qing amban at Urga,high,Dadal,MNG,Khan Khentii Uul aimag,,high,Middle Onon and Uldza.
+c_EM_khiltsaiz,Nerchinsk,RUS,Transbaikal Oblast,,high,Nerchinsk,RUS,Russian SFSR: Far Eastern Krai,,high,
+c_EM_khoyorgol,Olovyannaya,RUS,Transbaikal Oblast,,high,Olovyannaya,RUS,Russian SFSR: Far Eastern Krai,,high,"Lower Onon, on the new Transbaikal railway."
+c_EM_shilka,Sretensk,RUS,Transbaikal Oblast,,high,Sretensk,RUS,Russian SFSR: Far Eastern Krai,,high,Shilka-Argun confluence; Sretensk was an okrug centre in 1929.
+c_SW_talbai,Nerchinsky Zavod,RUS,Transbaikal Oblast,,high,Nerchinsky Zavod,RUS,Russian SFSR: Far Eastern Krai,,high,"Left bank of the Argun, Russian since 1689."
+c_EM_tsetsen,Borzya,RUS,Transbaikal Oblast,,low,Borzya,RUS,Russian SFSR: Far Eastern Krai,,low,"Split almost evenly by the border. Borzya and the Solovyevsk post were Russian; Ereentsav in the south was Mongolian (Setsen Khan aimag, Khan Khentii Uul aimag in 1929)."
+c_EM_urtolgod,Uldza,CHN,Outer Mongolia,Setsen Khan aimag; Qing amban at Urga,high,Uldza,MNG,Khan Khentii Uul aimag,,high,Uldza valley near the Russian border.
+c_EM_yujuelu,Manzhouli,CHN,Heilongjiang,Russian military occupation since August 1900,medium,Manzhouli,CHN,Heilongjiang,Zhang Xueliang (Fengtian clique),medium,"North of Lake Hulun up to the Argun. Manzhouli (Manchuria Station, opened about 1901) and Dalainor were Chinese; the northern half (Abagaitui, Priargunsk) was Russian. The 1911 Tsitsihar border protocol here was later repudiated by China. Manzhouli stood in the railway zone. The north-east raised the Nanjing flag on 29 December 1928."
+c_EM_khaldun,Burkhan Khaldun,CHN,Outer Mongolia,Setsen Khan aimag; Qing amban at Urga,high,Burkhan Khaldun,MNG,Khan Khentii Uul aimag,,high,Upper Onon and Khentii mountains.
+c_khentii,Khentei,CHN,Outer Mongolia,Tushiyetu Khan aimag; Qing amban at Urga,high,Khentei,MNG,Bogd Khan Uul aimag,,high,Tuul sources and Terelj. The Burkal valley in the north was Russian.
+c_naushki,Maimaicheng,CHN,Outer Mongolia,Tushiyetu Khan aimag; Qing amban at Urga,medium,Altan-Bulag,MNG,Bogd Khan Uul aimag,,medium,"Mostly south of the border: Orkhon and lower Selenga, with the Chinese trading town facing Kyakhta. Naushki and Kyakhta at the northern tip were Russian."
+c_ulaanbaatar,Urga,CHN,Outer Mongolia,Tushiyetu Khan aimag; Qing amban at Urga,high,Ulan Bator,MNG,Bogd Khan Uul aimag,,high,Seat of the Jebtsundamba Khutuktu and the Qing amban. Renamed in November 1924.
+c_karabalgasun,Dzain Shabi,CHN,Outer Mongolia,Sain Noyon Khan aimag; Qing General at Uliasutai,high,Tsetserleg,MNG,Tsetserleg Mandal Uul aimag,,high,Monastery of the Zaya Gegeen.
+c_karakorum,Erdene Zuu,CHN,Outer Mongolia,Tushiyetu Khan aimag; Qing amban at Urga,high,Erdene Zuu,MNG,Bogd Khan Uul aimag,,high,"Monastery at the ruins of Karakorum, on the line with the Sain Noyon aimag."
+c_khanjargalant,Khutag,CHN,Outer Mongolia,Tushiyetu Khan aimag; Qing amban at Urga,medium,Khutag,MNG,Bogd Khan Uul aimag,,medium,Middle Selenga.
+c_mumo,Van Khuree,CHN,Outer Mongolia,Tushiyetu Khan aimag; Qing amban at Urga,high,Van Khuree,MNG,Bogd Khan Uul aimag,,high,"Banner monastery, now Bulgan town."
+c_baibalik,Egin Gol,CHN,Outer Mongolia,Tushiyetu Khan aimag; Qing amban at Urga,medium,Egin Gol,MNG,Bogd Khan Uul aimag,,medium,Lower Egiin river.
+c_karatsagaan,Dzhida,RUS,Transbaikal Oblast,,low,Dzhida,RUS,Russian SFSR: Buryat-Mongol ASSR,,low,The 1727 border cut this county. The Dzhida valley with Petropavlovka and the Zakamensk posts was Russian; the southern part was Mongolian (Tushiyetu Khan aimag). The Russian side held the settlements.
+c_khokhoo,Dayan Derkh,CHN,Outer Mongolia,Sain Noyon Khan aimag; Qing General at Uliasutai,medium,Dayan Derkh,MNG,Tsetserleg Mandal Uul aimag,,medium,East of Lake Khovsgol; the northern edge was Russian.
+c_selenga,Selenginsk,RUS,Transbaikal Oblast,,high,Selenginsk,RUS,Russian SFSR: Buryat-Mongol ASSR,,high,"Selenginsk, Goose Lake and the Khamar-Daban. Russian on both dates."
+c_tunka,Tunka,RUS,Irkutsk Governorate,,high,Tunka,RUS,Russian SFSR: Buryat-Mongol ASSR,,high,"Tunka valley with Arshan. Russian since the 1727 border, never Mongolian."
+c_kara_khol,Kara-Khol,CHN,Tannu Uriankhai,Ambyn-noyon of Tannu Uriankhai under the Uliasutai General,high,Kara-Khol,TUV,Tuvan People's Republic,,high,
+c_katu_yaryk,Ulagan,RUS,Tomsk Governorate,,high,Ulagan,RUS,Russian SFSR: Oirat AO,,high,Lake Teletskoye and the Chulyshman; Russian since the 1864 protocol.
+c_central_tannu,Khemchik,CHN,Tannu Uriankhai,Ambyn-noyon of Tannu Uriankhai under the Uliasutai General,high,Khemchik,TUV,Tuvan People's Republic,,high,Chadan and the Khemchik valley. The Dus-Dag salt area at its southern edge was Mongolian until 1932.
+c_eastern_tannu,Samagaltai,CHN,Tannu Uriankhai,Ambyn-noyon of Tannu Uriankhai under the Uliasutai General,high,Samagaltai,TUV,Tuvan People's Republic,,high,Seat of the Uriankhai ambyn-noyon.
+c_western_tannu,Mongun-Taiga,CHN,Tannu Uriankhai,Ambyn-noyon of Tannu Uriankhai under the Uliasutai General,high,Mongun-Taiga,TUV,Tuvan People's Republic,,high,
+c_arzhan,Khem-Beldir,CHN,Tannu Uriankhai,Ambyn-noyon of Tannu Uriankhai under the Uliasutai General,high,Kyzyl,TUV,Tuvan People's Republic,,high,"Confluence of the two Yeniseis. No town in 1901; Belotsarsk founded 1914, named Kyzyl in 1926. Capital of Tannu Tuva."
+c_azas,Todzha,CHN,Tannu Uriankhai,Ambyn-noyon of Tannu Uriankhai under the Uliasutai General,high,Todzha,TUV,Tuvan People's Republic,,high,
+c_tapsa,Bii-Khem,CHN,Tannu Uriankhai,Ambyn-noyon of Tannu Uriankhai under the Uliasutai General,high,Bii-Khem,TUV,Tuvan People's Republic,,high,Great Yenisei.
+c_kantegir,Kantegir,RUS,Yenisei Governorate,,low,Kantegir,RUS,Russian SFSR: Siberian Krai,,low,"The Kantegir river lies north of the old Sayan border line, so the county is given to Russia; its southern end (upper Ak-Sug) was Uriankhai land."
+c_sayanchu,Sut-Khol,CHN,Tannu Uriankhai,Ambyn-noyon of Tannu Uriankhai under the Uliasutai General,high,Sut-Khol,TUV,Tuvan People's Republic,,high,
+c_stoyanka,Turan,CHN,Tannu Uriankhai,Ambyn-noyon of Tannu Uriankhai under the Uliasutai General,high,Turan,TUV,Tuvan People's Republic,,high,"Uyuk-Turan, Russian settler district since the 1880s."
+c_chulym,Achinsk,RUS,Yenisei Governorate,,high,Achinsk,RUS,Russian SFSR: Siberian Krai,,high,
+c_kiia,Mariinsk,RUS,Tomsk Governorate,,high,Mariinsk,RUS,Russian SFSR: Siberian Krai,,high,
+c_kojuk,Bogotol,RUS,Tomsk Governorate,,high,Bogotol,RUS,Russian SFSR: Siberian Krai,,high,
+c_narim,Narym,RUS,Tomsk Governorate,,high,Narym,RUS,Russian SFSR: Siberian Krai,,high,Place of exile on the middle Ob.
+c_sochur,Sochur,RUS,Yenisei Governorate,,medium,Sochur,RUS,Russian SFSR: Siberian Krai,,medium,No town of note then; name taken from the older map name of the district. Upper Ket basin.
+c_taskyl,Tisul,RUS,Tomsk Governorate,,high,Tisul,RUS,Russian SFSR: Siberian Krai,,high,
+c_tomsk,Tomsk,RUS,Tomsk Governorate,,high,Tomsk,RUS,Russian SFSR: Siberian Krai,,high,
+c_yenisei,Yeniseisk,RUS,Yenisei Governorate,,high,Yeniseisk,RUS,Russian SFSR: Siberian Krai,,high,
+c_aley,Rubtsovka,RUS,Tomsk Governorate,,high,Rubtsovsk,RUS,Russian SFSR: Siberian Krai,,high,Aley steppe; town from 1927 and okrug centre.
+c_kondoma,Togul,RUS,Tomsk Governorate,,medium,Togul,RUS,Russian SFSR: Siberian Krai,,medium,Upper Chumysh.
+c_korgon,Zmeinogorsk,RUS,Tomsk Governorate,,high,Zmeinogorsk,RUS,Russian SFSR: Siberian Krai,,high,
+c_tavan_bogd,Tabyn-Bogdo,CHN,Kobdo,Qing amban at Kobdo,medium,Tabyn-Bogdo,MNG,Chandmani Uul aimag,,medium,"Khoton and Dayan lakes are Mongolian Altai; the north-west of the county (Ukok, Kosh-Agach) was Russian."
+c_terektai,Ongudai,RUS,Tomsk Governorate,,high,Ongudai,RUS,Russian SFSR: Oirat AO,,high,Altai mountains.
+c_igaran,Kozhevnikovo,RUS,Tomsk Governorate,,high,Kozhevnikovo,RUS,Russian SFSR: Siberian Krai,,high,
+c_kolyvan,Kolyvan,RUS,Tomsk Governorate,,high,Kolyvan,RUS,Russian SFSR: Siberian Krai,,high,Left bank of the Ob opposite Novonikolaevsk.
+c_konda_ob,Bolotnoye,RUS,Tomsk Governorate,,high,Bolotnoye,RUS,Russian SFSR: Siberian Krai,,high,
+c_sartlan,Sartlan,RUS,Tomsk Governorate,,high,Sartlan,RUS,Russian SFSR: Siberian Krai,,high,"Lake Sartlan, Baraba steppe."
+c_ubins,Kargat,RUS,Tomsk Governorate,,high,Kargat,RUS,Russian SFSR: Siberian Krai,,high,
+c_barnaul,Barnaul,RUS,Tomsk Governorate,,high,Barnaul,RUS,Russian SFSR: Siberian Krai,,high,
+c_kachu,Dolon,RUS,Semipalatinsk Oblast,,high,Dolon,RUS,Russian SFSR: Kazak ASSR,,high,Right bank of the Irtysh below Semipalatinsk. Its northern end was Altai (Tomsk) land.
+c_kuchuk,Kuchuk,RUS,Tomsk Governorate,,high,Slavgorod,RUS,Russian SFSR: Siberian Krai,,high,Slavgorod was founded in 1910; before that the Kulunda steppe had no town.
+c_kulunda,Kamen,RUS,Tomsk Governorate,,high,Kamen,RUS,Russian SFSR: Siberian Krai,,high,"Kamen-on-Ob, okrug centre in 1929."
+c_biia,Biysk,RUS,Tomsk Governorate,,high,Biysk,RUS,Russian SFSR: Siberian Krai,,high,
+c_kyin,Kuzedeyevo,RUS,Tomsk Governorate,,medium,Kuzedeyevo,RUS,Russian SFSR: Siberian Krai,,medium,
+c_ob,Novonikolaevsk,RUS,Tomsk Governorate,,high,Novosibirsk,RUS,Russian SFSR: Siberian Krai,,high,A settlement at the Ob railway bridge in 1901 (town 1903). Renamed Novosibirsk in 1926; capital of the Siberian Krai.
+c_sorok,Kolchugino,RUS,Tomsk Governorate,,high,Leninsk-Kuznetsky,RUS,Russian SFSR: Siberian Krai,,high,
+c_torema,Shcheglovo,RUS,Tomsk Governorate,,high,Shcheglovsk,RUS,Russian SFSR: Siberian Krai,,high,Renamed Kemerovo in 1932.
+c_chich,Kyshtovka,RUS,Tomsk Governorate,,high,Kyshtovka,RUS,Russian SFSR: Siberian Krai,,high,
+c_tartas_SIB,Tartas,RUS,Tomsk Governorate,,high,Tartas,RUS,Russian SFSR: Siberian Krai,,high,River name; Kainsk uezd.
+c_umiai,Upper Om,RUS,Tomsk Governorate,,medium,Upper Om,RUS,Russian SFSR: Siberian Krai,,medium,No town of note then; name taken from the older map name of the district.
+c_vasyugan,Vasyugan,RUS,Tomsk Governorate,,high,Vasyugan,RUS,Russian SFSR: Siberian Krai,,high,"Parabel and lower Vasyugan, Narym country."
+c_dolgujar,Yalutorovsk,RUS,Tobolsk Governorate,,high,Yalutorovsk,RUS,Russian SFSR: Ural Oblast,,high,
+c_ishim,Ishim,RUS,Tobolsk Governorate,,high,Ishim,RUS,Russian SFSR: Ural Oblast,,high,
+c_kainsk,Kainsk,RUS,Tomsk Governorate,,high,Kainsk,RUS,Russian SFSR: Siberian Krai,,high,Renamed Kuybyshev in 1935.
+c_omsk,Omsk,RUS,Akmolinsk Oblast,,high,Omsk,RUS,Russian SFSR: Siberian Krai,,high,"Seat of the Governor-General of the Steppes in 1901. In the Siberian Krai, not Kazakstan, in 1929."
+c_pavlodar,Pavlodar,RUS,Semipalatinsk Oblast,,high,Pavlodar,RUS,Russian SFSR: Kazak ASSR,,high,
+c_bardak,Tevriz,RUS,Tobolsk Governorate,,medium,Tevriz,RUS,Russian SFSR: Siberian Krai,,medium,"Upper Demyanka; Tara uezd, then Tara okrug."
+c_belogorje,Demyanskoye,RUS,Tobolsk Governorate,,high,Demyanskoye,RUS,Russian SFSR: Ural Oblast,,high,Demyanka basin.
+c_sibir,Vagai,RUS,Tobolsk Governorate,,high,Vagai,RUS,Russian SFSR: Ural Oblast,,medium,"Isker (old Sibir) and the right bank of the Irtysh east of Tobolsk. The far east of the county (Ust-Ishim) was Tara land, Siberian Krai in 1929."
+c_tobol,Tobolsk,RUS,Tobolsk Governorate,,high,Tobolsk,RUS,Russian SFSR: Ural Oblast,,high,
+c_kazanskoye,Tyukalinsk,RUS,Tobolsk Governorate,,high,Tyukalinsk,RUS,Russian SFSR: Siberian Krai,,high,Omsk okrug in 1929.
+c_petropavolsk,Sargatskoye,RUS,Tobolsk Governorate,,high,Sargatskoye,RUS,Russian SFSR: Siberian Krai,,high,"Despite its key this is the Irtysh below Omsk, not Petropavlovsk."
+c_tara,Tara,RUS,Tobolsk Governorate,,high,Tara,RUS,Russian SFSR: Siberian Krai,,high,Tara okrug until 1929.
+c_kazym,Surgut,RUS,Tobolsk Governorate,,high,Surgut,RUS,Russian SFSR: Ural Oblast,,high,
+c_koda,Samarovo,RUS,Tobolsk Governorate,,high,Samarovo,RUS,Russian SFSR: Ural Oblast,,high,"At the Irtysh-Ob confluence, now Khanty-Mansiysk."
+c_sosva,Kondinskoye,RUS,Tobolsk Governorate,,medium,Kondinskoye,RUS,Russian SFSR: Ural Oblast,,medium,"Old monastery village on the lower Ob, now Oktyabrskoye; Berezov uezd."
+c_kartauzh,Kartauzh,RUS,Tobolsk Governorate,,medium,Kartauzh,RUS,Russian SFSR: Ural Oblast,,medium,No town of note then; name taken from the older map name of the district. Upper Konda.
+c_kharam-vosh,Shaim,RUS,Tobolsk Governorate,,medium,Shaim,RUS,Russian SFSR: Ural Oblast,,medium,"Konda basin, Mansi country."
+c_tselym_dalyn,Nakhrachi,RUS,Tobolsk Governorate,,high,Nakhrachi,RUS,Russian SFSR: Ural Oblast,,high,"Lower Konda, now Kondinskoye."
+c_laia,Nizhny Tagil,RUS,Perm Governorate,,high,Nizhny Tagil,RUS,Russian SFSR: Ural Oblast,,high,
+c_neramkary,Verkhoturye,RUS,Perm Governorate,,high,Verkhoturye,RUS,Russian SFSR: Ural Oblast,,high,
+c_tabary,Tabory,RUS,Tobolsk Governorate,,high,Tabory,RUS,Russian SFSR: Ural Oblast,,high,
+c_tyumen,Tyumen,RUS,Tobolsk Governorate,,high,Tyumen,RUS,Russian SFSR: Ural Oblast,,high,
+c_koshuki,Koshuki,RUS,Tobolsk Governorate,,high,Koshuki,RUS,Russian SFSR: Ural Oblast,,high,Lower Tavda.
+c_pelym,Pelym,RUS,Tobolsk Governorate,,high,Pelym,RUS,Russian SFSR: Ural Oblast,,high,
+c_astana,Akmolinsk,RUS,Akmolinsk Oblast,,high,Akmolinsk,RUS,Russian SFSR: Kazak ASSR,,high,
+c_astrakhanka,Astrakhanskoye,RUS,Akmolinsk Oblast,,high,Astrakhanskoye,RUS,Russian SFSR: Kazak ASSR,,high,Settler village of the 1890s.
+c_shchuchinsk,Borovoye,RUS,Akmolinsk Oblast,,high,Borovoye,RUS,Russian SFSR: Kazak ASSR,,high,Borovoye lakes and Shchuchinskaya stanitsa.
+c_teke,Teke,RUS,Akmolinsk Oblast,,medium,Teke,RUS,Russian SFSR: Kazak ASSR,,medium,"Left bank of the Irtysh south of Omsk, Lake Teke."
+c_achu,Achu,RUS,Turgai Oblast,,medium,Achu,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_jilali,Jilali,RUS,Turgai Oblast,,medium,Jilali,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_ulu_jitanjik,Ulu-Jilanchik,RUS,Turgai Oblast,,medium,Ulu-Jilanchik,RUS,Russian SFSR: Kazak ASSR,,medium,River name.
+c_eghiz_kara,Eghiz-Kara,RUS,Akmolinsk Oblast,,medium,Eghiz-Kara,RUS,Russian SFSR: Kazak ASSR,,medium,"No town of note then; name taken from the older map name of the district. Sarysu steppe, Atbasar uezd."
+c_jilanjik,Jilanchik,RUS,Turgai Oblast,,medium,Jilanchik,RUS,Russian SFSR: Kazak ASSR,,medium,River name.
+c_ulytau,Ulutau,RUS,Akmolinsk Oblast,,high,Karsakpay,RUS,Russian SFSR: Kazak ASSR,,high,Karsakpay copper works started up in 1928.
+c_kaska,Kaska,RUS,Akmolinsk Oblast,,medium,Kaska,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_qyzylteniz,Kyzyl-Tengiz,RUS,Akmolinsk Oblast,,medium,Kyzyl-Tengiz,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_teniz,Kurgaldzhin,RUS,Akmolinsk Oblast,,high,Kurgaldzhin,RUS,Russian SFSR: Kazak ASSR,,high,Lakes Tengiz and Kurgaldzhin.
+c_togotai,Togotai,RUS,Turgai Oblast,,medium,Togotai,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district. Between Turgay and Atbasar.
+c_chumkar_kia,Chumkar-Kia,RUS,Turgai Oblast,,medium,Chumkar-Kia,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_murun_tomis,Murun-Tomis,RUS,Turgai Oblast,,medium,Murun-Tomis,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_tumar,Tumar,RUS,Turgai Oblast,,medium,Tumar,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_turgay,Turgay,RUS,Turgai Oblast,,high,Turgay,RUS,Russian SFSR: Kazak ASSR,,high,
+c_agairik,Kaba,CHN,Kobdo,Qing amban at Kobdo,medium,Kaba,CHN,Xinjiang,Jin Shuren (Xinjiang clique),medium,"Chinese bank of the Alkabek border (1883), now Habahe; the western edge was Russian."
+c_narym_DZU,Kurchum,RUS,Semipalatinsk Oblast,,high,Kurchum,RUS,Russian SFSR: Kazak ASSR,,high,"Kurchum and Narym valleys north of Lake Zaisan. Russian since the 1864 and 1881-1883 settlements, not Chinese."
+c_torangy_kul,Zaisan,RUS,Semipalatinsk Oblast,,high,Zaisan,RUS,Russian SFSR: Kazak ASSR,,high,"North shore of Lake Zaisan and Markakol. Russian since 1864-1883, not Chinese. Zaisan town itself lies south of the lake."
+c_altay,Sharasume,CHN,Kobdo,Qing amban at Kobdo,high,Sharasume,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,"Chenghua temple, now Altay. Under Kobdo until the separate Altai district was made in 1906; joined to Xinjiang in 1919. The Mongolian government asked for it back in 1924."
+c_burqin,Burchun,CHN,Kobdo,Qing amban at Kobdo,high,Burchun,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,"Under Kobdo in 1901, Xinjiang from 1919."
+c_qinggil,Chingil,CHN,Kobdo,Qing amban at Kobdo,high,Chingil,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,"Under Kobdo in 1901, Xinjiang from 1919."
+c_tengerge,Bulun-Tokhoi,CHN,Kobdo,Qing amban at Kobdo,high,Bulun-Tokhoi,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,"Lake Ulungur. Under Kobdo in 1901, Xinjiang from 1919."
+c_beshbalik,Urumchi,CHN,Xinjiang,,high,Urumchi,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,"Capital of Xinjiang, officially Tihwa."
+c_bugur,Manas,CHN,Xinjiang,,high,Manas,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_jimsar,Guchen,CHN,Xinjiang,,high,Guchen,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,Now Qitai.
+c_yangjibaliq,Kur-Kara-Usu,CHN,Xinjiang,,high,Wusu,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_hoboksar,Kobuk,CHN,Xinjiang,,high,Kobuk,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,Torgut Mongols.
+c_jie_DZU,Gurbantunggut,CHN,Xinjiang,,high,Gurbantunggut,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,Centre of the Dzungarian desert. Never Russian.
+c_kaerji,Jeminay,CHN,Xinjiang,,medium,Jeminay,CHN,Xinjiang,Jin Shuren (Xinjiang clique),medium,"South of the Black Irtysh. The west of the county, towards Zaisan town, was Russian."
+c_ulan_chuzir,Khoshtologai,CHN,Xinjiang,,medium,Khoshtologai,CHN,Xinjiang,Jin Shuren (Xinjiang clique),medium,West edge of the Dzungarian desert.
+c_barkul,Barkul,CHN,Xinjiang,,high,Barkul,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_burgasutai,Kushui,CHN,Xinjiang,,medium,Kushui,CHN,Xinjiang,Jin Shuren (Xinjiang clique),medium,"Desert stage on the Hami-Ansi road, just inside the Xinjiang line."
+c_chamil,Hami,CHN,Xinjiang,"Maqsud Shah, Khan of Kumul",high,Hami,CHN,Xinjiang,"Maqsud Shah, Khan of Kumul, under Jin Shuren",high,Last hereditary khanate of Xinjiang.
+c_kara_khoja,Turfan,CHN,Xinjiang,,high,Turfan,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_balgun,Bulgan Gol,CHN,Kobdo,Qing amban at Kobdo,medium,Bulgan Gol,MNG,Chandmani Uul aimag,,medium,Torgut land on the upper Bulgan (Urungu).
+c_boro_burgasu,Nom,CHN,Xinjiang,,medium,Nom,CHN,Xinjiang,Jin Shuren (Xinjiang clique),medium,Desert east of Barkul.
+c_kabtag,Baitag,CHN,Xinjiang,,low,Baitag,CHN,Xinjiang,Jin Shuren (Xinjiang clique),low,Baitag-Bogd hills. The border with Outer Mongolia was never marked here; the clash came only in 1947.
+c_kara_asirgan,Khar Azarga,CHN,Outer Mongolia,Zasagtu Khan aimag; Qing General at Uliasutai,low,Khar Azarga,MNG,Khantaishir Uul aimag,,low,Border desert between Barkul and the Mongolian Altai; the line with Xinjiang was never marked.
+c_ak-taylak,Ak-Tailak,RUS,Semipalatinsk Oblast,,medium,Ak-Tailak,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_arkat,Arkat,RUS,Semipalatinsk Oblast,,medium,Arkat,RUS,Russian SFSR: Kazak ASSR,,medium,Post station on the Semipalatinsk-Sergiopol road.
+c_degelen,Degelen,RUS,Semipalatinsk Oblast,,medium,Degelen,RUS,Russian SFSR: Kazak ASSR,,medium,Mountain name.
+c_jinghiz,Chingiz-Tau,RUS,Semipalatinsk Oblast,,high,Chingiz-Tau,RUS,Russian SFSR: Kazak ASSR,,high,Mountain district.
+c_kandygatai,Kandygatai,RUS,Semipalatinsk Oblast,,medium,Kandygatai,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_tekar,Tekar,RUS,Semipalatinsk Oblast,,medium,Tekar,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_aigun,Tulkulam,RUS,Semipalatinsk Oblast,,medium,Tulkulam,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district. Not the Amur town of Aigun.
+c_jiren_suat,Jiren-Suat,RUS,Semipalatinsk Oblast,,medium,Jiren-Suat,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_koi-bagar,Koi-Bagar,RUS,Semipalatinsk Oblast,,medium,Koi-Bagar,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_kulan_uynak,Bakanas,RUS,Semipalatinsk Oblast,,medium,Bakanas,RUS,Russian SFSR: Kazak ASSR,,medium,River north of Balkhash.
+c_kalbin,Kalba,RUS,Semipalatinsk Oblast,,high,Kalba,RUS,Russian SFSR: Kazak ASSR,,high,Kalba hills opposite Ust-Kamenogorsk.
+c_koksemey,Zyryanovsk,RUS,Tomsk Governorate,,high,Zyryanovsk,RUS,Russian SFSR: Kazak ASSR,,high,"Ridder, Zyryanovsk and Bukhtarma belonged to the Zmeinogorsk uezd of Tomsk Governorate in 1901; Ridder was moved to Semipalatinsk in August 1920."
+c_sasyk_kul,Sasyk-Kul,RUS,Semipalatinsk Oblast,,medium,Sasyk-Kul,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_semey,Semipalatinsk,RUS,Semipalatinsk Oblast,,high,Semipalatinsk,RUS,Russian SFSR: Kazak ASSR,,high,
+c_atbasar,Atbasar,RUS,Akmolinsk Oblast,,high,Atbasar,RUS,Russian SFSR: Kazak ASSR,,high,
+c_jangyztau,Jangyz-Tau,RUS,Akmolinsk Oblast,,medium,Jangyz-Tau,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district. Kokchetav uezd.
+c_kafa,Kokchetav,RUS,Akmolinsk Oblast,,high,Kokchetav,RUS,Russian SFSR: Kazak ASSR,,high,
+c_kostanay,Kustanay,RUS,Turgai Oblast,,high,Kustanay,RUS,Russian SFSR: Kazak ASSR,,high,
+c_kurgan,Kurgan,RUS,Tobolsk Governorate,,high,Kurgan,RUS,Russian SFSR: Ural Oblast,,high,
+c_sabakyul,Sabakul,RUS,Turgai Oblast,,medium,Sabakul,RUS,Russian SFSR: Kazak ASSR,,medium,Upper Tobol.
+c_abugan,Ubagan,RUS,Turgai Oblast,,high,Ubagan,RUS,Russian SFSR: Kazak ASSR,,high,River name.
+c_karasu,Karasu,RUS,Akmolinsk Oblast,,medium,Karasu,RUS,Russian SFSR: Kazak ASSR,,high,"West of the Ishim, near the Turgai Oblast line."
+c_kush-murun,Kushmurun,RUS,Turgai Oblast,,high,Kushmurun,RUS,Russian SFSR: Kazak ASSR,,high,
+c_petropavl,Petropavlovsk,RUS,Akmolinsk Oblast,,high,Petropavlovsk,RUS,Russian SFSR: Kazak ASSR,,high,
+c_vargashi,Vargashi,RUS,Tobolsk Governorate,,high,Vargashi,RUS,Russian SFSR: Ural Oblast,,high,Railway station east of Kurgan.
+c_betpa,Betpak-Dala,RUS,Akmolinsk Oblast,,medium,Betpak-Dala,RUS,Russian SFSR: Kazak ASSR,,medium,Desert steppe.
+c_bulat,Bulat,RUS,Akmolinsk Oblast,,medium,Bulat,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_manaka,Manaka,RUS,Akmolinsk Oblast,,medium,Manaka,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_targyl,Targyl,RUS,Akmolinsk Oblast,,medium,Targyl,RUS,Russian SFSR: Kazak ASSR,,medium,"No town of note then; name taken from the older map name of the district. West of Balkhash, near the Semirechye line."
+c_jasky_kart,Jaksy-Kart,RUS,Akmolinsk Oblast,,medium,Jaksy-Kart,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district. Upper Nura.
+c_karabas,Spassky Zavod,RUS,Akmolinsk Oblast,,high,Karaganda,RUS,Russian SFSR: Kazak ASSR,,high,"Copper works in 1901; coal field in 1929, before the city existed."
+c_ku_jeku,Ku-Cheku,RUS,Akmolinsk Oblast,,medium,Ku-Cheku,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_uliuty,Bayan-Aul,RUS,Semipalatinsk Oblast,,high,Bayan-Aul,RUS,Russian SFSR: Kazak ASSR,,high,
+c_karkaraly,Karkaralinsk,RUS,Semipalatinsk Oblast,,high,Karkaralinsk,RUS,Russian SFSR: Kazak ASSR,,high,
+c_nurtay,Kyzyl-Ray,RUS,Semipalatinsk Oblast,,medium,Kyzyl-Ray,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_uch_katyn,Uch-Katyn,RUS,Semipalatinsk Oblast,,medium,Uch-Katyn,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_arkalyk,Uspensky,RUS,Akmolinsk Oblast,,high,Uspensky,RUS,Russian SFSR: Kazak ASSR,,high,Uspensky copper mine. Not the later town of Arkalyk.
+c_kulan_utmas,Kulan-Utmes,RUS,Akmolinsk Oblast,,medium,Kulan-Utmes,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_tokumbay,Tokumbai,RUS,Semipalatinsk Oblast,,medium,Tokumbai,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_bazarka,Kokpekty,RUS,Semipalatinsk Oblast,,high,Kokpekty,RUS,Russian SFSR: Kazak ASSR,,high,
+c_chuguchak,Chuguchak,CHN,Xinjiang,Tarbagatai councillor,medium,Chuguchak,CHN,Xinjiang,Jin Shuren (Xinjiang clique),medium,Treaty town and seat of the Tarbagatai councillor. The north of the county towards Lake Zaisan was Russian; the key follows the main town.
+c_guzkol,Sergiopol,RUS,Semirechye Oblast,,high,Sergiopol,RUS,Russian SFSR: Kazak ASSR,,high,Now Ayaguz.
+c_kokpekty,Urdzhar,RUS,Semirechye Oblast,,high,Urdzhar,RUS,Russian SFSR: Kazak ASSR,,high,
+c_lepsink,Lepsinsk,RUS,Semirechye Oblast,,high,Lepsinsk,RUS,Russian SFSR: Kazak ASSR,,high,"Its south-east corner (Bole, Bortala) was Chinese."
+c_ghulja,Kulja,CHN,Xinjiang,Ili General,high,Kulja,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,Occupied by Russia from 1871 and returned in 1882-1883 under the 1881 treaty.
+c_iliq,Suiting,CHN,Xinjiang,Ili General,high,Suiting,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,Seat of the Ili General at Huiyuan. Returned by Russia under the 1881 treaty; the west bank of the Khorgos stayed Russian.
+c_kash,Kunges,CHN,Xinjiang,Ili General,high,Kunges,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,"Upper Ili valleys, returned in 1882-1883."
+c_ebi-nor,Bortala,CHN,Xinjiang,Ili General,high,Bortala,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,Never Russian after the 1864 border.
+c_emil,Durbuljin,CHN,Xinjiang,Tarbagatai councillor,medium,Durbuljin,CHN,Xinjiang,Jin Shuren (Xinjiang clique),medium,"Emil valley and Barlyk hills, now Emin. The Barlyk pastures were lent to Russia only until 1893. The Ala-Kul lake shore in the west was Russian. Not Russian as a whole."
+c_jinsko,Tsingho,CHN,Xinjiang,Ili General,high,Tsingho,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,Now Jinghe.
+c_karamay,Toli,CHN,Xinjiang,,high,Toli,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,Karamay town dates from the 1950s.
+c_aksuyek,Chiganak,RUS,Semirechye Oblast,,medium,Chiganak,RUS,Russian SFSR: Kazak ASSR,,medium,South-west shore of Balkhash.
+c_almaty,Verny,RUS,Semirechye Oblast,,high,Alma-Ata,RUS,Russian SFSR: Kazak ASSR,,high,Renamed in 1921. It became the Kazak capital only in May 1929.
+c_kaskelen,Kaskelen,RUS,Semirechye Oblast,,high,Kaskelen,RUS,Russian SFSR: Kazak ASSR,,high,
+c_kopathal,Iliysk,RUS,Semirechye Oblast,,high,Iliysk,RUS,Russian SFSR: Kazak ASSR,,high,Lower Ili.
+c_qayaliq,Jarkent,RUS,Semirechye Oblast,,high,Jarkent,RUS,Russian SFSR: Kazak ASSR,,high,Russian border town on the Ili road.
+c_uchkul,Kopal,RUS,Semirechye Oblast,,high,Kopal,RUS,Russian SFSR: Kazak ASSR,,high,
+c_charkliq,Charkhlik,CHN,Xinjiang,,high,Charkhlik,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_dunhuang,Miran,CHN,Xinjiang,,high,Miran,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,"This key is Miran south of Lop Nor, not the town of Dunhuang."
+c_luobupo,Lop Nor,CHN,Xinjiang,,medium,Lop Nor,CHN,Xinjiang,Jin Shuren (Xinjiang clique),medium,Dry lake towards the Kansu line.
+c_karashar,Karashar,CHN,Xinjiang,,high,Karashar,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_kucha,Kucha,CHN,Xinjiang,,high,Kucha,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_luntai,Bugur,CHN,Xinjiang,,high,Bugur,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,Now Luntai.
+c_toksun,Toksun,CHN,Xinjiang,,high,Toksun,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_aksu,Aksu,CHN,Xinjiang,,high,Aksu,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_kashgar,Kashgar,CHN,Xinjiang,,high,Kashgar,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_maralbeshi,Maralbashi,CHN,Xinjiang,,high,Maralbashi,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_terek_pass,Ulugchat,CHN,Xinjiang,,medium,Ulugchat,CHN,Xinjiang,Jin Shuren (Xinjiang clique),medium,Chinese frontier post below the Terek pass; the pass and the west of the county were Russian.
+c_yarkand,Yarkand,CHN,Xinjiang,,high,Yarkand,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_cherchen,Cherchen,CHN,Xinjiang,,high,Cherchen,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_dondan_oilik,Chira,CHN,Xinjiang,,high,Chira,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,Oasis between Khotan and Keriya.
+c_karghalik,Karghalik,CHN,Xinjiang,,high,Karghalik,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_keriya,Keriya,CHN,Xinjiang,,high,Keriya,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_khotan,Khotan,CHN,Xinjiang,,high,Khotan,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,
+c_dafang,Yumen Pass,CHN,Kansu,,medium,Yumen Pass,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",medium,"Desert at the end of the Shule river west of Dunhuang, near the Xinjiang line."
+c_kumtag,Kuruk Darya,CHN,Xinjiang,,medium,Kuruk Darya,CHN,Xinjiang,Jin Shuren (Xinjiang clique),medium,Dry river and desert north of Lop Nor.
+c_loulan,Tikenlik,CHN,Xinjiang,,high,Tikenlik,CHN,Xinjiang,Jin Shuren (Xinjiang clique),high,Lower Tarim. The Lou-lan ruins were found by Hedin in 1900.
+c_ak-dzulpas,Ak-Julpas,RUS,Syr-Darya Oblast,,medium,Ak-Julpas,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district. North shore of the Aral Sea.
+c_aralkizil,Kulandy,RUS,Turgai Oblast,,low,Kulandy,RUS,Russian SFSR: Kazak ASSR,,medium,North and west coast of the Aral. The coast south of Kasarma was Transcaspian in 1901.
+c_kara-mugai,Kara-Mugai,RUS,Syr-Darya Oblast,,medium,Kara-Mugai,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_raimskoe,Raim,RUS,Syr-Darya Oblast,,high,Aralsk,RUS,Russian SFSR: Kazak ASSR,,high,Old fort Raim; Aralsk grew at the railway after 1905.
+c_yangikent,Kazalinsk,RUS,Syr-Darya Oblast,,high,Kazalinsk,RUS,Russian SFSR: Kazak ASSR,,high,
+c_aral_karakum,Aral Karakum,RUS,Turgai Oblast,,medium,Aral Karakum,RUS,Russian SFSR: Kazak ASSR,,medium,Sand desert.
+c_chalkar,Chalkar-Tengiz,RUS,Turgai Oblast,,medium,Chalkar-Tengiz,RUS,Russian SFSR: Kazak ASSR,,medium,Salt lake where the Turgay ends; not the railway town Chelkar.
+c_terekli,Irgiz,RUS,Turgai Oblast,,high,Irgiz,RUS,Russian SFSR: Kazak ASSR,,high,
+c_airyuk,Airyuk,RUS,Turgai Oblast,,medium,Airyuk,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district. Irgiz uezd.
+c_barsuki,Barsuki,RUS,Turgai Oblast,,high,Chelkar,RUS,Russian SFSR: Kazak ASSR,,high,Great Barsuki sands; Chelkar town grew with the Orenburg-Tashkent railway (built 1901-1906).
+c_jamantau,Emba,RUS,Turgai Oblast,,medium,Emba,RUS,Russian SFSR: Kazak ASSR,,high,"Upper Emba, near the Ural Oblast line. Russian on both dates."
+c_bekdas,Kara-Bugaz,RUS,Transcaspian Oblast,,high,Kara-Bugaz,RUS,Turkmen SSR,,medium,Gulf shore on the later Kazakh-Turkmen border.
+c_garabogazkol,Krasnovodsk,RUS,Transcaspian Oblast,,high,Krasnovodsk,RUS,Turkmen SSR,,high,
+c_oglamych,Kum-Sebshen,RUS,Transcaspian Oblast,,medium,Kum-Sebshen,RUS,Turkmen SSR,,medium,No town of note then; name taken from the older map name of the district. East of Kara-Bugaz.
+c_akkityk,Akkityk,RUS,Ural Oblast,,medium,Akkityk,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district. Lower Emba.
+c_churuk,Sam,RUS,Transcaspian Oblast,,medium,Sam,RUS,Russian SFSR: Kazak ASSR,,high,"Lake Sam sands on the Ustyurt, on the Transcaspian side of the line."
+c_kos-buwak,Kos-Bulak,RUS,Ural Oblast,,medium,Kos-Bulak,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_namastau,Namastau,RUS,Ural Oblast,,medium,Namastau,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_qoshagyl,Koschagyl,RUS,Ural Oblast,,medium,Koschagyl,RUS,Russian SFSR: Kazak ASSR,,medium,Emba oil district by the Caspian.
+c_tengiz,Beyneu,RUS,Ural Oblast,,medium,Beyneu,RUS,Russian SFSR: Kazak ASSR,,high,North side of the line from Mertvy Kultuk to Lake Sam that divided Ural and Transcaspian oblasts.
+c_buzachi,Buzachi,RUS,Transcaspian Oblast,,high,Buzachi,RUS,Russian SFSR: Kazak ASSR,,high,
+c_mangyshlak,Fort Alexandrovsky,RUS,Transcaspian Oblast,,high,Fort Alexandrovsky,RUS,Russian SFSR: Kazak ASSR,,high,Now Fort Shevchenko. Mangyshlak uezd; joined to the Kirghiz (Kazak) ASSR in 1920. In 1929 the Adai okrug.
+c_qaraustyurt,Ustyurt,RUS,Transcaspian Oblast,,high,Ustyurt,RUS,Russian SFSR: Kazak ASSR,,high,Plateau.
+c_qyzylustyurt,Sai-Kule,RUS,Transcaspian Oblast,,medium,Sai-Kule,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district. Southern Mangyshlak.
+c_chah,Tashkent,RUS,Syr-Darya Oblast,,high,Tashkent,RUS,Uzbek SSR,,high,Seat of the Turkestan Governor-General. Uzbek SSR in 1929 (the capital was then Samarkand); Chimkent in the north of the county was Kazak ASSR.
+c_otrar,Otrar,RUS,Syr-Darya Oblast,,high,Arys,RUS,Russian SFSR: Kazak ASSR,,high,Ruined city; Arys became the railway junction.
+c_shavgar,Turkestan,RUS,Syr-Darya Oblast,,high,Turkestan,RUS,Russian SFSR: Kazak ASSR,,high,Shrine town of Yasi.
+c_sutkend,Chardara,RUS,Syr-Darya Oblast,,high,Chardara,RUS,Russian SFSR: Kazak ASSR,,high,Left bank of the Syr-Darya.
+c_mushun,Kara-Kul,RUS,Syr-Darya Oblast,,medium,Kara-Kul,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district. Lower Chu and Sarysu.
+c_quriltay,Lower Talas,RUS,Syr-Darya Oblast,,medium,Lower Talas,RUS,Russian SFSR: Kazak ASSR,,medium,No town of note then; name taken from the older map name of the district.
+c_shelji,Muyun-Kum,RUS,Syr-Darya Oblast,,medium,Muyun-Kum,RUS,Russian SFSR: Kazak ASSR,,medium,Sand desert between Chu and Talas.
+c_jend,Karmakchi,RUS,Syr-Darya Oblast,,high,Karmakchi,RUS,Russian SFSR: Kazak ASSR,,high,Fort No. 2 on the Syr-Darya.
+c_sighnaq,Perovsk,RUS,Syr-Darya Oblast,,high,Kzyl-Orda,RUS,Russian SFSR: Kazak ASSR,,high,Renamed in 1925; capital of the Kazak ASSR until May 1929.
+c_uzgend_KARA,Julek,RUS,Syr-Darya Oblast,,high,Julek,RUS,Russian SFSR: Kazak ASSR,,high,Fort on the Syr-Darya. Not Uzgen in Fergana.
+c_balashagun,Pishpek,RUS,Semirechye Oblast,,high,Frunze,RUS,Russian SFSR: Kirghiz ASSR,,high,Renamed in May 1926; capital of the Kirghiz ASSR.
+c_cherik,At-Bashi,RUS,Semirechye Oblast,,high,At-Bashi,RUS,Russian SFSR: Kirghiz ASSR,,high,"Upper Naryn, Przhevalsk uezd."
+c_suyab,Tokmak,RUS,Semirechye Oblast,,high,Tokmak,RUS,Russian SFSR: Kirghiz ASSR,,medium,Chu valley; the left-bank north was Kazak land in 1929.
+c_taraz,Aulie-Ata,RUS,Syr-Darya Oblast,,high,Aulie-Ata,RUS,Russian SFSR: Kazak ASSR,,high,Its southern mountains were Kirghiz land in 1929.
+c_badakhshan,Faizabad,AFG,Badakhshan,,high,Faizabad,AFG,Kataghan-Badakhshan,,high,"Afghan, not Persian. Amanullah was still king on 1 January 1929; he abdicated on 14 January."
+c_karran,Kala-i-Khumb,BUK,Emirate of Bukhara,Emir Abd al-Ahad Khan,high,Kala-i-Khumb,RUS,Uzbek SSR: Tajik ASSR,,high,"Right-bank Darwaz, Bukharan by the 1895 agreement and the exchange of 1896. Never British."
+c_munjan,Zebak,AFG,Badakhshan,,high,Zebak,AFG,Kataghan-Badakhshan,,high,"Afghan, not British."
+c_shughnan,Pamirsky Post,RUS,Fergana Oblast,Pamir detachment,medium,Murghab,RUS,Uzbek SSR: Tajik ASSR,Autonomous Gorno-Badakhshan Oblast,high,"Eastern Pamir, ruled from Osh by the Russian Pamir detachment. In 1901 Shughnan and Rushan in the west were nominally Bukharan under the 1895 agreement (direct Russian rule from 1905). Muji in the east was Chinese. China did not accept the Russian line."
+c_wakhan,Wakhan,AFG,Badakhshan,,high,Wakhan,AFG,Kataghan-Badakhshan,,high,"The Wakhan strip, left to Afghanistan as a buffer by the Anglo-Russian agreement of 1895. Afghan, not British."
+c_ferghana,Namangan,RUS,Fergana Oblast,,high,Namangan,RUS,Uzbek SSR,,high,
+c_isfara,Isfara,RUS,Fergana Oblast,,high,Isfara,RUS,Uzbek SSR,,medium,Joined the Tajik SSR with the Khojent district later in 1929; mixed Kirghiz border.
+c_khojand,Khojent,RUS,Samarkand Oblast,,high,Khojent,RUS,Uzbek SSR,,high,Still in the Uzbek SSR on 1 January 1929; it went to the new Tajik SSR in the autumn of 1929 (approved on 5 December). Asht and Kanibadam were in Fergana Oblast in 1901.
+c_nasaiya,Kokand,RUS,Fergana Oblast,,high,Kokand,RUS,Uzbek SSR,,high,"Largest town of Fergana, with Margelan and Andijan."
+c_nasrabad,Ketmen-Tyube,RUS,Fergana Oblast,,medium,Ketmen-Tyube,RUS,Russian SFSR: Kirghiz ASSR,,high,Naryn gorge and Arslanbob.
+c_uzgend,Osh,RUS,Fergana Oblast,,high,Osh,RUS,Russian SFSR: Kirghiz ASSR,,high,"With Uzgen. Russian since 1876, never Chinese after that."
+c_darghan,Darganata,KHV,Khanate of Khiva,Khan Muhammad Rahim II,medium,Darganata,RUS,Turkmen SSR,,high,"Left bank of the Amu-Darya, southern end of the khanate."
+c_ghardaman,Shurakhan,RUS,Syr-Darya Oblast,,high,Shurakhan,RUS,Russian SFSR: Karakalpak AO,,high,"Right bank taken from Khiva in 1873. Karakalpak AO, then part of the Kazak ASSR."
+c_gurganj,Kunya-Urgench,KHV,Khanate of Khiva,Khan Muhammad Rahim II,high,Kunya-Urgench,RUS,Turkmen SSR,,medium,"Khojeyli, Kungrad and the left-bank delta in the north went to the Karakalpak AO in 1924; the main town is Turkmen."
+c_kath,Petro-Alexandrovsk,RUS,Syr-Darya Oblast,,high,Turtkul,RUS,Russian SFSR: Karakalpak AO,,high,"Right bank taken from Khiva in 1873, Amu-Darya division. Capital of the Karakalpak AO, then part of the Kazak ASSR."
+c_khiva,Khiva,KHV,Khanate of Khiva,Khan Muhammad Rahim II,high,Khiva,RUS,Uzbek SSR,,high,Russian protectorate since 1873. Khorezm okrug in 1929.
+c_kurdar,Chimbai,RUS,Syr-Darya Oblast,,high,Chimbai,RUS,Russian SFSR: Karakalpak AO,,high,"Right bank of the Amu-Darya delta, Amu-Darya division. The Karakalpak AO was part of the Kazak ASSR until 20 July 1930."
+c_zamakhshar,Tashauz,KHV,Khanate of Khiva,Khan Muhammad Rahim II,high,Tashauz,RUS,Turkmen SSR,,high,
+c_chaghaniyan,Termez,BUK,Emirate of Bukhara,Emir Abd al-Ahad Khan,high,Termez,RUS,Uzbek SSR,,high,"Emirate land except the Termez garrison, ceded to Russia in January 1900. Surkhan-Darya okrug in 1929."
+c_khuttal,Kulyab,BUK,Emirate of Bukhara,Emir Abd al-Ahad Khan,high,Kulyab,RUS,Uzbek SSR: Tajik ASSR,,high,
+c_rasht,Garm,BUK,Emirate of Bukhara,Emir Abd al-Ahad Khan,high,Dyushambe,RUS,Uzbek SSR: Tajik ASSR,,high,"Karategin in 1901. Dyushambe (Dushanbe), capital of the Tajik ASSR, lies in the west of the county; it became Stalinabad later in 1929."
+c_wakhsh,Kurgan-Tyube,BUK,Emirate of Bukhara,Emir Abd al-Ahad Khan,high,Kurgan-Tyube,RUS,Uzbek SSR: Tajik ASSR,,high,
+c_oshrusana,Jizzakh,RUS,Samarkand Oblast,,high,Jizzakh,RUS,Uzbek SSR,,high,Ura-Tyube in the south-east of the county was Tajik ASSR in 1929.
+c_zarafshan,Penjikent,RUS,Samarkand Oblast,,high,Penjikent,RUS,Uzbek SSR: Tajik ASSR,,high,Upper Zeravshan.
+c_bukhara,Bukhara,BUK,Emirate of Bukhara,Emir Abd al-Ahad Khan,high,Bukhara,RUS,Uzbek SSR,,high,Russian protectorate since 1868-1873. Railway and Russian settlements under a Russian Political Agent at New Bukhara (Kagan).
+c_dabusiya,Kermine,BUK,Emirate of Bukhara,Emir Abd al-Ahad Khan,high,Kermine,RUS,Uzbek SSR,,high,With Nurata.
+c_firabr,Farab,BUK,Emirate of Bukhara,Emir Abd al-Ahad Khan,high,Farab,RUS,Turkmen SSR,,medium,Right bank of the Amu-Darya facing Chardzhou. Karakul in the north was Uzbek in 1929.
+c_kalif,Kelif,BUK,Emirate of Bukhara,Emir Abd al-Ahad Khan,high,Kelif,RUS,Turkmen SSR,,medium,Kelif and Kerkichi were Turkmen in 1929; Guzar in the north was Uzbek.
+c_kishsh,Shahrisabz,BUK,Emirate of Bukhara,Emir Abd al-Ahad Khan,high,Shahrisabz,RUS,Uzbek SSR,,high,
+c_nakhshab,Karshi,BUK,Emirate of Bukhara,Emir Abd al-Ahad Khan,high,Bek-Budi,RUS,Uzbek SSR,,high,Renamed Bek-Budi from 1926 to 1937.
+c_samarkand,Samarkand,RUS,Samarkand Oblast,,high,Samarkand,RUS,Uzbek SSR,,high,Capital of the Uzbek SSR until 1930.
+c_kurtysh,Igdy,RUS,Transcaspian Oblast,,medium,Igdy,RUS,Turkmen SSR,,medium,"Wells on the Uzboy, west of the Khivan line."
+c_nebit_dag,Cheleken,RUS,Transcaspian Oblast,,high,Cheleken,RUS,Turkmen SSR,,high,Oil island; Nebit-Dag town came in 1933.
+c_sarykamysh,Sarykamysh,KHV,Khanate of Khiva,Khan Muhammad Rahim II,medium,Sarykamysh,RUS,Turkmen SSR,,medium,The Khivan border left Lake Sarykamysh on the Khivan side.
+c_uzboy,Uzboy,RUS,Transcaspian Oblast,,medium,Uzboy,RUS,Turkmen SSR,,medium,Dry river bed.

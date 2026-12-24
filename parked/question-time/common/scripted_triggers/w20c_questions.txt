@@ -1,0 +1,106 @@
+# Any scope. Ministers answer while the House sits. August and September
+# belong to the recess.
+w20c_question_season_trigger = {
+	game_start_date = 1929.1.1
+	exists = title:e_britannia.holder
+	title:e_britannia.holder ?= { w20c_parliament_crown_trigger = yes }
+	NOR = {
+		current_month = 8
+		current_month = 9
+	}
+}
+
+# Character scope. The six offices on the Overview answer to the House. The
+# palace positions CK3 also calls councillors do not.
+w20c_in_cabinet_trigger = {
+	OR = {
+		has_council_position = w20c_councillor_prime_minister
+		has_council_position = councillor_steward
+		has_council_position = councillor_chancellor
+		has_council_position = councillor_spymaster
+		has_council_position = councillor_marshal
+		has_council_position = w20c_councillor_health
+	}
+}
+w20c_answering_minister_trigger = {
+	is_alive = yes
+	is_imprisoned = no
+	is_incapable = no
+	exists = liege
+	liege = title:e_britannia.holder
+	w20c_in_cabinet_trigger = yes
+}
+
+# Character scope. Parties follow the seat, including the members returned
+# in May 1929. The Speaker, the Liberals and the peers sit on neither side.
+w20c_labour_bench_trigger = {
+	OR = {
+		has_title = title:c_nf_w20c_1929_158
+		has_title = title:c_nf_w20c_1929_019
+		has_title = title:c_nf_w20c_1929_037
+		has_title = title:c_nf_w20c_1929_058
+		has_title = title:c_nf_w20c_1929_151
+		has_title = title:c_nf_w20c_1929_144
+		has_title = title:c_nf_w20c_westminster_28
+		has_title = title:c_nf_w20c_westminster_29
+		AND = {
+			title:e_britannia = { has_variable = w20c_new_house }
+			OR = {
+				w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_10 }
+				w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_11 }
+				w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_12 }
+				w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_16 }
+				w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_17 }
+				w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_20 }
+				w20c_return_family_trigger = { FAMILY = title:c_nf_w20c_return_21 }
+			}
+		}
+	}
+}
+w20c_conservative_bench_trigger = {
+	w20c_commons_seat_trigger = yes
+	w20c_labour_bench_trigger = no
+	NOR = {
+		has_title = title:c_nf_w20c_1929_040
+		has_title = title:c_nf_w20c_westminster_31
+		has_title = title:c_nf_w20c_westminster_32
+		has_title = title:c_nf_w20c_westminster_33
+	}
+}
+w20c_government_bench_trigger = {
+	trigger_if = {
+		limit = { title:e_britannia = { has_variable = w20c_labour_ministry } }
+		w20c_labour_bench_trigger = yes
+	}
+	trigger_else = { w20c_conservative_bench_trigger = yes }
+}
+
+# Character scope. Any member or peer outside the Government may ask, except
+# the Speaker. The Crown takes no part.
+w20c_questioner_trigger = {
+	w20c_question_season_trigger = yes
+	is_alive = yes
+	is_imprisoned = no
+	is_incapable = no
+	w20c_elector_trigger = yes
+	NOT = { this = title:e_britannia.holder }
+	NOT = { has_title = title:c_nf_w20c_westminster_33 }
+	w20c_parliament_premier_trigger = no
+	w20c_in_cabinet_trigger = no
+}
+w20c_can_question_trigger = {
+	is_ai = no
+	w20c_questioner_trigger = yes
+	NOT = { has_variable = w20c_question_rest }
+}
+
+# Asker scope. A human minister answers on the quarterly calendar instead.
+w20c_can_question_minister_trigger = {
+	w20c_can_question_trigger = yes
+	exists = scope:w20c_minister
+	NOT = { this = scope:w20c_minister }
+	scope:w20c_minister = {
+		is_ai = yes
+		w20c_answering_minister_trigger = yes
+	}
+}

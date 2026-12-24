@@ -1,0 +1,381 @@
+county,name_1901,owner_1901,unit_1901,local_1901,conf_1901,name_1929,owner_1929,unit_1929,local_1929,conf_1929,note
+c_jian_an,Kienning,CHN,Fukien,,high,Kienow,CHN,Fukien,"Yang Shuzhuang (navy), chairman",high,Jian'ou with Pucheng and Chong'an; prefecture of Kienning until 1913. Communist guerrillas were active round Chong'an in the winter of 1928-29.
+c_nanjian,Yenping,CHN,Fukien,,high,Nanping,CHN,Fukien,Lu Xingbang,medium,"Nanping, Shunchang, Youxi, Yong'an; prefecture of Yenping until 1913. Lu Xingbang's garrison area is from general knowledge, not checked."
+c_shaowu,Shaowu,CHN,Fukien,,high,Shaowu,CHN,Fukien,"Yang Shuzhuang (navy), chairman",high,"Shaowu, Guangze, Jianning."
+c_tingzhou,Tingchow,CHN,Fukien,,high,Changting,CHN,Fukien,Guo Fengming,medium,"Changting, Shanghang, Wuping, Ninghua. The Red Army only came here in March 1929. Guo Fengming as local commander is from general knowledge."
+c_quanzhou,Chuanchow,CHN,Fukien,,high,Chuanchow,CHN,Fukien,"Yang Shuzhuang (navy), chairman",high,Quanzhou (Zayton); official county name in 1929 Tsinkiang (Jinjiang).
+c_xinghua,Hinghwa,CHN,Fukien,,high,Putien,CHN,Fukien,"Yang Shuzhuang (navy), chairman",high,Putian and Xianyou.
+c_zhangzhou,Amoy,CHN,Fukien,,medium,Amoy,CHN,Fukien,Zhang Zhen at Changchow,medium,"Zhangzhou (Changchow, Lungki) and Longyan; the coast opposite Amoy falls on the Changtai barony, so the treaty port names the county. Amoy itself belonged to Chuanchow prefecture. Kulangsu was made an international settlement only in 1902-03."
+c_funing,Funing,CHN,Fukien,,high,Siapu,CHN,Fukien,"Yang Shuzhuang (navy), chairman",high,"Xiapu, Ningde, Fu'an; Santuao was opened as a port in 1899."
+c_fuzhou_1,Foochow,CHN,Fukien,,high,Foochow,CHN,Fukien,"Yang Shuzhuang (navy), chairman",high,"Fuzhou, provincial capital; official county name in 1929 Minhow."
+c_chuzhou_1,Hwaian,CHN,Kiangsu,,high,Hwaian,CHN,Kiangsu,Nanking government; chairman Niu Yongjian,high,"Huai'an (Shanyang), Baoying, Yancheng. Xuyi in the south-west was Anhwei."
+c_chuzhou_2,Chuchow in Anhwei,CHN,Anhwei,,high,Chuhsien,CHN,Anhwei,Nanking government; chairman Chen Diaoyuan,high,Chuzhou and Quanjiao west of Nanking.
+c_taizhou_1,Tungchow,CHN,Kiangsu,,high,Nantung,CHN,Kiangsu,Nanking government; chairman Niu Yongjian,high,"Taizhou, Rugao and Nantong north of the Yangtze mouth. Named after Nantong, the best known town (industrial centre of Zhang Jian)."
+c_yangzhou,Yangchow,CHN,Kiangsu,,high,Yangchow,CHN,Kiangsu,Nanking government; chairman Niu Yongjian,high,"Yangzhou, Gaoyou, Liuhe; Tianchang was Anhwei."
+c_guangzhou,Kwangchow in Honan,CHN,Honan,,high,Hwangchwan,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,"Huangchuan, Gushi, Guangshan, Shangcheng. The communist rising at Shangcheng came only in May 1929."
+c_haozhou,Fengyang,CHN,Anhwei,,high,Pengpu,CHN,Anhwei,Nanking government; chairman Chen Diaoyuan,high,Fengyang and Dingyuan; Bengbu (Pengpu) grew at the railway bridge over the Huai after 1911.
+c_liyang_2,Hochow in Anhwei,CHN,Anhwei,,high,Hohsien,CHN,Anhwei,Nanking government; chairman Chen Diaoyuan,high,He county and Hanshan.
+c_lujiang,Luchowfu,CHN,Anhwei,,high,Hofei,CHN,Anhwei,Nanking government; chairman Chen Diaoyuan,high,"Hefei, Chaohu, Shucheng, Lujiang."
+c_shouzhou,Showchow,CHN,Anhwei,,high,Showhsien,CHN,Anhwei,Nanking government; chairman Chen Diaoyuan,high,"Shou county with Lu'an, Huoqiu, Huoshan."
+c_shuzhou,Anking,CHN,Anhwei,,high,Anking,CHN,Anhwei,Nanking government; chairman Chen Diaoyuan,high,"Anqing, provincial capital; official county name in 1929 Hwaining."
+c_chenzhou_1,Chenchow,CHN,Hunan,,high,Chenhsien,CHN,Hunan,"Lu Diping, chairman, under the Wuhan Branch Council",high,"Chenzhou, Zixing, Yongxing, Yizhang."
+c_guiyang,Linwu,CHN,Hunan,,high,Linwu,CHN,Hunan,"Lu Diping, chairman, under the Wuhan Branch Council",high,"Guiyang (in Hunan), Lanshan, Linwu. Named Linwu to keep it apart from Kweiyang in Kweichow."
+c_hengzhou,Hengchow,CHN,Hunan,,high,Hengyang,CHN,Hunan,"Lu Diping, chairman, under the Wuhan Branch Council",high,"Hengyang, Leiyang, Chaling. Edge of the Jinggangshan base in the east."
+c_lianzhou,Linchow,CHN,Kwangtung,,high,Linhsien,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,"Lianzhou, Lianshan, Yangshan; in Kwangtung, though CK3 has it in Hunan."
+c_tanzhou,Changsha,CHN,Hunan,,high,Changsha,CHN,Hunan,"Lu Diping, chairman, under the Wuhan Branch Council",high,"Changsha, Xiangtan, Liuyang; provincial capital, opened as a treaty port in 1904. Lu Diping was removed by the Wuhan Branch Council only on 19 February 1929; He Jian followed him, so He Jian is wrong for 1 January."
+c_daozhou,Taochow,CHN,Hunan,,high,Taohsien,CHN,Hunan,"Lu Diping, chairman, under the Wuhan Branch Council",high,Dao county and Jianghua.
+c_quanzhou_2,Chuanchow in Kwangsi,CHN,Kwangsi,,high,Chuanhsien,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,Quanzhou in northern Kwangsi with Guanyang.
+c_shaozhou,Paoking,CHN,Hunan,,high,Shaoyang,CHN,Hunan,"Lu Diping, chairman, under the Wuhan Branch Council",high,"Shaoyang, Xinhua, Wugang."
+c_yongzhou,Yungchow,CHN,Hunan,,high,Lingling,CHN,Hunan,"Lu Diping, chairman, under the Wuhan Branch Council",high,"Yongzhou, Qiyang, Dong'an."
+c_changzhou,Changchow,CHN,Kiangsu,,high,Wusih,CHN,Kiangsu,Nanking government; chairman Niu Yongjian,high,"Changzhou (Wutsin after 1912), Wuxi, Jiangyin, Yixing; Wuxi was the largest town by 1929."
+c_jiangning,Nanking,CHN,Kiangsu,,high,Nanking,CHN,Kiangsu,National Government (Chiang Kai-shek),high,1901 seat of the Liangkiang viceroy. Capital of the Republic in 1929 and a special municipality under the central government. Dangtu was Anhwei.
+c_runzhou,Chinkiang,CHN,Kiangsu,,high,Chinkiang,CHN,Kiangsu,Nanking government; chairman Niu Yongjian,high,"Zhenjiang, with a British concession on both dates (given back in November 1929). The provincial government moved here from Nanking only later in 1929."
+c_suzhou_2,Soochow,CHN,Kiangsu,,high,Soochow,CHN,Kiangsu,Nanking government; chairman Niu Yongjian,high,"Suzhou, Kunshan, Changshu; small Japanese and international settlements."
+c_chizhou,Chihchow,CHN,Anhwei,,high,Kweichih,CHN,Anhwei,Nanking government; chairman Chen Diaoyuan,high,"Guichi, Qingyang, Dongzhi."
+c_guangde,Kwangteh,CHN,Anhwei,,high,Kwangteh,CHN,Anhwei,Nanking government; chairman Chen Diaoyuan,high,Guangde and Langxi.
+c_shezhou,Hweichow,CHN,Anhwei,,high,Shehsien,CHN,Anhwei,Nanking government; chairman Chen Diaoyuan,high,"She county, Xiuning, Jixi, Qimen, Wuyuan (Wuyuan was Anhwei until 1934)."
+c_xuanzhou,Wuhu,CHN,Anhwei,,high,Wuhu,CHN,Anhwei,Nanking government; chairman Chen Diaoyuan,high,Xuancheng and Ningguo; the treaty port of Wuhu falls on the Nanling barony and is the best known town.
+c_nankang,Hukow,CHN,Kiangsi,,high,Hukow,CHN,Kiangsi,"Zhu Peide, chairman",high,"Hukou, Pengze, Duchang."
+c_raozhou,Jaochow,CHN,Kiangsi,,high,Poyang,CHN,Kiangsi,"Zhu Peide, chairman",high,"Poyang, Leping, Dexing and the porcelain town of Kingtehchen (Fuliang)."
+c_xinhzou,Kwangsin,CHN,Kiangsi,,high,Shangjao,CHN,Kiangsi,"Zhu Peide, chairman",high,"Shangrao, Yushan, Yanshan, Yiyang. Fang Zhimin's communist base held villages round Yiyang and Hengfeng in 1929."
+c_yunyang,Kiukiang,CHN,Kiangsi,,high,Kiukiang,CHN,Kiangsi,"Zhu Peide, chairman",high,"Jiujiang, treaty port; the British concession of 1901 was given up in 1927."
+c_fuzhou_2,Fuchow in Kiangsi,CHN,Kiangsi,,high,Linchwan,CHN,Kiangsi,"Zhu Peide, chairman",high,"Fuzhou in Kiangsi (Linchuan), Chongren, Le'an."
+c_hongzhou,Nanchang,CHN,Kiangsi,,high,Nanchang,CHN,Kiangsi,"Zhu Peide, chairman",high,"Nanchang, provincial capital, with Fengcheng, Wuning, Xiushui."
+c_jianchang,Kienchang,CHN,Kiangsi,,high,Nancheng,CHN,Kiangsi,"Zhu Peide, chairman",high,"Nancheng, Nanfeng, Guangchang."
+c_jizhou_3,Kian,CHN,Kiangsi,,high,Kian,CHN,Kiangsi,"Zhu Peide, chairman; Red Army of Mao and Zhu De on Jinggangshan",high,"Ji'an, Taihe, Yongxin. The Red Army of Mao Zedong and Zhu De held the Jinggangshan area in the west until 14 January 1929."
+c_linjiang,Linkiang,CHN,Kiangsi,,high,Tsingkiang,CHN,Kiangsi,"Zhu Peide, chairman",high,"Qingjiang (Zhangshu), Xinyu, Xiajiang."
+c_yuanzhou,Yuanchow,CHN,Kiangsi,,high,Ichun,CHN,Kiangsi,"Zhu Peide, chairman",high,"Yichun, Fenyi and the Pingxiang coalfield."
+c_yunzhou_2,Juichow,CHN,Kiangsi,,high,Kaoan,CHN,Kiangsi,"Zhu Peide, chairman",high,"Gao'an, Yifeng, Shanggao."
+c_nanan,Nanan,CHN,Kiangsi,,high,Tayu,CHN,Kiangsi,"Zhu Peide, chairman",high,"Dayu, Shangyou, Nankang."
+c_ningduzhou,Ningtu,CHN,Kiangsi,,high,Ningtu,CHN,Kiangsi,"Zhu Peide, chairman",high,"Ningdu, Yudu, Huichang, Ruijin. The soviet at Ruijin is later (1931)."
+c_qianzhou,Kanchow,CHN,Kiangsi,,high,Kanhsien,CHN,Kiangsi,"Zhu Peide, chairman",high,Ganzhou and Anyuan. Not Kanchow in Kansu.
+c_chuzhou,Chuchow,CHN,Chekiang,,high,Lishui,CHN,Chekiang,Nanking government; chairman Zhang Renjie,high,"Lishui, Longquan, Qingtian."
+c_mingzhou_1,Ningpo,CHN,Chekiang,,high,Ningpo,CHN,Chekiang,Nanking government; chairman Zhang Renjie,high,"Ningbo, treaty port, with Xiangshan and the Chusan islands."
+c_taizhou,Taichow,CHN,Chekiang,,high,Linhai,CHN,Chekiang,Nanking government; chairman Zhang Renjie,high,"Linhai, Huangyan, Ninghai."
+c_wenzhou_2,Wenchow,CHN,Chekiang,,high,Wenchow,CHN,Chekiang,Nanking government; chairman Zhang Renjie,high,"Wenzhou, treaty port; official county name in 1929 Yungkia."
+c_wuzhou,Kinhwa,CHN,Chekiang,,high,Kinhwa,CHN,Chekiang,Nanking government; chairman Zhang Renjie,high,"Jinhua, Dongyang, Yongkang."
+c_xin_an,Kuchow,CHN,Chekiang,,high,Kuchow,CHN,Chekiang,Nanking government; chairman Zhang Renjie,high,Quzhou and Longyou; official county name in 1929 Kuhsien.
+c_yuezhou,Shaohing,CHN,Chekiang,,high,Shaohing,CHN,Chekiang,Nanking government; chairman Zhang Renjie,high,"Shaoxing, Yuyao, Zhuji."
+c_hangzhou,Hangchow,CHN,Chekiang,,high,Hangchow,CHN,Chekiang,Nanking government; chairman Zhang Renjie,high,"Hangzhou, provincial capital, treaty port since 1896."
+c_huzhou,Huchow,CHN,Chekiang,,high,Wuhing,CHN,Chekiang,Nanking government; chairman Zhang Renjie,high,"Huzhou, Anji."
+c_muzhou,Yenchow in Chekiang,CHN,Chekiang,,high,Kienteh,CHN,Chekiang,Nanking government; chairman Zhang Renjie,high,"Jiande, Chun'an."
+c_xiuzhou,Shanghai,CHN,Kiangsu,International Settlement and French Concession at Shanghai,high,Shanghai,CHN,Kiangsu,Nanking government; International Settlement and French Concession at Shanghai,high,Huating barony covers Songjiang and Shanghai (Kiangsu); Jiaxing and Haiyan were Chekiang. Shanghai decides name and province. Chinese Shanghai was a special municipality under Nanking from July 1927.
+c_anzhou,Teian,CHN,Hupeh,,high,Anlu,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,"Anlu, Yunmeng, Xiaogan. Teian prefecture in 1901, Anlu county after 1912."
+c_ezhou,Wuchang,CHN,Hupeh,,high,Wuchang,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,"Wuchang, provincial capital, with Puqi and Ezhou. Hankow lies on the border with the next county, which carries its name."
+c_huangzhou,Hwangchow,CHN,Hupeh,,high,Hwangkang,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,"Huanggang, Macheng, Hong'an, Huangpi. A small communist guerrilla base existed at Chaishanbao near Hwangan after 1928."
+c_qizhou_1,Kichow in Hupeh,CHN,Hupeh,,high,Kichun,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,"Qichun, Huangmei, Wuxue, Xishui."
+c_yuezhou_1,Yochow,CHN,Hunan,,high,Yochow,CHN,Hunan,"Lu Diping, chairman, under the Wuhan Branch Council",high,"Yueyang, treaty port since 1899. Communist guerrillas of the Pingjiang rising (July 1928) were in the hills round Pingjiang."
+c_fuzhou_3,Tienmen,CHN,Hupeh,,high,Tienmen,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,"Tianmen, Mianyang (Xiantao), Jianli. Communist guerrillas were active round Lake Honghu."
+c_guizhou,Kweichow in Hupeh,CHN,Hupeh,,high,Tzekwei,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,"Zigui, Badong, Xingshan in the Yangtze gorges."
+c_hanyang,Hankow,CHN,Hupeh,,high,Hankow,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,"Hanyang, Hankow and Hanchuan. In 1901 there were British, French, German, Russian and Japanese concessions; in 1929 only the French and Japanese ones were left."
+c_jiangling,Shasi,CHN,Hupeh,,high,Shasi,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,"Shashi, treaty port since 1895, with Jingzhou (Kingchow, in 1929 Kiangling), Dangyang, Jingmen."
+c_langzhou,Changteh,CHN,Hunan,,high,Changteh,CHN,Hunan,"Lu Diping, chairman, under the Wuhan Branch Council",high,"Changde, Hanshou, Taoyuan."
+c_liyang,Lichow,CHN,Hunan,,high,Lihsien,CHN,Hunan,"Lu Diping, chairman, under the Wuhan Branch Council",high,"Li county, Cili, Anxiang; Gong'an was Hupeh."
+c_xiazhou_1,Ichang,CHN,Hupeh,,high,Ichang,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,"Yichang, treaty port, with Yuan'an and Yidu."
+c_dengzhou_1,Nanyang,CHN,Honan,,high,Nanyang,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,"Nanyang, Dengzhou, Xinye."
+c_fangzhou_1,Fanghsien,CHN,Hupeh,,high,Fanghsien,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,Fang county and Zhushan.
+c_junzhou,Yunyang,CHN,Hupeh,,high,Yunhsien,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,Yunxian and Wudang (Danjiangkou). The mod gives this county to France on both dates. That is an error: it lies in north-west Hupeh.
+c_suizhou_1,Suichow,CHN,Hupeh,,high,Suihsien,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,Suizhou and Zaoyang.
+c_tangzhou,Piyang,CHN,Honan,,high,Piyang,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,"Biyang, Tanghe, Fangcheng, Tongbai."
+c_xiangyang,Siangyang,CHN,Hupeh,,high,Siangyang,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,"Xiangyang, Gucheng, Nanzhang, Yicheng."
+c_yingzhou_2,Anlu,CHN,Hupeh,,high,Chungsiang,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),high,"Zhongxiang and Jingshan. In 1901 the seat of Anlu prefecture, not the later Anlu county."
+c_dali,Tali,CHN,Yunnan,,high,Tali,CHN,Yunnan,Long Yun,high,Dali and Xiangyun.
+c_nongdong,Yaoan,CHN,Yunnan,,high,Yaoan,CHN,Yunnan,Long Yun,high,"Yao'an, Dayao, Yongren."
+c_weichu,Tsuyung,CHN,Yunnan,,high,Tsuyung,CHN,Yunnan,Long Yun,high,Chuxiong and Wuding.
+c_huichuan,Hweili,CHN,Szechwan,,high,Hweili,CHN,Szechwan,Liu Wenhui (24th Army),medium,"Huili and Dechang; in Szechwan since the Qing, though CK3 has it in Dali."
+c_jianchang_1,Ningyuan,CHN,Szechwan,,high,Sichang,CHN,Szechwan,Liu Wenhui (24th Army),medium,Xichang and Yuexi. Ningyuan prefecture until 1913. East of here the Liangshan was independent Nuosu (Lolo) country that no Chinese government administered; it is mostly empty land on the map.
+c_chengji,Yungpeh,CHN,Yunnan,,high,Yungpeh,CHN,Yunnan,Long Yun,high,"Yongsheng (Yungpeh until 1934), Huaping, Ninglang."
+c_jianchuan,Likiang,CHN,Yunnan,,medium,Likiang,CHN,Yunnan,Long Yun,medium,"Jianchuan, Lanping, Yunlong with Lijiang at the northern edge; all but Yunlong lay in Likiang prefecture in 1901."
+c_xiangcheng,Yenyuan,CHN,Szechwan,Muli lama ruler and Yi headmen,medium,Yenyuan,CHN,Szechwan,Liu Wenhui (24th Army); Muli lama ruler,medium,Yanyuan and Muli.
+c_muze,Mengtsz,CHN,Yunnan,,medium,Mengtsz,CHN,Yunnan,Long Yun,medium,"Mengzi (Mongtze), treaty port since 1889, with Hekou and Jinping. The southern edge of the county crosses the frontier into Lai Chau in Tonkin; the main town is Chinese."
+c_tonghai,Linan,CHN,Yunnan,,high,Kienshui,CHN,Yunnan,Long Yun,high,"Jianshui (Linan prefecture in 1901), Tonghai, Shiping, Kaiyuan, Gejiu tin mines."
+c_zuining,Kaihwa,CHN,Yunnan,,medium,Wenshan,CHN,Yunnan,Long Yun,medium,"Wenshan, Mile and part of Guangnan; Kaihwa prefecture in 1901."
+c_dongchuan,Tungchwan,CHN,Yunnan,,high,Hweitseh,CHN,Yunnan,Long Yun,high,"Huize and Dongchuan copper district, Luquan, Xundian. Not Tungchwan in Szechwan."
+c_shanchan,Yunnanfu,CHN,Yunnan,,high,Yunnanfu,CHN,Yunnan,Long Yun,high,"Kunming, provincial capital; officially Kunming city from 1922, but English maps kept Yunnanfu."
+c_shicheng,Kutsing,CHN,Yunnan,,high,Kutsing,CHN,Yunnan,Long Yun,high,"Qujing, Luliang, Shizong."
+c_buri,Puerh,CHN,Yunnan,,high,Puerh,CHN,Yunnan,Long Yun,high,"Pu'er (Ninger county in 1929), Mojiang; Simao, treaty port since 1897, at the southern edge."
+c_weiyuan,Weiyuan,CHN,Yunnan,,high,Kingku,CHN,Yunnan,Long Yun,high,"Jinggu, called Weiyuan until 1914."
+c_yinsheng,Kingtung,CHN,Yunnan,,high,Kingtung,CHN,Yunnan,Long Yun,high,"Jingdong, Zhenyuan in Yunnan, Yuanjiang."
+c_jianzhou_1,Tzetung,CHN,Szechwan,,high,Tzetung,CHN,Szechwan,Tian Songyao (29th Army),medium,Zitong and Jiange (Kienchow in 1901). Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_longzhou,Lungan,CHN,Szechwan,,high,Pingwu,CHN,Szechwan,Tian Songyao (29th Army),low,"Pingwu, Qingchuan, Jiangyou. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked."
+c_mianzhou,Mienchow,CHN,Szechwan,,high,Mienyang,CHN,Szechwan,Tian Songyao (29th Army),medium,Mianyang and Jiangyou. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_puzhou,Anyoh,CHN,Szechwan,,high,Anyoh,CHN,Szechwan,Li Jiayu,medium,Anyue and Anju. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_tongchuan,Santai,CHN,Szechwan,,high,Santai,CHN,Szechwan,Tian Songyao (29th Army),medium,"Santai, seat of Tungchwan prefecture until 1913, with Yanting and Zhongjiang. Tian Songyao's headquarters."
+c_zizhou_2,Tzechow,CHN,Szechwan,,high,Tzechung,CHN,Szechwan,Liu Wenhui (24th Army),medium,Zizhong and Ziyang. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_changzhou_1,Yungchwan,CHN,Szechwan,,high,Yungchwan,CHN,Szechwan,Liu Xiang (21st Army),medium,Yongchuan and Dazu. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_luzhou_2,Luchow,CHN,Szechwan,,high,Luhsien,CHN,Szechwan,Liu Wenhui (24th Army),medium,"Luzhou, Hejiang, Jiang'an. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked."
+c_nanxi,Suifu,CHN,Szechwan,,high,Suifu,CHN,Szechwan,Liu Wenhui (24th Army),medium,"Yibin (Suifu, Sui prefecture of the Qing). Garrison areas are from general knowledge of the Szechwan armies; county limits not checked."
+c_rongzhou,Tzeliutsing,CHN,Szechwan,,high,Tzeliutsing,CHN,Szechwan,Liu Wenhui (24th Army),medium,Rong county and the salt wells of Ziliujing (now Zigong). Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_suining,Suining,CHN,Szechwan,,high,Suining,CHN,Szechwan,Li Jiayu,medium,Suining. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_yuzhou_2,Chungking,CHN,Szechwan,,high,Chungking,CHN,Szechwan,Liu Xiang (21st Army),high,"Chongqing, treaty port since 1891; seat of Liu Xiang."
+c_fuzhou_4,Fowchow,CHN,Szechwan,,high,Fowling,CHN,Szechwan,Guo Rudong (20th Army),low,"Fuling, Changshou, Wulong. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked."
+c_kuizhou,Kweifu,CHN,Szechwan,,high,Fengkieh,CHN,Szechwan,"Yang Sen, at war with Liu Xiang",low,"Fengjie (Kweichow prefecture), Wushan, Yunyang. Yang Sen and Liu Xiang were fighting for the lower Yangtze counties of Szechwan that winter; American reports put open war in January 1929. Yang Sen lost the area early in 1929, exact day not found."
+c_wanzhou,Wanhsien,CHN,Szechwan,,high,Wanhsien,CHN,Szechwan,"Yang Sen, at war with Liu Xiang",low,"Wanzhou and Liangping; opened as a port in 1917. Lichuan was Hupeh. Yang Sen and Liu Xiang were fighting for the lower Yangtze counties of Szechwan that winter; American reports put open war in January 1929. Yang Sen lost the area early in 1929, exact day not found."
+c_zhongzhou,Chungchow,CHN,Szechwan,,high,Chunghsien,CHN,Szechwan,"Yang Sen, at war with Liu Xiang",low,"Zhong county, Dianjiang, Shizhu. Yang Sen and Liu Xiang were fighting for the lower Yangtze counties of Szechwan that winter; American reports put open war in January 1929. Yang Sen lost the area early in 1929, exact day not found."
+c_bochuan,Tsunyi,CHN,Kweichow,,high,Tsunyi,CHN,Kweichow,Zhou Xicheng,high,Zunyi and Renhuai.
+c_nanzhou,Nanchwan,CHN,Szechwan,,high,Nanchwan,CHN,Szechwan,Liu Xiang (21st Army),medium,Nanchuan and Qijiang. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_qianzhou_1,Pengshui,CHN,Szechwan,,high,Pengshui,CHN,Szechwan,Liu Xiang (21st Army),low,Pengshui and Qianjiang. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_shizhou_1,Shihnan,CHN,Hupeh,,high,Enshih,CHN,Hupeh,New Guangxi Clique (Wuhan Branch Council of Li Zongren),medium,Enshi and Jianshi. Loosely held in 1929 by local commanders.
+c_sizhou,Szenan,CHN,Kweichow,,medium,Szenan,CHN,Kweichow,Zhou Xicheng,medium,"Sinan, Dejiang, Wuchuan; the northern barony is Youyang in Szechwan."
+c_yizhou_3,Meitan,CHN,Kweichow,,high,Meitan,CHN,Kweichow,Zhou Xicheng,high,"Meitan, Fenggang, Suiyang."
+c_zhenxi,Tungtze,CHN,Kweichow,,high,Tungtze,CHN,Kweichow,Zhou Xicheng,high,Tongzi and Zheng'an; home of Zhou Xicheng's Tungtze clique.
+c_lingxi,Yungshun,CHN,Hunan,,high,Yungshun,CHN,Hunan,Chen Quzhen (West Hunan),high,"Yongshun, Longshan, Baojing."
+c_luxi,Yuanling,CHN,Hunan,,high,Yuanling,CHN,Hunan,Chen Quzhen (West Hunan),high,"Yuanling, Chenxi, Xupu; seat of a prefecture also spelled Chenchow in 1901."
+c_luyang,Fenghwang,CHN,Hunan,,medium,Fenghwang,CHN,Hunan,Chen Quzhen (West Hunan),medium,Fenghuang and Mayang; by position the Luyang barony also covers Tongren in Kweichow.
+c_shangxi,Sangchih,CHN,Hunan,,medium,Sangchih,CHN,Hunan,Chen Quzhen (West Hunan),medium,Sangzhi and Laifeng on the Hunan-Hupeh border. He Long's small Red Army band was in these hills in the winter of 1928-29 and held no county on 1 January.
+c_tanyang,Hungkiang,CHN,Hunan,,high,Hungkiang,CHN,Hunan,Chen Quzhen (West Hunan),medium,"Hongjiang, Zhijiang (Yuanchow in 1901), Jingzhou, Tongdao."
+c_yezhou,Chenyuan,CHN,Kweichow,,high,Chenyuan,CHN,Kweichow,Zhou Xicheng,high,"Zhenyuan, Yuping, Cengong; Xinhuang was Hunan."
+c_luodian,Shuicheng,CHN,Kweichow,,medium,Shuicheng,CHN,Kweichow,Zhou Xicheng,medium,Shuicheng and part of Panzhou.
+c_yanchuan,Hingyi,CHN,Kweichow,,high,Hingyi,CHN,Kweichow,Zhou Xicheng,high,Xingyi and Xingren.
+c_yanzhou_3,Tingfan,CHN,Kweichow,,medium,Tingfan,CHN,Kweichow,Zhou Xicheng,medium,"Huishui (Tingfan), Zhenning, Luodian."
+c_shaoqing,Anshun,CHN,Kweichow,,high,Anshun,CHN,Kweichow,Zhou Xicheng,high,"Anshun, Dafang, Bijie, Qianxi. The CK3 key does not refer to Zhaoqing in Kwangtung."
+c_shunzhou,Kulin,CHN,Szechwan,,low,Kulin,CHN,Szechwan,Liu Wenhui (24th Army),low,"Gulin, Xishui and Chishui on the Szechwan-Kweichow border; Xishui and Chishui were Kweichow. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked."
+c_sie,Suyung,CHN,Szechwan,,medium,Suyung,CHN,Szechwan,Liu Wenhui (24th Army),medium,Xuyong and Xingwen. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_zongzhou,Chenhiung,CHN,Yunnan,,high,Chenhiung,CHN,Yunnan,Long Yun,high,Zhenxiong and Weixin in north-east Yunnan.
+c_jingzhou_2,Takwan,CHN,Yunnan,,medium,Takwan,CHN,Yunnan,Long Yun,medium,"Daguan, Yanjin and Leibo; Leibo was Szechwan and bordered independent Nuosu (Lolo) country."
+c_quzhou_1,Chaotung,CHN,Yunnan,,high,Chaotung,CHN,Yunnan,Long Yun,high,Zhaotong; the eastern barony is Weining in Kweichow.
+c_yinzhou_1,Pingshan,CHN,Szechwan,,high,Pingshan,CHN,Szechwan,Liu Wenhui (24th Army),medium,"Pingshan, Suijiang and Mabian, next to independent Nuosu (Lolo) country."
+c_guile,Szecheng,CHN,Kwangsi,,medium,Lingyun,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,"Lingyun, Donglan, Fengshan, Nandan. Wei Baqun's peasant bands were active round Donglan; the soviet of the Right River came in December 1929."
+c_siyuan,Kwangnan,CHN,Yunnan,,medium,Kwangnan,CHN,Yunnan,Long Yun,medium,Guangnan and Funing in south-east Yunnan.
+c_wulong,Poseh,CHN,Kwangsi,,high,Poseh,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,Baise and Tianlin.
+c_guzhou,Hwaiyuan,CHN,Kwangsi,,medium,Sankiang,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",medium,Sanjiang (Hwaiyuan until 1914) with the edge of Rongjiang and Congjiang in Kweichow.
+c_huangzhou_1,Liping,CHN,Kweichow,,high,Liping,CHN,Kweichow,Zhou Xicheng,high,Liping and Jinping.
+c_juzhou,Kweiyang,CHN,Kweichow,,high,Kweiyang,CHN,Kweichow,Zhou Xicheng,high,"Guiyang, provincial capital."
+c_nanping,Tushan,CHN,Kweichow,,medium,Tushan,CHN,Kweichow,Zhou Xicheng,medium,"Dushan, Libo, Pingtang. The CK3 key does not refer to Nanping in Fukien."
+c_yingzhou_4,Tuyun,CHN,Kweichow,,high,Tuyun,CHN,Kweichow,Zhou Xicheng,high,"Duyun, Sandu, Rongjiang."
+c_hanyuan,Tsingki,CHN,Szechwan,,high,Hanyuan,CHN,Szechwan,Liu Wenhui (24th Army),medium,Hanyuan (Tsingki until 1914). Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_jiazhou,Kiating,CHN,Szechwan,,high,Kiating,CHN,Szechwan,Liu Wenhui (24th Army),medium,"Leshan, Jiajiang, Emei, Qianwei. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked."
+c_meizhou,Meichow,CHN,Szechwan,,high,Meishan,CHN,Szechwan,Liu Wenhui (24th Army),medium,"Meishan, Danling, Hongya. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked."
+c_qiongbu,Luting,CHN,Szechwan,,medium,Luting,CHN,Sikang,Liu Wenhui (24th Army),medium,"East bank of the Dadu: Luding, Shimian and Ganluo. In 1901 the Luting bridge district under Tachienlu. In 1929 Luting county belonged to the Sikang special region, ordered to become a province in September 1928 but set up only in 1939; Shimian and Ganluo stayed Szechwan."
+c_qiongzhou,Kiungchow,CHN,Szechwan,,high,Kiunglai,CHN,Szechwan,Liu Wenhui (24th Army),medium,"Qionglai, Pujiang, Dayi. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked."
+c_yazhou_2,Yachow,CHN,Szechwan,,high,Yaan,CHN,Szechwan,Liu Wenhui (24th Army),medium,"Ya'an, Tianquan, Yingjing. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked."
+c_chengdu,Chengtu,CHN,Szechwan,,high,Chengtu,CHN,Szechwan,"Liu Wenhui, chairman, with Deng Xihou and Tian Songyao",high,"Chengdu, provincial capital, garrisoned jointly by the 24th, 28th and 29th Armies. Liu Wenhui had been provincial chairman since 7 November 1928."
+c_hanzhou,Hanchow,CHN,Szechwan,,high,Kwanghan,CHN,Szechwan,Deng Xihou (28th Army),medium,"Guanghan, Deyang, Mianzhu. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked."
+c_jianyang,Kienchow,CHN,Szechwan,,high,Kienyang,CHN,Szechwan,Liu Wenhui (24th Army),medium,Jianyang. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_lingzhou_1,Jenshow,CHN,Szechwan,,high,Jenshow,CHN,Szechwan,Liu Wenhui (24th Army),medium,Renshou and Jingyan. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_maozhou,Mowchow,CHN,Szechwan,,high,Mowhsien,CHN,Szechwan,Deng Xihou (28th Army),medium,"Mao county and Wenchuan, with Qiang and Gyarong headmen. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked."
+c_pengzhou,Kwanhsien,CHN,Szechwan,,high,Kwanhsien,CHN,Szechwan,Deng Xihou (28th Army),medium,Dujiangyan (Kwanhsien) and Pengzhou. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_bazhou,Pachow,CHN,Szechwan,,high,Pachung,CHN,Szechwan,Tian Songyao (29th Army),medium,Bazhong. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_kaizhou,Kaihsien,CHN,Szechwan,,high,Kaihsien,CHN,Szechwan,"Yang Sen, at war with Liu Xiang",low,"Kaizhou and Kaijiang. Yang Sen and Liu Xiang were fighting for the lower Yangtze counties of Szechwan that winter; American reports put open war in January 1929. Yang Sen lost the area early in 1929, exact day not found."
+c_quzhou,Kuhsien,CHN,Szechwan,,high,Kuhsien,CHN,Szechwan,Luo Zezhou and Li Jiayu,low,"Qu county, Linshui, Guang'an. Yang Sen withdrew to Kuhsien after his defeat by Liu Xiang early in 1929."
+c_tongzhou_1,Suiting,CHN,Szechwan,,high,Tahsien,CHN,Szechwan,Liu Cunhou at Suiting,medium,"Dazhou, Xuanhan, Wanyuan; Suiting prefecture until 1913. Liu Cunhou's area is from general knowledge."
+c_guozhou_1,Shunking,CHN,Szechwan,,high,Nanchung,CHN,Szechwan,Luo Zezhou,medium,Nanchong. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_langzhou_1,Paoning,CHN,Szechwan,,high,Langchung,CHN,Szechwan,Tian Songyao (29th Army),medium,"Langzhong, Cangxi, Nanbu. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked."
+c_lizhou_2,Kwangyuan,CHN,Szechwan,,high,Kwangyuan,CHN,Szechwan,Tian Songyao (29th Army),medium,Guangyuan. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_pengzhou_2,Pengchow,CHN,Szechwan,,high,Pengan,CHN,Szechwan,Luo Zezhou,low,Peng'an and Yingshan. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_wenzhou,Wenhsien,CHN,Kansu,,high,Wenhsien,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Wen county.
+c_bizhou,Tungkiang,CHN,Szechwan,,high,Tungkiang,CHN,Szechwan,Tian Songyao (29th Army),medium,Tongjiang. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_jizhou_2,Nankiang,CHN,Szechwan,,high,Nankiang,CHN,Szechwan,Tian Songyao (29th Army),medium,Nanjiang. Garrison areas are from general knowledge of the Szechwan armies; county limits not checked.
+c_xingyuan,Hanchung,CHN,Shensi,,high,Hanchung,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,"Hanzhong, Mian, Chenggu; official county name in 1929 Nancheng."
+c_yangzhou_1,Yanghsien,CHN,Shensi,,high,Yanghsien,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,"Yang, Xixiang, Zhenba."
+c_gaozhou,Kochow,CHN,Kwangtung,,high,Mowming,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,"Maoming, Dianbai, Xinyi."
+c_leizhou,Luichow,CHN,Kwangtung,,high,Luichow,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,"Leizhou, Xuwen, Suixi; the French leased territory of Kwangchowan lay just to the east."
+c_luozhou,Ngchuen,CHN,Kwangtung,French leased territory of Kwangchowan on the coast,medium,Ngchuen,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen; French Kwangchowan on the coast",medium,"Lianjiang, Huazhou and Wuchuan. France held part of the coast as the leased territory of Kwangchowan (convention of 16 November 1899, ratified 5 January 1900) on both dates. It is smaller than the county, whose main towns were Chinese."
+c_chaozhou,Swatow,CHN,Kwangtung,,high,Swatow,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,"Chaozhou and Shantou (Swatow, treaty port). The mod gives this county to Britain on both dates, probably for Hong Kong. That is wrong: Hong Kong lies 280 km further west, in Tungkun."
+c_dongguan,Tungkun,CHN,Kwangtung,British Hong Kong with the New Territories in the south,medium,Tungkun,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen; British Hong Kong in the south",medium,"Dongguan and Bao'an (Sunon). Hong Kong, Kowloon and the New Territories (leased 1898) are only the Tunmen barony, so the county stays Chinese; this is the county to split if the mod wants Hong Kong on the map."
+c_huizhou_1,Waichow,CHN,Kwangtung,,high,Waichow,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,"Huizhou, Heyuan, Haifeng, Lufeng. The Hailufeng soviet had been crushed early in 1928."
+c_meizhou_1,Kaying,CHN,Kwangtung,,high,Meihsien,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,Meizhou.
+c_shaozhou_1,Shiuchow,CHN,Kwangtung,,high,Shiuchow,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,"Shaoguan, Lechang, Wengyuan; official county name in 1929 Kukong."
+c_xunzhou,Hingning,CHN,Kwangtung,,high,Hingning,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,"Xingning, Longchuan, Wuhua."
+c_chunzhou,Yeungchun,CHN,Kwangtung,,high,Yeungchun,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,Yangchun.
+c_duanzhou,Shiuhing,CHN,Kwangtung,,high,Shiuhing,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,Zhaoqing and Sihui; official county name in 1929 Koyiu.
+c_enzhou,Yeungkong,CHN,Kwangtung,,high,Yeungkong,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,Yangjiang and Enping.
+c_guangzhou_1,Canton,CHN,Kwangtung,Portuguese Macau in the south,high,Canton,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen; Portuguese Macau in the south",high,"Guangzhou, provincial capital, with the Anglo-French concessions on Shameen. The Xiangshan barony (Chungshan from 1925) also holds Portuguese Macau, too small to decide the county."
+c_kangzhou,Takhing,CHN,Kwangtung,,high,Takhing,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,Deqing and Fengkai.
+c_shuangzhou,Loting,CHN,Kwangtung,,high,Loting,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,Luoding and Yunan.
+c_xinzhou_1,Sunwui,CHN,Kwangtung,,high,Kongmoon,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,Xinhui and Xinxing; Jiangmen (Kongmoon) was opened as a treaty port in 1904.
+c_yingde,Yingtak,CHN,Kwangtung,,high,Yingtak,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,Yingde.
+c_danzhou_1,Tanchow,CHN,Kwangtung,,high,Tanhsien,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,Danzhou on Hainan.
+c_lidong,Kachek,CHN,Kwangtung,,medium,Kachek,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",medium,"Qionghai (Kachek mission station), Chengmai and inland Hainan with Li country."
+c_wanan,Lingshui,CHN,Kwangtung,,high,Lingshui,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,Lingshui and Wanning on Hainan. Communist bands survived on the island after 1928.
+c_yazhou,Hoihow,CHN,Kwangtung,,high,Hoihow,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,"Haikou, treaty port, with Qiongshan (Kiungchow) and Wenchang."
+c_yazhou_1,Yaichow,CHN,Kwangtung,,high,Yaihsien,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,Sanya and Dongfang on Hainan.
+c_guizhou_1,Kweilin,CHN,Kwangsi,,high,Kweilin,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,"Guilin, provincial capital until 1912, with Lingchuan and Lipu."
+c_liuzhou,Liuchow,CHN,Kwangsi,,high,Liuchow,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,Liuzhou and Luzhai.
+c_qingyuan,Kingyuan,CHN,Kwangsi,,high,Ishan,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,Yizhou and Hechi.
+c_rongshui,Junghsien,CHN,Kwangsi,,high,Junghsien,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,Rongshui and Rong'an.
+c_xiangshan,Laipin,CHN,Kwangsi,,high,Laipin,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,"Laibin, Xiangzhou, Wuxuan. Not Xiangshan next to Macau."
+c_gongzhou,Pingnam,CHN,Kwangsi,,high,Pingnam,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,Pingnan and Mengshan.
+c_wuzhou_1,Wuchow,CHN,Kwangsi,,high,Wuchow,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,"Wuzhou, treaty port since 1897, with Hezhou and Fuchuan."
+c_zhaozhou_1,Pinglo,CHN,Kwangsi,,high,Pinglo,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,"Pingle, Gongcheng, Zhaoping."
+c_baizhou,Pokpak,CHN,Kwangsi,,high,Pokpak,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,Bobai.
+c_lianzhou_1,Pakhoi,CHN,Kwangtung,,high,Pakhoi,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,"Beihai, treaty port, with Hepu (Limchow). Kwangtung until after 1949, not Kwangsi."
+c_rongzhou_2,Pakliu,CHN,Kwangsi,,high,Pakliu,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,"Beiliu, Rong, Luchuan."
+c_tengzhou,Tengyun,CHN,Kwangsi,,high,Tengyun,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,Teng and Cenxi.
+c_yulin,Watlam,CHN,Kwangsi,,medium,Watlam,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",medium,"Yulin in Kwangsi, in Cantonese spelling Watlam. Not Yulin in Shensi."
+c_binzhou_1,Pinchow in Kwangsi,CHN,Kwangsi,,high,Pinyang,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,"Binyang, Shanglin, Mashan."
+c_hengzhou_1,Hengchow in Kwangsi,CHN,Kwangsi,,high,Henghsien,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,Hengzhou in Kwangsi.
+c_qinzhou_2,Yamchow,CHN,Kwangtung,,high,Yamchow,CHN,Kwangtung,"Chen Mingshu, chairman, with Li Jishen",high,"Qinzhou, Lingshan, Fangcheng. Kwangtung on both dates, not Kwangsi."
+c_rangzhou,Lungchow,CHN,Kwangsi,,high,Lungchow,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,"Longzhou, treaty port opened to French trade in 1889, with Pingxiang and Daxin. The frontier with Tonkin was marked out in the 1890s."
+c_shukunzhou,Enlung,CHN,Kwangsi,,medium,Enlung,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",medium,"Pingguo, Tiandong and Bama; Enlung county until 1934."
+c_tianzhou,Tienchow,CHN,Kwangsi,,medium,Tienchow,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",medium,"Tianyang and Debao, former Tienchow chieftaincy."
+c_xunzhou_2,Sunchow,CHN,Kwangsi,,high,Kweiping,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,Guiping and Guigang.
+c_yongzhou_1,Nanning,CHN,Kwangsi,,high,Nanning,CHN,Kwangsi,"Huang Shaohong, New Guangxi Clique",high,"Nanning, provincial capital from 1912; opened to trade in 1907."
+c_binh_nguyen,Caobang,FRA,Tonkin,,high,Caobang,FRA,Tonkin,,high,"Cao Bang, Bac Kan and the upper Clear River. French since the treaties of 1884-85; part of a military territory in 1901. The northern edge reaches into Kwangsi and Yunnan. The mod gives it to China: wrong on both dates."
+c_hai_dong,Langson,FRA,Tonkin,,high,Langson,FRA,Tonkin,,high,"Lang Son, Mong Cai, Quang Yen. French Tonkin on both dates, not China."
+c_lam_tay,Tuyen Quang,FRA,Tonkin,,high,Tuyen Quang,FRA,Tonkin,,high,"Tuyen Quang, Yen Bai, Ha Giang, Viet Tri. French Tonkin on both dates; Ha Giang was a military territory."
+c_quoc_oai,Son La,FRA,Tonkin,"Deo Van Tri, White Tai lord of Lai Chau",high,Son La,FRA,Tonkin,Tai and Muong hereditary chiefs under French residents,medium,"Hoa Binh, Son La and Muong Lay (Lai Chau). French Tonkin on both dates."
+c_nam_dinh,Nam Dinh,FRA,Tonkin,,medium,Nam Dinh,FRA,Tonkin,,medium,Nam Dinh and Ninh Binh in Tonkin; Thanh Hoa and Lam Son in the south were Annam.
+c_nghe_an,Vinh,FRA,Annam,Emperor Thanh Thai (court of Hue),high,Vinh,FRA,Annam,Emperor Bao Dai (regency at Hue),high,Nghe An and Ha Tinh in the protectorate of Annam.
+c_sam_nuea,Sam Neua,FRA,Laos,,medium,Sam Neua,FRA,Laos,,high,Houaphan. Taken from Siam in 1893 and run by the French as part of Laos; the exact date of its transfer from Annam to Laos was not confirmed. By position the eastern barony touches Son La.
+c_long_hung,Haiphong,FRA,Tonkin,,medium,Haiphong,FRA,Tonkin,,medium,"Thai Binh, Hung Yen and the port of Haiphong, a French concession town since 1888."
+c_thang_long,Hanoi,FRA,Tonkin,Hoang Hoa Tham (De Tham) at Yen The under the truce of 1897,high,Hanoi,FRA,Tonkin,,high,"Hanoi, French concession town since 1888 and seat of the resident superior and governor-general, with Bac Ninh and Thai Nguyen."
+c_binzhou,Pinchow,CHN,Shensi,,high,Pinhsien,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,Bin county and Xunyi.
+c_huanzhou,Hwanhsien,CHN,Kansu,,high,Hwanhsien,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Huan county.
+c_jinzhou,Ningchow,CHN,Kansu,,high,Ninghsien,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Ning county and Zhengning.
+c_qingyang,Kingyang,CHN,Kansu,,high,Kingyang,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Qingyang and Huachi.
+c_fengxiang,Fengsiang,CHN,Shensi,,high,Fengsiang,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,"Fengxiang, Baoji, Mei."
+c_longzhou_2,Lungchow in Shensi,CHN,Shensi,,high,Lunghsien,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,Long county and Qianyang.
+c_danzhou,Ichwan,CHN,Shensi,,high,Ichwan,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,Yichuan in Shensi. Not Danzhou on Hainan.
+c_fangzhou,Chungpu,CHN,Shensi,,high,Chungpu,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,"Huangling (Chungpu), Tongchuan, Chengcheng."
+c_fuzhou_5,Lochwan,CHN,Shensi,,high,Lochwan,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,Luochuan and Fu county.
+c_yan_an,Yenan,CHN,Shensi,,high,Yenan,CHN,Shensi,"Jing Yuexiu at Yulin, under Feng Yuxiang's Shensi",medium,Yan'an; official county name in 1929 Fushih. Communist rule here began only in the 1930s.
+c_jingzhou,Kingchow in Kansu,CHN,Kansu,,high,Kingchwan,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,"Jingchuan, Lingtai, Zhenyuan in Kansu. Not Jingzhou in Hupeh."
+c_xiaoguan,Haicheng,CHN,Kansu,,medium,Haiyuan,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",medium,Northern Guyuan and Haiyuan (Haicheng until 1914). Now in Ningxia but Kansu on both dates.
+c_yuanzhou_2,Pingliang,CHN,Kansu,,high,Pingliang,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Pingliang and Guyuan. Guyuan is now in Ningxia but was Kansu.
+c_jinzhou_1,Hingan,CHN,Shensi,,high,Ankang,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,"Ankang, Xunyang, Shiquan."
+c_shangzhou,Shangchow,CHN,Shensi,,high,Shanghsien,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,Shangluo and Shanyang.
+c_chengzhou,Chenghsien,CHN,Kansu,,high,Chenghsien,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,"Cheng county, Li, Xihe."
+c_jiezhou,Kiehchow,CHN,Kansu,,high,Wutu,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Wudu.
+c_minzhou,Minchow,CHN,Kansu,,high,Minhsien,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Min county and Dangchang.
+c_qinzhou_1,Tsinchow,CHN,Kansu,,high,Tienshui,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,"Tianshui, Qin'an, Qingshui."
+c_weizhou_2,Kungchang,CHN,Kansu,,high,Lungsi,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Longxi and Weiyuan.
+c_fengzhou,Fenghsien,CHN,Shensi,,high,Fenghsien,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,Feng county; Hui county was Kansu.
+c_xingqing,Lueyang,CHN,Shensi,,medium,Lueyang,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",medium,Lueyang; by position also Hui county in Kansu.
+c_huayin,Tungkwan,CHN,Shensi,,high,Tungkwan,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,"Tongguan pass, Huayin and Huazhou."
+c_jingzhao,Sian,CHN,Shensi,Imperial court of Cixi and the Guangxu Emperor in refuge,high,Sian,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,"Xi'an, provincial capital. The Qing court stayed here from October 1900, after the flight from Peking, until late 1901."
+c_tongzhou,Tungchow in Shensi,CHN,Shensi,,high,Tali in Shensi,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,"Dali in Shensi, Heyang, Pucheng, Hancheng."
+c_yaozhou,Yaochow,CHN,Shensi,,high,Yaohsien,CHN,Shensi,"Song Zheyuan, chairman, for Feng Yuxiang",high,"Yaozhou, Fuping, Sanyuan."
+c_ganzhou,Kanchow in Kansu,CHN,Kansu,,high,Changyeh,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Zhangye and Shandan.
+c_jiankang,Kaotai,CHN,Kansu,,high,Kaotai,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Gaotai.
+c_jiuquan,Suchow in Kansu,CHN,Kansu,,high,Kiuchuan,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Jiuquan.
+c_liaoquan,Fuyi,CHN,Kansu,,high,Fuyi,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,"Linze, called Fuyi until 1929."
+c_yumen,Yumen,CHN,Kansu,,high,Yumen,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Yumen and Chijin.
+c_zhenwu_1,Kinta,CHN,Kansu,,high,Kinta,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Jinta.
+c_guazhou,Ansi,CHN,Kansu,,high,Ansi,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,"Guazhou, called Ansi (Anhsi) on both dates."
+c_hehe,Singsingsia,CHN,Kansu,,medium,Singsingsia,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",medium,Gobi north of Guazhou and Dunhuang towards the Xingxingxia pass on the Sinkiang border. Almost empty.
+c_shazhou,Tunhwang,CHN,Kansu,,high,Tunhwang,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Dunhuang.
+c_shouchang,Nanhu,CHN,Kansu,,medium,Nanhu,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",medium,"Yangguan and the Nanhu oasis west of Dunhuang, in Tunhwang county."
+c_xincheng,Bulungir,CHN,Kansu,,medium,Bulungir,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",medium,"Bulongji and Qiaowan on the Shule river, in Ansi and Yumen districts."
+c_ziting,Shihpaocheng,CHN,Kansu,,low,Shihpaocheng,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",low,"Mountain pastures south of Dunhuang and Guazhou, used by Mongols of Koko Nor. No clear provincial line."
+c_baishan,Hungshui,CHN,Kansu,,medium,Hungshui,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",medium,Jingtai (Hungshui sub-district) and Dajing.
+c_fanhe,Yungchang,CHN,Kansu,,high,Yungchang,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Yongchang.
+c_guangwu,Pingfan,CHN,Kansu,,high,Yungteng,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,"Yongdeng, renamed from Pingfan about 1928."
+c_liangzhou,Liangchow,CHN,Kansu,,high,Wuwei,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Wuwei and Gulang.
+c_zhanyin,Tsingyuan,CHN,Kansu,,high,Tsingyuan,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,Jingyuan and Baiyin on the Yellow River.
+c_hezhou_2,Hochow,CHN,Kansu,,high,Linsia,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",medium,"Linxia, centre of the Kansu Muslims; Taoho county from 1913, renamed Linsia about 1928. Ma Zhongying besieged it in 1928 and had been driven off by the end of that year."
+c_kuozhou,Payenjung,CHN,Kansu,,high,Payenjung,CHN,Tsinghai,"Sun Lianzhong, chairman named by Feng Yuxiang; Ma Qi locally",medium,Hualong (Bayan Rong) and Xunhua (Salar). One of the seven Sining counties ordered into Tsinghai on 20 October 1928 and run by the new province from 1 January 1929; the provincial government itself opened at Sining on 20 January.
+c_lanzhou_1,Lanchow,CHN,Kansu,,high,Lanchow,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,"Lanzhou, provincial capital, with Lintao."
+c_xiningzhou,Nienpo,CHN,Kansu,,high,Nienpo,CHN,Tsinghai,"Sun Lianzhong, chairman named by Feng Yuxiang; Ma Qi locally",medium,"Ledu (Nienpo, renamed Loto about this time). One of the seven Sining counties moved to Tsinghai with effect from 1 January 1929."
+c_qilin,Peitatung,CHN,Kansu,,medium,Peitatung,CHN,Tsinghai,"Sun Lianzhong, chairman named by Feng Yuxiang; Ma Qi locally",low,Upper Datong river and Qilian; Menyuan county was formed here in 1929 from Tatung county.
+c_yalong,Nan Shan,CHN,Kansu,,low,Nan Shan,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",low,Qilian mountains south of Jiuquan and Gaotai with Yugur and Mongol herders. No clear line between Kansu and Koko Nor (Tsinghai).
+c_heihe,Maomu,CHN,Kansu,,medium,Tingsin,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",medium,Dingxin on the Etsin river; Maomu until about 1928.
+c_mazongshan,Matsung Shan,CHN,Inner Mongolia,,low,Matsung Shan,CHN,Ningsia,,low,Empty Gobi hills on the edge of Outer Mongolia. Nobody ruled closely here and no line with Outer Mongolia had been drawn. The Mongol banners answered to the central Mongolian and Tibetan Affairs Commission; the new province of Ningsia (1 January 1929) counted them in its territory.
+c_tongcheng,Etsin Gol,CHN,Inner Mongolia,Torgut prince of Etsin Gol,high,Etsin Gol,CHN,Ningsia,Torgut prince of Etsin Gol,medium,Ejina Torgut banner with the ruins of Kharakhoto. The Mongol banners answered to the central Mongolian and Tibetan Affairs Commission; the new province of Ningsia (1 January 1929) counted them in its territory.
+c_wentugaole,Gurnai,CHN,Inner Mongolia,Torgut prince of Etsin Gol,medium,Gurnai,CHN,Ningsia,Torgut prince of Etsin Gol,medium,Desert between Etsin Gol and Alashan. The Mongol banners answered to the central Mongolian and Tibetan Affairs Commission; the new province of Ningsia (1 January 1929) counted them in its territory.
+c_hequ,Otok,CHN,Inner Mongolia,Ordos banner princes,medium,Otok,CHN,Suiyuan,"Xu Yongchang, chairman, for Yan Xishan",medium,Otog and Hanggin banners in the western Ordos (Ikechao League).
+c_keyimen,Kilantai,CHN,Inner Mongolia,Prince of Alashan,medium,Kilantai,CHN,Ningsia,Prince of Alashan,medium,Jilantai salt lake in northern Alashan banner. The Mongol banners answered to the central Mongolian and Tibetan Affairs Commission; the new province of Ningsia (1 January 1929) counted them in its territory.
+c_langshan,Tengkow,CHN,Inner Mongolia,,medium,Tengkow,CHN,Ningsia,"Men Zhizhong, chairman, for Feng Yuxiang",medium,"Dengkou, Linhe and Wuhai on the Yellow River bend; Tengkow county went to Ningsia in January 1929, Linho to Suiyuan."
+c_huaiyuan,Ningsia,CHN,Kansu,,high,Ningsia,CHN,Ningsia,"Men Zhizhong, chairman, for Feng Yuxiang",high,"Yinchuan (Ningsia) and Pingluo. Ningsia province came into being on this very day, 1 January 1929; before that the area was Kansu."
+c_huizhou,Hweining,CHN,Kansu,,high,Hweining,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,"Huining, with part of Haiyuan."
+c_lingzhou,Lingchow,CHN,Kansu,,high,Lingwu,CHN,Ningsia,"Men Zhizhong, chairman, for Feng Yuxiang",high,"Lingwu, Wuzhong, Jinji. Ningsia province from 1 January 1929."
+c_weizhou_3,Pingyuan,CHN,Kansu,,medium,Yuwang,CHN,Ningsia,"Men Zhizhong, chairman, for Feng Yuxiang",medium,"Tongxin, Yanchi, Huianbu. Pingyuan county of the Qing became Yuwang by 1928. Ningsia province from 1 January 1929."
+c_wulan,Lutang,CHN,Kansu,,low,Lutang,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",low,North bank of the Yellow River between Jingyuan and Zhongwei. No larger town.
+c_xiongzhou,Chungwei,CHN,Kansu,,high,Chungwei,CHN,Ningsia,"Men Zhizhong, chairman, for Feng Yuxiang",high,Zhongwei and Zhongning. Ningsia province from 1 January 1929.
+c_lxj_fengzhou,Hotao,CHN,Inner Mongolia,,medium,Wuyuan,CHN,Suiyuan,"Xu Yongchang, chairman, for Yan Xishan",high,Hetao plain with Wuyuan and Urad banners; Wuyuan sub-prefecture was formed only in 1903.
+c_tiande,Paotow,CHN,Shansi,,medium,Paotow,CHN,Suiyuan,"Xu Yongchang, chairman, for Yan Xishan",high,Baotou. Saratsi sub-prefecture of Shansi in 1901.
+c_quye,Ejen Horo,CHN,Inner Mongolia,Ordos banner princes,medium,Ejen Horo,CHN,Suiyuan,"Xu Yongchang, chairman, for Yan Xishan",medium,Central Ordos round the shrine of Genghis Khan (Ikechao League).
+c_suizhou,Suiteh,CHN,Shensi,,high,Suiteh,CHN,Shensi,"Jing Yuexiu at Yulin, under Feng Yuxiang's Shensi",high,Suide and Qingjian.
+c_wuyuan,Tingpien,CHN,Shensi,,high,Tingpien,CHN,Shensi,"Jing Yuexiu at Yulin, under Feng Yuxiang's Shensi",high,Dingbian; Yanchi to the west was Kansu in 1901 and Ningsia in 1929. Not Wuyuan in Suiyuan.
+c_xiazhou,Tsingpien,CHN,Shensi,,high,Tsingpien,CHN,Shensi,"Jing Yuexiu at Yulin, under Feng Yuxiang's Shensi",high,Jingbian and Hengshan (Hwaiyuan until 1914).
+c_yinzhou,Yulin,CHN,Shensi,,high,Yulin,CHN,Shensi,"Jing Yuexiu at Yulin, under Feng Yuxiang's Shensi",high,"Yulin, Mizhi, Jia county; seat of Jing Yuexiu, who held northern Shensi from 1917 to 1936."
+c_youzhou_2,Wushen,CHN,Inner Mongolia,Ordos banner princes,medium,Wushen,CHN,Suiyuan,"Xu Yongchang, chairman, for Yan Xishan",medium,Uxin and southern Otog banners (Ikechao League). The rebel lama Oljeijirgal still held part of Uxin banner early in 1929.
+c_alxa,Alashan,CHN,Inner Mongolia,Prince of Alashan,high,Alashan,CHN,Ningsia,Prince of Alashan,high,Alashan Oirat banner. The Mongol banners answered to the central Mongolian and Tibetan Affairs Commission; the new province of Ningsia (1 January 1929) counted them in its territory.
+c_tengger,Tengri,CHN,Inner Mongolia,Prince of Alashan,medium,Tengri,CHN,Ningsia,Prince of Alashan,medium,Tengger desert in Alashan banner. The Mongol banners answered to the central Mongolian and Tibetan Affairs Commission; the new province of Ningsia (1 January 1929) counted them in its territory.
+c_zhenfan,Chenfan,CHN,Kansu,,high,Mincin,CHN,Kansu,"Liu Yufen, chairman, for Feng Yuxiang",high,"Minqin, renamed from Chenfan in 1928."
+c_huaian,Hwaian in Chihli,CHN,Chihli,,medium,Hwaian in Chahar,CHN,Chahar,"Yang Aiyuan, chairman, for Yan Xishan",medium,"Huai'an, with Tianzhen (Shansi) and, by position, Fengzhen and Xinghe, which moved from Chahar to Suiyuan in September 1928. Huai'an moved from Hopeh to Chahar at the same time."
+c_jiushijiuquan,Pingtichuan,CHN,Inner Mongolia,Chahar banners,medium,Pingtichuan,CHN,Suiyuan,"Xu Yongchang, chairman, for Yan Xishan",high,Jining (Pingtichuan) and Taolin. Chahar right wing banners in 1901; Tsining and Taolin counties moved from Chahar to Suiyuan in September 1928.
+c_rouyuan,Shangtu,CHN,Inner Mongolia,Chahar banners,medium,Shangtu,CHN,Chahar,"Yang Aiyuan, chairman, for Yan Xishan",medium,"Shangdu and Shangyi, imperial pastures of the Chahar Mongols in 1901."
+c_yongxing,Kalgan,CHN,Chihli,,high,Kalgan,CHN,Chahar,"Yang Aiyuan, chairman, for Yan Xishan",high,"Zhangjiakou, Xuanhua, Zhangbei; capital of Chahar province. The ten counties north of the inner Great Wall moved from Hopeh to Chahar in September 1928. An allied column under Yorck raided Kalgan in November 1900 and withdrew."
+c_fuzhou,Fuku,CHN,Shensi,,high,Fuku,CHN,Shensi,"Jing Yuexiu at Yulin, under Feng Yuxiang's Shensi",high,Fugu in the north-east corner of Shensi.
+c_linzhou,Shenmu,CHN,Shensi,,high,Shenmu,CHN,Shensi,"Jing Yuexiu at Yulin, under Feng Yuxiang's Shensi",high,Shenmu.
+c_lxj_yunneizhou,Tokoto,CHN,Shansi,,medium,Tokoto,CHN,Suiyuan,"Xu Yongchang, chairman, for Yan Xishan",medium,"Togtoh and Horinger, Tumed banner land under Shansi in 1901."
+c_qingshan,Kweihwa,CHN,Shansi,,medium,Kweisui,CHN,Suiyuan,"Xu Yongchang, chairman, for Yan Xishan",medium,"Hohhot (Kweihwacheng and Suiyuan garrison) by position, with Wuchuan. Under the Kweisui circuit of Shansi in 1901, capital of Suiyuan province in 1929."
+c_shengzhou,Jungar,CHN,Inner Mongolia,Ordos banner princes,medium,Tungsheng,CHN,Suiyuan,"Xu Yongchang, chairman, for Yan Xishan",medium,Jungar banner and Dongsheng (Ikechao League).
+c_datong_2,Tatung,CHN,Shansi,,high,Tatung,CHN,Shansi,Yan Xishan,high,"Datong, Huairen, Zuoyun."
+c_hongzhou_2,Sining in Chihli,CHN,Chihli,,high,Yangyuan,CHN,Chahar,"Yang Aiyuan, chairman, for Yan Xishan",high,"Yangyuan, called Sining until 1914. Chahar from September 1928."
+c_shuozhou,Shohchow,CHN,Shansi,,high,Shohsien,CHN,Shansi,Yan Xishan,high,"Shuozhou, Ningwu, Pianguan."
+c_yingzhou_5,Hunyuan,CHN,Shansi,,high,Hunyuan,CHN,Shansi,Yan Xishan,high,Hunyuan and Ying county.
+c_yuzhou,Yuchow,CHN,Chihli,,high,Yuhsien,CHN,Chahar,"Yang Aiyuan, chairman, for Yan Xishan",high,Yu county and Laiyuan; Lingqiu was Shansi. Yu county moved to Chahar in September 1928.
+c_cangzhou,Tsangchow,CHN,Chihli,,high,Tsanghsien,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",high,Cangzhou and Yanshan; Wudi was Shantung.
+c_dezhou,Tehchow,CHN,Shantung,,high,Tehsien,CHN,Shantung,"Sun Liangcheng, chairman at Taian, for Feng Yuxiang",high,"Dezhou, Pingyuan; Dongguang was Chihli."
+c_dizhou,Wuting,CHN,Shantung,,high,Hweimin,CHN,Shantung,"Sun Liangcheng, chairman at Taian, for Feng Yuxiang",high,"Huimin, Binzhou, Shanghe."
+c_jizhou,Kichow,CHN,Chihli,,high,Kihsien,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",high,"Jizhou, Hengshui, Wuyi."
+c_shenzhou_1,Shenchow,CHN,Chihli,,high,Shenhsien,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",high,Shenzhou and Raoyang.
+c_zhaozhou,Chaochow,CHN,Chihli,,high,Chaohsien,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",high,Zhao county and Zanhuang.
+c_zhenzhou,Chengting,CHN,Chihli,,high,Chengting,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",high,Zhengding and the railway junction Shijiazhuang (Shihkiachwang).
+c_huaizhou,Hwaiking,CHN,Honan,,high,Tsinyang,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,Qinyang and Mengzhou north of the Yellow River.
+c_weizhou_1,Weihwei,CHN,Honan,,high,Weihwei,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,Weihui and Xinxiang; official county name in 1929 Kihsien.
+c_beizhou,Lintsing,CHN,Shantung,,high,Lintsing,CHN,Shantung,"Sun Liangcheng, chairman at Taian, for Feng Yuxiang",high,Linqing and Wucheng; Qinghe was Chihli.
+c_bozhou_1,Tungchang,CHN,Shantung,,high,Liaocheng,CHN,Shantung,"Sun Liangcheng, chairman at Taian, for Feng Yuxiang",high,Liaocheng and Gaotang.
+c_weizhou,Taming,CHN,Chihli,,high,Taming,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",medium,Daming; Guantao was Shantung. Which army garrisoned the far south of Hopeh in January 1929 was not checked.
+c_mingzhou,Kwangping,CHN,Chihli,,high,Yungnien,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",medium,"Yongnian, Handan and Ci county (Ci was Chihli). Which army garrisoned the far south of Hopeh in January 1929 was not checked."
+c_xiangzhou,Changte in Honan,CHN,Honan,,high,Anyang,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,Anyang; Linzhang was Chihli. Not Changteh in Hunan.
+c_xingzhou,Shunteh,CHN,Chihli,,high,Singtai,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",high,"Xingtai, Julu, Ren."
+c_fenzhou,Fenchow,CHN,Shansi,,high,Fenyang,CHN,Shansi,Yan Xishan,high,"Fenyang, Pingyao, Jiexiu."
+c_lanzhou,Kolan,CHN,Shansi,,high,Kolan,CHN,Shansi,Yan Xishan,high,"Kelan, Lan, Xing, Jingle. Not Lanchow in Kansu."
+c_liaozhou,Liaochow,CHN,Shansi,,high,Liaohsien,CHN,Shansi,Yan Xishan,high,"Zuoquan (Liao county), Yushe, Heshun."
+c_shizhou,Yungning,CHN,Shansi,,high,Lishih,CHN,Shansi,Yan Xishan,high,"Lishi, Fangshan, Lin."
+c_taiyuan,Taiyuan,CHN,Shansi,,high,Taiyuan,CHN,Shansi,Yan Xishan,high,"Taiyuan (Yangku), provincial capital and seat of Yan Xishan."
+c_cizhou,Siangning,CHN,Shansi,,high,Siangning,CHN,Shansi,Yan Xishan,high,Ji county and Xiangning.
+c_hezhong,Puchow,CHN,Shansi,,high,Yungtsi,CHN,Shansi,Yan Xishan,high,"Yongji (Puchow), Yuncheng, Xia."
+c_jiangzhou_2,Kiangchow,CHN,Shansi,,high,Kiangchow,CHN,Shansi,Yan Xishan,high,"Xinjiang county, Quwo, Yuanqu, Hejin. Official county name in 1929 Sinkiang, avoided here because of the province of that name."
+c_pingyang,Pingyang,CHN,Shansi,,high,Linfen,CHN,Shansi,Yan Xishan,high,Linfen and Huozhou.
+c_xizhou,Sichow,CHN,Shansi,,high,Sihsien,CHN,Shansi,Yan Xishan,high,"Xi county, Shilou, Pu, Daning."
+c_daizhou,Wutai,CHN,Shansi,,high,Wutai,CHN,Shansi,Yan Xishan,high,"Dai county, Yuanping and Wutai; Yan Xishan's home county."
+c_xinzhou,Sinchow,CHN,Shansi,,high,Sinhsien,CHN,Shansi,Yan Xishan,high,Xinzhou and Dingxiang.
+c_longde,Luan,CHN,Shansi,,high,Changchih,CHN,Shansi,Yan Xishan,high,"Changzhi, Lucheng, Xiangyuan; She was Honan."
+c_yangcheng,Tsinyuan,CHN,Shansi,,high,Tsinyuan,CHN,Shansi,Yan Xishan,high,Qinyuan and Qin county.
+c_zezhou,Tsehchow,CHN,Shansi,,high,Tsincheng,CHN,Shansi,Yan Xishan,high,"Jincheng, Gaoping, Qinshui."
+c_bianzhou,Kaifeng,CHN,Honan,,high,Kaifeng,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,"Kaifeng, provincial capital."
+c_bozhou,Pochow,CHN,Anhwei,,high,Pohsien,CHN,Anhwei,Nanking government; chairman Chen Diaoyuan,high,Bozhou and Mengcheng; Luyi was Honan.
+c_shanzhou,Shanhsien,CHN,Shantung,,high,Shanhsien,CHN,Shantung,"Sun Liangcheng, chairman at Taian, for Feng Yuxiang",high,Shan county and Yutai. Not Shanchow in Honan.
+c_songzhou,Kweiteh,CHN,Honan,,high,Shangkiu,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,"Shangqiu, Yucheng, Xiayi, Sui county."
+c_yingzhou,Yingchow,CHN,Anhwei,,high,Fowyang,CHN,Anhwei,Nanking government; chairman Chen Diaoyuan,high,Fuyang and Yingshang; Shenqiu was Honan.
+c_caizhou,Juning,CHN,Honan,,high,Junan,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,"Runan, Xiping, Pingyu, Xincai."
+c_huaining,Chenchow in Honan,CHN,Honan,,high,Hwaiyang,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,"Huaiyang, Taikang, Xiangcheng. The CK3 key looks like Anqing but the towns are in eastern Honan."
+c_shenzhou,Sinyang,CHN,Honan,,high,Sinyang,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,Xinyang and Luoshan on the later Peking-Hankow railway.
+c_yingchuan,Hsuchow in Honan,CHN,Honan,,high,Hsuchang,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,"Xuchang, Fugou, Yuzhou, Wuyang."
+c_henan,Honanfu,CHN,Honan,,high,Loyang,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,"Luoyang, Yanshi, Dengfeng."
+c_ruzhou,Juchow,CHN,Honan,,high,Linju,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,"Ruzhou, Xiangcheng, Ye."
+c_guozhou,Lushih,CHN,Honan,,high,Lushih,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,Lushi and Lingbao (old Hongnong).
+c_shanzhou_2,Shanchow,CHN,Honan,,high,Shanchow,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,"Shanzhou, now Sanmenxia; official county name in 1929 Shanhsien."
+c_huazhou,Hwahsien,CHN,Honan,,high,Hwahsien,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,Hua county and Yanjin.
+c_zhengzhou,Chengchow,CHN,Honan,,high,Chengchow,CHN,Honan,"Han Fuju, chairman, for Feng Yuxiang",high,Zhengzhou; railway junction after 1905.
+c_huaiyang,Pichow,CHN,Kiangsu,,high,Pihsien,CHN,Kiangsu,Nanking government; chairman Niu Yongjian,high,"Pizhou, Suqian; Tancheng was Shantung."
+c_sizhou_2,Tsingkiangpu,CHN,Kiangsu,,medium,Tsingkiangpu,CHN,Kiangsu,Nanking government; chairman Niu Yongjian,medium,"County of Tang Sizhou between Huai'an and Sihong. By position it holds Huaiyin (Tsingkiangpu), Siyang and Lianshui in Kiangsu; the west (Sihong, Sixian) was Szechow in Anhwei."
+c_suzhou,Suchow in Anhwei,CHN,Anhwei,,high,Suhsien,CHN,Anhwei,Nanking government; chairman Chen Diaoyuan,high,Suzhou in northern Anhwei with Sixian and Lingbi.
+c_xuzhou_1,Hsuchow,CHN,Kiangsu,,high,Hsuchow,CHN,Kiangsu,Nanking government; chairman Niu Yongjian,high,Xuzhou (Tungshan after 1912); Teng was Shantung and Xiao Anhwei.
+c_haizhou,Haichow,CHN,Kiangsu,,high,Haichow,CHN,Kiangsu,Nanking government; chairman Niu Yongjian,high,Haizhou (Tunghai after 1912) with Shuyang and Ganyu.
+c_langya,Ichow in Shantung,CHN,Shantung,,high,Lini,CHN,Shantung,"Sun Liangcheng, chairman at Taian, for Feng Yuxiang",high,"Linyi, Yishui, Fei, Xintai."
+c_mizhou,Chucheng,CHN,Shantung,German garrisons at Kaomi and Kiaochow,medium,Chucheng,CHN,Shantung,Local commanders; Japanese garrison on the railway,medium,"Zhucheng, Gaomi, Ju, Anqiu. German troops stood at Kaomi and Kiaochow town, outside the leased territory, from 1900 to the convention of 28 November 1905. From May 1928 to spring 1929 Japanese troops held Tsinan, Tsingtao and the railway between them and kept Chinese forces 20 li away from it."
+c_yanzhou,Yenchow,CHN,Shantung,,high,Yenchow,CHN,Shantung,"Sun Liangcheng, chairman at Taian, for Feng Yuxiang",high,"Yanzhou, Qufu, Zou, Taian; the provincial government sat at Taian because Japan held Tsinan."
+c_caozhou,Tsaochow,CHN,Shantung,,high,Hotseh,CHN,Shantung,"Sun Liangcheng, chairman at Taian, for Feng Yuxiang",high,Heze and Cao; Lankao was Honan.
+c_puzhou_2,Puchow in Shantung,CHN,Shantung,,medium,Puhsien,CHN,Shantung,"Sun Liangcheng, chairman at Taian, for Feng Yuxiang",medium,Juancheng (old Pu county) in Shantung; Puyang (Kaichow) was Chihli.
+c_qizhou,Tsinan,CHN,Shantung,,high,Tsinan,CHN,Shantung,Japanese military occupation of Tsinan and the railway zone,low,"Jinan, provincial capital, with Zhangqiu and Changqing. The city was under Japanese military occupation from 11 May 1928 to spring 1929; the settlement was signed on 28 March 1929. The country round it was Chinese and Japan claimed no sovereignty, so the owner stays China."
+c_yunzhou,Tungping,CHN,Shantung,,high,Tungping,CHN,Shantung,"Sun Liangcheng, chairman at Taian, for Feng Yuxiang",high,"Dongping, Dong'e, Juye."
+c_dengzhou,Chefoo,CHN,Shantung,British Weihaiwei in the east,high,Chefoo,CHN,Shantung,"Liu Zhennian, nominally under Nanking; British Weihaiwei in the east",high,"Yantai (Chefoo), treaty port, with Penglai and Muping. The British leased territory of Weihaiwei (1898 to 1930) is only a part of the Wendeng barony."
+c_laizhou,Laichow,CHN,Shantung,German leased territory of Kiautschou on the south coast,medium,Tsingtao,CHN,Shantung,Liu Zhennian; port administration and Japanese garrison at Tsingtao,medium,"Laizhou, Pingdu, Laiyang and Jimo. The Jimo barony holds Tsingtao, the German leased territory of Kiautschou in 1901; it was smaller than the county, so the county stays Chinese. Japan returned Tsingtao on 10 December 1922. On 1 January 1929 the city still had its old port administration beside a Japanese garrison; Nanking took it over in April 1929."
+c_qingzhou,Tsingchow,CHN,Shantung,,high,Yitu,CHN,Shantung,Local commanders; Japanese garrison on the railway,medium,"Qingzhou, Linzi, Shouguang. From May 1928 to spring 1929 Japanese troops held Tsinan, Tsingtao and the railway between them and kept Chinese forces 20 li away from it."
+c_weizhou_4,Weihsien,CHN,Shantung,,high,Weihsien,CHN,Shantung,Local commanders; Japanese garrison on the railway,medium,"Weifang and Changyi. From May 1928 to spring 1929 Japanese troops held Tsinan, Tsingtao and the railway between them and kept Chinese forces 20 li away from it."
+c_zichuan,Tzechwan,CHN,Shantung,,high,Tzechwan,CHN,Shantung,Local commanders; Japanese garrison on the railway,medium,"Zichuan coalfield, Zouping, Zhoucun. From May 1928 to spring 1929 Japanese troops held Tsinan, Tsingtao and the railway between them and kept Chinese forces 20 li away from it."
+c_dingzhou,Tingchow in Chihli,CHN,Chihli,,medium,Tinghsien,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",high,"Dingzhou and Wangdu, close to the southern edge of the allied zone; whether a garrison stood here on the exact day was not confirmed."
+c_yizhou_1,Ichow in Chihli,CHN,Chihli,,medium,Ihsien,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",high,"Yi county, Laishui, Rongcheng, between the Paoting and Peking garrisons."
+c_hejian,Hokien,CHN,Chihli,,high,Hokien,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",high,"Hejian and Xian county, just south of the allied zone."
+c_mozhou,Paoting,CHN,Chihli,"Allied occupation (French, German, British, Italian)",medium,Paoting,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",high,"Baoding (Qingyuan), seat of the Chihli viceroy, with Renqiu and Wen'an. Occupied by allied troops on 1 January 1901; China had accepted the powers' Joint Note on 27 December 1900 and terms were still being negotiated. No power claimed sovereignty, so the owner stays China. Taken by French and other columns in October 1900."
+c_guizhou_2,Hwailai,CHN,Chihli,,high,Hwailai,CHN,Chahar,"Yang Aiyuan, chairman, for Yan Xishan",high,"Huailai, Zhuolu, Yanqing. Chahar from September 1928."
+c_jizhou_1,Tientsin,CHN,Chihli,Tientsin Provisional Government (allied),low,Tientsin,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",high,"Tianjin lies on the southern edge of the Wuqing barony; also Jizhou and Sanhe. City and river down to Taku were governed from 30 July 1900 to 15 August 1902 by the allied Tientsin Provisional Government, which the registry cannot show; the county as a whole stays Chinese in law. In 1929 a city with foreign concessions."
+c_pinzhou,Yungping,CHN,Chihli,Allied troops along the railway,medium,Lulung,CHN,Hopeh,"Shang Zhen, chairman; garrisons of Bai Chongxi and Zhang Xueliang in the east",low,"Lulong, Luanzhou, Tangshan; Shanhaikwan lies just outside to the east. The railway was in allied military hands in 1901. In late 1928 and January 1929 Zhang Xueliang's troops were leaving the stretch between the Luan river and Shanhaikwan."
+c_tanzhou_2,Miyun,CHN,Chihli,,high,Miyun,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",high,"Miyun, Huairou, Xinglong."
+c_youzhou,Peking,CHN,Chihli,Allied occupation in national sectors (Waldersee),low,Peiping,CHN,Hopeh,Yan Xishan,high,"Beijing, Tongzhou, Changping. Occupied by allied troops on 1 January 1901; China had accepted the powers' Joint Note on 27 December 1900 and terms were still being negotiated. No power claimed sovereignty, so the owner stays China. The city was divided into national sectors. Renamed Peiping and made a special municipality on 28 June 1928; seat of the Hopeh government from October 1928."
+c_zhuozhou,Chochow,CHN,Chihli,Allied occupation (Count Waldersee),medium,Chohsien,CHN,Hopeh,"Shang Zhen, chairman, for Yan Xishan",high,"Zhuozhou and Gu'an on the road from Peking to Paoting. Occupied by allied troops on 1 January 1901; China had accepted the powers' Joint Note on 27 December 1900 and terms were still being negotiated. No power claimed sovereignty, so the owner stays China."

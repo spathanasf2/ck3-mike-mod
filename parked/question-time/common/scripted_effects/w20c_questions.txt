@@ -1,0 +1,124 @@
+# Title scope. The mood of the House runs from calm, with no variable, to
+# hostile at three. Each new blow starts the six months again.
+w20c_stir_house_effect = {
+	if = {
+		limit = { NOT = { has_variable = w20c_house_mood } }
+		set_variable = { name = w20c_house_mood value = 1 days = 180 }
+	}
+	else_if = {
+		limit = { var:w20c_house_mood < 2 }
+		set_variable = { name = w20c_house_mood value = 2 days = 180 }
+	}
+	else = { set_variable = { name = w20c_house_mood value = 3 days = 180 } }
+}
+w20c_settle_house_effect = {
+	if = {
+		limit = { has_variable = w20c_house_mood }
+		# A change keeps the original end date. Good answers never prolong it.
+		if = {
+			limit = { var:w20c_house_mood > 1 }
+			change_variable = { name = w20c_house_mood add = -1 }
+		}
+		else = { remove_variable = w20c_house_mood }
+	}
+}
+
+# Title scope. A new ministry does not inherit its predecessor's troubles.
+w20c_calm_house_effect = {
+	if = {
+		limit = { has_variable = w20c_house_mood }
+		remove_variable = w20c_house_mood
+	}
+}
+
+# Any scope. Every ballot reads this, so it is always set. The 1901 House has
+# no Question Time and always reads zero.
+w20c_read_mood_effect = {
+	save_scope_value_as = { name = w20c_unrest value = 0 }
+	if = {
+		limit = { title:e_britannia = { has_variable = w20c_house_mood } }
+		title:e_britannia = {
+			save_scope_value_as = {
+				name = w20c_unrest
+				value = { value = var:w20c_house_mood multiply = 4 }
+			}
+		}
+	}
+}
+
+# Asker scope, with the minister saved as scope:w20c_minister.
+w20c_open_question_effect = {
+	if = {
+		limit = { w20c_can_question_minister_trigger = yes }
+		trigger_event = w20cquestions.1
+	}
+}
+
+# Asker scope. The three awkward questions and the helpful one.
+w20c_question_policy_won_effect = {
+	add_prestige = 25
+	title:e_britannia = { w20c_stir_house_effect = yes }
+	scope:w20c_minister = {
+		add_opinion = { target = root modifier = annoyed_opinion opinion = -10 }
+	}
+}
+w20c_question_figures_won_effect = {
+	add_prestige = 40
+	scope:w20c_minister = {
+		add_prestige = -30
+		add_opinion = { target = root modifier = annoyed_opinion opinion = -10 }
+	}
+}
+w20c_question_papers_won_effect = {
+	if = {
+		limit = { can_add_hook = { target = scope:w20c_minister type = favor_hook } }
+		add_hook = { target = scope:w20c_minister type = favor_hook }
+	}
+	else = { add_prestige = 25 }
+}
+w20c_question_helpful_won_effect = {
+	add_prestige = 10
+	title:e_britannia = { w20c_settle_house_effect = yes }
+	scope:w20c_minister = {
+		add_opinion = { target = root modifier = grateful_opinion opinion = 10 }
+	}
+}
+w20c_question_lost_effect = { add_prestige = -15 }
+
+# Sovereign scope. An opposition member rises against a human minister on the
+# quarterly calendar, once a quarter at most.
+w20c_question_ministers_effect = {
+	if = {
+		limit = { w20c_question_season_trigger = yes }
+		every_player = {
+			limit = {
+				w20c_answering_minister_trigger = yes
+				NOT = { has_variable = w20c_answer_rest }
+			}
+			save_scope_as = w20c_minister
+			title:e_britannia.holder = {
+				random_vassal = {
+					limit = {
+						is_ai = yes
+						w20c_questioner_trigger = yes
+						w20c_commons_seat_trigger = yes
+						w20c_government_bench_trigger = no
+					}
+					save_scope_as = w20c_questioner
+					scope:w20c_minister = { trigger_event = w20cquestions.2 }
+				}
+			}
+		}
+	}
+}
+
+# Minister scope.
+w20c_answer_policy_won_effect = {
+	add_prestige = 20
+	title:e_britannia = { w20c_settle_house_effect = yes }
+}
+w20c_answer_figures_won_effect = { add_prestige = 35 }
+w20c_answer_lost_effect = {
+	add_prestige = -10
+	title:e_britannia = { w20c_stir_house_effect = yes }
+}

@@ -1,0 +1,78 @@
+id,dates,name,status
+GBR,both,British Empire (UK with colonies and protectorates; put the colony or princely state in the unit column),sovereign
+IRL,1929,Irish Free State (dominion),sovereign
+FRA,both,French Republic and empire,sovereign
+DEU,both,German Empire 1901 (with colonies) / German Reich 1929,sovereign
+AUH,1901,Austria-Hungary (unit says Cisleithanian crownland or Lands of the Hungarian Crown or Bosnia condominium),sovereign
+RUS,both,Russian Empire 1901 / Soviet Union 1929 (unit says governorate or Soviet republic),sovereign
+ITA,both,Kingdom of Italy and colonies,sovereign
+ESP,both,Spain and colonies,sovereign
+PRT,both,Portugal and colonies,sovereign
+BEL,both,Belgium (and Belgian Congo 1929),sovereign
+COD,1901,Congo Free State (Leopold II in person),sovereign
+NLD,both,Netherlands and Dutch East Indies,sovereign
+LUX,both,Luxembourg,sovereign
+CHE,both,Switzerland,sovereign
+DNK,both,Denmark (Iceland Faroes Greenland by unit),sovereign
+ISL,1929,Kingdom of Iceland (personal union with Denmark),sovereign
+SWE,both,Sweden,sovereign
+NOR,both,Norway (1901 in union with Sweden),sovereign
+FIN,1929,Finland,sovereign
+EST,1929,Estonia,sovereign
+LVA,1929,Latvia,sovereign
+LTU,1929,Lithuania,sovereign
+POL,1929,Poland,sovereign
+DZG,1929,Free City of Danzig,special
+SAA,1929,Saar Basin under the League of Nations,special
+CSK,1929,Czechoslovakia,sovereign
+AUT,1929,Republic of Austria,sovereign
+HUN,1929,Kingdom of Hungary,sovereign
+ROU,both,Romania,sovereign
+SRB,1901,Serbia,sovereign
+MNE,1901,Montenegro,sovereign
+YUG,1929,Kingdom of Serbs Croats and Slovenes,sovereign
+ALB,1929,Albania,sovereign
+BGR,both,Bulgaria (1901 principality under Ottoman suzerainty),sovereign
+GRC,both,Greece,sovereign
+CRT,1901,Cretan State (autonomous),special
+OTT,1901,Ottoman Empire,sovereign
+TUR,1929,Turkey,sovereign
+EGY,both,Egypt (1901 Khedivate under Ottoman suzerainty and British occupation / 1929 Kingdom),special
+MAR,1901,Sultanate of Morocco,sovereign
+ETH,both,Ethiopia,sovereign
+LBR,both,Liberia,sovereign
+SOK,1901,Sokoto Caliphate lands not yet under effective British rule,special
+BRN,1901,Bornu / Rabih's successor state,special
+WAD,1901,Wadai,special
+DAR,1901,Darfur under Ali Dinar,special
+SAN,both,Sanusi-controlled Sahara where no colonial power governed,special
+SOM,both,Dervish or Somali polity outside effective colonial rule,special
+IRN,both,Persia,sovereign
+AFG,both,Afghanistan,sovereign
+BUK,1901,Emirate of Bukhara (Russian protectorate),special
+KHV,1901,Khanate of Khiva (Russian protectorate),special
+IRQ,1929,Kingdom of Iraq (British mandate),special
+SYR,1929,French mandate of Syria (states by unit),special
+LBN,1929,Greater Lebanon (French mandate),special
+PAL,1929,Palestine mandate,special
+TRJ,1929,Transjordan mandate,special
+HJN,1929,Kingdom of Hejaz and Nejd,sovereign
+JSH,1901,Jabal Shammar (Rashidi),special
+YEM,1929,Mutawakkilite Kingdom of Yemen,sovereign
+ASR,1929,Idrisid Emirate of Asir,special
+OMN,both,Muscat and Oman (unit says coast or Imamate interior),special
+KWT,both,Kuwait,special
+BHR,both,Bahrain,special
+QAT,both,Qatar,special
+TRU,both,Trucial sheikhdoms,special
+NPL,both,Nepal,sovereign
+BTN,both,Bhutan,special
+TIB,both,Tibet (1901 under Qing suzerainty / 1929 de facto independent),special
+CHN,both,Qing Empire 1901 / Republic of China 1929 (unit names the province; local names the 1929 ruler or clique),sovereign
+MNG,1929,Mongolian People's Republic,special
+TUV,1929,Tannu Tuva,special
+JPN,both,Japan (with Taiwan; Korea Karafuto Kwantung in 1929),sovereign
+KOR,1901,Korean Empire,sovereign
+SIA,both,Siam,sovereign
+USA,both,United States (Philippines),sovereign
+NONE,both,No state governed the area on the date (explain in the note),none

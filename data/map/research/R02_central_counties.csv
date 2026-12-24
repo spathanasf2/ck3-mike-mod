@@ -1,0 +1,389 @@
+county,name_1901,owner_1901,unit_1901,local_1901,conf_1901,name_1929,owner_1929,unit_1929,local_1929,conf_1929,note
+c_braila,Braila,ROU,Brăila County,,high,Brăila,ROU,Brăila County,,high,Also covers Râmnicu Sărat county.
+c_bucuresti,Bucharest,ROU,Ilfov County,,high,Bucharest,ROU,Ilfov County,,high,"The key and the map position (north of Giurgiu, west of Călărași) are the capital, although CK3 calls the county Ialomița and lists Slobozia."
+c_buzau,Buzau,ROU,Buzău County,,high,Buzău,ROU,Buzău County,,high,Ploiești (Prahova county) is one of the baronies and is the larger town.
+c_calarasi,Calarasi,ROU,Ialomița County,,high,Călărași,ROU,Ialomița County,,high,
+c_giurgiu,Giurgevo,ROU,Vlașca County,,high,Giurgiu,ROU,Vlașca County,,high,Turnu Măgurele and Roșiorii de Vede lay in Teleorman county.
+c_calafat,Calafat,ROU,Dolj County,,high,Calafat,ROU,Dolj County,,high,Cujmir and Strehaia lay in Mehedinți county.
+c_craiova,Craiova,ROU,Dolj County,,high,Craiova,ROU,Dolj County,,high,
+c_severin,Orsova,AUH,Lands of the Hungarian Crown - Hungary,,medium,Orșova,ROU,Severin County,,high,"Split by the 1901 border. Orsova, Mehadia and Karánsebes (about 80 percent of the area) were in Krassó-Szörény county, Hungary. Turnu Severin itself was Romanian. Assigned to Hungary by area in 1901. The islet of Ada Kaleh off Orsova was still legally Ottoman."
+c_targu_jiu,Targu Jiu,ROU,Gorj County,,high,Târgu Jiu,ROU,Gorj County,,high,
+c_campulung,Pitesti,ROU,Argeș County,,high,Pitești,ROU,Argeș County,,high,Târgoviște is in Dâmbovița county and Câmpulung in Muscel county.
+c_polovragi,Ramnicu Valcea,ROU,Vâlcea County,,medium,Râmnicu Vâlcea,ROU,Vâlcea County,,medium,Named after the county town near Govora. Polovragi is a village.
+c_tabla_butii,Sinaia,ROU,Prahova County,,low,Sinaia,ROU,Prahova County,,low,"Mountain county named after an old pass above the Prahova and Buzău valleys. Sinaia, the royal summer seat, is the best known place in that district, but it is my choice and not a barony."
+c_bacs,Újvidék,AUH,Lands of the Hungarian Crown - Hungary,,high,Novi Sad,YUG,Bačka Oblast,,high,"Bács-Bodrog county, Hungary, in 1901. German name Neusatz."
+c_bodrog,Szabadka,AUH,Lands of the Hungarian Crown - Hungary,,high,Subotica,YUG,Bačka Oblast,,high,"Bács-Bodrog county, Hungary, in 1901. After Trianon the Baja corner stayed Hungarian and Senta lay in Belgrade Oblast."
+c_csongrad,Csongrád,AUH,Lands of the Hungarian Crown - Hungary,,high,Csongrád,HUN,Csongrád County,,high,Kiskunhalas lay in Pest county.
+c_bekes,Békéscsaba,AUH,Lands of the Hungarian Crown - Hungary,,high,Békéscsaba,HUN,Békés County,,high,Békés county in both years.
+c_bihar,Nagyvárad,AUH,Lands of the Hungarian Crown - Hungary,,high,Oradea,ROU,Bihor County,,medium,"Bihar county in 1901. Split by Trianon: Oradea, Salonta, Beiuș and Aleșd (over three quarters of the area) went to Romania. Debrecen, the largest town, stayed Hungarian but has no county of its own on this map."
+c_szabolcs,Nyíregyháza,AUH,Lands of the Hungarian Crown - Hungary,,high,Nyíregyháza,HUN,Szabolcs-Ung County,,high,Szabolcs county in 1901.
+c_szatmar,Szatmárnémeti,AUH,Lands of the Hungarian Crown - Hungary,,high,Satu Mare,ROU,Satu Mare County,,high,"Szatmár county in 1901. Carei, Baia Mare and the Sălaj towns were all Romanian after Trianon."
+c_zarand,Zaránd,AUH,Lands of the Hungarian Crown - Hungary,,medium,Zărand,ROU,Arad County,,medium,Eastern Arad county and the old Zaránd district.
+c_gyor,Győr,AUH,Lands of the Hungarian Crown - Hungary,,high,Győr,HUN,Győr-Moson-Pozsony County,,high,"Győr and Moson counties in 1901, merged in 1923. The Neusiedl corner of Moson went to Burgenland."
+c_sopron,Sopron,AUH,Lands of the Hungarian Crown - Hungary,,high,Sopron,HUN,Sopron County,,high,Sopron voted to stay Hungarian in December 1921. The rest of western Sopron county went to Burgenland.
+c_vas,Szombathely,AUH,Lands of the Hungarian Crown - Hungary,,high,Szombathely,HUN,Vas County,,high,Vas county in both years.
+c_veszprem,Veszprém,AUH,Lands of the Hungarian Crown - Hungary,,high,Veszprém,HUN,Veszprém County,,high,
+c_bars,Körmöcbánya,AUH,Lands of the Hungarian Crown - Hungary,,high,Kremnica,CSK,Slovakia,,high,Bars county in 1901.
+c_gemer,Rimaszombat,AUH,Lands of the Hungarian Crown - Hungary,,high,Rimavská Sobota,CSK,Slovakia,,high,Gömör-Kishont county in 1901.
+c_hont,Selmecbánya,AUH,Lands of the Hungarian Crown - Hungary,,high,Banská Štiavnica,CSK,Slovakia,,low,"Hont and Nógrád counties in 1901. Nearly even split by Trianon: Banská Štiavnica, Krupina and Lučenec (the larger share and the larger towns) in Czechoslovakia, Balassagyarmat and Nógrád in Hungary."
+c_lipto,Liptó,AUH,Lands of the Hungarian Crown - Hungary,,high,Liptov,CSK,Slovakia,,high,Liptó county in 1901. Poprad was in Szepes county.
+c_nyitra,Nyitra,AUH,Lands of the Hungarian Crown - Hungary,,high,Nitra,CSK,Slovakia,,high,Nyitra county in 1901.
+c_orava,Árva,AUH,Lands of the Hungarian Crown - Hungary,,high,Orava,CSK,Slovakia,,high,Árva county in 1901. A few northern villages went to Poland in 1920.
+c_poszony,Pressburg,AUH,Lands of the Hungarian Crown - Hungary,,high,Bratislava,CSK,Slovakia,,high,Pozsony county in 1901.
+c_trenscen,Trencsén,AUH,Lands of the Hungarian Crown - Hungary,,high,Trenčín,CSK,Slovakia,,high,Trencsén county in 1901.
+c_zolyom,Zólyom,AUH,Lands of the Hungarian Crown - Hungary,,high,Zvolen,CSK,Slovakia,,high,Zólyom county in 1901.
+c_baranya,Pécs,AUH,Lands of the Hungarian Crown - Hungary,,high,Pécs,HUN,Baranya County,,high,Serbian troops left in August 1921. Baranyavár itself went to Yugoslavia.
+c_kolon,Zalaegerszeg,AUH,Lands of the Hungarian Crown - Hungary,,high,Zalaegerszeg,HUN,Zala County,,high,
+c_somogy,Kaposvár,AUH,Lands of the Hungarian Crown - Hungary,,high,Kaposvár,HUN,Somogy County,,high,
+c_tolna,Szekszárd,AUH,Lands of the Hungarian Crown - Hungary,,high,Szekszárd,HUN,Tolna County,,high,County town of Tolna.
+c_szerem,Semlin,AUH,Lands of the Hungarian Crown - Croatia-Slavonia,Ban Károly Khuen-Héderváry,high,Zemun,YUG,Syrmia Oblast,,high,Syrmia county of Croatia-Slavonia in 1901. Oblast seat Vukovar in 1929.
+c_arad,Arad,AUH,Lands of the Hungarian Crown - Hungary,,high,Arad,ROU,Arad County,,high,
+c_csanad,Szeged,AUH,Lands of the Hungarian Crown - Hungary,,high,Szeged,HUN,Csongrád County,,medium,Cenad and Nădlac themselves went to Romania in 1920. Szeged is by far the main town.
+c_keve,Pancsova,AUH,Lands of the Hungarian Crown - Hungary,,high,Pančevo,YUG,Belgrade Oblast,,high,Torontál county in 1901.
+c_krasso,Versecz,AUH,Lands of the Hungarian Crown - Hungary,,high,Vršac,YUG,Podunavlje Oblast,,medium,"Temes and Krassó-Szörény counties in 1901. Split by the 1920-1924 border: Vršac and Bela Crkva Yugoslav, Carașova and the Oravița side Romanian. Assigned by main town. CK3's Ersomlyo barony sits where Vršac is. The oblast is inferred from neighbouring Kovin."
+c_temes,Temesvár,AUH,Lands of the Hungarian Crown - Hungary,,high,Timișoara,ROU,Timiș-Torontal County,,high,Temes county in 1901.
+c_bereg,Munkács,AUH,Lands of the Hungarian Crown - Hungary,,high,Mukačevo,CSK,Subcarpathian Ruthenia,Governor Antonín Beskid (promised autonomy not carried out),high,Bereg and Ugocsa counties in 1901.
+c_marmaros,Máramarossziget,AUH,Lands of the Hungarian Crown - Hungary,,high,Sighet,ROU,Maramureș County,,medium,"Máramaros county in 1901. Split along the Tisza: Sighet and Borșa Romanian (about 60 percent), Khust, Tiachiv and Volové Czechoslovak."
+c_barcasag,Brassó,AUH,Lands of the Hungarian Crown - Hungary,,high,Brașov,ROU,Brașov County,,high,"German name Kronstadt. Covasna and Sfântu Gheorghe were in Háromszék county, later Trei Scaune."
+c_beszterce,Beszterce,AUH,Lands of the Hungarian Crown - Hungary,,high,Bistrița,ROU,Năsăud County,,high,Beszterce-Naszód county in 1901.
+c_feher,Nagyszeben,AUH,Lands of the Hungarian Crown - Hungary,,high,Sibiu,ROU,Sibiu County,,high,"German name Hermannstadt. The county also covers Alba Iulia (Gyulafehérvár), which gives it its CK3 name."
+c_fogaras,Fogaras,AUH,Lands of the Hungarian Crown - Hungary,,high,Făgăraș,ROU,Făgăraș County,,high,
+c_hunyad,Déva,AUH,Lands of the Hungarian Crown - Hungary,,high,Deva,ROU,Hunedoara County,,high,Hunyad county in 1901.
+c_szekelyfold,Marosvásárhely,AUH,Lands of the Hungarian Crown - Hungary,,high,Târgu Mureș,ROU,Mureș County,,high,Covers the Székely counties of Udvarhely and Csík (Odorhei and Ciuc in 1929).
+c_torda,Kolozsvár,AUH,Lands of the Hungarian Crown - Hungary,,high,Cluj,ROU,Cluj County,,high,German name Klausenburg. Also covers Torda-Aranyos county (Turda in 1929).
+c_abauj,Kassa,AUH,Lands of the Hungarian Crown - Hungary,,high,Košice,CSK,Slovakia,,high,Abaúj-Torna county in 1901. The southern third stayed Hungarian.
+c_borsod,Miskolc,AUH,Lands of the Hungarian Crown - Hungary,,high,Miskolc,HUN,Borsod-Gömör-Kishont County,,high,
+c_saris,Eperjes,AUH,Lands of the Hungarian Crown - Hungary,,high,Prešov,CSK,Slovakia,,high,Sáros county in 1901.
+c_spis,Késmárk,AUH,Lands of the Hungarian Crown - Hungary,,high,Kežmarok,CSK,Slovakia,,high,"Szepes (Zips) county in 1901. In 1901 the Morskie Oko boundary with Galicia was in dispute inside Austria-Hungary, settled by the Graz award of September 1902. A few northern villages went to Poland in 1920 and Javorina was confirmed to Czechoslovakia in 1924."
+c_ungvar,Ungvár,AUH,Lands of the Hungarian Crown - Hungary,,high,Užhorod,CSK,Subcarpathian Ruthenia,Governor Antonín Beskid (promised autonomy not carried out),high,Ung county in 1901.
+c_zemplen,Zemplén,AUH,Lands of the Hungarian Crown - Hungary,,high,Zemplín,CSK,Slovakia,,high,Zemplén county in 1901. Szerencs and Sátoraljaújhely stayed Hungarian.
+c_esztergom,Esztergom,AUH,Lands of the Hungarian Crown - Hungary,,high,Esztergom,HUN,Komárom-Esztergom County,,medium,The part north of the Danube (Bíňa) went to Czechoslovakia.
+c_hewes,Eger,AUH,Lands of the Hungarian Crown - Hungary,,high,Eger,HUN,Heves County,,high,Szolnok was in Jász-Nagykun-Szolnok county.
+c_komarom,Komárom,AUH,Lands of the Hungarian Crown - Hungary,,high,Komárom,HUN,Komárom-Esztergom County,,medium,Cut by the Danube in 1920. On the map the larger barony lies south of the river (Hungary). The old main town on the north bank became Komárno in Czechoslovakia.
+c_szekesfehervar,Székesfehérvár,AUH,Lands of the Hungarian Crown - Hungary,,high,Székesfehérvár,HUN,Fejér County,,high,
+c_visegrad,Budapest,AUH,Lands of the Hungarian Crown - Hungary,,high,Budapest,HUN,Pest-Pilis-Solt-Kiskun County,,high,The capital was a municipality of its own beside Pest county.
+c_cetatea_alba,Akkerman,RUS,Bessarabia Governorate,,high,Cetatea Albă,ROU,Cetatea Albă County,,high,Bender (Tighina) is the northern barony. Claimed by the Soviet Union in 1929.
+c_chilia,Ismail,RUS,Bessarabia Governorate,,high,Ismail,ROU,Ismail County,,high,Covers Kilia and Artsyz. The Isaccea barony south of the Danube was Romanian in both years.
+c_lapusna,Kishinev,RUS,Bessarabia Governorate,,high,Chișinău,ROU,Lăpușna County,,high,
+c_tigheci,Kagul,RUS,Bessarabia Governorate,,high,Cahul,ROU,Cahul County,,high,Part of the strip Romania held from 1856 to 1878.
+c_dorohoi,Botoshani,ROU,Botoșani County,,high,Botoșani,ROU,Botoșani County,,high,"Dorohoi, just to the north, had its own county."
+c_hotin,Czernowitz,AUH,Bukovina,,medium,Cernăuți,ROU,Cernăuți County,,high,"Split in 1901: Czernowitz (main town and most of the area) in Austrian Bukovina, Khotin in Russian Bessarabia. The Khotin part is covered by the 1929 Soviet claim."
+c_neamnt,Piatra Neamt,ROU,Neamț County,,high,Piatra Neamț,ROU,Neamț County,,high,Roman had its own county.
+c_suceava,Suczawa,AUH,Bukovina,,high,Suceava,ROU,Suceava County,,high,Austrian Bukovina in 1901. Baia (Fălticeni) was already Romanian.
+c_barlad,Barlad,ROU,Tutova County,,high,Bârlad,ROU,Tutova County,,high,
+c_galati,Galatz,ROU,Covurlui County,,high,Galați,ROU,Covurlui County,,high,
+c_iasi,Jassy,ROU,Iași County,,medium,Iași,ROU,Iași County,,high,Ungheni and Fălești east of the Prut were in Russian Bessarabia in 1901. The city decides.
+c_orhei,Orgeyev,RUS,Bessarabia Governorate,,high,Orhei,ROU,Orhei County,,high,
+c_soroca,Soroki,RUS,Bessarabia Governorate,,high,Soroca,ROU,Soroca County,,high,Bălți (Beltsy) had its own district.
+c_stoenesti,Bacau,ROU,Bacău County,,high,Bacău,ROU,Bacău County,,high,
+c_alpsee,Kaufbeuren,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Kaufbeuren,DEU,Bavaria,,high,"Swabia and Upper Bavaria border, with Füssen and Schongau."
+c_augsburg,Augsburg,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Augsburg,DEU,Bavaria,,high,
+c_burgau,Günzburg,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Günzburg,DEU,Bavaria,,high,
+c_kempten,Kempten,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Kempten,DEU,Bavaria,,high,
+c_ravensburg,Ravensburg,DEU,Württemberg,King William II,high,Ravensburg,DEU,Württemberg,,high,Memmingen was Bavarian and Bregenz Austrian (Vorarlberg). The key town and two thirds of the area were German.
+c_andechs,Starnberg,DEU,Bavaria,Prince Regent Luitpold (for King Otto),medium,Starnberg,DEU,Bavaria,,medium,Named after the district town by the lake. Andechs is a monastery.
+c_eschenlohe,Garmisch,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Garmisch,DEU,Bavaria,,high,Garmisch and Partenkirchen were merged only in 1935.
+c_munchen,Munich,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Munich,DEU,Bavaria,,high,
+c_regensburg,Ratisbon,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Regensburg,DEU,Bavaria,,high,Ratisbon was the usual English form in 1901.
+c_rothenburg,Neuburg an der Donau,DEU,Bavaria,Prince Regent Luitpold (for King Otto),medium,Neuburg an der Donau,DEU,Bavaria,,medium,"CK3's Rottenburg is Rottenburg an der Laaber in Lower Bavaria, not Rothenburg ob der Tauber."
+c_kammersberg,Murau,AUH,Styria,,high,Murau,AUT,Styria,,high,Tamsweg was in Salzburg.
+c_karnten,Klagenfurt,AUH,Carinthia,,high,Klagenfurt,AUT,Carinthia,,high,Stayed Austrian by the plebiscite of 10 October 1920.
+c_knittelfeld,Knittelfeld,AUH,Styria,,high,Knittelfeld,AUT,Styria,,high,
+c_villach,Villach,AUH,Carinthia,,high,Villach,AUT,Carinthia,,high,The Kanaltal (Tarvis) south-west of Villach went to Italy in 1919.
+c_bogen,Deggendorf,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Deggendorf,DEU,Bavaria,,high,
+c_hohenburg,Cham,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Cham,DEU,Bavaria,,high,"Bavarian Upper Palatinate. The mod gives it to Bohemia, which is wrong for both years."
+c_leuchtenburg,Bayreuth,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Bayreuth,DEU,Bavaria,,high,Between Kulmbach and Creußen.
+c_kranj,Cilli,AUH,Styria,,medium,Celje,YUG,Maribor Oblast,,medium,"Cilli was in Styria. Kranj (Krainburg) and Kamnik (Stein) were in Carniola, later Ljubljana Oblast."
+c_ljubljana,Laibach,AUH,Carniola,,high,Ljubljana,YUG,Ljubljana Oblast,,high,The Inner Carniolan west (Postojna) went to Italy in 1920.
+c_eichstadt,Eichstätt,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Eichstätt,DEU,Bavaria,,high,
+c_ingolstadt,Ingolstadt,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Ingolstadt,DEU,Bavaria,,high,
+c_parsberg,Amberg,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Amberg,DEU,Bavaria,,high,Main town of the Sulzbach district.
+c_amstetten,Amstetten,AUH,Lower Austria,,high,Amstetten,AUT,Lower Austria,,high,
+c_freistadt,Zwettl,AUH,Lower Austria,,high,Zwettl,AUT,Lower Austria,,high,Most of the area is the Waldviertel of Lower Austria. Freistadt itself is in Upper Austria. The railway suburb of Gmünd went to Czechoslovakia in 1920.
+c_hohenau,Mistelbach,AUH,Lower Austria,,high,Mistelbach,AUT,Lower Austria,,high,
+c_krems,Krems,AUH,Lower Austria,,high,Krems,AUT,Lower Austria,,high,
+c_sankt_polten,Sankt Pölten,AUH,Lower Austria,,high,Sankt Pölten,AUT,Lower Austria,,high,
+c_vienna,Vienna,AUH,Lower Austria,,high,Vienna,AUT,Vienna,,high,Vienna became a federal state separate from Lower Austria on 1 January 1922.
+c_burghausen,Burghausen,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Burghausen,DEU,Bavaria,,high,
+c_falkenstein,Rosenheim,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Rosenheim,DEU,Bavaria,,high,Main town near Falkenstein and Aibling.
+c_frontenhausen,Dingolfing,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Dingolfing,DEU,Bavaria,,high,
+c_geisenhausen,Landshut,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Landshut,DEU,Bavaria,,high,Geisenhausen is a market just outside Landshut.
+c_passau,Passau,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Passau,DEU,Bavaria,,high,
+c_berchtesgaden,Kitzbühel,AUH,Tyrol,,medium,Kitzbühel,AUT,Tyrol,,medium,"Split by the German-Austrian border. On the map the county runs south to the Salzach, and Leukental, Kitzbühel and the Pinzgau side were Austrian (over 60 percent). Berchtesgaden town was Bavarian."
+c_hallstatt,Wels,AUH,Upper Austria,,high,Wels,AUT,Upper Austria,,high,Liezen was in Styria.
+c_linz,Linz,AUH,Upper Austria,,high,Linz,AUT,Upper Austria,,high,
+c_salzburg,Salzburg,AUH,Salzburg,,high,Salzburg,AUT,Salzburg,,high,"Traunstein and Laufen were Bavarian, Braunau Upper Austrian."
+c_schaumberg,Ried im Innkreis,AUH,Upper Austria,,high,Ried im Innkreis,AUT,Upper Austria,,high,
+c_graz,Graz,AUH,Styria,,high,Graz,AUT,Styria,,high,
+c_liebnitz,Marburg an der Drau,AUH,Styria,,high,Maribor,YUG,Maribor Oblast,,medium,"Split in 1919-1920: Maribor and Ljutomer (two thirds) Yugoslav, Leibnitz Austrian."
+c_murzzuschlag,Mürzzuschlag,AUH,Styria,,high,Mürzzuschlag,AUT,Styria,,high,
+c_pitten,Wiener Neustadt,AUH,Lower Austria,,medium,Wiener Neustadt,AUT,Lower Austria,,medium,"The Oberwart half was in Vas county, Hungary, in 1901 and in Burgenland from 1921. This is the only county that contains a large part of Burgenland. The main town is in Lower Austria."
+c_brixen,Brixen,AUH,Tyrol,,high,Bressanone,ITA,Province of Bolzano,,high,"Ceded by Austria under the Treaty of Saint-Germain, annexed on 10 October 1920. The province was split off from Trento at the turn of 1926-1927."
+c_innsbruck,Innsbruck,AUH,Tyrol,,high,Innsbruck,AUT,Tyrol,,high,"Meran (Merano), a quarter of the area, has been Italian since 1919-1920."
+c_lienz,Lienz,AUH,Tyrol,,high,Lienz,AUT,Tyrol,,high,East Tyrol after 1919. Obervellach is in Carinthia.
+c_breisgau,Freiburg,DEU,Baden,Grand Duke Frederick I,high,Freiburg,DEU,Baden,,high,"The Kehl bridgehead, west of Offenburg, was still under French occupation in January 1929."
+c_colmar,Colmar,DEU,Alsace-Lorraine,Statthalter Hermann of Hohenlohe-Langenburg,high,Colmar,FRA,Haut-Rhin,,high,
+c_strassburg,Strassburg,DEU,Alsace-Lorraine,Statthalter Hermann of Hohenlohe-Langenburg,high,Strasbourg,FRA,Bas-Rhin,,high,
+c_sundgau,Mülhausen,DEU,Alsace-Lorraine,Statthalter Hermann of Hohenlohe-Langenburg,medium,Mulhouse,FRA,Haut-Rhin,,high,"Three states met here in 1901. Mülhausen and Ferrette were German, Montbéliard French and Porrentruy Swiss. The largest town decides."
+c_blankenburg,Nordhausen,DEU,Prussia - Saxony,,high,Nordhausen,DEU,Prussia - Saxony,,high,Blankenburg itself was a Brunswick exclave.
+c_dessau,Dessau,DEU,Anhalt,Duke Frederick I,high,Dessau,DEU,Anhalt,,high,
+c_halberstadt,Halberstadt,DEU,Prussia - Saxony,,high,Halberstadt,DEU,Prussia - Saxony,,high,
+c_magdeburg,Magdeburg,DEU,Prussia - Saxony,,high,Magdeburg,DEU,Prussia - Saxony,,high,
+c_mansfeld,Eisleben,DEU,Prussia - Saxony,,high,Eisleben,DEU,Prussia - Saxony,,high,
+c_mersenburg,Leipzig,DEU,Saxony,King Albert,high,Leipzig,DEU,Saxony,,high,Leipzig was in the Kingdom (later Free State) of Saxony. Halle and Merseburg were in the Prussian Province of Saxony.
+c_grisons,Chur,CHE,Canton of Grisons,,high,Chur,CHE,Canton of Grisons,,high,"CK3's Farduzes is Vaduz, so Liechtenstein lies in this county. It is not in the registry: tied to Austria by customs union in 1901, to Switzerland since 1924."
+c_konstanz,St. Gallen,CHE,Canton of St. Gallen,,medium,St. Gallen,CHE,Canton of St. Gallen,,medium,"The whole polygon lies south of Lake Constance and the Rhine (St. Gallen, Appenzell, Thurgau). Only the city of Konstanz was German (Baden)."
+c_zurich,Zürich,CHE,Canton of Zürich,,high,Zürich,CHE,Canton of Zürich,,high,"Also covers Basel, Schwyz and Engelberg."
+c_ansbach,Ansbach,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Ansbach,DEU,Bavaria,,high,
+c_bamberg,Bamberg,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Bamberg,DEU,Bavaria,,high,
+c_coburg,Coburg,DEU,Saxe-Coburg and Gotha,Regent Ernest of Hohenlohe-Langenburg (for Duke Charles Edward),high,Coburg,DEU,Bavaria,,high,Coburg joined Bavaria on 1 July 1920. Lichtenfels was always Bavarian.
+c_hohenlohe,Mergentheim,DEU,Württemberg,King William II,high,Bad Mergentheim,DEU,Württemberg,,high,
+c_nordlingen,Nördlingen,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Nördlingen,DEU,Bavaria,,high,Crailsheim was in Württemberg.
+c_nurnberg,Nuremberg,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Nuremberg,DEU,Bavaria,,high,
+c_wiltberg,Schweinfurt,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Schweinfurt,DEU,Bavaria,,high,
+c_wurzburg,Würzburg,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Würzburg,DEU,Bavaria,,high,
+c_fulda,Fulda,DEU,Prussia - Hesse-Nassau,,high,Fulda,DEU,Prussia - Hesse-Nassau,,high,Lauterbach was in Hesse (Upper Hesse).
+c_kassel,Cassel,DEU,Prussia - Hesse-Nassau,,high,Kassel,DEU,Prussia - Hesse-Nassau,,high,The spelling Kassel became official in 1926.
+c_marburg,Marburg,DEU,Prussia - Hesse-Nassau,,high,Marburg,DEU,Prussia - Hesse-Nassau,,high,"Nidda and Büdingen were in Hesse, Wetzlar was a Rhine Province exclave."
+c_nassau,Siegen,DEU,Prussia - Westphalia,,high,Siegen,DEU,Prussia - Westphalia,,high,"Diez was in Hesse-Nassau, and in the French occupied area in 1929."
+c_baden,Baden-Baden,DEU,Baden,Grand Duke Frederick I,high,Baden-Baden,DEU,Baden,,high,Also covers the Karlsruhe district and Calw (Württemberg).
+c_furstenberg,Donaueschingen,DEU,Baden,Grand Duke Frederick I,high,Donaueschingen,DEU,Baden,,high,Seat of the princes of Fürstenberg. Schaffhausen across the border is Swiss.
+c_grunningen,Sigmaringen,DEU,Prussia - Hohenzollern,,high,Sigmaringen,DEU,Prussia - Hohenzollern,,high,Hohenzollern exclave of Prussia between Württemberg and Baden.
+c_hohenberg,Rottweil,DEU,Württemberg,King William II,high,Rottweil,DEU,Württemberg,,high,
+c_ulm,Ulm,DEU,Württemberg,King William II,high,Ulm,DEU,Württemberg,,high,
+c_wurttemberg,Stuttgart,DEU,Württemberg,King William II,high,Stuttgart,DEU,Württemberg,,high,
+c_zollern,Reutlingen,DEU,Württemberg,King William II,high,Reutlingen,DEU,Württemberg,,high,Hechingen and Burg Hohenzollern were Prussian (Hohenzollern).
+c_gleichenstein,Mühlhausen,DEU,Prussia - Saxony,,high,Mühlhausen,DEU,Prussia - Saxony,,high,"Mühlhausen in Thuringia, Prussian in both years."
+c_gottingen,Göttingen,DEU,Prussia - Hanover,,high,Göttingen,DEU,Prussia - Hanover,,high,
+c_lobdaburg,Jena,DEU,Saxe-Weimar-Eisenach,Grand Duke Carl Alexander (died 5 January 1901),medium,Jena,DEU,Thuringia,,medium,Hof is Bavarian.
+c_orlamunde,Weimar,DEU,Saxe-Weimar-Eisenach,Grand Duke Carl Alexander (died 5 January 1901),high,Weimar,DEU,Thuringia,,high,The old county of Weimar-Orlamünde. Schwarzburg and Arnstadt were in the Schwarzburg principalities in 1901. Thuringia was united on 1 May 1920.
+c_schmalkalden,Erfurt,DEU,Prussia - Saxony,,medium,Erfurt,DEU,Prussia - Saxony,,medium,"Erfurt was Prussian. Eisenach was in Saxe-Weimar-Eisenach, then Thuringia. Schmalkalden belonged to Hesse-Nassau."
+c_durne,Mosbach,DEU,Baden,Grand Duke Frederick I,high,Mosbach,DEU,Baden,,high,"North-east corner of Baden, with Walldürn and Wertheim."
+c_erbach,Darmstadt,DEU,Hesse,Grand Duke Ernest Louis,medium,Darmstadt,DEU,Hesse,,medium,Odenwald and Bergstrasse. Weinheim is in Baden.
+c_frankfurt,Frankfurt am Main,DEU,Prussia - Hesse-Nassau,,high,Frankfurt am Main,DEU,Prussia - Hesse-Nassau,,high,"Höchst and Königstein, just west of the city, were in the French occupied area in 1929. The city was not."
+c_kaiserslautern,Kaiserslautern,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Kaiserslautern,DEU,Bavaria,"French occupation, third zone (until June 1930)",high,Bavarian Palatinate. Kreuznach was in the Rhine Province.
+c_klingenberg,Aschaffenburg,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Aschaffenburg,DEU,Bavaria,,high,Gelnhausen was Prussian (Hesse-Nassau).
+c_mainz,Mainz,DEU,Hesse,Grand Duke Ernest Louis,high,Mainz,DEU,Hesse,"French occupation, third zone; British headquarters at Wiesbaden",high,Headquarters of the French Army of the Rhine. Wiesbaden (Hesse-Nassau) was the British headquarters from January 1926 to December 1929.
+c_speyer,Speyer,DEU,Bavaria,Prince Regent Luitpold (for King Otto),high,Speyer,DEU,Bavaria,"French occupation, third zone (until June 1930)",high,"Bavarian Palatinate. Heidelberg and Hockenheim (Baden) were not occupied. Weissenburg was in Alsace, French since 1918."
+c_vaihingen,Heilbronn,DEU,Württemberg,King William II,high,Heilbronn,DEU,Württemberg,,high,
+c_worms,Worms,DEU,Hesse,Grand Duke Ernest Louis,high,Worms,DEU,Hesse,"French occupation, third zone (until June 1930)",high,
+c_dokkum,Delfzijl,NLD,Groningen,,high,Delfzijl,NLD,Groningen,,high,Dokkum itself is in Friesland. Most of the county is north-east Groningen.
+c_frisia,Leeuwarden,NLD,Friesland,,high,Leeuwarden,NLD,Friesland,,high,
+c_ostfriesland,Emden,DEU,Prussia - Hanover,,high,Emden,DEU,Prussia - Hanover,,high,"The boundary with the Netherlands in the Ems-Dollart estuary was never fixed. It concerned water, not land."
+c_ostringen,Jever,DEU,Oldenburg,Grand Duke Frederick Augustus,high,Jever,DEU,Oldenburg,,high,"Wilhelmshaven, the naval port inside this district, was a Prussian (Hanover) exclave."
+c_arnhem,Arnhem,NLD,Gelderland,,high,Arnhem,NLD,Gelderland,,high,
+c_guelders,Nijmegen,NLD,Gelderland,,medium,Nijmegen,NLD,Gelderland,,medium,Geldern is German (Rhine Province). Nijmegen is the main town.
+c_zutphen,Zutphen,NLD,Gelderland,,high,Zutphen,NLD,Gelderland,,high,Wesel is German.
+c_holland,Amsterdam,NLD,North Holland,,high,Amsterdam,NLD,North Holland,,high,"Rotterdam, Delft and Dordrecht are in South Holland."
+c_westfriesland,Haarlem,NLD,North Holland,,high,Haarlem,NLD,North Holland,,high,
+c_zeeland,Middelburg,NLD,Zeeland,,high,Middelburg,NLD,Zeeland,,high,
+c_drenthe,Assen,NLD,Drenthe,,high,Assen,NLD,Drenthe,,high,
+c_groningen,Groningen,NLD,Groningen,,high,Groningen,NLD,Groningen,,high,
+c_nedersticht,Utrecht,NLD,Utrecht,,high,Utrecht,NLD,Utrecht,,high,
+c_oversticht,Zwolle,NLD,Overijssel,,high,Zwolle,NLD,Overijssel,,high,
+c_bar,Bar-le-Duc,FRA,Meuse,,high,Bar-le-Duc,FRA,Meuse,,high,
+c_briey,Briey,FRA,Meurthe-et-Moselle,,medium,Briey,FRA,Meurthe-et-Moselle,,high,"Hayange (Hayingen) and Thionville were German from 1871 to 1918. Briey, the larger half, stayed French."
+c_vaucouleurs,Toul,FRA,Meurthe-et-Moselle,,high,Toul,FRA,Meurthe-et-Moselle,,high,
+c_verdun,Verdun,FRA,Meuse,,high,Verdun,FRA,Meuse,,high,
+c_antwerpen,Antwerp,BEL,Antwerp,,high,Antwerp,BEL,Antwerp,,high,Breda and Roosendaal are Dutch.
+c_avesnes,Maubeuge,FRA,Nord,,high,Maubeuge,FRA,Nord,,high,French in both years. The mod puts it with the Low Countries.
+c_brabant,Brussels,BEL,Brabant,,high,Brussels,BEL,Brabant,,high,
+c_cambray,Cambrai,FRA,Nord,,high,Cambrai,FRA,Nord,,high,French in both years. The mod puts it with the Low Countries.
+c_hainaut,Mons,BEL,Hainaut,,high,Mons,BEL,Hainaut,,high,Valenciennes is French.
+c_taxandria,'s-Hertogenbosch,NLD,North Brabant,,high,'s-Hertogenbosch,NLD,North Brabant,,high,
+c_aachen,Aix-la-Chapelle,DEU,Prussia - Rhine Province,,high,Aachen,DEU,Prussia - Rhine Province,"Belgian occupation, second zone (until November 1929)",medium,"The barony of Limbourg covers the Eupen, Malmedy and St Vith area on the map (a quarter of the county), which was Prussian in 1901 and Belgian from 1920. Neutral Moresnet (3.5 sq km) also lay here."
+c_cleves,Cleves,DEU,Prussia - Rhine Province,,high,Cleves,DEU,Prussia - Rhine Province,,high,"Part of the first occupation zone, evacuated on 31 January 1926."
+c_maastricht,Maastricht,NLD,Limburg,,high,Maastricht,NLD,Limburg,,high,
+c_liege,Liège,BEL,Liège,,high,Liège,BEL,Liège,,high,
+c_loon,Hasselt,BEL,Limburg,,high,Hasselt,BEL,Limburg,,high,
+c_namur,Namur,BEL,Namur,,high,Namur,BEL,Namur,,high,
+c_stavelot,Stavelot,BEL,Liège,,high,Stavelot,BEL,Liège,,high,"Old Belgian territory. Malmedy and St Vith, annexed in 1920, lie on the map in the Aachen county."
+c_arnsberg,Arnsberg,DEU,Prussia - Westphalia,,high,Arnsberg,DEU,Prussia - Westphalia,,high,
+c_bergh,Düsseldorf,DEU,Prussia - Rhine Province,,medium,Düsseldorf,DEU,Prussia - Rhine Province,,medium,Capital of the old duchy of Berg. French troops left in August 1925.
+c_cologne,Cologne,DEU,Prussia - Rhine Province,,high,Cologne,DEU,Prussia - Rhine Province,,high,British zone until its evacuation on 31 January 1926.
+c_dortmund,Dortmund,DEU,Prussia - Westphalia,,high,Dortmund,DEU,Prussia - Westphalia,,high,Essen is in the Rhine Province. The Ruhr occupation ended in 1925.
+c_koblenz,Coblenz,DEU,Prussia - Rhine Province,,high,Koblenz,DEU,Prussia - Rhine Province,"French occupation, second zone (until November 1929)",high,Seat of the Inter-Allied Rhineland High Commission until late 1929.
+c_mark,Hagen,DEU,Prussia - Westphalia,,high,Hagen,DEU,Prussia - Westphalia,,high,
+c_sayn,Neuwied,DEU,Prussia - Rhine Province,,high,Neuwied,DEU,Prussia - Rhine Province,"French occupation, second zone (until November 1929)",high,Inside the Koblenz bridgehead.
+c_bouillon,Bouillon,BEL,Luxembourg,,high,Bouillon,BEL,Luxembourg,,high,Couvin is in the province of Namur.
+c_chiny,Virton,BEL,Luxembourg,,high,Virton,BEL,Luxembourg,,high,"Belgian, not Luxembourgish as in the mod. Montmédy is French."
+c_luxembourg,Luxembourg,LUX,Luxembourg District,,medium,Luxembourg,LUX,Luxembourg District,,medium,Arlon and Bastogne are in the Belgian province of Luxembourg and make up most of the area. The capital decides.
+c_vianden,Diekirch,LUX,Diekirch District,,high,Diekirch,LUX,Diekirch District,,high,
+c_echternach,Bitburg,DEU,Prussia - Rhine Province,,medium,Bitburg,DEU,Prussia - Rhine Province,"French occupation, third zone (until June 1930)",medium,Bitburg and Prüm (over 80 percent) were Prussian. Only the small town of Echternach is in Luxembourg.
+c_metz,Metz,DEU,Alsace-Lorraine,Statthalter Hermann of Hohenlohe-Langenburg,high,Metz,FRA,Moselle,,high,Pont-à-Mousson was French in both years.
+c_nancy,Nancy,FRA,Meurthe-et-Moselle,,high,Nancy,FRA,Meurthe-et-Moselle,,high,Épinal is in Vosges.
+c_neufchateau,Neufchâteau,FRA,Vosges,,high,Neufchâteau,FRA,Vosges,,high,
+c_puttlingen,Saargemünd,DEU,Alsace-Lorraine,Statthalter Hermann of Hohenlohe-Langenburg,high,Sarreguemines,FRA,Moselle,,high,Main town near Puttelange.
+c_saarbrucken,Saarbrücken,DEU,Prussia - Rhine Province,,high,Saarbrücken,SAA,Saar Basin Territory,"League of Nations Governing Commission, chairman Sir Ernest Wilton",medium,Detached from Germany on 10 January 1920 for 15 years. Zweibrücken stayed Bavarian. Bitsch (Bitche) was in Lorraine.
+c_trier,Treves,DEU,Prussia - Rhine Province,,high,Trier,DEU,Prussia - Rhine Province,"French occupation, third zone (until June 1930)",high,
+c_bremen,Bremen,DEU,Bremen,Senate,high,Bremen,DEU,Bremen,,high,
+c_hannover,Hanover,DEU,Prussia - Hanover,,high,Hanover,DEU,Prussia - Hanover,,high,
+c_hildesheim,Hildesheim,DEU,Prussia - Hanover,,high,Hildesheim,DEU,Prussia - Hanover,,high,
+c_lippe,Detmold,DEU,Lippe,Regent Count Ernest of Lippe-Biesterfeld,high,Detmold,DEU,Lippe,,high,
+c_minden,Minden,DEU,Prussia - Westphalia,,high,Minden,DEU,Prussia - Westphalia,,high,Hoya and Diepholz were in the Province of Hanover.
+c_oldenburg,Oldenburg,DEU,Oldenburg,Grand Duke Frederick Augustus,high,Oldenburg,DEU,Oldenburg,,high,Leer and Twistringen were in the Province of Hanover.
+c_verden,Verden,DEU,Prussia - Hanover,,high,Verden,DEU,Prussia - Hanover,,high,
+c_wolpe,Nienburg,DEU,Prussia - Hanover,,high,Nienburg,DEU,Prussia - Hanover,,high,Also covers Schaumburg-Lippe (Bückeburg).
+c_ditmarschen,Itzehoe,DEU,Prussia - Schleswig-Holstein,,high,Itzehoe,DEU,Prussia - Schleswig-Holstein,,high,"Holstein. The mod gives it to Denmark, which is wrong for both years."
+c_eutin,Eutin,DEU,Oldenburg,Grand Duke Frederick Augustus,high,Eutin,DEU,Oldenburg,,high,"Principality of Lübeck, an exclave of Oldenburg. Fehmarn was in Schleswig-Holstein. The mod gives the county to Denmark, which is wrong."
+c_kiel,Kiel,DEU,Prussia - Schleswig-Holstein,,high,Kiel,DEU,Prussia - Schleswig-Holstein,,high,"The mod gives it to Denmark, which is wrong for both years."
+c_lubeck,Lübeck,DEU,Lübeck,Senate,high,Lübeck,DEU,Lübeck,,high,"Free city until 1937. The mod gives it to Denmark, which is wrong for both years."
+c_stade,Stade,DEU,Prussia - Hanover,,high,Stade,DEU,Prussia - Hanover,,high,"Cuxhaven belonged to Hamburg. The mod gives the county to Denmark, which is wrong."
+c_brunswick,Brunswick,DEU,Brunswick,Regent Prince Albert of Prussia,high,Brunswick,DEU,Brunswick,,high,
+c_dannenberg,Lüchow,DEU,Prussia - Hanover,,high,Lüchow,DEU,Prussia - Hanover,,high,
+c_hamburg,Hamburg,DEU,Hamburg,Senate,high,Hamburg,DEU,Hamburg,,high,
+c_luneburg,Lüneburg,DEU,Prussia - Hanover,,high,Lüneburg,DEU,Prussia - Hanover,,high,
+c_stendal,Stendal,DEU,Prussia - Saxony,,high,Stendal,DEU,Prussia - Saxony,,high,
+c_munster,Münster,DEU,Prussia - Westphalia,,high,Münster,DEU,Prussia - Westphalia,,high,
+c_osnabruck,Osnabrück,DEU,Prussia - Hanover,,high,Osnabrück,DEU,Prussia - Hanover,,high,Vechta and Cloppenburg were in Oldenburg.
+c_paderborn,Paderborn,DEU,Prussia - Westphalia,,high,Paderborn,DEU,Prussia - Westphalia,,high,
+c_soest,Soest,DEU,Prussia - Westphalia,,high,Soest,DEU,Prussia - Westphalia,,high,
+c_tecklenburg,Meppen,DEU,Prussia - Hanover,,high,Meppen,DEU,Prussia - Hanover,,high,Emsland and Bentheim. Tecklenburg itself was in Westphalia.
+c_waldeck,Waldeck,DEU,Waldeck and Pyrmont,Prince Frederick (Prussian administration),high,Waldeck,DEU,Waldeck,,high,Still a separate Free State on 1 January 1929. It joined Prussia (Hesse-Nassau) in spring 1929. Sources give 1 April or 1 May.
+c_hiiumaa,Dagö,RUS,Estonia Governorate,,high,Hiiumaa,EST,Lääne County,,high,
+c_jarva,Weissenstein,RUS,Estonia Governorate,,high,Paide,EST,Järva County,,high,
+c_narva,Narva,RUS,Estonia Governorate,,medium,Narva,EST,Viru County,,high,The town of Narva answered to Saint Petersburg Governorate in 1901. The rest of the county (Wesenberg district) was in Estonia.
+c_osel,Arensburg,RUS,Livonia Governorate,,high,Kuressaare,EST,Saare County,,high,"Ösel belonged to Livonia, not Estonia, in 1901."
+c_reval,Reval,RUS,Estonia Governorate,,high,Tallinn,EST,Harju County,,high,
+c_wiek,Hapsal,RUS,Estonia Governorate,,high,Haapsalu,EST,Lääne County,,high,
+c_dorpat,Dorpat,RUS,Livonia Governorate,,high,Tartu,EST,Tartu County,,high,"Officially Yuryev from 1893. The mod gives it to Lithuania in 1929, which is wrong."
+c_livs,Pernau,RUS,Livonia Governorate,,high,Pärnu,EST,Pärnu County,,high,"Estonian in 1929, not Latvian."
+c_riga,Riga,RUS,Livonia Governorate,,high,Riga,LVA,Riga County,,high,
+c_vidzeme,Lemsal,RUS,Livonia Governorate,,high,Limbaži,LVA,Valmiera County,,high,
+c_bandava,Goldingen,RUS,Courland Governorate,,high,Kuldīga,LVA,Kuldīga County,,high,
+c_grobin,Libau,RUS,Courland Governorate,,medium,Liepāja,LVA,Liepāja County,,medium,The southern barony of Ceklis was in Kovno Governorate and then Lithuania. The port city decides.
+c_vanemane,Windau,RUS,Courland Governorate,,high,Ventspils,LVA,Ventspils County,,high,Piltene barony covers the Ventspils coast.
+c_aluksne,Marienburg (Livonia),RUS,Livonia Governorate,,high,Alūksne,LVA,Valka County,,high,Walk district in 1901. Named with its province to tell it from Marienburg in West Prussia.
+c_jersika,Dvinsk,RUS,Vitebsk Governorate,,high,Daugavpils,LVA,Daugavpils County,,high,Latgale. Renamed from Dünaburg to Dvinsk in 1893.
+c_kokenois,Kokenhusen,RUS,Livonia Governorate,,medium,Madona,LVA,Madona County,,medium,"Koknese was in Riga county in 1929. Most of the area (Cesvaine) was in Madona county, created in 1925."
+c_talava,Wolmar,RUS,Livonia Governorate,,high,Valmiera,LVA,Valmiera County,,high,
+c_braslau,Braslav,RUS,Kovno Governorate,Governor-General of Vilna,high,Brasław,POL,Wilno Voivodeship,,medium,"Split in 1920: Brasław (over 60 percent) Polish, Utena Lithuanian. Brasław was in the Novo-Alexandrovsk district of Kovno Governorate in 1901."
+c_kernave,Vilna,RUS,Vilna Governorate,Governor-General of Vilna,high,Wilno,POL,Wilno Voivodeship,,medium,"Vilnius was under Poland in 1929, but Ukmergė and Kėdainiai (half of the county's area) were in Lithuania and had been in Kovno Governorate. The city decides, because it is the core of the dispute."
+c_kreva,Oshmyany,RUS,Vilna Governorate,Governor-General of Vilna,high,Oszmiana,POL,Wilno Voivodeship,,high,
+c_trakai,Kovno,RUS,Kovno Governorate,Governor-General of Vilna,medium,Kaunas,LTU,Kaunas County,,medium,Kaunas was the seat of the Lithuanian government in 1929. Trakai and Valkininkai were in Vilna Governorate and then under Poland.
+c_allenstein,Allenstein,DEU,Prussia - East Prussia,,high,Allenstein,DEU,Prussia - East Prussia,,high,Voted for East Prussia on 11 July 1920.
+c_angerburg,Lyck,DEU,Prussia - East Prussia,,high,Lyck,DEU,Prussia - East Prussia,,high,
+c_osterode,Osterode,DEU,Prussia - East Prussia,,medium,Osterode,DEU,Prussia - East Prussia,,medium,Deutsch Eylau and Löbau were in West Prussia in 1901. Lubawa (a third of the area) went to Poland in 1920.
+c_torun,Thorn,DEU,Prussia - West Prussia,,high,Toruń,POL,Pomeranian Voivodeship,,high,"Prussian in 1901, not Russian as in the mod."
+c_bartenstein,Insterburg,DEU,Prussia - East Prussia,,high,Insterburg,DEU,Prussia - East Prussia,,high,
+c_konigsberg,Königsberg,DEU,Prussia - East Prussia,,high,Königsberg,DEU,Prussia - East Prussia,,high,
+c_malbork,Marienburg,DEU,Prussia - West Prussia,,high,Marienburg,DEU,Prussia - East Prussia,,medium,Stayed German by the vote of 11 July 1920 and was attached to East Prussia. The Vistula delta barony (Weiksla) was in the Free City of Danzig.
+c_natangia,Wehlau,DEU,Prussia - East Prussia,,high,Wehlau,DEU,Prussia - East Prussia,,high,
+c_pogesania,Elbing,DEU,Prussia - West Prussia,,high,Elbing,DEU,Prussia - East Prussia,,high,"West Prussian until 1920, then in the East Prussian district of West Prussia."
+c_wormditt,Braunsberg,DEU,Prussia - East Prussia,,high,Braunsberg,DEU,Prussia - East Prussia,,high,
+c_medininkai,Vorny,RUS,Kovno Governorate,Governor-General of Vilna,medium,Varniai,LTU,Telšiai County,,medium,Medininkai is the old name of Varniai. Laukuva and Kražiai lay in neighbouring counties.
+c_memel,Memel,DEU,Prussia - East Prussia,,medium,Memel,LTU,Memel Territory,Governor Antanas Merkys; Directorate under Otto Kadgiehn,high,"Taurage and the eastern half were in Kovno Governorate in 1901 and in Tauragė county, Lithuania, in 1929. The port decides. In Lithuanian Klaipėda."
+c_palanga,Telshi,RUS,Kovno Governorate,Governor-General of Vilna,high,Telšiai,LTU,Telšiai County,,high,Palanga itself was in Courland until Latvia ceded it to Lithuania in 1921.
+c_raseiniai,Rossieny,RUS,Kovno Governorate,Governor-General of Vilna,high,Raseiniai,LTU,Raseiniai County,,high,
+c_scalovia,Tilsit,DEU,Prussia - East Prussia,,high,Tilsit,DEU,Prussia - East Prussia,,high,"German in both years, not Russian and Lithuanian as in the mod. The strip north of the Memel river belonged to the Memel Territory from 1920."
+c_siauliai,Shavli,RUS,Kovno Governorate,Governor-General of Vilna,high,Šiauliai,LTU,Šiauliai County,,high,
+c_mezotne,Mitau,RUS,Courland Governorate,,high,Jelgava,LVA,Jelgava County,,high,
+c_selpils,Illuxt,RUS,Courland Governorate,,medium,Ilūkste,LVA,Ilūkste County,,medium,Upper Courland. The western part (Sēlpils) belonged to Jēkabpils county in 1929.
+c_zemigalians,Doblen,RUS,Courland Governorate,,high,Dobele,LVA,Jelgava County,,high,"Tukums, to the north-west, had its own county."
+c_dainava,Olita,RUS,Vilna Governorate,Governor-General of Vilna,high,Alytus,LTU,Alytus County,,high,The Neman divided Vilna from Suwałki Governorate here in 1901.
+c_kimenava,Wilkowyszki,RUS,Suwałki Governorate,Governor-General of Warsaw,high,Vilkaviškis,LTU,Vilkaviškis County,,high,
+c_yatvyagi,Suwalki,RUS,Suwałki Governorate,Governor-General of Warsaw,high,Suwałki,POL,Białystok Voivodeship,,high,"Part of the Russian Kingdom of Poland in 1901, not German. Sejny lay on the Polish side of the 1920 line."
+c_cammin,Kolberg,DEU,Prussia - Pomerania,,high,Kolberg,DEU,Prussia - Pomerania,,high,"Despite its key this is Kolberg and Köslin, not Cammin."
+c_kolobrzeg,Cammin,DEU,Prussia - Pomerania,,high,Cammin,DEU,Prussia - Pomerania,,high,"Despite its key this is Wollin, Cammin and Treptow, not Kolberg."
+c_nowogard,Naugard,DEU,Prussia - Pomerania,,high,Naugard,DEU,Prussia - Pomerania,,high,
+c_szczecinek,Neustettin,DEU,Prussia - Pomerania,,high,Neustettin,DEU,Prussia - Pomerania,,high,
+c_mecklenburg,Wismar,DEU,Mecklenburg-Schwerin,Regent Duke John Albert (for Grand Duke Frederick Francis IV),high,Wismar,DEU,Mecklenburg-Schwerin,,high,"Wismar, Poel and Neukloster were held under a Swedish pledge of 1803. Sweden could redeem them from June 1903 and gave the right up that year."
+c_ratzeburg,Ratzeburg,DEU,Prussia - Schleswig-Holstein,,high,Ratzeburg,DEU,Prussia - Schleswig-Holstein,,high,Schönberg belonged to Mecklenburg-Strelitz.
+c_rostock,Rostock,DEU,Mecklenburg-Schwerin,Regent Duke John Albert (for Grand Duke Frederick Francis IV),high,Rostock,DEU,Mecklenburg-Schwerin,,high,
+c_schwerin,Schwerin,DEU,Mecklenburg-Schwerin,Regent Duke John Albert (for Grand Duke Frederick Francis IV),high,Schwerin,DEU,Mecklenburg-Schwerin,,high,
+c_werle,Güstrow,DEU,Mecklenburg-Schwerin,Regent Duke John Albert (for Grand Duke Frederick Francis IV),high,Güstrow,DEU,Mecklenburg-Schwerin,,high,Neubrandenburg and Neustrelitz (over 40 percent) were in Mecklenburg-Strelitz.
+c_berlin,Berlin,DEU,Prussia - Berlin,,high,Berlin,DEU,Prussia - Berlin,,high,Greater Berlin was formed in 1920. Oranienburg is in Brandenburg.
+c_brandenburg,Potsdam,DEU,Prussia - Brandenburg,,high,Potsdam,DEU,Prussia - Brandenburg,,high,
+c_havelberg,Havelberg,DEU,Prussia - Brandenburg,,high,Havelberg,DEU,Prussia - Brandenburg,,high,
+c_prenzlau,Prenzlau,DEU,Prussia - Brandenburg,,high,Prenzlau,DEU,Prussia - Brandenburg,,high,
+c_ruppin,Neuruppin,DEU,Prussia - Brandenburg,,high,Neuruppin,DEU,Prussia - Brandenburg,,high,
+c_berent,Schwetz,DEU,Prussia - West Prussia,,high,Świecie,POL,Pomeranian Voivodeship,,high,In the Polish Corridor from 1920.
+c_danzig,Danzig,DEU,Prussia - West Prussia,,high,Danzig,DZG,Free City of Danzig,Senate President Heinrich Sahm; League High Commissioner J. A. van Hamel,medium,"The Free City held Danzig and Zoppot. Gdynia (Oksywie) and Puck, over half of the area, were Polish. The city decides, but this leaves Poland without a coastal county."
+c_miastko,Konitz,DEU,Prussia - West Prussia,,high,Chojnice,POL,Pomeranian Voivodeship,,low,"Near-even split in 1920. Chojnice, the main town, and Raciąż went to Poland. Schlochau stayed in Germany (Posen-West Prussia)."
+c_tczew,Dirschau,DEU,Prussia - West Prussia,,high,Tczew,POL,Pomeranian Voivodeship,,high,In the Polish Corridor from 1920.
+c_landsberg,Landsberg,DEU,Prussia - Brandenburg,,high,Landsberg,DEU,Prussia - Brandenburg,,high,Landsberg an der Warthe.
+c_pila,Deutsch Krone,DEU,Prussia - West Prussia,,high,Schneidemühl,DEU,Prussia - Posen-West Prussia,,high,Schneidemühl was in Posen in 1901 and became capital of the rump province in 1922.
+c_pyrzyce,Stargard,DEU,Prussia - Pomerania,,high,Stargard,DEU,Prussia - Pomerania,,high,
+c_soldin,Küstrin,DEU,Prussia - Brandenburg,,high,Küstrin,DEU,Prussia - Brandenburg,,high,
+c_stettin,Stettin,DEU,Prussia - Pomerania,,high,Stettin,DEU,Prussia - Pomerania,,high,
+c_rugen,Rügen,DEU,Prussia - Pomerania,,high,Rügen,DEU,Prussia - Pomerania,,high,
+c_stralsund,Stralsund,DEU,Prussia - Pomerania,,high,Stralsund,DEU,Prussia - Pomerania,,high,
+c_wolgast,Wolgast,DEU,Prussia - Pomerania,,high,Wolgast,DEU,Prussia - Pomerania,,high,
+c_bialogarda,Lauenburg,DEU,Prussia - Pomerania,,high,Lauenburg,DEU,Prussia - Pomerania,,medium,"The eastern barony (Żarnowiec, Neustadt/Wejherowo) was West Prussian and went to Poland in 1920. Lauenburg stayed German."
+c_slawno,Schlawe,DEU,Prussia - Pomerania,,high,Schlawe,DEU,Prussia - Pomerania,,high,
+c_slupsk,Stolp,DEU,Prussia - Pomerania,,high,Stolp,DEU,Prussia - Pomerania,,high,
+c_boleslav,Reichenberg,AUH,Bohemia,,high,Liberec,CSK,Bohemia,,high,Liberec is the largest town. Mladá Boleslav (Jungbunzlau) gives the CK3 name.
+c_caslav,Czaslau,AUH,Bohemia,,high,Čáslav,CSK,Bohemia,,high,
+c_doudleby,Budweis,AUH,Bohemia,,high,České Budějovice,CSK,Bohemia,,high,
+c_hradec,Königgrätz,AUH,Bohemia,,high,Hradec Králové,CSK,Bohemia,,high,"CK3's Kladsko is Glatz, which was Prussian Silesia."
+c_litomerice,Leitmeritz,AUH,Bohemia,,high,Litoměřice,CSK,Bohemia,,high,Zittau is in Saxony.
+c_plzen,Pilsen,AUH,Bohemia,,high,Plzeň,CSK,Bohemia,,high,
+c_praha,Prague,AUH,Bohemia,,high,Prague,CSK,Bohemia,,high,
+c_zatec,Karlsbad,AUH,Bohemia,,high,Karlovy Vary,CSK,Bohemia,,high,Also covers Saaz (Žatec).
+c_brno,Brünn,AUH,Moravia,,high,Brno,CSK,Moravia-Silesia,,high,Moravia and Silesia were merged into one land on 1 December 1928.
+c_jihlava,Iglau,AUH,Moravia,,high,Jihlava,CSK,Moravia-Silesia,,high,
+c_olomouc,Olmütz,AUH,Moravia,,high,Olomouc,CSK,Moravia-Silesia,,high,
+c_opava,Troppau,AUH,Austrian Silesia,,high,Opava,CSK,Moravia-Silesia,,high,Capital of Austrian Silesia in 1901. Silesia lost its separate status on 1 December 1928.
+c_prerov,Prerau,AUH,Moravia,,high,Přerov,CSK,Moravia-Silesia,,high,
+c_znojmo,Znaim,AUH,Moravia,,high,Znojmo,CSK,Moravia-Silesia,,high,Feldsberg (Valtice) came from Lower Austria in 1920.
+c_belz,Belz,AUH,Galicia,,high,Bełz,POL,Lwów Voivodeship,,high,
+c_cherven,Kholm,RUS,Lublin Governorate,Governor-General of Warsaw,high,Chełm,POL,Lublin Voivodeship,,high,"Russian in 1901, not Austrian. The separate Kholm Governorate dates only from 1912."
+c_peremyshl,Przemysl,AUH,Galicia,,high,Przemyśl,POL,Lwów Voivodeship,,high,
+c_halych,Stanislau,AUH,Galicia,,high,Stanisławów,POL,Stanisławów Voivodeship,,high,"Covers Halicz, Sambor and Kolomea."
+c_lviv,Lemberg,AUH,Galicia,,high,Lwów,POL,Lwów Voivodeship,,high,
+c_terebovl,Tarnopol,AUH,Galicia,,high,Tarnopol,POL,Tarnopol Voivodeship,,high,"The eastern barony (Horodok, Russian Podolia) was Soviet in 1929."
+c_zaslavl,Dubno,RUS,Volhynia Governorate,Governor-General of Kiev,high,Dubno,POL,Volhynian Voivodeship,,medium,"Split by the 1921 Riga border: Dubno and Ostróg Polish (two thirds), Iziaslav in Soviet Ukraine."
+c_berestye,Brest-Litovsk,RUS,Grodno Governorate,Governor-General of Vilna,high,Brześć nad Bugiem,POL,Polesie Voivodeship,,high,
+c_dorohychyn,Kobrin,RUS,Grodno Governorate,Governor-General of Vilna,medium,Kobryń,POL,Polesie Voivodeship,,medium,"The western third (Biała) was in Siedlce Governorate, later Lublin Voivodeship."
+c_peresopnytsia,Rovno,RUS,Volhynia Governorate,Governor-General of Kiev,high,Równe,POL,Volhynian Voivodeship,,high,
+c_volodymyr,Lutsk,RUS,Volhynia Governorate,Governor-General of Kiev,high,Łuck,POL,Volhynian Voivodeship,,high,"Russian in 1901, not Austrian."
+c_dobrzynska,Dobrzyn,RUS,Płock Governorate,Governor-General of Warsaw,high,Dobrzyń,POL,Warsaw Voivodeship,,high,"Dobrzyń Land, with Lipno and Rypin."
+c_kujawy,Bromberg,DEU,Prussia - Posen,,medium,Bydgoszcz,POL,Poznań Voivodeship,,high,Bromberg and Inowrazlaw (three quarters of the area) were Prussian in 1901. Włocławek was in the Russian Warsaw Governorate.
+c_leczycka,Lodz,RUS,Piotrków Governorate,Governor-General of Warsaw,high,Łódź,POL,Łódź Voivodeship,,high,Łęczyca was in Kalisz Governorate.
+c_sieradzka,Piotrkow,RUS,Piotrków Governorate,Governor-General of Warsaw,high,Piotrków,POL,Łódź Voivodeship,,high,
+c_wielunska,Wielun,RUS,Kalisz Governorate,Governor-General of Warsaw,low,Wieluń,POL,Łódź Voivodeship,,high,"Wieluń was Russian. The western barony (Grabów, Kempen), slightly larger in area, was in Prussian Posen in 1901. The main town decides."
+c_krakowska,Cracow,AUH,Galicia,,medium,Kraków,POL,Kraków Voivodeship,,high,"Kraków was Austrian. Częstochowa, Dąbrowa and Jędrzejów (about 80 percent of the area) were in the Russian Piotrków and Kielce governorates in 1901. The main town decides."
+c_lubelska,Lublin,RUS,Lublin Governorate,Governor-General of Warsaw,high,Lublin,POL,Lublin Voivodeship,,high,"Russian in 1901, not Austrian as in the mod."
+c_radomska,Radom,RUS,Radom Governorate,Governor-General of Warsaw,high,Radom,POL,Kielce Voivodeship,,high,"Russian in 1901, not Austrian as in the mod."
+c_sacz,Neu-Sandec,AUH,Galicia,,high,Nowy Sącz,POL,Kraków Voivodeship,,high,"In 1901 the Morskie Oko boundary with Hungary in the Tatra was in dispute inside Austria-Hungary, settled in September 1902."
+c_sandomierska,Kielce,RUS,Kielce Governorate,Governor-General of Warsaw,high,Kielce,POL,Kielce Voivodeship,,high,"Sandomierz and Opatów were in Radom Governorate. Russian in 1901, not Austrian as in the mod."
+c_stezycka,Lukow,RUS,Siedlce Governorate,Governor-General of Warsaw,high,Łuków,POL,Lublin Voivodeship,,high,"Russian in 1901, not Austrian as in the mod."
+c_tarnowska,Tarnow,AUH,Galicia,,high,Tarnów,POL,Kraków Voivodeship,,high,
+c_breslau,Breslau,DEU,Prussia - Silesia,,high,Breslau,DEU,Prussia - Lower Silesia,,high,
+c_grunberg,Grünberg,DEU,Prussia - Silesia,,high,Grünberg,DEU,Prussia - Lower Silesia,,high,Crossen and Guben are in Brandenburg.
+c_legnica,Liegnitz,DEU,Prussia - Silesia,,high,Liegnitz,DEU,Prussia - Lower Silesia,,high,
+c_miliez,Oels,DEU,Prussia - Silesia,,high,Oels,DEU,Prussia - Lower Silesia,,high,
+c_przemkow,Hirschberg,DEU,Prussia - Silesia,,high,Hirschberg,DEU,Prussia - Lower Silesia,,high,"Main town of the Giant Mountains foreland, near Lähn (Wleń)."
+c_schweibus,Schwiebus,DEU,Prussia - Brandenburg,,high,Schwiebus,DEU,Prussia - Brandenburg,,high,Carolath and Beuthen an der Oder were in Silesia.
+c_sprottau,Sagan,DEU,Prussia - Silesia,,high,Sagan,DEU,Prussia - Lower Silesia,,high,
+c_czerska,Warsaw,RUS,Warsaw Governorate,Governor-General of Warsaw,high,Warsaw,POL,Warsaw Voivodeship,,high,The capital was a unit of its own beside Warsaw Voivodeship in 1929.
+c_gostyninska,Lowicz,RUS,Warsaw Governorate,Governor-General of Warsaw,high,Łowicz,POL,Warsaw Voivodeship,,high,
+c_lomzynska,Lomza,RUS,Łomża Governorate,Governor-General of Warsaw,high,Łomża,POL,Białystok Voivodeship,,high,"Polish in 1929, not Russian as in the mod."
+c_plocka,Plock,RUS,Płock Governorate,Governor-General of Warsaw,high,Płock,POL,Warsaw Voivodeship,,high,
+c_zakroczymska,Pultusk,RUS,Warsaw Governorate,Governor-General of Warsaw,high,Pułtusk,POL,Warsaw Voivodeship,,high,Pułtusk and Płońsk districts moved to Warsaw Governorate at the end of 1893. Różan and Nur stayed in Łomża.
+c_bethen,Beuthen,DEU,Prussia - Silesia,,high,Katowice,POL,Silesian Voivodeship,"Voivode Michał Grażyński; autonomous, with its own Sejm",medium,"Divided in 1921-1922. Beuthen town stayed German (Upper Silesia). Katowice, Królewska Huta, Tarnowskie Góry and Lubliniec went to Poland and have no other county on the map, so Poland gets it."
+c_brzeg,Brieg,DEU,Prussia - Silesia,,high,Brieg,DEU,Prussia - Lower Silesia,,high,German in both years. Ottmachau was in Upper Silesia.
+c_cieszyn,Teschen,AUH,Austrian Silesia,,high,Cieszyn,POL,Silesian Voivodeship,"Voivode Michał Grażyński; autonomous, with its own Sejm",medium,"Divided on 28 July 1920. The old town and Bielsko went to Poland, the left bank of the Olza to Czechoslovakia."
+c_nysa,Neisse,DEU,Prussia - Silesia,,high,Neisse,DEU,Prussia - Upper Silesia,,high,German in both years.
+c_opole,Oppeln,DEU,Prussia - Silesia,,high,Oppeln,DEU,Prussia - Upper Silesia,,high,German in both years.
+c_ratibor,Ratibor,DEU,Prussia - Silesia,,high,Ratibor,DEU,Prussia - Upper Silesia,,medium,Ratibor stayed German. Rybnik went to Poland in 1922.
+c_czarnkow,Czarnikau,DEU,Prussia - Posen,,high,Czarnków,POL,Poznań Voivodeship,,medium,"The Noteć was the border from 1920. The town is on the Polish bank, the land to the north stayed German."
+c_gnieznienska,Gnesen,DEU,Prussia - Posen,,medium,Gniezno,POL,Poznań Voivodeship,,high,Konin and Pyzdry were in the Russian Kalisz Governorate in 1901.
+c_kaliska,Kalisz,RUS,Kalisz Governorate,Governor-General of Warsaw,medium,Kalisz,POL,Łódź Voivodeship,,high,"Russian in 1901, not German as in the mod. Koźmin was in Prussian Posen."
+c_krajna,Nakel,DEU,Prussia - Posen,,high,Nakło,POL,Poznań Voivodeship,,medium,Flatow (Złotów) was in West Prussia and stayed German after 1920.
+c_lubusz,Frankfurt an der Oder,DEU,Prussia - Brandenburg,,high,Frankfurt an der Oder,DEU,Prussia - Brandenburg,,high,German in both years. The mod gives it to Poland in 1929.
+c_poznanska,Posen,DEU,Prussia - Posen,,high,Poznań,POL,Poznań Voivodeship,,high,Meseritz stayed German after 1920.
+c_wschowska,Lissa,DEU,Prussia - Posen,,high,Leszno,POL,Poznań Voivodeship,,medium,Fraustadt (Wschowa) stayed German after 1920.
+c_brene,Torgau,DEU,Prussia - Saxony,,high,Torgau,DEU,Prussia - Saxony,,high,
+c_juterbog,Jüterbog,DEU,Prussia - Brandenburg,,high,Jüterbog,DEU,Prussia - Brandenburg,,high,
+c_naumberg,Forst,DEU,Prussia - Brandenburg,,high,Forst,DEU,Prussia - Brandenburg,,high,"Lower Lusatia, with Sommerfeld. Not to be confused with c_naumburg."
+c_spreewald,Guben,DEU,Prussia - Brandenburg,,high,Guben,DEU,Prussia - Brandenburg,,high,
+c_wittenberg,Wittenberg,DEU,Prussia - Saxony,,high,Wittenberg,DEU,Prussia - Saxony,,high,
+c_cottbus,Cottbus,DEU,Prussia - Brandenburg,,high,Cottbus,DEU,Prussia - Brandenburg,,high,Kamenz is in Saxony.
+c_dresden,Dresden,DEU,Saxony,King Albert,high,Dresden,DEU,Saxony,,high,
+c_gorlitz,Görlitz,DEU,Prussia - Silesia,,high,Görlitz,DEU,Prussia - Lower Silesia,,high,Bautzen is in Saxony.
+c_meissen,Meissen,DEU,Saxony,King Albert,high,Meissen,DEU,Saxony,,high,
+c_naumburg,Naumburg,DEU,Prussia - Saxony,,high,Naumburg,DEU,Prussia - Saxony,,high,"Altenburg was the capital of Saxe-Altenburg, in Thuringia from 1920."
+c_osterland,Grimma,DEU,Saxony,King Albert,medium,Grimma,DEU,Saxony,,medium,Eilenburg was in the Prussian Province of Saxony.
+c_vogtland,Plauen,DEU,Saxony,King Albert,high,Plauen,DEU,Saxony,,high,"Gera was the capital of Reuss (younger line), in Thuringia from 1920. Eger (Cheb) is in Bohemia, Rehau in Bavaria."
+c_wolkenstein,Chemnitz,DEU,Saxony,King Albert,high,Chemnitz,DEU,Saxony,,high,Between Waldenburg and Wolkenstein.

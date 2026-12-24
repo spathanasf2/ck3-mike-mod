@@ -1,0 +1,427 @@
+county,name_1901,owner_1901,unit_1901,local_1901,conf_1901,name_1929,owner_1929,unit_1929,local_1929,conf_1929,note
+c_intarta,Makalle,ETH,Tigray,,medium,Makalle,ETH,Tigray,Ras Gugsa Araya (east Tigray),high,Main town Mekelle in Enderta. Qohaito and Matara on the northern edge belong to Eritrea (Akele Guzai) under the treaty of 10 July 1900. Governed by Menelik's appointees after Ras Mengesha submitted in 1899.
+c_serae,Asmara,ITA,Eritrea,,high,Asmara,ITA,Eritrea,,high,"Hamasien, Serae and Shimezana: Italian since 1889-1890, kept by the treaties of 1896 and 1900. Not Ethiopian on either date."
+c_tigre,Adowa,ETH,Tigray,,high,Adowa,ETH,Tigray,Ras Seyoum Mengesha (west Tigray),high,Adowa and Aksum. The southern bank of the Mareb stayed Ethiopian.
+c_bur,Zula,ITA,Eritrea,,high,Zula,ITA,Eritrea,,high,"Buri peninsula and Saho coast, Italian Eritrea."
+c_dahlak,Dahlak Archipelago,ITA,Eritrea,,high,Dahlak Archipelago,ITA,Eritrea,,high,Italian since 1885-1890.
+c_massawa,Massawa,ITA,Eritrea,,high,Massawa,ITA,Eritrea,,high,Occupied by Italy 5 February 1885. Capital moved to Asmara in 1897-1900.
+c_agaw_meder,Agaumeder,ETH,Gojjam,Negus Tekle Haymanot of Gojjam,medium,Dangila,ETH,Gojjam,Ras Hailu Tekle Haymanot,high,"Negus Tekle Haymanot died on 10 January 1901, nine days after the start. The Dinder baronies lie towards the Sudan border."
+c_gafat,Burye,ETH,Gojjam,Negus Tekle Haymanot of Gojjam,high,Burye,ETH,Gojjam,Ras Hailu Tekle Haymanot,high,West Gojjam. Same ruler cutoff as Debra Markos.
+c_gojjam,Debra Markos,ETH,Gojjam,Negus Tekle Haymanot of Gojjam,high,Debra Markos,ETH,Gojjam,Ras Hailu Tekle Haymanot,high,Tekle Haymanot was still alive on 1 January 1901 and died on 10 January.
+c_begemder,Debra Tabor,ETH,Begemder,,high,Debra Tabor,ETH,Begemder,Ras Gugsa Welle,high,Gugsa Welle held Begemder until his revolt and death in March 1930.
+c_dembiya,Gondar,ETH,Begemder,,high,Gondar,ETH,Begemder,Ras Gugsa Welle,high,
+c_semien,Simien,ETH,Begemder,,high,Simien,ETH,Begemder,Ras Gugsa Welle,medium,
+c_amhara,Dessie,ETH,Wollo,Ras Mikael of Wollo,high,Dessie,ETH,Wollo,,high,East Amhara barony is the Dessie area. An Oromo revolt was under way in Wollo in late 1928.
+c_angot,Magdala,ETH,Wollo,Ras Mikael of Wollo,medium,Magdala,ETH,Wollo,,medium,Highlands round Magdala and Gishen.
+c_hayq,Hayq,ETH,Wollo,Ras Mikael of Wollo,medium,Hayq,ETH,Wollo,,medium,The eastern half falls to the Afar lowlands.
+c_lasta,Lalibela,ETH,Wag and Lasta,,high,Lalibela,ETH,Wag and Lasta,,high,
+c_fetegar,Minjar,ETH,Shewa,,high,Minjar,ETH,Shewa,,high,South-east Shewa round Minjar and Adama.
+c_ifat,Ankober,ETH,Shewa,,high,Ankober,ETH,Shewa,,high,Old royal seat on the Ifat escarpment.
+c_showa,Addis Ababa,ETH,Shewa,Emperor Menelik II,high,Addis Ababa,ETH,Shewa,Empress Zewditu; Negus Tafari as regent,high,Capital since 1886-1892. Tafari was crowned negus in October 1928.
+c_waj,Zwai,ETH,Shewa,,high,Zwai,ETH,Shewa,,high,Lake Zwai and northern Gurage.
+c_dakkar,Jijiga,ETH,Harar,Ras Makonnen of Harar,medium,Jijiga,ETH,Harar,Fief of Negus Tafari,high,Jijiga fort held by Ethiopia and attacked by the Dervishes in March 1900. Aw Barre is just inside Ethiopia.
+c_fafan,Dagahbur,SOM,Ogaden (unadministered),Ogaden clans; Dervish raiding zone,low,Dagahbur,ETH,Harar,Ogaden clans,low,"Two of three baronies lie in the Fafan valley on the Ethiopian side of the 1897 line. The third, HARGEISA, was in British Somaliland on both dates. In 1901 Ethiopia only sent tribute columns from Harar."
+c_harar,Harar,ETH,Harar,Ras Makonnen of Harar,high,Harar,ETH,Harar,Fief of Negus Tafari,high,Conquered by Menelik in January 1887.
+c_hargaya,Fik,ETH,Harar,Ras Makonnen of Harar,low,Fik,ETH,Harar,,medium,"Lowlands south of Harar, loosely held. The CK3 name is not Hargeisa."
+c_afar,Sardo,ETH,Aussa,Sultan Muhammad Hanfare of Aussa,medium,Sardo,ETH,Aussa,Sultan of Aussa (Muhammad Yayyo),medium,Afar lowlands behind Assab. The Eritrean limit here was only defined in 1908.
+c_danakil,Danakil,ETH,Tigray,Afar sultans,medium,Danakil,ETH,Tigray,Afar sultans,medium,Lake Afrera and the Ragali. The frontier with Eritrea was undelimited until the convention of 16 May 1908.
+c_edd,Edd,ITA,Eritrea,,high,Edd,ITA,Eritrea,,high,Danakil coast of Eritrea.
+c_arusi,Ginir,ETH,Bale,,medium,Ginir,ETH,Bale,,high,Conquered between 1886 and 1891. Named from the garrison town in the southern half.
+c_dawaro,Asella,ETH,Arsi,,high,Asella,ETH,Arsi,,high,"Arsi highlands, conquered by 1886."
+c_gabal,Chercher,ETH,Harar,Ras Makonnen of Harar,high,Chercher,ETH,Harar,Fief of Negus Tafari,high,
+c_awssa,Aussa,ETH,Aussa,Sultan Muhammad Hanfare (Illalta),medium,Aussa,ETH,Aussa,Sultan Muhammad Yayyo,medium,Autonomous sultanate paying tribute to Ethiopia since the 1895-1896 campaign. Lists disagree on Yayyo's dates.
+c_sitti,Gildessa,ETH,Harar,Ras Makonnen of Harar,medium,Dire Dawa,ETH,Harar,Fief of Negus Tafari,medium,"Dire Dawa was founded with the railway in 1902, so the caravan stop Gildessa serves for 1901."
+c_busaso,Bender Cassim,ITA,Majeerteen Protectorate,Boqor Osman Mahamuud,medium,Bender Cassim,ITA,Italian Somaliland,,high,"Italian protectorate since 7 April 1889, ruled by the sultan in 1901. Annexed after the campaign of 1925-1927."
+c_mait,Las Khorai,GBR,British Somaliland,Warsangeli sultan Mahmud Ali Shire,medium,Erigavo,GBR,British Somaliland,,high,Treaty coast. Britain held no inland post here in 1901.
+c_makhir,Sheikh,GBR,British Somaliland,Isaaq clans,medium,Burao,GBR,British Somaliland,,high,Burao was the base of the first expedition against the Dervishes in May 1901.
+c_berbera,Berbera,GBR,British Somaliland,,high,Berbera,GBR,British Somaliland,,high,Capital. The interior was controlled only loosely in 1901.
+c_tadjoura,Tadjoura,FRA,French Somaliland,Sultan of Tadjoura,high,Tadjoura,FRA,French Somaliland,Sultan of Tadjoura,high,"Tadjoura and Obock were French, the northern barony ASSAB was Italian Eritrea. The colony's capital Djibouti lies just south of the county."
+c_zaila,Zeila,GBR,British Somaliland,,high,Zeila,GBR,British Somaliland,,high,The Ghoubet barony was French.
+c_baqlin,Sinkat,GBR,Anglo-Egyptian Sudan: Suakin Province,Hadendoa,high,Sinkat,GBR,Anglo-Egyptian Sudan: Red Sea Province,Hadendoa,medium,
+c_djarin,Barka,ITA,Eritrea,,medium,Barka,ITA,Eritrea,,medium,"Middle Khor Baraka, mostly inside Eritrea. The lower river belonged to the Sudan."
+c_kassala,Kassala,GBR,Anglo-Egyptian Sudan: Kassala Province,,high,Kassala,GBR,Anglo-Egyptian Sudan: Kassala Province,,high,Returned by Italy to Egypt in December 1897.
+c_qataa,Keren,ITA,Eritrea,,high,Keren,ITA,Eritrea,,high,"Bogos and Marya, Italian since 1889. Never part of the Sudan after that."
+c_showak,Gedaref,GBR,Anglo-Egyptian Sudan: Kassala Province,,high,Gedaref,GBR,Anglo-Egyptian Sudan: Kassala Province,,high,Claimed by Menelik in his 1891 circular. The upper Gash barony lies towards Eritrea.
+c_wolqayt,Wolkait,ETH,Begemder,,medium,Wolkait,ETH,Begemder,Ras Gugsa Welle,medium,"Wolkait and Wegera were Ethiopian. Wad Abu Nahl, the largest barony, was in the Sudan. Frontier not agreed before 15 May 1902."
+c_badi,Nakfa,ITA,Eritrea,,medium,Nakfa,ITA,Eritrea,,medium,Coast and Sahel between Massawa and Ras Kasar. The medieval port of Badi itself is just across the line in the Sudan.
+c_bazin,Tokar,GBR,Anglo-Egyptian Sudan: Suakin Province,,high,Tokar,GBR,Anglo-Egyptian Sudan: Red Sea Province,,high,
+c_suakin,Suakin,GBR,Anglo-Egyptian Sudan: Suakin Province,,high,Port Sudan,GBR,Anglo-Egyptian Sudan: Red Sea Province,,high,Suakin was put under the Sudan by the agreement of 10 July 1899. Port Sudan replaced it from 1909.
+c_allaqi,Allaqi,EGY,Egypt: Aswan Province,Ababda,medium,Allaqi,EGY,Egypt: Aswan Province,Ababda,medium,Mostly north of the 22nd parallel. The southern tip came near the 1902 administrative line.
+c_aydhab,Halaib,EGY,Egypt: Aswan Province,Bisharin,medium,Halaib,GBR,Anglo-Egyptian Sudan: Red Sea Province,Bisharin,medium,"North of 22 N, so Egyptian under the agreement of 19 January 1899. The administrative boundary of 4 November 1902 moved it to Sudanese administration, still so in 1929. Egypt stayed sovereign in law."
+c_naqis,Gebeit,GBR,Anglo-Egyptian Sudan: Suakin Province,Bisharin,medium,Gebeit,GBR,Anglo-Egyptian Sudan: Red Sea Province,Bisharin,medium,Gold district south of the 22nd parallel.
+c_wadi_amur,Wadi Amur,GBR,Anglo-Egyptian Sudan: Berber Province,Bisharin,medium,Musmar,GBR,Anglo-Egyptian Sudan: Berber Province,Bisharin,medium,Musmar is a station of the railway opened in 1905-1906.
+c_berta,Beni Shangul,ETH,Beni Shangul,Ras Demissew Nesibu; three sheikhdoms,medium,Asosa,ETH,Beni Shangul,Sheikh Khojali al-Hassan,medium,Conquered in 1898. A provisional British-Ethiopian line of 1899 already left the district to Ethiopia.
+c_damot,Ambo,ETH,Shewa,,high,Ambo,ETH,Shewa,,high,"Western Shewa, Jibat, Mecha and Horro."
+c_innarya,Jiren,ETH,Jimma,King Abba Jifar II of Jimma,high,Jimma,ETH,Jimma,King Abba Jifar II of Jimma,high,Internally autonomous and tributary until 1932. Limmu-Ennarea next door was directly held.
+c_wellega,Lekemti,ETH,Wellega,Kumsa Moroda (Leqa); Jote Tullu (Qellem),medium,Lekemti,ETH,Wellega,,high,
+c_gamo,Gamo,ETH,Gamo,,medium,Chencha,ETH,Gamo,,high,Conquered 1897-1898. The lower Omo was not governed.
+c_kaffa,Kaffa,ETH,Kaffa,Ras Wolde Giyorgis,high,Bonga,ETH,Kaffa,,high,Kingdom conquered in 1897.
+c_welamo,Walamo,ETH,Sidamo,,high,Soddu,ETH,Sidamo,,high,Kingdom of Wolayta conquered in 1894. Janjero is in the north of the county.
+c_burji,Yavello,ETH,Borana,,medium,Yavello,ETH,Borana,,high,Borana was occupied in 1897. The frontier with British East Africa was agreed in 1907.
+c_dara,Hagere Selam,ETH,Sidamo,Dejazmach Balcha Safo,medium,Hagere Selam,ETH,Sidamo,Dejazmach Birru Wolde Gabriel,medium,Balcha was removed after his march on the capital in February 1928.
+c_hadya,Hosaina,ETH,Shewa,,high,Hosaina,ETH,Shewa,,high,
+c_sharka,Kambata,ETH,Arsi,,medium,Shashamane,ETH,Arsi,,medium,
+c_alodia,Khartoum,GBR,Anglo-Egyptian Sudan: Khartoum Province,,high,Khartoum,GBR,Anglo-Egyptian Sudan: Khartoum Province,,high,Seat of the governor-general.
+c_eleila,Rufaa,GBR,Anglo-Egyptian Sudan: Gezira Province,,medium,Rufaa,GBR,Anglo-Egyptian Sudan: Blue Nile Province,,medium,East bank of the Blue Nile.
+c_gezira,Wad Medani,GBR,Anglo-Egyptian Sudan: Gezira Province,,medium,Wad Medani,GBR,Anglo-Egyptian Sudan: Blue Nile Province,,high,The Gezira province was renamed Blue Nile.
+c_naga,Butana,GBR,Anglo-Egyptian Sudan: Berber Province,,medium,Butana,GBR,Anglo-Egyptian Sudan: Berber Province,,medium,"Steppe between the Nile and the Atbara, shared with Khartoum and Kassala provinces."
+c_ushara,Omdurman,GBR,Anglo-Egyptian Sudan: Khartoum Province,,high,Omdurman,GBR,Anglo-Egyptian Sudan: Khartoum Province,,high,
+c_abwab,Shendi,GBR,Anglo-Egyptian Sudan: Berber Province,,high,Shendi,GBR,Anglo-Egyptian Sudan: Berber Province,,high,
+c_atbara,Berber,GBR,Anglo-Egyptian Sudan: Berber Province,,high,Atbara,GBR,Anglo-Egyptian Sudan: Berber Province,,high,Atbara grew as the railway headquarters after 1906.
+c_dongola,Dongola,GBR,Anglo-Egyptian Sudan: Dongola Province,,high,Dongola,GBR,Anglo-Egyptian Sudan: Dongola Province,,high,Reconquered in 1896.
+c_meroe,Merowe,GBR,Anglo-Egyptian Sudan: Dongola Province,,high,Merowe,GBR,Anglo-Egyptian Sudan: Dongola Province,,high,Province headquarters.
+c_sai,Delgo,GBR,Anglo-Egyptian Sudan: Halfa Province,,medium,Delgo,GBR,Anglo-Egyptian Sudan: Halfa Province,,medium,Mahas and Sukkot. The province line with Dongola moved over time.
+c_wadi_el-milk,Wadi el Milk,GBR,Anglo-Egyptian Sudan: Kordofan Province,Kababish,low,Wadi el Milk,GBR,Anglo-Egyptian Sudan: Kordofan Province,Kababish nazir Ali al-Tom,medium,Desert between Dongola and Kordofan.
+c_batn_al-hajar,Semna,GBR,Anglo-Egyptian Sudan: Halfa Province,,high,Semna,GBR,Anglo-Egyptian Sudan: Halfa Province,,high,
+c_faras,Wadi Halfa,GBR,Anglo-Egyptian Sudan: Halfa Province,,high,Wadi Halfa,GBR,Anglo-Egyptian Sudan: Halfa Province,,high,"Faras and Serra are inside the Halfa salient, moved to the Sudan by the order of 26 March 1899."
+c_kalabsha,Kalabsha,EGY,Egypt: Aswan Province,,high,Kalabsha,EGY,Egypt: Aswan Province,,high,Lower Nubia. Khedivate under British occupation in 1901.
+c_qasr_ibrim,Korosko,EGY,Egypt: Aswan Province,,high,Korosko,EGY,Egypt: Aswan Province,,high,
+c_qurta,Dakka,EGY,Egypt: Aswan Province,,high,Dakka,EGY,Egypt: Aswan Province,,high,"Lower Nubia, partly flooded by the Aswan dam after 1902."
+c_fazughli,Roseires,GBR,Anglo-Egyptian Sudan: Sennar Province,,medium,Roseires,GBR,Anglo-Egyptian Sudan: Fung Province,,medium,Frontier with Ethiopia not agreed until 15 May 1902.
+c_gumuz,Kurmuk,GBR,Anglo-Egyptian Sudan: Sennar Province,"Hill chiefs, hardly administered",low,Kurmuk,GBR,Anglo-Egyptian Sudan: Fung Province,,medium,West of Beni Shangul between the Blue Nile and the White Nile. Border unsettled in 1901.
+c_sennar,Sennar,GBR,Anglo-Egyptian Sudan: Sennar Province,,high,Singa,GBR,Anglo-Egyptian Sudan: Fung Province,,medium,Renk in the south belonged to the Upper Nile (Fashoda) district.
+c_tagali,Tegali,GBR,Anglo-Egyptian Sudan: Kordofan Province,Mek of Tegali,medium,Kosti,GBR,Anglo-Egyptian Sudan: White Nile Province,,medium,Kosti on the White Nile and the Tegali hills. Kosti was founded shortly after the reconquest.
+c_abu_hammad,Abu Hamed,GBR,Anglo-Egyptian Sudan: Berber Province,,high,Abu Hamed,GBR,Anglo-Egyptian Sudan: Berber Province,,high,
+c_kurgus,Kurgus,GBR,Anglo-Egyptian Sudan: Berber Province,,high,Kurgus,GBR,Anglo-Egyptian Sudan: Berber Province,,high,
+c_shamir,Shemkhiya,GBR,Anglo-Egyptian Sudan: Berber Province,,medium,Shemkhiya,GBR,Anglo-Egyptian Sudan: Berber Province,,medium,Fourth cataract country.
+c_barbacadle,Illig,ITA,Majeerteen Protectorate,Boqor Osman Mahamuud,medium,Eil,ITA,Italian Somaliland,,high,Nogal coast. It became the Dervish base only from 1904-1905.
+c_mudug,Mudug,ITA,Obbia Protectorate,Sultan Yusuf Ali Kenadid of Obbia,low,Mudug,ITA,Italian Somaliland,,high,"Inland Mudug, contested between Obbia, the Majeerteen and later the Dervishes."
+c_nugaal,Nugal Valley,SOM,Nugal (unadministered),Dervish movement of Muhammad Abdullah Hassan,medium,Las Anod,GBR,British Somaliland,,high,Inside the British protectorate on paper. In the winter of 1900-1901 the Dervishes moved between the Ogaden and the Nugal.
+c_ras_hafun,Hafun,ITA,Majeerteen Protectorate,Boqor Osman Mahamuud,medium,Hafun,ITA,Italian Somaliland,,high,Called Dante by the Italians in 1929.
+c_hiraab,Belet Uen,SOM,Hiraan (unadministered),Hawiye and Rahanweyn clans,medium,Belet Uen,ITA,Italian Somaliland,,high,Italian occupation of the middle Shabelle came in the 1910s and 1920s.
+c_hobyo,Obbia,ITA,Obbia Protectorate,Sultan Yusuf Ali Kenadid,medium,Obbia,ITA,Italian Somaliland,,high,Italian protectorate since February 1889. The sultanate was abolished in 1925.
+c_mareeg,El Bur,SOM,Hawiye country (unadministered),Hawiye clans,low,El Bur,ITA,Italian Somaliland,,high,Italy claimed the coast since 1889-1891 but held nothing here in 1901.
+c_mogadishu,Mogadishu,ITA,Benadir,Benadir Company; Geledi sultan at Afgooye,high,Mogadishu,ITA,Italian Somaliland,,high,"Port leased from Zanzibar, whose sultan stayed nominal sovereign until 1905. Company rule from 1900. No control inland in 1901."
+c_baydhabo,Baidoa,SOM,Rahanweyn country (unadministered),Rahanweyn clans,medium,Baidoa,ITA,Italian Somaliland,,high,Occupied by Italy in 1913.
+c_jilib,Brava,ITA,Benadir,Benadir Company,medium,Brava,ITA,Italian Somaliland,,high,Port of Brava. The left bank of the lower Juba inland was not controlled in 1901.
+c_jubba,Bardera,SOM,Middle Juba (unadministered),Bardera religious settlement,medium,Bardera,ITA,Italian Somaliland,,high,Italian residency from about 1905.
+c_luuq,Lugh,ITA,Benadir,Sultan of Lugh; agent Said Mohammed ben Saf,low,Lugh,ITA,Italian Somaliland,,high,Italian station founded in 1895. After April 1897 only a token post remained and Menelik claimed the town. The western part was British Jubaland until 1925.
+c_qalaafe,Kelafo,SOM,Upper Shabelle (unadministered),Ajuran and Shabelle chiefs,low,Kelafo,ETH,Harar,"Olol Dinle, sultan on the Shabelle",low,Main town Kelafo is on the Ethiopian side. The southern barony (Rahanweyn) fell to Italian Somaliland.
+c_bali,Goba,ETH,Bale,,medium,Goba,ETH,Bale,,high,
+c_sidamo,Liben,ETH,Borana,,low,Neghelli,ETH,Borana,,medium,"Conquered in 1897, thinly held. The southern strip reaches the Kenya line of 1907."
+c_el_waak,El Wak,NONE,"East Africa Protectorate, north (not occupied)",Gurreh and Boran,medium,Mandera,GBR,Kenya: Northern Frontier Province,,high,British sphere by treaty. The first posts in the north date from 1909-1912.
+c_fudalhi,Moyale,NONE,"East Africa Protectorate, north (not occupied)",Boran,medium,Moyale,GBR,Kenya: Northern Frontier Province,,high,Post opened in 1909. Britain and Ethiopia agreed a line only in 1907.
+c_lag_dera,Afmadu,SOM,Jubaland interior (in revolt),Ogaden sultan Ahmed Murgan,medium,Afmadu,ITA,Italian Somaliland,,medium,Ogaden Somalis killed Sub-Commissioner Jenner on 13 November 1900 and were in revolt. Afmadu went to Italy with Jubaland in 1925. The western third (Wajir side) stayed in Kenya.
+c_marsabit,Marsabit,NONE,"East Africa Protectorate, north (not occupied)",Rendille and Boran,high,Marsabit,GBR,Kenya: Northern Frontier Province,,high,Post opened in 1909.
+c_ganale,Dolo,SOM,Ganale Doria (unadministered),Somali clans,low,Dolo,ETH,Bale,Somali clans,low,Lower Ganale and Dolo. No Ethiopian garrison is documented for January 1901.
+c_gidaya,Imi,SOM,Ogaden (unadministered),Ogaden clans,low,Imi,ETH,Harar,Ogaden clans,low,"Upper Shabelle. Claimed by Ethiopia in 1897, exposed to raids rather than ruled in 1901."
+c_gode,Gode,SOM,Ogaden (unadministered),Ogaden clans; Dervish influence,low,Gode,ETH,Harar,Ogaden clans,low,Ethiopian by the 1897 and 1908 agreements but hardly administered before the 1930s.
+c_kilimanjaro,Moschi,DEU,German East Africa,Chagga chiefs,high,Moshi,GBR,Tanganyika Territory (mandate),Chagga chiefs,high,"German until 1916, British mandate from 1920-1922."
+c_kirinyaga,Machakos,GBR,East Africa Protectorate: Ukamba,Kamba and Kikuyu,medium,Nairobi,GBR,Kenya: Ukamba Province,,medium,British posts at Machakos and Nairobi. Mount Kenya itself was not occupied before 1902-1908. Nairobi is on the western edge.
+c_mto_galana,Tsavo,GBR,East Africa Protectorate: Ukamba,Kamba,high,Tsavo,GBR,Kenya: Ukamba Province,,high,"On the Uganda railway, which passed Tsavo in 1898."
+c_mto_tana,Tana River,GBR,East Africa Protectorate: Tanaland,Pokomo and Galla chiefs,low,Garissa,GBR,Kenya: Northern Frontier Province,,medium,British rule in 1901 did not go far up the river.
+c_taveta,Taveta,GBR,East Africa Protectorate: Ukamba,,high,Taveta,GBR,Kenya: Coast Province,,high,British side of the 1890 line.
+c_malindi,Malindi,GBR,East Africa Protectorate: Seyidie,Sultan of Zanzibar (nominal),high,Malindi,GBR,Kenya: Coast Province,Sultan of Zanzibar (nominal),high,
+c_mombasa,Mombasa,GBR,East Africa Protectorate: Seyidie,Sultan of Zanzibar (nominal),high,Mombasa,GBR,Kenya: Coast Province,Sultan of Zanzibar (nominal),high,Ten mile strip leased from Zanzibar.
+c_ewaso_ngiro,Lorian,SOM,Jubaland interior (in revolt),Ogaden and Boran clans,low,Lorian,GBR,Kenya: Northern Frontier Province,,medium,Dry country between the Tana and the lower Juba. The eastern barony Hoosingo went to Italy in 1925.
+c_lamu,Lamu,GBR,East Africa Protectorate: Tanaland,Sultan of Witu,high,Lamu,GBR,Kenya: Coast Province,,high,Coastal strip under nominal Zanzibari sovereignty.
+c_pate,Kismayu,GBR,East Africa Protectorate: Jubaland,Swahili and Herti notables,high,Chisimaio,ITA,Italian Somaliland,,high,"Ceded to Italy by the treaty of 15 July 1924, handed over in mid 1925, merged into Italian Somaliland in 1926. Pate and Kiunga stayed in Kenya."
+c_mrima,Pangani,DEU,German East Africa,,high,Pangani,GBR,Tanganyika Territory (mandate),,high,Kaole is Bagamoyo.
+c_pemba,Pemba,GBR,Zanzibar Protectorate,Sultan Hamoud bin Mohammed,high,Pemba,GBR,Zanzibar Protectorate,Sultan Khalifa bin Harub,high,
+c_tanga,Tanga,DEU,German East Africa,,high,Tanga,GBR,Tanganyika Territory (mandate),,high,Vumba Kuu lies on the British side of the border.
+c_zanzibar,Zanzibar,GBR,Zanzibar Protectorate,Sultan Hamoud bin Mohammed,high,Zanzibar,GBR,Zanzibar Protectorate,Sultan Khalifa bin Harub,high,British protectorate since 1890.
+c_aowin,Enchi,GBR,Gold Coast Colony,Chief of Aowin,medium,Enchi,GBR,Gold Coast Colony,Chief of Aowin,medium,"Aowin and Sefwi were British. SANWI (Krinjabo, Assinie), over a third of the county, was in the Ivory Coast."
+c_attie,Adzopé,FRA,French West Africa: Ivory Coast,"Attie villages, hardly controlled",low,Adzopé,FRA,French West Africa: Ivory Coast,,high,
+c_dabou,Bingerville,FRA,French West Africa: Ivory Coast,,high,Bingerville,FRA,French West Africa: Ivory Coast,,high,Capital from 1900 to 1934.
+c_adanse,Obuasi,GBR,Ashanti (occupied),Chief of Adansi,high,Obuasi,GBR,Ashanti,,high,Adansi. The southern baronies Assin and Manso were in the Gold Coast Colony.
+c_fante,Cape Coast,GBR,Gold Coast Colony,,high,Cape Coast,GBR,Gold Coast Colony,,high,
+c_kumasi,Kumasi,GBR,Ashanti (occupied),"Prempeh I in exile, British Resident",high,Kumasi,GBR,Ashanti,Prempeh I as Kumasihene,high,"The rising of 1900 had ended that autumn. Annexation was ordered on 26 September 1901, effective 1 January 1902. NOT an independent state on 1 January 1901."
+c_kwahu-akyem,Accra,GBR,Gold Coast Colony,,high,Accra,GBR,Gold Coast Colony,,high,
+c_wassa,Tarkwa,GBR,Gold Coast Colony,,high,Tarkwa,GBR,Gold Coast Colony,,high,
+c_begho,Wenchi,GBR,Ashanti (occupied),Chiefs of Wenchi and Banda,medium,Wenchi,GBR,Ashanti,Chiefs of Wenchi and Banda,high,British treaties of the 1890s. The French side began at Bonduku.
+c_bono,Kintampo,GBR,Northern Territories of the Gold Coast,,medium,Kintampo,GBR,Ashanti,,high,"Garrison town, moved from the Northern Territories to Ashanti in the 1900s."
+c_bonoso,Techiman,GBR,Ashanti (occupied),Chief of Techiman,medium,Sunyani,GBR,Ashanti,,high,
+c_upper_bono,Atebubu,GBR,Ashanti (occupied),Chief of Atebubu,high,Atebubu,GBR,Ashanti,Chief of Atebubu,high,Protectorate treaty of 1890.
+c_afram,Kwahu,GBR,Gold Coast Colony,Chief of Kwahu,high,Kwahu,GBR,Gold Coast Colony,Chief of Kwahu,high,"West bank of the Volta, never German."
+c_ewe,Lome,DEU,Togoland,,high,Lome,FRA,French Togoland (mandate),,medium,"Lome passed from British to French hands in October 1920. The other baronies were British in 1929 (Amedzofe and Wusuta in the mandate, KETA in the Gold Coast on both dates)."
+c_nanumba,Kete-Kratschi,DEU,Togoland,,high,Kete Krachi,GBR,British Togoland (mandate),,high,
+c_bonduku,Bondoukou,FRA,French West Africa: Ivory Coast,King of Gyaman,high,Bondoukou,FRA,French West Africa: Ivory Coast,King of Gyaman,high,
+c_ndenye,Zaranou,FRA,French West Africa: Ivory Coast,King of Indenie,high,Abengourou,FRA,French West Africa: Ivory Coast,King of Indenie,high,
+c_bussa,Bussa,GBR,Northern Nigeria Protectorate,Kings of Bussa and Kaiama,high,Bussa,GBR,Nigeria: Northern Provinces,King of Bussa,high,Left by France under the convention of 14 June 1898.
+c_djugu,Djougou,FRA,French West Africa: Dahomey,King of Djougou,high,Parakou,FRA,French West Africa: Dahomey,,high,
+c_ilesa,Okuta,GBR,Northern Nigeria Protectorate,Borgu chiefs,high,Okuta,GBR,Nigeria: Northern Provinces,Borgu chiefs,high,"This is Ilesha-Borgu, not the Yoruba town of Ilesha."
+c_ilo,Illo,GBR,Northern Nigeria Protectorate,Chief of Illo,high,Illo,GBR,Nigeria: Northern Provinces,,high,Left by France under the convention of 1898.
+c_nikki,Nikki,FRA,French West Africa: Dahomey,King of Nikki,high,Kandi,FRA,French West Africa: Dahomey,King of Nikki,high,Awarded to France in 1898.
+c_savalu,Savalou,FRA,French West Africa: Dahomey,,high,Savalou,FRA,French West Africa: Dahomey,,high,Kpessi in the west was in Togo.
+c_shabe,Savé,FRA,French West Africa: Dahomey,,high,Savé,FRA,French West Africa: Dahomey,,high,
+c_sokode,Sokodé,DEU,Togoland,Chief of Tchaoudjo,high,Sokodé,FRA,French Togoland (mandate),Chief of Tchaoudjo,high,
+c_todo,Atakpamé,DEU,Togoland,,high,Atakpamé,FRA,French Togoland (mandate),,high,
+c_bassa,Grand Bassa,LBR,Liberia: Grand Bassa County,,high,Grand Bassa,LBR,Liberia: Grand Bassa County,,high,NOT British on either date.
+c_man,Man,NONE,Dan country,Dan villages,medium,Man,FRA,French West Africa: Ivory Coast,,high,Post of Man founded in 1908.
+c_nuon,Ganta,NONE,"Mano, Gio and Guerze country",Village chiefs,medium,Ganta,LBR,Liberia: Central Province,,medium,"Claimed by Liberia, not governed in 1901. The Guerze part (Nzerekore) became French."
+c_gola,Monrovia,LBR,Liberia: Montserrado County,,medium,Monrovia,LBR,Liberia: Montserrado County,,high,The republic held the coast. The hinterland was free of it in 1901. NOT British on either date.
+c_kono,Kono,GBR,Sierra Leone,Kono chiefs,medium,Sefadu,GBR,Sierra Leone,,high,
+c_sherbro,Bonthe,GBR,Sierra Leone,,high,Bonthe,GBR,Sierra Leone,,high,
+c_boubo,Tiassalé,FRA,French West Africa: Ivory Coast,"Dida villages, hardly controlled",low,Tiassalé,FRA,French West Africa: Ivory Coast,,high,French post on the Bandama since 1893.
+c_dibri,Grand Lahou,FRA,French West Africa: Ivory Coast,,high,Grand Lahou,FRA,French West Africa: Ivory Coast,,high,
+c_kru,Sassandra,FRA,French West Africa: Ivory Coast,,high,Sassandra,FRA,French West Africa: Ivory Coast,,high,
+c_lobo,Daloa,NONE,Bete country,Bete villages,medium,Daloa,FRA,French West Africa: Ivory Coast,,high,Post of Daloa founded about 1905-1907.
+c_nalu,Boké,FRA,French West Africa: French Guinea,,high,Boké,FRA,French West Africa: French Guinea,,high,
+c_sanda,Freetown,GBR,Sierra Leone,,high,Freetown,GBR,Sierra Leone,,high,Colony with the Temne hinterland (protectorate since 1896).
+c_tamiso,Kindia,FRA,French West Africa: French Guinea,,high,Kindia,FRA,French West Africa: French Guinea,,high,
+c_temne,Konakry,FRA,French West Africa: French Guinea,,medium,Conakry,FRA,French West Africa: French Guinea,,medium,Benna and Kania were French. Tonko in the south-east was in Sierra Leone.
+c_kabarasana,Odienné,FRA,French West Africa: Ivory Coast,,high,Odienné,FRA,French West Africa: Ivory Coast,,high,Moved from French Sudan to the Ivory Coast in 1899.
+c_konyan,Beyla,FRA,French West Africa: French Guinea,,high,Beyla,FRA,French West Africa: French Guinea,,high,
+c_mau,Touba,FRA,French West Africa: Ivory Coast,,medium,Touba,FRA,French West Africa: Ivory Coast,,high,
+c_toma,Macenta,NONE,Toma country,Toma war chiefs,medium,Macenta,FRA,French West Africa: French Guinea,,high,Between the French posts and Liberia. French occupation came with the campaigns of 1905-1908.
+c_toro,Kérouané,FRA,French West Africa: French Guinea,,high,Kérouané,FRA,French West Africa: French Guinea,,high,Samory's old capital Bissandugu. Samory was captured in September 1898.
+c_grebo,Cape Palmas,LBR,Liberia: Maryland County,,high,Harper,LBR,Liberia: Maryland County,Grebo and Kru chiefs,high,NOT British on either date.
+c_wenyon,Tabou,FRA,French West Africa: Ivory Coast,,low,Tabou,FRA,French West Africa: Ivory Coast,,medium,French coast east of the Cavally under the treaty of 8 December 1892. The forest behind it was not occupied in 1901.
+c_daboya,Daboya,GBR,Northern Territories of the Gold Coast,,medium,Daboya,GBR,Northern Territories of the Gold Coast,,high,LEO in the north was French.
+c_dagomba,Yendi,DEU,Togoland,Ya Na Alasan of Dagbon,high,Yendi,GBR,British Togoland (mandate),Ya Na Abudulai II of Dagbon,high,"The treaty of 14 November 1899 split the neutral zone: Yendi to Germany, SALAGA and western Dagomba to Britain."
+c_gonja,Bole,GBR,Northern Territories of the Gold Coast,Gonja chiefs,high,Bole,GBR,Northern Territories of the Gold Coast,Gonja chiefs,high,
+c_kuisugu,Sansane-Mangu,DEU,Togoland,Chief of Mangu,medium,Sansane-Mangu,FRA,French Togoland (mandate),Chief of Mangu,medium,Northern Togo with the Kabre and Bassar lands. Perma in the east was in Dahomey.
+c_mamprusi,Gambaga,GBR,Northern Territories of the Gold Coast,Na of Mamprusi,high,Bawku,GBR,Northern Territories of the Gold Coast,Na of Mamprusi,high,"Gambaga was the British headquarters. The barony SANSANNE MANGO was German, then French."
+c_pendjari,Kouandé,FRA,French West Africa: Dahomey,King of Kouande,medium,Natitingou,FRA,French West Africa: Dahomey,,high,The Atakora was not subdued before 1917.
+c_po,Po,FRA,French West Africa: Second Military Territory,Gurunsi chiefs,medium,Po,FRA,French West Africa: Upper Volta,,high,
+c_wagadugu,Ouagadougou,FRA,French West Africa: Second Military Territory,Moro Naba Sigri,high,Ouagadougou,FRA,French West Africa: Upper Volta,Moro Naba Kom II,high,
+c_ibibo,Calabar,GBR,Southern Nigeria Protectorate,Obong of Calabar,high,Calabar,GBR,Nigeria: Southern Provinces,Obong of Calabar,high,Capital of Southern Nigeria. Bende and Arochukwu inland were not yet controlled.
+c_idoma,Idoma,NONE,Idoma and Cross River borderland,Village chiefs,low,Oturkpo,GBR,Nigeria: Northern Provinces,,medium,"In the British protectorates on paper, occupied only from about 1908. Abakaliki was in the Southern Provinces."
+c_igala,Idah,GBR,Southern Nigeria Protectorate,Ata of Igala,medium,Idah,GBR,Nigeria: Northern Provinces,Ata of Igala,high,
+c_igbo,Onitsha,GBR,Southern Nigeria Protectorate,,medium,Onitsha,GBR,Nigeria: Southern Provinces,,high,British on the river. The Igbo interior was entered with the Aro expedition of 1901-1902.
+c_ijaw,Bonny,GBR,Southern Nigeria Protectorate,King of Bonny,high,Port Harcourt,GBR,Nigeria: Southern Provinces,,high,Port Harcourt was founded in 1913 on Okrika land.
+c_bauchi,Bauchi,SOK,Bauchi emirate,Emir Umaru,high,Bauchi,GBR,Nigeria: Northern Provinces,Emir of Bauchi,high,Occupied in February 1902. The Jos plateau was never under Sokoto.
+c_keffi,Keffi,SOK,Zaria emirate,Emir of Keffi,high,Keffi,GBR,Nigeria: Northern Provinces,Emir of Keffi,high,Occupied in 1902.
+c_kwararafa,Wukari,GBR,Northern Nigeria Protectorate,Aku of Wukari; Emir of Muri,medium,Wukari,GBR,Nigeria: Northern Provinces,Aku of Wukari; Emir of Muri,high,"British Upper Benue headquarters at Ibi, inherited from the Niger Company. Muri nominally followed Sokoto."
+c_guwari,Kuta,SOK,Gwari country,Gwari chiefs under pressure from Kontagora,low,Minna,GBR,Nigeria: Northern Provinces,,high,British garrison at Wushishi near by.
+c_kyadya,Lokoja,GBR,Northern Nigeria Protectorate,,high,Lokoja,GBR,Nigeria: Northern Provinces,,high,"Seat of the high commissioner in 1900-1901, with Jebba."
+c_nupe,Bida,SOK,Nupe emirate,Etsu Abu Bakr,high,Bida,GBR,Nigeria: Northern Provinces,Etsu Nupe,high,Beaten by the Royal Niger Company in 1897 but hostile again. Occupied in February 1901.
+c_opanda,Koton Karifi,SOK,Benue emirates,Chief of Koton Karifi; Abuja,low,Abuja,GBR,Nigeria: Northern Provinces,Emir of Abuja,high,"Abuja, the independent Hausa Zazzau state, fell in August 1902."
+c_boron,Boron,NONE,Guro country,Guro villages,low,Zuénoula,FRA,French West Africa: Ivory Coast,,high,Guro land was occupied between about 1907 and 1912.
+c_kong,Kong,FRA,French West Africa: Ivory Coast,,high,Kong,FRA,French West Africa: Ivory Coast,,high,Destroyed by Samory in 1897. Moved from French Sudan to the Ivory Coast in 1899.
+c_leraba,Korhogo,FRA,French West Africa: Ivory Coast,Senufo chief Gbon Coulibaly,medium,Korhogo,FRA,French West Africa: Ivory Coast,Senufo chief Gbon Coulibaly,high,
+c_nzi,Bouaké,FRA,French West Africa: Ivory Coast,Baule chiefs in revolt,medium,Bouaké,FRA,French West Africa: Ivory Coast,,high,
+c_dyulaso,Bobo-Dioulasso,FRA,French West Africa: Second Military Territory,,high,Bobo-Dioulasso,FRA,French West Africa: Upper Volta,,high,Upper Volta was a separate colony from 1919 to 1932.
+c_lobi,Boromo,FRA,French West Africa: Second Military Territory,,medium,Boromo,FRA,French West Africa: Upper Volta,,high,The Lobi lands in the south were not subdued in 1901.
+c_loropeni,Banfora,FRA,French West Africa: Second Military Territory,"Lobi and Karaboro, hardly controlled",low,Banfora,FRA,French West Africa: Upper Volta,,high,
+c_wa,Bouna,FRA,French West Africa: Ivory Coast,King of Bouna,medium,Bouna,FRA,French West Africa: Ivory Coast,,medium,"A county cut by the Black Volta. WA itself, 30 per cent of the land, was British on both dates. Bouna, Kulango and the west bank were French."
+c_nyene,Tengréla,FRA,French West Africa: Ivory Coast,,medium,Tengréla,FRA,French West Africa: Ivory Coast,,medium,Folona in the north was in French Sudan.
+c_tyendugu,Manankoro,FRA,French West Africa: Upper Senegal and Middle Niger,,medium,Manankoro,FRA,French West Africa: French Sudan,,medium,
+c_worodugu,Séguéla,FRA,French West Africa: Ivory Coast,,medium,Séguéla,FRA,French West Africa: Ivory Coast,,high,
+c_benin,Benin City,GBR,Southern Nigeria Protectorate,No oba between 1897 and 1914,high,Benin City,GBR,Nigeria: Southern Provinces,Oba Eweka II,high,Captured in February 1897.
+c_edo,Warri,GBR,Southern Nigeria Protectorate,,medium,Warri,GBR,Nigeria: Southern Provinces,,high,"Itsekiri coast and northern Edo country, which was only partly controlled in 1901."
+c_abomey,Abomey,FRA,French West Africa: Dahomey,No king after the deposition of Agoli-agbo in 1900,high,Abomey,FRA,French West Africa: Dahomey,,high,With the port of Ouidah.
+c_ibadan,Ibadan,GBR,Lagos Colony and Protectorate,Bale of Ibadan; Egba government at Abeokuta,high,Ibadan,GBR,Nigeria: Southern Provinces,Bale of Ibadan; Alake of Abeokuta,high,Abeokuta was still autonomous by treaty until 1914.
+c_ifonyin,Badagry,GBR,Lagos Colony and Protectorate,,high,Badagry,GBR,Nigeria: Colony of Lagos,,high,
+c_ketu,Ketou,FRA,French West Africa: Dahomey,,medium,Ketou,FRA,French West Africa: Dahomey,,medium,"Ibarapa, the smaller eastern part, was British."
+c_ife,Ife,GBR,Lagos Colony and Protectorate,Ooni Adelekan Olubuse,high,Ife,GBR,Nigeria: Southern Provinces,Ooni Ademiluyi,high,
+c_ijebu,Lagos,GBR,Lagos Colony and Protectorate,Awujale of Ijebu,high,Lagos,GBR,Nigeria: Colony of Lagos,Awujale of Ijebu,high,"Named from the capital next to Ikorodu. Ijebu Ode was in the protectorate, later the Southern Provinces."
+c_owu,Oshogbo,GBR,Lagos Colony and Protectorate,Ataoja of Oshogbo,high,Oshogbo,GBR,Nigeria: Southern Provinces,Ataoja of Oshogbo,high,
+c_igana,Iseyin,GBR,Lagos Colony and Protectorate,Alafin of Oyo,high,Iseyin,GBR,Nigeria: Southern Provinces,Alafin of Oyo,high,
+c_igbomina,Ajasse,GBR,Northern Nigeria Protectorate,Emir of Ilorin,medium,Ajasse,GBR,Nigeria: Northern Provinces,Emir of Ilorin,high,
+c_ilorin,Ilorin,GBR,Northern Nigeria Protectorate,Emir Sulaymanu,high,Ilorin,GBR,Nigeria: Northern Provinces,Emir Abdulkadir,high,"Taken by the Niger Company in February 1897, so no longer free Sokoto land."
+c_oyo,Oyo,GBR,Lagos Colony and Protectorate,Alafin Adeyemi,high,Oyo,GBR,Nigeria: Southern Provinces,Alafin Ladigbolu,high,
+c_yagba,Kabba,GBR,Northern Nigeria Protectorate,,medium,Kabba,GBR,Nigeria: Northern Provinces,,medium,"Ekiti in the south-west was in the Lagos protectorate, later the Southern Provinces."
+c_dar-al-rih,Malha,DAR,Sultanate of Darfur,Sultan Ali Dinar; Meidob,medium,Malha,GBR,Anglo-Egyptian Sudan: Darfur Province,Meidob,medium,
+c_dar_al-said,Dara,DAR,Sultanate of Darfur,Sultan Ali Dinar,medium,Nyala,GBR,Anglo-Egyptian Sudan: Darfur Province,,high,Southern Darfur. Rizeigat and other Baggara resisted Ali Dinar.
+c_east_darfur,Umm Keddada,DAR,Sultanate of Darfur,Sultan Ali Dinar,medium,Umm Keddada,GBR,Anglo-Egyptian Sudan: Darfur Province,,high,
+c_el_fasher,El Fasher,DAR,Sultanate of Darfur,Sultan Ali Dinar,high,El Fasher,GBR,Anglo-Egyptian Sudan: Darfur Province,,high,Ali Dinar was tolerated by the Sudan government as a tributary. Conquered in 1916.
+c_kordofan,El Obeid,GBR,Anglo-Egyptian Sudan: Kordofan Province,,high,El Obeid,GBR,Anglo-Egyptian Sudan: Kordofan Province,,high,Reoccupied in December 1899.
+c_south_kordofan,Dilling,GBR,Anglo-Egyptian Sudan: Kordofan Province,"Nuba meks, hardly administered",low,Kadugli,GBR,Anglo-Egyptian Sudan: Kordofan Province,,medium,Nuba Mountains. A separate Nuba Mountains province was merged into Kordofan about 1928-1929 and the exact day is not confirmed.
+c_west_kordofan,Nahud,GBR,Anglo-Egyptian Sudan: Kordofan Province,Hamar and Humr nazirs,medium,En Nahud,GBR,Anglo-Egyptian Sudan: Kordofan Province,,high,Edge of the government zone facing Darfur in 1901.
+c_dar_sila,Goz Beida,WAD,Wadai tributaries,Sultan Muhammad Bakhit of Dar Sila,medium,Goz Beida,FRA,French Equatorial Africa: Chad,Sultan of Dar Sila,high,Dar Sila played off Wadai against Darfur. French from 1916.
+c_fellata,Melfi,NONE,Hadjerai hills and eastern Baguirmi,Local chiefs,low,Melfi,FRA,French Equatorial Africa: Chad,,high,Raided by Baguirmi and Wadai and ruled by neither.
+c_fitri,Fitri,WAD,Wadai tributaries,Bulala sultan of Yao,medium,Ati,FRA,French Equatorial Africa: Chad,Bulala sultan of Yao,high,
+c_ghazzal,Bokoro,WAD,Wadai marches,Kreda and Arab tribes,low,Bokoro,FRA,French Equatorial Africa: Chad,,high,"Lower Bahr el Ghazal, between Kanem, Baguirmi and Wadai."
+c_kadam,Mongo,WAD,Wadai marches,Hadjerai and Dadjo chiefs,low,Mongo,FRA,French Equatorial Africa: Chad,,high,Hill peoples only partly under Wadai.
+c_wadai,Abeshr,WAD,Wadai,Sultan Ibrahim,high,Abeshr,FRA,French Equatorial Africa: Chad,No sultan between 1912 and 1935,high,Ibrahim was overthrown in the civil war of early 1901 (some lists say 1900). French capture of Abeshr on 2 June 1909.
+c_ayn_farah,Kobbe,DAR,Sultanate of Darfur,Sultan Ali Dinar,medium,Kutum,GBR,Anglo-Egyptian Sudan: Darfur Province,,high,
+c_masalit,Dar Masalit,NONE,Dar Masalit (independent sultanate),Sultan Abbakr Ismail,medium,Geneina,GBR,Anglo-Egyptian Sudan: Darfur Province,Sultan Bahr al-Din (Andoka) of Dar Masalit,high,Independent between Darfur and Wadai in 1901. Ali Dinar attacked it only from about 1903. Kabkabiya in the east was Darfur's.
+c_qimr,Kulbus,NONE,Dar Qimr and Dar Tama (independent),Sultans of Qimr and Tama,low,Kulbus,GBR,Anglo-Egyptian Sudan: Darfur Province,Sultan of Dar Qimr,medium,The line of 1919-1924 left Qimr to the Sudan and TAMA to French Chad.
+c_gobir,Konni,NONE,Gobir and Konni,Sarkin Gobir at Tibiri,low,Birni Nkonni,FRA,French West Africa: Niger,Sarkin Gobir,high,"Hausa states free of Sokoto. The convention of 1898 put Konni in the British sphere, those of 1904 and 1906 gave it to France."
+c_tahoua,Tahoua,NONE,Ader,Iullemmeden Kel Dinnik,low,Tahoua,FRA,French West Africa: Niger,,high,Nominally in the French Third Military Territory. The date of the first permanent post is not confirmed.
+c_daura,Zinder,FRA,French West Africa: Third Military Territory,Sultan Ahmadu of Damagaram,medium,Zinder,FRA,French West Africa: Niger,Sultan of Zinder,high,Occupied on 30 July 1899. The town of DAURA itself was a Sokoto emirate in 1901 and in Nigeria in 1929. Zinder was Niger's capital until 1926.
+c_kano,Kano,SOK,Kano emirate,Emir Aliyu Babba,high,Kano,GBR,Nigeria: Northern Provinces,Emir Abdullahi Bayero,high,Taken by the British on 3 February 1903.
+c_rano,Rano,SOK,Kano emirate,Emir Aliyu Babba of Kano,high,Rano,GBR,Nigeria: Northern Provinces,Emir Abdullahi Bayero of Kano,high,
+c_kaduna,Birnin Gwari,SOK,Zaria emirate,Gwari and Hausa chiefs,medium,Kaduna,GBR,Nigeria: Northern Provinces,,high,Kaduna was founded in 1913 and was the seat of the Northern Provinces.
+c_katsina,Katsina,SOK,Katsina emirate,Emir Abu Bakr,high,Katsina,GBR,Nigeria: Northern Provinces,Emir Muhammadu Dikko,high,MARADI in the north was an independent Hausa state in 1901 and in French Niger in 1929.
+c_zaria,Zaria,SOK,Zaria emirate,Emir Kwassau,high,Zaria,GBR,Nigeria: Northern Provinces,Emir of Zaria,high,Occupied in 1902.
+c_kebbi,Birnin Kebbi,SOK,Gwandu emirate,Emir Bayaro of Gwandu; Kebbi king Ismaila at Argungu,medium,Birnin Kebbi,GBR,Nigeria: Northern Provinces,Emirs of Gwandu and Argungu,high,Argungu (old Kebbi) was independent of Sokoto and at war with it.
+c_sokoto,Sokoto,SOK,Sokoto,Sultan Abdurrahman,high,Sokoto,GBR,Nigeria: Northern Provinces,Sultan of Sokoto Muhammadu,high,Taken by the British in March 1903.
+c_yauri,Kontagora,SOK,Kontagora emirate,Ibrahim Nagwamatse,high,Kontagora,GBR,Nigeria: Northern Provinces,Emir Ibrahim Nagwamatse,high,"Captured by British troops at the end of January 1901, after the start date."
+c_bornu,Geidam,BRN,Bornu,Fadlallah bin Rabih,medium,Geidam,GBR,Nigeria: Northern Provinces,Shehu Umar Sanda Kura of Bornu,high,Fadlallah roamed Bornu with his army until he was killed at Gujba on 23 August 1901.
+c_garumele,Garumele,BRN,Bornu,Manga chiefs,low,Diffa,FRA,French West Africa: Niger,,high,"North bank of the Yobe, French sphere since 1890."
+c_munio,Nguru,BRN,Bornu,Galadima of Nguru,low,Nguru,GBR,Nigeria: Northern Provinces,,medium,The northern barony Munio was in the French sphere and in Niger in 1929.
+c_yau,Dikwa,BRN,Bornu,Shehu Garbai (French client); French column at Dikwa,low,Kukawa,GBR,Nigeria: Northern Provinces,Shehu Umar Sanda Kura of Bornu,high,"Fadlallah held Dikwa from 30 November to late December 1900 and a FRENCH column entered it on 31 December 1900, one day before the start. Dikwa was German from 1902 and in 1929 lay in the British Cameroons mandate."
+c_fika,Gombe,SOK,Gombe emirate,Emir Umaru of Gombe; Mallam Jibril Gaini,medium,Gombe,GBR,Nigeria: Northern Provinces,Emir of Gombe,high,Fika in the north followed Bornu. Jibril's rising at Burmi was put down in 1902.
+c_kagha,Maiduguri,BRN,Bornu,Fadlallah bin Rabih,medium,Maiduguri,GBR,Nigeria: Northern Provinces,Shehu Umar Sanda Kura of Bornu,high,Fadlallah burned Maiduguri in November 1900. New capital Yerwa from 1907.
+c_katagum,Katagum,SOK,Katagum emirate,Emir of Katagum,high,Azare,GBR,Nigeria: Northern Provinces,Emir of Katagum,high,
+c_jimi,Mao,SAN,Kanem,Alifa of Mao; Sanusi lodge of Bir Alali,medium,Mao,FRA,French Equatorial Africa: Chad,Alifa of Mao,high,Armed Sanusi beat off a French attack at Bir Alali on 9 November 1901 and lost it in January 1902. Wadai claimed overlordship.
+c_kanem,Nguigmi,SAN,Kanem and north shore of Lake Chad,Awlad Sulaiman allied with the Sanusi,low,Nguigmi,FRA,French West Africa: Niger,,high,The eastern part (Kanem) was in Chad in 1929.
+c_baguirmi,Fort-Lamy,FRA,Military Territory of Chad,Mbang Gaurang II of Baguirmi,high,Fort-Lamy,FRA,French Equatorial Africa: Chad,Mbang Abd al-Qadir of Baguirmi,high,French protectorate since 1897. Fort-Lamy was founded on 29 May 1900. Massenya was in ruins and the court lived at Chekna.
+c_banre,Logone-Birni,FRA,Military Territory of Chad (occupied),Kotoko sultan of Logone-Birni,low,Logone-Birni,FRA,French Cameroon (mandate),Kotoko sultan of Logone-Birni,high,"German sphere by the convention of 1894, but French troops held the Logone after Rabih's defeat until 1902."
+c_barma,Chekna,FRA,Military Territory of Chad,Mbang Gaurang II of Baguirmi,medium,Chekna,FRA,French Equatorial Africa: Chad,Mbang Abd al-Qadir of Baguirmi,high,
+c_kuku,Busso,FRA,Military Territory of Chad,,medium,Bousso,FRA,French Equatorial Africa: Chad,,high,On the French line of posts along the Chari.
+c_masa,Musgu,NONE,Logone plains,Musgu and Masa chiefs,medium,Bongor,FRA,French Equatorial Africa: Chad,,high,
+c_tumak,Fort-Archambault,FRA,Military Territory of Chad,,high,Fort-Archambault,FRA,French Equatorial Africa: Ubangi-Shari,,high,Founded in 1899. Under Ubangi-Shari from 1925 to 1936.
+c_dar_rashid,Boa,NONE,Lake Iro and middle Chari,Boa and Goula chiefs,low,Kyabé,FRA,French Equatorial Africa: Ubangi-Shari,,medium,The middle Chari was attached to Ubangi-Shari between 1925 and 1936.
+c_salamat,Salamat,WAD,Wadai,Aguid of the Salamat,medium,Am Timan,FRA,French Equatorial Africa: Chad,,high,
+c_diamare,Marua,SOK,Adamawa emirate,Lamidos of Marua and Mindif; Emir Zubayru,high,Maroua,FRA,French Cameroon (mandate),Lamido of Maroua,high,Taken by Germany in January 1902.
+c_garoua,Garua,SOK,Adamawa emirate,Emir Zubayru at Yola,high,Garoua,FRA,French Cameroon (mandate),Lamido of Garoua,high,In the German sphere. German troops arrived in late 1901.
+c_kera,Laï,NONE,Upper Logone,Local chiefs,medium,Moundou,FRA,French Equatorial Africa: Ubangi-Shari,,high,"Middle Logone, seat moved from Lai to Moundou in 1927 and attached to Ubangi-Shari at that time."
+c_kotoko,Kusseri,FRA,Military Territory of Chad (occupied),Kotoko sultan of Kusseri,medium,Fort-Foureau,FRA,French Cameroon (mandate),,high,Rabih was killed here on 22 April 1900. In the German sphere but held by France until 1902. Ngala went to Britain.
+c_wandala,Mora,BRN,Mandara sultanate,Sultan Umar Adjara of Mandara,low,Mora,FRA,French Cameroon (mandate),Sultan of Mandara,high,"Mandara had been overrun by Rabih. In the German sphere, not occupied before 1902. Bama belonged to Bornu."
+c_gabes,Gabes,FRA,Tunisia (protectorate),Bey Ali III,high,Gabes,FRA,Tunisia (protectorate),Bey Muhammad al-Habib,high,
+c_sfax,Sfax,FRA,Tunisia (protectorate),Bey Ali III,high,Sfax,FRA,Tunisia (protectorate),Bey Muhammad al-Habib,high,
+c_bir_amir,Dehibat,FRA,Tunisia (protectorate),Military territory of the south,medium,Dehibat,FRA,Tunisia (protectorate),Military territory of the south,high,"Southern Tunisia. Sinawin, the second barony, was Ottoman, then Italian. Frontier fixed only on 19 May 1910."
+c_ghadames,Ghadames,OTT,Vilayet of Tripoli,Ottoman kaimakam,high,Ghadames,ITA,Tripolitania,,high,Reoccupied by Italy in February 1924.
+c_qashtiliya,Tozeur,FRA,Tunisia (protectorate),Bey Ali III,high,Tozeur,FRA,Tunisia (protectorate),Bey Muhammad al-Habib,high,
+c_souf,El Oued,FRA,Algeria: Military Territories,,high,El Oued,FRA,Algeria: Southern Territories,,high,"Douz, the larger barony, was in Tunisia."
+c_kairwan,Kairouan,FRA,Tunisia (protectorate),Bey Ali III,high,Kairouan,FRA,Tunisia (protectorate),Bey Muhammad al-Habib,high,
+c_tabassa,Tebessa,FRA,Algeria: Department of Constantine,,high,Tebessa,FRA,Algeria: Department of Constantine,,high,
+c_west_qamuda,Gafsa,FRA,Tunisia (protectorate),Bey Ali III,high,Gafsa,FRA,Tunisia (protectorate),Bey Muhammad al-Habib,high,
+c_annaba,Bona,FRA,Algeria: Department of Constantine,,high,Bona,FRA,Algeria: Department of Constantine,,high,"French name Bone, with circumflex."
+c_constantine,Constantine,FRA,Algeria: Department of Constantine,,high,Constantine,FRA,Algeria: Department of Constantine,,high,
+c_labda,Misurata,OTT,Vilayet of Tripoli,,high,Misurata,ITA,Tripolitania,,high,Sanjak of Khoms in 1901. Reoccupied by Italy in 1922-1923.
+c_syrte,Sirte,OTT,Vilayet of Tripoli,,high,Sirte,ITA,Tripolitania,,high,"The gulf coast. Ajdabiya, the smallest barony, belonged to Benghazi and Cyrenaica."
+c_waddan,Sokna,OTT,Vilayet of Tripoli,Kaimakam of Sokna; Awlad Sulaiman,medium,Hun,ITA,Tripolitania,Military command of the Southern Territories,high,"Jufra oases, Fezzan sanjak in Ottoman times. Italian since the operations on the 29th parallel in January-March 1928."
+c_djerba,Djerba,FRA,Tunisia (protectorate),Bey Ali III,high,Djerba,FRA,Tunisia (protectorate),Bey Muhammad al-Habib,high,"With Zarzis and Ben Gardane, the frontier district towards Tripoli."
+c_jafara,Zuara,OTT,Vilayet of Tripoli,,high,Zuara,ITA,Tripolitania,,high,"Zuara, Nalut and the western Nafusa. NOT Tunisian on either date."
+c_tripolitana,Tripoli,OTT,Vilayet of Tripoli,Ottoman vali,high,Tripoli,ITA,Tripolitania,Governor Pietro Badoglio,high,Badoglio took over both colonies on 18 December 1928.
+c_mahdiya,Susa,FRA,Tunisia (protectorate),Bey Ali III,high,Sousse,FRA,Tunisia (protectorate),Bey Muhammad al-Habib,high,
+c_medjerda,Le Kef,FRA,Tunisia (protectorate),Bey Ali III,high,Le Kef,FRA,Tunisia (protectorate),Bey Muhammad al-Habib,high,
+c_satfura,Bizerta,FRA,Tunisia (protectorate),Bey Ali III,high,Bizerta,FRA,Tunisia (protectorate),Bey Muhammad al-Habib,high,
+c_tunis,Tunis,FRA,Tunisia (protectorate),Bey Ali III,high,Tunis,FRA,Tunisia (protectorate),Bey Muhammad al-Habib,high,Protectorate by the treaties of 1881 and 1883. The Porte never accepted it.
+c_amatlus,Akjoujt,NONE,"Inchiri, Emirate of Trarza",Moorish tribes,medium,Akjoujt,FRA,French West Africa: Mauritania,,high,
+c_azukki,Atar,NONE,Emirate of Adrar,Emir of Adrar,high,Atar,FRA,French West Africa: Mauritania,Emir Sidi Ahmed of Adrar,medium,Atar was occupied in January 1909. The Ijil salt flats in the north had no permanent post before the 1930s.
+c_wadan,Chinguetti,NONE,Emirate of Adrar,Emir of Adrar,high,Chinguetti,FRA,French West Africa: Mauritania,Emir Sidi Ahmed of Adrar,high,
+c_saoura,Beni Abbes,MAR,Saharan marches,Ksour with caids named by the sultan,low,Beni Abbes,FRA,Algeria: Southern Territories,,high,"France held only Igli, at the northern end of the valley, since April 1900. Beni Abbes followed in 1901. The county runs on into the empty Iguidi."
+c_taghaza,Taoudeni,NONE,Taoudeni salt mines,Caid of Taoudeni,medium,Taoudeni,FRA,French West Africa: French Sudan,Caid of Taoudeni,low,"First French visit in 1906. No permanent garrison in 1929, only escorted salt caravans."
+c_tamentit,In Salah,FRA,Algeria: Military Territories,,medium,In Salah,FRA,Algeria: Southern Territories,,high,"Tidikelt and the Tademait: In Salah taken around 1 January 1900, Aoulef in March 1900. The small barony Tamentit still belonged to unoccupied Touat."
+c_touat,Timmi,MAR,Saharan marches,Caid of Timmi captured in March 1900,low,Adrar,FRA,Algeria: Southern Territories,,high,"General Servière entered Adrar on 30 July 1900 without staying. A garrison came in January 1901, after the start date. Morocco accepted French rule on 20 July 1901."
+c_tindouf,Tindouf,NONE,Tajakant and Reguibat country,Reguibat,medium,Tindouf,NONE,Algerian-Moroccan marches (not occupied),Reguibat,high,French troops arrived in March 1934.
+c_tiris,Bir Moghrein,NONE,Tiris and northern Adrar nomads,Reguibat and Oulad Delim,high,Bir Moghrein,NONE,"Mauritania, far north (not occupied)",Reguibat,medium,Split by the Franco-Spanish line of 27 June 1900. Neither France nor Spain had a post here before 1934.
+c_zammour,Smara,NONE,Saguia el-Hamra,Sheikh Ma al-Aynayn at Smara,high,Smara,NONE,"Spanish Sahara, interior (not occupied)",Reguibat,medium,"Ma al-Aynayn had ties to the Moroccan sultan. Spain's title dates from 1904 and 1912, but it held only coastal posts until it took Smara in May 1934."
+c_canarias,Tenerife,ESP,Canary Islands Province,,high,Tenerife,ESP,Santa Cruz de Tenerife Province,,high,"The archipelago was one province until the decree of 21 September 1927. Gran Canaria, the second barony, went to the new province of Las Palmas."
+c_fuerteventura,Fuerteventura,ESP,Canary Islands Province,,high,Fuerteventura,ESP,Las Palmas Province,,high,With Lanzarote.
+c_madeira,Madeira,PRT,Funchal District,,high,Madeira,PRT,Funchal District,,high,Part of metropolitan Portugal.
+c_fes,Fez,MAR,Kingdom of Fez,Sultan Abd al-Aziz,high,Fez,FRA,French Protectorate of Morocco,,high,
+c_gharb,Rabat,MAR,Kingdom of Fez,Sultan Abd al-Aziz,high,Rabat,FRA,French Protectorate of Morocco,Sultan Sidi Mohammed ben Youssef,high,Seat of the protectorate since 1912. The young sultan had reigned since November 1927.
+c_meknes,Meknes,MAR,Kingdom of Fez,,high,Meknes,FRA,French Protectorate of Morocco,,high,
+c_muluya,Missour,MAR,Kingdom of Fez,Local caids,medium,Missour,FRA,French Protectorate of Morocco,,high,
+c_taza,Taza,MAR,Kingdom of Fez,Caid of Taza; Ghiata,high,Taza,FRA,French Protectorate of Morocco,,high,NADOR in the north was in the Spanish zone in 1929.
+c_asfi,Safi,MAR,Kingdom of Marrakesh,Caid Aissa ben Omar of the Abda,high,Safi,FRA,French Protectorate of Morocco,,high,
+c_fazaz,Settat,MAR,Kingdom of Marrakesh,Local caids; Zaian under Moha ou Hammou,medium,Settat,FRA,French Protectorate of Morocco,,high,
+c_marrakesh,Marrakesh,MAR,Kingdom of Marrakesh,Sultan Abd al-Aziz in residence,high,Marrakesh,FRA,French Protectorate of Morocco,Pasha Thami el Glaoui,high,
+c_tadla,Kasba Tadla,MAR,Kingdom of Marrakesh,Ait Ouirra under Moha ou Said,medium,Kasba Tadla,FRA,French Protectorate of Morocco,,medium,High valleys to the east were still unsubdued in 1929.
+c_tamasna,Casablanca,MAR,Kingdom of Marrakesh,Caids of the Shawiya and Dukkala,high,Casablanca,FRA,French Protectorate of Morocco,,high,
+c_tinmallal,Goundafa,MAR,Kingdom of Marrakesh,Caid Taieb el Goundafi,medium,Goundafa,FRA,French Protectorate of Morocco,Goundafi caids,medium,
+c_ceuta,Tetuan,MAR,Kingdom of Fez,Pasha of Tetuan,medium,Tetuan,ESP,Spanish Protectorate of Morocco,Khalifa Mulay Hassan ben el-Mehdi,high,"CEUTA town was a Spanish possession on both dates. Tetuan, the larger town, and Ghumara, over four fifths of the land, were Moroccan in 1901."
+c_melilla,Melilla,ESP,Spanish presidios of North Africa,Military governor,medium,Melilla,ESP,Spanish presidios of North Africa,Military governor,high,Chosen by main town. The countryside (Guelaya and Nekor) was Moroccan in 1901 and Spanish Protectorate in 1929. The Rif war ended in 1926-1927.
+c_tangiers,Tangier,MAR,Kingdom of Fez,Pasha; diplomatic corps,high,Larache,ESP,Spanish Protectorate of Morocco,Tangier International Zone in the north,medium,"Three of four baronies (Arcila, Alcazarquivir and the hinterland) were in the Spanish zone in 1929. TANGIER itself was an international zone under the statutes of 18 December 1923 and 25 July 1928, which no owner id covers."
+c_agadir,Agadir,MAR,Sus,Local caids,medium,Agadir,FRA,French Protectorate of Morocco,,high,
+c_draa,Draa,MAR,Tafilalt and Draa,Zawiya of Tamgrout; tribes,low,Draa,NONE,"Morocco, lower Draa (unsubdued)",Ait Atta and other tribes,medium,"Zagora, Akka and Tata were occupied between 1932 and 1934."
+c_ifni,Wad Nun,MAR,Sus,House of Iligh; caids of Wad Nun,low,Goulimine,NONE,"Morocco, Anti-Atlas (unsubdued)","Merebbi Rebbo, son of Ma al-Aynayn",medium,Unsubdued until February-March 1934. The Spanish title to IFNI (treaty of 1860) had not been taken up before April 1934.
+c_sous,Taroudant,MAR,Sus,Pasha of Taroudant,medium,Taroudant,FRA,French Protectorate of Morocco,,high,
+c_sijilmasa,Tafilalt,MAR,Tafilalt and Draa,Sultan's khalifa at Rissani,high,Tafilalt,NONE,"Morocco, Tafilalt (unsubdued)",Belkacem Ngadi,medium,France withdrew in 1918 and retook the oasis on 15 January 1932.
+c_tudgha,Ouarzazate,MAR,Tafilalt and Draa,Glaoui caid Madani of Telouet,medium,Ouarzazate,FRA,French Protectorate of Morocco,Caid Hammou el Glaoui of Telouet,medium,Held for France through the Glaoui family. The eastern Todgha was still contested.
+c_ziz,Bou Denib,MAR,Tafilalt and Draa,Local ksour,medium,Bou Denib,FRA,French Protectorate of Morocco,Region of Bou Denib,medium,French post since 1908.
+c_air,Agadez,NONE,Sultanate of Agadez,Sultan Ibrahim ed-Dasuqi; Kel Ewey,medium,Agadez,FRA,French West Africa: Niger,Sultan of Agadez,high,Crossed by the Foureau-Lamy mission in 1899. French troops came in 1904 and stayed from 1906.
+c_takkeda,In Gall,NONE,Sultanate of Agadez,Kel Ewey and Iullemmeden,medium,In Gall,FRA,French West Africa: Niger,Sultan of Agadez,high,
+c_germa,Sebha,OTT,Vilayet of Tripoli,Mutasarrif of Fezzan,high,Sebha,NONE,Fezzan (outside Italian control),Seif en-Nasr brothers and other rebel chiefs,high,"Italian troops entered Brak on 5 December and Sebha on 14 December 1929, after the start date."
+c_murzuk,Murzuk,OTT,Vilayet of Tripoli,Mutasarrif of Fezzan,high,Murzuk,NONE,Fezzan (outside Italian control),Rebel chiefs from Tripolitania,high,Taken by Italy in January 1930. Sanusi rule there had ended in the early 1920s.
+c_zawila,Zuila,OTT,Vilayet of Tripoli,Mutasarrif of Fezzan,high,Zuila,NONE,Fezzan (outside Italian control),Seif en-Nasr brothers (Awlad Sulaiman),medium,"The northern barony Zella was Italian from February 1928, Zuila only from the winter of 1929-1930."
+c_djanet,Ahaggar,NONE,Kel Ahaggar and Kel Ajjer Tuareg,Amenokal of the Ahaggar (disputed),high,Tamanrasset,FRA,Algeria: Southern Territories,Amenokal Akhamouk ag Ihemma,high,The Ahaggar was beaten at Tit in May 1902. Djanet was occupied in 1911 and again after the war of 1916-1920.
+c_ghat,Ghat,OTT,Vilayet of Tripoli,Kaimakam; Ajjer Tuareg,medium,Ghat,NONE,Fezzan (outside Italian control),Ajjer Tuareg and Fezzani chiefs,medium,Ottoman garrison since 1875. Italy left in 1914-1915 and came back only in early 1930. Recognised as Italian by France in September 1919.
+c_bilma,Bilma,NONE,Kawar oases,Mai of Kawar,medium,Bilma,FRA,French West Africa: Niger,,high,French from 1906. No Ottoman garrison is known in 1901.
+c_dirku,Dirku,NONE,Kawar oases,Mai of Kawar,medium,Dirku,FRA,French West Africa: Niger,,high,
+c_djado,Djado,NONE,Djado and Tummo,Teda and Kanuri notables,medium,Djado,FRA,French West Africa: Niger,,medium,France offered Djado to Italy in the draft of 21 December 1928. The offer was pending on the start date.
+c_tadmekka,Kidal,NONE,Iforas Tuareg,,medium,Kidal,FRA,French West Africa: French Sudan,Amenokal of the Iforas,high,Post of Kidal founded in 1908.
+c_tessalit,Tessalit,NONE,Iforas Tuareg,,medium,Tessalit,FRA,French West Africa: French Sudan,Amenokal of the Iforas,high,Submission came after 1903.
+c_ain_galakka,Ain Galakka,SAN,Borku,Muhammad al-Mahdi as-Sanusi at Gouro,medium,Faya,FRA,French Equatorial Africa: Chad,,high,"Sanusi lodges. The head of the order lived at Gouro, near by, until he died there in mid 1902. French since November 1913."
+c_bodele,Koro Toro,SAN,Borku and Bahr el Ghazal,Awlad Sulaiman and Sanusi agents,low,Koro Toro,FRA,French Equatorial Africa: Chad,,high,
+c_tibesti,Bardai,NONE,Tibesti,Derde Chai Bogar-mi of the Teda,medium,Bardai,NONE,"Tibesti (French title, not occupied)",Derde Chai Bogar-mi of the Teda,high,French troops left in August 1916 and returned only in 1929-1930. Moved from French West to Equatorial Africa about 1930.
+c_algier,Algiers,FRA,Algeria: Department of Algiers,,high,Algiers,FRA,Algeria: Department of Algiers,,high,
+c_tanas,Miliana,FRA,Algeria: Department of Algiers,,high,Miliana,FRA,Algeria: Department of Algiers,,high,
+c_bejaia,Bougie,FRA,Algeria: Department of Constantine,,high,Bougie,FRA,Algeria: Department of Constantine,,high,
+c_satif,Setif,FRA,Algeria: Department of Constantine,,high,Setif,FRA,Algeria: Department of Constantine,,high,
+c_arigh,Touggourt,FRA,Algeria: Military Territories,,high,Touggourt,FRA,Algeria: Southern Territories,,high,
+c_ghardaia,Ghardaia,FRA,Algeria: Military Territories,,high,Ghardaia,FRA,Algeria: Southern Territories,,high,"Mzab annexed in 1882, El Golea in 1891."
+c_laghwat,Laghouat,FRA,Algeria: Military Territories,,high,Laghouat,FRA,Algeria: Southern Territories,,high,
+c_wargla,Ouargla,FRA,Algeria: Military Territories,,high,Ouargla,FRA,Algeria: Southern Territories,,high,
+c_ashir,Bou Saada,FRA,Algeria: Department of Algiers,,high,Bou Saada,FRA,Algeria: Department of Algiers,,high,
+c_figuig,Ain Sefra,FRA,Algeria: Military Territories,,medium,Ain Sefra,FRA,Algeria: Southern Territories,,medium,"Ain Sefra and Mecheria are Algerian under the treaty of 1845. The oasis of FIGUIG was Moroccan, in 1901 under a Moroccan amel and in 1929 in the French protectorate."
+c_tahert,Tiaret,FRA,Algeria: Department of Oran,,high,Tiaret,FRA,Algeria: Department of Oran,,high,
+c_yalala,Relizane,FRA,Algeria: Department of Oran,,high,Relizane,FRA,Algeria: Department of Oran,,high,
+c_hunyan,Nemours,FRA,Algeria: Department of Oran,,high,Nemours,FRA,Algeria: Department of Oran,,high,East of the 1845 line that starts at the Kiss.
+c_orania,Oran,FRA,Algeria: Department of Oran,,high,Oran,FRA,Algeria: Department of Oran,,high,
+c_tlemcen,Tlemcen,FRA,Algeria: Department of Oran,,high,Tlemcen,FRA,Algeria: Department of Oran,,high,
+c_wajda,Ujda,MAR,Kingdom of Fez,Amel of Ujda,high,Oujda,FRA,French Protectorate of Morocco,,high,Moroccan by the treaty of 1845. Occupied by France in March 1907.
+c_bilizma,Batna,FRA,Algeria: Department of Constantine,,high,Batna,FRA,Algeria: Department of Constantine,,high,
+c_biskra,Biskra,FRA,Algeria: Department of Constantine,,high,Biskra,FRA,Algeria: Department of Constantine,,medium,"On the edge of the Touggourt territory, which covered the steppe to the south."
+c_hodna,Msila,FRA,Algeria: Department of Constantine,,high,Msila,FRA,Algeria: Department of Constantine,,high,
+c_guidimaka,Guidimaka,FRA,French West Africa: Senegal,,medium,Sélibaby,FRA,French West Africa: Mauritania,,high,Right bank of the Senegal annexed to Bakel cercle about 1890.
+c_kingui,Nioro,FRA,French West Africa: Upper Senegal and Middle Niger,,high,Nioro,FRA,French West Africa: French Sudan,,high,
+c_yelimane,Yélimané,FRA,French West Africa: Upper Senegal and Middle Niger,,high,Yélimané,FRA,French West Africa: French Sudan,,high,
+c_kaarta,Kaarta,FRA,French West Africa: Upper Senegal and Middle Niger,,high,Kaarta,FRA,French West Africa: French Sudan,,high,
+c_kaniaga,Bakhounou,FRA,French West Africa: Upper Senegal and Middle Niger,,medium,Bakhounou,FRA,French West Africa: French Sudan,,high,
+c_kita,Kita,FRA,French West Africa: Upper Senegal and Middle Niger,,high,Kita,FRA,French West Africa: French Sudan,,high,
+c_soso,Banamba,FRA,French West Africa: Upper Senegal and Middle Niger,,high,Banamba,FRA,French West Africa: French Sudan,,high,
+c_kouga,Goundam,FRA,French West Africa: First Military Territory,Tuareg and Kunta chiefs,high,Goundam,FRA,French West Africa: French Sudan,,high,
+c_massina,Macina,FRA,French West Africa: Upper Senegal and Middle Niger,,medium,Macina,FRA,French West Africa: French Sudan,,high,Dia and the inner delta.
+c_mema,Sokolo,FRA,French West Africa: Upper Senegal and Middle Niger,,medium,Sokolo,FRA,French West Africa: French Sudan,,high,
+c_hodh,El Hodh,NONE,Hodh Moors,Oulad Nacer and Mechdouf,medium,Aïoun el Atrouss,FRA,French West Africa: French Sudan,,medium,The Hodh was part of French Sudan until the decree of 5 July 1944. Tamchekett in the north-west was in Mauritania.
+c_tagant,Tagant,NONE,Emirate of Tagant,Emir Bakkar ould Soueid Ahmed,high,Tidjikja,FRA,French West Africa: Mauritania,,high,Occupied in 1905.
+c_tichitt,Tichitt,NONE,Emirate of Tagant,Oulad Bella and Masna,medium,Tichitt,FRA,French West Africa: Mauritania,,high,
+c_awkar,Goumbou,FRA,French West Africa: Upper Senegal and Middle Niger,,medium,Nara,FRA,French West Africa: French Sudan,,high,The northern desert part was under Moorish tribes in 1901.
+c_masin,Timbedra,NONE,Hodh Moors,Mechdouf chief,medium,Timbedra,FRA,French West Africa: French Sudan,,high,Moved to Mauritania only in 1944.
+c_walata,Oualata,NONE,Hodh Moors,Walata notables; Mechdouf,medium,Oualata,FRA,French West Africa: French Sudan,,high,French post from 1912. Moved to Mauritania only in 1944.
+c_biun,Diapaga,FRA,French West Africa: Dahomey,Gurma chiefs,medium,Diapaga,FRA,French West Africa: Upper Volta,Gurma chiefs,high,Botou canton was given to Dahomey in October 1899.
+c_bura,Téra,FRA,French West Africa: First Military Territory,Songhay and Fulbe chiefs,low,Téra,FRA,French West Africa: Niger,,medium,Moved from Upper Volta to Niger with part of Dori cercle at the end of 1926.
+c_gurma,Fada Ngourma,FRA,French West Africa: Dahomey,King Batchande of Gurma,medium,Fada Ngourma,FRA,French West Africa: Upper Volta,King of Gurma,high,Administered from Dahomey until 1907.
+c_say,Say,FRA,French West Africa: Dahomey,,medium,Say,FRA,French West Africa: Niger,,high,The decree of 17 October 1899 gave Say to Dahomey. It was in Upper Volta from 1919 and moved to Niger at the end of 1926.
+c_kurumba,Aribinda,FRA,French West Africa: First Military Territory,Kurumba and Tuareg chiefs,medium,Aribinda,FRA,French West Africa: Upper Volta,,medium,
+c_oudalan,Dori,FRA,French West Africa: First Military Territory,Emir of Liptako,high,Dori,FRA,French West Africa: Upper Volta,Emir of Liptako,high,
+c_upper_gurma,Hombori,FRA,French West Africa: First Military Territory,Tuareg and Songhay chiefs,medium,Hombori,FRA,French West Africa: French Sudan,,high,
+c_bandiagara,Bandiagara,FRA,French West Africa: First Military Territory,Aguibou Tall of Macina,high,Bandiagara,FRA,French West Africa: French Sudan,,high,Protected kingdom under Aguibou until the end of 1902.
+c_gondo,Douentza,FRA,French West Africa: First Military Territory,Aguibou Tall of Macina,high,Douentza,FRA,French West Africa: French Sudan,,high,
+c_seno,Bankass,FRA,French West Africa: First Military Territory,Aguibou Tall of Macina,medium,Bankass,FRA,French West Africa: French Sudan,,high,
+c_yatenga,Ouahigouya,FRA,French West Africa: First Military Territory,Yatenga Naba,high,Ouahigouya,FRA,French West Africa: Upper Volta,Yatenga Naba,high,Listed under the first (northern) territory by the decree of 17 October 1899.
+c_bena,Koury,FRA,French West Africa: Second Military Territory,Bobo and Marka villages,medium,Nouna,FRA,French West Africa: Upper Volta,,high,
+c_sikasso,Sikasso,FRA,French West Africa: Second Military Territory,,high,Sikasso,FRA,French West Africa: French Sudan,,high,Stormed on 1 May 1898.
+c_bindugu,San,FRA,French West Africa: Second Military Territory,,high,San,FRA,French West Africa: French Sudan,,high,
+c_dodugu,Segou,FRA,French West Africa: Upper Senegal and Middle Niger,,high,Segou,FRA,French West Africa: French Sudan,,high,The French Sudan colony was broken up on 17 October 1899. These cercles were attached to Senegal.
+c_jenne,Djenné,FRA,French West Africa: Upper Senegal and Middle Niger,,high,Mopti,FRA,French West Africa: French Sudan,,high,
+c_kurmina,Saraféré,FRA,French West Africa: First Military Territory,,medium,Niafunké,FRA,French West Africa: French Sudan,,high,
+c_jara,Kiang,GBR,Gambia,Fodi Kabba's followers,medium,Kiang,GBR,Gambia,,medium,Two travelling commissioners were killed at Sankandi in June 1900. The British punitive column came only in January 1901. Pakao in the south was French.
+c_kaabu,Gabú,PRT,Portuguese Guinea,Fula chiefs,low,Gabú,PRT,Portuguese Guinea,,high,Portuguese by the convention of 1886. Real control came with the campaigns of 1913-1915.
+c_geba,Geba,PRT,Portuguese Guinea,,medium,Bafatá,PRT,Portuguese Guinea,,high,
+c_jame,Bathurst,GBR,Gambia,,high,Bathurst,GBR,Gambia,,high,"Kombo with the capital. Fogny and the Bainuk lands to the south, over half of the county, were French Casamance."
+c_kasa,Bissau,PRT,Portuguese Guinea,Pepel chiefs,high,Bissau,PRT,Portuguese Guinea,,high,Fort and port. The official capital was Bolama until 1941.
+c_niomi,Barra,GBR,Gambia,,high,Barra,GBR,Gambia,,high,"North bank, Niumi and Baddibu."
+c_saalum,Kaolack,FRA,French West Africa: Senegal,Bur of Saloum,high,Kaolack,FRA,French West Africa: Senegal,Bur of Saloum,high,
+c_wuli,Fattatenda,GBR,Gambia,Wuli and Kantora chiefs,medium,Basse,GBR,Gambia,,medium,Upper river. Parts of Wuli and Niani were in Senegal.
+c_bambuk,Kayes,FRA,French West Africa: Upper Senegal and Middle Niger,,high,Kayes,FRA,French West Africa: French Sudan,,high,Seat of the delegate for Upper Senegal and Middle Niger in 1901.
+c_bundu,Bundu,FRA,French West Africa: Senegal,,high,Tambacounda,FRA,French West Africa: Senegal,,medium,
+c_gangaran,Bafoulabé,FRA,French West Africa: Upper Senegal and Middle Niger,,high,Bafoulabé,FRA,French West Africa: French Sudan,,high,
+c_konko,Satadougou,FRA,French West Africa: Upper Senegal and Middle Niger,,medium,Satadougou,FRA,French West Africa: French Sudan,,medium,"Straddles the later limits of French Sudan, Senegal and Guinea."
+c_futa_jalon,Timbo,FRA,French West Africa: French Guinea,Almamy of Futa Jallon; Alfa Yaya of Labe,high,Labé,FRA,French West Africa: French Guinea,,high,Protectorate treaty of February 1897.
+c_kokoli,Kadé,FRA,French West Africa: French Guinea,Alfa Yaya of Labe,medium,Gaoual,FRA,French West Africa: French Guinea,,high,
+c_timbi,Timbi,FRA,French West Africa: French Guinea,Fula chiefs of Timbi,high,Pita,FRA,French West Africa: French Guinea,,high,
+c_kisi,Guéckédou,FRA,French West Africa: French Guinea,"Kissi chiefs, hardly controlled",low,Guéckédou,FRA,French West Africa: French Guinea,,medium,The south-western Kissi fell to Sierra Leone and Liberia.
+c_kuranko,Kissidougou,FRA,French West Africa: French Guinea,,medium,Kissidougou,FRA,French West Africa: French Guinea,,medium,The western Kuranko were in Sierra Leone under the agreement of 21 January 1895.
+c_solimana,Falaba,GBR,Sierra Leone,Solima chief,medium,Falaba,GBR,Sierra Leone,,medium,Firia in the north was French.
+c_bure,Siguiri,FRA,French West Africa: French Guinea,,high,Siguiri,FRA,French West Africa: French Guinea,,high,Moved from French Sudan to Guinea on 17 October 1899.
+c_dakajalan,Bougouni,FRA,French West Africa: Upper Senegal and Middle Niger,,high,Bougouni,FRA,French West Africa: French Sudan,,high,
+c_kankan,Kankan,FRA,French West Africa: French Guinea,,high,Kankan,FRA,French West Africa: French Guinea,,high,Moved from French Sudan to Guinea in 1899.
+c_niani,Yanfolila,FRA,French West Africa: Upper Senegal and Middle Niger,,medium,Yanfolila,FRA,French West Africa: French Sudan,,medium,Wasulu. The village of Niani itself was in French Guinea.
+c_sibi_mali,Bamako,FRA,French West Africa: Upper Senegal and Middle Niger,,high,Bamako,FRA,French West Africa: French Sudan,,high,Capital of French Sudan in 1929.
+c_tabon,Kangaba,FRA,French West Africa: Upper Senegal and Middle Niger,,high,Kangaba,FRA,French West Africa: French Sudan,,high,
+c_dendi,Karimama,FRA,French West Africa: Dahomey,,high,Karimama,FRA,French West Africa: Dahomey,,high,
+c_dyamare,Dosso,FRA,French West Africa: Third Military Territory,Zarmakoy of Dosso,medium,Dosso,FRA,French West Africa: Niger,Zarmakoy of Dosso,high,French ally since 1898. The Djerma district was joined to the new territory on 20 December 1900.
+c_zarma,Zaberma,FRA,French West Africa: Third Military Territory,Zarma chiefs,medium,Niamey,FRA,French West Africa: Niger,,high,Capital of Niger since 1926.
+c_ansongo,Ansongo,FRA,French West Africa: First Military Territory,,medium,Ansongo,FRA,French West Africa: French Sudan,,high,
+c_gao,Gao,FRA,French West Africa: First Military Territory,,high,Gao,FRA,French West Africa: French Sudan,,high,Occupied in 1898-1899.
+c_kukiya,Tillabery,FRA,French West Africa: Third Military Territory,Songhay and Tuareg chiefs,medium,Tillabery,FRA,French West Africa: Niger,,high,
+c_arawan,Arawan,NONE,Barabish country,Sheikh of the Barabish,medium,Arawan,FRA,French West Africa: French Sudan,Barabish,medium,
+c_tirakka,Timbuktu,FRA,French West Africa: First Military Territory,,high,Timbuktu,FRA,French West Africa: French Sudan,,high,
+c_baol,Thiès,FRA,French West Africa: Senegal,Bur of Sine,high,Thiès,FRA,French West Africa: Senegal,Bur of Sine,high,
+c_jolof,Yang-Yang,FRA,French West Africa: Senegal,Burba Jolof Bouna Ndiaye,high,Yang-Yang,FRA,French West Africa: Senegal,Burba Jolof Bouna Ndiaye,high,
+c_kayor,Saint-Louis,FRA,French West Africa: Senegal,,high,Dakar,FRA,French West Africa: Senegal,Dakar district under the governor-general,high,"Seat of the governor-general until 1902, then Dakar. Dakar was a separate circumscription from 1924."
+c_namandiru,Linguère,FRA,French West Africa: Senegal,,high,Linguère,FRA,French West Africa: Senegal,,high,
+c_galam,Bakel,FRA,French West Africa: Senegal,,high,Bakel,FRA,French West Africa: Senegal,,high,
+c_jowol,Kaédi,FRA,French West Africa: Senegal,,medium,Kaédi,FRA,French West Africa: Mauritania,,high,French post of Kaedi since 1890. The country behind it was outside French control in 1901.
+c_silla,Matam,FRA,French West Africa: Senegal,,high,Matam,FRA,French West Africa: Senegal,,high,
+c_dhraina,Portendick,NONE,Emirate of Trarza,Emir Ahmed Saloum of Trarza,high,Nouakchott,FRA,French West Africa: Mauritania,,high,French penetration began in December 1902.
+c_podor,Podor,FRA,French West Africa: Senegal,,high,Podor,FRA,French West Africa: Senegal,,high,
+c_takrur,Trarza,NONE,Emirate of Trarza,Emir Ahmed Saloum of Trarza,high,Méderdra,FRA,French West Africa: Mauritania,Emir of Trarza,high,North bank of the lower Senegal. The emirate took subsidies from France but was not governed by it.

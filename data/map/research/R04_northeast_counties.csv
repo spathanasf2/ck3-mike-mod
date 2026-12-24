@@ -1,0 +1,310 @@
+county,name_1901,owner_1901,unit_1901,local_1901,conf_1901,name_1929,owner_1929,unit_1929,local_1929,conf_1929,note
+c_aqtobe,Aktyubinsk,RUS,Turgai Oblast,,high,Aktyubinsk,RUS,Russian SFSR: Kazak ASSR,,high,"The Orsk barony lay in Orenburg Governorate (1901) and Orenburg Okrug, Middle Volga Oblast (1929); the main town Aktyubinsk decides. Kazak ASSR okrugs replaced its governorates in 1928 (Aktyubinsk Okrug)."
+c_atamansku,Kvarkeno,RUS,Orenburg Governorate,,medium,Kvarkeno,RUS,Russian SFSR: Middle Volga Oblast,,low,Upper Ural and Suunduk steppe of the Orenburg Cossack New Line. Kvarkeno raion was created in May 1927 (Orenburg Okrug in 1929); the northern part around Bredy was in Ural Oblast.
+c_ilek,Dzhambeyty,RUS,Ural Oblast,,medium,Dzhambeyty,RUS,Russian SFSR: Kazak ASSR,,medium,Steppe between the Ural and lower Ilek rivers south-east of Uralsk. The town of Ilek itself is a barony of c_pecheneg.
+c_kbumak,Novo-Orsk,RUS,Orenburg Governorate,,medium,Novo-Orsk,RUS,Russian SFSR: Middle Volga Oblast,,medium,"Kumak valley east of Orsk; the Zhitikara (Dzhetygara) part lay in Turgai Oblast, later Kazak ASSR. Orenburg Okrug in 1929."
+c_orenburg,Orenburg,RUS,Orenburg Governorate,Orenburg Cossack Host (governor was appointed ataman),high,Orenburg,RUS,Russian SFSR: Middle Volga Oblast,,high,Orenburg Governorate was merged into Middle Volga Oblast on 14 May 1928. The city had been capital of the Kirghiz (Kazak) ASSR until 1925.
+c_atyrau,Guryev,RUS,Ural Oblast,Ural Cossack Host (appointed ataman),high,Guryev,RUS,Russian SFSR: Kazak ASSR,,high,Guryev Okrug in 1929.
+c_baisary,Emba,RUS,Ural Oblast,,medium,Emba,RUS,Russian SFSR: Kazak ASSR,,medium,"Middle Emba steppe, Temir uyezd in 1901. No town; named after the river and fort."
+c_kainar,Dossor,RUS,Ural Oblast,,medium,Dossor,RUS,Russian SFSR: Kazak ASSR,,medium,Lower Emba salt steppe near Guryev. Dossor became known as an oilfield only from 1911; in 1901 it was a camp site.
+c_sagiz,Sagiz,RUS,Ural Oblast,,medium,Sagiz,RUS,Russian SFSR: Kazak ASSR,,medium,"Sagiz river steppe, no town."
+c_itil,Tsarev,RUS,Astrakhan Governorate,,medium,Tsarev,RUS,Russian SFSR: Lower Volga Krai,,medium,Akhtuba steppe with Tsarev and Chyorny Yar. Khanskaya Stavka of the Inner Horde lies on its eastern edge and was in Kazak ASSR in 1929.
+c_saqsin,Inner Horde,RUS,Astrakhan Governorate,Provisional Council of the Inner (Bukey) Kirghiz Horde,medium,Urda,RUS,Russian SFSR: Kazak ASSR,,medium,Ryn sands between the Volga and Ural. The Inner (Bukey) Kirghiz Horde was attached to Astrakhan Governorate in 1901; its seat Khanskaya Stavka (Urda) was in Kazak ASSR in 1929.
+c_ukek,Pokrovskaya,RUS,Samara Governorate,,high,Pokrovsk,RUS,Russian SFSR: Volga German ASSR,,high,"Left bank opposite Saratov. Pokrovsk was the Volga German capital, renamed Engels only in 1931. The ASSR had been attached to Lower Volga Krai since 28 June 1928."
+c_uzen,Novouzensk,RUS,Samara Governorate,,high,Novouzensk,RUS,Russian SFSR: Lower Volga Krai,,high,Pugachev Okrug in 1929.
+c_basagha,Temir,RUS,Ural Oblast,,high,Temir,RUS,Russian SFSR: Kazak ASSR,,high,
+c_jaksybai,Uil,RUS,Ural Oblast,,medium,Uil,RUS,Russian SFSR: Kazak ASSR,,medium,Uil river steppe with the fair and fort of Uilskoye.
+c_manatau,Karatyube,RUS,Ural Oblast,,low,Karatyube,RUS,Russian SFSR: Kazak ASSR,,low,Empty steppe between the Ural and Uil rivers; named after the chief settlement of the area.
+c_jitikul,Zhetykol,RUS,Turgai Oblast,,low,Zhetykol,RUS,Russian SFSR: Kazak ASSR,,low,"Lake steppe east of Orsk, no town. The later Adamovka and Svetly districts of Orenburg were partly on the Orenburg side."
+c_kos_uba,Mugodzhary,RUS,Ural Oblast,,medium,Mugodzhary,RUS,Russian SFSR: Kazak ASSR,,medium,"Western slope of the Mugodzhar Hills, Temir uyezd."
+c_kosh_kurbay,Denisovka,RUS,Turgai Oblast,,medium,Denisovka,RUS,Russian SFSR: Kazak ASSR,,medium,"Upper Tobol steppe, Kustanay uyezd (1901) and Kustanay Okrug (1929). Kustanay city is c_kostanay in region R05."
+c_mugodzhar_hills,Karabutak,RUS,Turgai Oblast,,medium,Karabutak,RUS,Russian SFSR: Kazak ASSR,,medium,Fort and later district centre on the old Orenburg to Tashkent post road.
+c_jambalar,Nikolayevsk,RUS,Samara Governorate,,high,Pugachev,RUS,Russian SFSR: Lower Volga Krai,,high,Nikolayevsk (Samara) was renamed Pugachev in 1918; seat of Pugachev Okrug in 1929.
+c_pecheneg,Ilek,RUS,Ural Oblast,Ural Cossack Host (appointed ataman),medium,Ilek,RUS,Russian SFSR: Middle Volga Oblast,,low,Ilek town belonged to the Ural Cossack Host in 1901; the Kamelik part was in Samara Governorate. Part of Ilek uyezd passed from Ural to Orenburg Governorate in 1926 and the uyezd was abolished on 5 March 1927; the town is taken to have been in that part.
+c_qyzylyaitsk,Lbishchensk,RUS,Ural Oblast,Ural Cossack Host (appointed ataman),high,Lbishchensk,RUS,Russian SFSR: Kazak ASSR,,high,Uralsk Okrug in 1929; the town was renamed Chapayev in 1939. Includes Kalmykov.
+c_yaitsk,Uralsk,RUS,Ural Oblast,Ural Cossack Host (appointed ataman),high,Uralsk,RUS,Russian SFSR: Kazak ASSR,,high,Seat of Uralsk Okrug after Ural Governorate was abolished in January 1928.
+c_besinada,Stavropol,RUS,Stavropol Governorate,,high,Stavropol,RUS,Russian SFSR: North Caucasus Krai,,high,
+c_cabardinia,Vladikavkaz,RUS,Terek Oblast,Terek Cossack Host (governor was appointed ataman),medium,Vladikavkaz,RUS,Russian SFSR: North Caucasus Krai,,medium,"Holds Vladikavkaz, Kabarda and Pyatigorsk. In 1929 it was split between Kabardino-Balkar AO, North Ossetian AO, Ingush AO, Terek Okrug and the separate city of Vladikavkaz, all inside the krai. Kabarda is a possible alternative name."
+c_maghas,Maikop,RUS,Kuban Oblast,Kuban Cossack Host (appointed ataman),high,Maikop,RUS,Russian SFSR: North Caucasus Krai,,high,"Maikop and Armavir okrugs in 1929; the Karachay, Cherkess and Adyghe autonomous areas also lay in or near it."
+c_zichia,Novorossiysk,RUS,Black Sea Governorate,,high,Novorossiysk,RUS,Russian SFSR: North Caucasus Krai,,high,Black Sea Governorate existed from 1896; Black Sea Okrug in 1929. Ekaterinodar stands on the north bank of the Kuban and is counted in c_tmutarakan.
+c_azov,Azov,RUS,Don Host Oblast,Don Cossack Host (appointed ataman),medium,Azov,RUS,Russian SFSR: North Caucasus Krai,,medium,South bank of the lower Don. Rostov and Novocherkassk are on the north bank and are counted in c_tana.
+c_khumar,Yeysk,RUS,Kuban Oblast,Kuban Cossack Host (appointed ataman),high,Yeysk,RUS,Russian SFSR: North Caucasus Krai,,high,
+c_tmutarakan,Ekaterinodar,RUS,Kuban Oblast,Kuban Cossack Host (appointed ataman),high,Krasnodar,RUS,Russian SFSR: North Caucasus Krai,,high,Renamed Krasnodar in December 1920.
+c_anket,Grozny,RUS,Terek Oblast,Terek Cossack Host (governor was appointed ataman),medium,Grozny,RUS,Russian SFSR: North Caucasus Krai,,medium,On 1 January 1929 Grozny was still a separate city of the krai; it joined the Chechen Autonomous Oblast in spring 1929. The surrounding land was Chechen AO.
+c_derbent,Derbent,RUS,Dagestan Oblast,Military-customary administration,high,Derbent,RUS,Russian SFSR: Dagestan ASSR,,high,The Kuba barony was in Baku Governorate in 1901 and in the Azerbaijan SSR in 1929. Dagestan ASSR did not join North Caucasus Krai until 1931.
+c_samander,Petrovsk-Port,RUS,Dagestan Oblast,Military-customary administration,high,Makhachkala,RUS,Russian SFSR: Dagestan ASSR,,high,"Petrovsk-Port was renamed Makhachkala in 1921. The Durdzukia part is Chechnya: Terek Oblast in 1901, Chechen AO in 1929."
+c_samiran,Kizlyar,RUS,Terek Oblast,Terek Cossack Host (governor was appointed ataman),high,Kizlyar,RUS,Russian SFSR: Dagestan ASSR,,high,Kizlyar was attached to Dagestan ASSR in 1922.
+c_astrakhan,Astrakhan,RUS,Astrakhan Governorate,,high,Astrakhan,RUS,Russian SFSR: Lower Volga Krai,,high,Astrakhan Governorate was abolished in May 1928.
+c_beksima,Yenotayevsk,RUS,Astrakhan Governorate,,medium,Yenotayevsk,RUS,Russian SFSR: Lower Volga Krai,,medium,"West bank of the lower Volga. The steppe inland was the Kalmyk Steppe (1901) and the Kalmyk Autonomous Oblast (1929), which the map gives no county of its own."
+c_sarkel,Tsimlyanskaya,RUS,Don Host Oblast,Don Cossack Host (appointed ataman),medium,Tsimlyanskaya,RUS,Russian SFSR: North Caucasus Krai,,medium,Sal steppe on the left bank of the Don.
+c_kalos_limen,Eupatoria,RUS,Taurida Governorate,,high,Eupatoria,RUS,Russian SFSR: Crimean ASSR,,high,
+c_kerch,Sevastopol,RUS,Taurida Governorate,Sevastopol and Kerch-Yenikale city governors,high,Sevastopol,RUS,Russian SFSR: Crimean ASSR,,high,"The county runs from Sevastopol (Chersonesus) to Theodosia and Kerch. Kerch is the capital barony, but Sevastopol was the best known town."
+c_perekop,Simferopol,RUS,Taurida Governorate,,high,Simferopol,RUS,Russian SFSR: Crimean ASSR,,high,"Capital of the Crimean ASSR, which belonged to the Russian and not the Ukrainian republic."
+c_golden_hills,Nizhne-Chirskaya,RUS,Don Host Oblast,Don Cossack Host (appointed ataman),medium,Nizhne-Chirskaya,RUS,Russian SFSR: Lower Volga Krai,,medium,Right bank of the Don at the great bend (Second Don Okrug). The southern part around Konstantinovskaya was in North Caucasus Krai in 1929.
+c_kazanskaya,Boguchar,RUS,Voronezh Governorate,,medium,Boguchar,RUS,Russian SFSR: Central Black Earth Oblast,,medium,The Kazanskaya stanitsa part belonged to the Don Host and later to North Caucasus Krai.
+c_millerovo,Millerovo,RUS,Don Host Oblast,Don Cossack Host (appointed ataman),high,Millerovo,RUS,Russian SFSR: North Caucasus Krai,,high,Donets Okrug in 1929.
+c_sarysyn,Tsaritsyn,RUS,Saratov Governorate,,high,Stalingrad,RUS,Russian SFSR: Lower Volga Krai,,high,Renamed Stalingrad in April 1925.
+c_kherson,Kherson,RUS,Kherson Governorate,,high,Kherson,RUS,Ukrainian SSR,,high,Kherson Okruha in 1929. Nikolaev and Krivoy Rog also fall here.
+c_lower_dniepr,Nikopol,RUS,Ekaterinoslav Governorate,,medium,Nikopol,RUS,Ukrainian SSR,,medium,The Berislav part was in Kherson Governorate. Zaporizhzhia and Kherson okruhas in 1929.
+c_odessa,Odessa,RUS,Kherson Governorate,Odessa city governor,high,Odessa,RUS,Ukrainian SSR,,high,The Tiraspol barony was in the Moldavian ASSR of the Ukrainian SSR in 1929.
+c_bakhmut,Bakhmut,RUS,Ekaterinoslav Governorate,,high,Artemovsk,RUS,Ukrainian SSR,,high,Renamed Artemovsk in 1924. The Volchansk part was in Kharkov Governorate.
+c_lozova,Pavlograd,RUS,Ekaterinoslav Governorate,,high,Pavlograd,RUS,Ukrainian SSR,,high,"Pavlograd uyezd, including Lozovaya junction."
+c_samar,Kharkov,RUS,Kharkov Governorate,,high,Kharkov,RUS,Ukrainian SSR,,high,Capital of the Ukrainian SSR in 1929.
+c_khortytsia,Aleksandrovsk,RUS,Ekaterinoslav Governorate,,high,Zaporozhye,RUS,Ukrainian SSR,,high,Renamed Zaporozhye in 1921. Mariupol and Yuzovka (Stalino from 1924) also fall here.
+c_oleshye,Kakhovka,RUS,Taurida Governorate,,medium,Kakhovka,RUS,Ukrainian SSR,,medium,"Mainland part of Taurida, east of the Dnieper, with Aleshki (Tsyurupinsk from 1928) and Melitopol. It went to Ukraine and not to Crimea."
+c_kuzeytorg,Aleksandrovsk-Grushevsk,RUS,Don Host Oblast,Don Cossack Host (appointed ataman),medium,Shakhty,RUS,Russian SFSR: North Caucasus Krai,,medium,Renamed Shakhty in 1920. Shakhty and Taganrog were moved from the Ukrainian SSR to the Russian SFSR on 1 October 1924; the western edge of the county stayed Ukrainian.
+c_tana,Rostov-on-Don,RUS,Don Host Oblast,Don Cossack Host (appointed ataman),high,Rostov-on-Don,RUS,Russian SFSR: North Caucasus Krai,,high,"North bank of the Don with Rostov, Novocherkassk (capital of the Don Host) and Taganrog. Rostov was capital of North Caucasus Krai. Taganrog returned from the Ukrainian SSR on 1 October 1924."
+c_cherkassy,Cherkassy,RUS,Kiev Governorate,,high,Cherkassy,RUS,Ukrainian SSR,,high,Elisavetgrad (Zinovievsk from 1924) also falls here and was in Kherson Governorate.
+c_dnipro,Ekaterinoslav,RUS,Ekaterinoslav Governorate,,high,Dnepropetrovsk,RUS,Ukrainian SSR,,high,Renamed Dnepropetrovsk in 1926.
+c_ladyzyn,Balta,RUS,Podolia Governorate,,high,Balta,RUS,Ukrainian SSR: Moldavian ASSR,,high,Balta was the seat of the Moldavian ASSR from 1924 until the move to Tiraspol during 1929. Moscow called Chisinau its capital under temporary Romanian occupation.
+c_uman,Uman,RUS,Kiev Governorate,,high,Uman,RUS,Ukrainian SSR,,high,
+c_kholmogory,Archangel,RUS,Arkhangelsk Governorate,,high,Archangel,RUS,Russian SFSR: Arkhangelsk Governorate,,high,"Northern Krai was decreed on 14 January 1929, two weeks after the start date."
+c_onega_BJA,Onega,RUS,Arkhangelsk Governorate,,high,Onega,RUS,Russian SFSR: Arkhangelsk Governorate,,high,Northern Krai was decreed on 14 January 1929.
+c_povenets,Povenets,RUS,Olonets Governorate,,high,Povenets,RUS,Russian SFSR: Karelian ASSR,,high,
+c_pudozh,Pudozh,RUS,Olonets Governorate,,high,Pudozh,RUS,Russian SFSR: Karelian ASSR,,high,Olonets Governorate was abolished in 1922. The eastern villages were in Arkhangelsk and Vologda governorates.
+c_kargopol,Kargopol,RUS,Olonets Governorate,,high,Kargopol,RUS,Russian SFSR: Vologda Governorate,,high,Moved from Olonets to Vologda Governorate on 30 April 1919.
+c_kirillov,Kirillov,RUS,Novgorod Governorate,,high,Kirillov,RUS,Russian SFSR: Leningrad Oblast,,high,Cherepovets Okrug in 1929. The Dvinitsa part was in Vologda Governorate.
+c_totma,Totma,RUS,Vologda Governorate,,high,Totma,RUS,Russian SFSR: Vologda Governorate,,high,
+c_kevrola,Pinega,RUS,Arkhangelsk Governorate,,high,Pinega,RUS,Russian SFSR: Arkhangelsk Governorate,,high,
+c_shenkursk,Shenkursk,RUS,Arkhangelsk Governorate,,high,Shenkursk,RUS,Russian SFSR: Arkhangelsk Governorate,,high,
+c_ustyug,Veliky Ustyug,RUS,Vologda Governorate,,high,Veliky Ustyug,RUS,Russian SFSR: Northern Dvina Governorate,,high,Seat of Northern Dvina Governorate (1918 to 1929).
+c_velsk,Velsk,RUS,Vologda Governorate,,high,Velsk,RUS,Russian SFSR: Vologda Governorate,,high,
+c_choklema,Nikolsk,RUS,Vologda Governorate,,high,Nikolsk,RUS,Russian SFSR: Northern Dvina Governorate,,high,Nikolsk uyezd went to Northern Dvina Governorate in 1918.
+c_lyubim,Lyubim,RUS,Yaroslavl Governorate,,medium,Lyubim,RUS,Russian SFSR: Yaroslavl Governorate,,medium,The Soligalich part was in Kostroma Governorate. Ivanovo Industrial Oblast was decreed on 14 January 1929.
+c_onsthia,Kologriv,RUS,Kostroma Governorate,,medium,Kologriv,RUS,Russian SFSR: Kostroma Governorate,,medium,Unzha basin with Sudai.
+c_vologda,Vologda,RUS,Vologda Governorate,,high,Vologda,RUS,Russian SFSR: Vologda Governorate,,high,The Danilov part was in Yaroslavl Governorate.
+c_bezichi,Bezhetsk,RUS,Tver Governorate,,high,Bezhetsk,RUS,Russian SFSR: Tver Governorate,,high,The Ustyuzhna part was in Novgorod Governorate and in Leningrad Oblast in 1929.
+c_luki,Velikiye Luki,RUS,Pskov Governorate,,high,Velikiye Luki,RUS,Russian SFSR: Leningrad Oblast,,high,Velikiye Luki Okrug; it moved to the new Western Oblast only in 1929.
+c_valdai,Torzhok,RUS,Tver Governorate,,high,Torzhok,RUS,Russian SFSR: Tver Governorate,,high,Three of four towns are in Tver; Valday itself was in Novgorod Governorate and in Leningrad Oblast in 1929.
+c_novgorod,Novgorod,RUS,Novgorod Governorate,,high,Novgorod,RUS,Russian SFSR: Leningrad Oblast,,high,
+c_pskov,Pskov,RUS,Pskov Governorate,,high,Pskov,RUS,Russian SFSR: Leningrad Oblast,,high,"Main town Soviet in 1929. The Izborsk and Petseri strip on its western edge was Estonian (Treaty of Tartu, 2 February 1920) and the Pytalovo corner was Latvian (Treaty of Riga, 11 August 1920)."
+c_rusa,Staraya Russa,RUS,Novgorod Governorate,,high,Staraya Russa,RUS,Russian SFSR: Leningrad Oblast,,high,The Porkhov and Dedovichi part was in Pskov Governorate.
+c_sebezh,Sebezh,RUS,Vitebsk Governorate,,high,Sebezh,RUS,Russian SFSR: Leningrad Oblast,,high,Sebezh and Nevel were in Vitebsk Governorate in 1901; Novorzhev was in Pskov. Velikiye Luki Okrug in 1929.
+c_vodi,Saint Petersburg,RUS,Saint Petersburg Governorate,City governor of Saint Petersburg,high,Leningrad,RUS,Russian SFSR: Leningrad Oblast,,high,"Petrograd 1914, Leningrad 1924. The strip east of the Narva at Ivangorod was Estonian in 1929."
+c_beloozero,Cherepovets,RUS,Novgorod Governorate,,high,Cherepovets,RUS,Russian SFSR: Leningrad Oblast,,high,Cherepovets Okrug in 1929.
+c_tikhvin,Tikhvin,RUS,Novgorod Governorate,,high,Tikhvin,RUS,Russian SFSR: Leningrad Oblast,,high,
+c_vyangi,Lodeynoye Pole,RUS,Olonets Governorate,,high,Lodeynoye Pole,RUS,Russian SFSR: Leningrad Oblast,,high,Svir valley with the Vytegra side. Lodeynoye Pole Okrug in 1929.
+c_manturovo,Kostroma,RUS,Kostroma Governorate,,high,Kostroma,RUS,Russian SFSR: Kostroma Governorate,,high,Ivanovo Industrial Oblast was decreed on 14 January 1929.
+c_nizhny_novgorod,Nizhny Novgorod,RUS,Nizhny Novgorod Governorate,,high,Nizhny Novgorod,RUS,Russian SFSR: Nizhny Novgorod Governorate,,high,Nizhny Novgorod Oblast was decreed on 14 January 1929.
+c_plyos,Shuya,RUS,Vladimir Governorate,,high,Shuya,RUS,Russian SFSR: Ivanovo-Voznesensk Governorate,,high,Plyos was in Kostroma Governorate in 1901.
+c_moskva,Moscow,RUS,Moscow Governorate,,high,Moscow,RUS,Russian SFSR: Moscow Governorate,,high,Capital from March 1918. Central Industrial Oblast was decreed on 14 January 1929.
+c_suzdal,Suzdal,RUS,Vladimir Governorate,,high,Suzdal,RUS,Russian SFSR: Vladimir Governorate,,high,Ivanovo-Voznesensk lies in the north-east corner and had its own governorate from 1918.
+c_tver,Tver,RUS,Tver Governorate,,high,Tver,RUS,Russian SFSR: Tver Governorate,,high,Renamed Kalinin only in 1931.
+c_vladimir,Vladimir,RUS,Vladimir Governorate,,high,Vladimir,RUS,Russian SFSR: Vladimir Governorate,,high,
+c_yaroslavl,Yaroslavl,RUS,Yaroslavl Governorate,,high,Yaroslavl,RUS,Russian SFSR: Yaroslavl Governorate,,high,
+c_murom,Murom,RUS,Vladimir Governorate,,high,Murom,RUS,Russian SFSR: Vladimir Governorate,,high,Murom uyezd was assigned to Nizhny Novgorod Oblast only by the decree of 14 January 1929. Vyksa and Pavlovo were in Nizhny Novgorod Governorate.
+c_ryazan,Ryazan,RUS,Ryazan Governorate,,high,Ryazan,RUS,Russian SFSR: Ryazan Governorate,,high,
+c_tula,Tula,RUS,Tula Governorate,,high,Tula,RUS,Russian SFSR: Tula Governorate,,high,The Yelets part was in Oryol Governorate and in Central Black Earth Oblast in 1929.
+c_chernigov,Chernigov,RUS,Chernigov Governorate,,high,Chernigov,RUS,Ukrainian SSR,,high,The Gomel barony was in Mogilev Governorate in 1901 and in the Byelorussian SSR from December 1926; the Surazh part was in Bryansk Governorate.
+c_kursk,Kursk,RUS,Kursk Governorate,,high,Kursk,RUS,Russian SFSR: Central Black Earth Oblast,,high,
+c_novgorod_seversky,Novgorod-Seversky,RUS,Chernigov Governorate,,high,Novgorod-Seversky,RUS,Ukrainian SSR,,high,
+c_putyvl,Putivl,RUS,Kursk Governorate,,high,Putivl,RUS,Ukrainian SSR,,high,Moved from the Russian SFSR to the Ukrainian SSR on 16 October 1925. Konotop was in Chernigov Governorate.
+c_starodub,Bryansk,RUS,Oryol Governorate,,medium,Bryansk,RUS,Russian SFSR: Bryansk Governorate,,medium,"Starodub and Mglin were in Chernigov Governorate in 1901; all four towns were in Bryansk Governorate in 1929, which lasted until 1 October 1929."
+c_karachev,Oryol,RUS,Oryol Governorate,,high,Oryol,RUS,Russian SFSR: Central Black Earth Oblast,,high,Karachev was in Bryansk Governorate in 1929.
+c_kozelsk,Kaluga,RUS,Kaluga Governorate,,medium,Kaluga,RUS,Russian SFSR: Kaluga Governorate,,medium,West bank of the upper Oka with Kozelsk and Vorotynsk. Kaluga Governorate lasted until 1 October 1929. Belyov was in Tula Governorate.
+c_sevsk,Sevsk,RUS,Oryol Governorate,,medium,Sevsk,RUS,Russian SFSR: Bryansk Governorate,,medium,The Livny part was in Central Black Earth Oblast in 1929.
+c_chornobyl,Chernobyl,RUS,Kiev Governorate,,high,Chernobyl,RUS,Ukrainian SSR,,high,
+c_kiev,Kiev,RUS,Kiev Governorate,"Governor-General of Kiev, Podolia and Volhynia",high,Kiev,RUS,Ukrainian SSR,,high,Capital of the Ukrainian SSR only from 1934.
+c_korsun,Korsun,RUS,Kiev Governorate,,high,Korsun,RUS,Ukrainian SSR,,high,Holds Skvira; the Gaisin part was in Podolia Governorate.
+c_ushytsia,Vinnitsa,RUS,Podolia Governorate,,high,Vinnitsa,RUS,Ukrainian SSR,,high,
+c_zhytomyr,Zhitomir,RUS,Volhynia Governorate,,high,Zhitomir,RUS,Ukrainian SSR,,high,Governorate capital in 1901. The Mezhibozh part was in Podolia.
+c_zvyahel,Novograd-Volynsk,RUS,Volhynia Governorate,,high,Novograd-Volynsk,RUS,Ukrainian SSR,,high,Frontier district towards Poland in 1929.
+c_novosil,Mtsensk,RUS,Oryol Governorate,,high,Mtsensk,RUS,Russian SFSR: Central Black Earth Oblast,,high,Novosil was in Tula Governorate in 1901.
+c_odoyev,Odoyev,RUS,Tula Governorate,,high,Odoyev,RUS,Russian SFSR: Tula Governorate,,high,
+c_hradyzk,Poltava,RUS,Poltava Governorate,,high,Poltava,RUS,Ukrainian SSR,,high,
+c_pereyaslavl,Pereyaslav,RUS,Poltava Governorate,,high,Pereyaslav,RUS,Ukrainian SSR,,high,
+c_romen,Romny,RUS,Poltava Governorate,,high,Romny,RUS,Ukrainian SSR,,high,The Sumy part was in Kharkov Governorate.
+c_voin,Lubny,RUS,Poltava Governorate,,high,Lubny,RUS,Ukrainian SSR,,high,
+c_dubrovytsia,Dubrovitsa,RUS,Volhynia Governorate,,high,Dąbrowica,POL,Polesie Voivodeship,,high,"Sarny powiat belonged to Polesie until 16 December 1930, then to Volhynia. The Liubeshiv part was in Minsk Governorate in 1901."
+c_korosten,Mozyr,RUS,Minsk Governorate,,medium,Mozyr,RUS,Byelorussian SSR,,medium,"Split by the republic border: Mozyr, Narovlya and Lelchitsy (larger part) were Byelorussian in 1929, Korosten and Ovruch Ukrainian and in Volhynia Governorate in 1901. The owner is the same either way."
+c_turov,Sarny,RUS,Volhynia Governorate,,medium,Sarny,POL,Polesie Voivodeship,,medium,"Border county. Sarny and Stare Selo, the larger part, were Polish in 1929; Turov on the Pripyat was in Minsk Governorate in 1901 and in the Byelorussian SSR in 1929. Sarny moved to Volhynia Voivodeship on 16 December 1930."
+c_grodno,Grodno,RUS,Grodno Governorate,,high,Grodno,POL,Białystok Voivodeship,,high,Lida was in Vilna Governorate in 1901 and in Nowogródek Voivodeship in 1929. Both towns were promised to Lithuania by Soviet Russia on 12 July 1920 but were held by Poland.
+c_novogrudok,Novogrudok,RUS,Minsk Governorate,,high,Nowogródek,POL,Nowogródek Voivodeship,,high,Slonim was in Grodno Governorate in 1901.
+c_volkovysk,Belostok,RUS,Grodno Governorate,,high,Białystok,POL,Białystok Voivodeship,,high,
+c_minsk,Minsk,RUS,Minsk Governorate,,high,Minsk,RUS,Byelorussian SSR,,high,"Capital of the Byelorussian SSR. Molodechno, on the western edge, was in Poland's Wilno Voivodeship in 1929."
+c_orsha,Mogilev,RUS,Mogilev Governorate,,high,Mogilev,RUS,Byelorussian SSR,,high,West bank of the Dnieper with Orsha and Mogilev; joined the Byelorussian SSR in March 1924.
+c_babruysk,Bobruisk,RUS,Minsk Governorate,,high,Bobruisk,RUS,Byelorussian SSR,,high,Rechitsa joined the Byelorussian SSR in December 1926.
+c_kletsk,Baranovichi,RUS,Minsk Governorate,,high,Baranowicze,POL,Nowogródek Voivodeship,,high,"Kletsk was in Nieśwież powiat, close to the Soviet border."
+c_pinsk,Pinsk,RUS,Minsk Governorate,,high,Pińsk,POL,Polesie Voivodeship,,high,
+c_slutsk,Slutsk,RUS,Minsk Governorate,,high,Slutsk,RUS,Byelorussian SSR,,high,"Mikashevichi, on the south-western edge, was a Polish frontier town in 1929."
+c_lukoml,Lepel,RUS,Vitebsk Governorate,,medium,Lepel,RUS,Byelorussian SSR,,medium,"Two of three baronies are Soviet; the Glubokoye part was Polish (Głębokie, Wilno Voivodeship)."
+c_polotsk,Polotsk,RUS,Vitebsk Governorate,,high,Polotsk,RUS,Byelorussian SSR,,high,Drissa was Soviet; the Miory part was in Poland's Wilno Voivodeship.
+c_vitebsk,Vitebsk,RUS,Vitebsk Governorate,,high,Vitebsk,RUS,Byelorussian SSR,,high,Joined the Byelorussian SSR in March 1924.
+c_gnezdovo,Dukhovshchina,RUS,Smolensk Governorate,,medium,Dukhovshchina,RUS,Russian SFSR: Smolensk Governorate,,medium,The Velizh part was in Vitebsk Governorate in 1901.
+c_mozhaysk,Mozhaisk,RUS,Moscow Governorate,,high,Mozhaisk,RUS,Russian SFSR: Moscow Governorate,,high,The Zubtsov part was in Tver Governorate.
+c_roslavl,Roslavl,RUS,Smolensk Governorate,,medium,Roslavl,RUS,Russian SFSR: Smolensk Governorate,,medium,Klimovichi and Cherikov were in Mogilev Governorate and in the Byelorussian SSR in 1929. The main town Roslavl decides.
+c_smolensk,Smolensk,RUS,Smolensk Governorate,,high,Smolensk,RUS,Russian SFSR: Smolensk Governorate,,high,Western Oblast took effect on 1 October 1929. The Mstislavl part was in the Byelorussian SSR.
+c_toropets,Toropets,RUS,Pskov Governorate,,high,Toropets,RUS,Russian SFSR: Leningrad Oblast,,high,Velikiye Luki Okrug in 1929.
+c_aalborg,Aalborg,DNK,Aalborg Amt,,high,Aalborg,DNK,Aalborg Amt,,high,Hjørring and Randers amts also reach into it.
+c_aarhus,Aarhus,DNK,Aarhus Amt,,high,Aarhus,DNK,Aarhus Amt,,high,The Jelling part was in Vejle Amt.
+c_ringkobing,Ringkøbing,DNK,Ringkøbing Amt,,high,Ringkøbing,DNK,Ringkøbing Amt,,high,
+c_viborg,Viborg,DNK,Viborg Amt,,high,Viborg,DNK,Viborg Amt,,high,
+c_fyn,Odense,DNK,Odense Amt,,high,Odense,DNK,Odense Amt,,high,Funen; the south was Svendborg Amt.
+c_lolland_falster,Lolland-Falster,DNK,Maribo Amt,,high,Lolland-Falster,DNK,Maribo Amt,,high,
+c_sjaelland,Copenhagen,DNK,Copenhagen Amt,,high,Copenhagen,DNK,Copenhagen Amt,,high,"Capital. The city stood outside the amt; Frederiksborg, Holbæk, Sorø and Præstø amts cover the rest of Zealand."
+c_blekinge,Karlskrona,SWE,Blekinge län,,high,Karlskrona,SWE,Blekinge län,,high,
+c_bornholm,Bornholm,DNK,Bornholm Amt,,high,Bornholm,DNK,Bornholm Amt,,high,"Danish since 1660; CK3 places it in the Skåne duchy, which is why the mod made it Swedish."
+c_halland,Halmstad,SWE,Hallands län,,high,Halmstad,SWE,Hallands län,,high,
+c_skane,Malmö,SWE,Malmöhus län,,high,Malmö,SWE,Malmöhus län,,high,The north-east was Kristianstads län.
+c_ribe,Ribe,DNK,Ribe Amt,,high,Ribe,DNK,Ribe Amt,,high,Ribe and Esbjerg stayed Danish in 1864. The southern part towards Tønder and Højer was Prussian from 1864 to 1920.
+c_slesvig,Schleswig,DEU,Prussia: Schleswig-Holstein,,high,Schleswig,DEU,Prussia: Schleswig-Holstein,,medium,"Schleswig, Flensburg and Husum were German on both dates. The Aabenraa barony (Hadersleben, Sonderburg) was Prussian in 1901 but Danish from June 1920; the main town and larger part stayed German."
+c_vorbasse,Kolding,DNK,Vejle Amt,,high,Kolding,DNK,Vejle Amt,,high,Just north of the 1864 to 1920 border. The Vorbasse part was in Ribe Amt.
+c_finland,Åbo,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Turku,FIN,Turku and Pori Province,,high,Turku and Pori Province in 1901.
+c_messukyla,Tammerfors,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Tampere,FIN,Häme Province,,high,Häme Province in 1901.
+c_nyland,Helsingfors,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Helsinki,FIN,Uusimaa Province,,high,Uusimaa (Nyland) Province in 1901. Capital.
+c_satakunta,Björneborg,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Pori,FIN,Turku and Pori Province,,high,Turku and Pori Province in 1901.
+c_tavasts,Tavastehus,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Hämeenlinna,FIN,Häme Province,,high,Häme Province in 1901.
+c_kakisalmi,Kexholm,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Käkisalmi,FIN,Viipuri Province,,high,Viipuri Province in 1901.
+c_kontupohja,Kondopoga,RUS,Olonets Governorate,,high,Kondopoga,RUS,Russian SFSR: Karelian ASSR,,high,"Includes Porosozero (Porajärvi), returned to Soviet Russia by the Treaty of Tartu in 1920."
+c_onega,Petrozavodsk,RUS,Olonets Governorate,,high,Petrozavodsk,RUS,Russian SFSR: Karelian ASSR,,high,"Capital of the Karelian ASSR, formed in 1923."
+c_salinis,Salmi,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Salmi,FIN,Viipuri Province,,high,Salmi and Suojärvi were Finnish on both dates (Viipuri Province). They were lost only in 1940 and 1944.
+c_sortavala,Serdobol,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Sortavala,FIN,Viipuri Province,,high,Viipuri Province in 1901; Serdobol was the Russian name.
+c_viena,Kem,RUS,Arkhangelsk Governorate,,high,Kem,RUS,Russian SFSR: Karelian ASSR,,high,White Sea Karelia joined the Karelian Labour Commune in 1920.
+c_viipuri,Vyborg,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Viipuri,FIN,Viipuri Province,,high,"Viipuri Province in 1901. Many atlases wrote Viborg, which is used here for the Danish town."
+c_kainuu,Kajana,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Kajaani,FIN,Oulu Province,,high,Oulu Province in 1901. The Nuokkijärvi barony lay across the border in Russian (later Soviet) Karelia; the main town decides.
+c_mustasaari,Nikolaistad,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Vaasa,FIN,Vaasa Province,,high,Vaasa Province in 1901. The town was officially Nikolaistad from 1855 to 1917; atlases often added Vasa.
+c_oulu,Uleåborg,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Oulu,FIN,Oulu Province,,high,Oulu Province in 1901.
+c_pedersore,Jakobstad,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Pietarsaari,FIN,Vaasa Province,,high,Vaasa Province in 1901.
+c_olavinlinna,Nyslott,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Savonlinna,FIN,Mikkeli Province,,high,Mikkeli Province in 1901. The Tohmajärvi part was in Kuopio Province.
+c_pielinen,Kuopio,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Kuopio,FIN,Kuopio Province,,high,Kuopio Province in 1901.
+c_sysma,Jyväskylä,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,medium,Jyväskylä,FIN,Vaasa Province,,medium,Jyväskylä was in Vaasa Province on both dates; the Sysmä part was in Mikkeli Province.
+c_agdeside,Christiansand,NOR,Lister og Mandals Amt,,high,Kristiansand,NOR,Vest-Agder,,high,"In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_nedenes,Arendal,NOR,Nedenes Amt,,high,Arendal,NOR,Aust-Agder,,high,"In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_eystridalir,Østerdalen,NOR,Hedemarkens Amt,,high,Østerdalen,NOR,Hedmark,,high,"Norwegian on both dates; the Swedish border runs along its eastern side. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_gauldala,Gauldalen,NOR,Søndre Trondhjems Amt,,high,Gauldalen,NOR,Sør-Trøndelag,,high,"The Stjørdal part was in Nordre Trondhjems Amt, later Nord-Trøndelag. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_gudbrandsdalir,Lillehammer,NOR,Kristians Amt,,high,Lillehammer,NOR,Opland,,high,"Gudbrandsdal. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_hedmork,Hamar,NOR,Hedemarkens Amt,,high,Hamar,NOR,Hedmark,,high,"The Valdres part was in Kristians Amt, later Opland. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_bothin,Bodø,NOR,Nordlands Amt,,high,Bodø,NOR,Nordland,,high,"In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_namdalfylki,Namsos,NOR,Nordre Trondhjems Amt,,high,Namsos,NOR,Nord-Trøndelag,,high,"The Torgar part was in Nordland. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_vastvag,Lofoten,NOR,Nordlands Amt,,high,Lofoten,NOR,Nordland,,high,"The Bjarkøy and Harstad part was in Tromsø Amt, later Troms. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_austisland,Seydisfjord,DNK,Iceland,Danish governor (landshöfdingi) and Althing,high,Seydisfjord,ISL,Iceland,,high,"East Iceland. The Kingdom of Iceland was sovereign from 1 December 1918 in personal union with Denmark, which still ran its foreign affairs."
+c_nordrland,Akureyri,DNK,Iceland,Danish governor (landshöfdingi) and Althing,high,Akureyri,ISL,Iceland,,high,North Iceland.
+c_sudurland,Eyrarbakki,DNK,Iceland,Danish governor (landshöfdingi) and Althing,high,Eyrarbakki,ISL,Iceland,,high,South Iceland.
+c_vestisland,Reykjavik,DNK,Iceland,Danish governor (landshöfdingi) and Althing,high,Reykjavik,ISL,Iceland,,high,"West Iceland with the capital. Home rule came in 1904, sovereignty in 1918."
+c_harjadalen,Sveg,SWE,Jämtlands län,,high,Sveg,SWE,Jämtlands län,,high,Härjedalen.
+c_helgum,Strömsund,SWE,Jämtlands län,,medium,Strömsund,SWE,Jämtlands län,,medium,The Helgum and Indal part was in Västernorrlands län.
+c_jamtfir,Östersund,SWE,Jämtlands län,,high,Östersund,SWE,Jämtlands län,,high,
+c_morarna,Ragunda,SWE,Jämtlands län,,high,Ragunda,SWE,Jämtlands län,,high,The Östavall part was in Västernorrlands län.
+c_faereyar,Thorshavn,DNK,Faroe Amt,Løgting (advisory assembly),high,Thorshavn,DNK,Faroe Amt,Løgting (advisory assembly),high,A Danish county with an advisory assembly; home rule came only in 1948.
+c_orkney,Orkney,GBR,Scotland,,high,Orkney,GBR,Scotland,,high,County of Orkney.
+c_shetland,Shetland,GBR,Scotland,,high,Shetland,GBR,Scotland,,high,County of Zetland.
+c_firdafylki,Nordfjord,NOR,Nordre Bergenhus Amt,,high,Nordfjord,NOR,Sogn og Fjordane,,high,"In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_norwegian_more,Aalesund,NOR,Romsdals Amt,,high,Ålesund,NOR,Møre,,high,"The county was called only Møre from 1919 to 1935. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_trandheim,Trondhjem,NOR,Søndre Trondhjems Amt,,high,Trondhjem,NOR,Sør-Trøndelag,,high,"Renamed Nidaros on 1 January 1930 and Trondheim in 1931, so Trondhjem is right on both dates. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_hordalandi,Bergen,NOR,Søndre Bergenhus Amt,,high,Bergen,NOR,Hordaland,,high,"The city of Bergen was a county of its own. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_rogalandi,Stavanger,NOR,Stavanger Amt,,high,Stavanger,NOR,Rogaland,,high,"In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_sogn,Sogn,NOR,Nordre Bergenhus Amt,,high,Sogn,NOR,Sogn og Fjordane,,high,"In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_raniriki,Uddevalla,SWE,Göteborgs och Bohus län,,high,Uddevalla,SWE,Göteborgs och Bohus län,,high,Swedish since 1658.
+c_telemark,Skien,NOR,Bratsberg Amt,,high,Skien,NOR,Telemark,,high,"In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_vestfold,Tønsberg,NOR,Jarlsberg og Larviks Amt,,high,Tønsberg,NOR,Vestfold,,high,"The Drammen and Ringerike part was in Buskerud. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_vingulmork,Christiania,NOR,Akershus Amt,,high,Oslo,NOR,Akershus,,high,"Capital, renamed Oslo on 1 January 1925. The city was a county of its own; the east of the fjord was Smaalenenes Amt, later Østfold. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_jahkamakke,Jokkmokk,SWE,Norrbottens län,,high,Jokkmokk,SWE,Norrbottens län,,high,
+c_pite,Arjeplog,SWE,Norrbottens län,,high,Arjeplog,SWE,Norrbottens län,,high,
+c_sjeltie,Åsele,SWE,Västerbottens län,,high,Åsele,SWE,Västerbottens län,,high,
+c_ubmejeiednuo,Lycksele,SWE,Västerbottens län,,high,Lycksele,SWE,Västerbottens län,,high,Lycksele lappmark with Storuman and Sorsele.
+c_aviovara,Hammerfest,NOR,Finmarkens Amt,,high,Hammerfest,NOR,Finnmark,,high,"With Alta and Kautokeino. The mod gives it to Sweden, but it has been Norwegian since 1751. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_karasjohka,Vadsø,NOR,Finmarkens Amt,,high,Vadsø,NOR,Finnmark,,high,"With Karasjok. The Utsjoki part (Ohcejohka) was in the Grand Duchy of Finland, later Finland. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_rounala,Tromsø,NOR,Tromsø Amt,,high,Tromsø,NOR,Troms,,high,"The Rounala church site itself is just across the border in Sweden, but the county is the Troms coast. In 1901 a separate kingdom in union with Sweden under King Oscar II, dissolved in 1905."
+c_siggevara,Gällivare,SWE,Norrbottens län,,high,Gällivare,SWE,Norrbottens län,,high,"Kiruna, founded in 1900, also falls here."
+c_suondavara,Enontekis,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,medium,Enontekiö,FIN,Oulu Province,,medium,"Oulu Province in 1901. Suonttavaara and Peltojärvi lie in Finnish Enontekiö; Karesuando, on the western edge, is Swedish."
+c_akkel,Kandalaksha,RUS,Arkhangelsk Governorate,,medium,Kandalaksha,RUS,Russian SFSR: Karelian ASSR,,medium,Kandalaksha raion was in the Karelian ASSR from 1927 to 1938. The Imandra (Akkala and Ekostrov) half was in Murmansk Okrug of Leningrad Oblast.
+c_inari,Enare,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Inari,FIN,Oulu Province,,high,"Oulu Province in 1901. The Petsamo barony on its north-east side was Russian in 1901; in 1929 Petsamo was Finnish and part of Oulu Province, and Lapland Province was created only in 1938."
+c_kitka,Kuolajärvi,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Kuolajärvi,FIN,Oulu Province,,high,Oulu Province in 1901. The parish was renamed Salla in 1936 and partly ceded in 1940.
+c_koutajoki,Kestenga,RUS,Arkhangelsk Governorate,,medium,Kestenga,RUS,Russian SFSR: Karelian ASSR,,medium,Kem uyezd in 1901.
+c_peaccam,Kemi,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Kemi,FIN,Oulu Province,,high,"Oulu Province in 1901. The key looks like Petsamo, but the baronies are Kemi, Kemijärvi, Ii and Kuusamo."
+c_skolt,Kola,RUS,Arkhangelsk Governorate,,medium,Murmansk,RUS,Russian SFSR: Leningrad Oblast,,medium,"One county holds both Kola Bay and the Pechenga coast. Kola and Murmansk (founded 1916), with two of three baronies, were Soviet (Murmansk Okrug); the western barony was Finnish Petsamo from 1920. Finland keeps an Arctic outlet through c_inari."
+c_sombio,Sompio,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,medium,Sompio,FIN,Oulu Province,,medium,Oulu Province in 1901. Suonikylä (Suenjel) was Russian in 1901 and Finnish from 1920; the two eastern baronies were in Soviet Murmansk Okrug.
+c_east_kiilt,Lovozero,RUS,Arkhangelsk Governorate,,high,Lovozero,RUS,Russian SFSR: Leningrad Oblast,,high,Murmansk Okrug in 1929.
+c_jovvkuj,Semiostrovye,RUS,Arkhangelsk Governorate,,medium,Semiostrovye,RUS,Russian SFSR: Leningrad Oblast,,medium,Murman coast of the Semiostrovsky Sami. Murmansk Okrug in 1929.
+c_kintus,Varzuga,RUS,Arkhangelsk Governorate,,medium,Varzuga,RUS,Russian SFSR: Leningrad Oblast,,medium,Tersky coast. Murmansk Okrug in 1929.
+c_ter,Ponoy,RUS,Arkhangelsk Governorate,,high,Ponoy,RUS,Russian SFSR: Leningrad Oblast,,high,Murmansk Okrug in 1929.
+c_biton,Umeå,SWE,Västerbottens län,,high,Umeå,SWE,Västerbottens län,,high,Swedish on both dates; Piteå and Arvidsjaur were in Norrbottens län. The mod gives it to Russia and Finland.
+c_julevadno,Luleå,SWE,Norrbottens län,,high,Luleå,SWE,Norrbottens län,,high,"Swedish on both dates. The Duortnus barony is Tornio, on the Finnish bank; Haparanda is the Swedish border town."
+c_kittila,Rovaniemi,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Rovaniemi,FIN,Oulu Province,,high,Oulu Province in 1901. Also Kittilä and Sodankylä.
+c_torne,Pajala,SWE,Norrbottens län,,high,Pajala,SWE,Norrbottens län,,high,"Swedish side of the Torne valley (Överkalix, Kangos, Vettasjärvi)."
+c_dalabergslagen,Falun,SWE,Kopparbergs län,,high,Falun,SWE,Kopparbergs län,,high,
+c_dalarna,Mora,SWE,Kopparbergs län,,high,Mora,SWE,Kopparbergs län,,high,
+c_varmland,Karlstad,SWE,Värmlands län,,high,Karlstad,SWE,Värmlands län,,high,
+c_vastmanland,Västerås,SWE,Västmanlands län,,high,Västerås,SWE,Västmanlands län,,high,
+c_gutland,Visby,SWE,Gotlands län,,high,Visby,SWE,Gotlands län,,high,
+c_angermanland,Härnösand,SWE,Västernorrlands län,,high,Härnösand,SWE,Västernorrlands län,,high,
+c_halsingland,Hudiksvall,SWE,Gävleborgs län,,high,Hudiksvall,SWE,Gävleborgs län,,high,
+c_medelpad,Sundsvall,SWE,Västernorrlands län,,high,Sundsvall,SWE,Västernorrlands län,,high,
+c_kinda,Linköping,SWE,Östergötlands län,,high,Linköping,SWE,Östergötlands län,,high,
+c_narke,Örebro,SWE,Örebro län,,high,Örebro,SWE,Örebro län,,high,
+c_ostergotland,Norrköping,SWE,Östergötlands län,,high,Norrköping,SWE,Östergötlands län,,high,
+c_finnveden,Värnamo,SWE,Jönköpings län,,high,Värnamo,SWE,Jönköpings län,,high,The Ljungby part was in Kronobergs län.
+c_more,Kalmar,SWE,Kalmar län,,high,Kalmar,SWE,Kalmar län,,high,
+c_njudung,Jönköping,SWE,Jönköpings län,,high,Jönköping,SWE,Jönköpings län,,high,
+c_oland,Öland,SWE,Kalmar län,,high,Öland,SWE,Kalmar län,,high,
+c_sevede,Västervik,SWE,Kalmar län,,high,Västervik,SWE,Kalmar län,,high,
+c_varend,Växjö,SWE,Kronobergs län,,high,Växjö,SWE,Kronobergs län,,high,
+c_aland,Åland,RUS,Grand Duchy of Finland,Governor-General Nikolay Bobrikov with the Finnish Senate,high,Åland,FIN,Åland Province,Åland Landsting (autonomous assembly),high,Turku and Pori Province in 1901; separate province from 1918. The League of Nations confirmed Finnish sovereignty in June 1921.
+c_gastrikland,Gefle,SWE,Gävleborgs län,,high,Gävle,SWE,Gävleborgs län,,high,
+c_sodermannaland,Nyköping,SWE,Södermanlands län,,high,Nyköping,SWE,Södermanlands län,,high,
+c_upland,Stockholm,SWE,Stockholms län,,high,Stockholm,SWE,Stockholms län,,high,Capital; the city had its own governor outside the county. Uppsala was in Uppsala län.
+c_dal,Åmål,SWE,Älvsborgs län,,high,Åmål,SWE,Älvsborgs län,,high,
+c_nordmark,Arvika,SWE,Värmlands län,,high,Arvika,SWE,Värmlands län,,high,
+c_skara,Skara,SWE,Skaraborgs län,,high,Skara,SWE,Skaraborgs län,,high,
+c_vastergotland,Gothenburg,SWE,Göteborgs och Bohus län,,medium,Gothenburg,SWE,Göteborgs och Bohus län,,medium,"The inland part (Falköping, Lödöse) was in Skaraborgs and Älvsborgs län."
+c_birsk,Birsk,RUS,Ufa Governorate,,high,Birsk,RUS,Russian SFSR: Bashkir ASSR,,high,
+c_prigoro_tabynsk,Tabynsk,RUS,Ufa Governorate,,high,Tabynsk,RUS,Russian SFSR: Bashkir ASSR,,high,
+c_ufa,Ufa,RUS,Ufa Governorate,,high,Ufa,RUS,Russian SFSR: Bashkir ASSR,,high,
+c_sakmara,Baymak,RUS,Orenburg Governorate,,medium,Baymak,RUS,Russian SFSR: Bashkir ASSR,,medium,"Three of four baronies were in Bashkiria; Verkhneuralsk, on the northern edge, was in Ural Oblast in 1929. Magnitogorsk was not yet built."
+c_yanokul,Beloretsk,RUS,Orenburg Governorate,,high,Beloretsk,RUS,Russian SFSR: Bashkir ASSR,,high,The Inzer part was in Ufa Governorate.
+c_duvan,Duvan,RUS,Ufa Governorate,,high,Duvan,RUS,Russian SFSR: Bashkir ASSR,,high,
+c_karabash,Zlatoust,RUS,Ufa Governorate,,high,Zlatoust,RUS,Russian SFSR: Ural Oblast,,high,Zlatoust Okrug in 1929. The Revda part was in Perm Governorate.
+c_uiska,Satka,RUS,Ufa Governorate,,medium,Satka,RUS,Russian SFSR: Ural Oblast,,medium,The Uyskaya part was in Orenburg Governorate.
+c_uraltau,Krasnoufimsk,RUS,Perm Governorate,,high,Krasnoufimsk,RUS,Russian SFSR: Ural Oblast,,high,"Upper Ufa valley with Achit and Arti. The CK3 barony of that name was placed too far north, in c_perm."
+c_chadrinsk,Shadrinsk,RUS,Perm Governorate,,high,Shadrinsk,RUS,Russian SFSR: Ural Oblast,,high,
+c_chelabinsk,Chelyabinsk,RUS,Orenburg Governorate,,high,Chelyabinsk,RUS,Russian SFSR: Ural Oblast,,high,
+c_yekaterinburg,Ekaterinburg,RUS,Perm Governorate,,high,Sverdlovsk,RUS,Russian SFSR: Ural Oblast,,high,Renamed Sverdlovsk in 1924; capital of Ural Oblast.
+c_atkarsk,Atkarsk,RUS,Saratov Governorate,,high,Atkarsk,RUS,Russian SFSR: Lower Volga Krai,,high,
+c_penza,Penza,RUS,Penza Governorate,,high,Penza,RUS,Russian SFSR: Middle Volga Oblast,,high,"Saransk was the seat of Mordvin Okrug, formed in 1928."
+c_petrovsk,Petrovsk,RUS,Saratov Governorate,,high,Petrovsk,RUS,Russian SFSR: Lower Volga Krai,,high,
+c_saratov,Saratov,RUS,Saratov Governorate,,high,Saratov,RUS,Russian SFSR: Lower Volga Krai,,high,Capital of Lower Volga Krai.
+c_balachev,Balashov,RUS,Saratov Governorate,,high,Balashov,RUS,Russian SFSR: Lower Volga Krai,,high,
+c_khopyor,Uryupinskaya,RUS,Don Host Oblast,Don Cossack Host (appointed ataman),high,Uryupinskaya,RUS,Russian SFSR: Lower Volga Krai,,high,Khopyor Okrug on both dates. Uryupinsk became a town only in 1929.
+c_tuluchezeva,Novokhopersk,RUS,Voronezh Governorate,,high,Novokhopersk,RUS,Russian SFSR: Central Black Earth Oblast,,high,
+c_cheboksary,Cheboksary,RUS,Kazan Governorate,,high,Cheboksary,RUS,Russian SFSR: Chuvash ASSR,,high,The Alatyr part was in Simbirsk Governorate in 1901.
+c_lachyk-uba,Morshansk,RUS,Tambov Governorate,,low,Morshansk,RUS,Russian SFSR: Central Black Earth Oblast,,low,"The town named on the map is Morshansk, but CK3 places it far too close to Cheboksary, where Sergach and Arzamas (Nizhny Novgorod Governorate) really are. Named after its town."
+c_rakcha,Shatsk,RUS,Tambov Governorate,,medium,Shatsk,RUS,Russian SFSR: Ryazan Governorate,,medium,Shatsk moved from Tambov to Ryazan Governorate in 1923. The county stands where Arzamas really lies; named after its town.
+c_kozlov,Kozlov,RUS,Tambov Governorate,,high,Kozlov,RUS,Russian SFSR: Central Black Earth Oblast,,high,Renamed Michurinsk only in 1932. Ranenburg was in Ryazan Governorate.
+c_saran,Nizhny Lomov,RUS,Penza Governorate,,low,Nizhny Lomov,RUS,Russian SFSR: Middle Volga Oblast,,low,Forest steppe between Penza and Morshansk; its baronies are small places. Named after the nearest uyezd town.
+c_serdosk,Serdobsk,RUS,Saratov Governorate,,medium,Serdobsk,RUS,Russian SFSR: Lower Volga Krai,,medium,The Kirsanov part was in Tambov Governorate and in Central Black Earth Oblast in 1929.
+c_durovka,Borisoglebsk,RUS,Tambov Governorate,,high,Borisoglebsk,RUS,Russian SFSR: Central Black Earth Oblast,,high,Borisoglebsk Okrug in 1929.
+c_matya,Gryazi,RUS,Tambov Governorate,,medium,Gryazi,RUS,Russian SFSR: Central Black Earth Oblast,,medium,Matyra valley around the Gryazi railway junction.
+c_tambov,Tambov,RUS,Tambov Governorate,,high,Tambov,RUS,Russian SFSR: Central Black Earth Oblast,,high,
+c_karatayak,Korotoyak,RUS,Voronezh Governorate,,high,Korotoyak,RUS,Russian SFSR: Central Black Earth Oblast,,high,Also Bobrov and Pavlovsk.
+c_khursa,Stary Oskol,RUS,Kursk Governorate,,medium,Stary Oskol,RUS,Russian SFSR: Central Black Earth Oblast,,medium,
+c_oskol,Belgorod,RUS,Kursk Governorate,,high,Belgorod,RUS,Russian SFSR: Central Black Earth Oblast,,high,Belgorod Okrug in 1929.
+c_voronezh,Voronezh,RUS,Voronezh Governorate,,high,Voronezh,RUS,Russian SFSR: Central Black Earth Oblast,,high,"Capital of Central Black Earth Oblast, formed on 14 May 1928. Usman and Lipetsk were in Tambov Governorate."
+c_kumych,Bisert,RUS,Perm Governorate,,medium,Bisert,RUS,Russian SFSR: Ural Oblast,,medium,"Middle Urals works around Bisert, Klenovskoye and Kirgishany."
+c_lysva,Lysva,RUS,Perm Governorate,,high,Lysva,RUS,Russian SFSR: Ural Oblast,,high,
+c_perm,Perm,RUS,Perm Governorate,,high,Perm,RUS,Russian SFSR: Ural Oblast,,high,
+c_sebur,Okhansk,RUS,Perm Governorate,,high,Okhansk,RUS,Russian SFSR: Ural Oblast,,high,The southern edge towards Sarapul was in Vyatka Governorate.
+c_glazov,Glazov,RUS,Vyatka Governorate,,high,Glazov,RUS,Russian SFSR: Votyak AO,,high,The Votyak Autonomous Oblast was renamed Udmurt in 1932; it was attached to Nizhny Novgorod Oblast on 14 January 1929.
+c_kargadan,Kudymkar,RUS,Perm Governorate,,medium,Kudymkar,RUS,Russian SFSR: Ural Oblast,,medium,Komi-Permyak National Okrug of Ural Oblast from 1925.
+c_kolyn,Vyatka,RUS,Vyatka Governorate,,high,Vyatka,RUS,Russian SFSR: Vyatka Governorate,,high,Renamed Kirov in 1934. Joined to Nizhny Novgorod Oblast by the decree of 14 January 1929.
+c_palniki,Kaygorod,RUS,Vyatka Governorate,,medium,Kaygorod,RUS,Russian SFSR: Vyatka Governorate,,medium,"Upper Kama forest around Kai; the eastern villages were in Cherdyn uyezd, Perm Governorate."
+c_kerken,Cherdyn,RUS,Perm Governorate,,high,Cherdyn,RUS,Russian SFSR: Ural Oblast,,high,Upper Kama Okrug in 1929.
+c_ural,Solikamsk,RUS,Perm Governorate,,high,Solikamsk,RUS,Russian SFSR: Ural Oblast,,high,
+c_votkinsk,Votkinsk,RUS,Vyatka Governorate,,high,Votkinsk,RUS,Russian SFSR: Ural Oblast,,high,Sarapul uyezd in 1901. The town was in Ural Oblast from 1923 to 1934 and not in the Votyak AO.
+c_bugurslan,Buguruslan,RUS,Samara Governorate,,high,Buguruslan,RUS,Russian SFSR: Middle Volga Oblast,,high,Buguruslan Okrug in 1929.
+c_kumertau,Meleuz,RUS,Ufa Governorate,,medium,Meleuz,RUS,Russian SFSR: Bashkir ASSR,,medium,Kumertau was founded only in 1947. The southern part was in Orenburg Governorate.
+c_salavat,Sterlitamak,RUS,Ufa Governorate,,high,Sterlitamak,RUS,Russian SFSR: Bashkir ASSR,,high,Salavat was founded only in 1948.
+c_belebey,Belebey,RUS,Ufa Governorate,,high,Belebey,RUS,Russian SFSR: Bashkir ASSR,,high,
+c_jalmat,Bugulma,RUS,Samara Governorate,,high,Bugulma,RUS,Russian SFSR: Tatar ASSR,,high,
+c_siun,Menzelinsk,RUS,Ufa Governorate,,high,Menzelinsk,RUS,Russian SFSR: Tatar ASSR,,high,
+c_elabuga,Izhevsk,RUS,Vyatka Governorate,,medium,Izhevsk,RUS,Russian SFSR: Votyak AO,,medium,Izhevsk was seat of the Votyak AO from 1921 and by far the largest town; Mozhga was also in it. The capital barony Yelabuga was in Tatar ASSR in 1929.
+c_kazan,Kazan,RUS,Kazan Governorate,,high,Kazan,RUS,Russian SFSR: Tatar ASSR,,high,
+c_mamadych,Mamadysh,RUS,Kazan Governorate,,high,Mamadysh,RUS,Russian SFSR: Tatar ASSR,,high,
+c_mari-turek,Mari-Turek,RUS,Vyatka Governorate,,high,Mari-Turek,RUS,Russian SFSR: Mari AO,,high,Urzhum uyezd in 1901.
+c_yoshkar-ola,Tsarevokokshaysk,RUS,Kazan Governorate,,high,Yoshkar-Ola,RUS,Russian SFSR: Mari AO,,high,"Krasnokokshaysk from 1919, Yoshkar-Ola from January 1928."
+c_cykma,Kozmodemyansk,RUS,Kazan Governorate,,medium,Kozmodemyansk,RUS,Russian SFSR: Mari AO,,medium,Tsykma is the Mari name of Kozmodemyansk. The Semyonov part was in Nizhny Novgorod Governorate.
+c_martyuba,Vetluga,RUS,Kostroma Governorate,,high,Vetluga,RUS,Russian SFSR: Nizhny Novgorod Governorate,,high,Vetluga uyezd passed from Kostroma to Nizhny Novgorod Governorate in 1922.
+c_ashli,Simbirsk,RUS,Simbirsk Governorate,,high,Ulyanovsk,RUS,Russian SFSR: Middle Volga Oblast,,high,Renamed Ulyanovsk in 1924.
+c_bolghar,Chistopol,RUS,Kazan Governorate,,high,Chistopol,RUS,Russian SFSR: Tatar ASSR,,high,Also Spassk with the ruins of Bolghar.
+c_karabolam,Melekess,RUS,Samara Governorate,,medium,Melekess,RUS,Russian SFSR: Middle Volga Oblast,,medium,Left bank between Bolghar and Samara. The Aksubayevo part was in Kazan Governorate and in Tatar ASSR in 1929.
+c_samar_VB,Samara,RUS,Samara Governorate,,high,Samara,RUS,Russian SFSR: Middle Volga Oblast,,high,Capital of Middle Volga Oblast.
+c_yar-calli,Chelny,RUS,Ufa Governorate,,high,Chelny,RUS,Russian SFSR: Tatar ASSR,,high,Naberezhnye Chelny.

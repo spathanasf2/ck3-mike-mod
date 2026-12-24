@@ -1,0 +1,265 @@
+county,name_1901,owner_1901,unit_1901,local_1901,conf_1901,name_1929,owner_1929,unit_1929,local_1929,conf_1929,note
+c_guastalla,Guastalla,ITA,Province of Reggio nell'Emilia,,high,Guastalla,ITA,Province of Reggio nell'Emilia,,high,Region: Emilia-Romagna.
+c_modena,Modena,ITA,Province of Modena,,high,Modena,ITA,Province of Modena,,high,Region: Emilia-Romagna. Reggio Emilia is its own province.
+c_parma,Parma,ITA,Province of Parma,,high,Parma,ITA,Province of Parma,,high,"Region: Emilia-Romagna. Bobbio was in the province of Pavia until 1923, then Piacenza."
+c_piacenza,Piacenza,ITA,Province of Piacenza,,high,Piacenza,ITA,Province of Piacenza,,high,Region: Emilia-Romagna.
+c_tortona,Tortona,ITA,Province of Alessandria,,high,Tortona,ITA,Province of Alessandria,,high,Region: Piedmont. Voghera is in the province of Pavia (Lombardy).
+c_aquileia,Trieste,AUH,Austrian Littoral,,medium,Trieste,ITA,Province of Trieste,,high,"1901 border county: Trieste, Aquileia and Grado were Austrian, Udine was Italian (province of Udine) since 1866. Trieste, the main town and seat of the Littoral, decides. Annexed by Italy under St Germain and Rapallo in 1920."
+c_friuli,Pordenone,ITA,Province of Udine,,high,Pordenone,ITA,Province of Udine (Friuli),,high,Region: Veneto. Portogruaro and Caorle are in the province of Venice. The province of Udine was officially renamed Friuli in 1923.
+c_gorz,Görz,AUH,Austrian Littoral,,high,Gorizia,ITA,Province of Gorizia,,high,1901 crownland of Gorizia and Gradisca. Province abolished in 1923 and restored in January 1927. Tolmin is Tolmino.
+c_genoa,Genoa,ITA,Province of Genoa,,high,Genoa,ITA,Province of Genoa,,high,Region: Liguria.
+c_luni,Spezia,ITA,Province of Genoa,,high,Spezia,ITA,Province of La Spezia,,high,Region: Liguria. Province of La Spezia created in 1923. Fivizzano is in Massa and Carrara.
+c_savona,Savona,ITA,Province of Genoa,,high,Savona,ITA,Province of Savona,,high,"Region: Liguria. Province of Savona created in January 1927. Ventimiglia lay in Porto Maurizio, renamed Imperia in 1923."
+c_pula,Pola,AUH,Austrian Littoral,,high,Pola,ITA,Province of Pola (Istria),,high,"1901 Margraviate of Istria within the Littoral. Italian by the Treaty of Rapallo, 12 November 1920."
+c_brescia,Brescia,ITA,Province of Brescia,,high,Brescia,ITA,Province of Brescia,,high,Region: Lombardy. Bergamo is its own province.
+c_cremona,Cremona,ITA,Province of Cremona,,high,Cremona,ITA,Province of Cremona,,high,Region: Lombardy.
+c_lombardia,Milan,ITA,Province of Milan,,high,Milan,ITA,Province of Milan,,high,Region: Lombardy. Varese was in the province of Como until its own province was created in 1927.
+c_mantua,Mantua,ITA,Province of Mantua,,high,Mantua,ITA,Province of Mantua,,high,Region: Lombardy.
+c_pavia,Pavia,ITA,Province of Pavia,,high,Pavia,ITA,Province of Pavia,,high,Region: Lombardy. Lodi is in the province of Milan.
+c_canavese,Ivrea,ITA,Province of Turin,,high,Ivrea,ITA,Province of Aosta,,medium,Region: Piedmont. The former district of Ivrea was put in the new province of Aosta in 1927. Pinerolo and Susa stayed in Turin.
+c_monferrato,Asti,ITA,Province of Alessandria,,high,Asti,ITA,Province of Alessandria,,high,Region: Piedmont. Asti had no province of its own until 1935. Alba is in Cuneo.
+c_novara,Novara,ITA,Province of Novara,,high,Novara,ITA,Province of Novara,,high,Region: Piedmont. Vercelli and Biella became the province of Vercelli in 1927.
+c_saluzzo,Cuneo,ITA,Province of Cuneo,,high,Cuneo,ITA,Province of Cuneo,,high,Region: Piedmont. Named for the provincial seat. Saluzzo and Mondovì are district towns.
+c_turin,Turin,ITA,Province of Turin,,high,Turin,ITA,Province of Turin,,high,Region: Piedmont.
+c_piombino,Piombino,ITA,Province of Pisa,,high,Piombino,ITA,Province of Leghorn,,high,Region: Tuscany. Piombino moved from Pisa to Leghorn (Livorno) in 1925. Elba belonged to Leghorn on both dates.
+c_pisa,Pisa,ITA,Province of Pisa,,high,Pisa,ITA,Province of Pisa,,high,"Region: Tuscany. Leghorn (Livorno), the larger port, is its own province."
+c_arezzo,Arezzo,ITA,Province of Arezzo,,high,Arezzo,ITA,Province of Arezzo,,high,Region: Tuscany.
+c_firenze,Florence,ITA,Province of Florence,,high,Florence,ITA,Province of Florence,,high,Region: Tuscany.
+c_grosseto,Grosseto,ITA,Province of Grosseto,,high,Grosseto,ITA,Province of Grosseto,,high,Region: Tuscany. Montalcino is in the province of Siena.
+c_lucca,Lucca,ITA,Province of Lucca,,high,Lucca,ITA,Province of Lucca,,high,Region: Tuscany. Pistoia was in the province of Florence until its own province was created in 1927.
+c_siena,Siena,ITA,Province of Siena,,high,Siena,ITA,Province of Siena,,high,Region: Tuscany.
+c_soana,Orbetello,ITA,Province of Grosseto,,high,Orbetello,ITA,Province of Grosseto,,high,Region: Tuscany.
+c_volterra,Volterra,ITA,Province of Pisa,,high,Volterra,ITA,Province of Pisa,,high,Region: Tuscany. San Gimignano is in the province of Siena.
+c_bormio,Bormio,ITA,Province of Sondrio,,high,Bormio,ITA,Province of Sondrio,,high,Region: Lombardy. Müstair is Swiss (Grisons).
+c_como,Como,ITA,Province of Como,,high,Como,ITA,Province of Como,,high,Region: Lombardy. Bellinzona is Swiss (Ticino).
+c_trent,Trent,AUH,Tyrol,,high,Trento,ITA,Province of Trento,,high,"Tirano is in the Italian Valtellina on both dates. Trento, Riva and Bozen passed to Italy in 1919-1920. Bolzano became a separate province in January 1927."
+c_valtellina,Sondrio,ITA,Province of Sondrio,,high,Sondrio,ITA,Province of Sondrio,,high,Region: Lombardy.
+c_padua,Padua,ITA,Province of Padua,,high,Padua,ITA,Province of Padua,,high,Region: Veneto. Lonigo is in the province of Vicenza.
+c_polesine,Rovigo,ITA,Province of Rovigo,,high,Rovigo,ITA,Province of Rovigo,,high,Region: Veneto.
+c_treviso,Treviso,ITA,Province of Treviso,,high,Treviso,ITA,Province of Treviso,,high,Region: Veneto. Vicenza is its own province.
+c_verona,Verona,ITA,Province of Verona,,high,Verona,ITA,Province of Verona,,high,Region: Veneto.
+c_ancona,Ancona,ITA,Province of Ancona,,high,Ancona,ITA,Province of Ancona,,high,Region: Marche. Macerata is its own province.
+c_civitas_castelli,Città di Castello,ITA,Province of Perugia,,high,Città di Castello,ITA,Province of Perugia,,high,Region: Umbria.
+c_fermo,Ascoli Piceno,ITA,Province of Ascoli Piceno,,high,Ascoli Piceno,ITA,Province of Ascoli Piceno,,high,Region: Marche.
+c_rimini,Rimini,ITA,Province of Forlì,,high,Rimini,ITA,Province of Forlì,,high,"Region: Emilia-Romagna. Pesaro and Senigallia are in the Marche. San Marino, an independent republic with no registry id, lies on the edge of this county and Urbino."
+c_urbino,Urbino,ITA,Province of Pesaro and Urbino,,high,Urbino,ITA,Province of Pesaro and Urbino,,high,"Region: Marche. San Marino, an independent republic with no registry id, lies inside the Montefeltro on the edge of this county."
+c_roma,Vatican,ITA,Province of Rome,Pope Leo XIII (Vatican palaces only),high,Vatican,ITA,Province of Rome,Pope Pius XI (Vatican palaces only),high,"Region: Latium. No Vatican state on either date. Italy governed the ground and the Law of Guarantees of 1871 left the Pope the use of the palaces, which he refused to accept as a settlement. The Lateran Treaty was signed on 11 February and in force on 7 June 1929. Most of the county is Sutri, Farfa and the Sabina north of Rome."
+c_roma_urbs,Rome,ITA,Province of Rome,,high,Rome,ITA,Province of Rome,Governorate of Rome (city),high,"Region: Latium. Capital of Italy. The papacy still disputed the seizure of 1870 on both dates, but the Holy See has no registry id."
+c_segni,Frosinone,ITA,Province of Rome,,high,Frosinone,ITA,Province of Frosinone,,high,Region: Latium. Province of Frosinone created in January 1927. Segni and Palestrina stayed in Rome.
+c_tuscolo,Velletri,ITA,Province of Rome,,high,Velletri,ITA,Province of Rome,,high,Region: Latium. The Pontine province of Littoria dates only from 1934.
+c_viterbo,Viterbo,ITA,Province of Rome,,high,Viterbo,ITA,Province of Viterbo,,high,Region: Latium. Province of Viterbo created in January 1927. Civitavecchia stayed in Rome.
+c_bologna,Bologna,ITA,Province of Bologna,,high,Bologna,ITA,Province of Bologna,,high,Region: Emilia-Romagna.
+c_casentino,Modigliana,ITA,Province of Florence,,high,Modigliana,ITA,Province of Forlì,,high,"Region: Tuscany. CK3 calls it Casentino, but its towns are in the Tuscan Romagna, moved from Florence to Forlì in 1923. In Emilia-Romagna in 1929."
+c_ferrara,Ferrara,ITA,Province of Ferrara,,high,Ferrara,ITA,Province of Ferrara,,high,Region: Emilia-Romagna.
+c_ravenna,Ravenna,ITA,Province of Ravenna,,high,Ravenna,ITA,Province of Ravenna,,high,Region: Emilia-Romagna. Forlì is its own province and Imola is in Bologna.
+c_abruzzi,Rieti,ITA,Province of Perugia,,medium,Rieti,ITA,Province of Rieti,,medium,"Region: Umbria. Three towns in three provinces. Rieti, the largest, moved from Perugia to Rome in 1923 and got its own province in 1927 (then in Latium). Avezzano is in Aquila and Subiaco in Rome."
+c_orvieto,Perugia,ITA,Province of Perugia,,high,Perugia,ITA,Province of Perugia,,high,Region: Umbria. Orvieto went to the new province of Terni in 1927.
+c_spoleto,Spoleto,ITA,Province of Perugia,,high,Spoleto,ITA,Province of Perugia,,high,Region: Umbria. Terni and Narni became the province of Terni in 1927.
+c_teate,Chieti,ITA,Province of Chieti,,high,Chieti,ITA,Province of Chieti,,high,Region: Abruzzi and Molise. Agnone is in the province of Campobasso.
+c_teramo,Teramo,ITA,Province of Teramo,,high,Teramo,ITA,Province of Teramo,,high,Region: Abruzzi and Molise. Aquila is its own province.
+c_ajaccio,Ajaccio,FRA,Corsica (department),,high,Ajaccio,FRA,Corsica (department),,high,French since 1768. Never held by the Kingdom of Italy.
+c_bastia,Bastia,FRA,Corsica (department),,high,Bastia,FRA,Corsica (department),,high,French since 1768. Never held by the Kingdom of Italy.
+c_vecchio,Bonifacio,FRA,Corsica (department),,high,Bonifacio,FRA,Corsica (department),,high,French since 1768. Never held by the Kingdom of Italy. Vecchio is Porto-Vecchio.
+c_arborea,Oristano,ITA,Province of Cagliari,,high,Oristano,ITA,Province of Cagliari,,high,Region: Sardinia.
+c_cagliari,Cagliari,ITA,Province of Cagliari,,high,Cagliari,ITA,Province of Cagliari,,high,Region: Sardinia.
+c_gallura,Terranova Pausania,ITA,Province of Sassari,,high,Terranova Pausania,ITA,Province of Sassari,,high,Region: Sardinia. Name of Olbia until 1939. Galtellì joined the new province of Nuoro in 1927.
+c_logudoro,Sassari,ITA,Province of Sassari,,high,Sassari,ITA,Province of Sassari,,high,Region: Sardinia.
+c_tortoli,Tortolì,ITA,Province of Cagliari,,high,Tortolì,ITA,Province of Nuoro,,high,Region: Sardinia. The Lanusei district went to the new province of Nuoro in 1927.
+c_galatia_salutaris,Bolvadin,OTT,Hüdavendigâr (Brusa) vilayet,,medium,Bolvadin,TUR,Afyonkarahisar province,,medium,"Three towns in three vilayets. Germa is by Sivrihisar (Angora, then Eskisehir) and Tyraion is Ilgin (Konia)."
+c_isauria,Karaman,OTT,Konia vilayet,,high,Karaman,TUR,Konya province,,high,
+c_lycaonia,Konia,OTT,Konia vilayet,,high,Konya,TUR,Konya province,,high,
+c_pacatiana,Afyon Karahisar,OTT,Hüdavendigâr (Brusa) vilayet,,high,Afyon Karahisar,TUR,Afyonkarahisar province,,high,Aezani and Nakoleia lie towards Kütahya and Eskisehir.
+c_philomelium,Akshehir,OTT,Konia vilayet,,high,Akshehir,TUR,Konya province,,high,"Antioch in Pisidia is Yalvach, in Isparta Vilayet in 1929."
+c_pisidia,Isparta,OTT,Konia vilayet,,high,Isparta,TUR,Isparta province,,high,1901 sanjak of Hamid. Burdur is its own vilayet in 1929.
+c_selge,Beyshehir,OTT,Konia vilayet,,high,Beyshehir,TUR,Konya province,,high,
+c_cappadocia,Nigde,OTT,Konia vilayet,,high,Nigde,TUR,Niğde province,,high,Aksaray was a vilayet of its own from 1920 to 1933. Eregli is in Konya.
+c_lower_galatia,Haymana,OTT,Angora vilayet,,medium,Haymana,TUR,Ankara province,,medium,"Kochisar, by the Salt Lake, was in Konia Vilayet."
+c_charsianon,Yozgat,OTT,Angora vilayet,,high,Yozgat,TUR,Yozgat province,,high,"Mocissus is Kirshehir, a sanjak in 1901 and a vilayet in 1929."
+c_kaisereia,Kaisarieh,OTT,Angora vilayet,,high,Kayseri,TUR,Kayseri province,,high,
+c_kyzistra,Nevshehir,OTT,Konia vilayet,,medium,Nevshehir,TUR,Niğde province,,medium,Placed by position between Kayseri and Nigde. Its ancient sites are not all securely identified.
+c_caria,Mughla,OTT,Aidin (Smyrna) vilayet,,medium,Mugla,TUR,Muğla province,,medium,"Named for the seat of the sanjak of Menteshe, inside the county by estimated position. Telmessos is Makri, renamed Fethiye."
+c_lycia,Adalia,OTT,Konia vilayet,,high,Adalia,TUR,Antalya province,,high,1901 sanjak of Teke. The Italian zone of 1919-1921 had ended.
+c_pamphylia,Alaya,OTT,Konia vilayet,,high,Alaya,TUR,Antalya province,,high,"Anamur was in Adana Vilayet, then Içel."
+c_cilicia,Adana,OTT,Adana vilayet,,high,Adana,TUR,Adana province,,high,Tarsus is in Mersin Vilayet in 1929. French occupation ended in January 1922.
+c_lycandus,Göksun,OTT,Aleppo vilayet,,medium,Göksun,TUR,Maraş province,,medium,"Comana is Shar by Hajin, in Adana Vilayet."
+c_seleucia,Mersina,OTT,Adana vilayet,,high,Mersina,TUR,Mersin province,,high,Selefke is the seat of the separate Içel Vilayet in 1929.
+c_tall_hamid,Osmaniye,OTT,Adana vilayet,,high,Osmaniye,TUR,Cebelibereket province,,high,1901 sanjak of Jebel-i-Bereket. Nearest Turkish county to the Syrian mandate border fixed in 1921 and 1926.
+c_bagrewand,Bayazid,OTT,Erzerum vilayet,,high,Bayazid,TUR,Bayazıt province,Kurdish rebels on Ararat (Ihsan Nuri),high,"Alashkert, Diyadin and Patnos were Ottoman in 1901, not Armenian or Russian. Kurdish rebels held the Ararat massif from 1927 to 1930."
+c_dvin,Nakhichevan,RUS,Erivan Governorate,,high,Nakhichevan,RUS,Azerbaijan SSR,Nakhichevan ASSR,medium,Nakhichevan is the main town. Dvin and Garni are in the Armenian SSR. The Treaty of Kars fixed Nakhichevan as an autonomous area under Azerbaijan. The republic was part of the Transcaucasian SFSR in 1929.
+c_hayk,Erivan,RUS,Erivan Governorate,,high,Erivan,RUS,Armenian SSR,,high,"Kumayri is Alexandropol, renamed Leninakan in 1924. Ani was in Kars Oblast and is Turkish since 1921. The republic was part of the Transcaucasian SFSR in 1929."
+c_khachen,Karabakh,RUS,Elizavetpol Governorate,,medium,Karabakh,RUS,Azerbaijan SSR,Nagorno-Karabakh AO (part),medium,"Gandzasar and Ktis lie in Mountainous Karabakh, an autonomous oblast since 1923. Tovuz, Shamkhor and Gardman lie on the Ganja side. The republic was part of the Transcaucasian SFSR in 1929."
+c_suenik,Zangezur,RUS,Elizavetpol Governorate,,high,Zangezur,RUS,Armenian SSR,,high,Goris and Kapan. Jugha (Julfa) is in Nakhichevan. The republic was part of the Transcaucasian SFSR in 1929.
+c_vanand,Kars,RUS,Kars Oblast,,high,Kars,TUR,Kars province,,high,Russian 1878-1918. Turkish under the treaties of Moscow (16 March 1921) and Kars (13 October 1921).
+c_melitene,Malatia,OTT,Mamuret-ul-Aziz vilayet,,high,Malatya,TUR,Malatya province,,high,"Ottoman, not Armenian or Russian."
+c_mesopotamia,Dersim,OTT,Mamuret-ul-Aziz vilayet,"Dersim Kurdish tribes, little state control",medium,Dersim,TUR,Elaziz province,First Inspectorate-General (Ibrahim Tali),medium,"Chemishgezek is in Dersim. Kemah was in Erzerum Vilayet, then Erzincan. Palu was in Diarbekir Vilayet in 1901."
+c_theodosiopolis,Erzerum,OTT,Erzerum vilayet,,high,Erzerum,TUR,Erzurum province,,high,"Ottoman, not Armenian or Russian."
+c_apahunik,Mush,OTT,Bitlis vilayet,,high,Mush,TUR,Bitlis province,First Inspectorate-General (Ibrahim Tali),medium,"Mush became a vilayet again, with Bitlis as its district, by a law passed later in 1929. Arjish is in Van."
+c_turuberan,Khinis,OTT,Erzerum vilayet,,medium,Hinis,TUR,Erzurum province,,medium,Varto was in Bitlis Vilayet.
+c_vaspurakan,Van,OTT,Van vilayet,,high,Van,TUR,Van province,First Inspectorate-General (Ibrahim Tali),high,Maku is Persian on both dates and had its own khan in 1901. The frontier by Kotur was not settled on either date.
+c_naissus,Nish,SRB,Niš Okrug,,high,Niš,YUG,Niš Oblast,,high,"Breznik is Bulgarian on both dates. Pirot had its own department in 1901. Tsaribrod, ceded by Bulgaria in 1920, lies beside Pirot."
+c_ohrid,Monastir,OTT,Monastir vilayet,,high,Bitolj,YUG,Bitolj Oblast,,medium,"Three-way split after 1913. Monastir and Ohrid went to Serbia, Kastoria to Greece, Korçë (Goritsa) and Devol to Albania."
+c_pirin,Djumaia,OTT,Salonica vilayet,,high,Gorna Djumaya,BGR,Petrich Okrug,,high,Ottoman until 1912. Djumaia-Bala and Melnik were kazas of the sanjak of Serres.
+c_pomoravlje,Vranya,SRB,Vranje Okrug,,medium,Vranje,YUG,Vranje Oblast,,high,Vranje and Leskovac were Serbian since 1878. Novo Brdo and Gnjilane were Ottoman (Kosovo Vilayet).
+c_skopje,Üsküb,OTT,Kosovo vilayet,,high,Skoplje,YUG,Skoplje Oblast,,high,Seat of the Kosovo Vilayet. Prilep and Kičevo were in Monastir Vilayet.
+c_strumica,Strumnitza,OTT,Salonica vilayet,,medium,Strumica,YUG,Bregalnica Oblast,,medium,Štip and Maleševo were in the Kosovo Vilayet. Strumica was Bulgarian from 1913 until ceded under the Treaty of Neuilly. Oblast seat Štip.
+c_velbazhd,Kustendil,BGR,Kyustendil Okrug,,medium,Kyustendil,BGR,Kyustendil Okrug,,medium,"Kyustendil, the main town, is Bulgarian throughout. Kratovo was Ottoman, then Serbian from 1913. Bosilegrad was Bulgarian in 1901 and Yugoslav since November 1920."
+c_constanta,Constantza,ROU,Constanța County,,high,Constantza,ROU,Constanța County,,high,"Northern Dobruja, Romanian since 1878, never Bulgarian on either date. Tulcea and Sulina are in Tulcea County."
+c_mesembria,Varna,BGR,Varna Okrug,,high,Varna,BGR,Varna Okrug,,high,Mesembria was in Eastern Rumelia. Balchik (Karvuna) was Romanian in 1929 (Caliacra County).
+c_adrianopolis,Adrianople,OTT,Adrianople vilayet,,high,Adrianople,TUR,Edirne province,,high,"Didymoteichon is Greek in 1929 (Evros). Turkish under Lausanne, 1923. Demilitarised border zone."
+c_beroe,Stara Zagora,BGR,Stara Zagora Okrug,,high,Stara Zagora,BGR,Stara Zagora Okrug,,high,"Eastern Rumelia, in law still an Ottoman province governed by the Bulgarian prince until 1908. Haskovo had its own okrug before May 1901 and again from 1922."
+c_burgas,Burgas,BGR,Burgas Okrug,,high,Burgas,BGR,Burgas Okrug,,high,"Eastern Rumelia, in law still an Ottoman province governed by the Bulgarian prince until 1908."
+c_kran,Slivno,BGR,Sliven Okrug,,high,Sliven,BGR,Burgas Okrug,,medium,"Eastern Rumelia, in law still an Ottoman province governed by the Bulgarian prince until 1908. Sliven lost its okrug in May 1901. Kazanlak (Kran) is in Stara Zagora."
+c_philippopolis,Philippopolis,BGR,Plovdiv Okrug,,high,Plovdiv,BGR,Plovdiv Okrug,,high,"Former capital of Eastern Rumelia, in law still an Ottoman province governed by the Bulgarian prince until 1908. Never British."
+c_rhodopes,Nevrokop,OTT,Salonica vilayet,,high,Nevrokop,BGR,Petrich Okrug,,medium,Ottoman until 1912. Dospat was Ottoman in 1901.
+c_zherkovo,Kirjali,OTT,Adrianople vilayet,,high,Kardjali,BGR,Mastanli Okrug,,medium,Kirjali and the Rhodope villages went back to the Ottomans in 1886 and became Bulgarian in 1912-1913. Smolyan (Pashmakli) had its own okrug in 1929.
+c_aytos,Aitos,BGR,Burgas Okrug,,high,Aytos,BGR,Burgas Okrug,,high,"Aytos was in Eastern Rumelia, in law still an Ottoman province governed by the Bulgarian prince until 1908. Provadia is in Varna."
+c_dorostorum,Shumla,BGR,Shumen Okrug,,high,Shumen,BGR,Shumen Okrug,,medium,"Bulgarian in 1901. In 1929 Silistra and Tutrakan were Romanian (Durostor County, held 1913-1916 and again from 1919), while Shumen, Preslav and Razgrad, most of the county, were Bulgarian. If Silistra is taken as main town, use Silistra, ROU for 1929."
+c_nikopolis,Plevna,BGR,Pleven Okrug,,high,Pleven,BGR,Pleven Okrug,,high,
+c_sredets,Sofia,BGR,Sofia Okrug,,high,Sofia,BGR,Sofia Okrug,,high,Capital. The principality was under nominal Ottoman suzerainty until 5 October 1908.
+c_turnovo,Tirnovo,BGR,Tarnovo Okrug,,high,Tirnovo,BGR,Tarnovo Okrug,,high,
+c_vratsa,Vratza,BGR,Vratsa Okrug,,high,Vratsa,BGR,Vratsa Okrug,,high,Lom had its own okrug before the law of May 1901.
+c_branicevo,Pozharevatz,SRB,Požarevac Okrug,,high,Požarevac,YUG,Požarevac Oblast,,high,"Serbian, not Bulgarian."
+c_vidin,Widin,BGR,Vidin Okrug,,medium,Vidin,BGR,Vidin Okrug,,medium,"Split county. Vidin and Belogradchik are Bulgarian. Zaječar, Kladovo and Petrus are Serbian (Timok and neighbouring departments). Vidin, the main town, decides. By area Zaječar, SRB then YUG, is the alternative."
+c_donjikraji,Jajce,AUH,Bosnia-Herzegovina (condominium),,high,Jajce,YUG,Travnik Oblast,,medium,Kotor Varoš and Ključ are in the Banja Luka and Bihać areas.
+c_pset,Bihać,AUH,Bosnia-Herzegovina (condominium),,high,Bihać,YUG,Bihać Oblast,,high,
+c_rama,Travnik,AUH,Bosnia-Herzegovina (condominium),,high,Travnik,YUG,Travnik Oblast,,high,Visoko is in Sarajevo.
+c_vhrbosna,Serajevo,AUH,Bosnia-Herzegovina (condominium),,high,Sarajevo,YUG,Sarajevo Oblast,,high,Seat of the Austro-Hungarian provincial government in 1901. Srebrenica is in Tuzla.
+c_cherso,Cherso,AUH,Austrian Littoral,,high,Cherso,ITA,Province of Pola (Istria),,medium,"Cres (Cherso) went to Italy under Article 3 of Rapallo. Krk (Veglia), about the same size and more populous, went to the Kingdom of Serbs, Croats and Slovenes. The first-listed town, Cres, decides."
+c_gacka,Fiume,AUH,Lands of the Hungarian Crown - Fiume,,medium,Fiume,ITA,Province of Fiume (Carnaro),,low,"Split county. Fiume, by far the main town, was a separate body of the Hungarian Crown and became Italian by the Treaty of Rome of 27 January 1924. Senj (Zengg), Brinje and Sušak, most of the land, were in Croatia-Slavonia and in 1929 Yugoslav (Primorje-Krajina Oblast, Karlovac). If land outweighs the main town, use Senj, YUG for 1929."
+c_lika,Gospić,AUH,Lands of the Hungarian Crown - Croatia-Slavonia,,high,Gospić,YUG,Primorje-Krajina Oblast,,medium,1901 Lika-Krbava County. Oblast seat Karlovac in 1929.
+c_modrus,Karlstadt,AUH,Lands of the Hungarian Crown - Croatia-Slavonia,,high,Karlovac,YUG,Primorje-Krajina Oblast,,high,Dubovac is a part of Karlovac.
+c_cetina,Spalato,AUH,Dalmatia,,high,Split,YUG,Split Oblast,,high,
+c_knin,Sebenico,AUH,Dalmatia,,high,Šibenik,YUG,Split Oblast,,high,
+c_zadar,Zara,AUH,Dalmatia,,high,Biograd na Moru,YUG,Split Oblast,,medium,"Capital of Austrian Dalmatia in 1901. By Article 2 of Rapallo the city of Zara and a strip of about 104 sq km became an Italian province. Nin, Biograd and Obrovac, nearly all the county, were Yugoslav in 1929. If the main town decides, use Zara, ITA, Province of Zara."
+c_soli,Dolnja Tuzla,AUH,Bosnia-Herzegovina (condominium),,high,Tuzla,YUG,Tuzla Oblast,,high,"In Bosnia, not Croatia."
+c_usora,Doboj,AUH,Bosnia-Herzegovina (condominium),,high,Doboj,YUG,Tuzla Oblast,,medium,"In Bosnia, not Croatia."
+c_vodica,Bosanska Dubica,AUH,Bosnia-Herzegovina (condominium),,high,Bosanska Dubica,YUG,Vrbas Oblast,,medium,"The Bosnian Krajina around Dubica and Novi, not Croatia. Oblast seat Banja Luka."
+c_vrbas,Banjaluka,AUH,Bosnia-Herzegovina (condominium),,high,Banja Luka,YUG,Vrbas Oblast,,high,"In Bosnia, not Croatia."
+c_ragusa,Ragusa,AUH,Dalmatia,,high,Dubrovnik,YUG,Dubrovnik Oblast,,high,
+c_pozega,Požega,AUH,Lands of the Hungarian Crown - Croatia-Slavonia,,high,Požega,YUG,Osijek Oblast,,medium,Kutina is in Zagreb Oblast in 1929.
+c_vukovar,Esseg,AUH,Lands of the Hungarian Crown - Croatia-Slavonia,,high,Osijek,YUG,Osijek Oblast,,high,Vakovo is Đakovo.
+c_zagorje,Warasdin,AUH,Lands of the Hungarian Crown - Croatia-Slavonia,,high,Varaždin,YUG,Zagreb Oblast,,medium,The former Bjelovar-Križevci County was split between Zagreb and Osijek oblasts in 1922. Virovitica went to Osijek.
+c_zagreb,Agram,AUH,Lands of the Hungarian Crown - Croatia-Slavonia,,high,Zagreb,YUG,Zagreb Oblast,,high,Seat of the ban of Croatia in 1901.
+c_pagania,Makarska,AUH,Dalmatia,,high,Makarska,YUG,Dubrovnik Oblast,,high,"Makarska was put in Dubrovnik Oblast in 1922, while Hvar chose Split Oblast. Omiš is also in Split."
+c_zachlumia,Mostar,AUH,Bosnia-Herzegovina (condominium),,high,Mostar,YUG,Mostar Oblast,,high,
+c_zavrsje,Livno,AUH,Bosnia-Herzegovina (condominium),,high,Livno,YUG,Travnik Oblast,,medium,Imotski is Dalmatian (Split Oblast in 1929).
+c_zelengora,Gacko,AUH,Bosnia-Herzegovina (condominium),,high,Gacko,YUG,Mostar Oblast,,high,
+c_famagusta,Famagusta,GBR,Cyprus,,high,Famagusta,GBR,Cyprus,,high,"British administration under the convention of 4 June 1878, with the Sultan still sovereign in 1901. Annexed on 5 November 1914, recognised at Lausanne in 1923, crown colony from 1925."
+c_nicosia,Nicosia,GBR,Cyprus,,high,Nicosia,GBR,Cyprus,,high,"British administration under the convention of 4 June 1878, with the Sultan still sovereign in 1901. Annexed on 5 November 1914, recognised at Lausanne in 1923, crown colony from 1925. Limassol and Paphos are in this county."
+c_cephalonia,Cephalonia,GRC,Cephalonia Prefecture,,high,Cephalonia,GRC,Cephalonia Prefecture,,high,Zante is its own prefecture.
+c_corfu,Corfu,GRC,Corfu Prefecture,,high,Corfu,GRC,Corfu Prefecture,,high,Greek since 1864. The Italian occupation of August-September 1923 had ended.
+c_antipatreia,Berat,OTT,Janina vilayet,,high,Berat,ALB,Berat Prefecture,,high,"Argyrokastro (Gjirokastër), also in Janina Vilayet, is its own prefecture in 1929."
+c_arbanon,Kroia,OTT,Scutari vilayet,,high,Tirana,ALB,Tirana Prefecture,,medium,"Krujë, Mat, Lesh and Elbasan surround Tirana, capital since 1920, which has no barony of its own. Elbasan and Mat were in Monastir Vilayet in 1901. Krujë is in Durrës Prefecture in 1929."
+c_avlonas,Avlona,OTT,Janina vilayet,,high,Valona,ALB,Vlorë Prefecture,,high,The island of Saseno off Valona was Italian from 1920.
+c_debar,Dibra,OTT,Monastir vilayet,,high,Peshkopi,ALB,Dibër Prefecture,,medium,"Split county. Debar town went to Serbia in 1913 and was Yugoslav in 1929. Peshkopi and Kukës, most of the land, are Albanian. If the main town decides, use Debar, YUG. Kukës was in the Kosovo Vilayet in 1901."
+c_dyrrachion,Durazzo,OTT,Scutari vilayet,,high,Durazzo,ALB,Durrës Prefecture,,high,
+c_aetolia,Lepanto,GRC,Aetolia and Acarnania Prefecture,,high,Naupaktos,GRC,Aetolia and Acarnania Prefecture,,high,Lidoriki is in Phocis.
+c_epeiros,Janina,OTT,Janina vilayet,,high,Yannina,GRC,Ioannina Prefecture,,high,Greek since 1913. Butrint (Buthrotum) is Albanian in 1929.
+c_metzovo,Agrafa,GRC,Evrytania Prefecture,,medium,Metsovo,GRC,Ioannina Prefecture,,medium,"The Pindus frontier of 1881 ran through it. Metsovo was Ottoman (Janina Vilayet) in 1901, but Gardiki and Agrafa, most of the land, were Greek. All Greek from 1913. If the main town decides, use Metsovo, OTT for 1901."
+c_nicopolis,Arta,GRC,Arta Prefecture,,high,Arta,GRC,Arta Prefecture,,high,"Greek since 1881. Vonitsa is in Aetolia and Acarnania. Preveza, nearby, was Ottoman until 1912."
+c_abkhazia,Sukhum-Kale,RUS,Kutais Governorate,Sukhum Okrug,high,Sukhum,RUS,Georgian SSR,SSR of Abkhazia (Nestor Lakoba),high,Treaty republic attached to Georgia until 1931. Nikopsia is on the Russian Black Sea coast. The republic was part of the Transcaucasian SFSR in 1929.
+c_guria,Batum,RUS,Kutais Governorate,Batum Okrug,high,Batum,RUS,Georgian SSR,Adjarian ASSR,high,Batum was under Kutais from 1883 to 1903. Poti lies outside Adjaria. The republic was part of the Transcaucasian SFSR in 1929.
+c_odishi,Kutais,RUS,Kutais Governorate,,high,Kutais,RUS,Georgian SSR,,high,The republic was part of the Transcaucasian SFSR in 1929.
+c_svaneti,Racha,RUS,Kutais Governorate,,high,Racha,RUS,Georgian SSR,,high,Ambrolauri and Oni. The Kasris gate is on the Ossetian side of the Caucasus. The republic was part of the Transcaucasian SFSR in 1929.
+c_hereti,Zakataly,RUS,Tiflis Governorate,Zakataly Okrug,medium,Zakataly,RUS,Azerbaijan SSR,,medium,Dedoplistskaro (Tsiteli Tskaro) is in the Georgian SSR. The republic was part of the Transcaucasian SFSR in 1929.
+c_kakheti,Telav,RUS,Tiflis Governorate,,high,Telavi,RUS,Georgian SSR,,high,The republic was part of the Transcaucasian SFSR in 1929.
+c_lori,Borchalo,RUS,Tiflis Governorate,,high,Lori,RUS,Armenian SSR,,medium,Never Ottoman on either date. Borchalo was split between the Armenian SSR (Lori) and Georgian SSR (Bolnisi). The republic was part of the Transcaucasian SFSR in 1929.
+c_tbilisi,Tiflis,RUS,Tiflis Governorate,,high,Tiflis,RUS,Georgian SSR,,high,"Seat of the Russian chief administrator of the Caucasus in 1901, and of the Transcaucasian federation in 1929. Tbilisi in foreign use only from 1936. The republic was part of the Transcaucasian SFSR in 1929."
+c_acampse,Lazistan,OTT,Trebizond vilayet,,medium,Hopa,TUR,Rize province,,medium,"Arhavi and Hopa were in the Ottoman sanjak of Lazistan, whose name was banned in 1926. Petra (Tsikhisdziri) was Russian, then in Soviet Adjaria. The 1878 frontier reached the sea just east of Hopa."
+c_kartli,Gori,RUS,Tiflis Governorate,,high,Gori,RUS,Georgian SSR,South Ossetian AO (Tskhinvali),high,The republic was part of the Transcaucasian SFSR in 1929.
+c_klarjeti,Akhaltsikh,RUS,Tiflis Governorate,,high,Akhaltsikhe,RUS,Georgian SSR,,low,"Split by the treaties of 1921. Akhaltsikhe, the largest town, and Tmogvi are Soviet Georgian. Ardahan and Ardanuch, about half the land, are Turkish (Kars and Artvin). In 1901 Ardahan was in Kars Oblast and Ardanuch in Kutais Governorate. If Ardahan is preferred, use Ardahan, TUR, Kars Vilayet for 1929. The republic was part of the Transcaucasian SFSR in 1929."
+c_tao,Olti,RUS,Kars Oblast,,medium,Oltu,TUR,Erzurum province,,medium,Tortum was Ottoman (Erzerum Vilayet) in 1901. All Turkish under the treaties of 1921. Oltu had earlier been under Kars.
+c_achaia,Patras,GRC,Achaea Prefecture,,high,Patras,GRC,Achaea and Elis Prefecture,,high,
+c_korinthos,Corinth,GRC,Corinthia Prefecture,,high,Corinth,GRC,Argolis and Corinthia Prefecture,,high,Nikli (Tegea) is in Arcadia.
+c_laconia,Sparta,GRC,Lacedaemon Prefecture,,high,Sparta,GRC,Laconia Prefecture,,high,Laconia was split in two between 1899 and 1909.
+c_messenia,Kalamata,GRC,Messenia Prefecture,,high,Kalamata,GRC,Messenia Prefecture,,high,Karytaina is in Arcadia. Kyparissia was in the short-lived prefecture of Triphylia in 1901.
+c_attica,Athens,GRC,Attica Prefecture,,high,Athens,GRC,Attica and Boeotia Prefecture,,high,Capital. Attica and Boeotia were separate from 1899 to 1909.
+c_boeotia,Livadia,GRC,Boeotia Prefecture,,high,Livadia,GRC,Attica and Boeotia Prefecture,,high,Amfissa is in Phocis.
+c_euboea,Chalcis,GRC,Euboea Prefecture,,high,Chalcis,GRC,Euboea Prefecture,,high,
+c_chandax,Candia,CRT,Heraklion Prefecture,High Commissioner Prince George; British troops,high,Candia,GRC,Heraklion Prefecture,,high,"Autonomous under the Sultan's suzerainty from 1898, protected by Britain, France, Italy and Russia. Joined to Greece in 1913. Lasithi is a separate prefecture."
+c_chania,Canea,CRT,Chania Prefecture,High Commissioner Prince George,high,Canea,GRC,Chania Prefecture,,high,"Seat of the Cretan State in 1901. Autonomous under the Sultan's suzerainty, protected by four powers. Joined to Greece in 1913. Rethymno is a separate prefecture."
+c_galatia,Angora,OTT,Angora vilayet,,high,Angora,TUR,Ankara province,,high,"Capital of Turkey since October 1923. English maps used Angora until 1930. Gangra is Chankiri, in Kastamuni Vilayet in 1901 and its own vilayet in 1929."
+c_hadrianopolis,Gerede,OTT,Kastamuni vilayet,,medium,Gerede,TUR,Bolu province,,medium,Beypazar and Nallihan are in Angora on both dates.
+c_honorias,Boli,OTT,Kastamuni vilayet,,high,Bolu,TUR,Bolu province,,high,Eregli on the coast is in Zonguldak Vilayet in 1929.
+c_aeolis,Bergama,OTT,Aidin (Smyrna) vilayet,,high,Bergama,TUR,İzmir province,,high,"Adramyttium (Edremit) was in Hüdavendigâr Vilayet, then Balikesir."
+c_halikarnassos,Budrum,OTT,Aidin (Smyrna) vilayet,,high,Bodrum,TUR,Muğla province,,high,Miletus is on the Aydin side of the border.
+c_ionia,Smyrna,OTT,Aidin (Smyrna) vilayet,,high,Smyrna,TUR,İzmir province,,high,Greek administration 1919-1922 had ended.
+c_mysia,Balikesri,OTT,Hüdavendigâr (Brusa) vilayet,,medium,Balikesir,TUR,Balıkesir province,,medium,"Named for Balikesir, the main town, which falls inside the county by estimated position. The listed Mihalich and Kirmasti were in Brusa proper."
+c_nikaea,Isnik,OTT,Hüdavendigâr (Brusa) vilayet,,high,Iznik,TUR,Bursa province,,high,Cyzicus (Erdek) is in Balikesir Vilayet in 1929.
+c_phrygia,Eskishehir,OTT,Hüdavendigâr (Brusa) vilayet,,high,Eskishehir,TUR,Eskişehir province,,high,A kaza of the sanjak of Kütahya in 1901.
+c_prusa,Brusa,OTT,Hüdavendigâr (Brusa) vilayet,,high,Brusa,TUR,Bursa province,,high,"Cotyaeum is Kütahya, a sanjak in 1901 and a vilayet in 1929."
+c_bithynia,Ismid,OTT,Ismid sanjak (independent),,high,Ismid,TUR,Kocaeli province,,high,Chalcedon (Kadiköy) belongs to Constantinople.
+c_tarsos,Adabazar,OTT,Ismid sanjak (independent),,high,Adapazar,TUR,Kocaeli province,,high,"Düzce was in the sanjak of Bolu, then Bolu Vilayet."
+c_chonae,Denizli,OTT,Aidin (Smyrna) vilayet,,high,Denizli,TUR,Denizli province,,high,"Mylasa (Milas) was in the sanjak of Menteshe, then Mugla."
+c_hadrianeia,Gediz,OTT,Hüdavendigâr (Brusa) vilayet,,medium,Gediz,TUR,Kütahya province,,medium,Hadrianeia (Dursunbey) is in Balikesir.
+c_lydia,Alashehir,OTT,Aidin (Smyrna) vilayet,,high,Alashehir,TUR,Manisa province,,high,"Sebaste is by Ushak, in Hüdavendigâr Vilayet and then Kütahya."
+c_thyatira,Akhisar,OTT,Aidin (Smyrna) vilayet,,high,Akhisar,TUR,Manisa province,,high,"Synaus (Simav) was in Hüdavendigâr Vilayet, then Kütahya."
+c_euchaita,Chorum,OTT,Angora vilayet,,high,Chorum,TUR,Çorum province,,high,Mecitözü was in Sivas Vilayet in 1901.
+c_helenopontus,Amasia,OTT,Sivas vilayet,,medium,Amasia,TUR,Amasya province,,medium,"Samsun (Amisos), the port, was in Trebizond Vilayet and is its own vilayet in 1929."
+c_sinope,Sinope,OTT,Kastamuni vilayet,,high,Sinope,TUR,Sinop province,,high,Andrapa (Vezirköprü) is in Samsun.
+c_zela,Tokat,OTT,Sivas vilayet,,high,Tokat,TUR,Tokat province,,high,
+c_cerasus,Kerasund,OTT,Trebizond vilayet,,high,Giresun,TUR,Giresun province,,high,Ünye and Fatsa are in Ordu Vilayet in 1929.
+c_colonea,Shabin Karahisar,OTT,Sivas vilayet,,high,Shabin Karahisar,TUR,Şebinkarahisar province,,high,"Neocaesarea is Niksar, in Tokat."
+c_satala,Divrik,OTT,Sivas vilayet,,medium,Divrigi,TUR,Sivas province,,medium,"Satala is by Kelkit, in Trebizond Vilayet and then Gümüshane."
+c_trebizond,Trebizond,OTT,Trebizond vilayet,,high,Trebizond,TUR,Trabzon province,,high,"Rize, Gümüshane and Erzincan (Keltzine) are separate vilayets in 1929. Erzincan was in Erzerum Vilayet in 1901."
+c_paphlagonia,Ineboli,OTT,Kastamuni vilayet,,high,Inebolu,TUR,Kastamonu province,,high,Amasra is in Zonguldak Vilayet in 1929.
+c_pompeiopolis,Kastamuni,OTT,Kastamuni vilayet,,high,Kastamonu,TUR,Kastamonu province,,high,
+c_ablastha,Albistan,OTT,Aleppo vilayet,,high,Elbistan,TUR,Maraş province,,high,1901 sanjak of Marash.
+c_azysia,Gurun,OTT,Sivas vilayet,,high,Gürün,TUR,Sivas province,,high,
+c_sebasteia,Sivas,OTT,Sivas vilayet,,high,Sivas,TUR,Sivas province,,high,
+c_duklja,Scutari,OTT,Scutari vilayet,,medium,Scutari,ALB,Shkodër Prefecture,,medium,"Split county. Scutari, Drisht and Danj were Ottoman, then Albanian. Podgorica (Ribnica) and Morača were Montenegrin since 1878-1879, and Plav was Ottoman until 1912. All three were in Zeta Oblast in 1929."
+c_pomorje,Antivari,MNE,Principality of Montenegro,,high,Bar,YUG,Zeta Oblast,,high,"Antivari and Dulcigno were Montenegrin since 1878 and 1880. Kotor (Cattaro) was Austrian Dalmatia. The capital, Cetinje, lies just inland, and this is the only county that can stand for Montenegro in 1901."
+c_travunia,Trebinje,AUH,Bosnia-Herzegovina (condominium),,medium,Trebinje,YUG,Mostar Oblast,,high,"Risan (Risano) was Austrian Dalmatia. Onogošt is Nikšić, Montenegrin since 1878 and in Zeta Oblast in 1929."
+c_beograd,Belgrade,SRB,Belgrade Okrug,,high,Belgrade,YUG,Belgrade Oblast,,high,"Capital. Smederevo, Kragujevac and Rudnik had their own departments."
+c_macva,Shabatz,SRB,Podrinje Okrug,,high,Šabac,YUG,Podrinje Oblast,,high,Užice has its own department.
+c_hvosno,Prishtina,OTT,Kosovo vilayet,,high,Priština,YUG,Kosovo Oblast,,high,"Prizren and Ipek (Peć) were separate sanjaks. In 1922 Kosovo was divided between Kosovo, Raška and Zeta oblasts."
+c_podrinje,Foča,AUH,Bosnia-Herzegovina (condominium),,medium,Foča,YUG,Sarajevo Oblast,,medium,"Foča, Goražde and Višegrad were in Bosnia. Prijepolje and Plevlje were under Ottoman administration in the Kosovo Vilayet, with Austro-Hungarian garrisons there and at Priboj until 1908. Brskovo lay by the Montenegrin border."
+c_rashka,Novibazar,OTT,Kosovo vilayet,,medium,Novi Pazar,YUG,Raška Oblast,,medium,"Split county. Novi Pazar and Berane were Ottoman, Žiča and Gradac Serbian. Austria-Hungary had a treaty right to garrison the sanjak but no troops at Novi Pazar itself. Oblast seat Čačak in 1929."
+c_sumadija,Krushevatz,SRB,Kruševac Okrug,,high,Kruševac,YUG,Kruševac Oblast,,high,
+c_zlatibor,Zlatibor,SRB,Užice Okrug,,medium,Zlatibor,YUG,Užice Oblast,,medium,Arilje and Rujno were Serbian. Sjenica was Ottoman (sanjak of Novi Pazar) until 1912.
+c_apulia,Trani,ITA,Province of Bari,,high,Trani,ITA,Province of Bari,,high,Region: Apulia. Siponto (Manfredonia) is in Foggia and Venosa in Potenza.
+c_bari,Bari,ITA,Province of Bari,,high,Bari,ITA,Province of Bari,,high,Region: Apulia. Brindisi was in Lecce until its own province was created in 1927.
+c_lecce,Lecce,ITA,Province of Lecce,,high,Lecce,ITA,Province of Lecce,,high,Region: Apulia.
+c_taranto,Taranto,ITA,Province of Lecce,,high,Taranto,ITA,Province of Taranto,,high,"Region: Apulia. Province of Taranto, officially dell'Ionio, dates from 1923. Matera was in Potenza until 1927."
+c_alife,Isernia,ITA,Province of Campobasso,,high,Isernia,ITA,Province of Campobasso,,high,"Region: Abruzzi and Molise. Alife was in Caserta until that province was dissolved in 1927, then Benevento."
+c_benevento,Benevento,ITA,Province of Benevento,,high,Benevento,ITA,Province of Benevento,,high,Region: Campania. Melfi is in Potenza and Ariano in Avellino.
+c_capitanate,Foggia,ITA,Province of Foggia,,high,Foggia,ITA,Province of Foggia,,high,"Region: Apulia. Lucera and Vieste are the listed towns. Named for Foggia, seat of the Capitanata."
+c_loritello,Campobasso,ITA,Province of Campobasso,,high,Campobasso,ITA,Province of Campobasso,,high,Region: Abruzzi and Molise. Loritello is Rotello. Named for the seat of the Molise.
+c_cosenza,Cosenza,ITA,Province of Cosenza,,high,Cosenza,ITA,Province of Cosenza,,high,Region: Calabria.
+c_reggio_calabria,Reggio Calabria,ITA,Province of Reggio di Calabria,,high,Reggio Calabria,ITA,Province of Reggio di Calabria,,high,Region: Calabria. Squillace and Tropea are in Catanzaro.
+c_rossano,Catanzaro,ITA,Province of Catanzaro,,high,Catanzaro,ITA,Province of Catanzaro,,high,Region: Calabria. Rossano is in Cosenza. Crotone was called Cotrone until 1928.
+c_amalfi,Avellino,ITA,Province of Avellino,,medium,Avellino,ITA,Province of Avellino,,medium,Region: Campania. Amalfi itself is in the province of Salerno. Named for the provincial seat.
+c_capua,Capua,ITA,Province of Caserta,,high,Capua,ITA,Province of Naples,,high,Region: Campania. Province of Caserta (Terra di Lavoro) dissolved in January 1927. Capua went to Naples and Cassino to Frosinone.
+c_gaeta,Gaeta,ITA,Province of Caserta,,high,Gaeta,ITA,Province of Rome,,medium,"Region: Campania. The Gaeta district passed from Caserta to Latium in 1927, under the province of Rome until 1934."
+c_napoli,Naples,ITA,Province of Naples,,high,Naples,ITA,Province of Naples,,high,Region: Campania.
+c_acerenza,Potenza,ITA,Province of Potenza,,high,Potenza,ITA,Province of Potenza,,high,Region: Basilicata. Stigliano and Tricarico joined the new province of Matera in 1927.
+c_camarda,Bernalda,ITA,Province of Potenza,,high,Bernalda,ITA,Province of Matera,,high,Region: Basilicata. Camarda is the old name of Bernalda. Province of Matera created in January 1927. Albidona is in Cosenza.
+c_policastro,Maratea,ITA,Province of Potenza,,medium,Maratea,ITA,Province of Potenza,,medium,Region: Basilicata. Policastro itself is a village in the province of Salerno. Maratea and Marsico are in Potenza.
+c_salerno,Salerno,ITA,Province of Salerno,,high,Salerno,ITA,Province of Salerno,,high,Region: Campania.
+c_agrigento,Girgenti,ITA,Province of Girgenti,,high,Agrigento,ITA,Province of Agrigento,,high,Region: Sicily. Girgenti was renamed Agrigento in 1927. Castrogiovanni became Enna and a provincial seat in 1927. Caltanissetta is its own province.
+c_caltagirone,Caltagirone,ITA,Province of Catania,,high,Caltagirone,ITA,Province of Catania,,high,Region: Sicily. Terranova was renamed Gela in 1927 (province of Caltanissetta).
+c_catania,Catania,ITA,Province of Catania,,high,Catania,ITA,Province of Catania,,high,Region: Sicily. Lentini is in Syracuse. Nicosia joined the province of Enna in 1927.
+c_malta,Malta,GBR,Malta,,high,Malta,GBR,Malta,Self-government under Lord Strickland,high,"British since 1800, never Italian. Crown colony in 1901 and self-governing in internal affairs under the 1921 constitution in 1929. Main town Valletta."
+c_messina,Messina,ITA,Province of Messina,,high,Messina,ITA,Province of Messina,,high,Region: Sicily.
+c_palermo,Palermo,ITA,Province of Palermo,,high,Palermo,ITA,Province of Palermo,,high,Region: Sicily.
+c_siracusa,Syracuse,ITA,Province of Syracuse,,high,Syracuse,ITA,Province of Syracuse,,high,Region: Sicily. Modica joined the new province of Ragusa in 1927.
+c_trapani,Trapani,ITA,Province of Trapani,,high,Trapani,ITA,Province of Trapani,,high,Region: Sicily.
+c_abydos,Chanak,OTT,Biga sanjak (independent),,high,Chanak,TUR,Çanakkale province,,high,"Town of the Dardanelles, Chanak Kalesi. Demilitarised Straits zone in 1929."
+c_chios,Chios,OTT,Archipelago vilayet,Samos: Prince Michail Grigoriadis,high,Chios,GRC,Chios Prefecture,,high,"Samos was a self-governing principality under the Sultan in 1901, with a Christian prince named by the Porte. Samos is its own prefecture in 1929. Fortification was limited under Lausanne."
+c_lesbos,Mytilene,OTT,Archipelago vilayet,,high,Mytilene,GRC,Lesbos Prefecture,,high,"Skyros is Greek since 1830 and belongs to Euboea. Lesbos and Lemnos Greek from 1912, confirmed by Lausanne."
+c_naxos,Naxos,GRC,Cyclades Prefecture,,high,Naxos,GRC,Cyclades Prefecture,,high,
+c_rhodos,Rhodes,OTT,Archipelago vilayet,,high,Rhodes,ITA,Italian Islands of the Aegean,Governor Mario Lago,high,Italy occupied the islands in 1912 and got sovereignty under Article 15 of Lausanne in 1923. Castellorizo belonged to the same possession.
+c_mosynopolis,Gumuljina,OTT,Adrianople vilayet,,high,Komotini,GRC,Rhodope Prefecture,,high,"Western Thrace. Bulgarian 1913-1919, then Allied and Greek from 1920. Xanthi was in the same prefecture. Alexandroupolis (Dedeagach) is in Evros."
+c_serres,Seres,OTT,Salonica vilayet,,high,Serres,GRC,Serres Prefecture,,high,Greek since 1913. Drama and Kavala have their own prefectures.
+c_chalkidike,Polygyros,OTT,Salonica vilayet,Mount Athos monastic community,medium,Polygyros,GRC,Chalkidiki Prefecture,Mount Athos monastic community,high,The Athos peninsula beyond Ierissos governs itself under the monasteries.
+c_thessalonika,Salonica,OTT,Salonica vilayet,,high,Salonica,GRC,Thessaloniki Prefecture,,high,Greek since 1912. A Yugoslav free zone in the port was still being negotiated on 1 January 1929. It was a transit right and not a land claim.
+c_veria,Verria,OTT,Salonica vilayet,,high,Verria,GRC,Thessaloniki Prefecture,,medium,Voden (Edessa) is the seat of Pella Prefecture.
+c_demetrias,Volo,GRC,Magnesia Prefecture,,high,Volo,GRC,Larissa Prefecture,,high,Magnesia was joined to Larissa in 1909.
+c_neopatras,Lamia,GRC,Phthiotis Prefecture,,high,Lamia,GRC,Phthiotis and Phocis Prefecture,,high,Zetouni is Lamia.
+c_thessalia,Larissa,GRC,Larissa Prefecture,,high,Larissa,GRC,Larissa Prefecture,,high,"Greek since 1881, except Servia and Elassona, Ottoman (Monastir Vilayet) until 1912."
+c_thessaliotis,Trikala,GRC,Trikala Prefecture,,high,Trikala,GRC,Trikala Prefecture,,high,Grevena was Ottoman until 1912 and is in Kozani Prefecture in 1929.
+c_brysis,Kirk Kilisse,OTT,Adrianople vilayet,,high,Kirklareli,TUR,Kırklareli province,,high,Renamed Kirklareli in 1924. Lüleburgaz and Vize are in the same area.
+c_byzantion,Constantinople,OTT,Constantinople vilayet,,high,Constantinople,TUR,Istanbul province,,high,Ottoman capital in 1901. Silivri was then in the separate sanjak of Chatalja. Straits zone demilitarised under the Lausanne Straits Convention. Foreign use of Constantinople lasted until 1930.
+c_kalliopolis,Gallipoli,OTT,Adrianople vilayet,,high,Gallipoli,TUR,Çanakkale province,,medium,The Gallipoli vilayet was merged into Çanakkale in 1926. Rodosto (Tekirdag) is its own vilayet and Enos and Ipsala are in Edirne. Demilitarised Straits zone.
+c_veneto,Chioggia,ITA,Province of Venice,,high,Chioggia,ITA,Province of Venice,,high,Region: Veneto.
+c_venezia,Venice,ITA,Province of Venice,,high,Venice,ITA,Province of Venice,,high,Region: Veneto.

@@ -1,0 +1,400 @@
+county,name_1901,owner_1901,unit_1901,local_1901,conf_1901,name_1929,owner_1929,unit_1929,local_1929,conf_1929,note
+c_gauda,Murshidabad,GBR,Bengal,,high,Murshidabad,GBR,Bengal,,high,Murshidabad district. Karnasubarna and Rangamati lie near Berhampore. The Agmahl (Rajmahal) barony was in the Santal Parganas (Bihar and Orissa in 1929).
+c_kotivarsa,Dinajpur,GBR,Bengal,,high,Dinajpur,GBR,Bengal,,high,Dinajpur district.
+c_laksmanavati,Malda,GBR,Bengal,,high,Malda,GBR,Bengal,,high,"Gaur and Pandua, Malda district. Rampur Boalia is Rajshahi town."
+c_radha,Birbhum,GBR,Bengal,,high,Birbhum,GBR,Bengal,,high,Birbhum with the Asansol coalfield corner of Burdwan district.
+c_nabadwipa,Krishnagar,GBR,Bengal,,high,Krishnagar,GBR,Bengal,,high,"Nadia district, seat at Krishnagar; Katwa side in Burdwan district."
+c_saptagrama,Calcutta,GBR,Bengal,,high,Calcutta,GBR,Bengal,,high,"Hooghly, Howrah and the riverside 24 Parganas; Calcutta falls inside this county on the fitted map. Seat of the Government of India in 1901, not in 1929 (moved to Delhi 1912). Chandernagore was a French enclave (9 sq km)."
+c_vijayapura,Burdwan,GBR,Bengal,,high,Burdwan,GBR,Bengal,,high,Burdwan district.
+c_mallabhum,Bankura,GBR,Bengal,,high,Bankura,GBR,Bengal,,high,"Bishnupur, Bankura district. Baghmundi was in Manbhum district (Bengal 1901, Bihar and Orissa 1929)."
+c_midnapore,Midnapore,GBR,Bengal,,high,Midnapore,GBR,Bengal,,high,Midnapore district.
+c_tamralipti,Diamond Harbour,GBR,Bengal,,high,Diamond Harbour,GBR,Bengal,,high,Tamluk in Midnapore district and the southern 24 Parganas with the Sundarbans.
+c_bikrampur,Faridpur,GBR,Bengal,,high,Faridpur,GBR,Bengal,,high,Fathabad is Faridpur; Bikrampur itself was in Dacca district.
+c_candradvipa,Barisal,GBR,Bengal,,high,Barisal,GBR,Bengal,,high,"Backergunge district (Barisal) with Khulna. The mod shows this as Francia, which is an error: no French rule here."
+c_harikela,Lushai Hills,GBR,Assam,Lushai chiefs under a Superintendent at Aijal,medium,Lushai Hills,GBR,Assam,Lushai chiefs under a Superintendent at Aijal,medium,"Tlawng valley with Aijal, one district from April 1898. The Unakoti barony covers northern Hill Tippera and Silchar in Cachar."
+c_karmanta,Hill Tippera,GBR,Hill Tippera State,Raja Radha Kishore Manikya,medium,Tripura,GBR,Tripura State,Maharaja Bir Bikram Kishore Manikya,medium,"Split county. Udaipur, the Tripura barony and Agartala belonged to the princely state (just over half); Comilla and Mainamati were in Tippera district, Bengal. Choose Comilla and Bengal if a British district is preferred."
+c_samatata,Chittagong,GBR,Bengal,,high,Chittagong,GBR,Bengal,,high,"Chittagong and Noakhali districts; the Karnaphuli barony covers the Chittagong Hill Tracts, governed separately by a Superintendent with Chakma, Bohmong and Mong chiefs."
+c_madhupur,Pabna,GBR,Bengal,,high,Pabna,GBR,Bengal,,high,Pabna district; the Madhupur tract was in Mymensingh.
+c_pundravardhana,Bogra,GBR,Bengal,,high,Bogra,GBR,Bengal,,high,"Mahasthangarh, Bogra district; Ghoraghat in Dinajpur, with Rangpur nearby."
+c_suvarnagram,Dacca,GBR,Bengal,,high,Dacca,GBR,Bengal,,high,Dacca district; Nasirabad and Bokainagar are Mymensingh. Dacca was a provincial capital only 1905-1912.
+c_damin_i_koh,Santal Parganas,GBR,Bengal,,high,Santal Parganas,GBR,Bihar and Orissa,,high,"Deoghar, Santal Parganas; Parasnath (Shikarji) in Hazaribagh."
+c_jharkand,Surguja,GBR,Surguja State,Maharaja Raghunath Saran Singh Deo,medium,Surguja,GBR,Surguja State,Maharaja Ramanuj Saran Singh Deo,medium,"Ambikapur was the seat of Surguja, next to Korea State. Tributary state under Bengal in 1901; moved to the Central Provinces in October 1905. Beohari was in Rewa."
+c_munda,Ranchi,GBR,Bengal,,high,Ranchi,GBR,Bihar and Orissa,,high,"Ranchi district, renamed from Lohardaga in 1899."
+c_rajrappa,Hazaribagh,GBR,Bengal,,high,Hazaribagh,GBR,Bihar and Orissa,,high,Hazaribagh district and the Dhanbad side of Manbhum.
+c_rothas,Palamau,GBR,Bengal,,high,Palamau,GBR,Bihar and Orissa,,high,Palamau district (Daltonganj); Rohtas fort in Shahabad.
+c_chunar,Mirzapur,GBR,North-Western Provinces and Oudh,,high,Mirzapur,GBR,United Provinces,,high,Mirzapur district.
+c_jaunpur,Jaunpur,GBR,North-Western Provinces and Oudh,,high,Jaunpur,GBR,United Provinces,,high,"Jaunpur, Ghazipur and Ballia districts."
+c_varanasi,Benares,GBR,North-Western Provinces and Oudh,,high,Benares,GBR,United Provinces,Maharaja of Benares (Ramnagar and Bhadohi),high,British city and district. The Benares family domains around Ramnagar and Bhadohi became a separate princely state on 1 April 1911.
+c_gaya,Gaya,GBR,Bengal,,high,Gaya,GBR,Bihar and Orissa,,high,Gaya district.
+c_magadha,Patna,GBR,Bengal,,high,Patna,GBR,Bihar and Orissa,,high,"Patna, capital of Bihar and Orissa from 1912."
+c_mudgagiri,Monghyr,GBR,Bengal,,high,Monghyr,GBR,Bihar and Orissa,,high,Monghyr and Bhagalpur districts.
+c_sasaram,Arrah,GBR,Bengal,,high,Arrah,GBR,Bihar and Orissa,,high,"Shahabad district, seat at Arrah."
+c_bangaon,Purnea,GBR,Bengal,,high,Purnea,GBR,Bihar and Orissa,,high,Purnea district and northern Bhagalpur.
+c_kusinagara,Kasia,GBR,North-Western Provinces and Oudh,,medium,Kasia,GBR,United Provinces,,medium,"Eastern Gorakhpur district (Kasia, Padrauna) covers over four fifths; Chapra is in Saran, Bengal (Bihar and Orissa in 1929)."
+c_mithila,Darbhanga,GBR,Bengal,,high,Darbhanga,GBR,Bihar and Orissa,,high,Darbhanga and Muzaffarpur districts.
+c_simaramapura,Motihari,GBR,Bengal,,high,Motihari,GBR,Bihar and Orissa,,high,"Champaran district, seat at Motihari. Simraongarh itself lies just inside Nepal."
+c_chauragarh,Hoshangabad,GBR,Central Provinces,,high,Hoshangabad,GBR,Central Provinces and Berar,,high,Hoshangabad and Narsinghpur districts.
+c_tripuri,Jubbulpore,GBR,Central Provinces,,high,Jubbulpore,GBR,Central Provinces and Berar,,high,Jubbulpore and Mandla districts.
+c_bandhugadha,Bandhogarh,GBR,Rewa State,Maharaja Venkat Raman Singh,high,Bandhogarh,GBR,Rewa State,Maharaja Gulab Singh,high,Bandhogarh and Sohagpur in Rewa; Bahoriband in Jubbulpore district.
+c_ratanpur,Bilaspur,GBR,Central Provinces,,high,Bilaspur,GBR,Central Provinces and Berar,,high,Bilaspur district and the Raigarh side.
+c_tummana,Pendra,GBR,Central Provinces,,high,Pendra,GBR,Central Provinces and Berar,,high,Northern zamindaris of Bilaspur district; Amarkantak village belonged to Rewa.
+c_kamarupanagara,Gauhati,GBR,Assam,,high,Gauhati,GBR,Assam,,high,Kamrup district; Dhubri in Goalpara district.
+c_kamatapur,Cooch Behar,GBR,Cooch Behar State,Maharaja Nripendra Narayan,medium,Cooch Behar,GBR,Cooch Behar State,Maharaja Jagaddipendra Narayan (regent Indira Devi),medium,"Kamatapur is Gosanimari in Cooch Behar State. The other two baronies are in Jalpaiguri district, Bengal."
+c_dimapur,Naga Hills,GBR,Assam,,medium,Naga Hills,GBR,Assam,,medium,Naga Hills district (Kohima) with the North Cachar Hills.
+c_goalpara,Goalpara,GBR,Assam,,high,Goalpara,GBR,Assam,,high,"Goalpara district and the Garo Hills; Shillong, seat of the Assam government, falls at its eastern edge."
+c_manipur,Manipur,GBR,Manipur State,"Raja Churachand Singh (minority, British superintendent)",high,Manipur,GBR,Manipur State,Maharaja Churachand Singh,high,
+c_srihatta,Sylhet,GBR,Assam,,high,Sylhet,GBR,Assam,,high,"Sylhet was in Assam on both dates; Jangalbari in Mymensingh, Bengal."
+c_charaideo,Sibsagar,GBR,Assam,,high,Sibsagar,GBR,Assam,,high,Sibsagar district; the Patkai barony is unadministered Naga country.
+c_haruppeswara,Tezpur,GBR,Assam,,high,Tezpur,GBR,Assam,,high,Darrang district and north Sibsagar.
+c_kundina,Dibrugarh,GBR,Assam,,high,Dibrugarh,GBR,Assam,,high,Lakhimpur district with the Sadiya outpost.
+c_kiranapura,Balaghat,GBR,Central Provinces,,high,Balaghat,GBR,Central Provinces and Berar,,high,Balaghat district; Nandgaon was a feudatory state.
+c_rayapura,Raipur,GBR,Central Provinces,,high,Raipur,GBR,Central Provinces and Berar,,high,Raipur district.
+c_sambalpur,Sambalpur,GBR,Central Provinces,,medium,Sambalpur,GBR,Bihar and Orissa,,medium,"District of the Central Provinces until October 1905, then Bengal, then Bihar and Orissa from 1912. Rajgangpur was in Gangpur State."
+c_sripuri,Mahasamund,GBR,Central Provinces,,high,Mahasamund,GBR,Central Provinces and Berar,,high,"Eastern Raipur district (Sirpur, Rajim)."
+c_suvarnapura,Sonpur,GBR,Sonpur State,Raja Pratap Rudra Singh Deo,medium,Sonpur,GBR,Sonpur State,Maharaja Bir Mitrodaya Singh Deo,medium,"Sonpur State with Patna State (Bolangir). Under the Central Provinces until October 1905, then the Orissa states of Bengal, then Bihar and Orissa."
+c_barasuru,Jagdalpur,GBR,Bastar State,Raja Rudra Pratap Deo (minority administration),high,Jagdalpur,GBR,Bastar State,Rani Prafulla Kumari Devi,high,"Barsur in Bastar State, Central Provinces. Malkangiri was in the Jeypore estate, Madras."
+c_cakrakuta,Kanker,GBR,Kanker State,Maharajadhiraj Narhar Deo,medium,Kanker,GBR,Kanker State,Maharajadhiraj Bhanupratap Deo (minority administration),medium,"Kanker State, Central Provinces, with parts of Bastar. Umerkote was in the Jeypore estate, Madras."
+c_kalinganagar,Chicacole,GBR,Madras,,high,Chicacole,GBR,Madras,,high,Ganjam district.
+c_puri,Puri,GBR,Bengal,,medium,Puri,GBR,Bihar and Orissa,,medium,"Puri district. Ganjam and Gopalpur were in Ganjam district, Madras, which held more of the area."
+c_swetaka_mandala,Rayagada,GBR,Madras,,medium,Rayagada,GBR,Madras,,medium,Agency tracts of Vizagapatam and Ganjam. Asurgarh was in Kalahandi State.
+c_vizagipatam,Vizagapatam,GBR,Madras,,high,Vizagapatam,GBR,Madras,,high,Vizagapatam district.
+c_kataka,Cuttack,GBR,Bengal,,high,Cuttack,GBR,Bihar and Orissa,,high,Cuttack district; Athgarh was a tributary state.
+c_khijjingakota,Mayurbhanj,GBR,Mayurbhanj State,Raja Sriram Chandra Bhanj Deo,high,Mayurbhanj,GBR,Mayurbhanj State,Maharaja Pratap Chandra Bhanj Deo,high,"Tributary (later feudatory) states of Orissa: Mayurbhanj and Keonjhar. Under Bengal in 1901, Bihar and Orissa in 1929."
+c_khinjali_mandala,Nayagarh,GBR,Nayagarh State,Raja of Nayagarh,medium,Nayagarh,GBR,Nayagarh State,Raja of Nayagarh,medium,"Orissa tributary states: Nayagarh, Khandpara and Baudh."
+c_kodalaka_mandala,Dhenkanal,GBR,Dhenkanal State,Raja of Dhenkanal,medium,Dhenkanal,GBR,Dhenkanal State,Raja of Dhenkanal,medium,"Orissa tributary states: Dhenkanal, Pal Lahara and Bamra (Bamra under the Central Provinces until 1905); Angul was British."
+c_viraja,Balasore,GBR,Bengal,,high,Balasore,GBR,Bihar and Orissa,,high,Balasore district and Jajpur in Cuttack.
+c_cumbum,Cumbum,GBR,Madras,,high,Cumbum,GBR,Madras,,high,Kurnool and Cuddapah districts.
+c_nallamala,Guntur,GBR,Madras,,high,Guntur,GBR,Madras,,high,Kistna district in 1901; Guntur district from 1904.
+c_palakka,Ongole,GBR,Madras,,high,Ongole,GBR,Madras,,high,Nellore district in 1901; Ongole in Guntur district from 1904.
+c_mosala,Rajahmundry,GBR,Madras,,high,Rajahmundry,GBR,Madras,,high,Godavari district. Yanam was a French enclave.
+c_vengipura,Bezwada,GBR,Madras,,high,Bezwada,GBR,Madras,,high,Kistna and Godavari districts.
+c_mahishaka,Hassan,GBR,Mysore State,Maharaja Krishnaraja Wadiyar IV (regency of the Queen Mother),high,Hassan,GBR,Mysore State,Maharaja Krishnaraja Wadiyar IV,high,
+c_srirangapatna,Bangalore,GBR,Mysore State,Maharaja Krishnaraja Wadiyar IV (regency of the Queen Mother),high,Bangalore,GBR,Mysore State,Maharaja Krishnaraja Wadiyar IV,high,Bangalore; its Civil and Military Station was under the British Resident.
+c_talakad,Mysore,GBR,Mysore State,Maharaja Krishnaraja Wadiyar IV (regency of the Queen Mother),high,Mysore,GBR,Mysore State,Maharaja Krishnaraja Wadiyar IV,high,Mysore city; Mercara belonged to the British province of Coorg.
+c_kalyani,Gulbarga,GBR,Hyderabad State,Nizam Mahbub Ali Khan,high,Gulbarga,GBR,Hyderabad State,Nizam Osman Ali Khan,high,
+c_sagar,Shorapur,GBR,Hyderabad State,Nizam Mahbub Ali Khan,high,Shorapur,GBR,Hyderabad State,Nizam Osman Ali Khan,high,"Bagevadi side in Bijapur district, Bombay."
+c_adoni,Bellary,GBR,Madras,,high,Bellary,GBR,Madras,,high,Bellary district; Sandur was a tiny princely state.
+c_banavasi,Shimoga,GBR,Mysore State,Maharaja Krishnaraja Wadiyar IV (regency of the Queen Mother),medium,Shimoga,GBR,Mysore State,Maharaja Krishnaraja Wadiyar IV,medium,"Shimoga and Sringeri; Masur was in Dharwar district, Bombay."
+c_gutti,Kurnool,GBR,Madras,,high,Kurnool,GBR,Madras,,high,Kurnool and Bellary districts.
+c_parivi,Hindupur,GBR,Madras,,medium,Hindupur,GBR,Madras,,medium,Parigi and Hemavati were in Anantapur district; Nidugal in Mysore State.
+c_uchangidurga,Chitaldrug,GBR,Mysore State,Maharaja Krishnaraja Wadiyar IV (regency of the Queen Mother),high,Chitaldrug,GBR,Mysore State,Maharaja Krishnaraja Wadiyar IV,high,"Uchangidurga itself was in Bellary district, Madras."
+c_idatarainadu,Raichur,GBR,Hyderabad State,Nizam Mahbub Ali Khan,high,Raichur,GBR,Hyderabad State,Nizam Osman Ali Khan,high,
+c_koppam,Kopbal,GBR,Hyderabad State,Nizam Mahbub Ali Khan,medium,Kopbal,GBR,Hyderabad State,Nizam Osman Ali Khan,medium,"Salar Jung estate in the Nizam's dominions; Bankapur in Dharwar district, Bombay."
+c_vaijayanti,Dharwar,GBR,Bombay,,high,Dharwar,GBR,Bombay,,high,Dharwar district with Hubli; Banavasi in North Kanara.
+c_vatapi,Belgaum,GBR,Bombay,,high,Belgaum,GBR,Bombay,,high,Belgaum and Bijapur districts.
+c_dakhina_desa,Colombo,GBR,Ceylon,,high,Colombo,GBR,Ceylon,,high,Western Province; Galle at the southern edge.
+c_kandy,Kandy,GBR,Ceylon,,high,Kandy,GBR,Ceylon,,high,Central and Sabaragamuwa provinces.
+c_batticaloa,Batticaloa,GBR,Ceylon,,high,Batticaloa,GBR,Ceylon,,high,Eastern Province and Uva.
+c_rohana,Hambantota,GBR,Ceylon,,high,Hambantota,GBR,Ceylon,,high,Southern Province and Uva.
+c_jaffna,Jaffna,GBR,Ceylon,,high,Jaffna,GBR,Ceylon,,high,Northern Province.
+c_kotte,Puttalam,GBR,Ceylon,,high,Puttalam,GBR,Ceylon,,high,North-Western Province; Mannar in the Northern Province.
+c_phiti,Anuradhapura,GBR,Ceylon,,high,Anuradhapura,GBR,Ceylon,,high,North-Central Province.
+c_trincomalee,Trincomalee,GBR,Ceylon,,high,Trincomalee,GBR,Ceylon,,high,"Eastern Province, naval base."
+c_devagiri,Aurangabad,GBR,Hyderabad State,Nizam Mahbub Ali Khan,high,Aurangabad,GBR,Hyderabad State,Nizam Osman Ali Khan,high,
+c_mulaka,Parbhani,GBR,Hyderabad State,Nizam Mahbub Ali Khan,high,Parbhani,GBR,Hyderabad State,Nizam Osman Ali Khan,high,Sindkhed was in Berar.
+c_vatsagulma,Basim,GBR,Berar (Hyderabad Assigned Districts),Resident at Hyderabad administers for the Nizam,high,Akola,GBR,Central Provinces and Berar,Nizam of Hyderabad nominal sovereign,high,"Basim, Mehkar and Patur, Berar. Basim was its own district in 1901 and was later merged into Akola."
+c_kanara,Goa,PRT,Portuguese India,Governor-General at Panjim,medium,Goa,PRT,Portuguese India,Governor-General at Panjim,medium,Goa is the main town and holds about a third of the map area. The south (Honavar) was British North Kanara and the north Savantvadi and Vengurla. The mod shows Britain.
+c_panaji,Ratnagiri,GBR,Bombay,,high,Ratnagiri,GBR,Bombay,,high,Not Panjim: the baronies run from Dabhol to Vijayadurg in Ratnagiri district.
+c_surparaka,Bombay,GBR,Bombay,,high,Bombay,GBR,Bombay,,high,"Bombay city, Thana and Kolaba districts."
+c_kondana,Poona,GBR,Bombay,,high,Poona,GBR,Bombay,,high,Poona and Ahmednagar districts.
+c_trikuta,Nasik,GBR,Bombay,,high,Nasik,GBR,Bombay,,high,Nasik and Ahmednagar districts.
+c_ashmaka,Nander,GBR,Hyderabad State,Nizam Mahbub Ali Khan,high,Nander,GBR,Hyderabad State,Nizam Osman Ali Khan,high,
+c_karahataka,Satara,GBR,Bombay,,high,Satara,GBR,Bombay,,high,Satara and Pandharpur; Miraj was a small state.
+c_kolhapur,Kolhapur,GBR,Kolhapur State,Maharaja Shahu Chhatrapati,high,Kolhapur,GBR,Kolhapur State,Maharaja Rajaram Chhatrapati,high,
+c_naldurg,Naldrug,GBR,Hyderabad State,Nizam Mahbub Ali Khan,medium,Osmanabad,GBR,Hyderabad State,Nizam Osman Ali Khan,medium,"Naldrug, Ausa and Parenda (three quarters) were the Nizam's; Sholapur, the largest town, was in Bombay. Naldrug district became Osmanabad about 1905."
+c_taradavadi,Bijapur,GBR,Bombay,,high,Bijapur,GBR,Bombay,,high,Bijapur district.
+c_acalapura,Amraoti,GBR,Berar (Hyderabad Assigned Districts),Resident at Hyderabad administers for the Nizam,high,Amraoti,GBR,Central Provinces and Berar,Nizam of Hyderabad nominal sovereign,high,"Ellichpur and Amraoti, Berar. Assigned to British rule in 1853; leased for ever in November 1902; joined to the Central Provinces in October 1903."
+c_canda,Nagpur,GBR,Central Provinces,,high,Nagpur,GBR,Central Provinces and Berar,,high,The hidden barony name is Nagpur; also Chanda and Bhandara. Provincial capital.
+c_ramagiri,Seoni,GBR,Central Provinces,,high,Seoni,GBR,Central Provinces and Berar,,high,"Ramtek, Seoni and Kherla in Betul."
+c_vairagara,Gondia,GBR,Central Provinces,,high,Gondia,GBR,Central Provinces and Berar,,high,Bhandara and Chanda districts.
+c_alupa,Mangalore,GBR,Madras,,high,Mangalore,GBR,Madras,,high,South Canara district; Cannanore in Malabar.
+c_eranad,Calicut,GBR,Madras,,high,Calicut,GBR,Madras,,high,Malabar district. Mahe was a French enclave.
+c_kerala,Cochin,GBR,Cochin State,Raja Rama Varma XV,medium,Cochin,GBR,Cochin State,Maharaja Rama Varma XVI,medium,Cochin State; Kottayam was in Travancore and Fort Cochin town was British.
+c_maldives,Male,GBR,Maldive Islands,Sultan Muhammad Imaduddin VI,high,Male,GBR,Maldive Islands,Sultan Muhammad Shamsuddin III,high,British protectorate from 1887 through the Governor of Ceylon; the sultan governed at home.
+c_venadu,Trivandrum,GBR,Travancore State,Maharaja Mulam Thirunal Rama Varma,high,Trivandrum,GBR,Travancore State,Maharaja Chithira Thirunal (regent Sethu Lakshmi Bayi),high,Travancore State.
+c_cholamandalam,Tanjore,GBR,Madras,,high,Tanjore,GBR,Madras,,high,Tanjore district. Karikal was a French enclave.
+c_tagadur,Salem,GBR,Madras,,high,Salem,GBR,Madras,,high,Salem district.
+c_tiruvannamalai,Tiruvannamalai,GBR,Madras,,high,Tiruvannamalai,GBR,Madras,,high,"South Arcot. Pondicherry, capital of French India (about 290 sq km in scattered plots), lies on its coast but is far smaller than the county."
+c_kongu,Coimbatore,GBR,Madras,,high,Coimbatore,GBR,Madras,,high,Coimbatore district.
+c_madurai,Madura,GBR,Madras,,high,Madura,GBR,Madras,,high,Madura and Tinnevelly districts.
+c_uraiyur,Trichinopoly,GBR,Madras,,high,Trichinopoly,GBR,Madras,,high,Trichinopoly district with the princely state of Pudukkottai.
+c_candragiri,Chittoor,GBR,Madras,,high,Chittoor,GBR,Madras,,high,North Arcot district in 1901; Chittoor district from 1911.
+c_kanchipuram,Madras,GBR,Madras,,high,Madras,GBR,Madras,,high,"Chingleput district around Madras city, capital of the presidency."
+c_muluvagil,Kolar,GBR,Mysore State,Maharaja Krishnaraja Wadiyar IV (regency of the Queen Mother),medium,Kolar,GBR,Mysore State,Maharaja Krishnaraja Wadiyar IV,medium,"Kolar and Mulbagal; the Vellore side was in North Arcot, Madras."
+c_nellore,Nellore,GBR,Madras,,high,Nellore,GBR,Madras,,high,Nellore district and Kalahasti estate.
+c_penugonda,Penukonda,GBR,Madras,,medium,Penukonda,GBR,Madras,,medium,"Anantapur district; Nandi was in Kolar, Mysore State."
+c_renandu,Anantapur,GBR,Madras,,high,Anantapur,GBR,Madras,,high,Anantapur and Cuddapah districts.
+c_pannagallu,Mahbubnagar,GBR,Hyderabad State,Nizam Mahbub Ali Khan,high,Mahbubnagar,GBR,Hyderabad State,Nizam Osman Ali Khan,high,
+c_racakonda,Hyderabad,GBR,Hyderabad State,Nizam Mahbub Ali Khan,high,Hyderabad,GBR,Hyderabad State,Nizam Osman Ali Khan,high,Capital of the Nizam.
+c_balkonda,Indur,GBR,Hyderabad State,Nizam Mahbub Ali Khan,high,Nizamabad,GBR,Hyderabad State,Nizam Osman Ali Khan,high,Indur was renamed Nizamabad about 1905.
+c_kambampet,Khammamett,GBR,Hyderabad State,Nizam Mahbub Ali Khan,medium,Khammamett,GBR,Hyderabad State,Nizam Osman Ali Khan,medium,"Khammamett was in the Nizam's Warangal district. The other two baronies (Ellore, Vinukonda) take their names from Madras towns."
+c_katukuru,Paloncha,GBR,Hyderabad State,Nizam Mahbub Ali Khan,medium,Paloncha,GBR,Hyderabad State,Nizam Osman Ali Khan,medium,Paloncha and Mulug; Bhadrachalam was across the Godavari in Madras.
+c_mahur,Sirpur Tandur,GBR,Hyderabad State,Nizam Mahbub Ali Khan,high,Adilabad,GBR,Hyderabad State,Nizam Osman Ali Khan,high,"Sirpur Tandur, made Adilabad district in 1905."
+c_orangallu,Warangal,GBR,Hyderabad State,Nizam Mahbub Ali Khan,high,Warangal,GBR,Hyderabad State,Nizam Osman Ali Khan,high,
+c_hisar,Hissar,GBR,Punjab,,high,Hissar,GBR,Punjab,,high,Hissar district.
+c_sarasvati,Sirsa,GBR,Punjab,,medium,Sirsa,GBR,Punjab,,medium,"Sirsa, Hissar district. Bhatnair (Hanumangarh) was in Bikaner State."
+c_tribandapura,Bhatinda,GBR,Patiala State,"Maharaja Bhupinder Singh (minority, council of regency)",medium,Bhatinda,GBR,Patiala State,Maharaja Bhupinder Singh,medium,Bhatinda and Sunam belonged to Patiala; the state moved from Punjab to direct Government of India relations in 1921.
+c_delhi,Delhi,GBR,Punjab,,high,Delhi,GBR,Delhi,,high,A Punjab district in 1901. Separate Chief Commissioner's province from 1 October 1912 and capital of India. Rohtak stayed in Punjab.
+c_hastinapura,Meerut,GBR,North-Western Provinces and Oudh,,high,Meerut,GBR,United Provinces,,high,Meerut and Bulandshahr districts.
+c_sthanisvara,Umballa,GBR,Punjab,,medium,Ambala,GBR,Punjab,,medium,"Mixed: Ambala and Karnal (Punjab), Sirhind and Samana with Patiala city (Patiala State), Saharanpur (North-Western Provinces). Ambala was the main British station."
+c_kol,Aligarh,GBR,North-Western Provinces and Oudh,,high,Aligarh,GBR,United Provinces,,high,Aligarh and Etah districts.
+c_mathura,Agra,GBR,North-Western Provinces and Oudh,,high,Agra,GBR,United Provinces,,high,Agra and Muttra districts.
+c_sripatha,Bharatpur,GBR,Bharatpur State,"Maharaja Kishan Singh (minority, council administration)",high,Bharatpur,GBR,Bharatpur State,Maharaja Kishan Singh (powers withdrawn in 1928),high,Bayana in Bharatpur; Dholpur its own state.
+c_katehar,Bijnor,GBR,North-Western Provinces and Oudh,,high,Bijnor,GBR,United Provinces,,high,Bijnor district and Hardwar.
+c_sambhal,Moradabad,GBR,North-Western Provinces and Oudh,,high,Moradabad,GBR,United Provinces,,high,Moradabad district; the princely state of Rampur lay in its middle.
+c_vodamayutja,Bareilly,GBR,North-Western Provinces and Oudh,,high,Bareilly,GBR,United Provinces,,high,"Bareilly, Budaun and Farrukhabad side."
+c_dhamalpur,Morvi,GBR,Morvi State,Thakore Sahib Waghji II,medium,Morvi,GBR,Morvi State,Maharaja Lakhdhirji Waghji,medium,"Kathiawar Agency (Bombay) in 1901, Western India States Agency from 1924. Also Halvad in Dhrangadhra and Rajkot, seat of the agency."
+c_dvaraka,Jamnagar,GBR,Nawanagar State,Jam Jashwantsinhji,medium,Jamnagar,GBR,Nawanagar State,Jam Ranjitsinhji,medium,"Lalpur and Bhanvad in Nawanagar, whose capital Jamnagar falls here on the fitted map. Dwarka town and Okhamandal belonged to Baroda."
+c_kutch,Cutch,GBR,Cutch State,Maharao Khengarji III,high,Cutch,GBR,Cutch State,Maharao Khengarji III,high,Capital Bhuj. Under Bombay in 1901; Western India States Agency from 10 October 1924.
+c_khetaka,Ahmedabad,GBR,Bombay,,high,Ahmedabad,GBR,Bombay,,high,Ahmedabad and Kaira districts; Cambay was a small state.
+c_mohadavasaka,Idar,GBR,Idar State,Maharaja Kesri Singh,medium,Idar,GBR,Idar State,Maharaja Daulat Singh,medium,Mahi Kantha Agency. Modasa and Jhalod were British pockets in Ahmedabad and the Panch Mahals. Kesri Singh died in February 1901.
+c_sarasvata_mandala,Patan,GBR,Baroda State,Maharaja Sayajirao Gaekwad III,high,Patan,GBR,Baroda State,Maharaja Sayajirao Gaekwad III,high,Kadi (Mehsana) division of Baroda.
+c_daman,Daman,PRT,Portuguese India,Governor of Daman,medium,Daman,PRT,Portuguese India,Governor of Daman,medium,"Daman and its exclaves Dadra and Nagar Haveli. Sanjan, half of the county, was in Thana district, Bombay. The mod shows Britain."
+c_navasarika,Surat,GBR,Bombay,,medium,Surat,GBR,Bombay,,medium,Surat and Broach districts; Navsari was Baroda territory and Rajpipla its own state.
+c_vadodara,Baroda,GBR,Baroda State,Maharaja Sayajirao Gaekwad III,high,Baroda,GBR,Baroda State,Maharaja Sayajirao Gaekwad III,high,
+c_bhumilka,Junagadh,GBR,Junagadh State,Nawab Rasul Khan,high,Junagadh,GBR,Junagadh State,Nawab Mahabat Khan III,high,Junagadh with Porbandar State on the coast.
+c_somnath,Veraval,GBR,Junagadh State,Nawab Rasul Khan,high,Veraval,GBR,Junagadh State,Nawab Mahabat Khan III,high,Somnath and Veraval. The island of Diu off this coast was Portuguese.
+c_valabhi,Bhavnagar,GBR,Bhavnagar State,Thakore Sahib Bhavsinhji II,high,Bhavnagar,GBR,Bhavnagar State,"Maharaja Krishnakumarsinhji (minority, council of regency)",high,Bhavnagar with Palitana State; Dhandhuka in Ahmedabad district.
+c_vardhamana,Wadhwan,GBR,Wadhwan State,Thakore Sahib Balsinhji,medium,Wadhwan,GBR,Wadhwan State,Thakore Sahib Jorawarsinhji,medium,Small states of Jhalawar prant; Ranpur in Ahmedabad district and Amreli in Baroda.
+c_bajura,Bajura,NPL,Doti,Rana regime,medium,Bajura,NPL,Doti,Rana regime,medium,Bajura and Humla.
+c_dang,Dang,NPL,Salyan,Rana regime,medium,Dang,NPL,Salyan,Rana regime,medium,Dang valley and Bardia. Bardia is part of the far western Tarai returned by Britain in 1860.
+c_jagatipur,Jajarkot,NPL,Salyan,Raja of Jajarkot under Nepal,medium,Jajarkot,NPL,Salyan,Raja of Jajarkot under Nepal,medium,Jajarkot and Rukum.
+c_jumla,Jumla,NPL,Jumla,Rana regime,high,Jumla,NPL,Jumla,Rana regime,high,Jumla with Dailekh.
+c_kaski,Gorkha,NPL,Western Hills,Rana regime; Maharaja of Kaski and Lamjung is a title of the Rana prime minister,medium,Gorkha,NPL,Western Hills,Rana regime; Maharaja of Kaski and Lamjung is a title of the Rana prime minister,medium,West No. 2 and No. 3 districts.
+c_lumbini,Palpa,NPL,Palpa,Rana governor at Tansen,high,Palpa,NPL,Palpa,Rana governor at Tansen,high,"Palpa, Gulmi and the Butwal Tarai."
+c_doti,Doti,NPL,Doti,Rana regime,high,Doti,NPL,Doti,Rana regime,high,Headquarters of the far west; its Tarai strip was returned by Britain in 1860.
+c_garwhal,Garhwal,GBR,North-Western Provinces and Oudh,Raja Kirti Shah of Tehri Garhwal in the west,medium,Garhwal,GBR,United Provinces,Maharaja Narendra Shah of Tehri Garhwal in the west,medium,"British Garhwal (Srinagar, Pauri) and Dehra Dun make up about 70 percent. Uttarkashi and Tehri town belonged to Tehri Garhwal State."
+c_kali_kumaon,Naini Tal,GBR,North-Western Provinces and Oudh,,high,Naini Tal,GBR,United Provinces,,high,Naini Tal district; Champawat in Almora district.
+c_kumaon,Almora,GBR,North-Western Provinces and Oudh,,high,Almora,GBR,United Provinces,,high,Almora district.
+c_ilam,Ilam,NPL,Dhankuta,Rana regime,medium,Ilam,NPL,Dhankuta,Rana regime,medium,"Ilam hills with Morang; own governor, under the eastern headquarters."
+c_khotang,Okhaldhunga,NPL,Dhankuta,Rana regime,medium,Okhaldhunga,NPL,Dhankuta,Rana regime,medium,Eastern hills (East No. 2 and No. 3). Unit simplified to the eastern headquarters at Dhankuta.
+c_yangwarok,Dhankuta,NPL,Dhankuta,Rana regime,high,Dhankuta,NPL,Dhankuta,Rana regime,high,One of the three regional headquarters with Palpa and Doti.
+c_bhaktapur,Bhatgaon,NPL,Kathmandu Valley,Rana regime,high,Bhatgaon,NPL,Kathmandu Valley,Rana regime,high,Bhatgaon and Patan with Dhulikhel.
+c_janakpur,Janakpur,NPL,Tarai,Rana regime,high,Janakpur,NPL,Tarai,Rana regime,high,Mahottari and Saptari districts of the eastern Tarai.
+c_kathmandu,Khatmandu,NPL,Kathmandu Valley,Rana prime minister Bir Shumsher; King Prithvi Bir Bikram,high,Katmandu,NPL,Kathmandu Valley,Rana prime minister Chandra Shumsher; King Tribhuvan,high,Independent kingdom ruled by the Rana prime ministers. The mod shows Britain.
+c_allai,Hazara,GBR,Punjab,,medium,Hazara,GBR,North-West Frontier Province,,medium,"Hazara district, Punjab until 9 November 1901. Allai was independent tribal land and Chilas belonged to the Gilgit Agency."
+c_astore,Astor,GBR,Jammu and Kashmir State,Maharaja Pratap Singh,high,Astor,GBR,Jammu and Kashmir State,Maharaja Hari Singh,high,Astor district (wazarat of Gilgit).
+c_kasmira,Srinagar,GBR,Jammu and Kashmir State,Maharaja Pratap Singh,high,Srinagar,GBR,Jammu and Kashmir State,Maharaja Hari Singh,high,
+c_gilgit,Gilgit,GBR,Jammu and Kashmir State,Gilgit Agency; Mir Nazim Khan of Hunza,medium,Gilgit,GBR,Jammu and Kashmir State,Gilgit Agency; Mir Nazim Khan of Hunza,medium,"Gilgit Agency under Kashmir suzerainty. Hunza (Baltit) also sent yearly gold to China. Tashkurgan, two fifths of the map area, was Chinese (Xinjiang)."
+c_golaghmuli,Ghizr,GBR,Jammu and Kashmir State,Gilgit Agency; governor of Kuh and Ghizr,medium,Ghizr,GBR,Jammu and Kashmir State,Gilgit Agency; governor of Kuh and Ghizr,medium,Ghizr and Shandur under the Gilgit Agency. Kalam was independent Kohistan tribal land.
+c_yasin,Yasin,GBR,Jammu and Kashmir State,Gilgit Agency; governor of Yasin,medium,Yasin,GBR,Jammu and Kashmir State,Gilgit Agency; governor of Yasin,medium,Gilgit Agency. Naltar belonged to Gilgit and Nagar.
+c_damoh,Damoh,GBR,Central Provinces,,high,Damoh,GBR,Central Provinces and Berar,,high,Damoh and Saugor districts.
+c_gurgi,Rewa,GBR,Rewa State,Maharaja Venkat Raman Singh,high,Rewa,GBR,Rewa State,Maharaja Gulab Singh,high,Baghelkhand Agency.
+c_kalanjara,Panna,GBR,Panna State,Maharaja Madho Singh,medium,Panna,GBR,Panna State,Maharaja Yadvendra Singh,medium,"Bundelkhand Agency, a patchwork: Kalinjar in Banda district (British), Khajuraho in Chhatarpur, Orchha and Bijawar lands to the west. Panna is the central state. Madho Singh was deposed in 1902."
+c_mahoba,Banda,GBR,North-Western Provinces and Oudh,,high,Banda,GBR,United Provinces,,high,Banda and Hamirpur districts; Ajaigarh was a small princely state.
+c_asni,Fatehpur,GBR,North-Western Provinces and Oudh,,high,Fatehpur,GBR,United Provinces,,high,Fatehpur district and rural Cawnpore.
+c_kalpi,Kalpi,GBR,North-Western Provinces and Oudh,,high,Kalpi,GBR,United Provinces,,high,Jalaun district.
+c_kanyakubja,Cawnpore,GBR,North-Western Provinces and Oudh,,high,Cawnpore,GBR,United Provinces,,high,Jajmau is Cawnpore; also Kanauj and Etawah.
+c_lakhnau,Lucknow,GBR,North-Western Provinces and Oudh,,high,Lucknow,GBR,United Provinces,,high,Chief city of Oudh.
+c_manikpur,Rae Bareli,GBR,North-Western Provinces and Oudh,,high,Rae Bareli,GBR,United Provinces,,high,"Rae Bareli and Partabgarh districts, Oudh."
+c_prayaga,Allahabad,GBR,North-Western Provinces and Oudh,,high,Allahabad,GBR,United Provinces,,high,Provincial capital in 1901.
+c_ayodhya,Fyzabad,GBR,North-Western Provinces and Oudh,,high,Fyzabad,GBR,United Provinces,,high,"Fyzabad and Gonda districts, Oudh."
+c_naimisa,Sitapur,GBR,North-Western Provinces and Oudh,,high,Sitapur,GBR,United Provinces,,high,"Sitapur, Kheri and Bahraich districts, Oudh."
+c_sravasti,Gorakhpur,GBR,North-Western Provinces and Oudh,,high,Gorakhpur,GBR,United Provinces,,high,Gorakhpur and Basti districts.
+c_candhoba,Guna,GBR,Gwalior State,Maharaja Madho Rao Scindia,high,Guna,GBR,Gwalior State,Maharaja Jivaji Rao Scindia (council of regency),high,Guna had a British cantonment and agency.
+c_chanderi,Jhansi,GBR,North-Western Provinces and Oudh,,medium,Jhansi,GBR,United Provinces,,medium,Jhansi and Lalitpur districts. Chanderi town was in Gwalior State and Garh Kundar in Orchha.
+c_sarangpur,Sarangpur,GBR,Dewas State,Rajas Tukoji Rao III (Senior) and Malhar Rao (Junior),low,Sarangpur,GBR,Dewas State,Maharajas Tukoji Rao III (Senior) and Malhar Rao (Junior),low,"Four-way split: Sarangpur in Dewas, Ashta in Bhopal, Gagron in Kotah, Jhalawar its own state. No state held a majority."
+c_vidisa,Bhopal,GBR,Bhopal State,Nawab Shah Jahan Begum,high,Bhopal,GBR,Bhopal State,Nawab Hamidullah Khan,high,Raisen and Sanchi in Bhopal; Bhilsa in Gwalior; Sironj in Tonk. Shah Jahan Begum died on 16 June 1901.
+c_asirgarh,Khandwa,GBR,Central Provinces,,medium,Khandwa,GBR,Central Provinces and Berar,,medium,Nimar district; Khargone belonged to Indore State.
+c_burhanpur,Burhanpur,GBR,Central Provinces,,medium,Burhanpur,GBR,Central Provinces and Berar,,medium,"Burhanpur was in Nimar district, Central Provinces. Erandol and Changdev, the larger part, were in Khandesh (East Khandesh from 1906), Bombay."
+c_mandapika,Barwani,GBR,Barwani State,Rana Ranjit Singh,medium,Barwani,GBR,Barwani State,Rana Ranjit Singh,medium,Bawangaja is beside Barwani; neighbours Dhar and Ali Rajpur.
+c_thalner,Dhulia,GBR,Bombay,,high,Dhulia,GBR,Bombay,,high,Khandesh district in 1901; West Khandesh from 1906.
+c_dadhipadra,Godhra,GBR,Bombay,,high,Godhra,GBR,Bombay,,high,Panch Mahals district.
+c_dasapura,Mandasor,GBR,Gwalior State,Maharaja Madho Rao Scindia,medium,Mandasor,GBR,Gwalior State,Maharaja Jivaji Rao Scindia (council of regency),medium,"Mandasor, Gwalior State; Banswara, Partabgarh and Jaora states lay around it."
+c_dhara,Indore,GBR,Indore State,Maharaja Shivaji Rao Holkar,medium,Indore,GBR,Indore State,Maharaja Yeshwant Rao Holkar II (minority administration),medium,"Depalpur and Betma (over half) were Indore State; Dhar and Dharampuri were Dhar State (Raja Udaji Rao II in 1901, Maharaja Anand Rao IV in 1929). Use the name Dhar if the county seat matters more."
+c_ujjayini,Ujjain,GBR,Gwalior State,Maharaja Madho Rao Scindia,medium,Ujjain,GBR,Gwalior State,Maharaja Jivaji Rao Scindia (council of regency),medium,Ujjain and Agar were Gwalior; Mehidpur Indore; Dewas its own state.
+c_bannu,Bannu,GBR,Punjab,,high,Bannu,GBR,North-West Frontier Province,,high,In Punjab until 9 November 1901. Hangu in Kohat district. Kalabagh went to the Punjab district of Mianwali.
+c_nandana,Pind Dadan Khan,GBR,Punjab,,high,Pind Dadan Khan,GBR,Punjab,,high,"Salt Range, Jhelum district, with Talagang and the Mianwali side."
+c_purushapura,Peshawar,GBR,Punjab,,high,Peshawar,GBR,North-West Frontier Province,,high,"In Punjab until 9 November 1901, then capital of the new province. The Malakand side was run directly by the Government of India from 1895."
+c_udabhanda,Rawalpindi,GBR,Punjab,,medium,Rawalpindi,GBR,Punjab,,medium,"Attock and Rawalpindi were Punjab on both dates. Hund was in Peshawar district. The Oddiyana barony is Swat: tribal country in 1901, ruled by the Wali Abdul Wadud in 1929 under the Malakand Agency."
+c_urgun,Khost,AFG,Kabul,,medium,Khost,AFG,Southern Province,,medium,"Khost, Urgun and Shkin lie on the Afghan side of the Durand Line of 1893; the mod shows this as British. The map shape also covers Miranshah and Wana, which were under British political agents. 1901 unit uncertain. On 1 January 1929 Amanullah was still king, two weeks before his abdication."
+c_bhera,Shahpur,GBR,Punjab,,high,Shahpur,GBR,Punjab,,high,Shahpur district; Phalia in Gujrat.
+c_dipalpur,Montgomery,GBR,Punjab,,high,Montgomery,GBR,Punjab,,high,Montgomery district; Abohar in Ferozepore.
+c_gurjaratra,Jhelum,GBR,Punjab,,high,Jhelum,GBR,Punjab,,high,Jhelum and Gujrat districts. The map shape also reaches towards Mirpur in Kashmir.
+c_kangra,Kangra,GBR,Punjab,,medium,Kangra,GBR,Punjab,,medium,Kangra district; Chamba and Brahmaur belonged to Chamba State.
+c_lahur,Lahore,GBR,Punjab,,high,Lahore,GBR,Punjab,,high,Capital of Punjab.
+c_sakala,Sialkot,GBR,Punjab,,medium,Sialkot,GBR,Punjab,,medium,"Split county. Sialkot was in British Punjab; Jammu, winter capital of the Kashmir maharajas, was in Jammu and Kashmir State."
+c_shorkot,Jhang,GBR,Punjab,,high,Jhang,GBR,Punjab,,high,Jhang district; the Chenab canal colony became Lyallpur district in 1904.
+c_trigarta,Jullundur,GBR,Punjab,,high,Jullundur,GBR,Punjab,,high,Jullundur and Hoshiarpur districts; Bilaspur (Kahlur) was a hill state.
+c_kafirkot,Dera Ismail Khan,GBR,Punjab,,high,Dera Ismail Khan,GBR,North-West Frontier Province,,high,"In Punjab until 9 November 1901. Dera Ghazi Khan town, a quarter of the county, stayed in Punjab."
+c_kalat,Loralai,GBR,Baluchistan,Agent to the Governor-General in Baluchistan,medium,Loralai,GBR,Baluchistan,Agent to the Governor-General in Baluchistan,medium,"Not Kalat: the baronies are Loralai, Kohlu, Mekhtar and Zhob. Zhob Agency and Thal-Chotiali in 1901; Loralai became a district in 1903."
+c_karor,Leiah,GBR,Punjab,,high,Leiah,GBR,Punjab,,high,In 1901 a tahsil of the cis-Indus part of Dera Ismail Khan district; Mianwali district formed November 1901; Leiah in Muzaffargarh in 1929. In Punjab on both dates.
+c_karur,Kahror,GBR,Punjab,,high,Kahror,GBR,Punjab,,high,Multan district (Lodhran and Mailsi).
+c_multan,Multan,GBR,Punjab,,high,Multan,GBR,Punjab,,high,Multan and Muzaffargarh districts.
+c_uch,Bahawalpur,GBR,Bahawalpur State,Nawab Muhammad Bahawal Khan V,high,Bahawalpur,GBR,Bahawalpur State,Nawab Sadiq Muhammad Khan V,high,"Princely state; under Punjab in 1901, direct Government of India relations from 1921."
+c_ajayameru,Ajmer,GBR,Ajmer-Merwara,,high,Ajmer,GBR,Ajmer-Merwara,,high,British chief commissionership; Sambhar was shared by Jaipur and Jodhpur.
+c_gwalior,Gwalior,GBR,Gwalior State,Maharaja Madho Rao Scindia,high,Gwalior,GBR,Gwalior State,Maharaja Jivaji Rao Scindia (council of regency),high,
+c_ranthambore,Sawai Madhopur,GBR,Jaipur State,Maharaja Madho Singh II,high,Sawai Madhopur,GBR,Jaipur State,Maharaja Man Singh II (minority administration),high,Mandrael was in Karauli and Sheopur in Gwalior.
+c_sakarai,Sikar,GBR,Jaipur State,Maharaja Madho Singh II,high,Sikar,GBR,Jaipur State,Maharaja Man Singh II (minority administration),high,Shekhawati thikanas under Jaipur.
+c_vairata,Jaipur,GBR,Jaipur State,Maharaja Madho Singh II,high,Jaipur,GBR,Jaipur State,Maharaja Man Singh II (minority administration),high,Jaipur State; Alwar State to the north-east.
+c_nagauda,Nagaur,GBR,Jodhpur State,Maharaja Sardar Singh,high,Nagaur,GBR,Jodhpur State,Maharaja Umaid Singh,high,
+c_reni,Churu,GBR,Bikaner State,Maharaja Ganga Singh,high,Churu,GBR,Bikaner State,Maharaja Ganga Singh,high,
+c_vikramapura,Bikaner,GBR,Bikaner State,Maharaja Ganga Singh,high,Bikaner,GBR,Bikaner State,Maharaja Ganga Singh,high,
+c_godwad,Sirohi,GBR,Sirohi State,Maharao Kesri Singh,medium,Sirohi,GBR,Sirohi State,Maharao Sarup Singh,medium,Chandravati and Abu in Sirohi; Jalor and Bhinmal in Jodhpur.
+c_mandavyapura,Jodhpur,GBR,Jodhpur State,Maharaja Sardar Singh,high,Jodhpur,GBR,Jodhpur State,Maharaja Umaid Singh,high,
+c_medantaka,Merta,GBR,Jodhpur State,Maharaja Sardar Singh,high,Merta,GBR,Jodhpur State,Maharaja Umaid Singh,high,
+c_naddula,Pali,GBR,Jodhpur State,Maharaja Sardar Singh,medium,Pali,GBR,Jodhpur State,Maharaja Umaid Singh,medium,"Nadol and Ranakpur in Jodhpur; Bhilwara in Udaipur. The mod shows the Persian Empire, which is an error."
+c_chitrakut,Chitor,GBR,Udaipur State,Maharana Fateh Singh,high,Chitor,GBR,Udaipur State,Maharana Fateh Singh,high,Mewar; Rampura in Indore State.
+c_kota,Kotah,GBR,Kotah State,Maharao Umed Singh II,high,Kotah,GBR,Kotah State,Maharao Umed Singh II,high,Kotah with Bundi State.
+c_medapata,Udaipur,GBR,Udaipur State,Maharana Fateh Singh,high,Udaipur,GBR,Udaipur State,Maharana Fateh Singh,high,Mewar.
+c_ludrava,Jaisalmer,GBR,Jaisalmer State,Maharawal Shaliwahan Singh,high,Jaisalmer,GBR,Jaisalmer State,Maharawal Jawahir Singh,high,Phalodi and Barmer were in Jodhpur.
+c_satyapura,Sanchor,GBR,Jodhpur State,Maharaja Sardar Singh,high,Sanchor,GBR,Jodhpur State,Maharaja Umaid Singh,high,
+c_aror,Khairpur,GBR,Khairpur State,Mir Faiz Muhammad Khan,medium,Khairpur,GBR,Khairpur State,Mir Ali Nawaz Khan,medium,"East-bank lands of Khairpur State. Rohri and Aror ruins were British, Shikarpur then Sukkur district."
+c_bhakkar,Shikarpur,GBR,Bombay,,high,Sukkur,GBR,Bombay,,high,"Upper Sind. Shikarpur district until 1 August 1901, then Sukkur and Larkana districts."
+c_rajanpur,Rajanpur,GBR,Punjab,,medium,Rajanpur,GBR,Punjab,,medium,"Dera Ghazi Khan district, Punjab. The Badah barony reaches towards Jacobabad in Sind."
+c_sibi,Quetta,GBR,Baluchistan,Agent to the Governor-General in Baluchistan,high,Quetta,GBR,Baluchistan,Agent to the Governor-General in Baluchistan,high,"Quetta (Shal) and Sibi. Mastung belonged to the Khan of Kalat, Mir Mahmud Khan II."
+c_vijnot,Ghotki,GBR,Bombay,,medium,Ghotki,GBR,Bombay,,medium,Upper Sind; the desert side touches Bahawalpur State.
+c_debul,Karachi,GBR,Bombay,,high,Karachi,GBR,Bombay,,high,"Karachi district, Sind."
+c_mansura,Hyderabad Sind,GBR,Bombay,,high,Hyderabad Sind,GBR,Bombay,,high,"Hyderabad district, Sind. Named with Sind to tell it from the Nizam's capital."
+c_ranikot,Sehwan,GBR,Bombay,,high,Sehwan,GBR,Bombay,,high,"Karachi and Larkana districts, Sind. The mod shows this as Kabulistan, which is an error: Sind was British from 1843."
+c_siwistan,Naushahro,GBR,Bombay,,high,Nawabshah,GBR,Bombay,,high,Hyderabad district in 1901; Nawabshah district from November 1912.
+c_sonda,Umarkot,GBR,Bombay,,high,Umarkot,GBR,Bombay,,high,"Thar and Parkar district, Sind."
+c_aksay,Altyn Tagh,CHN,Gansu,,low,Altyn Tagh,CHN,Gansu,,low,"Pastures south of Tunhwang, used by Mongols; Kazakhs came only in the 1930s."
+c_haltang,Haltang,CHN,Kokonor Territory,Mongol herders of Kurluk,low,Haltang,CHN,Qinghai,Mongol herders of Kurluk,low,Thinly used; the province line with Gansu was not fixed.
+c_amdo,Amdo,TIB,Changtang,,medium,Amdo,TIB,Changtang,,medium,Amdo tribes north of Nagchuka.
+c_aqenganggyai,Ulan Ula,CHN,Kokonor Territory,,low,Ulan Ula,CHN,Qinghai,,low,Uninhabited plateau. Chinese by default; no rival claim.
+c_chumarho,Chumar,CHN,Kokonor Territory,,low,Chumar,CHN,Qinghai,,low,Uninhabited plateau. Chinese by default.
+c_dangla,Tangla,CHN,Kokonor Territory,,low,Tangla,CHN,Qinghai,,low,Pass country between Sining's and Lhasa's jurisdiction.
+c_nyainrong,Nyenrong,CHN,Thirty-nine Tribes (Lhasa Amban),Hereditary chiefs of the Hor tribes,low,Nyenrong,TIB,Hor,Hor commissioner (from 1916),medium,"As Tengchen: 1901 under the Qing Amban at Lhasa, Lhasa government after 1911."
+c_yenshipin,Yenshihping,CHN,Kokonor Territory,,low,Yenshihping,CHN,Qinghai,,low,Nomads north of the Tangla; border with Lhasa not fixed.
+c_hohaseco,Hoh Xil,CHN,Kokonor Territory,,low,Hoh Xil,CHN,Qinghai,,low,Uninhabited plateau. Chinese by default; no rival claim.
+c_kumkol,Kum Kul,CHN,Xinjiang,,low,Kum Kul,CHN,Xinjiang,Jin Shuren,low,"Uninhabited basin in the Kunlun, counted as Xinjiang."
+c_lenghu,Tsaidam,CHN,Kokonor Territory,Taijinar Mongol banners,low,Tsaidam,CHN,Qinghai,Taijinar Mongol banners,low,"Western Tsaidam, almost empty."
+c_mangnai,Ghaz Kul,CHN,Kokonor Territory,Taijinar Mongol herders,low,Ghaz Kul,CHN,Qinghai,Taijinar Mongol herders,low,"Almost empty, on the Xinjiang side of Tsaidam."
+c_nagormo,Golmo,CHN,Kokonor Territory,Taijinar Mongol banners,medium,Golmo,CHN,Qinghai,Taijinar Mongol banners,medium,
+c_chindu,Trindu,CHN,Kokonor Territory,Yushu tribes,medium,Trindu,CHN,Qinghai,Yushu tribes; Ma Qi's garrison at Jyekundo,medium,
+c_ngoring,Oring Nor,CHN,Kokonor Territory,Mongol and Golok herders,low,Oring Nor,CHN,Qinghai,Mongol and Golok herders,low,Sources of the Yellow River.
+c_qumarleb,Chumarleb,CHN,Kokonor Territory,Yushu tribes,medium,Chumarleb,CHN,Qinghai,Yushu tribes; Ma Qi's garrison at Jyekundo,medium,"The mod shows Francia, which is an error."
+c_derlenka,Kurluk,CHN,Kokonor Territory,Mongol prince of Kurluk,medium,Kurluk,CHN,Qinghai,Mongol prince of Kurluk,medium,Delingha.
+c_fuqi,Kangtsa,CHN,Kokonor Territory,Mongol banner princes; Tibetan tribes,medium,Kangtsa,CHN,Qinghai,Ma Qi,medium,North shore of Kokonor.
+c_gerqen,Kokonor,CHN,Kokonor Territory,Mongol banner princes; eight Tibetan tribes,high,Kokonor,CHN,Qinghai,Ma Qi,high,Kokonor lake basin.
+c_tuulain,Tsagan Usu,CHN,Kokonor Territory,Mongol banner princes,medium,Tsagan Usu,CHN,Qinghai,Mongol banner princes; Ma Qi,medium,
+c_ulam,Dulan Kit,CHN,Kokonor Territory,Mongol banner princes,medium,Dulan Kit,CHN,Qinghai,Mongol banner princes; Ma Qi,medium,Dulan commissioner's office from 1917.
+c_xigortang,Tsigorthang,CHN,Kokonor Territory,Tibetan and Mongol tribes,medium,Tsigorthang,CHN,Qinghai,Ma Qi,medium,
+c_datong,Tatung,CHN,Gansu,,high,Tatung,CHN,Qinghai,Ma Qi,high,Gansu county until the decree of autumn 1928.
+c_xining,Sining,CHN,Gansu,Qing Amban at Sining,high,Sining,CHN,Qinghai,Ma Qi; Sun Lianzhong (Guominjun) named governor,high,Seat of the Kokonor Amban but part of Gansu in 1901. Qinghai was decreed on 17 September 1928 and seven Gansu counties were assigned to it in October; the provincial government opened in January 1929 (sources differ on the day).
+c_trandam,Dam Chu,CHN,Kokonor Territory,Yushu tribes,medium,Dam Chu,CHN,Qinghai,Yushu tribes; Ma Qi's garrison at Jyekundo,medium,
+c_zadoi,Dzato,CHN,Kokonor Territory,Yushu tribes under the king of Nangchen,medium,Dzato,CHN,Qinghai,Yushu tribes; Ma Qi's garrison at Jyekundo,medium,
+c_zhidoi,Drito,CHN,Kokonor Territory,Yushu tribes,medium,Drito,CHN,Qinghai,Yushu tribes; Ma Qi's garrison at Jyekundo,medium,
+c_dhankar,Spiti,GBR,Punjab,Nono of Spiti and Thakur of Lahaul under the Kangra district,high,Spiti,GBR,Punjab,Nono of Spiti and Thakur of Lahaul under the Kangra district,high,"Lahaul and Spiti, Kangra district."
+c_kamru,Bashahr,GBR,Bashahr State,Raja Shamsher Singh,high,Bashahr,GBR,Bashahr State,Raja Padam Singh,high,Simla Hill States. Simla itself was British and lies just outside the baronies.
+c_gar,Gartok,TIB,Ngari,Garpons (governors) of western Tibet at Gartok,high,Gartok,TIB,Ngari,Garpons (governors) of western Tibet at Gartok,high,The mod shows China.
+c_gegyai,Gegyai,TIB,Ngari,,high,Gegyai,TIB,Ngari,,high,Nomad district.
+c_gerze,Gertse,TIB,Ngari,,medium,Gertse,TIB,Ngari,,medium,Nomad district.
+c_gomoco,Gomo Tso,TIB,Changtang,,low,Gomo Tso,TIB,Changtang,,low,Almost empty Changtang.
+c_kyunglung,Khyunglung,TIB,Ngari,,high,Khyunglung,TIB,Ngari,,high,"Contains Minsar (Moincer), a village that paid revenue to Kashmir inside Tibet. The mod shows Britain."
+c_tsaparang,Toling,TIB,Ngari,Dzongpon of Tsaparang,high,Toling,TIB,Ngari,Dzongpon of Tsaparang,high,Guge. The mod shows Britain; the border with Tehri and Bashahr ran south of it.
+c_coqen,Tsochen,TIB,Tsang,,medium,Tsochen,TIB,Tsang,,medium,Nomad district.
+c_cuonaco,Argog,TIB,Ngari,,medium,Argog,TIB,Ngari,,medium,Nomad pastures north of the Mayum pass. The mod shows Britain.
+c_lunggar,Lunggar,TIB,Tsang,,medium,Lunggar,TIB,Tsang,,medium,Nomad district.
+c_manthang,Mustang,NPL,Western Hills,Raja of Mustang (Lo) under Nepal,high,Mustang,NPL,Western Hills,Raja of Mustang (Lo) under Nepal,high,Lo was an autonomous raja's domain inside Nepal.
+c_purang,Taklakot,TIB,Ngari,Dzongpon of Purang,high,Taklakot,TIB,Ngari,Dzongpon of Purang,high,Lake Manasarowar. The mod shows Britain.
+c_zhongba,Tradom,TIB,Tsang,,medium,Tradom,TIB,Tsang,,medium,Stage on the Lhasa to Gartok road.
+c_chakla,Tachienlu,CHN,Sichuan,King of Chala (Mingzheng chief),high,Tachienlu,CHN,Xikang,Liu Wenhui (24th Army),high,Seat of the frontier administration. Xikang was decreed a province on 17 September 1928 but its government was not formed until 1939.
+c_dawu,Taofu,CHN,Sichuan,"Chiefs of the Hor states (Drango, Dawu)",high,Taofu,CHN,Xikang,Liu Wenhui (24th Army),high,
+c_lhagang,Chiulung,CHN,Sichuan,King of Chala (Mingzheng chief),high,Chiulung,CHN,Xikang,Liu Wenhui (24th Army),high,
+c_sertar,Serta,NONE,Golok tribal lands,Washul Serta nomad chiefs,low,Serta,NONE,Golok tribal lands,Washul Serta nomad chiefs,low,Golok-related nomads. Neither Sichuan nor Lhasa collected revenue or kept officials here.
+c_jone,Choni,CHN,Gansu,Prince of Choni (Yang tusi),high,Choni,CHN,Gansu,"Yang Jiqing, prince of Choni; Guominjun governor of Gansu",high,Taochow. The Choni monastery was burned in the Muslim rising of 1928-1929.
+c_maqu,Maqu,CHN,Kokonor Territory,Mongol prince south of the Yellow River; Ngulra tribes,low,Maqu,CHN,Qinghai,Mongol prince south of the Yellow River; Ngulra tribes,low,Mostly the southern Mongol banner of Kokonor. The eastern third (Maqu) was tied to Labrang in Gansu.
+c_sangqu,Labrang,CHN,Gansu,Jamyang Zhepa of Labrang,high,Labrang,CHN,Gansu,Jamyang Zhepa of Labrang; Huang Zhengqing,high,Under Xining prefecture in 1901. Taken from Ma Qi's control in 1927 and made Xiahe county of Gansu.
+c_tewo,Tebbu,CHN,Gansu,Prince of Choni; Tebbu tribes,medium,Tebbu,CHN,Gansu,Prince of Choni; Tebbu tribes,medium,
+c_baima,Golok,NONE,Golok tribal lands,Golok chiefs (three Golok divisions),medium,Golok,NONE,Golok tribal lands,Golok chiefs (three Golok divisions),medium,"As Mado. Before 1911 the chiefs were listed under Sungpan in Sichuan, without Chinese officials."
+c_madoi,Mado,NONE,Golok tribal lands,Golok tribes,low,Mado,NONE,Golok tribal lands,Golok tribes,low,Golok tribes obeyed neither Lhasa nor Peking. Qinghai claimed them from 1928.
+c_maqen,Amne Machin,NONE,Golok tribal lands,Golok tribes,medium,Amne Machin,NONE,Golok tribal lands,Golok tribes,medium,As Mado. Ma family campaigns began about 1917 and did not lead to lasting control.
+c_barkam,Somo,CHN,Sichuan,"Gyalrong rajahs of Somo, Chokchi and Dzongak",medium,Somo,CHN,Sichuan,Gyalrong rajahs; 28th Army (Deng Xihou),medium,Native states under Sichuan.
+c_ngawa,Ngawa,CHN,Sichuan,King of Ngawa (Mei chief),low,Ngawa,CHN,Sichuan,King of Ngawa (Mei chief),low,Listed under Sungpan but self-governing in practice.
+c_quqen,Maokung,CHN,Sichuan,,high,Maokung,CHN,Sichuan,28th Army (Deng Xihou); Gyalrong rajahs,high,Former Jinchuan military colonies.
+c_sungqu,Sungpan,CHN,Sichuan,,high,Sungpan,CHN,Sichuan,28th Army (Deng Xihou),high,
+c_zoige,Dzorge,CHN,Sichuan,Twelve Dzorge tribes,low,Dzorge,CHN,Sichuan,Twelve Dzorge tribes,low,Listed under Sungpan but self-governing in practice.
+c_mangra,Mangra,CHN,Kokonor Territory,Tibetan tribes south of the Yellow River,medium,Mangra,CHN,Qinghai,Ma Qi,medium,
+c_rebgong,Rebkong,CHN,Gansu,Nangso of Rebkong; Guide and Xunhua sub-prefectures,medium,Rebkong,CHN,Qinghai,Ma Qi,medium,Moved from Gansu to Qinghai by the decree of autumn 1928.
+c_zekog,Tsekhok,CHN,Kokonor Territory,Mongol prince south of the Yellow River; Hor tribes,medium,Tsekhok,CHN,Qinghai,Mongol prince south of the Yellow River; Hor tribes,medium,
+c_batang,Batang,CHN,Sichuan,Two chiefs (Depas) of Batang,high,Batang,CHN,Xikang,Liu Wenhui (24th Army),high,The southern part (Chaktreng) was in local hands for much of the period.
+c_deqen,Atuntze,CHN,Yunnan,,high,Atuntze,CHN,Yunnan,Long Yun,high,Native chiefs under Weixi.
+c_gyaitang,Chungtien,CHN,Yunnan,,high,Chungtien,CHN,Yunnan,Long Yun,high,
+c_markam,Markham,TIB,Kham,Lhasa governor (Teji) of Markham,high,Markham,TIB,Kham,Kham commissioner at Chamdo,high,West of the 1727 boundary stone on the Bum La.
+c_baxoi,Pasho,TIB,Kham,Lama ruler of Pasho,medium,Pasho,TIB,Kham,Kham commissioner at Chamdo,high,1901: lama estate under Lhasa.
+c_bome,Pome,TIB,Powo,"Kanam Depa, king of Powo (practically independent)",low,Pome,TIB,Kham,Lhasa troops after the annexation of 1928,medium,"In 1901 Powo was a small kingdom running its own affairs and tied to Lhasa only loosely. The registry has no id for it, so Tibet is the nearest fit; NONE is the alternative. Overrun by China 1910-1911, annexed by Lhasa in 1928, resistance ended about 1931-1932."
+c_zogang,Dzogang,TIB,Kham,,high,Dzogang,TIB,Kham,Kham commissioner at Chamdo,high,Tsawa Dzogang.
+c_dege,Derge,CHN,Sichuan,King of Derge (succession disputed between two brothers),medium,Derge,TIB,Kham,Lhasa governor of Derge under the Kham commissioner,high,"1901: native state counted under Sichuan, with strong Lhasa influence since 1865. Tibetan from the truce of August 1918 until 1932. The mod shows China."
+c_garze,Kanze,CHN,Sichuan,"Chiefs of the Hor states (Khangsar, Mazur, Beri)",medium,Kanze,CHN,Xikang,Liu Wenhui (24th Army); Hor chiefs,medium,"Kanze went to China in the truce of 1918. The Axu barony was Derge pasture, on the Tibetan side in 1929."
+c_pelyul,Pelyul,CHN,Sichuan,King of Derge,medium,Pelyul,TIB,Kham,Lhasa governor under the Kham commissioner,high,Part of Derge. Beyul is on the Tibetan side in the truce of August 1918. Tibetan until 1932.
+c_gonjo,Gonjo,TIB,Kham,,high,Gonjo,TIB,Kham,Kham commissioner at Chamdo,high,Dependency of Markham in 1901.
+c_lhatok,Lhatok,CHN,Sichuan,Rajah of Lhatok; king of Derge in Jomda,medium,Lhatok,TIB,Kham,Kham commissioner at Chamdo,high,"1901: small state under nominal Sichuan protection, with western Derge. Tibetan from 1918."
+c_zhagyab,Draya,TIB,Kham,Lama ruler of Draya,medium,Draya,TIB,Kham,Kham commissioner at Chamdo,high,1901: self-governing lama state under Lhasa's protection. Tibetan under the truce of 1918.
+c_ariksar,Dzachuka,CHN,Sichuan,Nomad chiefs under Derge,medium,Dzachuka,TIB,Kham,Nomad chiefs; Seshu district under Lhasa,low,Dzachuka pastures. Tibetan on paper as part of Seshu; the nomads were loosely held.
+c_lingtsang,Dengko,CHN,Sichuan,Rajah of Lingtsang; king of Derge,medium,Dengko,TIB,Kham,Lhasa officials under the Kham commissioner,medium,Dengko and Seshu are both on the Tibetan side in the truce of August 1918.
+c_lenggu,Dabpa,CHN,Sichuan,Litang chiefs; lama king of Muli,medium,Taocheng,CHN,Xikang,Liu Wenhui (24th Army); lama king of Muli,medium,Southern Litang and Taocheng; Muli stayed a native state of Sichuan proper.
+c_litang,Litang,CHN,Sichuan,Chiefs and monastery of Litang,high,Litang,CHN,Xikang,Liu Wenhui (24th Army),high,
+c_nyagrong,Nyarong,TIB,Nyarong,Lhasa high commissioner of Nyarong,high,Nyarong,CHN,Xikang,Liu Wenhui (24th Army),high,Given to the Dalai Lama in 1865; Sichuan troops occupied it in the mid-1890s but the throne gave it back in 1898. Annexed by Zhao Erfeng in 1911; Chinese side in the truce of 1918.
+c_gyegumdo,Jyekundo,CHN,Kokonor Territory,Yushu tribes under the king of Nangchen,high,Jyekundo,CHN,Qinghai,Ma Qi's garrison,high,"Peking confirmed it to Sining, not Sichuan, about 1915."
+c_nangqen,Nangchen,CHN,Kokonor Territory,King of Nangchen (Twenty-five Tribes),high,Nangchen,CHN,Qinghai,King of Nangchen; Ma Qi's garrison,high,"Nominally under Sining, largely independent in 1901."
+c_gongbo,Gyamda,TIB,Kongpo,,high,Gyamda,TIB,Kongpo,,high,Kongpo Gyamda.
+c_nyingchi,Tsela Dzong,TIB,Kongpo,,high,Tsela Dzong,TIB,Kongpo,,high,
+c_banbar,Shopando,TIB,Kham,,high,Shopando,TIB,Kham,Kham commissioner at Chamdo,high,"Pembar and Lho Dzong on the Lhasa road, always Lhasa territory."
+c_baqen,Bachen,CHN,Thirty-nine Tribes (Lhasa Amban),Hereditary chiefs of the Hor tribes,medium,Bachen,TIB,Hor,Hor commissioner (from 1916),medium,"As Tengchen: 1901 under the Qing Amban at Lhasa, Lhasa government after 1911."
+c_dengqen,Tengchen,CHN,Thirty-nine Tribes (Lhasa Amban),Hereditary chiefs of the Hor tribes,medium,Tengchen,TIB,Hor,Hor commissioner (from 1916),medium,"1901: the Thirty-nine Tribes (Jyade) answered to the Qing Amban, not to the Dalai Lama's government; Teichman nevertheless lists them under Lhasa protection. Lhasa took over after 1911."
+c_qamdo,Chamdo,TIB,Kham,Phagpalha incarnation of Chamdo,medium,Chamdo,TIB,Kham,Kham commissioner (Do-me Chikyab) at Chamdo,high,"1901: self-governing lama state under Lhasa's protection with a small Qing garrison. Taken by China 1910, retaken by Tibet in April 1918."
+c_sog,Sok Dzong,CHN,Thirty-nine Tribes (Lhasa Amban),Hereditary chiefs of the Hor tribes,low,Sok Dzong,TIB,Hor,Hor commissioner (from 1916),high,"As Tengchen: 1901 under the Qing Amban at Lhasa, Lhasa government after 1911. Lhasa influence was stronger here (Biru, Nagsho) already in 1901."
+c_bumthang,Bumthang,BTN,Trongsa,"Ugyen Wangchuck, Penlop of Trongsa",high,Bumthang,BTN,Trongsa,King Jigme Wangchuck,high,"1901: nominal Deb Raja at Punakha, real power with the Trongsa Penlop. The mod shows China."
+c_kurmaed,Mongar,BTN,Trongsa,"Ugyen Wangchuck, Penlop of Trongsa",high,Mongar,BTN,Trongsa,King Jigme Wangchuck,high,Eastern Bhutan under the Trongsa Penlop. The mod shows China.
+c_trongsa,Trongsa,BTN,Trongsa,"Ugyen Wangchuck, Penlop of Trongsa",high,Trongsa,BTN,Trongsa,King Jigme Wangchuck,high,The mod shows China.
+c_golag,Tsawarong,TIB,Kham,,high,Tsawarong,TIB,Kham,Kham commissioner at Chamdo,high,Menkong and Tsawarong on the Salween.
+c_rima,Rima,TIB,Kham,Governor of Zayul,high,Rima,TIB,Kham,Governor of Zayul,high,Zayul. Chinese troops were here 1910-1912.
+c_roing,Mishmi Hills,NONE,Tribal hills beyond Assam,Idu (Chulikata) Mishmi clans,medium,Mishmi Hills,GBR,Sadiya Frontier Tract (Assam),Idu (Chulikata) Mishmi clans,low,"1901: beyond the Outer Line. 1929: Sadiya Frontier Tract, visited but not governed in detail. The mod shows China."
+c_tezu,Lohit Valley,NONE,Tribal hills beyond Assam,Digaru and Miju Mishmi clans,medium,Lohit Valley,GBR,Sadiya Frontier Tract (Assam),"Mishmi clans under the Political Officer, Sadiya",low,1901: beyond the Outer Line. 1929: Sadiya Frontier Tract. Chinese troops set up markers near Walong in 1910-1912 and left. The mod shows China.
+c_along,Abor Hills,NONE,Tribal hills beyond Assam,Adi (Abor) village councils,medium,Abor Hills,GBR,Sadiya Frontier Tract (Assam),Adi (Abor) village councils under a Political Officer,low,"1901: beyond the Outer Line and unadministered; ministers said in 1911 that no frontier had been defined. 1929: inside the Sadiya Frontier Tract by law, hardly administered beyond Pasighat."
+c_itanagar,Dafla Hills,NONE,Tribal hills beyond Assam,Nyishi (Dafla) and Apatani clans,medium,Dafla Hills,GBR,Balipara Frontier Tract (Assam),Nyishi (Dafla) and Apatani clans,low,"1901: unadministered tribal hills. 1929: north of the Inner Line and south of the McMahon Line, under the frontier tracts in law only."
+c_mainling,Menling,TIB,Kongpo,,high,Menling,TIB,Kongpo,,high,
+c_pemako,Pemako,TIB,Powo,Kanam Depa of Powo in the upper part; Adi villages below,low,Pemako,TIB,Kham,Lhasa and Sera monastery officials; Adi villages below,low,The Yingkiong barony lies south of the McMahon Line.
+c_cona,Tsona,TIB,Lhokha,,high,Tsona,TIB,Lhokha,,high,Seat of the two Tsona dzongpons who also ran Tawang.
+c_lhunze,Lhuntse,TIB,Lhokha,,high,Lhuntse,TIB,Lhokha,,high,
+c_tawang,Tawang,TIB,Lhokha,Tawang monastery and the Tsona dzongpons,medium,Tawang,TIB,Lhokha,Tawang monastery and the Tsona dzongpons,medium,"The Anglo-Tibetan notes of March 1914 put Tawang south of the McMahon Line, but Tibet kept governing it until 1951. The mod shows Britain. The eastern barony (Seppa) was unadministered tribal land."
+c_chungthang,Gangtok,GBR,Sikkim State,Chogyal Thutob Namgyal; British Political Officer J. C. White,medium,Gangtok,GBR,Sikkim State,Chogyal Tashi Namgyal; British Political Officer,medium,"Three-way split: Chungthang in Sikkim, Kalimpong in Darjeeling district (Bengal), Dromo or Yatung in the Tibetan Chumbi Valley. Sikkim holds the centre with Gangtok."
+c_daramdin,Darjeeling,GBR,Bengal,,medium,Darjeeling,GBR,Bengal,,medium,Darjeeling district; the Daramdin barony is western Sikkim.
+c_paro,Paro,BTN,Paro,Penlop of Paro,high,Paro,BTN,Paro,King Jigme Wangchuck; Penlop of Paro,high,"Bhutan, not British. From 1910 Britain guided its foreign relations under the Treaty of Punakha."
+c_punakha,Punakha,BTN,Punakha,Deb Raja Sangye Dorji,high,Punakha,BTN,Punakha,King Jigme Wangchuck,high,Winter capital of Bhutan. The Wangchuck monarchy dates from December 1907.
+c_khurnak,Chang Chenmo,GBR,Jammu and Kashmir State,Maharaja Pratap Singh,low,Chang Chenmo,GBR,Jammu and Kashmir State,Maharaja Hari Singh,low,Chang Chenmo pastures used by Ladakh; the Khurnak plain was contested with Rudok and the northern third is empty Aksai Chin.
+c_sumdo,Chungtash,NONE,Aksai Chin (uninhabited),,low,Chungtash,NONE,Aksai Chin (uninhabited),,low,"Uninhabited Karakash bend. No state had a post or collected revenue. Britain and China both drew lines around it, see the disputes file."
+c_thaldat,Aksai Chin,NONE,Aksai Chin (uninhabited),,low,Aksai Chin,NONE,Aksai Chin (uninhabited),,low,"Uninhabited salt plateau. No state governed it on either date, see the disputes file."
+c_khaplu,Khapalu,GBR,Jammu and Kashmir State,Raja of Khapalu under Kashmir,high,Khapalu,GBR,Jammu and Kashmir State,Raja of Khapalu under Kashmir,high,"Baltistan, Ladakh wazarat."
+c_shigar,Shigar,GBR,Jammu and Kashmir State,Raja of Shigar under Kashmir,high,Shigar,GBR,Jammu and Kashmir State,Raja of Shigar under Kashmir,high,"Baltistan, Ladakh wazarat."
+c_skardu,Skardu,GBR,Jammu and Kashmir State,Maharaja Pratap Singh,high,Skardu,GBR,Jammu and Kashmir State,Maharaja Hari Singh,high,"Baltistan, Ladakh wazarat."
+c_demchok,Hanle,GBR,Jammu and Kashmir State,Maharaja Pratap Singh,medium,Hanle,GBR,Jammu and Kashmir State,Maharaja Hari Singh,medium,Hanle and Chushul were Ladakhi. Demchok stood on the traditional border; Lhasa and Ladakh each had settlers there.
+c_diskit,Nubra,GBR,Jammu and Kashmir State,Maharaja Pratap Singh,high,Nubra,GBR,Jammu and Kashmir State,Maharaja Hari Singh,high,Ladakh wazarat. The mod shows China.
+c_leh,Leh,GBR,Jammu and Kashmir State,Maharaja Pratap Singh,high,Leh,GBR,Jammu and Kashmir State,Maharaja Hari Singh,high,Ladakh wazarat. The mod shows an independent Maryul; Ladakh had been Kashmiri since 1842.
+c_memar,Memar,TIB,Changtang,,low,Memar,TIB,Changtang,,low,Almost empty north-western Changtang; no other state present. The mod shows Maryul.
+c_rutog,Rudok,TIB,Ngari,Dzongpon of Rudok,high,Rudok,TIB,Ngari,Dzongpon of Rudok,high,The mod shows China.
+c_darcha,Rupshu,GBR,Jammu and Kashmir State,Maharaja Pratap Singh,medium,Rupshu,GBR,Jammu and Kashmir State,Maharaja Hari Singh,medium,"Karzok and Rupshu were in Ladakh; Darcha in Lahaul was in Kangra district, Punjab."
+c_padum,Zanskar,GBR,Jammu and Kashmir State,Maharaja Pratap Singh,high,Zanskar,GBR,Jammu and Kashmir State,Maharaja Hari Singh,high,Ladakh wazarat (Kargil side). The mod shows Maryul.
+c_purig,Kargil,GBR,Jammu and Kashmir State,Maharaja Pratap Singh,high,Kargil,GBR,Jammu and Kashmir State,Maharaja Hari Singh,high,Ladakh wazarat. The mod shows Maryul.
+c_caze,Tsatse,TIB,Tsang,,medium,Tsatse,TIB,Tsang,,medium,Nomad district.
+c_kagar,Sangsang,TIB,Tsang,,high,Sangsang,TIB,Tsang,,high,
+c_xaitongmoin,Shetongmon,TIB,Tsang,,high,Shetongmon,TIB,Tsang,,high,
+c_aso,Aso,TIB,Changtang,,medium,Aso,TIB,Changtang,,medium,Naktsang nomads.
+c_nyima,Nyima,TIB,Changtang,,medium,Nyima,TIB,Changtang,,medium,Naktsang nomads under Lhasa.
+c_xainza,Shentsa,TIB,Changtang,,medium,Shentsa,TIB,Changtang,,medium,Naktsang nomads.
+c_gyirong,Kyirong,TIB,Tsang,,high,Kyirong,TIB,Tsang,,high,Trade mart with Nepal. Nepalese subjects had their own courts under the treaty of 1856.
+c_kyakyaru,Saga,TIB,Tsang,,high,Saga,TIB,Tsang,,high,Saga Dzong.
+c_nyalam,Tingri,TIB,Tsang,,high,Tingri,TIB,Tsang,,high,"Tingri, Shekar and Nyalam (Kuti)."
+c_sagya,Sakya,TIB,Tsang,Sakya Lama (Sakya Trizin),high,Sakya,TIB,Tsang,Sakya Lama (Sakya Trizin),high,Sakya principality and the forts of Khamba Dzong and Lhatse.
+c_gyangze,Gyantse,TIB,Tsang,,high,Gyantse,TIB,Tsang,British Trade Agent and escort under the treaties of 1904-1908,high,
+c_kangmar,Kangmar,TIB,Tsang,,high,Kangmar,TIB,Tsang,,high,On the road to Phari.
+c_xigaze,Shigatse,TIB,Tsang,9th Panchen Lama at Tashilhunpo,high,Shigatse,TIB,Tsang,Lhasa officials; the Panchen Lama in exile since 1923,high,
+c_cozhelhoma,Tsonyi,TIB,Changtang,,medium,Tsonyi,TIB,Changtang,,medium,Nomad pastures.
+c_garco,Garco,TIB,Changtang,,low,Garco,TIB,Changtang,,low,Nomad pastures.
+c_garkung,Garkung,TIB,Changtang,,low,Garkung,TIB,Changtang,,low,Almost empty Changtang below the Kunlun.
+c_sewa,Sewa,TIB,Changtang,,low,Sewa,TIB,Changtang,,low,Almost empty Changtang below the Kunlun.
+c_damxung,Damshung,TIB,Ü,Eight Mongol banners of Dam answered to the Amban,low,Damshung,TIB,Ü,,high,"In 1901 the Dam Mongols answered to the Qing Amban like the Hor tribes; Yangpachen, a third of the county, was a Lhasa estate. Shown as Tibet because it is an enclave beside Lhasa."
+c_gyama,Medro Gongkar,TIB,Ü,,high,Medro Gongkar,TIB,Ü,,high,
+c_lhasa,Lhasa,TIB,Ü,13th Dalai Lama; Qing Amban at Lhasa,high,Lhasa,TIB,Ü,13th Dalai Lama,high,"1901: Tibet governed itself with a Qing Amban present. 1929: de facto independent since 1912-1913, no Chinese officials."
+c_lhunzhub,Phenpo,TIB,Ü,,high,Phenpo,TIB,Ü,,high,
+c_nyemo,Nyemo,TIB,Ü,,high,Nyemo,TIB,Ü,,high,
+c_baingoin,Namru,TIB,Changtang,,medium,Namru,TIB,Changtang,,medium,Nomad district.
+c_lhari,Lharigo,TIB,Ü,,high,Lharigo,TIB,Ü,,high,Stage on the Chamdo road; a small Qing post in 1901.
+c_nagchu,Nagchuka,TIB,Changtang,,high,Nagchuka,TIB,Changtang,Northern commissioner at Nagchuka,high,Lhasa customs and frontier post on the Sining road.
+c_comai,Lhodrak,TIB,Lhokha,,high,Lhodrak,TIB,Lhokha,,high,
+c_gyaca,Gyatsa,TIB,Lhokha,,high,Gyatsa,TIB,Lhokha,,high,Dakpo.
+c_nagarze,Nagartse,TIB,Lhokha,,high,Nagartse,TIB,Lhokha,,high,
+c_nang,Nang Dzong,TIB,Lhokha,,high,Nang Dzong,TIB,Lhokha,,high,Dakpo.
+c_zetang,Tsetang,TIB,Lhokha,,high,Tsetang,TIB,Lhokha,,high,

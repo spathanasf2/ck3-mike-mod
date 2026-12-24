@@ -1,0 +1,58 @@
+LIBERAL TERMS
+
+New in 0.1.35, for the House elected on 30 May 1929. No party has a
+majority in it. MacDonald's own bench is two votes short of 17, so he
+needs the Liberals or a good deal of luck.
+
+If you are the Prime Minister
+
+After the June handover, find Lloyd George in Families, open Interactions
+and choose Seek Liberal Support. You can offer one of two things.
+
+- Public works in Middlesex within a year. This is a promise. Pass the
+  Roads bill and order the works before the year is out.
+- An inquiry into electoral reform. This costs 40 prestige now, and then
+  you owe nothing.
+
+CK3 shows his answer before you ask. He is easier to persuade if he likes
+you, if the Roads Act is already in force, or if you offer reform.
+
+If he agrees, he and Percy Harris vote with you on supply and confidence
+for a year. John Simon refuses to be delivered and becomes harder to win.
+The deal does not cover the Roads bill or the Lords.
+
+A Conservative Prime Minister in this House can ask as well.
+
+If he would refuse, you cannot send the offer. Improve his opinion or
+change the terms and try again. In multiplayer, a player who refuses
+closes talks for three months.
+
+If you break the promise
+
+If a year passes with no works, Lloyd George ends the deal and moves a
+vote of no confidence and votes for it himself. He will not discuss
+terms again for a year. If you
+keep it, the deal simply ends and you can make another.
+
+If you play Lloyd George
+
+Choose Offer Liberal Support on the Prime Minister and name your price.
+You keep your own vote. Harris follows the deal.
+
+If the computer plays both
+
+The two leaders may settle by themselves. They try about twice a year,
+always for works, and a letter tells you if they agree.
+
+What it does not do
+
+A vote you have already declared stands, and so does a vote bound by a
+hook. The deal ends if the ministry falls or if Lloyd George dies.
+
+Worth trying
+
+1. Take office as MacDonald and ask for 75 gold with and without a deal.
+2. Promise the works and then leave them. Does the motion feel fair?
+3. Play Lloyd George. Is one more vote enough to be worth his price?
+
+Tell us if the price feels wrong. The numbers are first guesses.

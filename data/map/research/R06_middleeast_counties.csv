@@ -1,0 +1,260 @@
+county,name_1901,owner_1901,unit_1901,local_1901,conf_1901,name_1929,owner_1929,unit_1929,local_1929,conf_1929,note
+c_al-hasa,Hofuf,OTT,Basra vilayet,,high,Hofuf,HJN,Hasa,Governor Abdullah bin Jiluwi,high,Hofuf oasis. Ottoman sanjak of Nejd (Hasa) from 1871 until Ibn Saud took it in May 1913.
+c_dhafra,Dhafra,TRU,Abu Dhabi,Sheikh Zayed bin Khalifa Al Nahyan,medium,Dhafra,TRU,Abu Dhabi,Sheikh Shakhbut bin Sultan Al Nahyan,medium,"Dhafra and the Liwa oases, inland domain of Abu Dhabi. Abu Dhabi town itself falls in c_julfar on this map. Ottoman maps claimed Khor al-Udaid on the western edge. No agreed southern or western limit on either date."
+c_uqayr,El Bida,QAT,Qatar,Sheikh Jasim bin Mohammed Al Thani,medium,Doha,QAT,Qatar,Sheikh Abdullah bin Jassim Al Thani,high,"About four fifths of the county (Murwab, Mashqar) is the Qatar peninsula; only Uqair port, a fifth, belonged to Hasa (Ottoman 1901, Nejd 1929). 1901: Ottoman kaza in name with a garrison at Doha, but the Al Thani sheikh ran the country after his victory of 1893. 1929: British treaty state since 3 November 1916."
+c_yabrin,Jabrin,NONE,Al Murra tribal area,Al Murra tribe,medium,Jabrin,HJN,Hasa,Al Murra tribe under Abdullah bin Jiluwi,medium,Oasis on the edge of the Empty Quarter. No Ottoman post was found for 1901. In 1929 the Al Murra paid tribute to Ibn Saud through his governor of Hasa.
+c_qatif,Qatif,OTT,Basra vilayet,,high,Qatif,HJN,Hasa,Governor Abdullah bin Jiluwi,high,"Ottoman kaza in the Hasa sanjak, Saudi from 1913. The mod gives it to Persia, which never held it in this period."
+c_samman,Kuwait,KWT,Kuwait,Sheikh Mubarak Al Sabah,medium,Kuwait,KWT,Kuwait,Sheikh Ahmad al-Jabir Al Sabah,medium,"Kuwait town is in the Kazima barony, the only town here. Most of the area (Hafar, Samman) is steppe: Kuwait tribal sphere in 1901, but Nejd and the neutral zone after the Uqair settlement of 2 December 1922. Kept as Kuwait because the main town decides. Ottoman suzerainty was claimed in 1901."
+c_uwal,Bahrain,BHR,Bahrain,Sheikh Isa bin Ali Al Khalifa,high,Bahrain,BHR,Bahrain,"Sheikh Hamad bin Isa, acting for his father Isa",high,"British protected state by the agreements of 1880 and 1892. Hamad governed from May 1923 while Isa, still alive in 1929, kept the title. The mod gives it to Persia."
+c_az-dhahira,Ibri,OMN,Oman interior,Ghafiri tribal sheikhs,low,Ibri,OMN,Imamate interior,"Independent tribal sheikhs (Naim, Al Bu Shamis, Bani Kitab)",low,"Dhahirah district with Ibri, Dhank and part of the Buraimi oasis. The Sultan had almost no authority here in 1901. After the Sib agreement of 25 September 1920 the interior ran its own affairs, though the Dhahirah tribes were only loosely tied to the Imam."
+c_batina,Sohar,OMN,Muscat coast,Sultan Faisal bin Turki,high,Sohar,OMN,Sultanate coast,Sultan Taimur bin Faisal,high,Batinah coast. Inland Rustaq (about a third) was held by a rival branch of the family in 1901 and by the Imamate side in 1929.
+c_duqm,Duqm,OMN,Muscat coast,Wahiba and Janaba tribes,low,Duqm,OMN,Sultanate coast,Wahiba and Janaba tribes,low,"Empty coast and Wahiba sands. Sultan's title recognised, no administration."
+c_julfar,Sharjah,TRU,Sharjah,Sheikh Saqr bin Khalid Al Qasimi,medium,Sharjah,TRU,Sharjah,Sheikh Sultan bin Saqr Al Qasimi,medium,"One county for most of the Trucial Coast: Sharjah, Dubai, Ras al Khaimah and Abu Dhabi town and the Buraimi oasis. Sharjah is chosen as seat of the British residency agent. In 1901 Ras al Khaimah was run by Sharjah's family; by 1929 it had its own sheikh, Sultan bin Salim. Musandam (a tenth) belonged to Muscat."
+c_muscat,Muscat,OMN,Muscat coast,Sultan Faisal bin Turki,high,Muscat,OMN,Sultanate coast,Sultan Taimur bin Faisal,high,"Capital, Matrah and Sur."
+c_nizwa,Nizwa,OMN,Oman interior,Hinawi and Ghafiri tribal sheikhs,medium,Nizwa,OMN,Imamate interior,Imam Muhammad bin Abdullah al-Khalili,high,"Mountain interior. Nominally the Sultan's in 1901. Elected Imamate from 1913, left to govern itself by the Sib agreement of 1920."
+c_dhofar,Salala,OMN,Dhofar,Sultan's governor of Dhofar,medium,Salala,OMN,Dhofar,Sultan Taimur bin Faisal,high,"Held by Muscat since 1879, retaken after the rising of 1895-97. The mod gives it to the Ottomans and Yemen, neither of which ever held it."
+c_al_jawf,Jauf,JSH,Jebel Shammar,Emir Abd al-Aziz bin Mitab Al Rashid,high,Jauf,HJN,Jebel Shammar,Ibn Saud's governor,high,Rashidi oasis in 1901; Ruwalla chiefs held it later. Ibn Saud's forces took it in July 1922.
+c_sirhan,Kaf,JSH,Jebel Shammar,Ruwalla tribe,low,Kaf,HJN,Jebel Shammar,Ibn Saud's governor,high,Salt villages of the Wadi Sirhan. Rashidi overlordship in 1901 was tribute at most. Given to Nejd by the Hadda agreement of 2 November 1925.
+c_thalabiya,Lina,JSH,Jebel Shammar,Shammar tribe,medium,Lina,HJN,Jebel Shammar,Governor Abd al-Aziz bin Musaid,high,"Wells on the old Baghdad pilgrim road, Shammar grazing south of the Iraq line of 1922."
+c_hail,Hail,JSH,Jebel Shammar,Emir Abd al-Aziz bin Mitab Al Rashid,high,Hail,HJN,Jebel Shammar,Governor Abd al-Aziz bin Musaid,high,"Rashidi capital until it surrendered to Ibn Saud in November 1921. The mod gives it to the Ottomans, only nominal overlords."
+c_tayma,Teima,JSH,Jebel Shammar,Emir Abd al-Aziz bin Mitab Al Rashid,medium,Teima,HJN,Jebel Shammar,Local amir under Ibn Saud,medium,Oasis under a Rashidi governor in 1901.
+c_qasim,Anaiza,JSH,Qasim,Emir Abd al-Aziz bin Mitab Al Rashid,high,Anaiza,HJN,Qasim,Amirs of Anaiza and Buraida under Ibn Saud,high,Qasim towns were Rashidi from the battle of Mulaida in January 1891 until 1904-06.
+c_shaqiq,Zarud,JSH,Jebel Shammar,Shammar and Mutair tribes,medium,Zarud,HJN,Jebel Shammar,Governor Abd al-Aziz bin Musaid,medium,Steppe between Qasim and Hail with the wells of Zarud and Asyah.
+c_sharaf,Dhariya,JSH,Qasim,"Harb, Mutair and Utaiba tribes",low,Dhariya,HJN,Nejd,Utaiba tribe,medium,High Nejd pastures. In 1901 Rashidi reach rested on tribute and raids.
+c_subay,Ranya,OTT,Hejaz vilayet,Local amirs named by the Sharif of Mecca,low,Ranya,HJN,Nejd,Subai tribe,medium,Ranya and Khurma borderland. British wartime reports say the amirs were appointed from Mecca and paid by the Ottomans. Taken by Ibn Saud's side in the Khurma war of 1918-19.
+c_surrah,Dawadimi,JSH,Nejd,Utaiba tribe,medium,Dawadimi,HJN,Nejd,Utaiba tribe,high,Plateau west of Riyadh.
+c_al-arid,Majmaa,JSH,Nejd,Emir Abd al-Aziz bin Mitab Al Rashid,medium,Majmaa,HJN,Nejd,Ibn Saud's governor,high,"By position this is Sudair and Washm, north-west of Riyadh, although CK3 calls it Al-Arid. Riyadh itself falls in c_yamama."
+c_yamama,Riyadh,JSH,Nejd,Rashidi governor Ajlan,high,Riyadh,HJN,Nejd,King Abd al-Aziz Ibn Saud,high,"Riyadh lies in the Al-Kharj barony by position. Rashidi from 1891 until Ibn Saud seized the town in January 1902, a year after the first start date."
+c_falaj,Laila,JSH,Nejd,Dawasir tribe,low,Laila,HJN,Nejd,Ibn Saud's governor,high,Aflaj oases. Rashidi authority this far south was thin in 1901.
+c_aqiq,Wadi Dawasir,NONE,Dawasir tribal area,Dawasir tribe,low,Wadi Dawasir,HJN,Nejd,Dawasir tribe under Ibn Saud's governor,medium,Oases of Dam and Sulaiyil. No firm evidence of a Rashidi governor in 1901; the tribe ran itself. Saudi soon after 1902.
+c_mecca,Mecca,OTT,Hejaz vilayet,Sharif Awn al-Rafiq,high,Mecca,HJN,Hejaz,"Prince Faisal, viceroy of the Hejaz",high,Governor and Sharif shared power in 1901. Ibn Saud entered Mecca in October 1924 and took the Hejaz crown in January 1926.
+c_taif,Taif,OTT,Hejaz vilayet,Sharif Awn al-Rafiq,high,Taif,HJN,Hejaz,"Prince Faisal, viceroy of the Hejaz",high,Includes Turaba. Taken by Ibn Saud's forces in September 1924.
+c_medina,Medina,OTT,Hejaz vilayet,Ottoman commandant of Medina,high,Medina,HJN,Hejaz,"Prince Faisal, viceroy of the Hejaz",high,Surrendered to Ibn Saud in December 1925.
+c_yanbu,Yanbu,OTT,Hejaz vilayet,,high,Yanbu,HJN,Hejaz,"Prince Faisal, viceroy of the Hejaz",high,Port of Medina.
+c_wajh,Wejh,OTT,Hejaz vilayet,,high,Wejh,HJN,Hejaz,"Prince Faisal, viceroy of the Hejaz",high,Handed from Egyptian to Ottoman administration in the late 1880s.
+c_khaybar,Khaibar,OTT,Hejaz vilayet,,medium,Khaibar,HJN,Hejaz,"Prince Faisal, viceroy of the Hejaz",high,Khaibar had an Ottoman garrison; Al-Ula was a stop on the pilgrim road.
+c_harrat_rahat,Suwairqiya,OTT,Hejaz vilayet,Harb and Mutair tribes,medium,Suwairqiya,HJN,Hejaz,Harb and Mutair tribes,medium,"Lava country east of the holy cities, tribal under nominal Ottoman rule."
+c_tabuk,Tabuk,OTT,Hejaz vilayet,Bani Atiya tribe,medium,Tabuk,HJN,Hejaz,"Prince Faisal, viceroy of the Hejaz",high,"Pilgrim-road fort. Which vilayet administered it in 1901, Hejaz or Syria, was not confirmed."
+c_al_aqabah,Dhaba,OTT,Hejaz vilayet,Huwaitat tribe,medium,Dhaba,HJN,Hejaz,"Prince Faisal, viceroy of the Hejaz",medium,"Despite its CK3 name this is mainly the Midian coast (Maqna, Dhaba). Aqaba town falls in the Aila barony of c_negev, so this county goes to the Hejaz and that one to Transjordan."
+c_tihama,Kunfuda,OTT,Yemen vilayet,Tihama tribes,medium,Qunfudha,HJN,Hejaz,"Prince Faisal, viceroy of the Hejaz",medium,"Qunfudha port, attached to the Asir sanjak in 1901. The southern quarter around Shuqaiq was Idrisid in 1929."
+c_bisha,Abha,OTT,Yemen vilayet,Governor of the Asir sanjak,medium,Abha,HJN,Asir,Ibn Saud's governor of Asir,high,"Asir highlands. Half the county is the Kuthba barony, where Abha lies. Ottoman control outside the towns was weak. Saudi from 1920-23."
+c_asir,Tathlith,NONE,Qahtan tribal area,Qahtan and Shahran tribes,low,Tathlith,HJN,Asir,Qahtan tribe,medium,"Desert valleys east of the Asir highlands, not the coast. Ottoman posts did not reach here as far as found."
+c_tihamat-al-yamani,Jizan,OTT,Yemen vilayet,Tihama tribes,medium,Jizan,ASR,Idrisid Emirate,Emir Hasan bin Ali al-Idrisi,low,"1929: the Idrisid towns Sabya, Jizan and Abu Arish lie in the largest barony (Attar, a third), which holds the emirate's seat, so the county shows the Idrisid state. Midi, Harad and Luhaiya, a larger share together, had been taken by Imam Yahya in 1925. Kamaran island was under British administration. The Idrisi accepted Ibn Saud's protection by treaty of 21 October 1926 (one British file says 22 September) but kept internal rule until 1930."
+c_najran,Najran,NONE,Yam tribal area,Makrami dais of the Yam,medium,Najran,NONE,Yam tribal area,Makrami dais of the Yam,medium,"Two thirds is the Najran oasis and desert, governed by neither side on either date; Yemen and Ibn Saud fought over it only from 1931. Sada, a third of the county, was the base of the Zaydi Imam al-Mansur Muhammad outside Ottoman control in 1901 and belonged to Imam Yahya's kingdom in 1929."
+c_sanaa,Sanaa,OTT,Yemen vilayet,Vali at Sanaa; Zaydi Imam in the northern highlands,high,Sanaa,YEM,Sanaa,Imam Yahya Hamid al-Din,high,"Ottoman garrison and provincial capital, with the Zaydi highlands north of it largely beyond control. Imam Yahya entered in November 1918."
+c_zabid,Hodeida,OTT,Yemen vilayet,,high,Hodeida,YEM,Hodeida,Imam Yahya Hamid al-Din,high,"Hodeida lies at the edge of the Ghalafiqa barony; also Zabid and Mocha. Idrisid 1921-25, taken by Imam Yahya in March 1925."
+c_taizz,Taiz,OTT,Yemen vilayet,,high,Taiz,YEM,Taiz,Imam Yahya Hamid al-Din,high,"Includes the Audhali plateau (Lawdar barony), which Britain counted in its protectorate and the Imam's troops occupied in 1929. The Imam was driven out of Dhala in summer 1928."
+c_mandab,Aden,GBR,Aden (Bombay Presidency),Political Resident; Abdali Sultan at Lahej,high,Aden,GBR,Aden (Bombay Presidency),Political Resident; Abdali Sultan at Lahej,high,"Aden settlement with Lahej and the Haushabi country. Al-Maafir (a quarter) was Ottoman, then Yemeni. The mod gives Aden to the Ottomans and Yemen; it was British from 1839."
+c_dathina,Ahwar,GBR,Aden Protectorate,"Fadhli, Lower Aulaqi and Wahidi sultans",medium,Ahwar,GBR,Aden Protectorate,"Fadhli, Aulaqi and Wahidi rulers",medium,Coast tribes under protectorate treaties from 1888. The Upper Aulaqi signed only in 1903.
+c_kinda_sakun,Wadi Doan,GBR,Aden Protectorate,Quaiti Sultan Awadh bin Umar,medium,Wadi Doan,GBR,Aden Protectorate,Quaiti Sultan Umar bin Awadh,medium,"Doan and Amd valleys of the Hadramaut, Quaiti ground with strong local tribes."
+c_hadramawt,Shibam,GBR,Aden Protectorate,Quaiti Sultan at Shibam; Kathiri Sultan at Seiyun,medium,Shibam,GBR,Aden Protectorate,Quaiti Sultan at Shibam; Kathiri Sultan at Seiyun,medium,Quaiti treaty 1888; the Kathiri came under protection through the agreement of 1918. No British officer governed inland.
+c_mahra,Mukalla,GBR,Aden Protectorate,Quaiti Sultan Awadh bin Umar,high,Mukalla,GBR,Aden Protectorate,Quaiti Sultan Umar bin Awadh,high,"Mukalla and Shihr, coast of the Quaiti sultanate. Despite the CK3 name this is not Mahra country."
+c_al-asa,Qishn,GBR,Aden Protectorate,Mahra Sultan of Qishn and Socotra,medium,Qishn,GBR,Aden Protectorate,Mahra Sultan of Qishn and Socotra,medium,"Mahra coast with Ghaida and Qishn; protectorate treaties of 1886 and 1888, no administration."
+c_socotra,Socotra,GBR,Aden Protectorate,Mahra Sultan of Qishn and Socotra,high,Socotra,GBR,Aden Protectorate,Mahra Sultan of Qishn and Socotra,high,British protectorate since 1886. The mod gives it to France.
+c_ahqaf,Thamud,NONE,Tribal desert,Manahil and Saar tribes,medium,Thamud,NONE,Tribal desert,Manahil and Saar tribes,low,Desert north of the Hadramaut. By 1929 it was inside the British sphere on paper (line of 1914) but nobody administered it.
+c_wabar,Al Abr,NONE,Tribal desert,Saar and Karab tribes,medium,Al Abr,NONE,Tribal desert,Saar and Karab tribes,medium,"Wells and sands between Najran and the Hadramaut, called a no man's land by Philby as late as the 1930s."
+c_jawf-al-yamani,Marib,NONE,Eastern Yemen tribal area,Sharifs of Marib and Beihan,medium,Marib,NONE,Eastern Yemen tribal area,Sharif of Marib; Sharif of Beihan,low,"Marib, the Jauf, Beihan and Shabwa. Never under Ottoman rule. In 1929 the Imam's influence stopped short of Marib (taken about 1931), Beihan had a British treaty of December 1903 and Shabwa had no treaty at all."
+c_balqa,Amman,OTT,Syria vilayet,,high,Amman,TRJ,Balqa district,Emir Abdullah,high,"Amman was a Circassian village in the Salt kaza of the Karak sanjak in 1901, capital of Transjordan from 1921."
+c_jilat,Qasr Tuba,OTT,Syria vilayet,Bani Sakhr tribe,medium,Qasr Tuba,TRJ,Balqa district,Bani Sakhr tribe,medium,"Steppe with desert castles, no town."
+c_maab,Madaba,OTT,Syria vilayet,,high,Madaba,TRJ,Balqa district,Emir Abdullah,high,
+c_kerak,Karak,OTT,Syria vilayet,Majali sheikhs,high,Karak,TRJ,Karak district,Majali sheikhs,high,"Seat of an Ottoman sanjak from the mid 1890s (kazas Karak, Salt, Tafila, Maan)."
+c_irbid,Irbid,OTT,Syria vilayet,,high,Irbid,TRJ,Ajlun district,Emir Abdullah,high,Ajlun kaza of the Hauran sanjak in 1901.
+c_maan,Maan,OTT,Syria vilayet,Huwaitat tribe,high,Maan,TRJ,Maan district,Emir Abdullah,high,Kingdom of the Hejaz until Transjordan took over in June-July 1925. Claimed by Ibn Saud in 1929.
+c_negev,Akaba,OTT,Syria vilayet,Huwaitat tribe,medium,Aqaba,TRJ,Maan district,Emir Abdullah,medium,"All four baronies (Ghor es-Safi, Petra, Gharandal, Aila) are east of or in the Araba, so it goes to Transjordan. Aqaba town was under the Hejaz vilayet in 1901, the Petra side under Karak. The western Negev, Palestine from 1922, has no barony here. Aqaba passed to Transjordan in 1925."
+c_ghazza,Gaza,OTT,Jerusalem mutasarrifate,,high,Gaza,PAL,Southern District,,high,Beersheba falls here on the map.
+c_jaffa,Jaffa,OTT,Jerusalem mutasarrifate,,high,Jaffa,PAL,Southern District,,high,The northern part (Caesarea) was in the Beirut vilayet in 1901.
+c_jerusalem,Jerusalem,OTT,Jerusalem mutasarrifate,,high,Jerusalem,PAL,Jerusalem Division,,high,Nablus belonged to the Beirut vilayet in 1901 and the Northern District in 1929; Hebron to the Southern District in 1929.
+c_acre,Acre,OTT,Beirut vilayet,,high,Acre,PAL,Northern District,,medium,"Acre, with Haifa beside it, decides. The Tyre barony (half the area) was Lebanese in 1929."
+c_tiberias,Tiberias,OTT,Beirut vilayet,,high,Tiberias,PAL,Northern District,,medium,Baniyas and the Golan side (half) were in the State of Syria in 1929.
+c_beirut,Beirut,OTT,Beirut vilayet,"Mount Lebanon apart, under Mutasarrif Naum Pasha",high,Beirut,LBN,Lebanese Republic,President Charles Debbas; French High Commissioner,high,"The mountain behind the city was the autonomous Mutasarrifate of Mount Lebanon in 1901, not part of the vilayet."
+c_tripoli,Tripoli,OTT,Beirut vilayet,,high,Tripoli,LBN,Lebanese Republic,President Charles Debbas,high,Tartus (two fifths) was in the Alawite State in 1929.
+c_baalbek,Baalbek,OTT,Syria vilayet,,high,Baalbek,LBN,Lebanese Republic,President Charles Debbas,high,Bekaa districts added to Greater Lebanon in 1920. Zabadani (a quarter) stayed Syrian.
+c_damascus,Damascus,OTT,Syria vilayet,,high,Damascus,SYR,State of Syria,Head of state Taj al-Din al-Hasani,high,
+c_juwair,Nebk,OTT,Syria vilayet,,medium,Nebk,SYR,State of Syria,,medium,Qalamun and the steppe north-east of Damascus.
+c_hauran,Suweida,OTT,Syria vilayet,Druze Atrash sheikhs,high,Suweida,SYR,Jebel Druze State,French governor,high,Jebel Druze makes up most of the county; Bosra (a quarter) was in the State of Syria.
+c_homs,Homs,OTT,Syria vilayet,,high,Homs,SYR,State of Syria,,high,
+c_hama,Hama,OTT,Syria vilayet,,high,Hama,SYR,State of Syria,,high,
+c_shayzar,Masyaf,OTT,Syria vilayet,,medium,Masyaf,SYR,Alawite State,French governor,medium,Masyaf was the seat of a district of the Alawite State in 1929; Shaizar itself lay in the Hama sanjak of the State of Syria. This is the only county that shows the Alawite State.
+c_qaryatan,Karyatein,OTT,Syria vilayet,,high,Karyatein,SYR,State of Syria,,high,
+c_palmyra,Palmyra,OTT,Syria vilayet,,medium,Palmyra,SYR,State of Syria,,high,Ottoman boundary between Syria and Zor ran close by.
+c_sukhna,Deir ez Zor,OTT,Zor sanjak,,high,Deir ez Zor,SYR,State of Syria,,high,The barony Dair ar-Rumman sits on Deir ez Zor. Zor answered directly to Istanbul.
+c_rahba,Meyadin,OTT,Zor sanjak,,high,Meyadin,SYR,State of Syria,,high,"Includes Abu Kamal, left to Syria in the settlement of 1920."
+c_khabur,Khabur,OTT,Zor sanjak,Jubur tribe,medium,El Haseke,SYR,State of Syria,Jubur tribe,medium,"Lower Khabur valley. Haseke began as a French post in the 1920s, so 1901 uses the river district's name."
+c_raqqa,Rakka,OTT,Aleppo vilayet,,high,Raqqa,SYR,State of Syria,,high,Kaza of the Urfa sanjak in 1901.
+c_syrrusafa,Resafa,OTT,Aleppo vilayet,,medium,Resafa,SYR,State of Syria,,medium,Desert south of the Euphrates bend.
+c_suriya,Khanasir,OTT,Aleppo vilayet,,medium,Khanasir,SYR,State of Syria,,high,
+c_aleppo,Aleppo,OTT,Aleppo vilayet,,high,Aleppo,SYR,State of Syria,,high,
+c_qinnasrin,Idlib,OTT,Aleppo vilayet,,high,Idlib,SYR,State of Syria,,high,
+c_antiocheia,Antioch,OTT,Aleppo vilayet,,high,Antioch,SYR,Sanjak of Alexandretta,French delegate,medium,Just over half is the Antioch side. Latakia and Jeble (46 per cent) were in the Beirut vilayet in 1901 and the Alawite State in 1929.
+c_alexandretta,Alexandretta,OTT,Aleppo vilayet,,high,Alexandretta,SYR,Sanjak of Alexandretta,French delegate,high,Autonomous sanjak attached to the State of Syria. The inland Qurus part lay in Turkey in 1929.
+c_dausar,Kalat Jabar,OTT,Aleppo vilayet,,medium,Arab Punar,SYR,State of Syria,,medium,"East bank of the Euphrates below the Baghdad railway, now Ain al-Arab. The 1921 line along the railway put it in Syria."
+c_aintab,Aintab,OTT,Aleppo vilayet,,high,Gaziantep,TUR,Gaziantep province,,high,"French troops left at the end of 1921. Jerablus, a fifth of the county, stayed in Syria. The 1927 census still wrote Gaziayintap."
+c_edessa,Urfa,OTT,Aleppo vilayet,,high,Urfa,TUR,Urfa province,First Inspectorate-General (Ibrahim Tali),high,
+c_marash,Marash,OTT,Aleppo vilayet,,high,Marash,TUR,Maraş province,,high,
+c_samosata,Hisn-i-Mansur,OTT,Mamuret-ul-Aziz vilayet,,medium,Adiyaman,TUR,Malatya province,,high,"Adiyaman and Besni. The mod gives it to Armenia and then to Russia, which held it on neither date."
+c_harran,Harran,OTT,Aleppo vilayet,,high,Harran,TUR,Urfa province,First Inspectorate-General (Ibrahim Tali),medium,Harran and Suruj were Turkish in 1929; the Tell Abyad part (two fifths) was Syrian.
+c_amida,Diyarbekir,OTT,Diyarbekir vilayet,,high,Diyarbekir,TUR,Diyarbekir province,First Inspectorate-General (Ibrahim Tali),high,
+c_bakriya,Arghana,OTT,Diyarbekir vilayet,,high,Ergani,TUR,Diyarbekir province,First Inspectorate-General (Ibrahim Tali),medium,"Ergani, Hani and Kulp; the western edge belonged to Elaziz."
+c_mayyafariqin,Mayafarkin,OTT,Diyarbekir vilayet,,high,Silvan,TUR,Diyarbekir province,First Inspectorate-General (Ibrahim Tali),medium,The eastern half (Garzan) was in the Bitlis vilayet in 1901 and Siirt province in 1929.
+c_tall_basma,Midyat,OTT,Diyarbekir vilayet,,medium,Midyat,TUR,Mardin province,First Inspectorate-General (Ibrahim Tali),medium,Tur Abdin and Hasankeyf.
+c_upper_khabur,Mardin,OTT,Diyarbekir vilayet,,high,Mardin,TUR,Mardin province,First Inspectorate-General (Ibrahim Tali),high,"Mardin and Kiziltepe were Turkish in 1929. Ras al-Ain, 45 per cent of the area, was Syrian."
+c_nasibin,Nisibin,OTT,Diyarbekir vilayet,,high,Nusaybin,TUR,Mardin province,First Inspectorate-General (Ibrahim Tali),medium,"Nusaybin and Jazirat ibn Umar (Cizre) were left to Turkey in 1921. The land south of the road between them, the Duck's Bill, was still in dispute with France on 1 January 1929."
+c_hakkari,Hakkari,OTT,Van vilayet,Kurdish aghas; Nestorian Patriarch at Kochanes,high,Hakkari,TUR,Hakkari province,First Inspectorate-General (Ibrahim Tali),high,"Siirt (a fifth) was in the Bitlis vilayet, then in its own province. Frontier with Iraq fixed on 5 June 1926."
+c_ninive,Dohuk,OTT,Mosul vilayet,,high,Dohuk,IRQ,Mosul liwa,,high,"Dohuk, Zakho and the plain east of Mosul."
+c_mosul,Mosul,OTT,Mosul vilayet,,high,Mosul,IRQ,Mosul liwa,,high,Awarded to Iraq by the League Council in December 1925 and accepted by Turkey on 5 June 1926.
+c_sinjar,Sinjar,OTT,Mosul vilayet,Yazidi chiefs,high,Sinjar,IRQ,Mosul liwa,Yazidi chiefs,high,"Administered from Mosul, but the frontier with Syria was not settled until 1932-33."
+c_irbil,Erbil,OTT,Mosul vilayet,,high,Arbil,IRQ,Arbil liwa,,high,
+c_kurdistan,Rowanduz,OTT,Mosul vilayet,Barzan sheikhs in the north,high,Rowanduz,IRQ,Arbil liwa,Barzan sheikhs in the north,high,"Amadiya, on the northern side, was in the Mosul liwa."
+c_shahrazur,Suleimaniyeh,OTT,Mosul vilayet,Barzinji sheikhs,high,Sulaimaniya,IRQ,Sulaimaniya liwa,,high,Sheikh Mahmud had left Iraqi politics under the terms of 1927 and lived beyond the Persian line.
+c_kirkuk,Kerkuk,OTT,Mosul vilayet,,high,Kirkuk,IRQ,Kirkuk liwa,,high,
+c_takrit,Tekrit,OTT,Baghdad vilayet,,high,Tikrit,IRQ,Baghdad liwa,,high,
+c_samarra,Samarra,OTT,Baghdad vilayet,,high,Samarra,IRQ,Baghdad liwa,,high,
+c_hulwan,Khanikin,OTT,Baghdad vilayet,,high,Khanaqin,IRQ,Diyala liwa,,high,"Khanaqin and Mandali decide. The Hulwan barony (37 per cent, Qasr-i-Shirin and Sarpul) was Persian on both dates."
+c_badaraya,Bedrai,OTT,Baghdad vilayet,Bani Lam tribe,medium,Badra,IRQ,Kut liwa,,high,Border district facing Pusht-i-Kuh.
+c_baghdad,Baghdad,OTT,Baghdad vilayet,,high,Baghdad,IRQ,Baghdad liwa,King Faisal I,high,
+c_iskaf,Aziziyeh,OTT,Baghdad vilayet,,high,Aziziya,IRQ,Kut liwa,,medium,Tigris bank below Baghdad.
+c_wasit,Kut el Amara,OTT,Baghdad vilayet,,high,Kut el Amara,IRQ,Kut liwa,,high,
+c_anbar,Feluja,OTT,Baghdad vilayet,Dulaim tribe,medium,Falluja,IRQ,Dulaim liwa,Dulaim tribe,high,"Country north of the Euphrates by the ruins of Anbar, near Falluja. Ramadi, the liwa seat, falls in c_karbala on this map."
+c_karbala,Kerbela,OTT,Baghdad vilayet,,high,Karbala,IRQ,Karbala liwa,,medium,The Hit barony (almost half) was in the Dulaim liwa.
+c_kufa,Nejef,OTT,Baghdad vilayet,,high,Najaf,IRQ,Karbala liwa,,medium,Najaf and Kufa. The Hilla barony (half the area) formed the Hilla liwa.
+c_safata,Shithatha,OTT,Baghdad vilayet,,medium,Shithatha,IRQ,Karbala liwa,,medium,Oasis of Ain at-Tamr.
+c_qadisiya,Shinafiyeh,OTT,Baghdad vilayet,,medium,Shinafiya,IRQ,Diwaniya liwa,,medium,Lower Euphrates west of Samawa.
+c_waqisa,Shabicha,OTT,Baghdad vilayet,Dhafir and Shammar tribes,low,Shabicha,IRQ,Diwaniya liwa,Iraqi desert police,medium,"Wells on the Darb Zubaida. Ottoman rule was nominal in 1901. Iraqi by the frontier of December 1922, with posts that Ibn Saud protested against in 1927-28."
+c_batiha,Shatra,OTT,Basra vilayet,Muntafiq (Sadun) sheikhs,medium,Shatra,IRQ,Muntafiq liwa,,medium,Marshes between Shatra and Afaj. The northern half (Niffar) belonged to Diwaniya.
+c_akhadid,Nasiriyeh,OTT,Basra vilayet,Muntafiq (Sadun) sheikhs,medium,Nasiriya,IRQ,Muntafiq liwa,,high,Nasiriya lies in the Al-Akhadid barony by position; Samawa at the western end was under Diwaniya.
+c_rusafa,Amara,OTT,Basra vilayet,Albu Muhammad and Bani Lam sheikhs,high,Amara,IRQ,Amara liwa,,high,
+c_tib,Ali Gharbi,OTT,Basra vilayet,Bani Lam tribe,medium,Ali Gharbi,IRQ,Amara liwa,Bani Lam tribe,medium,East bank of the Tigris to the Persian hills. The Karkha barony (a third) lies on the Persian side.
+c_ubulla,Kurna,OTT,Basra vilayet,,high,Qurna,IRQ,Basra liwa,,high,Shatt al-Arab and Hammar lake north-west of Basra.
+c_basra,Basra,OTT,Basra vilayet,Naqib of Basra,high,Basra,IRQ,Basra liwa,,high,Includes Zubair and Fao. The Shatt al-Arab line was contested by Persia in 1929.
+c_al-haditha,Ana,OTT,Baghdad vilayet,,medium,Ana,IRQ,Dulaim liwa,,high,Ana and Haditha on the Euphrates.
+c_hadithat-ana,Rawa,OTT,Baghdad vilayet,,medium,Rawa,IRQ,Dulaim liwa,,medium,"Desert north of the river. Half lies on each side of the 1920 Syria-Iraq line; Rawa, the only town, was Iraqi."
+c_tabriz,Tabriz,IRN,Persian Azerbaijan,"Crown Prince Mohammad Ali Mirza, governor",high,Tabriz,IRN,Persian Azerbaijan,,high,
+c_urmiya,Urmia,IRN,Persian Azerbaijan,,high,Rezaiyeh,IRN,Persian Azerbaijan,,high,"Renamed under Reza Shah, most sources say in 1926. The Ottoman occupation of border districts came later, from 1905."
+c_bailaqan,Sauj Bulagh,IRN,Persian Azerbaijan,Mukri Kurdish chiefs,high,Sauj Bulagh,IRN,Persian Azerbaijan,,high,Now Mahabad. Lahijan and Vazna on its western edge were disputed with the Ottomans.
+c_maragha,Maragha,IRN,Persian Azerbaijan,,high,Maragha,IRN,Persian Azerbaijan,,high,
+c_ardabil,Ardabil,IRN,Persian Azerbaijan,Shahsevan tribes,high,Ardabil,IRN,Persian Azerbaijan,,high,
+c_zanjan,Zanjan,IRN,Khamseh,,high,Zanjan,IRN,Khamseh,,high,
+c_gilan,Resht,IRN,Gilan,,high,Resht,IRN,Gilan,,high,
+c_qazwin,Kazvin,IRN,Qazvin,,high,Kazvin,IRN,Qazvin,,high,
+c_ruyan,Chalus,IRN,Mazandaran,,high,Chalus,IRN,Mazandaran,,high,Kujur and Nur districts.
+c_mazandaran,Sari,IRN,Mazandaran,,high,Sari,IRN,Mazandaran,,high,
+c_baduspan,Firuzkuh,IRN,Mazandaran,,medium,Firuzkuh,IRN,Mazandaran,,medium,"Mountain districts of Firuzkuh and Larijan, partly run from Damavand."
+c_gurgan,Astarabad,IRN,Astarabad,Yomut and Goklan Turkmens,high,Astarabad,IRN,Astarabad,,high,Renamed Gorgan only in 1937.
+c_talish,Astara,RUS,Baku Governorate,,medium,Astara,RUS,Azerbaijan SSR,,medium,"The frontier river Astara cuts the county: 58 per cent, reaching to Lenkoran, was Russian and 42 per cent Persian. The mod gives all of it to Persia."
+c_mugan,Lenkoran,RUS,Baku Governorate,,high,Lenkoran,RUS,Azerbaijan SSR,,high,Lenkoran barony and the Mugan steppe. A small southern part (Germi) was Persian. Russian from 1813-28.
+c_shirvan,Baku,RUS,Baku Governorate,,high,Baku,RUS,Azerbaijan SSR,,high,Russian since 1806. In 1929 the republic sat inside the Transcaucasian Federation of the USSR.
+c_shaki,Shemakha,RUS,Baku Governorate,,high,Shemakha,RUS,Azerbaijan SSR,,high,
+c_aran,Elizavetpol,RUS,Elizavetpol Governorate,,high,Ganja,RUS,Azerbaijan SSR,,high,"Old name restored after 1918, renamed Kirovabad in 1935."
+c_dihistan,Chikishlyar,RUS,Transcaspian Oblast,Yomut Turkmens,high,Kizyl-Atrek,RUS,Turkmen SSR,,high,"Atrek valley and the Sumbar hills, north of the line of 1881."
+c_farava,Kizyl-Arvat,RUS,Transcaspian Oblast,,high,Kizyl-Arvat,RUS,Turkmen SSR,,high,
+c_abivard,Askhabad,RUS,Transcaspian Oblast,,high,Ashkhabad,RUS,Turkmen SSR,,high,"Called Poltoratsk from 1919 to October 1927. The Khabushan barony (Quchan, a sixth) was Persian."
+c_sarakhs,Serakhs,RUS,Transcaspian Oblast,,high,Serakhs,RUS,Turkmen SSR,,medium,Right bank of the Tejen with the Russian post. Persian Sarakhs stood on the left bank.
+c_merv,Merv,RUS,Transcaspian Oblast,,high,Merv,RUS,Turkmen SSR,,high,Russian since 1884.
+c_marvarrud,Panjdeh,RUS,Transcaspian Oblast,Saryk Turkmens,high,Takhta-Bazar,RUS,Turkmen SSR,,high,"Murghab and Kushk valleys, Russian since 1885. Bala Murghab (an eighth) was Afghan."
+c_amol,Charjui,BUK,Emirate of Bukhara,Emir Abd al-Ahad; Russian railway town,high,Chardzhui,RUS,Turkmen SSR,,high,"Left bank of the Oxus, Bukharan but with a Russian garrison and station. In Turkmen SSR from the partition of 1924; called Leninsk 1924-27."
+c_zamm,Kerki,BUK,Emirate of Bukhara,Emir Abd al-Ahad; Russian garrison at Kerki,high,Kerki,RUS,Turkmen SSR,,high,
+c_tus,Meshed,IRN,Khorasan,,high,Meshed,IRN,Khorasan,,high,The Maihana barony (a fifth) lay in Russian Transcaspia.
+c_nishapur,Nishapur,IRN,Khorasan,,high,Nishapur,IRN,Khorasan,,high,
+c_baihaq,Sabzevar,IRN,Khorasan,,high,Sabzevar,IRN,Khorasan,,high,
+c_juwain,Isfarain,IRN,Khorasan,,high,Isfarain,IRN,Khorasan,,high,
+c_samaiqan,Bujnurd,IRN,Khorasan,Shadlu Kurdish khans,high,Bujnurd,IRN,Khorasan,,high,Power of the Shadlu khans was broken in 1925.
+c_damghan,Damghan,IRN,Semnan and Damghan,,high,Damghan,IRN,Semnan and Damghan,,high,Shahrud and Bastam formed a small province of their own.
+c_bakharz,Turbat-i-Jam,IRN,Khorasan,,high,Turbat-i-Jam,IRN,Khorasan,,medium,"The Pushang barony (Ghurian, a fifth) was Afghan. Musabad, in the gap left by the 1891 award, was occupied by Afghans over Persian complaints."
+c_zirkuh,Zirkuh,IRN,Khorasan,Amir of Qain,medium,Zirkuh,IRN,Khorasan,Amir of Qain,medium,East of Qain up to the undelimited Afghan frontier around Yazdan.
+c_qain,Birjand,IRN,Khorasan,Amir of Qain (Alam family),high,Birjand,IRN,Khorasan,Amir of Qain (Alam family),high,
+c_tun,Tabas,IRN,Khorasan,,high,Tabas,IRN,Khorasan,,high,"Also Tun, now Ferdows."
+c_rayy,Teheran,IRN,Tehran,Shah Muzaffar al-Din,high,Tehran,IRN,Tehran,Reza Shah Pahlavi,high,
+c_qom,Kum,IRN,Qom,,high,Qum,IRN,Qom,,high,
+c_khuwar,Semnan,IRN,Semnan and Damghan,,high,Semnan,IRN,Semnan and Damghan,,high,
+c_hamadan,Hamadan,IRN,Hamadan,,high,Hamadan,IRN,Hamadan,,high,
+c_nihawand,Burujird,IRN,Luristan,,medium,Burujird,IRN,Luristan,,medium,"Burujird falls in the Nihavand barony. The eastern two thirds, with Sultanabad (now Arak), was the separate province of Iraq."
+c_dinawar,Senneh,IRN,Persian Kurdistan,,high,Senneh,IRN,Persian Kurdistan,,high,"Sanandaj, capital of the province of Kurdistan."
+c_kermanshah,Kermanshah,IRN,Kermanshahan,,high,Kermanshah,IRN,Kermanshahan,,high,The mod gives it to the Ottomans and Britain; Persian throughout.
+c_masabadhan,Pusht-i-Kuh,IRN,Luristan,Vali Ghulam Riza Khan,high,Pusht-i-Kuh,IRN,Luristan,,medium,Now Ilam. The Feyli Vali ruled almost independently in 1901. His rule ended in 1928 when Reza Shah's troops moved in and he fled to Iraq.
+c_saimara,Khurramabad,IRN,Luristan,Lur tribes,high,Khurramabad,IRN,Luristan,Lur tribes under military governor,high,
+c_isfahan,Isfahan,IRN,Isfahan,"Prince Zill al-Sultan, governor",high,Isfahan,IRN,Isfahan,,high,
+c_ardestan,Kashan,IRN,Kashan,,high,Kashan,IRN,Kashan,,high,
+c_qumisha,Kumisheh,IRN,Isfahan,,high,Qumisheh,IRN,Isfahan,,high,
+c_luristan,Deh Kurd,IRN,Isfahan,Bakhtiari khans,high,Deh Kurd,IRN,Isfahan,Bakhtiari khans,high,"By position this is the Bakhtiari country around Deh Kurd (now Shahr-e Kord), not Luristan. The Bakhtiari ran their own affairs on both dates."
+c_sardan,Lurdagan,IRN,Isfahan,Bakhtiari khans,medium,Lurdagan,IRN,Isfahan,Bakhtiari khans,medium,Southern Bakhtiari country.
+c_yazd,Yezd,IRN,Yazd,,high,Yazd,IRN,Yazd,,high,
+c_mafaza,Khur,IRN,Semnan and Damghan,,low,Khur,IRN,Semnan and Damghan,,low,Desert oases of Jandaq and Biabanak. Owner certain; the parent province changed hands often and is uncertain.
+c_tustar,Shushtar,IRN,Arabistan,,high,Shushtar,IRN,Khuzestan,,high,Shushtar and Dizful. The mod gives the province to the Ottomans and Britain; Persian throughout.
+c_ahvaz,Ahwaz,IRN,Arabistan,Sheikh Khazal of Muhammara,high,Ahwaz,IRN,Khuzestan,,high,Khazal was arrested in April 1925 and the old name Khuzestan restored about then.
+c_dawraq,Fallahiyah,IRN,Arabistan,Sheikh Khazal of Muhammara,high,Fallahiyah,IRN,Khuzestan,,high,Now Shadegan.
+c_ramhurmuz,Ram Hormuz,IRN,Arabistan,Bakhtiari khans and Sheikh Khazal,high,Ram Hormuz,IRN,Khuzestan,,high,
+c_abbadan,Muhammara,IRN,Arabistan,Sheikh Khazal of Muhammara,high,Abadan,IRN,Khuzestan,Anglo-Persian Oil Company refinery,high,"Muhammara was the sheikh's seat; the refinery town Abadan, built from 1909, was the main place by 1929."
+c_shiraz,Shiraz,IRN,Fars,Qavam family and Qashqai khans,high,Shiraz,IRN,Fars,Qashqai khans,high,The mod gives Fars to the Ottomans and Britain; Persian throughout.
+c_istakhr,Abadeh,IRN,Fars,,high,Abadeh,IRN,Fars,,high,Includes Persepolis.
+c_arrajan,Behbahan,IRN,Fars,Lur tribes of Kuhgiluyeh,high,Behbahan,IRN,Fars,Lur tribes of Kuhgiluyeh,medium,
+c_darabjerd,Darab,IRN,Fars,Khamseh tribes,high,Darab,IRN,Fars,Khamseh tribes,high,
+c_lar,Lar,IRN,Fars,,high,Lar,IRN,Fars,,high,
+c_mandestan,Bushire,IRN,Persian Gulf Ports,British Political Resident at Bushire,high,Bushire,IRN,Persian Gulf Ports,British Political Resident at Bushire,high,"Bushire falls in the Bushkanat barony. The hills inland (Firuzabad) belonged to Fars. The British Residency was a consular and naval presence, not sovereignty."
+c_irahistan,Tahiri,IRN,Persian Gulf Ports,,medium,Tahiri,IRN,Persian Gulf Ports,,medium,Old Siraf. The inland half (Kariyan) was in Fars.
+c_sif-i-umara,Lingeh,IRN,Persian Gulf Ports,,high,Lingeh,IRN,Persian Gulf Ports,,high,The Qasimi sheikhs of Lingeh were removed by Persia in 1887.
+c_hormuz,Bandar Abbas,IRN,Persian Gulf Ports,,high,Bandar Abbas,IRN,Persian Gulf Ports,,high,
+c_jabal_kufs,Jask,IRN,Persian Gulf Ports,Bashakard chiefs,medium,Jask,IRN,Persian Gulf Ports,Bashakard chiefs,medium,"Jask is on the coast; the larger inland part (Bashakard, Manujan) looked to Kerman. Jask had a British telegraph station."
+c_kirman,Kerman,IRN,Kerman and Baluchistan,,high,Kerman,IRN,Kerman and Baluchistan,,high,
+c_bam,Bam,IRN,Kerman and Baluchistan,,high,Bam,IRN,Kerman and Baluchistan,,high,
+c_sirjan,Saidabad,IRN,Kerman and Baluchistan,,high,Saidabad,IRN,Kerman and Baluchistan,,high,Main town of Sirjan.
+c_jiruft,Jiruft,IRN,Kerman and Baluchistan,,high,Jiruft,IRN,Kerman and Baluchistan,,high,
+c_behabad,Ravar,IRN,Kerman and Baluchistan,,medium,Ravar,IRN,Kerman and Baluchistan,,medium,Desert edge between Kerman and Yazd.
+c_shahre-babak,Shahr-i-Babak,IRN,Kerman and Baluchistan,,medium,Shahr-i-Babak,IRN,Kerman and Baluchistan,,medium,Abarquh in the west was usually under Yazd or Fars.
+c_riqan,Rigan,IRN,Kerman and Baluchistan,,high,Rigan,IRN,Kerman and Baluchistan,,high,
+c_bampur,Bampur,IRN,Kerman and Baluchistan,Baluch sardars,medium,Bampur,IRN,Kerman and Baluchistan,,high,"Dost Muhammad Khan Baranzai ruled here in practice until Persian troops occupied Bampur on 23 November 1928, weeks before the second start date."
+c_sanij,Khwash,IRN,Kerman and Baluchistan,Baluch sardars of the Sarhad,medium,Duzdab,IRN,Kerman and Baluchistan,,high,The Sarhad. Duzdab (now Zahedan) grew up at the railhead of the line from Quetta after 1919. The mod gives it to Britain.
+c_nih,Neh,IRN,Khorasan,Amir of Qain,high,Neh,IRN,Khorasan,Amir of Qain,high,The mod gives it to Britain; Persian throughout.
+c_kiz,Turbat,GBR,Kalat state,Khan of Kalat; Nazim of Makran,medium,Turbat,GBR,Kalat state,Khan of Kalat; Nazim of Makran,medium,Kech valley. About 44 per cent (Rask and Dizak) lies in Persian Baluchistan. Gwadar on the coast belonged to Muscat.
+c_panjgur,Panjgur,GBR,Kalat state,Khan of Kalat,medium,Panjgur,GBR,Kalat state,Khan of Kalat,high,The northern part was the British-run Chagai agency. Jalk (a seventh) was Persian.
+c_khawr,Las Bela,GBR,Las Bela state,Jam of Las Bela,medium,Las Bela,GBR,Las Bela state,Jam of Las Bela,medium,The coast at Ormara and the Mashkai valley belonged to Las Bela and Kalat respectively.
+c_turan,Kalat,GBR,Kalat state,Khan Mahmud Khan II,high,Kalat,GBR,Kalat state,Khan Mahmud Khan II,high,
+c_chitral,Chitral,GBR,Chitral state,Mehtar Shuja ul-Mulk,medium,Chitral,GBR,Chitral state,Mehtar Shuja ul-Mulk,medium,Princely state under the Malakand agency. The Kunar barony (54 per cent) was Afghan on both dates; the main town decides.
+c_kabul,Kabul,AFG,Kabul,Amir Abd al-Rahman Khan,high,Kabul,AFG,Kabul,King Amanullah; Shinwari rebels near Jalalabad,high,On 1 January 1929 Amanullah still reigned. He abdicated on 14 January and Habibullah Kalakani took Kabul on 17 January 1929.
+c_bamian,Bamian,AFG,Kabul,,high,Bamian,AFG,Kabul,Rebels of Habibullah Kalakani in Kohistan,medium,"On 1 January 1929 the Kohistan and Parwan side was the base of Habibullah Kalakani (Bacha-i-Saqao), who had first attacked Kabul on 14 December 1928."
+c_ghazna,Ghazni,AFG,Kabul,,high,Ghazni,AFG,Kabul,,high,Gardez on the east side was in the Southern high governorate in the 1920s.
+c_upper_ghur,Hazarajat,AFG,Kabul,Hazara districts under Afghan governors,medium,Hazarajat,AFG,Kabul,Hazara districts under Afghan governors,medium,Conquered by Abd al-Rahman in 1891-93.
+c_rukhaj,Kandahar,AFG,Kandahar,,high,Kandahar,AFG,Kandahar,,high,
+c_zabulistan,Kalat-i-Ghilzai,AFG,Kandahar,,high,Kalat-i-Ghilzai,AFG,Kandahar,,high,
+c_zamindawar,Zamindawar,AFG,Kandahar,,high,Zamindawar,AFG,Kandahar,,high,Musa Qala and the hills north of the Helmand.
+c_bost,Girishk,AFG,Kandahar,,high,Girishk,AFG,Kandahar,,high,The mod gives it to Britain; Afghan throughout.
+c_farah,Farah,AFG,Farah,,high,Farah,AFG,Farah,,high,"Province in the 1890s, high governorate from the regulation of 1921-22."
+c_rudbar,Rudbar,AFG,Farah,Baluch chiefs,medium,Rudbar,AFG,Farah,Baluch chiefs,medium,Lower Helmand bend.
+c_zaranj,Chakhansur,AFG,Farah,,medium,Chakhansur,AFG,Farah,,medium,"Seistan was split by the award of 1872. Two thirds of this county (Zaranj, Qarnin, Khawaj) is Afghan. Persian Seistan with Nasratabad (now Zabol) is about 30 per cent and cannot be shown apart."
+c_darmashan,Taiwara,AFG,Herat,,medium,Taiwara,AFG,Herat,,low,"Taiwara falls in the Darmashan barony. Southern Ghor; the edge toward Gulistan was under Farah, and the parent province is uncertain."
+c_ghur,Ghor,AFG,Herat,Aimaq (Taimani) chiefs,medium,Ghor,AFG,Herat,Aimaq (Taimani) chiefs,medium,
+c_herat,Herat,AFG,Herat,,high,Herat,AFG,Herat,,high,
+c_badghis,Kushk,AFG,Herat,Jamshidi chiefs,high,Kushk,AFG,Herat,,high,The northern tip near Kushka was Russian after 1887.
+c_rivsharan,Kala Nau,AFG,Herat,Hazara and Aimaq chiefs,high,Kala Nau,AFG,Herat,,high,
+c_sabzevar,Sabzawar,AFG,Herat,,high,Sabzawar,AFG,Herat,,high,"The Afghan Sabzawar, now Shindand, not the Persian town of c_baihaq."
+c_guzgan,Maimana,AFG,Afghan Turkestan,,high,Maimana,AFG,Maimana,,high,A separate high governorate from the regulation of 1921-22.
+c_balkh,Mazar-i-Sharif,AFG,Afghan Turkestan,,high,Mazar-i-Sharif,AFG,Afghan Turkestan,,high,
+c_west-tokharestan,Haibak,AFG,Afghan Turkestan,,high,Haibak,AFG,Afghan Turkestan,,high,
+c_east-tokharestan,Kunduz,AFG,Badakhshan,,medium,Khanabad,AFG,Kataghan-Badakhshan,,high,Kataghan. Khanabad was the seat of the joint province in the 1920s.
+c_cairo,Cairo,EGY,Cairo governorate,Khedive Abbas Hilmi II; British Agent Lord Cromer,high,Cairo,EGY,Cairo governorate,King Fuad I,high,"1901: Ottoman suzerainty in name, British occupation in fact. Kingdom from 1922, British garrison remaining."
+c_giza,Giza,EGY,Giza province,,high,Giza,EGY,Giza province,,high,
+c_fayyum,Fayum,EGY,Fayum province,,high,Fayum,EGY,Fayum province,,high,
+c_alexandria,Alexandria,EGY,Alexandria governorate,,high,Alexandria,EGY,Alexandria governorate,,high,
+c_al-buhaira,Damanhur,EGY,Beheira province,,high,Damanhur,EGY,Beheira province,,high,
+c_al-gharbiya,Tanta,EGY,Gharbiya province,,high,Tanta,EGY,Gharbiya province,,high,Minuf in the south had its own province.
+c_damietta,Damietta,EGY,Daqahliya province,,medium,Damietta,EGY,Daqahliya province,,medium,Damietta town was a small governorate of its own; Mansura and the land around it were Daqahliya.
+c_sharkiya,Zagazig,EGY,Sharqiya province,,high,Zagazig,EGY,Sharqiya province,,high,
+c_bahnasa,Beni Suef,EGY,Beni Suef province,,high,Beni Suef,EGY,Beni Suef province,,high,
+c_ushmun,Minieh,EGY,Minya province,,high,Minya,EGY,Minya province,,high,
+c_asyut,Assiut,EGY,Asyut province,,high,Asyut,EGY,Asyut province,,high,Akhmim on the south side was in Girga province.
+c_qus,Keneh,EGY,Qena province,,high,Qena,EGY,Qena province,,high,Includes Luxor.
+c_aswan,Assuan,EGY,Aswan province,,high,Aswan,EGY,Aswan province,,high,
+c_bahriya,Bahariya,EGY,Minya province,,medium,Bahariya,EGY,Western Desert Governorate,,medium,The oases passed to the Frontier Districts Administration in 1917.
+c_farafra,Farafra,EGY,Minya province,,medium,Farafra,EGY,Western Desert Governorate,,medium,
+c_dakhla,Dakhla,EGY,Asyut province,,high,Dakhla,EGY,Southern Desert Governorate,,high,
+c_kharga,Kharga,EGY,Asyut province,,high,Kharga,EGY,Southern Desert Governorate,,high,
+c_siwa,Siwa,EGY,Beheira province,Sanusi lodges influential,medium,Siwa,EGY,Western Desert Governorate,,high,Occupied by the Sanusi in 1916-17.
+c_sullum,Mersa Matruh,EGY,Beheira province,Awlad Ali tribes,medium,Mersa Matruh,EGY,Western Desert Governorate,Awlad Ali tribes,high,Coast from Matruh to Sollum. Western limit undelimited in 1901; an Ottoman post appeared at Sollum in 1902. The line of 6 December 1925 with Italy was not yet ratified by Egypt in 1929.
+c_qusayr,Kosseir,EGY,Qena province,,medium,Qusair,EGY,Red Sea District,,medium,
+c_jabal_quzlum,Berenice,EGY,Aswan province,Ababda and Bisharin tribes,low,Berenice,EGY,Red Sea District,Ababda and Bisharin tribes,medium,Eastern Desert north of the Sudan line of 22 degrees. Parent province in 1901 not confirmed.
+c_farama,El Arish,EGY,El Arish governorate,,high,El Arish,EGY,Sinai Governorate,,high,
+c_sinai,El Tor,EGY,Sinai,Egyptian War Office commandant at Nakhl,medium,El Tor,EGY,Sinai Governorate,,high,Left out of the 1892 firman but still run by Egypt under the telegram that followed it.
+c_firaun,Dahab,EGY,Sinai,Bedouin tribes,medium,Dahab,EGY,Sinai Governorate,,high,Gulf of Aqaba shore with Taba. The line with Ottoman territory was agreed only on 1 October 1906.
+c_barqa,Benghazi,OTT,Benghazi sanjak,Sanusi lodges inland,high,Benghazi,ITA,Cyrenaica,Sanusi fighters of Omar al-Mukhtar in the hills,high,"Ottoman sanjak run directly from Istanbul, not part of Egypt. Italian from 1911-12."
+c_derna,Derna,OTT,Benghazi sanjak,Sanusi lodges inland,high,Derna,ITA,Cyrenaica,Sanusi fighters of Omar al-Mukhtar in the hills,high,Italy held the towns; the Jebel Akhdar was still contested on 1 January 1929.
+c_tobruk,Tobruk,OTT,Benghazi sanjak,,high,Tobruk,ITA,Cyrenaica,,high,
+c_awjila,Aujila,OTT,Benghazi sanjak,Sanusi lodges influential,medium,Aujila,ITA,Cyrenaica,Italian garrison,high,Occupied by Italy in the desert operations of early 1928; Italian outposts there are reported in January 1929. Kufra stayed Sanusi until 1931.

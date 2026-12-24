@@ -1,0 +1,175 @@
+# Any scope, with the premier saved as scope:w20c_liberal_premier. TERM is 1
+# for works in Middlesex and 2 for an inquiry into electoral reform.
+w20c_liberal_sign_effect = {
+	if = {
+		limit = {
+			w20c_liberal_open_trigger = yes
+			exists = scope:w20c_liberal_premier
+			scope:w20c_liberal_premier = { w20c_parliament_premier_trigger = yes }
+			character:1300000240 ?= { w20c_liberal_leader_trigger = yes }
+		}
+		title:e_britannia = {
+			set_variable = { name = w20c_liberal_pact value = $TERM$ }
+			set_variable = { name = w20c_liberal_term value = 1 years = 1 }
+			if = { limit = { has_variable = w20c_liberal_paid } remove_variable = w20c_liberal_paid }
+		}
+	}
+}
+
+# Premier scope.
+w20c_liberal_works_effect = {
+	save_scope_as = w20c_liberal_premier
+	w20c_liberal_sign_effect = { TERM = 1 }
+}
+w20c_liberal_reform_effect = {
+	if = {
+		limit = { w20c_liberal_can_pay_reform_trigger = yes w20c_liberal_open_trigger = yes }
+		save_scope_as = w20c_liberal_premier
+		add_prestige_no_experience = -40
+		w20c_liberal_sign_effect = { TERM = 2 }
+	}
+}
+
+# Title scope. A pact belongs to one ministry. It leaves no debt behind.
+w20c_end_liberal_pact_effect = {
+	if = { limit = { has_variable = w20c_liberal_pact } remove_variable = w20c_liberal_pact }
+	if = { limit = { has_variable = w20c_liberal_term } remove_variable = w20c_liberal_term }
+	if = { limit = { has_variable = w20c_liberal_paid } remove_variable = w20c_liberal_paid }
+}
+
+# Title scope, just before a division. The two families join the list for the
+# Government unless they already stand on either side. A human member and a
+# prisoner decide for themselves, as does a member bound by a hook.
+w20c_liberal_bind_effect = {
+	if = {
+		limit = { w20c_liberal_pact_trigger = yes }
+		w20c_liberal_bind_family_effect = { FAMILY = title:c_nf_w20c_1929_040 AYES = $AYES$ NOES = $NOES$ LIST = $LIST$ }
+		w20c_liberal_bind_family_effect = { FAMILY = title:c_nf_w20c_westminster_32 AYES = $AYES$ NOES = $NOES$ LIST = $LIST$ }
+	}
+}
+w20c_liberal_bind_family_effect = {
+	if = {
+		limit = {
+			exists = $FAMILY$.holder
+			$FAMILY$.holder ?= { is_ai = yes is_imprisoned = no w20c_elector_trigger = yes }
+			NOR = {
+				is_target_in_variable_list = { name = $AYES$ target = $FAMILY$ }
+				is_target_in_variable_list = { name = $NOES$ target = $FAMILY$ }
+			}
+		}
+		add_to_variable_list = { name = $LIST$ target = $FAMILY$ }
+	}
+}
+
+# Title scope. Simon will not be delivered. A pact makes him harder to win.
+w20c_liberal_base_effect = {
+	save_scope_value_as = { name = w20c_liberal_base value = $FREE$ }
+	if = {
+		limit = { w20c_liberal_pact_trigger = yes }
+		save_scope_value_as = { name = w20c_liberal_base value = $PACT$ }
+	}
+}
+
+# Title scope. Ordering the Middlesex works keeps the first promise.
+w20c_liberal_works_ordered_effect = {
+	if = {
+		limit = { has_variable = w20c_liberal_pact var:w20c_liberal_pact = 1 }
+		set_variable = { name = w20c_liberal_paid value = 1 }
+	}
+}
+
+# Sovereign scope, on the quarterly calendar. A year has passed when the term
+# is gone. A kept bargain simply ends. A broken one brings a motion.
+w20c_liberal_review_effect = {
+	if = {
+		limit = {
+			title:e_britannia = { has_variable = w20c_liberal_pact }
+			w20c_liberal_leader_lives_trigger = no
+		}
+		title:e_britannia = { w20c_end_liberal_pact_effect = yes }
+	}
+	else_if = {
+		limit = {
+			title:e_britannia = {
+				has_variable = w20c_liberal_pact
+				NOT = { has_variable = w20c_liberal_term }
+			}
+		}
+		if = {
+			limit = {
+				title:e_britannia = {
+					var:w20c_liberal_pact = 1
+					NOT = { has_variable = w20c_liberal_paid }
+				}
+			}
+			title:e_britannia = {
+				w20c_end_liberal_pact_effect = yes
+				set_variable = { name = w20c_liberal_closed value = 1 years = 1 }
+				# Two marks a motion with no supply defeat behind it. The daily
+				# checks cancel any other sitting and tell the player.
+				if = {
+					limit = { NOT = { has_variable = w20c_confidence_pending } }
+					set_variable = { name = w20c_confidence_pending value = 2 }
+				}
+				w20c_liberal_bind_family_effect = { FAMILY = title:c_nf_w20c_1929_040 AYES = w20c_confidence_voice_ayes NOES = w20c_confidence_voice_noes LIST = w20c_confidence_voice_ayes }
+			}
+			w20c_parliament_ministry_effect = yes
+			if = {
+				limit = { w20c_premier_found_trigger = yes }
+				character:1300000240 ?= {
+					if = {
+						limit = { is_alive = yes }
+						add_opinion = { target = scope:proposer modifier = disappointed_opinion opinion = -30 }
+					}
+				}
+			}
+			w20c_prompt_confidence_effect = yes
+			w20c_announce_liberal_effect = { EVENT = w20cliberal.2 }
+		}
+		else = {
+			title:e_britannia = { w20c_end_liberal_pact_effect = yes }
+			w20c_announce_liberal_effect = { EVENT = w20cliberal.3 }
+		}
+	}
+	else_if = {
+		limit = {
+			w20c_liberal_open_trigger = yes
+			NOT = { title:e_britannia = { has_variable = w20c_liberal_talks } }
+		}
+		w20c_liberal_computer_effect = yes
+	}
+}
+
+# Sovereign scope. With the computer on both sides, the two leaders may settle
+# by themselves. They try once in six months.
+w20c_liberal_computer_effect = {
+	w20c_parliament_ministry_effect = yes
+	if = {
+		limit = {
+			w20c_premier_found_trigger = yes
+			scope:proposer = { is_ai = yes }
+			character:1300000240 ?= { is_ai = yes w20c_liberal_leader_trigger = yes }
+		}
+		title:e_britannia = { set_variable = { name = w20c_liberal_talks value = 1 days = 170 } }
+		random = {
+			chance = 50
+			modifier = {
+				add = 20
+				character:1300000240 ?= { opinion = { target = scope:proposer value >= 20 } }
+			}
+			modifier = {
+				add = -30
+				character:1300000240 ?= { opinion = { target = scope:proposer value < -20 } }
+			}
+			scope:proposer = { w20c_liberal_works_effect = yes }
+			w20c_announce_liberal_effect = { EVENT = w20cliberal.1 }
+		}
+	}
+}
+
+w20c_announce_liberal_effect = {
+	every_player = {
+		limit = { w20c_parliament_reader_trigger = yes }
+		trigger_event = $EVENT$
+	}
+}

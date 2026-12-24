@@ -1,0 +1,59 @@
+QUESTION TIME
+
+New in 0.1.34, for the 1929 start. It gives members and peers something
+to do between divisions, and it gives the Commons a mood that changes
+how supply and confidence votes go.
+
+Asking a question
+
+Open Westminster. Each minister on the Overview has a Question button.
+You can also right-click a minister, or use Interactions in Families,
+and choose Question the Minister.
+
+Any member or peer can ask, unless they are the Speaker or hold one of
+the six Cabinet offices. You can ask one question every 30 days. The House
+does not sit in August or September.
+
+You choose how to put it. CK3 shows the odds before you decide.
+
+- Ask what the Government intends to do. Uses Diplomacy. Success unsettles
+  the House.
+- Challenge the figures. Uses Stewardship. Success brings the most
+  prestige and costs the minister some.
+- Mention certain papers. Uses Intrigue. Success gives you a hook on the
+  minister, which you can use to claim a vote on supply or confidence.
+  Not offered against the Prime Minister, whose vote cannot be claimed.
+- Ask a helpful question. Government members only. Success settles the
+  House and pleases the minister.
+
+A question that goes badly costs 15 prestige. Withdrawing is free, and
+you can ask again the same day.
+
+The mood of the House
+
+The Overview shows it beside Parliamentary business.
+
+  Calm       no effect
+  Uneasy     4 points off each undecided MP's support for the Government
+  Restless   8 points off
+  Hostile    12 points off
+
+It applies to supply and confidence. It does not touch declared votes,
+votes bound by a hook, the Roads bill or the House of Lords. The mood
+clears six months after the last blow, or when the ministry changes.
+
+If you are a minister
+
+Once a quarter, an opposition member may put a question to you. A good
+answer on policy settles the House. A poor answer unsettles it. You can
+promise a written reply for 10 prestige and leave the mood alone.
+
+Worth trying
+
+1. Play Churchill's opponents before 5 June. Ask policy questions in
+   January, February and March, then challenge the ministry over supply.
+   How often does Baldwin fall?
+2. Play Baldwin with a hostile House. Can you settle it in time?
+3. Win a hook with the papers question, then use it on a supply vote.
+
+Tell us if the odds feel wrong. The numbers are first guesses.

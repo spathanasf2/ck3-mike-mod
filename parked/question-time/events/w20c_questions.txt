@@ -1,0 +1,362 @@
+namespace = w20cquestions
+
+# A member or peer puts one question to a computer-run minister. Opening the
+# question starts the month's wait. Withdrawing it gives the turn back.
+w20cquestions.1 = {
+	type = character_event
+	theme = realm
+	title = w20cquestions.1.t
+	trigger = { w20c_can_question_minister_trigger = yes }
+	immediate = { set_variable = { name = w20c_question_rest value = 1 days = 30 } }
+	left_portrait = { character = root animation = personality_rational }
+	right_portrait = { character = scope:w20c_minister animation = personality_honorable }
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { w20c_lords_seat_trigger = yes }
+				desc = w20cquestions.1.peer
+			}
+			desc = w20cquestions.1.desc
+		}
+		first_valid = {
+			triggered_desc = {
+				trigger = { scope:w20c_minister = { has_council_position = w20c_councillor_prime_minister } }
+				desc = w20cquestions.topic.prime
+			}
+			triggered_desc = {
+				trigger = { scope:w20c_minister = { has_council_position = councillor_steward } }
+				desc = w20cquestions.topic.exchequer
+			}
+			triggered_desc = {
+				trigger = {
+					current_date < 1929.12.1
+					scope:w20c_minister = { has_council_position = councillor_chancellor }
+				}
+				desc = w20cquestions.topic.foreign
+			}
+			triggered_desc = {
+				trigger = { scope:w20c_minister = { has_council_position = councillor_chancellor } }
+				desc = w20cquestions.topic.disarmament
+			}
+			triggered_desc = {
+				trigger = { scope:w20c_minister = { has_council_position = councillor_spymaster } }
+				desc = w20cquestions.topic.home
+			}
+			triggered_desc = {
+				trigger = { scope:w20c_minister = { has_council_position = councillor_marshal } }
+				desc = w20cquestions.topic.admiralty
+			}
+			triggered_desc = {
+				trigger = { scope:w20c_minister = { has_council_position = w20c_councillor_health } }
+				desc = w20cquestions.topic.health
+			}
+			desc = w20cquestions.topic.prime
+		}
+		triggered_desc = {
+			trigger = { title:e_britannia = { has_variable = w20c_house_mood } }
+			desc = w20cquestions.mood
+		}
+	}
+	option = {
+		name = w20cquestions.1.policy
+		custom_tooltip = w20cquestions.1.policy.tt
+		duel = {
+			skill = diplomacy
+			target = scope:w20c_minister
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 3.5
+					min = -45
+				}
+				desc = w20cquestions.1.policy.won
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = w20cquestions.1.policy.won
+					left_icon = root
+					right_icon = scope:w20c_minister
+					w20c_question_policy_won_effect = yes
+				}
+			}
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -3.5
+					min = -45
+				}
+				desc = w20cquestions.1.policy.lost
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = w20cquestions.1.policy.lost
+					left_icon = root
+					right_icon = scope:w20c_minister
+					w20c_question_lost_effect = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = w20cquestions.1.figures
+		custom_tooltip = w20cquestions.1.figures.tt
+		duel = {
+			skill = stewardship
+			target = scope:w20c_minister
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 3.5
+					min = -45
+				}
+				desc = w20cquestions.1.figures.won
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = w20cquestions.1.figures.won
+					left_icon = root
+					right_icon = scope:w20c_minister
+					w20c_question_figures_won_effect = yes
+				}
+			}
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -3.5
+					min = -45
+				}
+				desc = w20cquestions.1.figures.lost
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = w20cquestions.1.figures.lost
+					left_icon = root
+					right_icon = scope:w20c_minister
+					w20c_question_lost_effect = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = w20cquestions.1.papers
+		# Nobody can claim the Prime Minister's own vote.
+		trigger = { scope:w20c_minister = { w20c_parliament_premier_trigger = no } }
+		custom_tooltip = w20cquestions.1.papers.tt
+		duel = {
+			skill = intrigue
+			target = scope:w20c_minister
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 3.5
+					min = -45
+				}
+				desc = w20cquestions.1.papers.won
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = w20cquestions.1.papers.won
+					left_icon = root
+					right_icon = scope:w20c_minister
+					w20c_question_papers_won_effect = yes
+				}
+			}
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -3.5
+					min = -45
+				}
+				desc = w20cquestions.1.papers.lost
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = w20cquestions.1.papers.lost
+					left_icon = root
+					right_icon = scope:w20c_minister
+					w20c_question_lost_effect = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = w20cquestions.1.helpful
+		trigger = { w20c_government_bench_trigger = yes }
+		custom_tooltip = w20cquestions.1.helpful.tt
+		duel = {
+			skill = diplomacy
+			value = mediocre_skill_rating
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 3.5
+					min = -45
+				}
+				desc = w20cquestions.1.helpful.won
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = w20cquestions.1.helpful.won
+					left_icon = root
+					right_icon = scope:w20c_minister
+					w20c_question_helpful_won_effect = yes
+				}
+			}
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -3.5
+					min = -45
+				}
+				desc = w20cquestions.1.helpful.lost
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = w20cquestions.1.helpful.lost
+					left_icon = root
+					right_icon = scope:w20c_minister
+					w20c_question_lost_effect = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = w20cquestions.1.withdraw
+		custom_tooltip = w20cquestions.1.withdraw.tt
+		hidden_effect = {
+			if = {
+				limit = { has_variable = w20c_question_rest }
+				remove_variable = w20c_question_rest
+			}
+		}
+	}
+}
+
+# An opposition member puts the question to a player who holds office.
+w20cquestions.2 = {
+	type = character_event
+	theme = realm
+	title = w20cquestions.1.t
+	trigger = {
+		is_ai = no
+		w20c_answering_minister_trigger = yes
+		exists = scope:w20c_questioner
+		scope:w20c_questioner = { is_alive = yes }
+	}
+	immediate = { set_variable = { name = w20c_answer_rest value = 1 days = 80 } }
+	left_portrait = { character = root animation = personality_rational }
+	right_portrait = { character = scope:w20c_questioner animation = personality_bold }
+	desc = {
+		desc = w20cquestions.2.desc
+		first_valid = {
+			triggered_desc = {
+				trigger = { scope:w20c_minister = { has_council_position = w20c_councillor_prime_minister } }
+				desc = w20cquestions.topic.prime
+			}
+			triggered_desc = {
+				trigger = { scope:w20c_minister = { has_council_position = councillor_steward } }
+				desc = w20cquestions.topic.exchequer
+			}
+			triggered_desc = {
+				trigger = {
+					current_date < 1929.12.1
+					scope:w20c_minister = { has_council_position = councillor_chancellor }
+				}
+				desc = w20cquestions.topic.foreign
+			}
+			triggered_desc = {
+				trigger = { scope:w20c_minister = { has_council_position = councillor_chancellor } }
+				desc = w20cquestions.topic.disarmament
+			}
+			triggered_desc = {
+				trigger = { scope:w20c_minister = { has_council_position = councillor_spymaster } }
+				desc = w20cquestions.topic.home
+			}
+			triggered_desc = {
+				trigger = { scope:w20c_minister = { has_council_position = councillor_marshal } }
+				desc = w20cquestions.topic.admiralty
+			}
+			triggered_desc = {
+				trigger = { scope:w20c_minister = { has_council_position = w20c_councillor_health } }
+				desc = w20cquestions.topic.health
+			}
+			desc = w20cquestions.topic.prime
+		}
+		triggered_desc = {
+			trigger = { title:e_britannia = { has_variable = w20c_house_mood } }
+			desc = w20cquestions.mood
+		}
+	}
+	option = {
+		name = w20cquestions.2.policy
+		custom_tooltip = w20cquestions.2.policy.tt
+		duel = {
+			skill = diplomacy
+			target = scope:w20c_questioner
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 3.5
+					min = -45
+				}
+				desc = w20cquestions.2.policy.won
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = w20cquestions.2.policy.won
+					left_icon = root
+					right_icon = scope:w20c_questioner
+					w20c_answer_policy_won_effect = yes
+				}
+			}
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -3.5
+					min = -45
+				}
+				desc = w20cquestions.2.policy.lost
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = w20cquestions.2.policy.lost
+					left_icon = root
+					right_icon = scope:w20c_questioner
+					w20c_answer_lost_effect = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = w20cquestions.2.figures
+		custom_tooltip = w20cquestions.2.figures.tt
+		duel = {
+			skill = stewardship
+			target = scope:w20c_questioner
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 3.5
+					min = -45
+				}
+				desc = w20cquestions.2.figures.won
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = w20cquestions.2.figures.won
+					left_icon = root
+					right_icon = scope:w20c_questioner
+					w20c_answer_figures_won_effect = yes
+				}
+			}
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -3.5
+					min = -45
+				}
+				desc = w20cquestions.2.figures.lost
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = w20cquestions.2.figures.lost
+					left_icon = root
+					right_icon = scope:w20c_questioner
+					w20c_answer_lost_effect = yes
+				}
+			}
+		}
+	}
+	option = {
+		name = w20cquestions.2.written
+		add_prestige = -10
+	}
+}

@@ -1,0 +1,28 @@
+# The same question can start from a minister's portrait.
+w20c_question_interaction = {
+	category = interaction_category_diplomacy
+	filter_tags = { assembly_interaction }
+	common_interaction = yes
+	icon = scroll_scales
+	desc = w20c_question_interaction_desc
+	auto_accept = yes
+	use_diplomatic_range = no
+
+	is_shown = {
+		scope:actor = { is_ai = no w20c_questioner_trigger = yes }
+		scope:recipient = { is_ai = yes w20c_answering_minister_trigger = yes }
+	}
+	is_valid_showing_failures_only = {
+		custom_description = {
+			text = w20c_question_resting
+			scope:actor = { NOT = { has_variable = w20c_question_rest } }
+		}
+	}
+	on_accept = {
+		custom_tooltip = w20c_question_interaction_result
+		hidden_effect = {
+			scope:recipient = { save_scope_as = w20c_minister }
+			scope:actor = { w20c_open_question_effect = yes }
+		}
+	}
+}

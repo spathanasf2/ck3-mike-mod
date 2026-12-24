@@ -1,0 +1,55 @@
+namespace = w20cliberal
+
+# Notices only. The bargain, its end and any motion are already settled.
+w20cliberal.1 = {
+	type = character_event
+	theme = realm
+	title = w20cliberal.1.t
+	trigger = {
+		is_ai = no
+		w20c_parliament_reader_trigger = yes
+		title:e_britannia = { has_variable = w20c_liberal_pact }
+	}
+	left_portrait = {
+		trigger = { exists = character:1300000240 }
+		character = character:1300000240
+		animation = personality_bold
+	}
+	desc = {
+		desc = w20cliberal.1.desc
+		first_valid = {
+			triggered_desc = {
+				trigger = { title:e_britannia = { var:w20c_liberal_pact = 1 } }
+				desc = w20cliberal.1.works
+			}
+			desc = w20cliberal.1.reform
+		}
+	}
+	option = { name = w20cliberal.1.close }
+}
+w20cliberal.2 = {
+	type = character_event
+	theme = realm
+	title = w20cliberal.2.t
+	trigger = { is_ai = no w20c_parliament_reader_trigger = yes }
+	left_portrait = {
+		trigger = { exists = character:1300000240 }
+		character = character:1300000240
+		animation = personality_vengeful
+	}
+	desc = w20cliberal.2.desc
+	option = { name = w20cliberal.2.close }
+}
+w20cliberal.3 = {
+	type = character_event
+	theme = realm
+	title = w20cliberal.3.t
+	trigger = { is_ai = no w20c_parliament_reader_trigger = yes }
+	left_portrait = {
+		trigger = { exists = character:1300000240 }
+		character = character:1300000240
+		animation = personality_rational
+	}
+	desc = w20cliberal.3.desc
+	option = { name = w20cliberal.3.close }
+}

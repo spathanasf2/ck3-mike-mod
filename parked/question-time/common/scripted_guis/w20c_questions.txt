@@ -1,0 +1,19 @@
+w20c_house_question_minister = {
+	scope = character
+	saved_scopes = { w20c_minister }
+	is_shown = { w20c_questioner_trigger = yes is_ai = no }
+	is_valid = { w20c_can_question_minister_trigger = yes }
+	effect = { w20c_open_question_effect = yes }
+}
+w20c_house_mood_1 = {
+	scope = character
+	is_shown = { title:e_britannia = { has_variable = w20c_house_mood var:w20c_house_mood = 1 } }
+}
+w20c_house_mood_2 = {
+	scope = character
+	is_shown = { title:e_britannia = { has_variable = w20c_house_mood var:w20c_house_mood = 2 } }
+}
+w20c_house_mood_3 = {
+	scope = character
+	is_shown = { title:e_britannia = { has_variable = w20c_house_mood var:w20c_house_mood = 3 } }
+}
