@@ -1,5 +1,32 @@
 ﻿THE WARS OF THE 20TH CENTURY  |  0.1.34  |  24 December 2026
-@@RESULTS@@
+All 49 CK3 checks in the project README passed on this build. Each ran in
+its own disposable campaign without graphics. One of them, a debate check,
+paused on an ordinary CK3 event three times and passed with two other
+random seeds. The check now tries a second seed by itself.
+
+A running CK3 was asked who controls each of the 3,549 counties and what
+its de jure liege is. It agreed with the research tables on both dates.
+
+We let the computer play eight years from each start, once per build. This
+is a single run each, so read the numbers as a rough guide.
+
+Wars between realms                 0.1.33     0.1.34
+De jure wars, both starts          7 or more        4
+Of those, over a real dispute     not counted       4
+Conquest and tribute, 1901               13         5
+Conquest and tribute, 1929               10         9
+
+The four de jure wars in 0.1.34 were the Ottomans and Yemen over tribal
+land, Yemen against Asir in 1934 and Germany over the Saar in 1934.
+Conquest wars come from CK3's own right to take a neighbour's county. They
+are not about old borders, and this build leaves them alone. Most fighting
+is still inside realms, from factions and defiant vassals, as before.
+
+At the start 15 to 16 people hold a claim, down from 56 in 1929. All are
+members of the family that holds the title or that had lost it.
+
+Not checked: anything on screen, a save made by a player, and a long game
+played by hand. China starts above its vassal limit in both years.
 
 Previous checkpoint
 THE WARS OF THE 20TH CENTURY  |  0.1.33  |  24 December 2026

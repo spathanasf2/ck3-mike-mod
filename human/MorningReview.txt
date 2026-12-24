@@ -24,11 +24,23 @@ Choose 0.1.34 - Choose a Character in releases\Compare. Use a new save name.
     Play Hungary, Lithuania or Persia in 1929 and look at Declare War. You
     should see a de jure case for the land each really claimed.
 
-4   Do the disputes that we left out matter?
+4   Do the states read well?
+    The Khedivate of Egypt in 1901, the Republic of Turkey in 1929. Local
+    vassals are still dukes and counts. Should they become governors?
+
+5   Do the disputes that we left out matter?
     MapReport.txt lists them. Alsace in 1901 and South Tyrol in 1929 are
     there, because no government claimed them on those dates.
 
-@@RESULTS@@
+What we checked
+
+CK3 itself confirmed the right government and de jure liege for all 3,549
+counties in both starts. All 49 automated checks passed on this build, and
+Parliament still works on the new map.
+
+Nobody has looked at the new map on screen yet. Colours, coats of arms and
+the length of names on the map need eyes. So do the items in the 0.1.33
+list below. See PlaytestResults.txt.
 
 Earlier checkpoint
 0.1.33   •   The government runs its own business.

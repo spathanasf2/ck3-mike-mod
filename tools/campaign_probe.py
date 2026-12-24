@@ -77,13 +77,21 @@ w20c_stage_test = {{
         (mod/"events/w20c_trial.txt").write_bytes(("\n".join(events)+"\n").encode("utf-8-sig"))
 
     def run(self, game, without_silk=False):
+        """An ordinary CK3 event can open for the player and pause the calendar. Try one other seed."""
+        issues = self.once(game, without_silk, 12345)
+        if self.player and any(i.startswith("No CK3 log progress") for i in issues):
+            print("The calendar paused. Trying another random seed.", flush=True)
+            issues = self.once(game, without_silk, 1)
+        return issues
+
+    def once(self, game, without_silk, seed):
         release = version(SOURCE/"mod")
         profile = playtest.prepare(game.resolve(), self.year, release, without_silk=without_silk, diagnostics=False)
         print(self.name, profile, flush=True)
         self.stage(continuity.isolate_scenarios(profile, release))
         stop = continuity.run_calendar(game, profile, premier.BOOKMARK if self.year == 1929 else "1901_europe_07",
                                        b"W20C_CHECK END",
-                                       player=self.player, disable_ai=True)
+                                       player=self.player, disable_ai=True, seed=seed)
         debug, errors = [(profile/"logs"/name).read_text(encoding="utf-8-sig", errors="replace")
                          for name in ("debug.log","error.log")]
         observed = re.findall(r": W20C_CHECK (.+)",debug)
