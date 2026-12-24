@@ -1,0 +1,61 @@
+﻿# A declaration commits one seat to the next Road Improvement division.
+w20c_house_member_aye = {
+	scope = character
+	is_valid = { w20c_member_free_trigger = yes }
+	effect = { w20c_member_declare_effect = { LIST = w20c_declared_ayes } }
+}
+w20c_house_member_no = {
+	scope = character
+	is_valid = { w20c_member_free_trigger = yes }
+	effect = { w20c_member_declare_effect = { LIST = w20c_declared_noes } }
+}
+w20c_house_member_free = {
+	scope = character
+	is_shown = { w20c_member_free_trigger = yes }
+}
+w20c_house_member_supports = {
+	scope = character
+	is_shown = { w20c_member_vote_trigger = { LIST = w20c_declared_ayes } }
+}
+w20c_house_member_opposes = {
+	scope = character
+	is_shown = { w20c_member_vote_trigger = { LIST = w20c_declared_noes } }
+}
+w20c_house_member_peer = {
+	scope = character
+	is_shown = { w20c_elector_trigger = yes w20c_lords_seat_trigger = yes }
+}
+
+# The eight Laws rows show when a vote is already declared.
+w20c_house_declared_03 = {
+	scope = character
+	is_shown = { title:e_britannia = { w20c_declared_seat_trigger = { FAMILY = title:c_nf_w20c_1929_194 } } }
+}
+w20c_house_declared_22 = {
+	scope = character
+	is_shown = { title:e_britannia = { w20c_declared_seat_trigger = { FAMILY = title:c_nf_w20c_1929_158 } } }
+}
+w20c_house_declared_23 = {
+	scope = character
+	is_shown = { title:e_britannia = { w20c_declared_seat_trigger = { FAMILY = title:c_nf_w20c_1929_019 } } }
+}
+w20c_house_declared_24 = {
+	scope = character
+	is_shown = { title:e_britannia = { w20c_declared_seat_trigger = { FAMILY = title:c_nf_w20c_1929_037 } } }
+}
+w20c_house_declared_25 = {
+	scope = character
+	is_shown = { title:e_britannia = { w20c_declared_seat_trigger = { FAMILY = title:c_nf_w20c_1929_058 } } }
+}
+w20c_house_declared_26 = {
+	scope = character
+	is_shown = { title:e_britannia = { w20c_declared_seat_trigger = { FAMILY = title:c_nf_w20c_1929_151 } } }
+}
+w20c_house_declared_27 = {
+	scope = character
+	is_shown = { title:e_britannia = { w20c_declared_seat_trigger = { FAMILY = title:c_nf_w20c_1929_144 } } }
+}
+w20c_house_declared_30 = {
+	scope = character
+	is_shown = { title:e_britannia = { w20c_declared_seat_trigger = { FAMILY = title:c_nf_w20c_1929_040 } } }
+}

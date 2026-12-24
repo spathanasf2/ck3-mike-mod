@@ -1,0 +1,10 @@
+﻿on_game_start = { on_actions = { w20c_settle_constitution } }
+w20c_settle_constitution = {
+    trigger = { game_start_date = 1929.1.1 }
+    effect = { title:e_britannia.holder ?= { w20c_open_parliament_effect = yes } }
+}
+on_title_gain = { on_actions = { w20c_inherit_crown } }
+w20c_inherit_crown = {
+    trigger = { game_start_date = 1929.1.1 scope:title = title:e_britannia exists = scope:previous_holder }
+    effect = { w20c_open_parliament_effect = yes }
+}

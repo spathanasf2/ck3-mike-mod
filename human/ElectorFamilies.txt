@@ -1,0 +1,141 @@
+﻿WESTMINSTER FAMILIES • 1 JANUARY 1929
+
+How the families work
+
+WestminsterRoster.txt lists the whole chamber sample. The ten existing
+characters keep their original families. The remaining 30 each receive
+a house, dynasty and landless family title on the 1929 opening date.
+They use the same Roads to Power structure and Middlesex capital as
+Stanley Baldwin. The Crown retains London and Middlesex.
+
+Each new dynasty has a distinct shield designed for the game using
+symbols included with CK3. Look for the portcullis for Speaker FitzRoy,
+the bee for Margaret Bondfield and the anchor for William Bridgeman.
+The designs are fictional and make no claim to historical family arms.
+
+These households represent independent political careers. Austen and
+Neville Chamberlain both have Joseph Chamberlain as their father in CK3.
+Austen has his own house so that neither brother has to depend on the
+other's family title. James Gascoyne-Cecil is linked to his father Robert,
+the 1901 premier. James also heads a separate household.
+
+Nancy Astor, Katharine Stewart-Murray and Margaret Bondfield are women
+and hold their titles in their own right in the opening history. These
+assignments use the same family succession law as the men. The new
+profiles have no scripted spouses or descendants. A title at the start
+does not guarantee an eligible heir. See PlaytestResults.txt for the
+checks performed in CK3.
+
+Historical notes
+
+The dates below are the birth and death entries in character history.
+All 30 use specific days from biographical records. No January dates
+stand in for an unknown day. For William Lygon the Australian Dictionary
+of Biography gives 14 November 1938 in New York. McGill lists the 15th.
+For Kingsley Wood the Dictionary of Methodism supplies a full birth date.
+
+Skills and traits are gameplay estimates. CK3 culture and faith keys
+are broad approximations. For example, Nancy Astor uses English culture
+for her British political career. Rufus Isaacs uses the Rabbinic faith
+and Rabbinism rite. The generic Christian faith stands in for multiple
+denominations and backgrounds among the other new characters.
+
+Birth and death records by seat
+
+04  Austen Chamberlain         1863-10-16 to 1937-03-16
+https://archivalcollections.library.mcgill.ca/index.php/chamberlain-austen-sir-1863-1937
+https://api.parliament.uk/historic-hansard/people/mr-austen-chamberlain/index.html
+
+05  Samuel Hoare               1880-02-24 to 1959-05-07
+https://membersafter1832.historyofparliamentonline.org/members/8239
+
+06  Leo Amery                  1873-11-22 to 1955-09-16
+https://rushdatabase.shedcode.co.uk/members/3017
+
+07  William Joynson-Hicks      1865-06-23 to 1932-06-08
+https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580674250
+https://api.parliament.uk/historic-hansard/people/mr-william-joynson-hicks/index.html
+
+08  John Gilmour               1876-05-27 to 1940-03-30
+https://rushdatabase.shedcode.co.uk/members/4095
+
+09  Walter Guinness            1880-03-29 to 1944-11-06
+https://www.dib.ie/biography/guinness-walter-edward-a3687
+
+10  William Bridgeman          1864-12-31 to 1935-08-14
+https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579675312
+https://api.parliament.uk/historic-hansard/people/mr-william-bridgeman/index.html
+
+11  William Ormsby-Gore        1885-04-11 to 1964-02-14
+https://catalogue.royalalberthall.com/Record.aspx?id=DS%2FUK%2F1767&src=CalmView.Persons
+
+12  Kingsley Wood              1881-08-19 to 1943-09-21
+https://www.dmbi.online/index.php/entry/3063
+
+13  Nancy Astor                1879-05-19 to 1964-05-02
+https://www.reading.ac.uk/adlib/Details/archiveSpecial/110014300
+
+14  Katharine Stewart-Murray   1874-11-06 to 1960-10-21
+https://catalogue.royalalberthall.com/Record.aspx?id=DS%2FUK%2F1471&src=CalmView.Persons
+
+15  Anthony Eden               1897-06-12 to 1977-01-14
+https://www.gov.uk/government/history/past-prime-ministers/anthony-eden
+
+16  Harold Macmillan           1894-02-10 to 1986-12-29
+https://www.gov.uk/government/history/past-prime-ministers/harold-macmillan
+
+17  Duff Cooper                1890-02-22 to 1954-01-01
+https://rushdatabase.shedcode.co.uk/members/9146
+
+18  Robert Horne               1871-02-28 to 1940-09-03
+https://membersafter1832.historyofparliamentonline.org/members/4417
+
+19  John Davidson              1889-02-23 to 1970-12-11
+https://catalogue.royalalberthall.com/Record.aspx?id=DS%2FUK%2F3803&src=CalmView.Persons
+
+20  Edward Turnour             1883-04-04 to 1962-08-26
+https://membersafter1832.historyofparliamentonline.org/members/6398
+
+21  Thomas Inskip              1876-03-05 to 1947-10-11
+https://membersafter1832.historyofparliamentonline.org/members/4483
+
+28  Margaret Bondfield         1873-03-17 to 1953-06-16
+https://www.dmbi.online/index.php/entry/4084
+
+29  J. H. Thomas               1874-10-03 to 1949-01-21
+https://biography.wales/article/s2-THOM-HEN-1874.html
+
+31  John Simon                 1873-02-28 to 1954-01-11
+https://liberalhistory.org.uk/people/john-simon/
+https://liberalhistory.org.uk/history/simon-john-viscount-simon/
+
+32  Percy Harris               1876-03-06 to 1952-06-28
+https://liberalhistory.org.uk/people/percy-harris/
+
+33  Edward FitzRoy             1869-07-24 to 1943-03-03
+https://membersafter1832.historyofparliamentonline.org/members/3995
+
+34  Douglas Hogg               1872-02-28 to 1950-08-16
+https://membersafter1832.historyofparliamentonline.org/members/9053
+
+35  James Gascoyne-Cecil       1861-10-23 to 1947-04-04
+https://archivalcollections.library.mcgill.ca/index.php/salisbury-james-edward-hubert-gascoyne-cecil-marquess-of-1861-1947
+
+36  James Stanhope             1880-11-11 to 1967-08-15
+https://catalogue.royalalberthall.com/Record.aspx?id=DS%2FUK%2F3602&src=CalmView.Persons
+
+37  Rufus Isaacs               1860-10-10 to 1935-12-30
+https://membersafter1832.historyofparliamentonline.org/members/7675
+https://sztetl.org.pl/en/biographies/5631-izaacs-rufus-daniel
+
+38  William Lygon              1872-02-20 to 1938-11-14
+https://adb.anu.edu.au/biography/beauchamp-seventh-earl-5174
+https://archivalcollections.library.mcgill.ca/index.php/beauchamp-william-lygon-earl-1872-1938
+
+39  Charles Cripps             1852-10-03 to 1941-06-30
+https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579940996
+https://api.parliament.uk/historic-hansard/people/sir-charles-cripps/index.html
+
+40  Sydney Olivier             1859-04-16 to 1943-02-15
+https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581523143
+https://api.parliament.uk/historic-hansard/people/mr-sydney-olivier/index.html

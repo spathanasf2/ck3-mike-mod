@@ -1,11 +1,13 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.21
+Document version 0.1.22
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
 CURRENT STATUS — 23 December 2026
-The British Isles are the playtesters' reference for future regional work. Keep both starts distinct. Test the personal domain, actual chain of command and succession alongside the appearance of each realm. There are 688 named people, 9,440 provisional map rulers and 138 cards for 136 leaders across 32 scenarios.
+The British Isles are the playtesters' reference for future regional work. Keep both starts distinct. Test the personal domain, actual chain of command and succession alongside the appearance of each realm. There are 718 named people, 9,440 provisional map rulers and 138 cards for 136 leaders across 32 scenarios.
+
+0.1.22 gives George V the hereditary title and Baldwin the premiership of Britannia. Six Cabinet offices and all 40 playable family heads now participate in the 1929 government. Public accounts and London relief use native approval. Roads, supply and confidence keep their British division rules. Read Ministers.txt and ElectorFamilies.txt. The native Assembly screen and player saves are the first manual checks before expanding this system.
 
 0.1.21 tests one complete law in 1929. In Westminster → Laws, compare eight MPs, seek a pledge with personal prestige or a usable hook and put the Road Improvement Bill to both Houses. If it passes, fund a year of road works in Middlesex. Next year consider repeal. Keep the 40-seat cap and both CK3 character controls. See BritishPlaytest.txt, Parliament.txt and PlaytestResults.txt.
 
@@ -20,6 +22,11 @@ Player choice is a standing design rule. Preserve CK3's Select Character and Swi
 0.1.17 gives Dublin its own playable executive under Cosgrave in 1929. The two British sovereigns now begin below the vassal limit. Parliament still has exactly 40 seats. The vote record shows the next opportunity to seek funds. The initial record survived CK3's internal save, load and first calendar day in both starts. See Parliament.txt, BritishPlaytest.txt, MapChanges.txt and PlaytestResults.txt.
 
 CURRENT REVIEW QUESTIONS
+1. Does Assembly open from Baldwin and show Public accounts under Laws? Can he propose a change and see the balance of votes? Check the same view from a member's family.
+2. Can you find all six ministers and right-click an MP to secure support? After a change of ministry, do the appointments, access and player character look right?
+3. Is it clear which voting rules apply to each item and which powers George retains?
+
+0.1.21 REVIEW QUESTIONS
 1. Could you tell who was still uncertain, why an MP leaned one way and what a pledge would cost?
 2. Did the result explain why the proposal passed or failed in each House? Could you find the effect in Middlesex?
 3. Did the pledges, result, works and deadlines survive manual reloads before and after the division? Did a supply defeat leave the law intact?
@@ -53,7 +60,7 @@ Focus new work on Britain in 1929 and keep 1901 playable. Resolve playtest block
 Release checks before expansion
 Test a Commons defeat, a Lords rejection, passage and a real order. Check saved pledges before a vote and the record afterwards. Then check supply defeat, confidence, handover and character choice. Automated internal reloads and named player saves are distinct checks. Fix losses of state before adding a second subject.
 
-0.1.22 proposal — Period language and event review. Trace Black Death outbreaks, medieval treatments, feudal revolt demands and Crown Authority notices. Preserve ordinary illness and real political unrest. Check each change in both starts. See the development note PeriodReview.txt in the human folder.
+0.1.22 follow-up — Verify the native Assembly and simplify the journey between that view and the British division register. Check the historical once-only pandemic rule and continue the period language and event review. Trace Black Death outbreaks, medieval treatments, feudal revolt demands and Crown Authority notices. Preserve ordinary illness and real political unrest. Check each change in both starts. See PeriodAudit.txt in the human folder for the options and risks.
 0.1.23 proposal — Party factions and opposition. Give named MPs conflicting priorities and a reason to negotiate. A new bill must present a different trade-off.
 0.1.24 proposal — General elections, cabinet changes and an opposition career. Separate electoral defeat from handing office to someone in the same party.
 0.1.25 proposal — Balance powers of ministers, Parliament and the Crown.

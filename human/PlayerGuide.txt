@@ -1,7 +1,9 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.21
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.22
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
 
-Start a fresh 1929 test campaign. Open Westminster → Laws.
+Start a fresh 1929 test campaign. Open Westminster at the bottom of
+the map to meet the House of Ministers. George V holds the Crown and
+Stanley Baldwin serves as Prime Minister. See Ministers.txt for roles.
 See Documentation\PlaytestResults.txt for test coverage and open questions.
 
 INSTALL ON WINDOWS
@@ -9,14 +11,14 @@ INSTALL ON WINDOWS
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.21.mod and
-   mod\20th_Century_Wars_0.1.21\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.21 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.1.22.mod and
+   mod\20th_Century_Wars_0.1.22\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.1.22 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
 
 THE ROAD IMPROVEMENT BILL • 1929
 1. Start as Stanley Baldwin on Europe Rulers 9. Open Westminster at the
-   bottom of the map and choose Laws. George V can also sponsor the bill.
+   bottom of the map and choose Roads. Only the premier can call this vote.
 2. Compare the named MPs. The percentages are starting chances. Lobby
    spends 10 personal prestige to guarantee an Aye, up to three times
    per bill. Use hook spends your usable CK3 hook on the selected MP.
@@ -32,7 +34,7 @@ SUPPLY AND CONFIDENCE AS PRIME MINISTER • 1929
 1. Choose 1 January 1929 → Europe Rulers 9 → Stanley Baldwin. Use a
    fresh, non-Ironman game with Roads to Power. The administrative
    family title is Baldwin's personal base. George V remains sovereign.
-2. Open Westminster at the bottom centre of the map. Hover over a
+2. Open Westminster → Supply. Hover over a
    member's name for their constituency or title. Pick 25 or 75 gold,
    review the bill and choose Call division. Cancel is free.
 3. Read the Ayes and Noes. A defeated bill costs the Crown 25 prestige.
@@ -40,8 +42,8 @@ SUPPLY AND CONFIDENCE AS PRIME MINISTER • 1929
    AGAINST the government. The Speaker breaks a tie with a No.
 4. Open Ministry details to adjourn, review proceedings or offer a
    resignation. If you resign, you should still be playing Baldwin.
-5. Reopen Westminster. You can review the records as a backbencher.
-   Only the current premier and the Crown can run government business.
+5. Reopen Westminster. The two Conservatives should swap offices.
+   You can still read the record and declare your own roads vote.
    Use CK3's Switch Character if you want a different character.
 
 The first handover is within the Conservative Party. General elections
@@ -56,8 +58,8 @@ Start as Victoria on 1 January 1901 (Europe Rulers 7) or George V on
 William T Cosgrave in Europe Rulers 10, 1929. Use a fresh non-Ironman
 campaign. Cosgrave cannot open Westminster.
 
-1. Check the vassal limit. Victoria should have 58 counting toward 60
-   and George 55. In 1929 Cosgrave controls Dublin, with Ulster outside
+1. Check the vassal limit. Victoria should have 58 counting toward 60.
+   In 1929 Cosgrave controls Dublin, with Ulster outside
    his administration. Check his contract for tax and levy exemptions.
 2. Open Decisions → Realm → Open the British Parliament. Seek 25 or 75
    gold in supply. Reopen the decision to review each House's vote.
@@ -82,10 +84,17 @@ campaign. Cosgrave cannot open Westminster.
    vote and the family's renown again. Please report the date, ruler,
    DLC, exact tooltip and a screenshot if anything looks wrong.
 
-With Silk & Silver enabled, ministerial preparation and member opinion
-use the DLC's assembly calculations. The same decision works without it
-using the starting chances. Westminster is a scripted two-House vote under
-the existing hereditary government. Elections are future work.
+FAMILIES AND ASSEMBLY • 1929
+Under Families, click a portrait for the character or right-click it to
+negotiate. All 40 opening members head their own families. Use Switch
+Character to change roles. Open Roads as an MP or peer to declare your
+vote. The premier always supports the proposal. The Speaker breaks ties.
+
+With Silk & Silver, Assembly opens the game's own government screen.
+Try Laws → Public accounts as Baldwin. The sovereign can seek approval
+for Fund London Relief. The Assembly counts a single voting body. Supply,
+confidence and roads retain the British rules described in Parliament.txt.
+Those three divisions also work without Silk & Silver using base chances.
 
 WHAT TO READ IN DOCUMENTATION
 Parliament.txt explains voting. WestminsterRoster.txt gives sources for the names.
@@ -99,7 +108,8 @@ KNOWN LIMITS
   holdings and faiths are provisional. Dublin uses a protected CK3 contract
   to represent the Free State. Executive succession still uses CK3 laws.
   The 9,440 placeholder rulers remain in the project.
-- Both starts use a feudal British monarchy. Victoria's Hanover branch
+- The 1929 start uses a constitutional monarchy. The 1901 start keeps
+  CK3's feudal government. Victoria's Hanover branch
   shares a CK3 dynasty with her son for continued play.
 - Check event layouts, the switch menu and long campaigns during play.
   The tour resolves immediately. Custom bookmark portraits are missing.

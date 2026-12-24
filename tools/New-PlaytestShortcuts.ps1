@@ -1,4 +1,4 @@
-# Create two entry points into a single, already extracted comparison profile.
+# Create a picker, a Baldwin start and a separate folder of Westminster starts.
 [CmdletBinding()]
 param(
     [string]$Game = 'C:\Program Files (x86)\Steam\steamapps\common\Crusader Kings III\game'
@@ -22,6 +22,22 @@ $starts = [ordered]@{
     "$version - Choose a Character.lnk" = $common
     "$version - Stanley Baldwin 1929.lnk" = $common + ' -skip -bookmark=bm_w20c_1929_europe_09 -play=c_nf_w20c_1929_173 -random_seed=12345'
 }
+# Source the family keys from the same ordered title filters as Westminster.
+$seats = @(Import-Csv -LiteralPath (Join-Path $root 'data/westminster_1929.csv') -Encoding UTF8)
+$rules = Get-Content -LiteralPath (Join-Path $root 'src/mod/common/scripted_triggers/w20c_constitution.txt') -Raw
+$titles = [regex]::Matches($rules, '(?m)^\s*has_title\s*=\s*title:(c_nf_\w+)')
+if ($titles.Count -ne 40 -or $seats.Count -ne 40) { throw 'Expected the 40 Westminster families' }
+$bench = "$version - Parliament"
+$null = New-Item -ItemType Directory -Path (Join-Path $folder $bench) -Force
+for ($i = 0; $i -lt $seats.Count; $i++) {
+    $row = $seats[$i]
+    $key = $titles[$i].Groups[1].Value
+    if ($row.seat -ne ('{0:00}' -f ($i + 1)) -or $row.name.IndexOfAny([IO.Path]::GetInvalidFileNameChars()) -ge 0) {
+        throw "Unexpected Westminster roster entry at $i"
+    }
+    $filename = "$($row.seat) - $($row.name) ($($row.group)).lnk"
+    $starts[(Join-Path $bench $filename)] = $common + " -skip -bookmark=bm_w20c_1929_europe_09 -play=$key -random_seed=12345"
+}
 $wsh = New-Object -ComObject WScript.Shell
 foreach ($name in $starts.Keys) {
     $path = Join-Path $folder $name
@@ -35,7 +51,7 @@ foreach ($name in $starts.Keys) {
         $link.Description = if ($starts[$name] -eq $common) {
             "The Wars of the 20th Century $version | Main menu | Select New Game or load a save"
         } else {
-            "The Wars of the 20th Century $version | Fresh 1929 start | Open Westminster at the bottom of the map and choose Laws"
+            "The Wars of the 20th Century $version | Fresh 1929 start | Open Westminster at the bottom of the map to meet the Cabinet and Parliament"
         }
         $link.Save()
     }

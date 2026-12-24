@@ -1,0 +1,65 @@
+﻿1929 PERIOD AUDIT • CK3 1.21.2
+
+These are findings from the installed scripts and mod sources. They
+identify possible causes. See PlaytestResults.txt for engine checks. Paths
+below start in the game's common folder unless marked as mod files.
+
+1. Keep the historical Black Death in the past
+
+game_rules/00_game_rules.txt sets the defaults to bd_occurrence_historical
+and bd_frequency_once. In epidemics/00_epidemics.txt, bubonic_plague's
+apocalyptic outbreak chance adds 100 in Central Asia from 1346 onward
+if black_death_happened is absent. There is no upper date limit. That
+makes a fresh 1929 campaign eligible for the medieval outbreak.
+
+Implemented in 0.1.22 and checked at campaign start
+The mod uses a separate on_game_start action for game_start_date = 1929.1.1.
+Only under both defaults, set the global variable black_death_happened
+if absent. Leave black_death alone. It identifies an active epidemic.
+This is a world event, so run the check once regardless of player realm.
+The rule bd_frequency_never also blocks it. The separate setting
+epidemic_frequency_disabled alone does not guard this outbreak.
+
+Check the marker on day one and after reload. Confirm that random,
+organic and unlimited settings still work as chosen. Preserve lesser
+outbreaks, public health work and the 1901 start.
+
+2. Identify the uprising before changing unrest
+
+Trace the first demand to its target, county and cause. The event IDs
+below are in events/factions/faction_demands.txt under the game root.
+
+  faction_demand.1101   peasant_faction    peasant_war
+  faction_demand.1001   populist_faction   populist_war
+  faction_demand.0101   liberty_faction    liberty_faction_war
+
+factions/00_peasant_faction_new.txt ordinarily targets the county holder.
+Low popular opinion raises the score. Control and garrisons also matter.
+In factions/00_populist_faction.txt a county starting a populist faction
+targets its top liege and needs negative popular opinion plus a qualifying
+grievance such as a cultural or religious difference.
+
+First check county ownership, culture, faith and opinion. If Middlesex
+alone needs relief, test a small, temporary popular_opinion_add there
+after funded road works. The mod already applies w20c_roads_modifier
+to c_middlesex for a year. Compare with an unfunded run. That change
+would ease local unrest without suppressing legitimate independence
+movements. Leave the global Realm Stability rule to the player.
+
+3. Separate Crown Authority from parliamentary powers
+
+The mod's w20c_open_parliament_effect installs the 1929 British
+w20c_constitutional_government. Its government_uses_crown_authority
+flag enables the crown_authority group in law_groups/00_realm_law_groups.txt.
+The default is crown_authority_1. In laws/00_realm_laws.txt that level
+also enables title revocation, vassal retraction, tributaries and changes
+to partition law. Dropping the flag can affect all four.
+
+Tomorrow, test removing the flag only from the mod government in a
+separate trial. In factions/00_factions.txt the liberty faction uses
+has_valid_realm_laws_for_liberty_faction_trigger. The trigger in
+scripted_triggers/00_faction_triggers.txt checks the initiator's authority
+and the target's laws. Missing authority flags need not count as the
+lowest level. Try forming a liberty faction as a feudal vassal. Check
+succession, Irish protections, cabinet and Westminster votes after a
+reload and a change of sovereign. Keep the other governments unchanged.

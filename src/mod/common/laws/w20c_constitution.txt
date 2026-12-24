@@ -1,0 +1,54 @@
+﻿# CK3 looks up this particular group to populate the native Assembly.
+w20c_houses_of_parliament = {
+    law_group_type = republic_assembly_composition_laws
+    index = 7
+    can_have = { government_has_flag = w20c_british_constitution }
+    can_keep = { government_has_flag = w20c_british_constitution }
+    should_start_with = { government_has_flag = w20c_british_constitution }
+    can_pass = { always = no }
+    assembly = {
+        major = { sources = { vassals } limit = { w20c_commons_seat_trigger = yes } }
+        minor = { sources = { vassals } limit = { w20c_lords_seat_trigger = yes } }
+    }
+    on_after_pass = { update_assembly = yes }
+}
+
+w20c_parliamentary_majority = {
+    law_group_type = republic_assembly_voting_thresholds
+    index = 7
+    can_have = { government_has_flag = w20c_british_constitution }
+    can_keep = { government_has_flag = w20c_british_constitution }
+    should_start_with = { government_has_flag = w20c_british_constitution }
+    can_pass = { always = no }
+    assembly_voting_thresholds = {
+        law_votes = { value = 0.51 }
+        decree_votes = { value = 0.51 }
+    }
+}
+
+w20c_cabinet_authority = {
+    law_group_type = republic_assembly_authority_laws
+    index = 7
+    can_have = { government_has_flag = w20c_british_constitution }
+    can_keep = { government_has_flag = w20c_british_constitution }
+    should_start_with = { government_has_flag = w20c_british_constitution }
+    can_pass = { always = no }
+    voting_session = { always = yes }
+}
+
+w20c_ordinary_scrutiny = {
+    law_group_type = w20c_expenditure_scrutiny
+    index = 0
+    requires_approve = { always = yes }
+    ai_approval = { value = w20c_treasury_approval }
+    ai_will_do = { value = 0 }
+}
+
+w20c_select_committee = {
+    law_group_type = w20c_expenditure_scrutiny
+    index = 1
+    requires_approve = { always = yes }
+    ai_approval = { value = w20c_committee_approval }
+    modifier = { monthly_prestige = -0.25 domain_tax_mult = 0.02 }
+    ai_will_do = { value = 0 }
+}

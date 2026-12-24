@@ -77,7 +77,7 @@ w20cbillprobe.1 = {
             limit = {
                 is_ai = no w20c_parliament_premier_trigger = yes
                 w20c_bill_open_trigger = yes w20c_order_open_trigger = no
-                title:e_britannia.holder = { w20c_bill_open_trigger = yes }
+                title:e_britannia.holder = { w20c_bill_open_trigger = no }
                 character:1300000339 = { w20c_bill_open_trigger = no }
                 NOT = { has_hook = character:1300000394 }
                 NOT = { w20c_can_whip_trigger = { MEMBER = 1300000394 SEAT = 03 } }
@@ -174,7 +174,7 @@ w20cbillprobe.1 = {
         if = {
             limit = {
                 w20c_order_open_trigger = yes
-                title:e_britannia.holder = { gold = scope:royal_gold w20c_order_open_trigger = yes }
+                title:e_britannia.holder = { gold = scope:royal_gold w20c_order_open_trigger = no }
                 character:1300000339 = { w20c_order_open_trigger = no }
             }
             debug_log = "W20C_BILL order open"

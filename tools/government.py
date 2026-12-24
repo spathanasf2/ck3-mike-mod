@@ -1,0 +1,176 @@
+"""Westminster front page, linking British offices and business to the game's own views."""
+import re
+
+from .script import read
+from .westminster import (ROOT, CLOSE, LEAVE_LAWS, RESET, SMALL, SWITCH, both, gui, neg)
+
+CROWN = "GetTitleByKey('e_britannia').GetHolder"
+HOME = "GetVariableSystem.Clear('w20c_house_page')"
+PAGES = "GetVariableSystem.Clear('w20c_house_families')"
+PAPERS = "GetVariableSystem.Set('w20c_house_page','papers')"
+RECORDS = "GetVariableSystem.HasValue('w20c_house_page','papers')"
+FAMILIES = "GetVariableSystem.HasValue('w20c_house_page','families')"
+SILK = gui("silver")
+DECREE = "GetDecisionWithKey('w20c_london_relief_decree_decision')"
+CABINET = [
+    ("w20c_councillor_prime_minister", "Prime Minister", "Chair of the Cabinet"),
+    ("councillor_steward", "Chancellor of the Exchequer", "Public finance"),
+    ("councillor_chancellor", "Foreign Secretary", "Diplomacy"),
+    ("councillor_spymaster", "Home Secretary", "Home affairs"),
+    ("councillor_marshal", "First Lord of the Admiralty", "Defence"),
+    ("w20c_councillor_health", "Minister of Health", "Public health"),
+]
+
+
+def titles():
+    """The native assembly filters define the title for each position on the roll."""
+    script = read(ROOT / "src/mod/common/scripted_triggers/w20c_constitution.txt")
+    seats = re.findall(r"^\s*has_title\s*=\s*title:(c_nf_\w+)", script, re.MULTILINE)
+    if len(seats) != 40 or len(set(seats)) != 40:
+        raise ValueError("Westminster must have 40 separate family titles")
+    return seats
+
+
+def portrait(panel, source, x=5, y=1, compact=False):
+    size = "size = { 74 78 }" if compact else ""
+    panel.parts.append(f"""portrait_head_small = {{
+        {size} position = {{ {x} {y} }} datacontext = "[{source}]"
+        visible = "[Character.IsValid]"
+    }}""")
+
+
+def name(panel, source, key, x, y, width, height=26, font=18):
+    panel.text(x, y, width, key, f"#high [{source}.GetFirstNameNoTooltip]#!",
+               h=height, font=font, when=source+".IsValid")
+    panel.text(x, y, width, "vacancy", "#weak Vacant#!",
+               h=height, font=font, when=neg(source+".IsValid"))
+
+
+def vote_status(panel, row):
+    """Show the pending roads commitment beside the family controlling that seat."""
+    from .westminster_laws import MP, WAIT, select
+    seat = row["seat"]
+    show = neg(WAIT)
+    if seat == "33":
+        panel.text(99, 64, 174, "position_speaker", "Casting No on a tie", h=25, when=show)
+        return
+    for key, label in (("for", "#P Aye#!"), ("against", "#N No#!"),
+                       ("content", "#P Content#!"), ("dissent", "#N Not Content#!"),
+                       ("undecided", "Undecided"), ("pledge", "#P Pledged Aye#!")):
+        panel.loc("position_"+key, label)
+    peer = row["group"] == "Lords"
+    value = select(gui("noes_"+seat), "position_dissent" if peer else "position_against",
+                   "position_undecided")
+    panel.loc("not_yes_"+seat, value)
+    value = select(gui("ayes_"+seat), "position_content" if peer else "position_for", "not_yes_"+seat)
+    if seat in MP or seat in ("01", "02"):
+        panel.loc("voluntary_"+seat, value)
+        automatic = {"01": neg(gui("alternate")), "02": gui("alternate")}.get(seat, gui("bound_"+seat))
+        value = select(automatic, "position_pledge", "voluntary_"+seat)
+    panel.text(99, 64, 174, "position_"+seat, value, h=25, when=show,
+               tip="This family's position on the next roads division. Pledges and declarations are binding.")
+
+
+def family_roll(panel, rows):
+    panel.group(0, 60, 940, 574, FAMILIES)
+    panel.text(27, 0, 438, "family_roll", "#high Families#!    •    Roads vote", h=35, font=21, when=neg(gui("bill_wait")))
+    panel.text(27, 0, 438, "family_closed", "#high Families#!    •    Roads division closed", h=35, font=21, when=gui("bill_wait"))
+    seats = titles()
+    for page in range(4):
+        start = page * 10
+        panel.button(487 + 99*page, 0, 95, f"page_{page}", f"{start+1}–{start+10}",
+                     f"GetVariableSystem.Set('w20c_house_families','{page}')" if page else PAGES)
+        visible = (f"GetVariableSystem.HasValue('w20c_house_families','{page}')" if page
+                   else neg("GetVariableSystem.Exists('w20c_house_families')"))
+        panel.group(24, 43, 892, 486, visible)
+        for i, row in enumerate(rows[start:start+10]):
+            n = start+i
+            source = f"GetTitleByKey('{seats[n]}').GetHolder"
+            panel.group(451*(i//5), 98*(i%5), 441, 93, dark=True)
+            portrait(panel, source)
+            name(panel, source, f"holder_{n}", 99, 0, 332, 24)
+            panel.text(99, 23, 330, f"seat_{n}", f"{row['seat']}    {row['constituency']}", h=22)
+            panel.text(99, 44, 172, f"party_{n}", row["group"], h=22)
+            vote_status(panel, row)
+            panel.button(274, 53, 157, "member_menu", "Interactions",
+                         f"ToggleFilteredCharacterInteractionMenu({source},'assembly_interaction')",
+                         valid=both(source+".IsValid", neg(source+".IsLocalPlayer")),
+                         tip="Show available parliamentary actions. Right-click the portrait for all interactions.")
+            panel.end()
+        panel.end()
+    panel.text(27, 532, 890, "family_guide",
+               "Click a portrait to inspect the family head. Use Switch Character in the pause menu to change players.",
+               h=35, align="center")
+    panel.end()
+
+
+def overview(panel):
+    panel.group(24, 61, 892, 568, neg("GetVariableSystem.Exists('w20c_house_page')"))
+    panel.group(0, 0, 440, 97, dark=True)
+    portrait(panel, CROWN, 6, 3)
+    panel.text(100, 7, 326, "sovereign", "Sovereign   •   Empire of Britannia", h=24)
+    name(panel, CROWN, "king", 100, 31, 325, 32, 22)
+    panel.text(100, 63, 328, "crown_role", "Hereditary Crown", h=25)
+    panel.end()
+    for i, (office, label, role) in enumerate(CABINET):
+        holder = f"{CROWN}.GetCouncillor('{office}')"
+        if i == 0:
+            x, y = 452, 0
+        else:
+            x, y = 0, 143 + (i-1)*84
+        panel.group(x, y, 440, 97 if i == 0 else 80, dark=True)
+        portrait(panel, holder, 6 if i == 0 else 11, 3 if i == 0 else 1, compact=i > 0)
+        panel.text(100, 7 if i == 0 else 9, 330, f"office_{i}", label, h=24, tip=role)
+        name(panel, holder, f"incumbent_{i}", 100, 31 if i == 0 else 35, 333, 32, 22 if i == 0 else 19)
+        if i == 0:
+            panel.text(100, 63, 330, "head", "Head of His Majesty's Government", h=25)
+        panel.end()
+    panel.text(4, 101, 436, "ministers", "#high House of Ministers#!", h=39, font=22)
+    panel.text(460, 101, 422, "business", "#high Parliamentary business#!", h=39, font=22)
+    panel.group(452, 143, 440, 416, dark=True)
+    panel.text(15, 6, 410, "roll", "House of Commons   #high 33#!      Lords   #high 7#!", h=34, font=18)
+    base = (SWITCH, RESET, SMALL, LEAVE_LAWS, PAPERS)
+    panel.button(13, 46, 200, "grants", "Supply", *base)
+    panel.button(224, 46, 202, "motions", "Confidence", *base,
+                 "GetVariableSystem.Set('w20c_house_motion','yes')")
+    panel.button(13, 87, 413, "road_business", "Roads   •   Bill and orders", *base,
+                 "GetVariableSystem.Clear('w20c_house_last')",
+                 "GetVariableSystem.Clear('w20c_house_review')",
+                 "GetVariableSystem.Set('w20c_house_laws','yes')")
+    panel.text(17, 127, 408, "supply_note", "The Commons votes first. Peers review bills.", h=30)
+    panel.text(15, 170, 415, "assembly_header", "#high Assembly   •   Laws and decrees#!", h=33, font=20)
+    panel.button(13, 213, 413, "assembly_laws", "Public accounts   •   Assembly laws",
+                 *native("assembly"), "GetVariableSystem.Set('government_republic_assembly','laws')",
+                 when=SILK, tip="Open the Assembly and choose Laws. The Prime Minister can propose a change to Treasury oversight.")
+    panel.text(15, 251, 409, "law_help", "The Prime Minister proposes changes to scrutiny.", h=27, when=SILK)
+    panel.text(15, 278, 409, "law_help2", "Choose Laws to open or follow a division.", h=27, when=SILK)
+    panel.button(13, 322, 413, "decree", "Decree   •   Fund London Relief",
+                 CLOSE, f"ToggleGameViewData('decision_detail',{DECREE})",
+                 when=both(SILK,gui("sovereign")), valid=DECREE+".IsShownForPlayer",
+                 tip="The Crown seeks approval for 25 gold in relief. Middlesex gains 15 popular opinion.")
+    panel.text(15, 322, 408, "decree_reader", "London relief requires the sovereign's decree.",
+               h=34, when=both(SILK,neg(gui("sovereign"))))
+    panel.text(15, 362, 409, "relief_note", "Middlesex   •   #P +15#! popular opinion for #high 25 gold#!", h=32, when=SILK)
+    panel.text(15, 212, 413, "no_silver", "Assembly laws and decrees need Silk & Silver.", h=37, when=neg(SILK))
+    panel.end()
+    panel.end()
+
+
+def native(tab):
+    return (CLOSE, "OpenGameView('government_republic')",
+            f"GetVariableSystem.Set('government_republic_tab','{tab}')")
+
+
+def draw(panel, rows):
+    panel.group(0, 0, 940, 648, neg(RECORDS))
+    panel.text(26, 8, 326, "header", "#high British Government#!", h=45, font=27)
+    panel.button(355, 15, 161, "overview", "Overview", HOME)
+    panel.button(522, 15, 169, "assembly", "Assembly", *native("assembly"), when=SILK,
+                 tip="Open the Assembly. Use the Laws tab for Public accounts.")
+    panel.button(522, 15, 169, "register", "Divisions", RESET, SWITCH, SMALL, LEAVE_LAWS,
+                 PAPERS, when=neg(SILK))
+    panel.button(697, 15, 173, "families", "Families",
+                 "GetVariableSystem.Set('w20c_house_page','families')", PAGES)
+    overview(panel)
+    family_roll(panel, rows)
+    panel.end()

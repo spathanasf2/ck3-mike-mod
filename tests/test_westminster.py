@@ -2,7 +2,7 @@ import re
 import unittest
 
 from tools import division_probe, westminster
-from tools.build import MOD
+from tools.build import MOD, PEOPLE
 from tools.script import blocks, read
 
 
@@ -12,17 +12,16 @@ class WestminsterTests(unittest.TestCase):
         self.assertEqual(len(members), 40)
         self.assertEqual(members[32]["name"], "Edward FitzRoy")
         self.assertEqual(len({row["name"] for row in members}), 40)
-        people = dict(blocks(read(MOD / "history/characters/00_w20c_people.txt")))
-        matched = [row for row in members if row["character_id"]]
-        self.assertEqual(len(matched), 10)
-        self.assertEqual(len({row["character_id"] for row in matched}), 10)
-        for member in matched:
+        people = {key for path in PEOPLE for key, _ in blocks(read(MOD / path))}
+        self.assertEqual(len({row["character_id"] for row in members}), 40)
+        for member in members:
             self.assertIn(member["character_id"], people)
 
     def test_two_standalone_widgets_and_all_bindings(self):
         panel, laws, labels = [b.decode("utf-8-sig") for _, b in westminster.generate()]
         registered = read(MOD / "gui/scripted_widgets/w20c_house.txt")
         actions = dict(blocks(read(MOD / "common/scripted_guis/w20c_house.txt")))
+        actions.update(blocks(read(MOD / "common/scripted_guis/w20c_declarations.txt")))
         actions.update(blocks(laws))
         for key in ("w20c_house_launcher", "w20c_house_window"):
             self.assertEqual(registered.count(f"gui/w20c_westminster.gui = {key}"), 1)

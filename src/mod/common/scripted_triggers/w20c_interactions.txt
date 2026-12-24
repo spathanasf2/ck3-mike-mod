@@ -1,0 +1,33 @@
+﻿# Actor scope throughout. The sovereign can accept a resignation only
+# from the incumbent and only during a live Commons challenge.
+w20c_accept_resignation_trigger = {
+	is_ai = no
+	w20c_parliament_crown_trigger = yes
+	w20c_parliament_challenge_trigger = yes
+	has_diarchy_type = w20c_premiership
+	exists = diarch
+	diarch = scope:recipient
+	scope:recipient = { w20c_parliament_premier_trigger = yes }
+}
+
+# Match the portrait to the Westminster seat before checking its existing
+# availability, prestige or hook rule. Only the premier gets these shortcuts.
+w20c_interaction_seat_trigger = {
+	scope:recipient = { w20c_mp_$SEAT$_trigger = yes }
+	w20c_$RULE$_trigger = { SEAT = $SEAT$ MEMBER = $MEMBER$ }
+}
+
+w20c_interaction_pledge_trigger = {
+	is_ai = no
+	w20c_parliament_premier_trigger = yes
+	OR = {
+		w20c_interaction_seat_trigger = { RULE = $RULE$ SEAT = 03 MEMBER = 1300000394 }
+		w20c_interaction_seat_trigger = { RULE = $RULE$ SEAT = 22 MEMBER = 1300000358 }
+		w20c_interaction_seat_trigger = { RULE = $RULE$ SEAT = 23 MEMBER = 1300000219 }
+		w20c_interaction_seat_trigger = { RULE = $RULE$ SEAT = 24 MEMBER = 1300000237 }
+		w20c_interaction_seat_trigger = { RULE = $RULE$ SEAT = 25 MEMBER = 1300000258 }
+		w20c_interaction_seat_trigger = { RULE = $RULE$ SEAT = 26 MEMBER = 1300000351 }
+		w20c_interaction_seat_trigger = { RULE = $RULE$ SEAT = 27 MEMBER = 1300000344 }
+		w20c_interaction_seat_trigger = { RULE = $RULE$ SEAT = 30 MEMBER = 1300000240 }
+	}
+}

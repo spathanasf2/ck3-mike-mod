@@ -2,7 +2,7 @@
 # intervals for ordinary legislation, expenditure on roads and supply run independently.
 w20c_bill_open_trigger = {
 	game_start_date = 1929.1.1
-	w20c_parliament_executive_trigger = yes
+	w20c_parliament_premier_trigger = yes
 	title:e_britannia = {
 		NOT = { has_variable = w20c_confidence_pending }
 		NOT = { has_variable = w20c_bill_closed }
@@ -11,7 +11,7 @@ w20c_bill_open_trigger = {
 
 w20c_order_open_trigger = {
 	game_start_date = 1929.1.1
-	w20c_parliament_executive_trigger = yes
+	w20c_parliament_premier_trigger = yes
 	title:e_britannia = {
 		has_variable = w20c_roads_act
 		NOT = { has_variable = w20c_confidence_pending }

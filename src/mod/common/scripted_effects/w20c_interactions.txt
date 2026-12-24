@@ -1,0 +1,36 @@
+﻿# Actor scope. Check the selected portrait again at confirmation.
+# The same effects as the Laws tab check bill eligibility and pay once.
+w20c_interaction_pledge_effect = {
+	if = {
+		limit = { scope:recipient = { w20c_mp_03_trigger = yes } }
+		w20c_$ACTION$_effect = { SEAT = 03 MEMBER = 1300000394 }
+	}
+	else_if = {
+		limit = { scope:recipient = { w20c_mp_22_trigger = yes } }
+		w20c_$ACTION$_effect = { SEAT = 22 MEMBER = 1300000358 }
+	}
+	else_if = {
+		limit = { scope:recipient = { w20c_mp_23_trigger = yes } }
+		w20c_$ACTION$_effect = { SEAT = 23 MEMBER = 1300000219 }
+	}
+	else_if = {
+		limit = { scope:recipient = { w20c_mp_24_trigger = yes } }
+		w20c_$ACTION$_effect = { SEAT = 24 MEMBER = 1300000237 }
+	}
+	else_if = {
+		limit = { scope:recipient = { w20c_mp_25_trigger = yes } }
+		w20c_$ACTION$_effect = { SEAT = 25 MEMBER = 1300000258 }
+	}
+	else_if = {
+		limit = { scope:recipient = { w20c_mp_26_trigger = yes } }
+		w20c_$ACTION$_effect = { SEAT = 26 MEMBER = 1300000351 }
+	}
+	else_if = {
+		limit = { scope:recipient = { w20c_mp_27_trigger = yes } }
+		w20c_$ACTION$_effect = { SEAT = 27 MEMBER = 1300000344 }
+	}
+	else_if = {
+		limit = { scope:recipient = { w20c_mp_30_trigger = yes } }
+		w20c_$ACTION$_effect = { SEAT = 30 MEMBER = 1300000240 }
+	}
+}

@@ -4,11 +4,11 @@ import json
 from pathlib import Path
 import re
 
-from . import bill_probe, continuity, playtest, premier
+from . import bill_probe, continuity, government, playtest, premier
 from .validate import SOURCE, version
 
 
-def stage(profile, release, after):
+def stage(profile, release, after, *, majority=False):
     mod = continuity.isolate_scenarios(profile, release)
     cast = """
         w20c_bill_vote_effect = yes
@@ -21,6 +21,14 @@ def stage(profile, release, after):
         }
         if = { limit = { w20c_order_open_trigger = yes } w20c_roads_order_effect = yes }
     """
+    # A separate test can commit enough family titles for a guaranteed Act.
+    # No production thresholds or bill effects are changed.
+    seats = government.titles()
+    declarations = ""
+    if majority:
+        declarations = "title:e_britannia = {\n" + "\n".join(
+            f"add_to_variable_list = {{ name = w20c_declared_ayes target = title:{seat} }}"
+            for seat in seats[1:17] + seats[33:37]) + "\n}"
     pledges = """
         if = {
             limit = {
@@ -69,7 +77,7 @@ w20c_save_setup = {
         }
     }
 }
-""".replace("$SETUP$", pledges + (cast + snapshot if after else ""))
+""".replace("$SETUP$", declarations + pledges + (cast + snapshot if after else ""))
     event = """namespace = w20csave
 w20csave.1 = {
     type = character_event
@@ -130,20 +138,22 @@ def check(debug, errors, after):
     return markers, first, issues
 
 
-def run(game, after):
+def run(game, after, *, majority=False):
     release = version(SOURCE / "mod")
     profile = playtest.prepare(game, 1929, release, diagnostics=False)
     print(profile, flush=True)
-    stage(profile, release, after)
+    stage(profile, release, after, majority=majority)
     stop = continuity.run_calendar(game, profile, premier.BOOKMARK, b"W20C_SAVE END", player=premier.BALDWIN)
 
     def log(name):
         path = profile / "logs" / name
         return path.read_text(encoding="utf-8-sig", errors="replace") if path.exists() else ""
     milestones, record, issues = check(log("debug.log"), log("error.log"), after)
+    if majority and (not record or record[-1] != "act 1"):
+        issues.append("The prepared majority failed to pass the Act and fund Middlesex")
     if stop:
         issues.append(stop)
-    report = dict(release=release, year=1929, after_vote=after, milestones=milestones,
+    report = dict(release=release, year=1929, after_vote=after, majority=majority, milestones=milestones,
                   record=record, issues=issues)
     (profile / "result.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(milestones, record[-2:], issues, flush=True)
@@ -154,5 +164,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--game", type=Path, required=True)
     parser.add_argument("--after-vote", action="store_true")
+    parser.add_argument("--majority", action="store_true", help="Commit a test majority in each House")
     args = parser.parse_args()
-    raise SystemExit(int(bool(run(args.game.resolve(), args.after_vote))))
+    raise SystemExit(int(bool(run(args.game.resolve(), args.after_vote, majority=args.majority))))

@@ -1,0 +1,11 @@
+﻿# Recheck the player at execution. The elector must hold exactly one family
+# title, so a declaration cannot accidentally bind another seat.
+w20c_member_declare_effect = {
+	if = {
+		limit = { w20c_member_free_trigger = yes }
+		every_held_title = {
+			limit = { is_noble_family_title = yes }
+			title:e_britannia = { add_to_variable_list = { name = $LIST$ target = prev } }
+		}
+	}
+}

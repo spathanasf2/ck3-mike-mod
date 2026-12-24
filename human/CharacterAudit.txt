@@ -2,6 +2,8 @@
 CHARACTER DETAIL, FAMILY, AND CULTURE AUDIT
 Version: 0.1.15
 
+This is the original ledger. For the 30 additional named members in 0.1.22 see ElectorFamilies.txt. The current build has 718 named records.
+
 SCOPE AND READING THIS LEDGER
 This ledger covers the named historical and custom characters in the mod. The direct parent, spouse and child links below describe the full history, including later births and marriages. A missing link means the relationship is absent from the game data. Map placeholders are counted separately.
 

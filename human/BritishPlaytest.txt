@@ -1,11 +1,33 @@
-﻿British realm playtest • 0.1.21
+﻿British realm playtest • 0.1.22
+
+First look • 1929 with Silk & Silver
+
+1. Start as Baldwin. Open Westminster and compare the two portraits.
+   George V should hold Britannia and Baldwin should chair the Cabinet.
+   Compare all six offices with Ministers.txt. The first family page
+   should include Churchill. Check the other three pages and return.
+2. Open Assembly. Find Laws and Public accounts. As Baldwin, try to
+   propose Select committee oversight. Note the number of voters, the
+   sides, any undecideds and the first disabled control. If the native
+   view is blank or unavailable, record which character you played.
+   Please include the exact tooltip and your screen resolution.
+3. As George, open Fund London Relief in Westminster or Decisions.
+   Check approval, the cost and the effect in Middlesex. After a success,
+   look for the one-year restriction. Check who can order road works.
+4. For a separate test, start as an opposition MP. Open Roads and
+   declare a No. Switch to Baldwin. Find the opposing vote in Families.
+   Check that neither lobbying nor a hook can reverse it. Repeat with
+   a peer. Peers should vote only if the Commons passes the bill.
+5. Keep the ordinary Select Character and Switch Character controls
+   under observation throughout. A political handover should never
+   move the player. Save under a new name before and after a vote.
 
 One bill as Stanley Baldwin
 
-Use the 0.1.21 shortcut and stay paused on 1 January 1929.
+Use the 0.1.22 shortcut and stay paused on 1 January 1929.
 Keep any 0.1.20 campaign in its own profile.
 
-1. Open Westminster → Laws. Compare Churchill and Snowden. What makes
+1. Open Westminster → Roads. Compare Churchill and Snowden. What makes
    one Aye more likely? Look at how many pledges you have before spending.
 2. Lobby one MP. Check that you lost 10 personal prestige and that the
    member now shows a guaranteed Aye. The same seat cannot be bought twice.
@@ -24,7 +46,7 @@ Keep any 0.1.20 campaign in its own profile.
 6. Make a second local save. Reload and compare the tally, Act, works
    and deadlines. Make sure there is no repeat vote or double payment.
 7. Try 75 gold in Supply. If it fails in the Commons, inspect Confidence
-   and settle the challenge. Return to Laws. Did anything in the bill
+   and settle the challenge. Return to Roads. Did anything in the bill
    record change? Switching characters remains your choice.
 
 Please note unexpected button states, clipped labels, the first place

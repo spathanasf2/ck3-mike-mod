@@ -1,0 +1,18 @@
+﻿# Britain has a hereditary Crown and a separate government. Neither deputy
+# nor office can acquire a place in the royal succession by this appointment.
+w20c_premiership = {
+    start = { game_start_date = 1929.1.1 primary_title = title:e_britannia }
+    end_interaction = w20c_accept_resignation_interaction
+    end = { always = no }
+    succession = no
+    mandate = fill_coffers
+    mandate = promote_authority
+    mandate = swell_armies
+    aptitude_score = { value = diplomacy add = stewardship }
+    loyalty_score = { value = 65 }
+    swing_balance = { value = 80 }
+    power_level = { swing = 0 hidden_parameter = w20c_ministry_active }
+    power_level = { swing = 50 parameter = w20c_ministerial_responsibility }
+    power_level = { swing = 75 parameter = w20c_ministerial_agenda }
+    diarch_modifier = { name = w20c_ministerial_standing monthly_prestige = 1 }
+}

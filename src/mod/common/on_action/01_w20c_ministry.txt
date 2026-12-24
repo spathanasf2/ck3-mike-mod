@@ -1,0 +1,13 @@
+﻿# Let CK3 finish transferring titles and council jobs before checking the vacancy.
+on_death = { on_actions = { w20c_notify_ministry } }
+on_imprison = { on_actions = { w20c_notify_ministry } }
+on_release_from_prison = { on_actions = { w20c_notify_ministry } }
+w20c_notify_ministry = {
+    trigger = {
+        game_start_date = 1929.1.1
+        OR = { this = character:1300000373 this = character:1300000339 }
+    }
+    effect = {
+        title:e_britannia.holder ?= { trigger_event = { id = w20cministry.1 days = 1 } }
+    }
+}

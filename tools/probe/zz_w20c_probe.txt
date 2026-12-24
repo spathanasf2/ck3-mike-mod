@@ -28,7 +28,8 @@ w20c_probe = {
 			if = { limit = { NOT = { exists = player_heir } } debug_log = "W20C_PROBE player_heir absent" }
 			else_if = { limit = { player_heir = primary_heir } debug_log = "W20C_PROBE player_heir matches" }
 			else = { debug_log = "W20C_PROBE player_heir differs" }
-			if = { limit = { has_government = feudal_government } debug_log = "W20C_PROBE government feudal" }
+			if = { limit = { has_government = w20c_constitutional_government } debug_log = "W20C_PROBE government constitutional" }
+			else_if = { limit = { has_government = feudal_government } debug_log = "W20C_PROBE government feudal" }
 			else_if = { limit = { has_government = administrative_government } debug_log = "W20C_PROBE government administrative" }
 			else = { debug_log = "W20C_PROBE government other" }
 		}

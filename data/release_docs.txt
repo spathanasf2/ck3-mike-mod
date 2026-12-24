@@ -7,9 +7,11 @@ Characters29.txt
 Conflicts.txt
 ConsolidationManifest.txt
 CountyChecks.csv
+ElectorFamilies.txt
 Events.txt
 HabsburgRomanovFamilies.txt
 MapChanges.txt
+Ministers.txt
 Nations01.txt
 Nations29.txt
 Parliament.txt

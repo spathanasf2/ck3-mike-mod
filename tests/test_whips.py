@@ -5,6 +5,7 @@ import unittest
 from tools.build import MOD
 from tools.script import blocks, read, scalar
 from tools.westminster import seats
+from tools.westminster_laws import MP
 
 
 class WhipsTests(unittest.TestCase):
@@ -13,7 +14,7 @@ class WhipsTests(unittest.TestCase):
         cls.triggers = dict(blocks(read(MOD / "common/scripted_triggers/w20c_whips.txt")))
         cls.effects = dict(blocks(read(MOD / "common/scripted_effects/w20c_whips.txt")))
         cls.members = [(row["seat"], row["character_id"]) for row in seats()[2:32]
-                       if row["character_id"]]
+                       if row["seat"] in MP]
 
     def test_only_the_eight_current_members_can_commit_their_own_seat(self):
         self.assertEqual(["03", "22", "23", "24", "25", "26", "27", "30"],
@@ -24,7 +25,9 @@ class WhipsTests(unittest.TestCase):
         self.assertCountEqual(self.members, pairs)
         self.assertEqual("yes", scalar(gate, "w20c_bill_open_trigger"))
         self.assertEqual("character:$MEMBER$", scalar(gate, "exists"))
-        self.assertIn("character:$MEMBER$ ?= { w20c_mp_$SEAT$_trigger = yes w20c_parliament_member_trigger = yes }", gate)
+        self.assertIn("character:$MEMBER$ ?= { w20c_mp_$SEAT$_trigger = yes "
+                      "w20c_parliament_member_trigger = yes w20c_member_declared_trigger = no }",
+                      " ".join(gate.split()))
         title = dict(blocks(gate))["title:e_britannia"]
         self.assertEqual("w20c_pledge_$SEAT$", scalar(dict(blocks(title))["NOT"], "has_variable"))
 
@@ -73,5 +76,8 @@ class WhipsTests(unittest.TestCase):
         self.assertCountEqual(expected, re.findall(r"remove_variable\s*=\s*(\w+)", clear))
         for key, body in blocks(clear):
             self.assertEqual("if", key)
-            self.assertEqual(scalar(body, "remove_variable"),
-                             scalar(dict(blocks(body))["limit"], "has_variable"))
+            limit = dict(blocks(body))["limit"]
+            if "clear_variable_list" in body:
+                self.assertEqual(scalar(body, "clear_variable_list"), scalar(limit, "has_variable_list"))
+            else:
+                self.assertEqual(scalar(body, "remove_variable"), scalar(limit, "has_variable"))

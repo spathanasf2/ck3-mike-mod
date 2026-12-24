@@ -1,0 +1,46 @@
+﻿# Extend the three native groups read directly by the Assembly. Preserve
+# republican defaults and proposal rules for non-British governments.
+republic_assembly_composition_laws = {
+    required_government_flag = { government_is_republic w20c_british_constitution }
+    default = republic_assembly_composition_patrician
+    flag = republican_law
+    flag = republican_assembly_law
+    can_propose = {
+        gdp_can_propose_law_changes_trigger = yes
+        NOT = { highest_liege_matching_rule:uses_assembly ?= { government_has_flag = w20c_british_constitution } }
+    }
+}
+republic_assembly_voting_thresholds = {
+    required_government_flag = { government_is_republic w20c_british_constitution }
+    default = republic_assembly_voting_thresholds_simple_majority
+    flag = republican_law
+    flag = republican_assembly_law
+    flag = voting_threshold
+    can_propose = {
+        gdp_can_propose_law_changes_trigger = yes
+        NOT = { highest_liege_matching_rule:uses_assembly ?= { government_has_flag = w20c_british_constitution } }
+    }
+}
+republic_assembly_authority_laws = {
+    required_government_flag = { government_is_republic w20c_british_constitution }
+    default = republic_assembly_authority_constitutional
+    flag = republican_law
+    flag = republican_assembly_law
+    can_propose = {
+        gdp_can_propose_law_changes_trigger = yes
+        NOT = { highest_liege_matching_rule:uses_assembly ?= { government_has_flag = w20c_british_constitution } }
+    }
+}
+w20c_expenditure_scrutiny = {
+    required_government_flag = { w20c_british_constitution }
+    default = w20c_ordinary_scrutiny
+    flag = w20c_public_accounts
+    flag = republican_law
+    flag = republican_assembly_law
+    can_propose = {
+        has_dlc_feature = silk_and_silver
+        w20c_parliament_premier_trigger = yes
+        is_major_assembly_member = yes
+        NOT = { title:e_britannia = { has_variable = w20c_confidence_pending } }
+    }
+}

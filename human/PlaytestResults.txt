@@ -1,4 +1,73 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.21  |  23 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.22  |  23 December 2026
+The Cabinet and forty political families
+
+Start in BritishPlaytest.txt for the manual checks. The tests below ran
+in isolated, non-graphical CK3 1.21.2 campaigns. The test code can change
+players, force outcomes or simulate deaths only in those temporary copies.
+Those instructions are excluded from the shipped mod.
+
+Government and succession
+
+• George V held Britannia. The King's player heir was Edward. The government
+  was a constitutional monarchy in 1929 and remained feudal in 1901.
+  Both opening realm and royal succession checks passed.
+• All 40 members were playable family heads in their assigned Assembly
+  seats. The test found 33 major members and seven minor members, with the
+  sovereign outside the voting body. It checked each seat and all six
+  appointments after CK3's startup reload, on 10 February, after a change
+  of government and again on Edward's accession.
+• Baldwin handed the premiership to Neville Chamberlain and took Health.
+  When Chamberlain died in the test, Baldwin regained the premiership.
+  The test did not require a scripted heir to Chamberlain's family.
+  The same checks passed with Silk & Silver disabled.
+• The historical once-only Black Death was marked as past at the start.
+  The test did not run a long epidemic simulation.
+
+Member and minister powers
+
+• Direct test starts as opposition MP Ramsay MacDonald and peer Douglas
+  Hogg both loaded their intended character. Each test then played the
+  entire set of 40 roles, committing each eligible seat to a known split.
+  The Speaker abstained. The resulting 17–15 and 4–3 return matched every
+  seat. No second declaration could displace the first. Lobbying and
+  hooks could not buy a vote already declared.
+• Only the premier could call the roads vote and pay for works. As George,
+  the London relief decision was eligible with sufficient funds, then
+  blocked by a confidence dispute. This was a decision eligibility check.
+• On the opening test seed the Public accounts script scored 16 members
+  for the select committee, three against and 21 undecided. Reversing
+  the policy yielded four for the Treasury, 15 against and 21 undecided.
+  These are individual approval scores before persuasion. The tests did
+  not launch a live voting session or establish how CK3 weights the votes.
+• A confidence defeat replaced Baldwin. The player stayed Baldwin until
+  the diagnostic explicitly switched to Chamberlain and back. The supply
+  deadline survived both changes of character.
+
+Two-House bills and reloads
+
+• The live test with Silk & Silver passed the Commons 22–10 and failed
+  in the Lords 2–5. With the DLC disabled the result was 21–11 and 2–5.
+  Separate controlled votes covered a Commons tie, a Lords veto, passage,
+  a failed repeal and successful repeal. Previously funded works continued.
+• CK3 saved and reloaded at campaign startup on either side of a division.
+  The two ordinary tests each returned 22–10, then 3–4. Both preserved
+  the rejection and the absence of works. With a prepared majority the
+  corresponding tests returned 26–6 and 5–2, then 23–9 and 4–3. Both kept
+  the Act, Crown spending restriction, county modifier and full roll.
+  Pre-vote tests retained paid and hook pledges. The record survived a
+  subsequent supply defeat and confidence proceedings.
+
+Limits
+
+The native Assembly and public accounts voting window still need a manual
+test. The first graphical diagnostic gave no reliable indication of the
+controls displayed. No visual verification of the new Cabinet, portraits,
+right-click menus, text fit or shortcut clicks is claimed. A manual named
+save and a long campaign are separate tests. Older map history, merchant,
+road and heraldry errors remain in CK3's wider logs.
+
+Previous checkpoint
+THE WARS OF THE 20TH CENTURY  |  0.1.21  |  23 December 2026
 One bill, two Houses and a local consequence
 
 CK3 1.21.2 on Windows with Roads to Power. All diagnostics used separate

@@ -1,0 +1,390 @@
+﻿# Original game emblems for the Westminster dynasties. Keys are dynasty IDs.
+1300019204 = { # Austen Chamberlain
+	pattern = "pattern_diagonal_split_01.dds"
+	color1 = "blue"
+	color2 = "purple"
+	colored_emblem = {
+		texture = "ce_keys_crossed.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019205 = { # Samuel Hoare
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "blue"
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_falcon.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "white"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019206 = { # Leo Amery
+	pattern = "pattern_horizontal_split_01.dds"
+	color1 = "green"
+	color2 = "blue"
+	colored_emblem = {
+		texture = "ce_cog_ship.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019207 = { # William Joynson-Hicks
+	pattern = "pattern_quarter.dds"
+	color1 = "red"
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_tower.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "white"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019208 = { # John Gilmour
+	pattern = "pattern_bend_01.dds"
+	color1 = "blue"
+	color2 = "green"
+	colored_emblem = {
+		texture = "ce_stag.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "white"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019209 = { # Walter Guinness
+	pattern = "pattern_horizontal_split_01.dds"
+	color1 = "green"
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_harp.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019210 = { # William Bridgeman
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "blue"
+	color2 = "red"
+	colored_emblem = {
+		texture = "ce_anchor.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "white"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019211 = { # William Ormsby-Gore
+	pattern = "pattern_quarter.dds"
+	color1 = "white"
+	color2 = "yellow"
+	colored_emblem = {
+		texture = "ce_griffin_rampant.dds"
+		color1 = "blue"
+		color2 = "red"
+		color3 = "blue"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019212 = { # Kingsley Wood
+	pattern = "pattern_diagonal_split_02.dds"
+	color1 = "green"
+	color2 = "blue"
+	colored_emblem = {
+		texture = "ce_oak_leaf.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019213 = { # Nancy Astor
+	pattern = "pattern_horizontal_split_01.dds"
+	color1 = "purple"
+	color2 = "blue"
+	colored_emblem = {
+		texture = "ce_swan.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "white"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019214 = { # Katharine Stewart-Murray
+	pattern = "pattern_quarter.dds"
+	color1 = "blue"
+	color2 = "green"
+	colored_emblem = {
+		texture = "ce_unicorn.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "white"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019215 = { # Anthony Eden
+	pattern = "pattern_bend_02.dds"
+	color1 = "blue"
+	color2 = "red"
+	colored_emblem = {
+		texture = "ce_martlet.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019216 = { # Harold Macmillan
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "green"
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_tree.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "white"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019217 = { # Duff Cooper
+	pattern = "pattern_diagonal_split_01.dds"
+	color1 = "red"
+	color2 = "blue"
+	colored_emblem = {
+		texture = "ce_lion_passant.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "white"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019218 = { # Robert Horne
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "yellow"
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_bear_rampant.dds"
+		color1 = "black"
+		color2 = "red"
+		color3 = "black"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019219 = { # John Davidson
+	pattern = "pattern_quarter.dds"
+	color1 = "purple"
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_rook.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019220 = { # Edward Turnour
+	pattern = "pattern_bend_01.dds"
+	color1 = "red"
+	color2 = "purple"
+	colored_emblem = {
+		texture = "ce_horse_rampant.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "white"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019221 = { # Thomas Inskip
+	pattern = "pattern_horizontal_split_01.dds"
+	color1 = "white"
+	color2 = "yellow"
+	colored_emblem = {
+		texture = "ce_sword_simple.dds"
+		color1 = "blue"
+		color2 = "red"
+		color3 = "blue"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019228 = { # Margaret Bondfield
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "red"
+	color2 = "purple"
+	colored_emblem = {
+		texture = "ce_bee.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019229 = { # J. H. Thomas
+	pattern = "pattern_diagonal_split_02.dds"
+	color1 = "red"
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_wheel.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "white"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019231 = { # John Simon
+	pattern = "pattern_diagonal_split_02.dds"
+	color1 = "yellow"
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_key.dds"
+		color1 = "black"
+		color2 = "red"
+		color3 = "black"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019232 = { # Percy Harris
+	pattern = "pattern_horizontal_split_01.dds"
+	color1 = "blue"
+	color2 = "green"
+	colored_emblem = {
+		texture = "ce_sun.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019233 = { # Edward FitzRoy
+	pattern = "pattern_horizontal_split_01.dds"
+	color1 = "black"
+	color2 = "purple"
+	colored_emblem = {
+		texture = "ce_portcullis.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019234 = { # Douglas Hogg
+	pattern = "pattern_bend_01.dds"
+	color1 = "red"
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_eagle.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019235 = { # James Gascoyne-Cecil
+	pattern = "pattern_quarter.dds"
+	color1 = "purple"
+	color2 = "red"
+	colored_emblem = {
+		texture = "ce_lion_rampant.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "white"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019236 = { # James Stanhope
+	pattern = "pattern_diagonal_split_01.dds"
+	color1 = "blue"
+	color2 = "black"
+	colored_emblem = {
+		texture = "ce_swords_crossed.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019237 = { # Rufus Isaacs
+	pattern = "pattern_quarter.dds"
+	color1 = "black"
+	color2 = "blue"
+	colored_emblem = {
+		texture = "ce_star_08.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019238 = { # William Lygon
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "red"
+	color2 = "green"
+	colored_emblem = {
+		texture = "ce_bell.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "white"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019239 = { # Charles Cripps
+	pattern = "pattern_bend_02.dds"
+	color1 = "purple"
+	color2 = "blue"
+	colored_emblem = {
+		texture = "ce_cross_crosslet.dds"
+		color1 = "yellow"
+		color2 = "white"
+		color3 = "yellow"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}
+
+1300019240 = { # Sydney Olivier
+	pattern = "pattern_diagonal_split_01.dds"
+	color1 = "green"
+	color2 = "purple"
+	colored_emblem = {
+		texture = "ce_castle.dds"
+		color1 = "white"
+		color2 = "yellow"
+		color3 = "white"
+		instance = { position = { 0.5 0.46 } scale = { 0.77 0.77 } }
+	}
+}

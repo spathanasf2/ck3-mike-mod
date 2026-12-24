@@ -1,0 +1,66 @@
+﻿# On e_britannia, store the family title for each declared seat. A transfer
+# of the family title neither erases the declaration nor permits a second one.
+w20c_declared_vote_trigger = {
+	has_variable_list = $LIST$
+	is_target_in_variable_list = { name = $LIST$ target = $FAMILY$ }
+}
+
+w20c_declared_seat_trigger = {
+	OR = {
+		w20c_declared_vote_trigger = { LIST = w20c_declared_ayes FAMILY = $FAMILY$ }
+		w20c_declared_vote_trigger = { LIST = w20c_declared_noes FAMILY = $FAMILY$ }
+	}
+}
+
+# Character scope. Check the family title even if another title is primary.
+w20c_member_declared_trigger = {
+	any_held_title = {
+		is_noble_family_title = yes
+		title:e_britannia = { w20c_declared_seat_trigger = { FAMILY = prev } }
+	}
+}
+
+w20c_member_vote_trigger = {
+	w20c_elector_trigger = yes
+	any_held_title = {
+		is_noble_family_title = yes
+		title:e_britannia = { w20c_declared_vote_trigger = { LIST = $LIST$ FAMILY = prev } }
+	}
+}
+
+# A promise also binds a successor, even though lobbying itself requires
+# the original named MP. Check both kinds of pledge with the same lock.
+w20c_holds_pledged_seat_trigger = {
+	has_title = $FAMILY$
+	title:e_britannia = { has_variable = w20c_pledge_$SEAT$ }
+}
+
+w20c_member_free_trigger = {
+	is_ai = no
+	w20c_elector_trigger = yes
+	is_imprisoned = no
+	any_held_title = { count = 1 is_noble_family_title = yes }
+	title:e_britannia = {
+		NOT = { has_variable = w20c_confidence_pending }
+		NOT = { has_variable = w20c_bill_closed }
+	}
+	# The ministry always votes Aye and the Speaker only votes to break a tie.
+	w20c_parliament_premier_trigger = no
+	trigger_if = {
+		limit = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
+		NOT = { has_title = title:c_nf_w20c_1929_139 }
+	}
+	trigger_else = { NOT = { has_title = title:c_nf_w20c_1929_173 } }
+	NOT = { has_title = title:c_nf_w20c_westminster_33 }
+	w20c_member_declared_trigger = no
+	NOR = {
+		w20c_holds_pledged_seat_trigger = { SEAT = 03 FAMILY = title:c_nf_w20c_1929_194 }
+		w20c_holds_pledged_seat_trigger = { SEAT = 22 FAMILY = title:c_nf_w20c_1929_158 }
+		w20c_holds_pledged_seat_trigger = { SEAT = 23 FAMILY = title:c_nf_w20c_1929_019 }
+		w20c_holds_pledged_seat_trigger = { SEAT = 24 FAMILY = title:c_nf_w20c_1929_037 }
+		w20c_holds_pledged_seat_trigger = { SEAT = 25 FAMILY = title:c_nf_w20c_1929_058 }
+		w20c_holds_pledged_seat_trigger = { SEAT = 26 FAMILY = title:c_nf_w20c_1929_151 }
+		w20c_holds_pledged_seat_trigger = { SEAT = 27 FAMILY = title:c_nf_w20c_1929_144 }
+		w20c_holds_pledged_seat_trigger = { SEAT = 30 FAMILY = title:c_nf_w20c_1929_040 }
+	}
+}

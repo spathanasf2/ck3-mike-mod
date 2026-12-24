@@ -1,0 +1,37 @@
+﻿# The ministry changes through Parliament. A council reshuffle cannot
+# independently replace the premier or move the minister for Health.
+w20c_councillor_prime_minister = {
+	name = w20c_councillor_prime_minister
+	tooltip = w20c_councillor_prime_minister_desc
+	skill = diplomacy
+	portrait_animation = chancellor
+	can_fire = no
+	can_reassign = no
+	valid_position = { w20c_cabinet_owner_trigger = yes }
+	valid_character = {
+		w20c_parliament_premier_trigger = yes
+		w20c_minister_available_trigger = yes
+	}
+	on_get_position = { got_council_position_effect = yes }
+	on_lose_position = {
+		if = { limit = { is_alive = yes } remove_character_flag = is_in_the_council }
+	}
+}
+
+w20c_councillor_health = {
+	name = w20c_councillor_health
+	tooltip = w20c_councillor_health_desc
+	skill = stewardship
+	portrait_animation = steward
+	can_fire = no
+	can_reassign = no
+	valid_position = { w20c_cabinet_owner_trigger = yes }
+	valid_character = {
+		w20c_parliament_backbench_trigger = yes
+		w20c_minister_available_trigger = yes
+	}
+	on_get_position = { got_council_position_effect = yes }
+	on_lose_position = {
+		if = { limit = { is_alive = yes } remove_character_flag = is_in_the_council }
+	}
+}

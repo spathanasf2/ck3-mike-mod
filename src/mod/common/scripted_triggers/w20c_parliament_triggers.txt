@@ -6,13 +6,14 @@ w20c_parliament_crown_trigger = {
 	}
 	primary_title = title:e_britannia
 	is_independent_ruler = yes
-	has_government = feudal_government
+	OR = { has_government = feudal_government has_government = w20c_constitutional_government }
 }
 
 # The 1929 political roles follow the existing people rather than the family
 # titles they start with. A successor to a family title cannot inherit office.
 w20c_parliament_conservative_trigger = {
 	game_start_date = 1929.1.1
+	w20c_elector_trigger = yes
 	OR = {
 		this = character:1300000373 # Stanley Baldwin
 		this = character:1300000339 # Neville Chamberlain
@@ -38,6 +39,7 @@ w20c_parliament_backbench_trigger = {
 
 w20c_parliament_reader_trigger = {
 	OR = {
+		w20c_elector_trigger = yes
 		w20c_parliament_crown_trigger = yes
 		w20c_parliament_conservative_trigger = yes
 	}
@@ -48,6 +50,11 @@ w20c_parliament_executive_trigger = {
 		w20c_parliament_crown_trigger = yes
 		w20c_parliament_premier_trigger = yes
 	}
+}
+
+w20c_parliament_observer_trigger = {
+    w20c_parliament_reader_trigger = yes
+    w20c_parliament_executive_trigger = no
 }
 
 w20c_parliament_open_trigger = {

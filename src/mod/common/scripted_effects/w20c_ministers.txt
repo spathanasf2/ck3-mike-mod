@@ -1,0 +1,54 @@
+﻿# All effects run on the sovereign. Leave a correct appointment untouched.
+# CK3 can already have placed a minister in a different seat during history
+# setup. Release that seat before assigning a new one on the same council.
+w20c_appoint_minister_effect = {
+	if = {
+		limit = {
+			w20c_cabinet_owner_trigger = yes
+			exists = character:$MEMBER$
+			character:$MEMBER$ ?= {
+				w20c_minister_available_trigger = yes
+				NOT = { has_council_position = $OFFICE$ }
+			}
+		}
+		if = {
+			limit = { character:$MEMBER$ = { is_councillor_of = title:e_britannia.holder } }
+			always_fire_councillor = character:$MEMBER$
+		}
+		assign_councillor_type = {
+			type = $OFFICE$
+			target = character:$MEMBER$
+			remove_existing_councillor = yes
+		}
+	}
+}
+
+# Call after the parliamentary term changes. The outgoing premier takes
+# Health in the alternate ministry. The other four appointments survive.
+w20c_install_prime_minister_effect = {
+	if = {
+		limit = { w20c_cabinet_owner_trigger = yes }
+		if = {
+			limit = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
+			w20c_appoint_minister_effect = { OFFICE = w20c_councillor_prime_minister MEMBER = 1300000339 }
+			w20c_appoint_minister_effect = { OFFICE = w20c_councillor_health MEMBER = 1300000373 }
+		}
+		else = {
+			w20c_appoint_minister_effect = { OFFICE = w20c_councillor_prime_minister MEMBER = 1300000373 }
+			w20c_appoint_minister_effect = { OFFICE = w20c_councillor_health MEMBER = 1300000339 }
+		}
+	}
+}
+
+# Opening Cabinet and royal succession. The regular council keeps its own
+# tasks, eligibility rules and names. Westminster shows the British offices.
+w20c_ministers_install_effect = {
+	if = {
+		limit = { w20c_cabinet_owner_trigger = yes }
+		w20c_install_prime_minister_effect = yes
+		w20c_appoint_minister_effect = { OFFICE = councillor_chancellor MEMBER = 1300019204 } # Foreign Office
+		w20c_appoint_minister_effect = { OFFICE = councillor_steward MEMBER = 1300000394 } # Exchequer
+		w20c_appoint_minister_effect = { OFFICE = councillor_marshal MEMBER = 1300019210 } # Admiralty
+		w20c_appoint_minister_effect = { OFFICE = councillor_spymaster MEMBER = 1300019207 } # Home Office
+	}
+}

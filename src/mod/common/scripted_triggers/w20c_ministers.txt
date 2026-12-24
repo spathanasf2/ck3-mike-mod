@@ -1,0 +1,18 @@
+﻿# The council belongs to the sovereign. Only this bookmark has a Cabinet roster.
+w20c_cabinet_owner_trigger = {
+	game_start_date = 1929.1.1
+	w20c_parliament_crown_trigger = yes
+	government_allows = council
+}
+
+# Candidate scope. Family succession must never carry a ministerial appointment.
+w20c_minister_available_trigger = {
+	is_alive = yes
+	exists = liege
+	liege = title:e_britannia.holder
+	can_be_councillor_basics_trigger = yes
+	NOR = {
+		has_council_position = councillor_court_chaplain
+		has_council_position = councillor_spouse
+	}
+}

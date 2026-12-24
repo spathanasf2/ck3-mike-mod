@@ -1,0 +1,57 @@
+﻿# The seats are held by the heads of the listed families, not by every
+# unrelated noble family in Britain. The Crown itself has no vote.
+w20c_commons_seat_trigger = {
+    OR = {
+		has_title = title:c_nf_w20c_1929_173
+		has_title = title:c_nf_w20c_1929_139
+		has_title = title:c_nf_w20c_1929_194
+		has_title = title:c_nf_w20c_westminster_04
+		has_title = title:c_nf_w20c_westminster_05
+		has_title = title:c_nf_w20c_westminster_06
+		has_title = title:c_nf_w20c_westminster_07
+		has_title = title:c_nf_w20c_westminster_08
+		has_title = title:c_nf_w20c_westminster_09
+		has_title = title:c_nf_w20c_westminster_10
+		has_title = title:c_nf_w20c_westminster_11
+		has_title = title:c_nf_w20c_westminster_12
+		has_title = title:c_nf_w20c_westminster_13
+		has_title = title:c_nf_w20c_westminster_14
+		has_title = title:c_nf_w20c_westminster_15
+		has_title = title:c_nf_w20c_westminster_16
+		has_title = title:c_nf_w20c_westminster_17
+		has_title = title:c_nf_w20c_westminster_18
+		has_title = title:c_nf_w20c_westminster_19
+		has_title = title:c_nf_w20c_westminster_20
+		has_title = title:c_nf_w20c_westminster_21
+		has_title = title:c_nf_w20c_1929_158
+		has_title = title:c_nf_w20c_1929_019
+		has_title = title:c_nf_w20c_1929_037
+		has_title = title:c_nf_w20c_1929_058
+		has_title = title:c_nf_w20c_1929_151
+		has_title = title:c_nf_w20c_1929_144
+		has_title = title:c_nf_w20c_westminster_28
+		has_title = title:c_nf_w20c_westminster_29
+		has_title = title:c_nf_w20c_1929_040
+		has_title = title:c_nf_w20c_westminster_31
+		has_title = title:c_nf_w20c_westminster_32
+		has_title = title:c_nf_w20c_westminster_33
+    }
+}
+w20c_lords_seat_trigger = {
+    OR = {
+		has_title = title:c_nf_w20c_westminster_34
+		has_title = title:c_nf_w20c_westminster_35
+		has_title = title:c_nf_w20c_westminster_36
+		has_title = title:c_nf_w20c_westminster_37
+		has_title = title:c_nf_w20c_westminster_38
+		has_title = title:c_nf_w20c_westminster_39
+		has_title = title:c_nf_w20c_westminster_40
+    }
+}
+w20c_elector_trigger = {
+    game_start_date = 1929.1.1
+    exists = liege
+    liege = title:e_britannia.holder
+    is_alive = yes
+    OR = { w20c_commons_seat_trigger = yes w20c_lords_seat_trigger = yes }
+}

@@ -1,0 +1,82 @@
+﻿# The sovereign has the native voting body. A minister's own decision would
+# ask the minister's vassals for approval instead of consulting Parliament.
+w20c_london_relief_decree_decision = {
+    decision_group_type = realm
+    ai_check_interval = 0
+    should_create_alert = { always = no }
+    picture = { reference = "gfx/interface/illustrations/decisions/decision_spend_money.dds" }
+
+    is_shown = {
+        is_ai = no
+        game_start_date = 1929.1.1
+        has_dlc_feature = silk_and_silver
+        w20c_parliament_crown_trigger = yes
+        government_has_flag = w20c_british_constitution
+    }
+    is_valid = {
+        is_available_adult = yes
+        custom_description = {
+            text = w20c_relief_assembly
+            this = highest_liege_matching_rule:uses_assembly
+            has_realm_law = w20c_houses_of_parliament
+            has_realm_law = w20c_parliamentary_majority
+            has_realm_law = w20c_cabinet_authority
+            primary_title = { any_full_assembly_member = { count > 0 } }
+        }
+        custom_description = {
+            text = w20c_relief_confidence
+            NOT = { title:e_britannia = { has_variable = w20c_confidence_pending } }
+        }
+        custom_description = {
+            text = w20c_relief_interval
+            NOT = { title:e_britannia = { has_variable = w20c_london_relief_closed } }
+        }
+        custom_description = {
+            text = w20c_relief_county
+            title:c_middlesex = {
+                exists = holder
+                OR = {
+                    holder = title:e_britannia.holder
+                    holder.top_liege = title:e_britannia.holder
+                }
+            }
+        }
+    }
+
+    # The stock decree trigger checks a specific republican authority law.
+    # This decision always requires approval under the British majority law.
+    requires_approve = { always = yes }
+    ai_approval = {
+        value = -4
+        add = {
+            value = ai_decree_approval_opinion_value
+            divide = 4
+            desc = w20c_relief_opinion
+        }
+        if = {
+            limit = { w20c_commons_seat_trigger = yes }
+            add = { value = 10 desc = w20c_relief_constituents }
+        }
+        if = {
+            limit = { liege ?= { has_realm_law = w20c_select_committee } }
+            add = { value = 8 desc = w20c_select_committee }
+        }
+        if = {
+            limit = { has_trait = compassionate }
+            add = { value = 10 desc = trait_compassionate }
+        }
+        if = {
+            limit = { has_trait = greedy }
+            add = { value = -10 desc = trait_greedy }
+        }
+    }
+    cost = { gold = 25 }
+    effect = {
+        title:c_middlesex = { add_popular_opinion = 15 }
+        hidden_effect = {
+            title:e_britannia = {
+                set_variable = { name = w20c_london_relief_closed value = 1 years = 1 }
+            }
+        }
+    }
+}

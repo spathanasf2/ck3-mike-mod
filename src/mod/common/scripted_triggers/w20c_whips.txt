@@ -1,18 +1,22 @@
 ﻿# Character scope. Check the exact Westminster seat and person together.
 # A family successor, the Speaker and the two ministry candidates cannot pledge.
-w20c_mp_03_trigger = { this = character:1300000394 }
-w20c_mp_22_trigger = { this = character:1300000358 }
-w20c_mp_23_trigger = { this = character:1300000219 }
-w20c_mp_24_trigger = { this = character:1300000237 }
-w20c_mp_25_trigger = { this = character:1300000258 }
-w20c_mp_26_trigger = { this = character:1300000351 }
-w20c_mp_27_trigger = { this = character:1300000344 }
-w20c_mp_30_trigger = { this = character:1300000240 }
+w20c_mp_03_trigger = { this = character:1300000394 has_title = title:c_nf_w20c_1929_194 }
+w20c_mp_22_trigger = { this = character:1300000358 has_title = title:c_nf_w20c_1929_158 }
+w20c_mp_23_trigger = { this = character:1300000219 has_title = title:c_nf_w20c_1929_019 }
+w20c_mp_24_trigger = { this = character:1300000237 has_title = title:c_nf_w20c_1929_037 }
+w20c_mp_25_trigger = { this = character:1300000258 has_title = title:c_nf_w20c_1929_058 }
+w20c_mp_26_trigger = { this = character:1300000351 has_title = title:c_nf_w20c_1929_151 }
+w20c_mp_27_trigger = { this = character:1300000344 has_title = title:c_nf_w20c_1929_144 }
+w20c_mp_30_trigger = { this = character:1300000240 has_title = title:c_nf_w20c_1929_040 }
 
 w20c_pledge_available_trigger = {
 	w20c_bill_open_trigger = yes
 	exists = character:$MEMBER$
-	character:$MEMBER$ ?= { w20c_mp_$SEAT$_trigger = yes w20c_parliament_member_trigger = yes }
+	character:$MEMBER$ ?= {
+		w20c_mp_$SEAT$_trigger = yes
+		w20c_parliament_member_trigger = yes
+		w20c_member_declared_trigger = no
+	}
 	title:e_britannia = { NOT = { has_variable = w20c_pledge_$SEAT$ } }
 }
 

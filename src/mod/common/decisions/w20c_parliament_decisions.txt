@@ -14,7 +14,7 @@ w20c_parliament_decision = {
 	}
 	effect = {
 		if = {
-			limit = { w20c_parliament_backbench_trigger = yes }
+			limit = { w20c_parliament_observer_trigger = yes }
 			custom_tooltip = w20c_parliament.0001.reader.tt
 		}
 		else = {

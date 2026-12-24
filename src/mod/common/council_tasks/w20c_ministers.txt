@@ -1,0 +1,39 @@
+﻿w20c_task_chair_cabinet = {
+	position = w20c_councillor_prime_minister
+	default_task = yes
+	task_type = task_type_general
+	task_progress = task_progress_infinite
+	skill = diplomacy
+	effect_desc = w20c_task_chair_cabinet_effect_desc
+	asset = {
+		icon = "gfx/interface/icons/council_task_types/task_domestic_affairs.dds"
+		background = "gfx/interface/buttons/button_round_bg.dds"
+		frame = "gfx/interface/buttons/button_round_frame.dds"
+		glow = "gfx/particles/halo.dds"
+	}
+	council_owner_modifier = {
+		name = w20c_task_chair_cabinet
+		diplomacy = 1
+	}
+	ai_will_do = { value = 1 }
+}
+
+w20c_task_public_health = {
+	position = w20c_councillor_health
+	default_task = yes
+	task_type = task_type_general
+	task_progress = task_progress_infinite
+	skill = stewardship
+	effect_desc = w20c_task_public_health_effect_desc
+	asset = {
+		icon = "gfx/interface/icons/council_task_types/task_develop_county.dds"
+		background = "gfx/interface/buttons/button_round_bg.dds"
+		frame = "gfx/interface/buttons/button_round_frame.dds"
+		glow = "gfx/particles/halo.dds"
+	}
+	council_owner_modifier = {
+		name = w20c_task_public_health
+		epidemic_resistance = 2
+	}
+	ai_will_do = { value = 1 }
+}

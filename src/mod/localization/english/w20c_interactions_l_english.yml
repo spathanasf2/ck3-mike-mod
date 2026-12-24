@@ -1,0 +1,12 @@
+﻿l_english:
+ w20c_accept_resignation_interaction:0 "Accept the Prime Minister's Resignation"
+ w20c_accept_resignation_interaction_desc:0 "Accept the resignation of [recipient.GetShortUIName] before the Commons votes on confidence."
+ w20c_accept_resignation_interaction_result:0 "A new ministry takes office. The outgoing ministry's pledges lapse and the existing supply result stands."
+ w20c_lobby_interaction:0 "Lobby for the Roads Bill"
+ w20c_lobby_interaction_desc:0 "Ask [recipient.GetShortUIName] to support the government's next roads measure."
+ w20c_lobby_interaction_requirement:0 "You need 10 Prestige and can lobby up to three MPs per division."
+ w20c_lobby_interaction_result:0 "Spend #N 10#! Prestige to secure this MP's vote for the next roads measure."
+ w20c_whip_interaction:0 "Use a Hook for the Roads Bill"
+ w20c_whip_interaction_desc:0 "Call in a favour from [recipient.GetShortUIName] to secure support for the government's next roads measure."
+ w20c_whip_interaction_requirement:0 "You need a usable hook on this MP."
+ w20c_whip_interaction_result:0 "Use your hook to secure this MP's vote. This leaves your lobbying allowance intact."

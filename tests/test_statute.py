@@ -6,6 +6,7 @@ import unittest
 from pathlib import Path
 
 from tools.script import blocks, read, scalar
+from tools.westminster_laws import MP
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,7 +27,7 @@ class StatuteTests(unittest.TestCase):
             trigger = f"w20c_{gate}_open_trigger"
             guard = self.triggers[trigger]
             self.assertIn("game_start_date = 1929.1.1", guard)
-            self.assertIn("w20c_parliament_executive_trigger = yes", guard)
+            self.assertIn("w20c_parliament_premier_trigger = yes", guard)
             title = dict(blocks(guard))["title:e_britannia"]
             self.assertIn("NOT = { has_variable = w20c_confidence_pending }", title)
             self.assertEqual([f"w20c_{gate}_closed"], re.findall(r"has_variable = (\w+_closed)", title))
@@ -61,7 +62,7 @@ class StatuteTests(unittest.TestCase):
             elif key in ("w20c_bill_ballot_effect", "w20c_bill_pledge_effect"):
                 seat = scalar(body, "SEAT").removeprefix("w20c_bill_")
                 member = roster[int(seat)-1]
-                if member["character_id"]:
+                if seat in MP:
                     self.assertEqual(member["character_id"], bench)
                     self.assertNotEqual(*bases)
                     self.assertEqual("w20c_bill_pledge_effect", key)
@@ -78,13 +79,21 @@ class StatuteTests(unittest.TestCase):
         self.assertEqual([r["seat"] for r in roster[33:]],
                          re.findall(r"SEAT = w20c_bill_(\d+) TALLY = w20c_bill_contents", lords))
 
-    def test_one_draw_or_one_pledge(self):
+    def test_one_declaration_draw_or_pledge(self):
         bench = self.effects["w20c_bill_bench_effect"]
         self.assertIn("name = w20c_bill_base value = $BASE$", bench)
         override = next(b for k, b in blocks(bench) if k == "if")
         self.assertIn("has_variable = w20c_roads_act", override)
         self.assertIn("name = w20c_bill_base value = $REPEAL$", override)
-        draw = dict(blocks(self.effects["w20c_bill_ballot_effect"]))
+        ballot = dict(blocks(self.effects["w20c_bill_ballot_effect"]))
+        self.assertEqual(list(ballot), ["if", "else_if", "else"])
+        for branch, side, code in (("if", "ayes", "1"), ("else_if", "noes", "2")):
+            declared = ballot[branch]
+            self.assertIn(f"LIST = w20c_declared_{side} FAMILY = $FAMILY$", declared)
+            self.assertIn(f"name = $SEAT$ value = {code}", declared)
+            self.assertEqual(declared.count("name = $TALLY$ add = 1"), int(code == "1"))
+            self.assertNotIn("random", declared)
+        draw = dict(blocks(ballot["else"]))
         self.assertIn("name = $SEAT$ value = 2", draw["set_variable"])
         self.assertIn("chance = scope:w20c_bill_support", draw["random"])
         self.assertIn("name = $SEAT$ value = 1", draw["random"])
@@ -94,7 +103,7 @@ class StatuteTests(unittest.TestCase):
         self.assertIn("name = $SEAT$ value = 1", pledge["if"])
         self.assertIn("name = w20c_bill_ayes add = 1", pledge["if"])
         self.assertNotIn("w20c_bill_ballot_effect", pledge["if"])
-        self.assertIn("SEAT = $SEAT$ TALLY = w20c_bill_ayes", pledge["else"])
+        self.assertIn("SEAT = $SEAT$ TALLY = w20c_bill_ayes FAMILY = $FAMILY$", pledge["else"])
         for part, value in (("bench", "ai_law_approval_opinion_value"),
                             ("vote", "republic_assembly_preparation_skill_value")):
             effect = self.effects[f"w20c_bill_{part}_effect"]

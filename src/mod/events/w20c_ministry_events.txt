@@ -1,0 +1,43 @@
+﻿namespace = w20cministry
+
+# Review the two candidates after an absence. Releasing the previous premier
+# does not dismiss the ministry that took office while they were unavailable.
+w20cministry.1 = {
+    type = character_event
+    hidden = yes
+    trigger = {
+        game_start_date = 1929.1.1
+        w20c_parliament_crown_trigger = yes
+    }
+    immediate = {
+        w20c_parliament_ministry_effect = yes
+        if = {
+            limit = { exists = scope:proposer }
+            w20c_install_prime_minister_effect = yes
+            if = {
+                limit = { NOT = { diarch ?= scope:proposer } }
+                w20c_commission_premier_effect = yes
+            }
+        }
+        else = {
+            # Any outstanding confidence question still belongs to the Commons.
+            title:e_britannia = {
+                w20c_whips_clear_effect = yes
+                if = {
+                    limit = {
+                        OR = {
+                            character:1300000373 ?= { w20c_parliament_backbench_trigger = yes }
+                            character:1300000339 ?= { w20c_parliament_backbench_trigger = yes }
+                        }
+                    }
+                    w20c_parliament_replace_effect = yes
+                }
+                else_if = {
+                    limit = { holder = { has_diarchy_type = w20c_premiership } }
+                    holder = { end_diarchy = yes }
+                }
+            }
+        }
+        update_assembly = yes
+    }
+}

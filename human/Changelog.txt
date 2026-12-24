@@ -1,5 +1,14 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.22 — 23 December 2026
+
+- Kept George V as the legal holder of Britannia. Gave Stanley Baldwin a separate premiership and added the House of Ministers to Westminster.
+- Added 30 political families. All 40 opening members now have their own playable family titles. The normal character controls remain available.
+- Added a 1929 constitutional monarchy with a 40-member Assembly. Public accounts and London relief use CK3 approval. The British two-House register still handles supply, confidence and roads.
+- Added personal roads votes for eligible members and right-click lobbying and hook actions for the premier. A declaration or pledge protects the seat from a second commitment.
+- A death or imprisonment prompts a review of the premiership. Cabinet changes leave the royal line and the player's own family alone.
+- Marked the historical once-only Black Death as past at the start of 1929. Other epidemic settings are unchanged.
+
 0.1.21 — 23 December 2026
 
 - Added Westminster → Laws for the British government in 1929. One new bill can become law, authorise road orders in Middlesex and later face repeal.

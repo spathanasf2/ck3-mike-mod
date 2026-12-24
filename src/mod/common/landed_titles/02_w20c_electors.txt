@@ -1,0 +1,209 @@
+﻿c_nf_w20c_westminster_04 = {
+	color = { 144 199 199 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_05 = {
+	color = { 161 135 106 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_06 = {
+	color = { 178 196 135 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_07 = {
+	color = { 195 132 164 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_08 = {
+	color = { 89 193 193 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_09 = {
+	color = { 106 129 100 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_10 = {
+	color = { 123 190 129 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_11 = {
+	color = { 140 126 158 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_12 = {
+	color = { 157 187 187 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_13 = {
+	color = { 174 123 94 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_14 = {
+	color = { 191 184 123 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_15 = {
+	color = { 85 120 152 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_16 = {
+	color = { 102 181 181 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_17 = {
+	color = { 119 117 88 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_18 = {
+	color = { 136 178 117 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_19 = {
+	color = { 153 114 146 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_20 = {
+	color = { 170 175 175 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_21 = {
+	color = { 187 111 204 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_28 = {
+	color = { 183 163 163 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_29 = {
+	color = { 77 99 192 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_31 = {
+	color = { 111 96 128 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_32 = {
+	color = { 128 157 157 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_33 = {
+	color = { 145 93 186 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_34 = {
+	color = { 162 154 93 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_35 = {
+	color = { 179 90 122 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_36 = {
+	color = { 196 151 151 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_37 = {
+	color = { 90 87 180 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_38 = {
+	color = { 107 148 87 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_39 = {
+	color = { 124 84 116 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}
+
+c_nf_w20c_westminster_40 = {
+	color = { 141 145 145 }
+	capital = c_middlesex
+	dlc_feature = roads_to_power
+	ai_primary_priority = { add = -1000 }
+}

@@ -1,0 +1,46 @@
+﻿# Values are political assumptions for the native change-law screen.
+# An MP who values scrutiny may still prefer the Treasury if in the Cabinet.
+w20c_committee_approval = {
+    value = 0
+    if = {
+        limit = { exists = scope:proposer this = scope:proposer }
+        add = { value = 100 desc = w20c_scrutiny_proposer }
+    }
+    else = {
+        if = {
+            limit = { w20c_commons_seat_trigger = yes }
+            add = { value = 8 desc = w20c_scrutiny_commons }
+        }
+        if = {
+            limit = { w20c_lords_seat_trigger = yes }
+            add = { value = -28 desc = w20c_scrutiny_lords }
+        }
+        if = {
+            limit = { stewardship >= 19 }
+            add = { value = 18 desc = w20c_scrutiny_expert }
+        }
+        else_if = {
+            limit = { stewardship <= 12 }
+            add = { value = -12 desc = w20c_scrutiny_unconvinced }
+        }
+        if = {
+            limit = { has_council_position = councillor_steward }
+            add = { value = -55 desc = w20c_scrutiny_chancellor }
+        }
+        else_if = {
+            limit = { is_councillor_of = title:e_britannia.holder }
+            add = { value = -18 desc = w20c_scrutiny_cabinet }
+        }
+    }
+}
+
+w20c_treasury_approval = {
+    if = {
+        limit = { exists = scope:proposer this = scope:proposer }
+        value = 100
+    }
+    else = {
+        value = w20c_committee_approval
+        multiply = -1
+    }
+}

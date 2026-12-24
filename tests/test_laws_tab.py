@@ -18,7 +18,7 @@ class LawsTabTests(unittest.TestCase):
         target = set()
         for row in westminster.seats():
             seat = row["seat"]
-            if not row["character_id"] or seat in ("01", "02"):
+            if seat not in laws.MP:
                 continue
             target.add(seat)
             first, repeal, why = laws.MP[seat]
@@ -34,7 +34,7 @@ class LawsTabTests(unittest.TestCase):
                 self.assertEqual(handler.count(f"MEMBER = {member} SEAT = {seat}"), 3)
                 self.assertEqual(handler.count(f"w20c_can_{action}_trigger"), 2)
                 self.assertIn(f"w20c_{action}_effect", handler)
-        self.assertEqual(target, set(laws.MP))
+        self.assertEqual(target, {"03", "22", "23", "24", "25", "26", "27", "30"})
 
     def test_every_action_rechecks_authority(self):
         handlers = [body for body in self.guards.values() if "is_valid" in body]

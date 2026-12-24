@@ -2,40 +2,40 @@ seat,group,name,constituency,character_id
 01,Conservative,Stanley Baldwin,Bewdley,1300000373
 02,Conservative,Neville Chamberlain,Birmingham Ladywood,1300000339
 03,Conservative,Winston Churchill,Epping,1300000394
-04,Conservative,Austen Chamberlain,Birmingham West,
-05,Conservative,Samuel Hoare,Chelsea,
-06,Conservative,Leo Amery,Birmingham Sparkbrook,
-07,Conservative,William Joynson-Hicks,Twickenham,
-08,Conservative,John Gilmour,Glasgow Pollok,
-09,Conservative,Walter Guinness,Bury St Edmunds,
-10,Conservative,William Bridgeman,Oswestry,
-11,Conservative,William Ormsby-Gore,Stafford,
-12,Conservative,Kingsley Wood,Woolwich West,
-13,Conservative,Nancy Astor,Plymouth Sutton,
-14,Conservative,Katharine Stewart-Murray,Kinross & West Perthshire,
-15,Conservative,Anthony Eden,Warwick and Leamington,
-16,Conservative,Harold Macmillan,Stockton-on-Tees,
-17,Conservative,Duff Cooper,Oldham,
-18,Conservative,Robert Horne,Glasgow Hillhead,
-19,Conservative,John Davidson,Hemel Hempstead,
-20,Conservative,Edward Turnour,Horsham and Worthing,
-21,Conservative,Thomas Inskip,Bristol Central,
+04,Conservative,Austen Chamberlain,Birmingham West,1300019204
+05,Conservative,Samuel Hoare,Chelsea,1300019205
+06,Conservative,Leo Amery,Birmingham Sparkbrook,1300019206
+07,Conservative,William Joynson-Hicks,Twickenham,1300019207
+08,Conservative,John Gilmour,Glasgow Pollok,1300019208
+09,Conservative,Walter Guinness,Bury St Edmunds,1300019209
+10,Conservative,William Bridgeman,Oswestry,1300019210
+11,Conservative,William Ormsby-Gore,Stafford,1300019211
+12,Conservative,Kingsley Wood,Woolwich West,1300019212
+13,Conservative,Nancy Astor,Plymouth Sutton,1300019213
+14,Conservative,Katharine Stewart-Murray,Kinross & West Perthshire,1300019214
+15,Conservative,Anthony Eden,Warwick and Leamington,1300019215
+16,Conservative,Harold Macmillan,Stockton-on-Tees,1300019216
+17,Conservative,Duff Cooper,Oldham,1300019217
+18,Conservative,Robert Horne,Glasgow Hillhead,1300019218
+19,Conservative,John Davidson,Hemel Hempstead,1300019219
+20,Conservative,Edward Turnour,Horsham and Worthing,1300019220
+21,Conservative,Thomas Inskip,Bristol Central,1300019221
 22,Labour,Ramsay MacDonald,Aberavon,1300000358
 23,Labour,Arthur Henderson,Burnley,1300000219
 24,Labour,Clement Attlee,Stepney Limehouse,1300000237
 25,Labour,George Lansbury,Poplar Bow and Bromley,1300000258
 26,Labour,Philip Snowden,Colne Valley,1300000351
 27,Labour,Oswald Mosley,Smethwick,1300000344
-28,Labour,Margaret Bondfield,Wallsend,
-29,Labour,J. H. Thomas,Derby,
+28,Labour,Margaret Bondfield,Wallsend,1300019228
+29,Labour,J. H. Thomas,Derby,1300019229
 30,Liberal,David Lloyd George,Caernarvon Boroughs,1300000240
-31,Liberal,John Simon,Spen Valley,
-32,Liberal,Percy Harris,Bethnal Green South West,
-33,Speaker,Edward FitzRoy,Daventry,
-34,Lords,Douglas Hogg,Baron Hailsham,
-35,Lords,James Gascoyne-Cecil,Marquess of Salisbury,
-36,Lords,James Stanhope,Earl Stanhope,
-37,Lords,Rufus Isaacs,Marquess of Reading,
-38,Lords,William Lygon,Earl Beauchamp,
-39,Lords,Charles Cripps,Baron Parmoor,
-40,Lords,Sydney Olivier,Baron Olivier,
+31,Liberal,John Simon,Spen Valley,1300019231
+32,Liberal,Percy Harris,Bethnal Green South West,1300019232
+33,Speaker,Edward FitzRoy,Daventry,1300019233
+34,Lords,Douglas Hogg,Baron Hailsham,1300019234
+35,Lords,James Gascoyne-Cecil,Marquess of Salisbury,1300019235
+36,Lords,James Stanhope,Earl Stanhope,1300019236
+37,Lords,Rufus Isaacs,Marquess of Reading,1300019237
+38,Lords,William Lygon,Earl Beauchamp,1300019238
+39,Lords,Charles Cripps,Baron Parmoor,1300019239
+40,Lords,Sydney Olivier,Baron Olivier,1300019240

@@ -1,0 +1,11 @@
+﻿l_english:
+ w20c_councillor_prime_minister:0 "Prime Minister"
+ w20c_councillor_prime_minister_possessive:0 "Prime Minister's"
+ w20c_councillor_prime_minister_desc:0 "The Prime Minister chairs the Cabinet and must retain the confidence of the House of Commons."
+ w20c_councillor_health:0 "Minister of Health"
+ w20c_councillor_health_possessive:0 "Minister of Health's"
+ w20c_councillor_health_desc:0 "The Minister of Health works with local authorities on housing, sanitation and the prevention of disease."
+ w20c_task_chair_cabinet:0 "Chair the Cabinet"
+ w20c_task_chair_cabinet_effect_desc:0 "The Prime Minister coordinates government business, giving the sovereign #P +1#! Diplomacy."
+ w20c_task_public_health:0 "Oversee Public Health"
+ w20c_task_public_health_effect_desc:0 "Public health measures give the sovereign's domain #P +2#! Epidemic Resistance."

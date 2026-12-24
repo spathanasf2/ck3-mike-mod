@@ -1,0 +1,89 @@
+THE BRITISH CABINET ON 1 JANUARY 1929
+
+George V holds the Crown. Stanley Baldwin heads the government and chairs
+the Cabinet. Westminster brings six offices from his second administration
+together. Each minister is also a member of the Commons in the game.
+
+Office                         Opening minister        CK3 council position
+Prime Minister                 Stanley Baldwin         Prime Minister
+Chancellor of the Exchequer    Winston Churchill       Steward
+Foreign Secretary              Austen Chamberlain     Chancellor
+Home Secretary                 William Joynson-Hicks   Spymaster
+First Lord of the Admiralty    William Bridgeman       Marshal
+Minister of Health             Neville Chamberlain     Minister of Health
+
+Reading the two screens
+
+Open Westminster to see the Cabinet. The sovereign's ordinary Council
+window still uses CK3's names for four of these seats. Its Chancellor
+handles foreign affairs. To find Churchill, look for the Steward.
+Bridgeman represents military administration in the game. In 1929 the
+Admiralty was responsible for the Navy, and the War Office was separate.
+The royal spouse and the realm's clerical councillor keep their usual roles.
+
+The two additional positions belong to the British council in the 1929
+start. They carry standing assignments. Chairing the Cabinet gives the
+sovereign one point of Diplomacy. The Minister of Health oversees public
+health, giving the sovereign's domain two points of Epidemic Resistance.
+These bonuses and the choice of six portfolios are gameplay decisions.
+
+Public accounts in the Assembly
+
+The proposed select committee gives MPs greater scrutiny of government
+expenditure. Commons members have an incentive to support it. Peers
+tend to resist and a serving Chancellor of the Exchequer has a particular
+reason to protect the Treasury. Members with high Stewardship value
+the chance to examine accounts. Ministers prefer discretion. The two
+proposals reverse these incentives. These incentives are fictional.
+
+Right-click a portrait
+
+As Prime Minister, open Families and right-click an undecided MP from
+the Roads list while the measure is open. Choose "Lobby for the Roads
+Bill" to spend 10 Prestige, up to three MPs per division. If you have a
+usable hook, choose "Use a Hook for the Roads Bill" to secure an Aye
+without using one of those three places. Both routes record a pledge
+on the Roads page for the next measure, passage or repeal.
+
+As sovereign, right-click the sitting Prime Minister during a pending
+confidence challenge to choose Accept the Prime Minister's Resignation.
+This settles the challenge without a division. The supply result stands.
+
+Declare your own vote
+
+Open Westminster and select Roads before the Prime Minister calls the
+roads division. MPs choose Aye or No. Peers choose Content or Not Content. Your
+vote concerns the proposal on the table. If the Act is already in force,
+an Aye supports repeal. The Lords vote only if the Commons passes the bill.
+The ministry's seat votes Aye automatically. The Speaker casts a No on ties.
+
+Declaring costs no Prestige. The first commitment stands, so a pledge
+blocks a declaration and a declaration blocks lobbying and hooks. Your
+choice stays with the seat if another family head takes over. It expires
+after the division, even if the peers never vote, or on a change of ministry.
+
+A change of government
+
+If Baldwin resigns or loses the confidence of the Commons, Neville
+Chamberlain takes the chair and Baldwin takes Health, provided each is
+still eligible. The transfer leaves the other four council appointments
+alone. The two men exchange roles again if Baldwin returns. Nobody
+inherits a place in the Cabinet by succeeding to a family title.
+
+This exchange is an alternate history. In June 1929 Ramsay MacDonald
+succeeded Baldwin. Neville Chamberlain first became Prime Minister in
+1937. Austen Chamberlain held the Foreign Office in the opening Cabinet.
+
+Sources
+
+University of Southampton, Diary of Lord Mountbatten, 1929. The Cabinet
+table in the front matter lists all six opening appointments.
+https://www.southampton.ac.uk/~assets/doc/library-archives/MS62_MB31_10_LM_1929.pdf#page=10
+
+N. J. Crowson, The Longman Companion to the Conservative Party Since 1830,
+second Baldwin administration, November 1924 to June 1929. The dated
+changes help distinguish the January ministry from earlier appointments.
+https://api.pageplace.de/preview/DT0400.9781317883340_A30905970/preview-9781317883340_A30905970.pdf#page=32
+
+UK Government, Past Prime Ministers, dates of service.
+https://www.gov.uk/government/history/past-prime-ministers

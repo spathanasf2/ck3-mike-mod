@@ -57,6 +57,7 @@ def bindings(rows):
     crown("bill_peers", "has_variable = w20c_bill_34 var:w20c_bill_34 > 0")
     crown("promises", "has_variable = w20c_pledge_count")
     crown("spent", "has_variable = w20c_paid_count")
+    shown("premier", "w20c_parliament_premier_trigger = yes")
     shown("bill_ready", "w20c_bill_open_trigger = yes")
     action("bill_call", "w20c_bill_open_trigger = yes", "w20c_bill_vote_effect = yes")
     action("order", "w20c_order_open_trigger = yes", "w20c_roads_order_effect = yes")
@@ -72,6 +73,12 @@ def bindings(rows):
         for verb in ("lobby", "whip"):
             action(verb + "_" + seat, f"w20c_can_{verb}_trigger = {params}",
                    f"w20c_{verb}_effect = {params}")
+    from .government import titles
+    for i, title in enumerate(titles(), 1):
+        if i == 33:
+            continue  # The Speaker cannot declare a vote.
+        for vote in ("ayes", "noes"):
+            crown(f"{vote}_{i:02}", f"w20c_declared_vote_trigger = {{ LIST = w20c_declared_{vote} FAMILY = title:{title} }}")
     return "\n".join(scripts) + "\n"
 
 
@@ -90,9 +97,9 @@ def until(key):
 def order(panel, x, y):
     active = both(ACT, neg(gui("works")))
     panel.button(x, y, 245, "order_pay", "Order works · 20 gold", gui("order", "Execute"),
-                 when=both(active,neg(gui("reader"))), valid=gui("order","IsValid"),
+                 when=both(active,gui("premier")), valid=gui("order","IsValid"),
                  tip="Spend 20 Crown gold now. Requires British control of Middlesex and a settled ministry. One order per year.")
-    panel.text(x, y, 245, "order_reader", "Orders require office", when=both(active,gui("reader")),
+    panel.text(x, y, 245, "order_reader", "Orders require the premier", when=both(active,neg(gui("premier"))),
                h=34, align="center")
     panel.text(x-38, y, 290, "funded", "#P Funded#! until " + until("order_closed"),
                when=gui("works"), h=34, align="right")
@@ -102,7 +109,8 @@ def lobby(panel, row, y):
     idx = row["seat"]
     enact, repeal, reason = MP[idx]
     pledged = gui("bound_" + idx)
-    free = both(neg(pledged), gui("bill_ready"))
+    declared = gui("declared_" + idx)
+    free = both(neg(pledged), neg(declared), gui("bill_ready"))
     panel.group(24, y, 892, 41, dark=(y-190) % 82 == 0)
     panel.text(12,0,49,"bench_"+idx,row["group"][:3],h=41,font=15)
     panel.text(65,0,204,"member_"+idx,"#high "+row["name"]+"#!",h=41,font=17,
@@ -111,7 +119,7 @@ def lobby(panel, row, y):
     panel.loc("repeal_"+idx, str(repeal)+"%")
     panel.text(274,0,253,"lean_"+idx,
                select(ACT,"repeal_"+idx,"enact_"+idx)+"    "+reason,
-               h=41, when=neg(pledged), tip="Chance of an Aye before ministerial preparation and opinion. This MP is undecided. A pledge guarantees an Aye.")
+               h=41, when=both(neg(pledged),neg(declared)), tip="Chance of an Aye before ministerial preparation and opinion. This MP is undecided. A pledge guarantees an Aye.")
     panel.text(274,0,253,"secured_"+idx,"#P Pledged Aye#!   "+
                select(equals("pledge_"+idx,2),"hooked","persuaded"), h=41,when=pledged)
     panel.button(534,3,207,"lobby_btn","Lobby · 10 prestige",gui("lobby_"+idx,"Execute"),
@@ -120,6 +128,10 @@ def lobby(panel, row, y):
     panel.button(748,3,132,"whip_btn","Use hook",gui("whip_"+idx,"Execute"),
                  when=free,valid=gui("whip_"+idx,"IsValid"),
                  tip="Guarantee an Aye with your usable hook on this MP. CK3 consumes a weak hook or puts a strong hook on cooldown.")
+    panel.loc("declared_yes", "#P Declared Aye#!")
+    panel.loc("declared_no", "#N Declared No#!")
+    panel.text(274,0,555,"declared_"+idx,select(gui("ayes_"+idx),"declared_yes","declared_no") +
+               "    •    This vote is locked.",h=41,when=declared)
     panel.text(538,0,330,"secure","#P Guaranteed for this division#!",h=41,when=pledged)
     panel.end()
 
@@ -149,7 +161,7 @@ def business(panel, rows):
     panel.loc("persuaded","Lobbied")
     for i, idx in enumerate(MP):
         lobby(panel, rows[int(idx)-1], 190 + i*41)
-    panel.text(35,522,875,"why","Unpledged MPs can vote either way. Silk & Silver adjusts the odds for opinion and preparation.",h=26)
+    panel.text(35,522,875,"why","Undeclared, unpledged MPs can vote either way. Silk & Silver adjusts the odds for opinion and preparation.",h=26)
     panel.text(35,549,875,"terms","Your prestige or a hook guarantees one Aye. A new ministry ends all pledges without a refund.",h=26)
     panel.group(24,583,892,50,dark=True)
     ready = gui("bill_ready")
@@ -162,9 +174,22 @@ def business(panel, rows):
     panel.text(330,0,338,"law_check",select(ACT,"confirm_repeal","confirm_act"),h=50,when=both(ready,REVIEW))
     panel.loc("confirm_repeal","Vote to repeal the Act?")
     panel.loc("confirm_act","Vote to authorise road orders?")
-    panel.text(12,0,650,"law_reader","Back benches   •   Only the Crown or premier can negotiate and vote.",when=gui("reader"),h=50)
+    free, aye, no = (gui("member_" + key) for key in ("free","supports","opposes"))
+    panel.loc("commons_yes", "Aye")
+    panel.loc("commons_no", "No")
+    panel.loc("peer_yes", "Content")
+    panel.loc("peer_no", "Not Content")
+    for i, (vote, label, committed) in enumerate((("aye","yes",aye),("no","no",no))):
+        caption = select(gui("member_peer"), "peer_"+label, "commons_"+label)
+        panel.button(10+150*i,8,144,"my_"+vote,caption,gui("member_"+vote,"Execute"),
+                     when=free,valid=gui("member_"+vote,"IsValid"),
+                     tip="Bind your seat for the next roads division. The commitment ends if the ministry changes.")
+        panel.text(12,0,640,"voted_"+vote,"Your vote   •   #high "+caption+"#!    Locked for this division.",when=committed,h=50)
+    panel.text(320,0,344,"bind","Commit your seat for this division.",when=free,h=50)
+    panel.text(12,0,650,"law_reader","Only the Prime Minister can negotiate and call the division.",
+               when=both(neg(gui("premier")),neg(gui("pending")),neg(free),neg(aye),neg(no)),h=50)
     panel.text(12,0,650,"law_dispute","Settle the challenge on the Confidence tab before proceeding.",
-               when=both(gui("pending"),neg(gui("reader"))),h=50)
+               when=both(gui("pending"),neg(aye),neg(no)),h=50)
     panel.button(681,8,201,"previous_law","Last division","GetVariableSystem.Set('w20c_house_last','yes')",
                  CANCEL,when=gui("bill_record"))
     panel.end()

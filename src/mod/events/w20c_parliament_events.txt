@@ -18,11 +18,11 @@ w20c_parliament.0001 = {
 	desc = {
 		first_valid = {
 			triggered_desc = {
-				trigger = { w20c_parliament_backbench_trigger = yes exists = scope:proposer }
+				trigger = { w20c_parliament_observer_trigger = yes exists = scope:proposer }
 				desc = w20c_parliament.0001.reader
 			}
 			triggered_desc = {
-				trigger = { w20c_parliament_backbench_trigger = yes }
+				trigger = { w20c_parliament_observer_trigger = yes }
 				desc = w20c_parliament.0001.reader_acting
 			}
 			triggered_desc = {
@@ -72,13 +72,13 @@ w20c_parliament.0001 = {
 			}
 			triggered_desc = {
 				trigger = {
-					w20c_parliament_backbench_trigger = yes
+					w20c_parliament_observer_trigger = yes
 					NOT = { title:e_britannia = { has_variable = w20c_supply_grant } }
 				}
 				desc = w20c_parliament.0001.unheard
 			}
 			triggered_desc = {
-				trigger = { w20c_parliament_backbench_trigger = yes }
+				trigger = { w20c_parliament_observer_trigger = yes }
 				desc = w20c_parliament.0001.reader_ready
 			}
 			triggered_desc = {
@@ -199,7 +199,7 @@ w20c_parliament.0002 = {
 				desc = w20c_parliament.0001.due
 			}
 			triggered_desc = {
-				trigger = { w20c_parliament_backbench_trigger = yes }
+				trigger = { w20c_parliament_observer_trigger = yes }
 				desc = w20c_parliament.0001.reader_ready
 			}
 			desc = w20c_parliament.0002.ready
@@ -342,7 +342,7 @@ w20c_parliament.0004 = {
 		}
 		triggered_desc = {
 			trigger = {
-				w20c_parliament_backbench_trigger = yes
+				w20c_parliament_observer_trigger = yes
 				title:e_britannia = { has_variable = w20c_ministry_term var:w20c_ministry_term > 1 }
 			}
 			desc = w20c_parliament.0004.backbench

@@ -1,0 +1,48 @@
+﻿0.1.22   •   FIRST LOOK FOR MIKE AND FRANK
+
+In releases\Compare choose 0.1.22 - Stanley Baldwin 1929. Start fresh.
+The ordinary Choose a Character shortcut remains beside it. The folder
+0.1.22 - Parliament has a start for each MP and peer. All 42 shortcuts
+use one isolated profile. Close the previous test before using another
+shortcut for this version. Use a new save name.
+
+1   Can Baldwin run the government?
+
+Pause on 1 January. Click Westminster at the bottom. Look for George V
+as sovereign and Baldwin as Prime Minister. Open Families, right-click
+Churchill and try lobbying. Check that it costs 10 of Baldwin's prestige.
+On Roads, check Churchill's pledge. After a voluntary resignation in
+Supply → Ministry details, check that you still play Baldwin, now at
+Health, with Neville Chamberlain in the chair.
+
+2   Does the Assembly feel like the Venice screen?
+
+Use a fresh Baldwin start with Silk & Silver. Click Westminster → Assembly.
+This opens CK3's own government view. Look under Laws for Public accounts.
+Try proposing Select committee oversight. The automated test scored
+16 for, 3 against and 21 undecided before persuasion. The actual view
+may differ. Record any blank panel, missing
+proposal button, vote totals, time limit or disabled interaction. Try to
+bring an undecided member over. This route still needs visual confirmation.
+As George V, check Fund London Relief and its approval requirement.
+
+3   Does an opposition family feel playable?
+
+Start 22 - Ramsay MacDonald in the Parliament folder. Open Roads, choose
+No, save and reload. Switch to Baldwin if you wish. Look for MacDonald's
+declared No in Families. He should refuse a second commitment and his
+No should count when Baldwin calls the vote. Try 34 - Douglas Hogg for
+the Lords. Peers wait for the Commons to pass the bill.
+
+What passed automatically
+
+The 40 family heads, six ministers, two changes of leadership and royal
+succession passed in isolated CK3 tests. A test campaign played each
+seat and checked a 17–15 Commons vote and 4–3 Lords vote. Successful
+and defeated bills survived automatic reloads. A manual named save
+and a first look at the new windows are still valuable.
+
+Use PlaytestNotes.txt for feedback. The Cabinet list is in Ministers.txt.
+PeriodAudit.txt covers the historical pandemic rule and unresolved
+feudal politics. The next decision is how much political power to move
+from the sovereign's ordinary realm controls to the Cabinet.

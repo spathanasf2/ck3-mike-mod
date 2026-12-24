@@ -1,0 +1,11 @@
+﻿l_english:
+ w20c_london_relief_decree_decision:0 "Fund London Relief"
+ w20c_london_relief_decree_decision_desc:0 "London’s boroughs have asked for help feeding families out of work. I can release money from the royal purse if Parliament approves the grant.\n\nMembers of the Commons face pressure from their constituents to support relief. Select committee oversight helps win over members concerned about the expense."
+ w20c_london_relief_decree_decision_tooltip:0 "Ask Parliament to approve a royal grant of #V 25 gold#! for #P +15 popular opinion#! in Middlesex. The Crown can make one grant a year."
+ w20c_london_relief_decree_decision_confirm:0 "Authorise the grant"
+ w20c_relief_assembly:0 "Parliament has seated members and can vote on royal decrees."
+ w20c_relief_confidence:0 "No motion of confidence is pending."
+ w20c_relief_interval:0 "The Crown has made no London relief grant in the past year."
+ w20c_relief_county:0 "Middlesex is in the British realm."
+ w20c_relief_opinion:0 "Opinion of the sovereign"
+ w20c_relief_constituents:0 "Pressure from constituents"

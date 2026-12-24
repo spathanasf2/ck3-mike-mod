@@ -1,4 +1,12 @@
 ﻿# 1929 panel. Game state belongs to e_britannia, view state to GetVariableSystem.
+w20c_house_sovereign = {
+    scope = character
+    is_shown = { w20c_parliament_crown_trigger = yes }
+}
+w20c_house_silver = {
+    scope = character
+    is_shown = { has_dlc_feature = silk_and_silver }
+}
 w20c_house_access = {
     scope = character
     is_shown = { is_ai = no game_start_date = 1929.1.1 w20c_parliament_reader_trigger = yes }
@@ -23,7 +31,7 @@ w20c_house_open = {
 }
 w20c_house_reader = {
     scope = character
-    is_shown = { w20c_parliament_backbench_trigger = yes }
+    is_shown = { w20c_parliament_reader_trigger = yes w20c_parliament_executive_trigger = no }
 }
 w20c_house_cooldown = {
     scope = character

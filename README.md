@@ -1,16 +1,21 @@
 # The Wars of the 20th Century
 
 CK3 conversion for 1 January 1901 and 1 January 1929. This checkout targets
-CK3 1.21.2 and Roads to Power. Silk & Silver adds member opinion and
-ministerial preparation to [Westminster](human/Parliament.txt).
-In **0.1.21**, choose **1929 → Europe Rulers 9 → Stanley Baldwin**.
-Open **Westminster → Laws**. Secure support from named MPs, call a
-division and see how the [40 members](human/WestminsterRoster.txt) voted.
-If the Road Improvement Bill passes, order works in Middlesex.
-See [the playtest](human/BritishPlaytest.txt) and [results](human/PlaytestResults.txt).
-If the ministry falls, keep playing Baldwin or switch characters yourself.
-Both dates retain Decisions → Realm → Open the British Parliament.
-A peacetime sovereign can also [arrange a royal tour](human/RoyalStanding.txt).
+CK3 1.21.2 with Roads to Power. Add Silk & Silver for Assembly laws and decrees.
+
+For **0.1.22**, choose **1929 → Europe Rulers 9 → Stanley Baldwin**.
+Open **Westminster** at the bottom of the map. George V holds Britannia.
+Baldwin chairs the [House of Ministers](human/Ministers.txt).
+Open **Families** to inspect all [40 political households](human/ElectorFamilies.txt)
+or **Roads** for a two-House division. A member can commit a personal
+vote before the Prime Minister calls the division. **Assembly** opens
+CK3's republic view for the native law test. Its graphical controls
+still need a [playtest](human/BritishPlaytest.txt).
+
+Regular Select Character and Switch Character remain available.
+A change of government leaves the player in control of their character.
+The 1901 start keeps the Crown's parliamentary decision.
+See [the latest findings](human/PlaytestResults.txt).
 
 Mike created the original mod and directs the design. Codex contributed
 implementation, testing and documentation.
@@ -56,6 +61,9 @@ For a stronger check, use the game folder from your own CK3 installation.
 ```powershell
 $game = 'C:\Program Files (x86)\Steam\steamapps\common\Crusader Kings III\game'
 python -m tools.build --game "$game"
+python -m tools.ministry_probe --game "$game"
+python -m tools.elector_probe --game "$game"
+python -m tools.elector_probe --game "$game" --start-seat 34
 python -m tools.playtest --game "$game"
 python -m tools.playtest --game "$game" --succession
 python -m tools.playtest --game "$game" --succession --without-silk
@@ -68,6 +76,7 @@ python -m tools.bill_probe --game "$game"
 python -m tools.bill_probe --game "$game" --without-silk
 python -m tools.bill_reload --game "$game"
 python -m tools.bill_reload --game "$game" --after-vote
+python -m tools.bill_reload --game "$game" --majority --after-vote
 python -m tools.continuity --game "$game" --first-day
 python -m tools.continuity --game "$game"
 ```
@@ -82,9 +91,11 @@ rules, uses a test-only favour hook, and covers passage, rejection,
 repeal and the Middlesex order. The two reload checks use CK3's internal
 startup save on either side of a division, then force a supply defeat
 to test whether the legislative record survives a confidence vote.
-The Assembly experiment is separate. Running python -m tools.assembly_trial
-with the same game argument reports missing native seats on CK3 1.21.2.
-See [the experiment results](human/PlaytestResults.txt) before revisiting it.
+The ministry probe checks all seats and offices through a handover,
+royal succession and the death of a Prime Minister. The elector probe
+changes player deliberately in its disposable copy to exercise each
+member and check a known split in both Houses. The older assembly_trial
+experiment predates the British government and its law groups.
 
 The Windows playtest uses the existing release ZIP. It starts a hidden CK3
 process for each date with no graphics and exits after history setup. Add

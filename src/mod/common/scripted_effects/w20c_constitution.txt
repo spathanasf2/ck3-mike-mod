@@ -1,0 +1,43 @@
+﻿# In sovereign scope. Do not override a minority or incapacity regency.
+w20c_commission_premier_effect = {
+    if = {
+        limit = { game_start_date = 1929.1.1 primary_title = title:e_britannia }
+        w20c_parliament_ministry_effect = yes
+        if = {
+            limit = { exists = scope:proposer scope:proposer = { liege = title:e_britannia.holder } }
+            if = {
+                limit = { has_active_diarchy = no }
+                try_start_diarchy = w20c_premiership
+            }
+            if = {
+                limit = { has_diarchy_type = w20c_premiership }
+                set_diarch = scope:proposer
+                set_diarchy_swing = 80
+            }
+        }
+        else_if = {
+            limit = { has_diarchy_type = w20c_premiership }
+            end_diarchy = yes
+        }
+    }
+}
+w20c_open_parliament_effect = {
+    if = {
+        limit = { game_start_date = 1929.1.1 primary_title = title:e_britannia is_independent_ruler = yes }
+        if = {
+            limit = { NOT = { has_government = w20c_constitutional_government } }
+            change_government = w20c_constitutional_government
+        }
+        if = {
+            limit = { NOT = { has_realm_law = w20c_houses_of_parliament } }
+            add_realm_law_skip_effects = w20c_houses_of_parliament
+        }
+        if = {
+            limit = { NOT = { has_realm_law = w20c_parliamentary_majority } }
+            add_realm_law_skip_effects = w20c_parliamentary_majority
+        }
+        update_assembly = yes
+        w20c_ministers_install_effect = yes
+        w20c_commission_premier_effect = yes
+    }
+}

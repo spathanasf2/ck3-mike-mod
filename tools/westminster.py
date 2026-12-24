@@ -105,6 +105,7 @@ class Window:
         }}''')
 
     def start(self):
+        from . import government
         access = both("GetPlayer.IsValid", "Not(IsObserver)", "IsDefaultGUIMode",
                       "Not(IsPauseMenuShown)", "Not(IsGameViewOpen('lobby_helper_window'))",
                       "Not(IsGameViewOpen('succession_event'))", "Not(IsGameViewOpen('barbershop'))",
@@ -116,9 +117,10 @@ class Window:
             size = {{ 166 34 }} position = {{ 0 -12 }}
             {show(both(access, neg(OPEN)))}
         ''')
-        self.button(0, 0, 166, "entry", "Westminster", RESET, SWITCH, SMALL, LEAVE_LAWS,
+        self.button(0, 0, 166, "entry", "Westminster", RESET, SWITCH, SMALL, LEAVE_LAWS, government.HOME,
+                    "CloseGameView('government_republic')",
                     "GetVariableSystem.Toggle('w20c_house_open')",
-                    tip="Open the parliamentary register and review business in both Houses.")
+                    tip="Meet the House of Ministers, inspect the parliamentary families and review business in both Houses.")
         self.end()
         self.parts.append(f'''window = {{
             name = "w20c_house_window"
@@ -127,9 +129,9 @@ class Window:
             size = {{ 940 648 }} movable = yes
             using = Window_Background_Subwindow
             {show(both(OPEN, access))}
-            button_close = {{ position = {{ 886 14 }} size = {{ 32 32 }} onclick = "[{CLOSE}]" }}
         ''')
-        self.text(28, 12, 198, "title", "#high Westminster#!", font=28, h=37)
+        self.group(0,0,940,648,government.RECORDS)
+        self.button(23, 15, 173, "home", "Government", government.HOME)
         self.text(208, 16, 305, "ministry", "Prime Minister   #high [" +
                   choose(gui("acting"), "acting", "leader") + "]#!", h=30, font=18)
         self.loc("acting", "Acting minister")
@@ -262,7 +264,7 @@ class Window:
         self.text(328,0,360,"risk","Defeat costs the Crown #N 25 prestige#!.",h=50)
         self.end()
         self.end()
-        self.text(14,0,663,"reader","Back benches   •   You can review the record.",h=50,when=gui("reader"))
+        self.text(14,0,663,"reader","Member of Parliament   •   You can review the record.",h=50,when=gui("reader"))
         self.button(9,8,282,"see_pending","Review no confidence","GetVariableSystem.Set('w20c_house_motion','yes')",RESET,
                     when=gui("challenge"))
         self.text(14,0,663,"timer","Next supply vote   #high [GetCurrentDateWithDiff( GetVarTimeRemaining( "+
@@ -280,13 +282,16 @@ class Window:
 
 
 def generate(path=ROSTER):
-    from . import westminster_laws
+    from . import government, westminster_laws
     rows = seats(path)
     panel = Window()
     panel.start()
     panel.roster(rows)
     panel.footer()  # closes the supply and confidence view
     westminster_laws.draw(panel, rows)
+    panel.end()  # register
+    government.draw(panel, rows)
+    panel.parts.append(f'button_close = {{ position = {{ 886 14 }} size = {{ 32 32 }} onclick = "[{CLOSE}]" }}')
     panel.end()  # Westminster window
     output = "\n".join(panel.parts) + "\n"
     if output.count("{") != output.count("}"):

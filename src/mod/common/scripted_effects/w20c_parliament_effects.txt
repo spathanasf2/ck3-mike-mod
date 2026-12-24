@@ -18,7 +18,7 @@ w20c_parliament_ministry_effect = {
 	else = {
 		character:1300000373 ?= {
 			if = {
-				limit = { w20c_parliament_member_trigger = yes }
+				limit = { w20c_parliament_member_trigger = yes w20c_elector_trigger = yes }
 				save_scope_as = proposer # Baldwin, Commons
 			}
 		}
@@ -38,7 +38,7 @@ w20c_parliament_alternate_effect = {
 	else = {
 		character:1300000339 ?= {
 			if = {
-				limit = { w20c_parliament_member_trigger = yes }
+				limit = { w20c_parliament_member_trigger = yes w20c_elector_trigger = yes }
 				save_scope_as = proposer # Neville Chamberlain
 			}
 		}
@@ -277,6 +277,10 @@ w20c_parliament_replace_effect = {
 	change_variable = { name = w20c_ministry_term add = 1 }
 	if = {
 		limit = { game_start_date = 1929.1.1 }
+		holder = {
+			w20c_install_prime_minister_effect = yes
+			w20c_commission_premier_effect = yes
+		}
 		w20c_whips_clear_effect = yes # Commitments belong to the outgoing ministry.
 		set_variable = { name = w20c_resignation_closed value = 1 years = 1 }
 	}

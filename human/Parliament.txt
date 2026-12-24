@@ -1,20 +1,58 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • THE PRIME MINISTER • 0.1.21
+WESTMINSTER • THE PRIME MINISTER • 0.1.22
+
+Who governs Britain?
+
+George V holds Britannia. The Crown passes to his royal heir. The Prime
+Minister chairs the House of Ministers and serves as the King's deputy.
+The Crown and the premier can ask for supply and resolve a challenge to
+the ministry. The premier controls ordinary legislation, lobbying and
+road orders. The sovereign keeps royal tours and can seek approval for
+London relief. CK3 still gives the title holder its usual realm controls,
+including diplomacy, warfare and appointments to ordinary council posts.
+
+Open Westminster for the Cabinet. The Families tab follows the current
+holders of the 40 family titles. The first page includes Churchill.
+Click his portrait to inspect his character. Right-click or choose
+Interactions for available parliamentary actions. Use Switch Character
+to play someone else. An office change never moves you to the new premier.
+
+Which voting rules apply?
+
+Assembly opens the game's own government view with Silk & Silver. The
+native Assembly counts 33 major and seven minor members. It considers
+a law as one voting body. Try Laws → Public accounts. The Prime Minister
+can propose replacing Treasury oversight with a select committee. The
+committee adds 2% to domain taxes and costs 0.25 monthly prestige. Public
+accounts and London relief both use the game's approval machinery. The
+Crown can find Fund London Relief in Westminster or Decisions. It costs
+25 gold for 15 popular opinion in Middlesex, at most once per year.
+A pending confidence motion blocks this decree.
+
+The British division register handles Supply, Confidence and Roads.
+The Commons and Lords vote separately. The Speaker breaks ties in the
+Commons. This register works with or without Silk & Silver. Review the
+latest test notes in PlaytestResults.txt for limits on the native screen.
 
 A law and a road order in 1929
 
-Open Westminster → Laws as the sitting premier or the sovereign. A former
-premier can read the record. At first the Road Improvement Bill would let
+Open Westminster → Roads as the sitting premier. Another MP or peer can
+commit a vote on the same screen before the division. Aye or Content
+supports the current proposal, including repeal. No or Not Content
+opposes it. A declaration binds that seat and blocks further lobbying.
+Each pledge or declaration expires when the ministry changes or the bill
+is decided. The Lords only vote if the Commons passes the bill.
+
+At first the Road Improvement Bill would let
 the government issue orders for works in Middlesex. Once the Act is in
 force, the next proposal is repeal. Parliament can consider the question
 once a year, regardless of the outcome. The supply vote has its own clock.
 
 Lobbying before the division
 
-The premier supplies one Aye. The eight MPs on this page are the other
-members with a living character in the starting roster. Each unpledged
-seat still has a choice. A lower starting chance makes a pledge more
-valuable. The 40 seats still include the premier, the Speaker and seven
+The premier supplies one Aye. Eight named MPs will negotiate. Any seat
+without a declaration or pledge can still vote either way. A lower
+starting chance makes a pledge more valuable. The 40 seats still include the premier, the Speaker and seven
 peers. Only the MPs below can be approached in this version.
 
 Member                   Modelled concern       Aye on bill    Aye on repeal
@@ -80,14 +118,14 @@ On 1 January 1929 choose Stanley Baldwin in Europe Rulers 9. His personal family
 
 Role                         What you can do
 George V or his successor    Ask for supply, settle challenges, review the records and arrange royal tours.
-Sitting Prime Minister       Seek supply, settle challenges, consult the records and offer a resignation.
-Other Conservative           Inspect the current ministry and past divisions. No authority to spend.
+Sitting Prime Minister       Lead legislation, seek supply, settle challenges and offer a resignation.
+Other MP or peer             Review business and declare a roads vote if eligible.
 
 Baldwin and Neville Chamberlain are the two eligible premiers in this first 1929 trial. They share the Crown's record and annual deadline. Winning a vote pays the Crown. A failed grant costs the sovereign prestige. Switching characters provides no additional grant. The 1901 start retains the original Crown controls.
 
 Leaving office
 
-Open Ministry details. Choose Consider offering my resignation and review the proposed successor. Cancel to stay in office or confirm to return to the back benches. Another voluntary resignation is unavailable for a year after a change of ministry. A confidence challenge still takes priority. If a Commons defeat is unresolved, use its proceedings to resign or put the question to MPs.
+Open Ministry details. Choose Consider offering my resignation and review the proposed successor. Cancel to stay in office or confirm the handover. An eligible outgoing premier takes Health. Another voluntary resignation is unavailable for a year after a change of ministry. A confidence challenge still takes priority. If a Commons defeat is unresolved, use its proceedings to resign or put the question to MPs.
 
 The same Conservative majority holds office after the handover. The displaced premier remains a playable MP. In a future election a party that loses power can move into opposition. Losing an office must never cause an automatic player switch. Ordinary CK3 death and family succession are separate.
 
@@ -97,9 +135,12 @@ In the 1929 pilot, choose Supply. Preview 25 or 75 gold. Cancel to reconsider, o
 
 Confidence concerns a separate motion. An Aye removes the ministry. Look here after defeat in the Commons. Use Ministry details for resignation or to review party totals. Decisions → Realm → Open the British Parliament still works in both starts.
 
-This custom window reads the same British records as the decision. An experimental Silk & Silver Assembly under hereditary government accepted laws but returned zero native members. The stock republic comparison did return members. The experiment stays in development tools. Lobbying and hooks apply to the road bill only.
-
-See WestminsterRoster.txt for the 40 historical representatives. Their starting seats stay fixed during play. Ten have separate characters in the mod. The names identify seats in this first version, so a historical label can outlast its character.
+The division register and the parliamentary decision read the same British
+records. The native Assembly uses separate approval rules. See
+WestminsterRoster.txt for the opening roll. All 40 have individual
+characters. The register shows the opening representative of each seat. A historical
+name can outlast the character. The Families tab follows the current
+holder. ElectorFamilies.txt describes the succession limits.
 
 
 If the Commons refuses supply
@@ -141,7 +182,7 @@ Would you risk losing 25 prestige for a chance at 75 gold, or would you take the
 
 Playing as Britain
 
-Start on 1 January 1901 or 1 January 1929 as the independent British sovereign. Open Decisions → Realm → Open the British Parliament. The decision also works for a successor whose primary title remains e_britannia under feudal government. In 1929 the sitting playable premier can also initiate the vote. The AI does not initiate it.
+Start on 1 January 1901 or 1 January 1929 as the independent British sovereign. Open Decisions → Realm → Open the British Parliament. The decision also works for a successor whose primary title remains e_britannia under the British government for that date. In 1929 the sitting playable premier can also initiate the vote. The AI does not initiate it.
 
 Read the balance in the Commons and the Lords. Ask the ministry to seek 25 gold in ordinary supply or press for 75 gold at greater risk. A defeat costs 25 prestige and releases no gold. A successful bill pays the requested amount once. Closing the session without a division costs nothing. Reopen the decision to read the last vote, including support on each bench.
 
@@ -155,7 +196,7 @@ Start       Ordinary Commons seats                                     Chair    
 1901        19 Unionist, 9 Liberal and other, 4 Irish Nationalist      1         7        40
 1929        21 Conservative, 8 Labour, 3 Liberal and other              1         7        40
 
-For 1901 the starting ministry is Lord Salisbury's. His vote is one of the seven peers. For January 1929 Stanley Baldwin occupies one of the 21 Conservative seats. One minister always supports the bill in the premier's own House if it reaches that stage. If the premier dies, goes to prison, leaves the British realm or becomes the sovereign, an unnamed acting minister uses that same seat. No additional seat is created.
+For 1901 the starting ministry is Lord Salisbury's. His vote is one of the seven peers. For January 1929 Stanley Baldwin occupies one of the 21 Conservative seats. One minister always supports the bill in the premier's own House if it reaches that stage. In 1929 a death or imprisonment prompts a review on the following day. The other eligible premier can take office. Where neither candidate can serve, an acting ministry keeps its reserved seat for supply. No additional seat is created.
 
 The proportions come from the preceding general elections. In 1900 the Unionists won roughly 60 percent of the seats, with Liberals the principal opposition and Irish Nationalists a substantial third force. In 1924 the Conservatives won 412 of 615 seats, Labour 151 and the Liberals 40. Smaller groups are pooled. This is an approximation to election results, with no intervening by-election adjustments. The election later in 1929 has no effect on the January start.
 
@@ -187,7 +228,7 @@ Silk & Silver and CK3 1.21.2
 
 The installed common/governments/_governments.info defines uses_assembly as a government rule. In common/governments/00_government_types.txt the Republic enables it and feudal government does not. The installed common/decisions/_decisions.info describes requires_approve and ai_approval as using the ruler's voting body. That interface offers no decision-specific list of 40 seats or second chamber. Applying it to all feudal rulers would extend the change beyond Britain.
 
-The mod keeps the existing feudal Crown. With Silk & Silver active, the decision references the installed assembly illustration and the scripted ballots call two installed calculations directly.
+In 1929 the British government enables uses_assembly and supplies three Assembly laws for the 40 designated family titles. Britain in 1901 retains feudal government. With Silk & Silver active, the decision references the installed assembly illustration and the scripted ballots call two installed calculations directly.
 
 • republic_assembly_preparation_skill_value from common/script_values/99_chancellor_values.txt uses the premier's diplomacy here. One third of the value, up to eight percentage points, raises support.
 • ai_law_approval_opinion_value from common/script_values/gdp_republic_values.txt evaluates an MP's opinion of scope:proposer, the premier. One tenth of the value modifies support across that MP's bench for supply and confidence. The eight negotiable MPs use their own opinion for the road bill.

@@ -1,0 +1,92 @@
+﻿# The diarchy's end button and the portrait menu share this action.
+# Westminster handles the term, succession and financial restrictions.
+w20c_accept_resignation_interaction = {
+	category = interaction_category_diarch
+	common_interaction = yes
+	icon = icon_dismiss_temporary_regency
+	desc = w20c_accept_resignation_interaction_desc
+	auto_accept = yes
+	use_diplomatic_range = no
+	is_available = {
+		is_ai = no
+		has_diarchy_type = w20c_premiership
+		w20c_parliament_crown_trigger = yes
+		w20c_parliament_challenge_trigger = yes
+	}
+	is_shown = { scope:actor = { w20c_accept_resignation_trigger = yes } }
+	on_accept = {
+		scope:actor = {
+			if = {
+				limit = { w20c_accept_resignation_trigger = yes }
+				custom_tooltip = w20c_accept_resignation_interaction_result
+				hidden_effect = { w20c_parliament_resignation_effect = yes }
+			}
+		}
+	}
+}
+
+w20c_lobby_interaction = {
+	category = interaction_category_diplomacy
+	filter_tags = { assembly_interaction }
+	common_interaction = yes
+	icon = scroll_scales
+	desc = w20c_lobby_interaction_desc
+	auto_accept = yes
+	use_diplomatic_range = no
+	is_available = {
+		is_ai = no
+		w20c_parliament_premier_trigger = yes
+		w20c_bill_open_trigger = yes
+	}
+	is_shown = {
+		scope:actor = { w20c_interaction_pledge_trigger = { RULE = pledge_available } }
+	}
+	is_valid_showing_failures_only = {
+		custom_description = {
+			text = w20c_lobby_interaction_requirement
+			scope:actor = { w20c_interaction_pledge_trigger = { RULE = can_lobby } }
+		}
+	}
+	on_accept = {
+		scope:actor = {
+			if = {
+				limit = { w20c_interaction_pledge_trigger = { RULE = can_lobby } }
+				custom_tooltip = w20c_lobby_interaction_result
+				hidden_effect = { w20c_interaction_pledge_effect = { ACTION = lobby } }
+			}
+		}
+	}
+}
+
+w20c_whip_interaction = {
+	category = interaction_category_diplomacy
+	filter_tags = { assembly_interaction }
+	common_interaction = yes
+	icon = hook_icon
+	desc = w20c_whip_interaction_desc
+	auto_accept = yes
+	use_diplomatic_range = no
+	is_available = {
+		is_ai = no
+		w20c_parliament_premier_trigger = yes
+		w20c_bill_open_trigger = yes
+	}
+	is_shown = {
+		scope:actor = { w20c_interaction_pledge_trigger = { RULE = pledge_available } }
+	}
+	is_valid_showing_failures_only = {
+		custom_description = {
+			text = w20c_whip_interaction_requirement
+			scope:actor = { w20c_interaction_pledge_trigger = { RULE = can_whip } }
+		}
+	}
+	on_accept = {
+		scope:actor = {
+			if = {
+				limit = { w20c_interaction_pledge_trigger = { RULE = can_whip } }
+				custom_tooltip = w20c_whip_interaction_result
+				hidden_effect = { w20c_interaction_pledge_effect = { ACTION = whip } }
+			}
+		}
+	}
+}

@@ -1,5 +1,7 @@
 ﻿PERIOD REVIEW FOR MIKE
-CK3 1.21 • Script review only
+CK3 1.21 • Initial script review
+
+For the 0.1.22 follow-up and the implemented 1929 historical outbreak rule, see PeriodAudit.txt. The original proposals below are retained for comparison.
 
 These are possible sources. I have no evidence that a specific event fired in this save. The mod replaces history and keeps the vanilla systems below. Use one shared bookmark check, OR = { game_start_date = 1901.1.1 game_start_date = 1929.1.1 }. Keep vanilla behavior elsewhere.
 

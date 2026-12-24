@@ -34,6 +34,8 @@ w20c_whips_increment_effect = {
 }
 
 w20c_whips_clear_effect = {
+	if = { limit = { has_variable_list = w20c_declared_ayes } clear_variable_list = w20c_declared_ayes }
+	if = { limit = { has_variable_list = w20c_declared_noes } clear_variable_list = w20c_declared_noes }
 	if = { limit = { has_variable = w20c_pledge_03 } remove_variable = w20c_pledge_03 }
 	if = { limit = { has_variable = w20c_pledge_22 } remove_variable = w20c_pledge_22 }
 	if = { limit = { has_variable = w20c_pledge_23 } remove_variable = w20c_pledge_23 }
