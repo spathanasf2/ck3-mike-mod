@@ -35,7 +35,7 @@ foreach ($name in $starts.Keys) {
         $link.Description = if ($starts[$name] -eq $common) {
             "The Wars of the 20th Century $version | Main menu | Select New Game or load a save"
         } else {
-            "The Wars of the 20th Century $version | Fresh 1929 start | Open Westminster at the bottom of the map"
+            "The Wars of the 20th Century $version | Fresh 1929 start | Open Westminster at the bottom of the map and choose Laws"
         }
         $link.Save()
     }

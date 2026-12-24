@@ -1,5 +1,78 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • THE PRIME MINISTER • 0.1.20
+WESTMINSTER • THE PRIME MINISTER • 0.1.21
+
+A law and a road order in 1929
+
+Open Westminster → Laws as the sitting premier or the sovereign. A former
+premier can read the record. At first the Road Improvement Bill would let
+the government issue orders for works in Middlesex. Once the Act is in
+force, the next proposal is repeal. Parliament can consider the question
+once a year, regardless of the outcome. The supply vote has its own clock.
+
+Lobbying before the division
+
+The premier supplies one Aye. The eight MPs on this page are the other
+members with a living character in the starting roster. Each unpledged
+seat still has a choice. A lower starting chance makes a pledge more
+valuable. The 40 seats still include the premier, the Speaker and seven
+peers. Only the MPs below can be approached in this version.
+
+Member                   Modelled concern       Aye on bill    Aye on repeal
+Winston Churchill        Treasury restraint           55%              78%
+Ramsay MacDonald         Party opposition             18%              21%
+Arthur Henderson         Job creation                 43%              14%
+Clement Attlee           Local control                25%              35%
+George Lansbury          Work relief                  46%              12%
+Philip Snowden           Cost control                 12%              45%
+Oswald Mosley            Road investment              48%              15%
+David Lloyd George       Public works                 50%              20%
+
+The percentages are starting chances, and the concerns are fictional
+gameplay choices. For instance, guaranteeing Snowden's support for
+construction costs the same as securing Churchill but changes a much
+less likely Aye into a certain one. With Silk & Silver, each listed
+member's own opinion and the premier's preparation adjust the starting
+chance before the draw. Other Conservatives, Labour and Liberals start
+at 68%, 20% and 34% respectively and use their party representative's
+opinion. Peers start at 62% and use the preparation adjustment.
+
+• Lobby spends 10 of your character's prestige immediately and guarantees
+  one Aye. The ministry can buy up to three such pledges for the bill.
+• Use hook requires your own usable CK3 hook on that person. A weak hook
+  is spent. A strong hook goes on cooldown. Neither costs prestige or
+  counts against the three paid pledges. The mod grants no free hooks.
+• Once secured, the pledge belongs to the seat. It survives closing the
+  window and changing which person you play. A vote or a change of
+  ministry ends the pledges. There is no refund. Only an eligible MP
+  still in the British realm can be approached.
+• Review division lets you check the proposal. Back returns to lobbying.
+  Call division commits the vote. A pending confidence challenge suspends
+  negotiations, legislation and new orders until it is resolved.
+
+Passing the law and carrying it out
+
+Seventeen Commons Ayes send the bill to the Lords. A 16–16 tie brings a
+casting No from the Speaker. Four Contents pass it in the Lords. A defeat
+in either chamber leaves the existing law in place and does not itself
+open a confidence challenge. With the Act in force, Order works spends
+20 gold from the Crown on Middlesex, up to once a year. The county must
+be in the realm. Middlesex Road Works adds 20% to prosperity growth for
+one year. Repeal prevents new orders. Work already funded runs to expiry.
+
+Historical basis
+
+The 1929 Budget included proposals for road grants to local authorities.
+This bill, the order and the voting motives are our scenario. We model
+an ordinary public bill about authority over works, with separate orders
+to pay for them. We resolve one parliamentary session at a time. The
+1911 Parliament Act allowed a longer route past the Lords after three
+successive sessions over at least two years. That procedure is outside
+this first bill. The existing certified supply bill follows different rules.
+
+UK Parliament, Commons debate on Road Fund grants, 15 April 1929
+https://hansard.parliament.uk/%E2%80%8CCommons/1929-04-15/debates/d43415bc-4f61-4023-8f8f-a92dc06228a1/CommonsChamber
+House of Lords Library, the 1911 and 1949 Parliament Acts
+https://lordslibrary.parliament.uk/parliament-act-1949-reducing-the-power-to-delay/
 
 One ministry, two playable Conservatives
 
@@ -24,7 +97,7 @@ In the 1929 pilot, choose Supply. Preview 25 or 75 gold. Cancel to reconsider, o
 
 Confidence concerns a separate motion. An Aye removes the ministry. Look here after defeat in the Commons. Use Ministry details for resignation or to review party totals. Decisions → Realm → Open the British Parliament still works in both starts.
 
-This custom window reads the same British records as the decision. An experimental Silk & Silver Assembly under hereditary government accepted laws but returned zero native members. The stock republic comparison did return members. The experiment stays in development tools. Lobbying and hooks are planned for a later version.
+This custom window reads the same British records as the decision. An experimental Silk & Silver Assembly under hereditary government accepted laws but returned zero native members. The stock republic comparison did return members. The experiment stays in development tools. Lobbying and hooks apply to the road bill only.
 
 See WestminsterRoster.txt for the 40 historical representatives. Their starting seats stay fixed during play. Ten have separate characters in the mod. The names identify seats in this first version, so a historical label can outlast its character.
 
@@ -117,7 +190,7 @@ The installed common/governments/_governments.info defines uses_assembly as a go
 The mod keeps the existing feudal Crown. With Silk & Silver active, the decision references the installed assembly illustration and the scripted ballots call two installed calculations directly.
 
 • republic_assembly_preparation_skill_value from common/script_values/99_chancellor_values.txt uses the premier's diplomacy here. One third of the value, up to eight percentage points, raises support.
-• ai_law_approval_opinion_value from common/script_values/gdp_republic_values.txt evaluates an MP's opinion of scope:proposer, the premier. One tenth of the value modifies support across that MP's bench.
+• ai_law_approval_opinion_value from common/script_values/gdp_republic_values.txt evaluates an MP's opinion of scope:proposer, the premier. One tenth of the value modifies support across that MP's bench for supply and confidence. The eight negotiable MPs use their own opinion for the road bill.
 
 At the opening, the opinion samples are Arthur Balfour, David Lloyd George and John Redmond in 1901, and Winston Churchill, Ramsay MacDonald and David Lloyd George in 1929, in the order of the benches above. When Balfour leads, Joseph Chamberlain represents the other 18 Unionists. Under Neville Chamberlain, Churchill still represents the other 20 Conservatives. They are part of their respective benches. Selecting one voice per bench is a gameplay abstraction. Only a living, free member in the British realm contributes. An unavailable sample adds zero. With no eligible premier or with Silk & Silver disabled, neither calculation contributes. The same seats and voting rules still operate.
 

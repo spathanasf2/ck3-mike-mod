@@ -3,9 +3,11 @@
 CK3 conversion for 1 January 1901 and 1 January 1929. This checkout targets
 CK3 1.21.2 and Roads to Power. Silk & Silver adds member opinion and
 ministerial preparation to [Westminster](human/Parliament.txt).
-In **0.1.20**, choose **1929 → Europe Rulers 9 → Stanley Baldwin**.
-Open **Westminster** at the bottom of the map. Preview a bill, call a
+In **0.1.21**, choose **1929 → Europe Rulers 9 → Stanley Baldwin**.
+Open **Westminster → Laws**. Secure support from named MPs, call a
 division and see how the [40 members](human/WestminsterRoster.txt) voted.
+If the Road Improvement Bill passes, order works in Middlesex.
+See [the playtest](human/BritishPlaytest.txt) and [results](human/PlaytestResults.txt).
 If the ministry falls, keep playing Baldwin or switch characters yourself.
 Both dates retain Decisions → Realm → Open the British Parliament.
 A peacetime sovereign can also [arrange a royal tour](human/RoyalStanding.txt).
@@ -62,6 +64,10 @@ python -m tools.premier --game "$game" --confidence
 python -m tools.premier --game "$game" --without-silk
 python -m tools.division_probe --game "$game"
 python -m tools.division_probe --game "$game" --without-silk
+python -m tools.bill_probe --game "$game"
+python -m tools.bill_probe --game "$game" --without-silk
+python -m tools.bill_reload --game "$game"
+python -m tools.bill_reload --game "$game" --after-vote
 python -m tools.continuity --game "$game" --first-day
 python -m tools.continuity --game "$game"
 ```
@@ -71,6 +77,11 @@ controlled confidence defeat before it deliberately changes character.
 The division probe checks the two supply rolls and a no-confidence motion
 against the recorded totals. It raises resistance for the second bill in
 the test copy to exercise the path where the peers never vote.
+The bill probe checks the eight lobbying targets through their shared
+rules, uses a test-only favour hook, and covers passage, rejection,
+repeal and the Middlesex order. The two reload checks use CK3's internal
+startup save on either side of a division, then force a supply defeat
+to test whether the legislative record survives a confidence vote.
 The Assembly experiment is separate. Running python -m tools.assembly_trial
 with the same game argument reports missing native seats on CK3 1.21.2.
 See [the experiment results](human/PlaytestResults.txt) before revisiting it.

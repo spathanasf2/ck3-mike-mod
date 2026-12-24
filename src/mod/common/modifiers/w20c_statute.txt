@@ -1,0 +1,4 @@
+﻿w20c_roads_modifier = {
+	icon = county_modifier_prosperity_positive
+	prosperity_growth_factor = 0.2
+}

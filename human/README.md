@@ -13,14 +13,14 @@ Unmarked edits to the listed guides appear in the next ZIP. This index
 and new files you create here stay out of the ZIP. Comments remain in
 the shared project, including its Git history.
 
-For 0.1.20, open [the local shortcuts](../releases/Compare). Choose
+For 0.1.21, open [the local shortcuts](../releases/Compare). Choose
 **Stanley Baldwin 1929** for a quick start or **Choose a Character** for
 CK3's main menu and the normal New Game picker. Both use the same profile.
 The earlier shortcuts remain available.
 
-Try [a division](BritishPlaytest.txt), check [the roster](WestminsterRoster.txt)
+Try [the road bill](BritishPlaytest.txt), check [the roster](WestminsterRoster.txt)
 and review [the roadmap](WarMaster.txt).
-Check [the results](PlaytestResults.txt) for the native Assembly experiment.
+Check [the results](PlaytestResults.txt) and the [period review](PeriodReview.txt).
 Text saved in this project can enter GitHub source backups. Keep private details out of tracked files.
 
 ## What to review

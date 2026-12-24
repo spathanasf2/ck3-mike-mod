@@ -1,0 +1,215 @@
+﻿# Title scope. The eight members open to lobbying use their own views.
+# The remaining Commons seats share their party representative's opinion.
+w20c_bill_bench_effect = {
+	save_scope_value_as = { name = w20c_bill_base value = $BASE$ }
+	if = {
+		limit = { has_variable = w20c_roads_act }
+		save_scope_value_as = { name = w20c_bill_base value = $REPEAL$ }
+	}
+	save_scope_value_as = { name = w20c_bill_opinion value = 0 }
+	if = {
+		limit = {
+			has_dlc_feature = silk_and_silver
+			exists = scope:proposer
+			exists = character:$MEMBER$
+			character:$MEMBER$ ?= { w20c_parliament_member_trigger = yes }
+		}
+		character:$MEMBER$ = {
+			save_scope_value_as = {
+				name = w20c_bill_opinion
+				value = { value = ai_law_approval_opinion_value divide = 10 }
+			}
+		}
+	}
+	save_scope_value_as = {
+		name = w20c_bill_support
+		value = {
+			value = scope:w20c_bill_base
+			add = scope:w20c_bill_preparation
+			add = scope:w20c_bill_opinion
+			min = 2
+			max = 98
+		}
+	}
+}
+
+# One draw determines both the return and the recorded vote. As on supply,
+# 1 is Aye or Content, 2 is No or Not Content, and 0 means no vote.
+w20c_bill_ballot_effect = {
+	set_variable = { name = $SEAT$ value = 2 }
+	random = {
+		chance = scope:w20c_bill_support
+		set_variable = { name = $SEAT$ value = 1 }
+		change_variable = { name = $TALLY$ add = 1 }
+	}
+}
+
+# A promise binds its seat for this division, even if the member has left.
+w20c_bill_pledge_effect = {
+	if = {
+		limit = { has_variable = $PLEDGE$ }
+		set_variable = { name = $SEAT$ value = 1 }
+		change_variable = { name = w20c_bill_ayes add = 1 }
+	}
+	else = { w20c_bill_ballot_effect = { SEAT = $SEAT$ TALLY = w20c_bill_ayes } }
+}
+
+w20c_bill_commons_effect = {
+	# One automatic vote for the ministry, the other senior Conservative votes freely.
+	set_variable = { name = w20c_bill_ayes value = 1 }
+	w20c_bill_bench_effect = { MEMBER = 1300000394 BASE = 68 REPEAL = 68 }
+	if = {
+		limit = { has_variable = w20c_alternate_ministry }
+		set_variable = { name = w20c_bill_02 value = 1 }
+		w20c_bill_ballot_effect = { SEAT = w20c_bill_01 TALLY = w20c_bill_ayes }
+	}
+	else = {
+		set_variable = { name = w20c_bill_01 value = 1 }
+		w20c_bill_ballot_effect = { SEAT = w20c_bill_02 TALLY = w20c_bill_ayes }
+	}
+	w20c_bill_bench_effect = { MEMBER = 1300000394 BASE = 55 REPEAL = 78 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_03 PLEDGE = w20c_pledge_03 }
+	w20c_bill_bench_effect = { MEMBER = 1300000394 BASE = 68 REPEAL = 68 }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_04 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_05 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_06 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_07 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_08 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_09 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_10 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_11 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_12 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_13 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_14 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_15 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_16 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_17 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_18 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_19 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_20 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_21 TALLY = w20c_bill_ayes }
+
+	w20c_bill_bench_effect = { MEMBER = 1300000358 BASE = 18 REPEAL = 21 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_22 PLEDGE = w20c_pledge_22 }
+	w20c_bill_bench_effect = { MEMBER = 1300000219 BASE = 43 REPEAL = 14 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_23 PLEDGE = w20c_pledge_23 }
+	w20c_bill_bench_effect = { MEMBER = 1300000237 BASE = 25 REPEAL = 35 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_24 PLEDGE = w20c_pledge_24 }
+	w20c_bill_bench_effect = { MEMBER = 1300000258 BASE = 46 REPEAL = 12 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_25 PLEDGE = w20c_pledge_25 }
+	w20c_bill_bench_effect = { MEMBER = 1300000351 BASE = 12 REPEAL = 45 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_26 PLEDGE = w20c_pledge_26 }
+	w20c_bill_bench_effect = { MEMBER = 1300000344 BASE = 48 REPEAL = 15 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_27 PLEDGE = w20c_pledge_27 }
+	w20c_bill_bench_effect = { MEMBER = 1300000358 BASE = 20 REPEAL = 20 }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_28 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_29 TALLY = w20c_bill_ayes }
+
+	w20c_bill_bench_effect = { MEMBER = 1300000240 BASE = 50 REPEAL = 20 }
+	w20c_bill_pledge_effect = { SEAT = w20c_bill_30 PLEDGE = w20c_pledge_30 }
+	w20c_bill_bench_effect = { MEMBER = 1300000240 BASE = 34 REPEAL = 34 }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_31 TALLY = w20c_bill_ayes }
+	w20c_bill_ballot_effect = { SEAT = w20c_bill_32 TALLY = w20c_bill_ayes }
+}
+
+w20c_bill_lords_effect = {
+	set_variable = { name = w20c_bill_contents value = 0 }
+	if = {
+		limit = { var:w20c_bill_ayes > 16 }
+		save_scope_value_as = {
+			name = w20c_bill_support
+			value = { value = 62 add = scope:w20c_bill_preparation }
+		}
+		w20c_bill_ballot_effect = { SEAT = w20c_bill_34 TALLY = w20c_bill_contents }
+		w20c_bill_ballot_effect = { SEAT = w20c_bill_35 TALLY = w20c_bill_contents }
+		w20c_bill_ballot_effect = { SEAT = w20c_bill_36 TALLY = w20c_bill_contents }
+		w20c_bill_ballot_effect = { SEAT = w20c_bill_37 TALLY = w20c_bill_contents }
+		w20c_bill_ballot_effect = { SEAT = w20c_bill_38 TALLY = w20c_bill_contents }
+		w20c_bill_ballot_effect = { SEAT = w20c_bill_39 TALLY = w20c_bill_contents }
+		w20c_bill_ballot_effect = { SEAT = w20c_bill_40 TALLY = w20c_bill_contents }
+	}
+}
+
+# Title scope. A tie draws the Speaker's casting No. A Commons defeat
+# supersedes any earlier Lords roll, and no ordinary bill can bypass the peers.
+w20c_bill_return_effect = {
+	set_variable = { name = w20c_bill_closed value = 1 years = 1 }
+	set_variable = { name = w20c_bill_noes value = { value = 32 subtract = var:w20c_bill_ayes } }
+	set_variable = { name = w20c_bill_33 value = 0 }
+	if = {
+		limit = { var:w20c_bill_ayes = 16 }
+		set_variable = { name = w20c_bill_33 value = 2 }
+		change_variable = { name = w20c_bill_noes add = 1 }
+	}
+	if = {
+		limit = { var:w20c_bill_ayes > 16 }
+		set_variable = { name = w20c_bill_not_contents value = { value = 7 subtract = var:w20c_bill_contents } }
+	}
+	else = {
+		set_variable = { name = w20c_bill_contents value = 0 }
+		set_variable = { name = w20c_bill_not_contents value = 0 }
+		set_variable = { name = w20c_bill_34 value = 0 }
+		set_variable = { name = w20c_bill_35 value = 0 }
+		set_variable = { name = w20c_bill_36 value = 0 }
+		set_variable = { name = w20c_bill_37 value = 0 }
+		set_variable = { name = w20c_bill_38 value = 0 }
+		set_variable = { name = w20c_bill_39 value = 0 }
+		set_variable = { name = w20c_bill_40 value = 0 }
+	}
+
+	# Record what was put to the Houses, including failed attempts to repeal.
+	set_variable = { name = w20c_bill_repeal value = 0 }
+	if = {
+		limit = { has_variable = w20c_roads_act }
+		set_variable = { name = w20c_bill_repeal value = 1 }
+	}
+	set_variable = { name = w20c_bill_passed value = 0 }
+	if = {
+		limit = { var:w20c_bill_ayes > 16 var:w20c_bill_contents > 3 }
+		set_variable = { name = w20c_bill_passed value = 1 }
+		if = {
+			limit = { var:w20c_bill_repeal = 1 }
+			remove_variable = w20c_roads_act
+		}
+		else = { set_variable = { name = w20c_roads_act value = 1 } }
+	}
+	w20c_whips_clear_effect = yes
+}
+
+# Character scope. Recheck the sponsoring executive and the annual interval.
+w20c_bill_vote_effect = {
+	if = {
+		limit = { w20c_bill_open_trigger = yes }
+		w20c_parliament_ministry_effect = yes
+		save_scope_value_as = { name = w20c_bill_preparation value = 0 }
+		if = {
+			limit = { has_dlc_feature = silk_and_silver exists = scope:proposer }
+			scope:proposer = {
+				save_scope_value_as = {
+					name = w20c_bill_preparation
+					value = { value = republic_assembly_preparation_skill_value divide = 3 max = 8 }
+				}
+			}
+		}
+		title:e_britannia = {
+			w20c_bill_commons_effect = yes
+			w20c_bill_lords_effect = yes
+			w20c_bill_return_effect = yes
+		}
+	}
+}
+
+# Character scope. Parliament authorises future orders. Each order spends
+# Crown funds once and the work continues through any subsequent repeal.
+w20c_roads_order_effect = {
+	if = {
+		limit = { w20c_order_open_trigger = yes }
+		title:e_britannia = {
+			holder = { remove_short_term_gold = 20 }
+			set_variable = { name = w20c_order_closed value = 1 years = 1 }
+		}
+		title:c_middlesex = {
+			add_county_modifier = { modifier = w20c_roads_modifier years = 1 }
+		}
+	}
+}

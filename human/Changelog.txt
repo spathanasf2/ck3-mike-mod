@@ -1,5 +1,12 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.21 — 23 December 2026
+
+- Added Westminster → Laws for the British government in 1929. One new bill can become law, authorise road orders in Middlesex and later face repeal.
+- Eight MPs have individual starting chances and motives. Spend personal prestige for up to three pledged Ayes or use a working CK3 hook. A change of ministry releases outstanding pledges.
+- The bill needs 17 Ayes and four Contents. Each annual division has its own 40-seat record. Supply and confidence stay separate.
+- Tested the counting rules, hooks, orders, repeal, two internal reloads and the interaction with a supply defeat. See PlaytestResults.txt.
+
 0.1.20 — 23 December 2026
 
 - Added a movable Westminster window for the 1929 British sovereign, Stanley Baldwin and Neville Chamberlain. Only the Crown and sitting premier can call divisions.

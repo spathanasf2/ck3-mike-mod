@@ -1,0 +1,47 @@
+﻿# Character scope. Recheck the actor and the seat before spending anything.
+# A pledge follows the seat until this bill divides or the ministry changes.
+w20c_lobby_effect = {
+	if = {
+		limit = { w20c_can_lobby_trigger = { MEMBER = $MEMBER$ SEAT = $SEAT$ } }
+		add_prestige_no_experience = -10
+		title:e_britannia = {
+			set_variable = { name = w20c_pledge_$SEAT$ value = 1 }
+			w20c_whips_increment_effect = { COUNTER = w20c_pledge_count }
+			w20c_whips_increment_effect = { COUNTER = w20c_paid_count }
+		}
+	}
+}
+
+# CK3 handles the weak hook's removal or the strong hook's cooldown.
+w20c_whip_effect = {
+	if = {
+		limit = { w20c_can_whip_trigger = { MEMBER = $MEMBER$ SEAT = $SEAT$ } }
+		use_hook = character:$MEMBER$
+		title:e_britannia = {
+			set_variable = { name = w20c_pledge_$SEAT$ value = 2 }
+			w20c_whips_increment_effect = { COUNTER = w20c_pledge_count }
+		}
+	}
+}
+
+# Title scope. Each counter is absent until the first corresponding pledge.
+w20c_whips_increment_effect = {
+	if = {
+		limit = { has_variable = $COUNTER$ }
+		change_variable = { name = $COUNTER$ add = 1 }
+	}
+	else = { set_variable = { name = $COUNTER$ value = 1 } }
+}
+
+w20c_whips_clear_effect = {
+	if = { limit = { has_variable = w20c_pledge_03 } remove_variable = w20c_pledge_03 }
+	if = { limit = { has_variable = w20c_pledge_22 } remove_variable = w20c_pledge_22 }
+	if = { limit = { has_variable = w20c_pledge_23 } remove_variable = w20c_pledge_23 }
+	if = { limit = { has_variable = w20c_pledge_24 } remove_variable = w20c_pledge_24 }
+	if = { limit = { has_variable = w20c_pledge_25 } remove_variable = w20c_pledge_25 }
+	if = { limit = { has_variable = w20c_pledge_26 } remove_variable = w20c_pledge_26 }
+	if = { limit = { has_variable = w20c_pledge_27 } remove_variable = w20c_pledge_27 }
+	if = { limit = { has_variable = w20c_pledge_30 } remove_variable = w20c_pledge_30 }
+	if = { limit = { has_variable = w20c_pledge_count } remove_variable = w20c_pledge_count }
+	if = { limit = { has_variable = w20c_paid_count } remove_variable = w20c_paid_count }
+}

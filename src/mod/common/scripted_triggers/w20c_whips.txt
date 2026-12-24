@@ -1,0 +1,33 @@
+﻿# Character scope. Check the exact Westminster seat and person together.
+# A family successor, the Speaker and the two ministry candidates cannot pledge.
+w20c_mp_03_trigger = { this = character:1300000394 }
+w20c_mp_22_trigger = { this = character:1300000358 }
+w20c_mp_23_trigger = { this = character:1300000219 }
+w20c_mp_24_trigger = { this = character:1300000237 }
+w20c_mp_25_trigger = { this = character:1300000258 }
+w20c_mp_26_trigger = { this = character:1300000351 }
+w20c_mp_27_trigger = { this = character:1300000344 }
+w20c_mp_30_trigger = { this = character:1300000240 }
+
+w20c_pledge_available_trigger = {
+	w20c_bill_open_trigger = yes
+	exists = character:$MEMBER$
+	character:$MEMBER$ ?= { w20c_mp_$SEAT$_trigger = yes w20c_parliament_member_trigger = yes }
+	title:e_britannia = { NOT = { has_variable = w20c_pledge_$SEAT$ } }
+}
+
+w20c_can_lobby_trigger = {
+	w20c_pledge_available_trigger = { MEMBER = $MEMBER$ SEAT = $SEAT$ }
+	prestige >= 10
+	title:e_britannia = {
+		trigger_if = {
+			limit = { has_variable = w20c_paid_count }
+			var:w20c_paid_count < 3
+		}
+	}
+}
+
+w20c_can_whip_trigger = {
+	w20c_pledge_available_trigger = { MEMBER = $MEMBER$ SEAT = $SEAT$ }
+	has_usable_hook = character:$MEMBER$
+}

@@ -1,4 +1,61 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.20  |  23 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.21  |  23 December 2026
+One bill, two Houses and a local consequence
+
+CK3 1.21.2 on Windows with Roads to Power. All diagnostics used separate
+profiles and copies of the mod. Controlled outcomes test the rules at
+the boundary. They do not represent historical votes or predict results.
+
+Checks on the Road Improvement Bill
+
+Commons      Lords      What CK3 did
+16–16        No vote    The Speaker cast a No. The bill failed 16–17.
+17–15        3–4        The Commons passed it. The Lords stopped it.
+17–15        4–3        The Act came into force.
+17–15        3–4        A repeal attempt failed. The Act stayed in force.
+17–15        4–3        Repeal prevented new orders. Existing work continued.
+
+The probe also called a normal division with pledges. With Silk & Silver
+the result was 22–10 and 5–2. Without it the result was 20–12 and 5–2.
+For each division, the test counted all 40 seat records, including the
+Speaker and any uncalled peers. A second submission left the roll unchanged.
+
+The test supplied a weak hook on Churchill. CK3 spent it without charging
+prestige. Three other MPs cost 30 personal prestige in total. A duplicate
+request and a fourth paid approach cost nothing. Each pledged seat voted
+Aye. A resignation cleared a fresh pledge and left Baldwin in play.
+
+The Crown paid 20 gold once. The county gained Middlesex Road Works.
+An out-of-office MP, a pending confidence challenge and a repeated order
+could not spend the money. No road vote used up the annual supply vote.
+
+Saving on either side of a division
+
+Two tests placed CK3's internal campaign-start reload at different points.
+The first kept a paid pledge and a hook-backed pledge through the reload.
+Both became Ayes in a 22–10 and 4–3 vote. The second restored a 23–9
+and 5–2 vote, all 40 entries, the law and the funded works. In both
+tests a deliberately difficult supply request failed. The subsequent
+confidence vote left the bill record intact.
+
+The 1901 and 1929 royal succession checks kept London, the ministry,
+Parliament's record and the tour restriction with the incoming sovereign.
+
+In a separate graphical run, temporary test widgets opened Laws and
+called the same scripted actions as the buttons. The run secured Ramsay
+MacDonald's Aye, recorded the vote and funded the Middlesex modifier.
+The Westminster checks found no script errors in this final run. It
+used no mouse or keyboard input. Text fit and clicking still need review.
+
+A separate forced confidence defeat kept Baldwin playable. Switching
+to Chamberlain and back preserved the supply deadline.
+
+Checks to try in regular play
+Use BritishPlaytest.txt for named saves before and after a vote, button
+placement and tooltips at your UI scale. Check the funding date and
+renewal after a full year. Review diagnostic results separately from the
+ongoing reports on older bookmarks, trade posts and medieval setup events.
+
+THE WARS OF THE 20TH CENTURY  |  0.1.20  |  23 December 2026
 Westminster on the map
 
 CK3 1.21.2 on Windows with Roads to Power. In a separate windowed test

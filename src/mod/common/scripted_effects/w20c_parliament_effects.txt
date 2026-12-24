@@ -277,6 +277,7 @@ w20c_parliament_replace_effect = {
 	change_variable = { name = w20c_ministry_term add = 1 }
 	if = {
 		limit = { game_start_date = 1929.1.1 }
+		w20c_whips_clear_effect = yes # Commitments belong to the outgoing ministry.
 		set_variable = { name = w20c_resignation_closed value = 1 years = 1 }
 	}
 }

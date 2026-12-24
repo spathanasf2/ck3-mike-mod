@@ -1,7 +1,7 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.20
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.21
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
 
-Start a fresh test campaign. Look for Westminster on the 1929 map.
+Start a fresh 1929 test campaign. Open Westminster → Laws.
 See Documentation\PlaytestResults.txt for test coverage and open questions.
 
 INSTALL ON WINDOWS
@@ -9,12 +9,26 @@ INSTALL ON WINDOWS
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.20.mod and
-   mod\20th_Century_Wars_0.1.20\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.20 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.1.21.mod and
+   mod\20th_Century_Wars_0.1.21\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.1.21 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
 
-PLAY AS PRIME MINISTER • 1929
+THE ROAD IMPROVEMENT BILL • 1929
+1. Start as Stanley Baldwin on Europe Rulers 9. Open Westminster at the
+   bottom of the map and choose Laws. George V can also sponsor the bill.
+2. Compare the named MPs. The percentages are starting chances. Lobby
+   spends 10 personal prestige to guarantee an Aye, up to three times
+   per bill. Use hook spends your usable CK3 hook on the selected MP.
+   Both take effect immediately. A change of ministry ends the pledges.
+3. Choose Review division and then Call division. The bill needs 17
+   Commons Ayes and four Lords Contents. Failure leaves supply available.
+4. On passage, Order works spends 20 Crown gold and boosts prosperity
+   growth in Middlesex by 20% for one year. Inspect the county modifier.
+   Next year you can propose repeal. The supply deadline is separate.
+   Try BritishPlaytest.txt for the full save and reload checks.
+
+SUPPLY AND CONFIDENCE AS PRIME MINISTER • 1929
 1. Choose 1 January 1929 → Europe Rulers 9 → Stanley Baldwin. Use a
    fresh, non-Ironman game with Roads to Power. The administrative
    family title is Baldwin's personal base. George V remains sovereign.
@@ -70,7 +84,7 @@ campaign. Cosgrave cannot open Westminster.
 
 With Silk & Silver enabled, ministerial preparation and member opinion
 use the DLC's assembly calculations. The same decision works without it
-using the party balance. Westminster is a scripted two-House vote under
+using the starting chances. Westminster is a scripted two-House vote under
 the existing hereditary government. Elections are future work.
 
 WHAT TO READ IN DOCUMENTATION

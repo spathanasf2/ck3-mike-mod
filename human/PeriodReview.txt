@@ -1,0 +1,20 @@
+﻿PERIOD REVIEW FOR MIKE
+CK3 1.21 • Script review only
+
+These are possible sources. I have no evidence that a specific event fired in this save. The mod replaces history and keeps the vanilla systems below. Use one shared bookmark check, OR = { game_start_date = 1901.1.1 game_start_date = 1929.1.1 }. Keep vanilla behavior elsewhere.
+
+Black Death
+
+In common/epidemics/00_epidemics.txt the historical rule boosts the chance of a first apocalyptic bubonic plague outbreak in Central Asia from 1346 onward, with no upper date limit. For both bookmarks, exclude that one intensity inside its outbreak_chance limit, before the historical bonus. Keep ordinary infections and recovery. Hiding epidemic_events.5900 or .1101 would leave the outbreak running. These are the realm arrival screens with and without Legends of the Dead.
+
+Medieval remedies
+
+The monthly epidemic_ongoing_events pool in common/on_action/ce1_on_actions.txt also handles legitimacy. Keep it intact. Add a bookmark exclusion to the individual triggers in events/dlc/ce1/epidemic_events.txt for epidemic_events.1010 (revenant), .1030 (leeches), .1040 (flagellants) and .1060 (witch accusations). Gate the chain opener so existing follow-ups can finish.
+
+Revolts and Crown Authority
+
+Trace both letters in events/factions/faction_demands.txt. In common/factions/00_peasant_faction_new.txt a county demand creates a leader and sends faction_demand.1101. In common/factions/00_factions.txt the Liberty faction sends faction_demand.0101 after five days. Acceptance lowers authority one level. Refusal leads to .0103 and possible war.
+
+Branch the wording by bookmark. Try “Tax protest” and “Demand for local powers”. Use new keys for the letters and replies. Global edits to FACTION_DEMAND_PEASANT_REFUSE or FACTION_DEMAND_LIBERTY_DESC in localization/english/factions_l_english.yml affect other starts. The same applies to “Autonomous Vassals” in laws_l_english.yml. Preserve demand outcomes and crown_authority_0 through _3 in common/laws/00_realm_laws.txt. Westminster uses feudal_government to recognize the Crown.
+
+Check both bookmarks and a medieval control. Test ordinary illness and Black Death eligibility with the DLC on and off. Run both factions through real demands so their scopes exist. Check acceptance, refusal, troops, cleanup, authority and Westminster access after reload.

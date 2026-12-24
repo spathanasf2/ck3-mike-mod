@@ -20,9 +20,10 @@ class WestminsterTests(unittest.TestCase):
             self.assertIn(member["character_id"], people)
 
     def test_two_standalone_widgets_and_all_bindings(self):
-        panel, labels = [b.decode("utf-8-sig") for _, b in westminster.generate()]
+        panel, laws, labels = [b.decode("utf-8-sig") for _, b in westminster.generate()]
         registered = read(MOD / "gui/scripted_widgets/w20c_house.txt")
         actions = dict(blocks(read(MOD / "common/scripted_guis/w20c_house.txt")))
+        actions.update(blocks(laws))
         for key in ("w20c_house_launcher", "w20c_house_window"):
             self.assertEqual(registered.count(f"gui/w20c_westminster.gui = {key}"), 1)
             self.assertEqual(panel.count(f'name = "{key}"'), 1)

@@ -13,6 +13,8 @@ PICKED = "GetVariableSystem.Exists('w20c_house_proposal')"
 CLOSE = "GetVariableSystem.Clear('w20c_house_open')"
 RESET = "GetVariableSystem.Clear('w20c_house_proposal')"
 SWITCH = "GetVariableSystem.Clear('w20c_house_motion')"
+LAWS = "GetVariableSystem.Exists('w20c_house_laws')"
+LEAVE_LAWS = "GetVariableSystem.Clear('w20c_house_laws')"
 SMALL = "GetVariableSystem.Clear('w20c_house_large')"
 
 
@@ -114,7 +116,7 @@ class Window:
             size = {{ 166 34 }} position = {{ 0 -12 }}
             {show(both(access, neg(OPEN)))}
         ''')
-        self.button(0, 0, 166, "entry", "Westminster", RESET, SWITCH, SMALL,
+        self.button(0, 0, 166, "entry", "Westminster", RESET, SWITCH, SMALL, LEAVE_LAWS,
                     "GetVariableSystem.Toggle('w20c_house_open')",
                     tip="Open the parliamentary register and review business in both Houses.")
         self.end()
@@ -128,15 +130,21 @@ class Window:
             button_close = {{ position = {{ 886 14 }} size = {{ 32 32 }} onclick = "[{CLOSE}]" }}
         ''')
         self.text(28, 12, 198, "title", "#high Westminster#!", font=28, h=37)
-        self.text(228, 16, 310, "ministry", "Prime Minister   #high [" +
+        self.text(208, 16, 305, "ministry", "Prime Minister   #high [" +
                   choose(gui("acting"), "acting", "leader") + "]#!", h=30, font=18)
         self.loc("acting", "Acting minister")
         self.loc("leader", "[" + choose(gui("alternate"), "nev", "stan") + "]")
         self.loc("nev", "Neville Chamberlain")
         self.loc("stan", "Stanley Baldwin")
-        self.button(544, 15, 144, "tab_supply", "Supply", SWITCH, RESET)
-        self.button(694, 15, 176, "tab_confidence", "Confidence",
-                    "GetVariableSystem.Set('w20c_house_motion','yes')", RESET)
+        self.button(508, 15, 105, "tab_supply", "Supply", SWITCH, RESET, LEAVE_LAWS)
+        self.button(619, 15, 142, "tab_confidence", "Confidence",
+                    "GetVariableSystem.Set('w20c_house_motion','yes')", RESET, LEAVE_LAWS)
+        self.button(767, 15, 103, "tab_laws", "Laws", SWITCH, RESET,
+                    "GetVariableSystem.Clear('w20c_house_last')",
+                    "GetVariableSystem.Clear('w20c_house_review')",
+                    "GetVariableSystem.Set('w20c_house_laws','yes')",
+                    tip="Examine the Road Improvement Bill, seek pledges and issue orders.")
+        self.group(0,0,940,648,neg(LAWS))
         self.group(23, 57, 894, 48, dark=True)
         self.summary()
         self.end()
@@ -181,7 +189,7 @@ class Window:
         self.loc("resigned","The premier resigned without a division.")
         self.end()
 
-    def roster(self, rows):
+    def roster(self, rows, status=None):
         self.loc("aye", "#P Aye#!")
         self.loc("no", "#N No#!")
         self.loc("content", "#P Content#!")
@@ -206,7 +214,7 @@ class Window:
             self.text(7,0,45,"party_"+party,party,h=21,font=14)
             self.text(54,0,256,"name_"+idx,"#high "+seat["name"]+"#!",h=21,font=16,
                       tip=f'{seat["group"]}   •   {seat["constituency"]}')
-            self.status(idx, n)
+            (status or self.status)(idx, n)
             self.end()
 
     def status(self, idx, n):
@@ -272,13 +280,18 @@ class Window:
 
 
 def generate(path=ROSTER):
+    from . import westminster_laws
+    rows = seats(path)
     panel = Window()
     panel.start()
-    panel.roster(seats(path))
-    panel.footer()
+    panel.roster(rows)
+    panel.footer()  # closes the supply and confidence view
+    westminster_laws.draw(panel, rows)
+    panel.end()  # Westminster window
     output = "\n".join(panel.parts) + "\n"
     if output.count("{") != output.count("}"):
         raise ValueError("Unbalanced Westminster panel")
     yield "gui/w20c_westminster.gui", output.encode("utf-8-sig")
+    yield "common/scripted_guis/w20c_laws.txt", westminster_laws.bindings(rows).encode("utf-8-sig")
     lines = ["l_english:"] + [f' w20c_house_{key}:0 "{caption}"' for key,caption in panel.labels.items()]
     yield "localization/english/w20c_house_l_english.yml", ("\n".join(lines) + "\n").encode("utf-8-sig")

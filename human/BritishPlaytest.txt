@@ -1,4 +1,37 @@
-﻿British realm playtest • 0.1.20
+﻿British realm playtest • 0.1.21
+
+One bill as Stanley Baldwin
+
+Use the 0.1.21 shortcut and stay paused on 1 January 1929.
+Keep any 0.1.20 campaign in its own profile.
+
+1. Open Westminster → Laws. Compare Churchill and Snowden. What makes
+   one Aye more likely? Look at how many pledges you have before spending.
+2. Lobby one MP. Check that you lost 10 personal prestige and that the
+   member now shows a guaranteed Aye. The same seat cannot be bought twice.
+   If you have a usable hook on another listed MP, try it. A hook does
+   not count towards the three paid pledges. It is fine to have none.
+3. Make a new local save before the vote. Reload. Check the same MPs,
+   pledges and prestige balance. Choose Review division and go Back.
+   Nothing should be spent or voted on by reviewing the proposal.
+4. Call the division once. Count the promised Ayes and check the result.
+   Under 17 Commons Ayes ends the bill. A tie adds the Speaker's No.
+   If it reaches the Lords, four Contents pass it. A failed road bill
+   should leave the ministry in place and Supply available.
+5. If it passes, inspect Middlesex. The law alone costs no gold. Order
+   works once. Check the Crown paid 20 gold and the county has Middlesex
+   Road Works for one year. Record its expiry and the next bill date.
+6. Make a second local save. Reload and compare the tally, Act, works
+   and deadlines. Make sure there is no repeat vote or double payment.
+7. Try 75 gold in Supply. If it fails in the Commons, inspect Confidence
+   and settle the challenge. Return to Laws. Did anything in the bill
+   record change? Switching characters remains your choice.
+
+Please note unexpected button states, clipped labels, the first place
+the outcome was unclear and any reason to choose one MP over another.
+A failed bill is a valid result. Replaying until it passes is optional.
+
+Previous checkpoint • 0.1.20
 
 A quick test of the new window
 Start as Baldwin in 1929. Open Westminster at the bottom of the map.
