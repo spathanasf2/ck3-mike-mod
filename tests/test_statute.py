@@ -33,6 +33,8 @@ class StatuteTests(unittest.TestCase):
             self.assertEqual([f"w20c_{gate}_closed"], re.findall(r"has_variable = (\w+_closed)", title))
             effect = self.effects[f"w20c_{action}_effect"]
             self.assertEqual(["if"], [k for k, _ in blocks(effect)])
+            if action == "bill_vote":
+                trigger = "w20c_can_call_bill_trigger"
             self.assertIn(f"limit = {{ {trigger} = yes }}", effect)
         self.assertNotRegex(read(EFFECTS), r"w20c_(supply|confidence|vote_|motion_|division_)|add_gold|add_prestige")
         vote = dict(blocks(self.effects["w20c_bill_vote_effect"]))["if"]

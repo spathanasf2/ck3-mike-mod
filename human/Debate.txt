@@ -1,0 +1,44 @@
+FOURTEEN DAYS TO A ROADS VOTE
+
+Start in 1929 and open Westminster, then Roads. A debate gives members
+two weeks to decide on the Road Improvement Bill or its repeal. The
+timetable is a game rule for this scenario.
+
+Who sets the date?
+
+As Prime Minister, you can call the usual immediate division or start
+a debate. If the computer controls the Prime Minister, you can start
+the debate as an eligible MP or peer. Even the Speaker can set a date.
+The Speaker still votes only to break a tie.
+
+Starting a debate books a division fourteen days later. Until then the
+Prime Minister cannot call an early vote. You can still negotiate and
+declare your vote under the ordinary rules. Existing pledges and declared
+votes stand. If no player requests a debate, no timer starts.
+
+The first week
+
+As Ramsay MacDonald, offer local hiring before the reply date. Under a
+computer-controlled premier, the offer window closes seven days after
+the debate opens. Baldwin accepts a pending offer if the Crown holds at
+least 25 gold on the reply date. Otherwise he declines. Chamberlain
+declines to keep down the cost of the order.
+
+If you take over as Prime Minister before the reply date, the choice is
+yours. A human premier can negotiate up to the division. The division
+still takes place on schedule even if you change characters. A pending
+offer that nobody accepts stays out of the bill. Local hiring applies
+only to the original bill. See LocalHiring.txt for the terms.
+
+The division
+
+On day fourteen the Prime Minister calls the vote. The peers vote only
+if the Commons passes the measure. Read the result in Roads. Passage
+leaves the decision to fund works with the Prime Minister. The debate
+spends no Crown gold.
+
+A confidence challenge, a change of ministry or loss of the premier's
+eligibility cancels the timetable. After the dispute, check Roads to
+see whether a new debate is available. If a scheduled event fails to
+arrive, the lock expires on day fifteen. An old date cannot trigger a
+vote in a new debate.

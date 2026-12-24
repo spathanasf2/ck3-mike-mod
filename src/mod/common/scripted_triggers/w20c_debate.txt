@@ -1,0 +1,63 @@
+﻿# An open bill still allows pledges and declarations during a debate.
+w20c_debate_leader_trigger = {
+	w20c_bill_open_trigger = yes
+	is_adult = yes
+	is_incapable = no
+}
+
+# The sitting premier can schedule a vote. A player holding any other
+# Westminster seat, including the Speaker, can do so under an AI premier.
+w20c_can_start_debate_trigger = {
+	is_ai = no
+	w20c_can_schedule_division_trigger = yes
+}
+
+w20c_can_schedule_division_trigger = {
+	w20c_elector_trigger = yes
+	w20c_parliament_member_trigger = yes
+	w20c_debate_active_trigger = no
+	OR = {
+		w20c_debate_leader_trigger = yes
+		character:1300000373 ?= { is_ai = yes w20c_debate_leader_trigger = yes }
+		character:1300000339 ?= { is_ai = yes w20c_debate_leader_trigger = yes }
+	}
+}
+
+w20c_debate_active_trigger = {
+	title:e_britannia = {
+		has_variable = w20c_debate_id
+		exists = var:w20c_debate_premier
+		var:w20c_debate_premier ?= { w20c_debate_leader_trigger = yes }
+		trigger_if = {
+			limit = { has_variable = w20c_ministry_term }
+			var:w20c_debate_term = var:w20c_ministry_term
+		}
+		trigger_else = { var:w20c_debate_term = 1 }
+	}
+}
+
+w20c_debate_first_week_trigger = {
+	w20c_debate_active_trigger = yes
+	title:e_britannia = { has_variable = w20c_debate_reply_day }
+}
+
+# Keep the manual path available whenever there is no active timetable.
+w20c_can_call_bill_trigger = {
+	w20c_bill_open_trigger = yes
+	w20c_debate_active_trigger = no
+}
+
+# The event chain retains its own number through save and reload. Check
+# that number before clearing anything, even if the same premier returns.
+w20c_debate_session_trigger = {
+	exists = scope:w20c_debate_session
+	title:e_britannia = {
+		has_variable = w20c_debate_id
+		var:w20c_debate_id = scope:w20c_debate_session
+	}
+}
+
+w20c_debate_recipient_trigger = {
+	w20c_debate_session_trigger = yes
+	title:e_britannia = { var:w20c_debate_premier = prev }
+}

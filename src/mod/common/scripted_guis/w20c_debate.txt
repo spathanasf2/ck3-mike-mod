@@ -1,0 +1,13 @@
+﻿w20c_house_debate_start = {
+	scope = character
+	is_valid = { w20c_can_start_debate_trigger = yes }
+	effect = { w20c_start_debate_effect = yes }
+}
+w20c_house_debate_active = {
+	scope = character
+	is_shown = { w20c_debate_active_trigger = yes }
+}
+w20c_house_debate_first_week = {
+	scope = character
+	is_shown = { w20c_debate_first_week_trigger = yes }
+}

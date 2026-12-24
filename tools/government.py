@@ -2,7 +2,7 @@
 import re
 
 from .script import read
-from .westminster import (ROOT, CLOSE, LEAVE_LAWS, RESET, SMALL, SWITCH, both, gui, neg)
+from .westminster import (ROOT, CLOSE, LEAVE_LAWS, RESET, SMALL, SWITCH, both, equals, gui, neg)
 
 CROWN = "GetTitleByKey('e_britannia').GetHolder"
 HOME = "GetVariableSystem.Clear('w20c_house_page')"
@@ -159,8 +159,20 @@ def overview(panel):
     panel.button(13, 87, 413, "road_business", "Roads   •   Bill and orders", *base,
                  "GetVariableSystem.Clear('w20c_house_last')",
                  "GetVariableSystem.Clear('w20c_house_review')",
+                 "GetVariableSystem.Clear('w20c_house_timetable')",
                  "GetVariableSystem.Set('w20c_house_laws','yes')")
-    panel.text(17, 127, 408, "supply_note", "The Commons votes first. Peers review bills.", h=30)
+    from .westminster_laws import DEBATE, WAIT, select, until
+    panel.text(17, 127, 408, "supply_note", "The Commons votes first. Peers review bills.",
+               h=30, when=both(neg(DEBATE),neg(WAIT)))
+    panel.text(17, 127, 408, "roads_date", "Roads division    •    #high "+until("debate_vote_day")+"#!",
+               h=30, when=DEBATE)
+    panel.loc("bill_short","Roads bill")
+    panel.loc("repeal_short","Roads repeal")
+    panel.loc("yes_short","#P carried#!")
+    panel.loc("no_short","#N defeated#!")
+    panel.text(17, 127, 408, "roads_return", select(equals("bill_repeal",1),"repeal_short","bill_short")+
+               "   •   "+select(equals("bill_passed",1),"yes_short","no_short")+"     See division",
+               h=30, when=WAIT)
     panel.text(15, 170, 415, "assembly_header", "#high Assembly   •   Laws and decrees#!", h=33, font=20)
     panel.button(13, 213, 413, "assembly_laws", "Public accounts   •   Assembly laws",
                  *native("assembly"), "GetVariableSystem.Set('government_republic_assembly','laws')",

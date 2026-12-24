@@ -1,5 +1,5 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • THE PRIME MINISTER • 0.1.24
+WESTMINSTER • THE PRIME MINISTER • 0.1.25
 
 Who governs Britain?
 
@@ -42,6 +42,14 @@ The British division register handles Supply, Confidence and Roads.
 The Commons and Lords vote separately. The Speaker breaks ties in the
 Commons. This register works with or without Silk & Silver. Review the
 latest test notes in PlaytestResults.txt for limits on the native screen.
+
+Setting a date in 1929
+
+On Roads choose 14-day debate → Start debate. The sitting premier or
+a member under a computer-controlled premier can schedule it. The
+Speaker can set a date and retains only a casting vote. The premier
+can still call an immediate division before a debate is booked.
+Debate.txt explains the reply on day seven and the vote on day fourteen.
 
 A law and a road order in 1929
 

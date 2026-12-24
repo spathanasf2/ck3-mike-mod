@@ -1,0 +1,52 @@
+﻿namespace = w20cdebate
+
+# Seven days after opening, only a computer-controlled premier answers.
+w20cdebate.1 = {
+	type = character_event
+	hidden = yes
+	trigger = { w20c_debate_recipient_trigger = yes }
+	immediate = {
+		if = {
+			limit = { w20c_debate_active_trigger = yes }
+			title:e_britannia = {
+				if = { limit = { has_variable = w20c_debate_reply_day } remove_variable = w20c_debate_reply_day }
+			}
+			w20c_debate_reply_effect = yes
+		}
+		else = { title:e_britannia = { w20c_end_debate_effect = yes } }
+	}
+}
+
+# Fourteen days after opening, release the lock before calling the existing
+# production vote. A second copy of this event cannot match the session.
+w20cdebate.2 = {
+	type = character_event
+	hidden = yes
+	trigger = { w20c_debate_recipient_trigger = yes }
+	immediate = {
+		if = {
+			limit = { w20c_debate_active_trigger = yes }
+			title:e_britannia = { w20c_end_debate_effect = yes }
+			w20c_bill_vote_effect = yes
+		}
+		else = { title:e_britannia = { w20c_end_debate_effect = yes } }
+	}
+}
+
+# A brief check on the sovereign also catches a missing or imprisoned
+# premier between the two dates. Nothing runs outside a requested debate.
+w20cdebate.3 = {
+	type = character_event
+	hidden = yes
+	trigger = { w20c_debate_session_trigger = yes }
+	immediate = {
+		if = {
+			limit = { w20c_debate_active_trigger = no }
+			title:e_britannia = { w20c_end_debate_effect = yes }
+		}
+		else_if = {
+			limit = { title:e_britannia = { has_variable = w20c_debate_vote_day } }
+			trigger_event = { id = w20cdebate.3 days = 1 }
+		}
+	}
+}

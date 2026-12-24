@@ -1,10 +1,12 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.24
+Document version 0.1.25
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
 CURRENT STATUS — 24 December 2026
+0.1.25 Play a Roads debate from the opposition benches.
+
 0.1.24 MacDonald can bargain over Middlesex jobs.
 
 0.1.23 Baldwin can reshuffle the Cabinet.
@@ -64,11 +66,11 @@ Focus new work on Britain in 1929 and keep 1901 playable. Resolve playtest block
 Release checks before expansion
 Test a Commons defeat, a Lords rejection, passage and a real order. Check saved pledges before a vote and the record afterwards. Then check supply defeat, confidence, handover and character choice. Automated internal reloads and named player saves are distinct checks. Fix losses of state before adding a second subject.
 
-0.1.22 follow-up — Verify the native Assembly and simplify the journey between that view and the British division register. Check the historical once-only pandemic rule and continue the period language and event review. Trace Black Death outbreaks, medieval treatments, feudal revolt demands and Crown Authority notices. Preserve ordinary illness and real political unrest. Check each change in both starts. See PeriodAudit.txt in the human folder for the options and risks.
-0.1.23 proposal — Party factions and opposition. Give named MPs conflicting priorities and a reason to negotiate. A new bill must present a different trade-off.
-0.1.24 proposal — General elections, cabinet changes and an opposition career. Separate electoral defeat from handing office to someone in the same party.
-0.1.25 proposal — Balance powers of ministers, Parliament and the Crown.
-0.1.26 proposal — Improve scenario discovery while preserving the ordinary character picker and in-game switching.
+Current priorities
+1. Test the native Assembly from Baldwin and a family seat. Check the journey back to Westminster and manual reloads of the timed debate. Review the language of illness and revolt events. The historical pandemic flag and Cabinet authority are already in the January 1929 build.
+2. Improve discovery through the normal 1929 character picker. Preserve all existing ways to select a character.
+3. Keep careers playable across an election. ElectionResearch.txt in the project compares the January families to the June ministry. A 40-seat sample reflecting the result needs seven incoming members. Keep displaced families playable outside the voting roll. Avoid a forced party change or automatic player switch.
+4. Test a change to Labour government before adding party factions or another bill. Give ministers distinct powers and preserve the King's legal title.
 
 Defer substantial art work until language and event conflicts are addressed and a change of government works through a saved game.
 

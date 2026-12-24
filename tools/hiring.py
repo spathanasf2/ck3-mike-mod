@@ -11,7 +11,7 @@ IMPACT = {"03":40, "22":48, "23":68, "25":71, "26":7}
 
 def negotiation(panel):
     """One row of controls and an explanation, within the existing bill window."""
-    from .westminster_laws import ACT, CANCEL, select
+    from .westminster_laws import ACT, CANCEL, DEBATE, select, until
     offer = gui("hiring_offer", "IsValid")
     answer = gui("hiring_accept", "IsValid")
     panel.group(24, 520, 892, 61)
@@ -37,5 +37,11 @@ def negotiation(panel):
                when=both(idle,neg(ACT)),h=40)
     panel.text(10,0,868,"repeal_cost","Repeal ends authority for new spending. Existing work continues to expiry.",
                when=both(idle,ACT),h=40)
-    panel.text(10,37,871,"terms","A change of ministry ends unvoted offers and pledges. Lobbying costs are never refunded.",h=23,font=15)
+    first_week = both(gui("debate_first_week"), neg(ACT))
+    panel.text(10,37,871,"terms","A change of ministry ends unvoted offers and pledges. Lobbying costs are never refunded.",
+               h=23,font=15,when=neg(DEBATE))
+    panel.text(10,37,871,"reply_day","An AI premier answers a pending offer on "+until("debate_reply_day")+
+               ". A player can answer until the vote.",h=23,font=15,when=first_week)
+    panel.text(10,37,871,"final_week","The scheduled division will use your last commitments. A change of ministry cancels the debate.",
+               h=23,font=15,when=both(DEBATE,neg(first_week)))
     panel.end()

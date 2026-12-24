@@ -18,6 +18,10 @@ LAST = "GetVariableSystem.Exists('w20c_house_last')"
 REVIEW = "GetVariableSystem.Exists('w20c_house_review')"
 CANCEL = "GetVariableSystem.Clear('w20c_house_review')"
 BACK = "GetVariableSystem.Clear('w20c_house_last')"
+DEBATE = gui("debate_active")
+SCHEDULE = gui("debate_start","IsValid")
+CONFIRM = both(SCHEDULE,"GetVariableSystem.Exists('w20c_house_timetable')")
+DISMISS = "GetVariableSystem.Clear('w20c_house_timetable')"
 ACT = gui("act")
 WAIT = gui("bill_wait")
 HISTORY = both(LAST, gui("bill_record"))
@@ -60,7 +64,7 @@ def bindings(rows):
     crown("spent", "has_variable = w20c_paid_count")
     shown("premier", "w20c_parliament_premier_trigger = yes")
     shown("bill_ready", "w20c_bill_open_trigger = yes")
-    action("bill_call", "w20c_bill_open_trigger = yes", "w20c_bill_vote_effect = yes")
+    action("bill_call", "w20c_can_call_bill_trigger = yes", "w20c_bill_vote_effect = yes")
     action("order", "w20c_order_open_trigger = yes", "w20c_roads_order_effect = yes")
     for row in rows:
         seat = row["seat"]
@@ -164,10 +168,20 @@ def business(panel, rows):
     panel.loc("zero","0")
     panel.loc("promised_count",count("pledge_count"))
     panel.loc("paid_total",count("paid_count"))
-    panel.text(35,128,873,"target","PM + #P "+select(gui("promises"),"promised_count","zero")+
+    panel.text(35,127,609,"target","PM + #P "+select(gui("promises"),"promised_count","zero")+
                " pledged#!    •    "+select(gui("spent"),"paid_total","zero")+
-               " / 3 lobbied         Needs #high 17 Ayes#! and #high 4 Contents#! in the Lords",
-               h=34,font=18)
+               " / 3 lobbied     •     Needs #high 17 Ayes#! and #high 4 Contents#!",
+               h=34,font=16,when=neg(CONFIRM))
+    panel.button(657,127,249,"schedule","14-day debate","GetVariableSystem.Set('w20c_house_timetable','yes')",
+                 CANCEL,when=both(SCHEDULE,neg(CONFIRM)),
+                 tip="Review the timetable. A scheduled division gives members two weeks to decide.")
+    panel.text(35,127,530,"confirm_schedule","Vote automatically in 14 days? No early division or withdrawal.",
+               h=34,when=CONFIRM)
+    panel.button(574,127,206,"schedule_now","Start debate",gui("debate_start","Execute"),DISMISS,CANCEL,
+                 when=CONFIRM,valid=SCHEDULE,tip="Book the vote. A confidence challenge or change of ministry cancels it.")
+    panel.button(786,127,120,"schedule_back","Back",DISMISS,when=CONFIRM)
+    panel.text(646,127,258,"scheduled","#high Vote#!   "+until("debate_vote_day"),
+               h=34,align="right",when=DEBATE)
     panel.text(36,160,252,"members_hdr","#high Member of Parliament#!",h=29)
     panel.text(298,160,245,"chances_hdr","#high Aye base   /   Reason#!",h=29)
     panel.text(562,160,348,"pledge_hdr","#high Secure an Aye#!",h=29)
@@ -177,7 +191,9 @@ def business(panel, rows):
         lobby(panel, rows[int(idx)-1], 190 + i*41)
     hiring.negotiation(panel)
     panel.group(24,583,892,50,dark=True)
-    ready = gui("bill_ready")
+    ready = both(gui("bill_ready"),neg(DEBATE),neg(CONFIRM))
+    panel.text(12,0,660,"pm_wait","Debate in progress. Pledges and negotiations remain open.",
+               h=50,when=both(gui("premier"),DEBATE))
     panel.button(10,8,210,"review_law","Review division","GetVariableSystem.Set('w20c_house_review','yes')",
                  when=both(ready,neg(REVIEW)))
     panel.text(237,0,440,"law_term","One vote a year. Supply is separate.",h=50,when=both(ready,neg(REVIEW)))
@@ -199,12 +215,12 @@ def business(panel, rows):
                      tip="Bind your seat for the next roads division. The commitment ends if the ministry changes.")
         panel.text(12,0,640,"voted_"+vote,"Your vote   •   #high "+caption+"#!    Locked for this division.",when=committed,h=50)
     panel.text(320,0,344,"bind","Commit your seat for this division.",when=free,h=50)
-    panel.text(12,0,650,"law_reader","Only the Prime Minister can negotiate and call the division.",
+    panel.text(12,0,650,"law_reader","Only the Prime Minister can call an immediate division.",
                when=both(neg(gui("premier")),neg(gui("pending")),neg(free),neg(aye),neg(no)),h=50)
     panel.text(12,0,650,"law_dispute","Settle the challenge on the Confidence tab before proceeding.",
                when=both(gui("pending"),neg(aye),neg(no)),h=50)
     panel.button(681,8,201,"previous_law","Last division","GetVariableSystem.Set('w20c_house_last','yes')",
-                 CANCEL,when=gui("bill_record"))
+                 CANCEL,DISMISS,when=gui("bill_record"))
     panel.end()
 
 

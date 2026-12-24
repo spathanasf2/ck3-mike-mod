@@ -1,4 +1,41 @@
-﻿0.1.24   •   MacDonald can bargain over Middlesex jobs.
+﻿0.1.25   •   Play a Roads debate from the opposition benches.
+
+Try Ramsay MacDonald, seat 22, in the 1929 Parliament shortcuts.
+
+1. Open Westminster → Roads. Offer local hiring, then choose No to bind
+   your seat. Pick 14-day debate and Back. There should be no date yet.
+2. Choose 14-day debate → Start debate. Save in a new slot. Reload and
+   compare the date on the Cabinet page with the date under Roads.
+3. Let eight days pass. Baldwin should have accepted if the Crown had
+   at least 25 gold at the seven-day mark. Your No should stand.
+4. Go past the division date. Inspect the Houses and seat 22. Check
+   that you are still MacDonald. Passage alone should spend no money.
+5. As Baldwin in a fresh game, try the same timetable. Change one
+   pledge during debate. The immediate division should be unavailable.
+
+Also check Assembly → Laws → Public accounts. This is the separate
+Silk & Silver view. Tell us if you can propose a law as Baldwin and
+see who supports it. The on-screen checks are still open.
+
+In isolated CK3 runs, MacDonald scheduled the vote and kept his No
+through Baldwin's acceptance and the division. The player stayed
+MacDonald with Silk & Silver both on and off. An observer run with
+fixed votes recovered a live debate after CK3's startup reload,
+passed 17 to 15 and 4 to 3 and left the first order unpaid.
+
+A controlled supply defeat cancelled the schedule. A tied confidence
+vote saved Baldwin. His new debate ignored the first reply and vote
+dates, and he accepted the offer himself in week two. In another
+game Chamberlain took office, declined the offer and brought only
+the new bill to a vote. Both campaign starts passed the separate
+Crown succession checks.
+
+These are scripted tests with normal AI activity disabled. The
+scheduled reply runs from our own ministry rule. Manual saves,
+graphics, native Assembly access and long campaigns need playtests.
+
+Earlier checkpoint
+0.1.24   •   MacDonald can bargain over Middlesex jobs.
 
 Try this as Stanley Baldwin in a fresh 1929 game.
 

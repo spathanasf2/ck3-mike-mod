@@ -141,9 +141,10 @@ class Window:
         self.button(508, 15, 105, "tab_supply", "Supply", SWITCH, RESET, LEAVE_LAWS)
         self.button(619, 15, 142, "tab_confidence", "Confidence",
                     "GetVariableSystem.Set('w20c_house_motion','yes')", RESET, LEAVE_LAWS)
-        self.button(767, 15, 103, "tab_laws", "Laws", SWITCH, RESET,
+        self.button(767, 15, 103, "tab_laws", "Roads", SWITCH, RESET,
                     "GetVariableSystem.Clear('w20c_house_last')",
                     "GetVariableSystem.Clear('w20c_house_review')",
+                    "GetVariableSystem.Clear('w20c_house_timetable')",
                     "GetVariableSystem.Set('w20c_house_laws','yes')",
                     tip="Examine the Road Improvement Bill, seek pledges and issue orders.")
         self.group(0,0,940,648,neg(LAWS))

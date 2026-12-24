@@ -207,7 +207,7 @@ w20c_bill_return_effect = {
 # Character scope. Recheck the sponsoring executive and the annual interval.
 w20c_bill_vote_effect = {
 	if = {
-		limit = { w20c_bill_open_trigger = yes }
+		limit = { w20c_can_call_bill_trigger = yes }
 		w20c_parliament_ministry_effect = yes
 		save_scope_value_as = { name = w20c_bill_preparation value = 0 }
 		if = {

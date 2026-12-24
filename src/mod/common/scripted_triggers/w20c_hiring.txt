@@ -11,6 +11,15 @@ w20c_can_offer_hiring_trigger = {
 	game_start_date = 1929.1.1
 	exists = character:1300000358
 	character:1300000358 ?= { w20c_hiring_macdonald_trigger = yes }
+	# The AI has one opportunity to reply, on day seven. A human premier
+	# may still negotiate until the division.
+	trigger_if = {
+		limit = {
+			w20c_debate_active_trigger = yes
+			title:e_britannia = { var:w20c_debate_premier ?= { is_ai = yes } }
+		}
+		w20c_debate_first_week_trigger = yes
+	}
 	title:e_britannia = {
 		NOT = { has_variable = w20c_roads_act }
 		NOT = { has_variable = w20c_hiring_offer }

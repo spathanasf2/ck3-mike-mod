@@ -1,5 +1,15 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.25 — 24 December 2026
+
+- Added a 14-day Roads timetable for the Prime Minister or, under a
+  computer premier, a member of either House. A human premier retains
+  the immediate division while no timetable is active.
+- Show the planned date and the eventual result on the Cabinet page.
+  The government can answer MacDonald's proposal during debate.
+- A confidence challenge or ministry change cancels a scheduled vote.
+  Old callbacks cannot interrupt a later debate.
+
 0.1.24 — 24 December 2026
 
 - Added one opposition proposal on the Road Improvement Bill. The premier

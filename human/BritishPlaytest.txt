@@ -1,4 +1,24 @@
-﻿British realm playtest • 0.1.24
+﻿British realm playtest • 0.1.25
+
+Try Ramsay MacDonald, seat 22, in the 1929 Parliament shortcuts.
+
+1. Open Westminster → Roads. Offer local hiring, then choose No to bind
+   your seat. Pick 14-day debate and Back. There should be no date yet.
+2. Choose 14-day debate → Start debate. Save in a new slot. Reload and
+   compare the date on the Cabinet page with the date under Roads.
+3. Let eight days pass. Baldwin should have accepted if the Crown had
+   at least 25 gold at the seven-day mark. Your No should stand.
+4. Go past the division date. Inspect the Houses and seat 22. Check
+   that you are still MacDonald. Passage alone should spend no money.
+5. As Baldwin in a fresh game, try the same timetable. Change one
+   pledge during debate. The immediate division should be unavailable.
+
+Also check Assembly → Laws → Public accounts. This is the separate
+Silk & Silver view. Tell us if you can propose a law as Baldwin and
+see who supports it. The on-screen checks are still open.
+
+Earlier checks
+British realm playtest • 0.1.24
 
 Try this as Stanley Baldwin in a fresh 1929 game.
 

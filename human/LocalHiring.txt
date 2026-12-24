@@ -1,4 +1,4 @@
-LOCAL HIRING IN MIDDLESEX
+﻿LOCAL HIRING IN MIDDLESEX
 
 In the 1929 start, open Westminster and choose Roads. Before Parliament
 passes the Road Improvement Bill, Ramsay MacDonald can ask the government
@@ -14,8 +14,9 @@ MacDonald, you can bring his proposal forward yourself. He must still be
 eligible to sit for Aberavon.
 
 The Prime Minister can accept or reject the offer once. Calling the
-division without answering leaves the clause out. Only the Prime Minister
-can call that vote. If a confidence challenge is pending, settle it first.
+division without answering leaves the clause out. As MacDonald you can
+schedule a debate under a computer premier. Offer the clause before the
+seven-day reply date. See Debate.txt. Settle a confidence challenge first.
 A new ministry ends the negotiation, including an agreement still awaiting
 a vote. The new Prime Minister can seek a fresh offer on an open bill.
 

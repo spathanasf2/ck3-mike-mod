@@ -1,0 +1,79 @@
+﻿# Character scope. Only an explicit player request creates these timers.
+w20c_start_debate_effect = {
+	if = {
+		limit = { w20c_can_start_debate_trigger = yes }
+		w20c_schedule_division_effect = yes
+	}
+}
+
+# Keep every eligibility and timing check on the scheduler. Its only
+# campaign caller is the player action above.
+w20c_schedule_division_effect = {
+	if = {
+		limit = { w20c_can_schedule_division_trigger = yes }
+		w20c_parliament_ministry_effect = yes
+		scope:proposer ?= {
+			if = {
+				limit = { w20c_debate_leader_trigger = yes }
+				title:e_britannia = {
+					w20c_end_debate_effect = yes
+					if = {
+						limit = { has_variable = w20c_debate_sequence }
+						change_variable = { name = w20c_debate_sequence add = 1 }
+					}
+					else = { set_variable = { name = w20c_debate_sequence value = 1 } }
+					save_scope_value_as = { name = w20c_debate_session value = var:w20c_debate_sequence }
+					# Give the final event its full day. If it is lost, the lock
+					# expires the following day without starting a division.
+					set_variable = { name = w20c_debate_id value = scope:w20c_debate_session days = 15 }
+					set_variable = { name = w20c_debate_premier value = scope:proposer days = 15 }
+					if = {
+						limit = { has_variable = w20c_ministry_term }
+						set_variable = { name = w20c_debate_term value = var:w20c_ministry_term days = 15 }
+					}
+					else = { set_variable = { name = w20c_debate_term value = 1 days = 15 } }
+					set_variable = { name = w20c_debate_reply_day value = 1 days = 7 }
+					set_variable = { name = w20c_debate_vote_day value = 1 days = 14 }
+					holder = { trigger_event = { id = w20cdebate.3 days = 1 } }
+				}
+				# Schedule independently so the division never depends on an AI reply.
+				trigger_event = { id = w20cdebate.1 days = 7 }
+				trigger_event = { id = w20cdebate.2 days = 14 }
+			}
+		}
+	}
+}
+
+# Title scope. Ordinary commitments retain their existing expiry rules.
+# Never reset the sequence number when a debate ends.
+w20c_end_debate_effect = {
+	if = { limit = { has_variable = w20c_debate_id } remove_variable = w20c_debate_id }
+	if = { limit = { has_variable = w20c_debate_term } remove_variable = w20c_debate_term }
+	if = { limit = { has_variable = w20c_debate_premier } remove_variable = w20c_debate_premier }
+	if = { limit = { has_variable = w20c_debate_reply_day } remove_variable = w20c_debate_reply_day }
+	if = { limit = { has_variable = w20c_debate_vote_day } remove_variable = w20c_debate_vote_day }
+}
+
+# Character scope, checked on day seven. The player always answers in person.
+w20c_debate_reply_effect = {
+	if = {
+		limit = {
+			is_ai = yes
+			w20c_debate_recipient_trigger = yes
+			w20c_debate_active_trigger = yes
+			title:e_britannia = {
+				NOT = { has_variable = w20c_roads_act }
+				has_variable = w20c_hiring_offer
+				var:w20c_hiring_offer = 1
+			}
+		}
+		if = {
+			limit = {
+				this = character:1300000373
+				title:e_britannia.holder = { gold >= 25 }
+			}
+			title:e_britannia = { set_variable = { name = w20c_hiring_offer value = 2 } }
+		}
+		else = { title:e_britannia = { set_variable = { name = w20c_hiring_offer value = 3 } } }
+	}
+}

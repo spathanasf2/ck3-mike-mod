@@ -1,0 +1,108 @@
+﻿THE 1929 ELECTION AND CHANGE OF MINISTRY
+Design proposal for the British pilot
+
+The historical sequence
+
+30 May    Britain voted. Labour won 287 of 615 seats, Conservatives
+          260, Liberals 59 and others 9. No party reached 308. The
+          Commons Library counts the Speaker with his former party.
+4 June    Stanley Baldwin resigned.
+5 June    George V asked Ramsay MacDonald to form a government.
+7 June    The new minority ministry was announced.
+25 June   The Commons met and chose Edward FitzRoy again as Speaker.
+
+Separate the election result from the King's appointment. MacDonald
+could take office without winning a Commons division first. A player
+leading his minority government would still need support on supply.
+
+Who could serve in the six positions?
+
+January portfolio         June minister           January roster
+Prime Minister            Ramsay MacDonald       22
+Exchequer                 Philip Snowden         26
+Foreign Office            Arthur Henderson       23
+Home Office               J. R. Clynes           absent, Manchester Platting
+Admiralty                 A. V. Alexander        absent, Sheffield Hillsborough
+Health                    Arthur Greenwood       absent, Nelson and Colne
+
+For the same six offices, add the three missing MPs. If the original
+40 people must stay, change the three portfolios and their effects.
+J. H. Thomas (29) was Lord Privy Seal, George Lansbury (25) was First
+Commissioner of Works and Margaret Bondfield (28) was Minister of
+Labour. Lord Parmoor (39) was Lord President of the Council. Keep his
+vote in the Lords. Mosley (27) held the Duchy of Lancaster outside
+Cabinet. Attlee (24) had no place in the June Cabinet.
+
+Keeping a 40-member Parliament
+
+For a historical snapshot, allocate 15 Labour, 14 Conservative and
+3 Liberal voting MPs, plus FitzRoy and the same 7 peers. This rounds
+the three main parties to 32 votes and leaves small groups unsampled.
+With the existing tie rule, 15 Labour Ayes need two more to reach 17.
+
+Update Chamberlain (02) to Birmingham Edgbaston and MacDonald (22)
+to Seaham. Four January Conservatives were out by the first sitting.
+
+10  Oswestry returned Bertie Leighton. Bridgeman became a viscount
+    on 18 June. Leave the additional peer outside the seven.
+16  Frederick Riley defeated Macmillan in Stockton-on-Tees.
+17  Two-member Oldham returned Gordon Lang and James Wilson. Cooper lost.
+21  Joseph Alpass took Bristol Central from Inskip.
+
+Joynson-Hicks (07) held Twickenham until 5 July. Ferguson won the
+8 August by-election. Parliament's election page 13009 gives Ferguson's
+August figures under May. Follow the dated Hansard record here.
+
+One possible new sample adds Riley, Lang, Wilson, Alpass and the three
+missing Labour ministers. Rotate three more Conservatives out of the
+sample to make room. Mark them as unrepresented and preserve their
+actual results. Slot numbers identify places in the sample, so a new
+occupant can represent a different constituency.
+
+What fits in one milestone?
+
+Prefer a dated historical scenario first. Keep 40 active family heads
+in the new sample. A separate start lets the January cast stay playable
+without forcing anyone to switch characters. An election during play
+would need seven incoming families and continued play for the outgoing
+ones. If the cap covers all families, the two casts cannot coexist.
+
+For an unchanged cast, offer an explicitly fictional transfer of office
+using the alternate portfolios above. Keeping the January votes leaves
+Labour with eight MPs and a steep challenge on confidence. Defer a
+procedural election until seat eligibility, opposition play, government
+formation and save continuity work together. On a transfer clear pending
+pledges and votes, preserve enacted laws and spending deadlines, and
+check that the new premier, council and confidence rules agree on reload.
+
+Evidence
+
+UK Parliament, poll date and constituency results. Commons Library,
+House of Commons Trends, table 19 and note 1, for the national totals.
+https://api.parliament.uk/uk-general-elections/general-elections/25
+https://researchbriefings.files.parliament.uk/documents/RP13-48/RP13-48.pdf#page=36
+
+Historic Hansard, dates of office and the first sitting.
+https://api.parliament.uk/historic-hansard/people/mr-stanley-baldwin/index.html
+https://api.parliament.uk/historic-hansard/people/mr-ramsay-macdonald/index.html
+https://hansard.parliament.uk/Commons/1929-06-25/debates/26e685bd-d7a6-4f2b-bc67-22eff779b61c/HouseOfCommons
+
+British Official Wireless, 7 June, printed in the Christchurch Star,
+8 June 1929, p. 2. The announcement distinguishes Cabinet appointments
+from other ministers. London Gazette, 21 June, p. 4106, records the
+8 June patents for Thomas and Snowden. Hansard confirms the three gaps.
+https://paperspast.natlib.govt.nz/newspapers/TS19290608.2.32
+https://www.thegazette.co.uk/London/issue/33508/page/4106/data.pdf
+https://api.parliament.uk/historic-hansard/people/mr-john-clynes/index.html
+https://api.parliament.uk/historic-hansard/people/mr-albert-alexander/index.html
+https://api.parliament.uk/historic-hansard/people/mr-arthur-greenwood/index.html
+
+Parliamentary returns, peerage notice and the Twickenham discrepancy.
+https://api.parliament.uk/uk-general-elections/elections/12521
+https://api.parliament.uk/uk-general-elections/elections/12934
+https://api.parliament.uk/uk-general-elections/elections/12982
+https://www.thegazette.co.uk/London/issue/33508/page/4113/data.pdf
+https://www.thegazette.co.uk/London/issue/33508/page/4118/data.pdf
+https://api.parliament.uk/historic-hansard/constituencies/bristol-central
+https://api.parliament.uk/historic-hansard/constituencies/twickenham
+https://paperspast.natlib.govt.nz/newspapers/ESD19290810.2.87

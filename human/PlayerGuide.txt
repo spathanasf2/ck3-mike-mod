@@ -1,4 +1,4 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.24
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.25
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
 
 Start a fresh 1929 test campaign. Open Westminster at the bottom of
@@ -11,14 +11,21 @@ INSTALL ON WINDOWS
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.24.mod and
-   mod\20th_Century_Wars_0.1.24\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.24 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.1.25.mod and
+   mod\20th_Century_Wars_0.1.25\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.1.25 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
+
+THE OPPOSITION • 1929
+Play Ramsay MacDonald and open Westminster → Roads. Choose Offer local
+hiring, then 14-day debate → Start debate. Check the Cabinet page for
+the division date. Decide whether to vote Aye or No before the deadline.
+An AI Baldwin answers on day seven. The division is due on day fourteen.
+See Debate.txt for conditions, including the Speaker and the Lords.
 
 THE ROAD IMPROVEMENT BILL • 1929
 1. Start as Stanley Baldwin on Europe Rulers 9. Open Westminster at the
-   bottom of the map and choose Roads. Only the premier can call this vote.
+   bottom of the map and choose Roads. The premier can call an immediate vote.
 2. Compare the named MPs. The percentages are starting chances. Lobby
    spends 10 personal prestige to guarantee an Aye, up to three times
    per bill. Use hook spends your usable CK3 hook on the selected MP.
