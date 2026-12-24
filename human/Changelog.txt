@@ -1,5 +1,13 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.32 — 24 December 2026
+
+- Removed 836 rejected historical court appointments from the packaged
+  history. Preserved the source, family links, other commands in the
+  same dated entries and the original line numbers.
+- Both years still use a single release. The Compare shortcuts select a
+  player or open the normal picker. The June election is optional.
+
 0.1.31 — 24 December 2026
 
 - The 1929 ministry papers report a growing county tax protest against

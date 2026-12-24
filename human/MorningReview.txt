@@ -1,4 +1,66 @@
-﻿0.1.31   •   Read Cabinet reports on tax protests and local outbreaks.
+﻿0.1.32   •   One Westminster build to playtest across the January and June governments.
+
+What changed since 0.1.26
+
+• An optional historical handover replaces seven families on 5 June.
+  The roll stays at 40. Baldwin can continue from the opposition.
+• Members can book a sitting, commit a vote or call in a hook.
+• Families shows positions under each portrait. A live Assembly vote
+  takes priority. The Crown and current members have the shortcut.
+• Ministry details can flag tax protests and outbreaks in Middlesex.
+
+START HERE   •   Fresh 1929 game, no earlier saves needed
+
+Choose 0.1.32 - Stanley Baldwin 1929 in releases\Compare. For the normal
+picker use 0.1.32 - Choose a Character, then 1929 → Westminster. Those
+two shortcuts and all member starts open the same version. Use a fresh
+save name at every checkpoint. Keep the older campaigns separate.
+
+1   Does the native window work?
+    Open Westminster → Overview → Public accounts with Silk & Silver.
+    If it shows Decrees, choose Laws. Look for the select committee.
+    Can Baldwin propose it? During a vote, try Live vote, then Families
+    → Interactions. Check whether CK3 lets a sitting MP vote. Record
+    the exact tab, character and tooltip if a control is missing.
+
+2   Can you follow an individual?
+    On Families, open 21–30. Switch between Roads, Supply and Confidence.
+    The ten portraits should stay put. Compare a vote to the register.
+    An asterisk marks a hook. A personal choice should be protected.
+    Without Silk & Silver, start here. The native laws need the DLC.
+
+3   Can you keep a career through the election?
+    Settle any open vote. Before 5 June, choose Election → Review
+    transfer and schedule it. Save under a new name on 4 June, reload
+    and continue to 6 June. If delayed, check Election again. George V
+    should keep Britannia. MacDonald chairs the Cabinet and you still
+    play Baldwin. Check seats 10–12 and 22. Save again under a new
+    name, reload and compare. Switch Character should still open.
+
+4   Optional second career
+    Start as MacDonald from the Parliament folder. In January, choose
+    Supply → No. Book the 25-gold vote. Save, reload and pass a week.
+    Does your No count? A Commons defeat brings up Confidence. On that
+    question an Aye removes the ministry. The Speaker breaks ties.
+
+Leave comments in human\PlaytestNotes.txt or begin a new line with >>
+in a guide. Useful details are the build, date, character, UI scale,
+exact tooltip and what changed after loading.
+
+The 1901 and 1929 startup and succession reports matched the previous
+release for every gameplay field. Each run covered all 95 British
+county relationships. One category of engine errors fell from 836 to
+zero per start. The source history stays unchanged. Existing warnings
+about family heraldry, some older relationships, placeholder holders
+and missing bookmark portraits remain.
+
+These checks used separate disposable campaigns. Headless tests do
+not show whether the native window is usable or whether a player save
+retains the same screen and controls. Do the screen check before adding
+a new bill or expanding the election to another term.
+
+Earlier checkpoint
+0.1.31   •   Read Cabinet reports on tax protests and local outbreaks.
 
 Open Westminster → Supply → Ministry details. On a quiet day neither
 report should appear. During a Middlesex outbreak look for the local

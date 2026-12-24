@@ -1,10 +1,12 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.31
+Document version 0.1.32
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
 CURRENT STATUS — 24 December 2026
+0.1.32 One Westminster build to playtest across the January and June governments.
+
 0.1.31 Read Cabinet reports on tax protests and local outbreaks.
 
 0.1.30 Read the division from the family portraits.
@@ -79,7 +81,7 @@ Release checks before expansion
 Test a Commons defeat, a Lords rejection, passage and a real order. Check saved pledges before a vote and the record afterwards. Then check supply defeat, confidence, handover and character choice. Automated internal reloads and named player saves are distinct checks. Fix losses of state before adding a second subject.
 
 Current priorities
-1. Test the native Assembly from Baldwin and a family seat. Check the journey back to Westminster and manual reloads of the timed debate. Review the language of illness and revolt events. The historical pandemic flag and Cabinet authority are already in the January 1929 build.
+1. Test the native Assembly from Baldwin and a family seat. Check the journey back to Westminster and manual reloads of the timed debate. Check the new local notices against any conflicting illness or revolt event. The historical pandemic flag and Cabinet authority are in place. Record the title and exact wording of any remaining clash.
 2. Check the six Westminster cards on screen and capture the missing portraits. Preserve the ordinary picker and Switch Character.
 3. Check manual saves around the 5 June transfer. Compare the old register and current families. Check outgoing and incoming careers. The election is optional. See Election.txt.
 4. Test family votes in both Houses. Check whether a member can put pressure on other MPs without overriding earlier commitments. Explore Liberal support for a minority government.

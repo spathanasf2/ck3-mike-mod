@@ -101,3 +101,22 @@ conditions during a regular playtest. The old government remains in
 Run the comparison from the project folder after building the ZIP.
 python -m tools.authority_probe --game "$game"
 The variable $game should contain the path to CK3's game folder.
+
+5. Local reports in 0.1.31
+
+Westminster checks for a British county protest above 50 discontent
+before a faction war, and for an affected holding in British Middlesex.
+Both checks read live conditions. See CabinetPapers.txt. A foreign
+outbreak did not trigger the notice in two disposable 1929 campaigns.
+The historical Black Death safeguard and ordinary illnesses are intact.
+The campaign can still show medieval wording in shared CK3 events.
+Capture the title and first sentence of a specific clash for review.
+
+6. History cleanup in 0.1.32
+
+Each start reported 836 identical rejected employer assignments, from
+1477 to 1901. The release builder matches the exact audited source file
+before blanking those commands. 282 dated entries included other
+commands, which remain. A different source file is packaged as written
+until the two-start audit is repeated. Nothing in this cleanup changes
+who holds a parliamentary seat or chooses an office.

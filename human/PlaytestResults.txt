@@ -1,4 +1,18 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.31  |  24 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.32  |  24 December 2026
+The 1901 and 1929 startup and succession reports matched the previous
+release for every gameplay field. Each run covered all 95 British
+county relationships. One category of engine errors fell from 836 to
+zero per start. The source history stays unchanged. Existing warnings
+about family heraldry, some older relationships, placeholder holders
+and missing bookmark portraits remain.
+
+These checks used separate disposable campaigns. Headless tests do
+not show whether the native window is usable or whether a player save
+retains the same screen and controls. Do the screen check before adding
+a new bill or expanding the election to another term.
+
+Previous checkpoint
+THE WARS OF THE 20TH CENTURY  |  0.1.31  |  24 December 2026
 The CK3 test created a temporary county faction against George V.
 Discontent at 50 produced no notice. Raising it to 51 triggered a tax
 warning and lowering it to 50 cleared it. An outbreak in Paris did

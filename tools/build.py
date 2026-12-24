@@ -6,7 +6,7 @@ import re
 import tempfile
 import zipfile
 
-from . import bookmarks, markers, names, westminster
+from . import bookmarks, legacy, markers, names, westminster
 from .script import blocks, read, scalar
 from .validate import HUMAN, ROOT, SOURCE, RANK, check
 
@@ -56,7 +56,8 @@ def content():
     for p in sorted(MOD.rglob("*")):
         if p.is_file() and p.suffix in {".txt", ".mod", ".dds", ".yml"}:
             key = p.relative_to(MOD).as_posix()
-            yield key, generated[key].encode("utf-8-sig") if key in generated else p.read_bytes()
+            data = generated[key].encode("utf-8-sig") if key in generated else p.read_bytes()
+            yield key, legacy.render(data) if key == legacy.HISTORY else data
     yield "localization/english/w20c_names_l_english.yml", labels.encode("utf-8-sig")
     yield from bookmarks.shared_backgrounds(MOD)
     yield from markers.generate(MOD)
