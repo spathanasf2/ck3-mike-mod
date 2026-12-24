@@ -13,10 +13,14 @@ Unmarked edits to the listed guides appear in the next ZIP. This index
 and new files you create here stay out of the ZIP. Comments remain in
 the shared project, including its Git history.
 
-For this round, start with [the three roadmap questions](WarMaster.txt),
-[confidence votes](Parliament.txt) and [the royal train](RoyalStanding.txt).
-Those guides start with the latest changes. For a quick comparison, open
-[the local shortcuts](../releases/Compare) and choose a 0.1.18 start. The 0.1.17 shortcuts still work.
+For 0.1.19, open [the local shortcuts](../releases/Compare). Choose
+**Stanley Baldwin 1929** for a quick start or **Choose a Character** for
+CK3's main menu and the normal New Game picker. Both use the same profile.
+The earlier shortcuts remain available.
+
+Try [leaving office](BritishPlaytest.txt) and review [the roadmap](WarMaster.txt).
+Check [the results](PlaytestResults.txt) for the native Assembly experiment.
+Text saved in this project can enter GitHub source backups. Keep private details out of tracked files.
 
 ## What to review
 

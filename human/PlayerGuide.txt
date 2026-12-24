@@ -1,4 +1,4 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.18
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.19
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
 
 Start a fresh test campaign. The new decisions are under Decisions → Realm.
@@ -9,16 +9,34 @@ INSTALL ON WINDOWS
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.18.mod and
-   mod\20th_Century_Wars_0.1.18\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.18 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.1.19.mod and
+   mod\20th_Century_Wars_0.1.19\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.1.19 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
 
-QUICK PLAYTEST
+PLAY AS PRIME MINISTER • 1929
+1. Choose 1 January 1929 → Europe Rulers 9 → Stanley Baldwin. Use a
+   fresh, non-Ironman game with Roads to Power. The administrative
+   family title is Baldwin's personal base. George V remains sovereign.
+2. Go to Decisions → Realm → Open the British Parliament. Ask for 25
+   or 75 gold. Britain keeps one supply record. The Crown takes the
+   reward or penalty, and the premier's personal balance stays separate.
+3. For the quickest test of leaving office, before a bill choose
+   Consider offering my resignation. You can cancel. Confirm and
+   check that you are still Baldwin while Chamberlain leads the ministry.
+4. Reopen Westminster. You can review the records as a backbencher.
+   Only the current premier and the Crown can run government business.
+   Use CK3's Switch Character if you want a different character.
+
+The first handover is within the Conservative Party. General elections
+and opposition leadership are planned. Westminster still uses a decision
+and events. Royal tours remain exclusive to the sovereign.
+
+CROWN AND DUBLIN PLAYTEST
 Start as Victoria on 1 January 1901 (Europe Rulers 7) or George V on
 1 January 1929 (Europe Rulers 4). For the Dublin start, choose
 William T Cosgrave in Europe Rulers 10, 1929. Use a fresh non-Ironman
-campaign. Only the British sovereign can open Westminster.
+campaign. Cosgrave cannot open Westminster.
 
 1. Check the vassal limit. Victoria should have 58 counting toward 60
    and George 55. In 1929 Cosgrave controls Dublin, with Ulster outside

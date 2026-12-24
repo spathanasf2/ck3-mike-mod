@@ -1,5 +1,12 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.19 — 23 December 2026
+
+- Enabled the 1929 premier to direct Westminster as Stanley Baldwin, or Neville Chamberlain after a handover. The Crown's finances and annual supply record remain shared.
+- Added a confirmed voluntary resignation. Losing confidence or resigning preserves the outgoing character, personal family title and access to the records. The player decides whether to switch.
+- Kept the regular CK3 character picker and switch rules intact. The 1929 Europe Rulers 9 description now points to Baldwin.
+- Tested a native Assembly on a separate experimental government. The 40 markers produced zero native seats. The released version retains the working scripted Parliament.
+
 0.1.18 — 23 December 2026
 
 - Let the Commons challenge the ministry after refusing supply. Adjourn, call a vote or accept the resignation. A 16–16 tie keeps the ministry. The Lords have no say on confidence.

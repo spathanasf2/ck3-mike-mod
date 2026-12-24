@@ -9,15 +9,78 @@ w20c_parliament_crown_trigger = {
 	has_government = feudal_government
 }
 
+# The 1929 political roles follow the existing people rather than the family
+# titles they start with. A successor to a family title cannot inherit office.
+w20c_parliament_conservative_trigger = {
+	game_start_date = 1929.1.1
+	OR = {
+		this = character:1300000373 # Stanley Baldwin
+		this = character:1300000339 # Neville Chamberlain
+	}
+	exists = title:e_britannia.holder
+	title:e_britannia.holder ?= { w20c_parliament_crown_trigger = yes }
+	w20c_parliament_member_trigger = yes
+}
+
+w20c_parliament_premier_trigger = {
+	w20c_parliament_conservative_trigger = yes
+	trigger_if = {
+		limit = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
+		this = character:1300000339
+	}
+	trigger_else = { this = character:1300000373 }
+}
+
+w20c_parliament_backbench_trigger = {
+	w20c_parliament_conservative_trigger = yes
+	w20c_parliament_premier_trigger = no
+}
+
+w20c_parliament_reader_trigger = {
+	OR = {
+		w20c_parliament_crown_trigger = yes
+		w20c_parliament_conservative_trigger = yes
+	}
+}
+
+w20c_parliament_executive_trigger = {
+	OR = {
+		w20c_parliament_crown_trigger = yes
+		w20c_parliament_premier_trigger = yes
+	}
+}
+
 w20c_parliament_open_trigger = {
-	w20c_parliament_crown_trigger = yes
+	w20c_parliament_executive_trigger = yes
 	NOT = { title:e_britannia = { has_variable = w20c_supply_closed } }
 	NOT = { title:e_britannia = { has_variable = w20c_confidence_pending } }
 }
 
 w20c_parliament_challenge_trigger = {
-	w20c_parliament_crown_trigger = yes
+	w20c_parliament_executive_trigger = yes
 	title:e_britannia = { has_variable = w20c_confidence_pending }
+}
+
+# A contested ministry must settle its confidence motion. The voluntary
+# departure below is a separate, once-per-year route for a sitting PM.
+w20c_parliament_can_step_down_trigger = {
+	w20c_parliament_premier_trigger = yes
+	title:e_britannia = {
+		NOT = { has_variable = w20c_confidence_pending }
+		NOT = { has_variable = w20c_resignation_closed }
+	}
+}
+
+# Confirmation captures the term even if the first bill has yet to be heard.
+w20c_parliament_same_term_trigger = {
+	exists = scope:w20c_departure_term
+	title:e_britannia = {
+		trigger_if = {
+			limit = { has_variable = w20c_ministry_term }
+			var:w20c_ministry_term = scope:w20c_departure_term
+		}
+		trigger_else = { scope:w20c_departure_term = 1 }
+	}
 }
 
 # Title scope. Only the opening Unionist leadership governs from the Lords.

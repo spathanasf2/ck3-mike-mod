@@ -1,9 +1,31 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • SUPPLY AND CONFIDENCE • 0.1.18
+WESTMINSTER • THE PRIME MINISTER • 0.1.19
+
+One ministry, two playable Conservatives
+
+On 1 January 1929 choose Stanley Baldwin in Europe Rulers 9. His personal family title makes him playable with Roads to Power. Open Decisions → Realm → Open the British Parliament. The King remains in London with his own heir and retains control of royal tours. A change of ministry does not transfer anyone's family title or player control.
+
+Role                         What you can do
+George V or his successor    Ask for supply, settle challenges, review the records and arrange royal tours.
+Sitting Prime Minister       Seek supply, settle challenges, consult the records and offer a resignation.
+Other Conservative           Inspect the current ministry and past divisions. No authority to spend.
+
+Baldwin and Neville Chamberlain are the two eligible premiers in this first 1929 trial. They share the Crown's record and annual deadline. Winning a vote pays the Crown. A failed grant costs the sovereign prestige. Switching characters provides no additional grant. The 1901 start retains the original Crown controls.
+
+Leaving office
+
+Choose Consider offering my resignation and review the proposed successor. Cancel to stay in office or confirm to return to the back benches. Another voluntary resignation is unavailable for a year after a change of ministry. A confidence challenge still takes priority. If a Commons defeat is unresolved, use its proceedings to resign or put the question to MPs.
+
+The same Conservative majority holds office after the handover. The displaced premier remains a playable MP. In a future election a party that loses power can move into opposition. Losing an office must never cause an automatic player switch. Ordinary CK3 death and family succession are separate.
+
+Where is the Assembly window?
+
+This version still uses decisions and events. The trial measured whether Silk & Silver could seat 40 people under an experimental hereditary government. CK3 accepted the laws but returned zero native members. The stock republic comparison did return members. The trial stays in the development tools. A dedicated Westminster screen with individual Ayes, Noes and political negotiation is the next design goal.
+
 
 If the Commons refuses supply
 
-Open the challenge from the division result or return through Open the British Parliament. The bill still costs 25 prestige and pays nothing. You can adjourn without paying again. An unresolved challenge blocks the next supply bill even after the date shown.
+Open the challenge from the division result or return through Open the British Parliament. The defeated bill costs the sovereign 25 prestige and pays nothing. You can adjourn without paying again. An unresolved challenge blocks the next supply bill even after the date shown.
 
 • Let the Commons divide. The motion says the House has NO confidence in the ministry. Seventeen Ayes bring it down. At 16–16 the Speaker votes No and the ministry survives. The seven peers have no vote here.
 • Accept the ministry's resignation. The majority changes its leader immediately without another division.
@@ -40,7 +62,7 @@ Would you risk losing 25 prestige for a chance at 75 gold, or would you take the
 
 Playing as Britain
 
-Start on 1 January 1901 or 1 January 1929 as the independent British sovereign. Open Decisions → Realm → Open the British Parliament. The decision also works for a successor whose primary title remains e_britannia under feudal government. Other rulers and the AI do not initiate this vote.
+Start on 1 January 1901 or 1 January 1929 as the independent British sovereign. Open Decisions → Realm → Open the British Parliament. The decision also works for a successor whose primary title remains e_britannia under feudal government. In 1929 the sitting playable premier can also initiate the vote. The AI does not initiate it.
 
 Read the balance in the Commons and the Lords. Ask the ministry to seek 25 gold in ordinary supply or press for 75 gold at greater risk. A defeat costs 25 prestige and releases no gold. A successful bill pays the requested amount once. Closing the session without a division costs nothing. Reopen the decision to read the last vote, including support on each bench.
 
@@ -109,4 +131,4 @@ Both test amounts now have balance checks. The isolated script clears its timer 
 
 Run python -m unittest tests.test_parliament -v from the project root. For an isolated CK3 history run use tools/probe/zz_w20c_parliament_probe.txt under the test copy's common/on_action only. The script deliberately alters the test copy's game state. It checks a tied Commons division, a Lords objection, approval in both Houses, an ordinary supply vote and immediate repeat protection. Look for W20C_PARLIAMENT in logs/debug.log. The release contains no automatic test vote.
 
-For an interactive check, call an ordinary vote in 1901, read its return again and verify that the balance is unchanged. Save, reload, succeed to the Crown and check that the same return remains available until the next division. Resolve any outstanding challenge and confirm both amounts become available after twelve months. Try expanded supply in January 1929 and compare the two chambers. Repeat with Silk & Silver disabled to check the fallback. The separate succession test retained the voting restriction after both transfers of the Crown. The rendered events, calendar and save/reload remain unverified.
+For an interactive check, call an ordinary vote in 1901, read its return again and verify that the balance is unchanged. Save, reload, succeed to the Crown and check that the same return remains available until the next division. Resolve any outstanding challenge and confirm both amounts become available after twelve months. Try expanded supply in January 1929 and compare the two chambers. Repeat with Silk & Silver disabled to check the fallback. The separate succession test retained the voting restriction after both transfers of the Crown. See PlaytestResults.txt for the later calendar tests. The rendered events and menu-based reload still need visual checks.

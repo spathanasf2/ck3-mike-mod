@@ -45,6 +45,21 @@ w20c_parliament_alternate_effect = {
 	}
 }
 
+# Keep the player on the left and the other office holder on the right.
+# When reading a past division the named incumbent is always the current one.
+w20c_parliament_session_effect = {
+	w20c_parliament_ministry_effect = yes
+	if = { limit = { exists = scope:w20c_counterpart } clear_saved_scope = w20c_counterpart }
+	if = {
+		limit = { w20c_parliament_premier_trigger = yes }
+		title:e_britannia.holder = { save_scope_as = w20c_counterpart }
+	}
+	else_if = {
+		limit = { exists = scope:proposer }
+		scope:proposer = { save_scope_as = w20c_counterpart }
+	}
+}
+
 # Character scope. The alternative ministry favours economy. The trade-off
 # applies only to its own Commons bench and works with either DLC setting.
 w20c_parliament_supply_policy_effect = {
@@ -212,11 +227,14 @@ w20c_parliament_vote_effect = {
 			w20c_parliament_return_effect = yes
 			w20c_parliament_check_defeat_effect = yes
 		}
-		if = {
-			limit = { title:e_britannia = { var:w20c_supply_passed = 1 } }
-			add_gold = $GRANT$
+		# One state balance even if the player is the Prime Minister.
+		title:e_britannia.holder = {
+			if = {
+				limit = { title:e_britannia = { var:w20c_supply_passed = 1 } }
+				add_gold = $GRANT$
+			}
+			else = { add_prestige = -25 }
 		}
-		else = { add_prestige = -25 }
 	}
 }
 
@@ -237,7 +255,15 @@ w20c_parliament_replace_effect = {
 		remove_variable = w20c_alternate_ministry
 	}
 	else = { set_variable = { name = w20c_alternate_ministry value = 1 } }
+	if = {
+		limit = { NOT = { has_variable = w20c_ministry_term } }
+		set_variable = { name = w20c_ministry_term value = 1 }
+	}
 	change_variable = { name = w20c_ministry_term add = 1 }
+	if = {
+		limit = { game_start_date = 1929.1.1 }
+		set_variable = { name = w20c_resignation_closed value = 1 years = 1 }
+	}
 }
 
 # Title scope. Count Noes in support of the existing ministry. On a tied
@@ -303,6 +329,26 @@ w20c_parliament_resignation_effect = {
 		title:e_britannia = {
 			remove_variable = w20c_confidence_pending
 			set_variable = { name = w20c_confidence_result value = 3 }
+			set_variable = { name = w20c_confidence_ayes value = 0 }
+			set_variable = { name = w20c_confidence_noes value = 0 }
+			w20c_parliament_replace_effect = yes
+		}
+	}
+}
+
+# Separate from resignation during a Commons challenge. This can precede
+# the first supply bill and must neither start nor clear its annual timer.
+w20c_parliament_step_down_effect = {
+	if = {
+		limit = {
+			w20c_parliament_can_step_down_trigger = yes
+			trigger_if = {
+				limit = { exists = scope:w20c_departure_term }
+				w20c_parliament_same_term_trigger = yes
+			}
+		}
+		title:e_britannia = {
+			set_variable = { name = w20c_confidence_result value = 4 }
 			set_variable = { name = w20c_confidence_ayes value = 0 }
 			set_variable = { name = w20c_confidence_noes value = 0 }
 			w20c_parliament_replace_effect = yes

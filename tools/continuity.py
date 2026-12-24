@@ -11,7 +11,7 @@ from .script import read
 from .validate import ROOT, SOURCE, version
 
 
-def stage(profile, release):
+def isolate_scenarios(profile, release):
     folder = profile / f"mod/20th_Century_Wars_{release}"
     # Some CLI configurations load built-in scripted scenarios, including tests
     # that kill historical characters. Keep them out of this campaign.
@@ -22,6 +22,11 @@ def stage(profile, release):
     tests = folder / "tests"
     tests.mkdir()
     (tests / "w20c.txt").write_bytes("# This profile uses its own dated events.\n".encode("utf-8-sig"))
+    return folder
+
+
+def stage(profile, release):
+    folder = isolate_scenarios(profile, release)
     probes = ROOT / "tools/probe"
     with (folder / "common/on_action/zz_w20c_probe.txt").open("ab") as f:
         f.write(("\n" + read(probes / "zz_w20c_continuity.txt")).encode("utf-8"))
@@ -61,13 +66,9 @@ def check(debug, year, *, first_day=False):
     return []
 
 
-def run(game, year, *, first_day=False, without_silk=False, disable_ai=False, seed=12345):
-    release = version(SOURCE / "mod")
-    profile = prepare(game, year, release, without_silk=without_silk)
-    print(profile, flush=True)
-    stage(profile, release)
+def run_calendar(game, profile, key, done, *, player=None, disable_ai=False, seed=12345):
+    """Run one hidden CK3 test until the supplied log marker or a timeout."""
     exe = game.parent / "binaries/ck3.exe"
-    key = "1901_europe_07" if year == 1901 else "1929_europe_04"
     startup = subprocess.STARTUPINFO()
     startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
     startup.wShowWindow = subprocess.SW_HIDE
@@ -75,14 +76,11 @@ def run(game, year, *, first_day=False, without_silk=False, disable_ai=False, se
     args = [str(exe), f"-userdir={profile}", "-nographics", "-skip", "-debug_mode",
             "-suppress_error_log", f"-random_seed={seed}", "-gdpr-compliant",
             f"-bookmark=bm_w20c_{key}"]
-    # Unanswered player prompts can stop a headless calendar. The short
-    # check keeps the player, the annual run leaves the Crown to the AI.
-    if first_day:
-        args.append("-play=e_britannia")
+    if player:
+        args.append(f"-play={player}")
     if disable_ai:
         args.append("-disable_ai")
     stop = None
-    done = b"W20C_CONTINUITY first day" if first_day else b"W20C_CONTINUITY END"
     with subprocess.Popen(args, cwd=exe.parent, startupinfo=startup,
                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
                           creationflags=subprocess.BELOW_NORMAL_PRIORITY_CLASS) as proc:
@@ -109,6 +107,20 @@ def run(game, year, *, first_day=False, without_silk=False, disable_ai=False, se
             # Only stop the child started by this test.
             if proc.poll() is None:
                 proc.terminate()
+    return stop
+
+
+def run(game, year, *, first_day=False, without_silk=False, disable_ai=False, seed=12345):
+    release = version(SOURCE / "mod")
+    profile = prepare(game, year, release, without_silk=without_silk)
+    print(profile, flush=True)
+    stage(profile, release)
+    # Leave the Crown under AI control for unattended annual checks.
+    key = "1901_europe_07" if year == 1901 else "1929_europe_04"
+    done = b"W20C_CONTINUITY first day" if first_day else b"W20C_CONTINUITY END"
+    stop = run_calendar(game, profile, key, done, player="e_britannia" if first_day else None,
+                        disable_ai=disable_ai, seed=seed)
+    log = profile / "logs/debug.log"
     debug = log.read_text(encoding="utf-8-sig", errors="replace") if log.exists() else ""
     report = profile / "result.json"
     issues = [stop] if stop else []

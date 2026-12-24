@@ -86,9 +86,10 @@ class ParliamentTests(unittest.TestCase):
         decision = dict(blocks(read(DECISION)))["w20c_parliament_decision"]
         self.assertEqual("0", scalar(decision, "ai_check_interval"))
         for entry in (dict(blocks(decision))["is_shown"],
-                      dict(blocks(self.events["w20c_parliament.0001"]))["trigger"]):
+                      *(dict(blocks(self.events[f"w20c_parliament.000{event}"]))["trigger"]
+                        for event in (1, 2, 4))):
             self.assertIn("is_ai = no", entry)
-            self.assertIn("w20c_parliament_crown_trigger = yes", entry)
+            self.assertIn("w20c_parliament_reader_trigger = yes", entry)
         triggers = dict(blocks(read(TRIGGERS)))
         crown = triggers["w20c_parliament_crown_trigger"]
         for condition in ("primary_title = title:e_britannia", "has_government = feudal_government",
@@ -96,6 +97,7 @@ class ParliamentTests(unittest.TestCase):
             self.assertIn(condition, crown)
         self.assertIn("NOT = { title:e_britannia = { has_variable = w20c_supply_closed } }",
                       triggers["w20c_parliament_open_trigger"])
+        self.assertIn("w20c_parliament_executive_trigger = yes", triggers["w20c_parliament_open_trigger"])
         self.assertIn("limit = { w20c_parliament_open_trigger = yes }", self.vote)
         self.assertIn("name = w20c_supply_closed value = 1 years = 1", self.vote)
         self.assertEqual(1, self.vote.count("add_gold ="))
@@ -106,7 +108,8 @@ class ParliamentTests(unittest.TestCase):
     def test_all_player_text_and_probe_isolation(self):
         labels = re.findall(r'^ (\S+):0 "[^"\n]*"$', read(ENGLISH), re.M)
         self.assertEqual(len(labels), len(set(labels)))
-        refs = set(re.findall(r"(?:desc|title|name|custom_tooltip) = (w20c_parliament\.[\w.]+)", read(EVENTS)))
+        refs = set(re.findall(r"(?:desc|title|name|text|custom_tooltip) = (w20c_parliament\.[\w.]+)",
+                              read(EVENTS) + read(DECISION)))
         refs.update("w20c_parliament_decision" + suffix for suffix in ("", "_desc", "_confirm", "_tooltip", "_effect"))
         self.assertEqual(refs, set(labels))
         variables = set(re.findall(r"\.Var\('(\w+)'\)", read(ENGLISH)))
@@ -167,7 +170,7 @@ class ParliamentTests(unittest.TestCase):
                       self.effects["w20c_parliament_check_defeat_effect"])
         triggers = dict(blocks(read(TRIGGERS)))
         self.assertIn("has_variable = w20c_confidence_pending", triggers["w20c_parliament_open_trigger"])
-        self.assertIn("w20c_parliament_crown_trigger = yes", triggers["w20c_parliament_challenge_trigger"])
+        self.assertIn("w20c_parliament_executive_trigger = yes", triggers["w20c_parliament_challenge_trigger"])
         challenge = self.events["w20c_parliament.0003"]
         self.assertIn("is_ai = no", dict(blocks(challenge))["trigger"])
         for effect in ("challenge", "resignation"):
@@ -201,3 +204,74 @@ class ParliamentTests(unittest.TestCase):
         resolution = self.effects["w20c_parliament_confidence_return_effect"]
         self.assertIn("var:w20c_confidence_noes = 16", resolution)
         self.assertIn("change_variable = { name = w20c_confidence_noes add = 1 }", resolution)
+
+    def test_1929_office_and_records_are_distinct(self):
+        triggers = dict(blocks(read(TRIGGERS)))
+        roster = triggers["w20c_parliament_conservative_trigger"]
+        self.assertIn("game_start_date = 1929.1.1", roster)
+        self.assertEqual({"1300000373", "1300000339"}, set(re.findall(r"character:(\d+)", roster)))
+        self.assertIn("w20c_parliament_member_trigger = yes", roster)
+        self.assertIn("w20c_parliament_crown_trigger = yes", roster)
+        for rule in ("is_alive = yes", "is_imprisoned = no", "top_liege = title:e_britannia.holder"):
+            self.assertIn(rule, triggers["w20c_parliament_member_trigger"])
+        office = triggers["w20c_parliament_premier_trigger"]
+        self.assertIn("w20c_parliament_conservative_trigger = yes", office)
+        branches = dict(blocks(office))
+        self.assertIn("has_variable = w20c_alternate_ministry", branches["trigger_if"])
+        self.assertIn("this = character:1300000339", branches["trigger_if"])
+        self.assertIn("this = character:1300000373", branches["trigger_else"])
+        self.assertIn("w20c_parliament_premier_trigger = no", triggers["w20c_parliament_backbench_trigger"])
+        # The unselected Conservative has not necessarily been premier yet.
+        minutes = self.events["w20c_parliament.0004"]
+        self.assertRegex(minutes, r"var:w20c_ministry_term > 1\s*}\s*}\s*desc = w20c_parliament\.0004\.backbench")
+        for policy, role in [("reader", "conservative"), ("executive", "premier")]:
+            choices = dict(blocks(triggers[f"w20c_parliament_{policy}_trigger"]))["OR"]
+            self.assertEqual({"crown", role}, set(re.findall(r"w20c_parliament_(\w+)_trigger = yes", choices)))
+        session = self.events["w20c_parliament.0001"]
+        for key, option in blocks(session):
+            if key != "option":
+                continue
+            if "w20c_parliament_vote_effect" in option:
+                self.assertIn("w20c_parliament_open_trigger = yes", dict(blocks(option))["trigger"])
+            if "trigger_event = w20c_parliament.0003" in option:
+                self.assertIn("w20c_parliament_challenge_trigger = yes", dict(blocks(option))["trigger"])
+
+    def test_ministerial_supply_changes_only_the_crowns_balance(self):
+        permitted = dict(blocks(dict(blocks(self.vote))["if"]))
+        treasury = permitted["title:e_britannia.holder"]
+        self.assertIn("var:w20c_supply_passed = 1", treasury)
+        self.assertIn("add_gold = $GRANT$", treasury)
+        self.assertIn("add_prestige = -25", treasury)
+        self.assertEqual(1, read(EFFECTS).count("add_gold ="))
+        self.assertEqual(1, read(EFFECTS).count("add_prestige ="))
+        self.assertIn("name = w20c_supply_closed value = 1 years = 1", permitted["title:e_britannia"])
+        self.assertNotRegex(read(EVENTS) + read(EFFECTS), r"change_title_holder|change_player|set_government")
+
+    def test_voluntary_resignation_needs_confirmation_and_a_current_mandate(self):
+        triggers = dict(blocks(read(TRIGGERS)))
+        available = triggers["w20c_parliament_can_step_down_trigger"]
+        self.assertIn("w20c_parliament_premier_trigger = yes", available)
+        self.assertIn("NOT = { has_variable = w20c_confidence_pending }", available)
+        self.assertIn("NOT = { has_variable = w20c_resignation_closed }", available)
+        self.assertIn("var:w20c_ministry_term = scope:w20c_departure_term",
+                      triggers["w20c_parliament_same_term_trigger"])
+        session = self.events["w20c_parliament.0001"]
+        self.assertIn("trigger_event = w20c_parliament.0005", session)
+        self.assertNotIn("w20c_parliament_step_down_effect", session)
+        confirmation = self.events["w20c_parliament.0005"]
+        self.assertIn("name = w20c_departure_term value = var:w20c_ministry_term", confirmation)
+        cancel, confirm = [body for key, body in blocks(confirmation) if key == "option"]
+        self.assertIn("trigger_event = w20c_parliament.0001", cancel)
+        self.assertNotIn("w20c_parliament_step_down_effect", cancel)
+        self.assertIn("w20c_parliament_step_down_effect = yes", confirm)
+        resign = self.effects["w20c_parliament_step_down_effect"]
+        for gate in ("w20c_parliament_can_step_down_trigger", "w20c_parliament_same_term_trigger"):
+            self.assertIn(f"{gate} = yes", confirm)
+            self.assertIn(f"{gate} = yes", resign)
+        self.assertIn("name = w20c_confidence_result value = 4", resign)
+        self.assertIn("w20c_parliament_replace_effect = yes", resign)
+        replace = self.effects["w20c_parliament_replace_effect"]
+        self.assertIn("name = w20c_resignation_closed value = 1 years = 1", replace)
+        self.assertIn("name = w20c_ministry_term value = 1", replace)
+        self.assertIn("name = w20c_ministry_term add = 1", replace)
+        self.assertNotRegex(resign + replace, r"w20c_supply_|add_gold|add_prestige|w20c_parliament_vote_effect")

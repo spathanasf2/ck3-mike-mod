@@ -6,17 +6,36 @@ w20c_parliament.0001 = {
 	title = w20c_parliament.0001.t
 	trigger = {
 		is_ai = no
-		w20c_parliament_crown_trigger = yes
+		w20c_parliament_reader_trigger = yes
 	}
-	immediate = { w20c_parliament_ministry_effect = yes }
+	immediate = { w20c_parliament_session_effect = yes }
 	left_portrait = { character = root animation = personality_rational }
 	right_portrait = {
-		trigger = { exists = scope:proposer }
-		character = scope:proposer
+		trigger = { exists = scope:w20c_counterpart }
+		character = scope:w20c_counterpart
 		animation = personality_honorable
 	}
 	desc = {
 		first_valid = {
+			triggered_desc = {
+				trigger = { w20c_parliament_backbench_trigger = yes exists = scope:proposer }
+				desc = w20c_parliament.0001.reader
+			}
+			triggered_desc = {
+				trigger = { w20c_parliament_backbench_trigger = yes }
+				desc = w20c_parliament.0001.reader_acting
+			}
+			triggered_desc = {
+				trigger = {
+					w20c_parliament_premier_trigger = yes
+					title:e_britannia = { has_variable = w20c_alternate_ministry }
+				}
+				desc = w20c_parliament.0001.economy
+			}
+			triggered_desc = {
+				trigger = { w20c_parliament_premier_trigger = yes }
+				desc = w20c_parliament.0001.office
+			}
 			triggered_desc = {
 				trigger = { NOT = { exists = scope:proposer } }
 				desc = w20c_parliament.0001.acting
@@ -39,7 +58,7 @@ w20c_parliament.0001 = {
 			desc = w20c_parliament.0001.late
 		}
 		triggered_desc = {
-			trigger = { w20c_parliament_challenge_trigger = yes }
+			trigger = { title:e_britannia = { has_variable = w20c_confidence_pending } }
 			desc = w20c_parliament.0001.pending
 		}
 		first_valid = {
@@ -48,14 +67,33 @@ w20c_parliament.0001 = {
 				desc = w20c_parliament.0001.closed
 			}
 			triggered_desc = {
-				trigger = { w20c_parliament_challenge_trigger = yes }
+				trigger = { title:e_britannia = { has_variable = w20c_confidence_pending } }
 				desc = w20c_parliament.0001.due
+			}
+			triggered_desc = {
+				trigger = {
+					w20c_parliament_backbench_trigger = yes
+					NOT = { title:e_britannia = { has_variable = w20c_supply_grant } }
+				}
+				desc = w20c_parliament.0001.unheard
+			}
+			triggered_desc = {
+				trigger = { w20c_parliament_backbench_trigger = yes }
+				desc = w20c_parliament.0001.reader_ready
 			}
 			triggered_desc = {
 				trigger = { has_dlc_feature = silk_and_silver exists = scope:proposer }
 				desc = w20c_parliament.0001.prepared
 			}
 			desc = w20c_parliament.0001.baseline
+		}
+		triggered_desc = {
+			trigger = {
+				w20c_parliament_premier_trigger = yes
+				w20c_parliament_challenge_trigger = no
+				title:e_britannia = { has_variable = w20c_resignation_closed }
+			}
+			desc = w20c_parliament.0001.renew
 		}
 	}
 
@@ -90,10 +128,16 @@ w20c_parliament.0001 = {
 	option = {
 		name = w20c_parliament.0001.minutes
 		trigger = {
-			w20c_parliament_challenge_trigger = no
+			NOT = { title:e_britannia = { has_variable = w20c_confidence_pending } }
 			title:e_britannia = { has_variable = w20c_confidence_result }
 		}
 		hidden_effect = { trigger_event = w20c_parliament.0004 }
+	}
+	option = {
+		name = w20c_parliament.0001.depart
+		trigger = { is_ai = no w20c_parliament_can_step_down_trigger = yes }
+		custom_tooltip = w20c_parliament.0001.depart.tt
+		hidden_effect = { trigger_event = w20c_parliament.0005 }
 	}
 	option = { name = w20c_parliament.0001.close }
 }
@@ -105,7 +149,7 @@ w20c_parliament.0002 = {
 	title = w20c_parliament.0002.t
 	trigger = {
 		is_ai = no
-		w20c_parliament_crown_trigger = yes
+		w20c_parliament_reader_trigger = yes
 		title:e_britannia = { has_variable = w20c_supply_passed }
 	}
 	left_portrait = { character = root animation = personality_rational }
@@ -141,7 +185,7 @@ w20c_parliament.0002 = {
 			desc = w20c_parliament.0002.assent
 		}
 		triggered_desc = {
-			trigger = { w20c_parliament_challenge_trigger = yes }
+			trigger = { title:e_britannia = { has_variable = w20c_confidence_pending } }
 			desc = w20c_parliament.0001.pending
 		}
 		# Read the same title timer as the session, including under a successor.
@@ -151,8 +195,12 @@ w20c_parliament.0002 = {
 				desc = w20c_parliament.0001.closed
 			}
 			triggered_desc = {
-				trigger = { w20c_parliament_challenge_trigger = yes }
+				trigger = { title:e_britannia = { has_variable = w20c_confidence_pending } }
 				desc = w20c_parliament.0001.due
+			}
+			triggered_desc = {
+				trigger = { w20c_parliament_backbench_trigger = yes }
+				desc = w20c_parliament.0001.reader_ready
 			}
 			desc = w20c_parliament.0002.ready
 		}
@@ -172,11 +220,11 @@ w20c_parliament.0003 = {
 	theme = realm
 	title = w20c_parliament.0003.t
 	trigger = { is_ai = no w20c_parliament_challenge_trigger = yes }
-	immediate = { w20c_parliament_ministry_effect = yes }
+	immediate = { w20c_parliament_session_effect = yes }
 	left_portrait = { character = root animation = personality_rational }
 	right_portrait = {
-		trigger = { exists = scope:proposer }
-		character = scope:proposer
+		trigger = { exists = scope:w20c_counterpart }
+		character = scope:w20c_counterpart
 		animation = personality_honorable
 	}
 	desc = {
@@ -216,7 +264,14 @@ w20c_parliament.0003 = {
 		}
 	}
 	option = {
-		name = w20c_parliament.0003.resign
+		name = {
+			trigger = { w20c_parliament_premier_trigger = yes }
+			text = w20c_parliament.0003.offer
+		}
+		name = {
+			trigger = { w20c_parliament_crown_trigger = yes }
+			text = w20c_parliament.0003.resign
+		}
 		trigger = { is_ai = no w20c_parliament_challenge_trigger = yes }
 		custom_tooltip = w20c_parliament.0003.resign.tt
 		hidden_effect = {
@@ -233,18 +288,22 @@ w20c_parliament.0004 = {
 	title = w20c_parliament.0004.t
 	trigger = {
 		is_ai = no
-		w20c_parliament_crown_trigger = yes
+		w20c_parliament_reader_trigger = yes
 		title:e_britannia = { has_variable = w20c_confidence_result }
 	}
-	immediate = { w20c_parliament_ministry_effect = yes }
+	immediate = { w20c_parliament_session_effect = yes }
 	left_portrait = { character = root animation = personality_rational }
 	right_portrait = {
-		trigger = { exists = scope:proposer }
-		character = scope:proposer
+		trigger = { exists = scope:w20c_counterpart }
+		character = scope:w20c_counterpart
 		animation = personality_honorable
 	}
 	desc = {
 		first_valid = {
+			triggered_desc = {
+				trigger = { title:e_britannia = { var:w20c_confidence_result = 4 } }
+				desc = w20c_parliament.0004.voluntary
+			}
 			triggered_desc = {
 				trigger = { title:e_britannia = { var:w20c_confidence_result = 3 } }
 				desc = w20c_parliament.0004.resigned
@@ -281,6 +340,78 @@ w20c_parliament.0004 = {
 			}
 			desc = w20c_parliament.0004.standard
 		}
+		triggered_desc = {
+			trigger = {
+				w20c_parliament_backbench_trigger = yes
+				title:e_britannia = { has_variable = w20c_ministry_term var:w20c_ministry_term > 1 }
+			}
+			desc = w20c_parliament.0004.backbench
+		}
 	}
 	option = { name = w20c_parliament.0002.close }
+}
+
+# A voluntary departure is only offered to a sitting 1929 Prime Minister.
+# Capture the current term so a confirmation cannot outlive its mandate.
+w20c_parliament.0005 = {
+	type = character_event
+	theme = realm
+	title = w20c_parliament.0005.t
+	trigger = { is_ai = no w20c_parliament_can_step_down_trigger = yes }
+	immediate = {
+		w20c_parliament_session_effect = yes
+		save_scope_value_as = { name = w20c_departure_term value = 1 }
+		title:e_britannia = {
+			if = {
+				limit = { has_variable = w20c_ministry_term }
+				save_scope_value_as = { name = w20c_departure_term value = var:w20c_ministry_term }
+			}
+		}
+	}
+	left_portrait = { character = root animation = personality_rational }
+	right_portrait = {
+		trigger = { exists = scope:w20c_counterpart }
+		character = scope:w20c_counterpart
+		animation = personality_honorable
+	}
+	desc = {
+		desc = w20c_parliament.0005.intro
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					this = character:1300000373
+					exists = character:1300000339
+					character:1300000339 ?= { w20c_parliament_member_trigger = yes }
+				}
+				desc = w20c_parliament.0005.chamberlain
+			}
+			triggered_desc = {
+				trigger = {
+					this = character:1300000339
+					exists = character:1300000373
+					character:1300000373 ?= { w20c_parliament_member_trigger = yes }
+				}
+				desc = w20c_parliament.0005.baldwin
+			}
+			desc = w20c_parliament.0005.acting
+		}
+		desc = w20c_parliament.0005.terms
+	}
+	option = {
+		name = w20c_parliament.0005.cancel
+		hidden_effect = { trigger_event = w20c_parliament.0001 }
+	}
+	option = {
+		name = w20c_parliament.0005.confirm
+		trigger = {
+			is_ai = no
+			w20c_parliament_can_step_down_trigger = yes
+			w20c_parliament_same_term_trigger = yes
+		}
+		custom_tooltip = w20c_parliament.0005.confirm.tt
+		hidden_effect = {
+			w20c_parliament_step_down_effect = yes
+			trigger_event = w20c_parliament.0004
+		}
+	}
 }

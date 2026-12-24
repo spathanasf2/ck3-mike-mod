@@ -1,17 +1,26 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.18
+Document version 0.1.19
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
 CURRENT STATUS — 23 December 2026
 The British Isles are the playtesters' reference for future regional work. Keep both starts distinct. Test the personal domain, actual chain of command and succession alongside the appearance of each realm. There are 688 named people, 9,440 provisional map rulers and 138 cards for 136 leaders across 32 scenarios.
+
+0.1.19 starts the 1929 pilot as Stanley Baldwin. The player keeps the character after leaving office. The next premier takes the role and inherits the supply deadline. This first change takes place within the Conservative Party. When elections arrive, losing a general election should leave the player with the outgoing politician in opposition.
+
+Player choice is a standing design rule. Preserve CK3's Select Character and Switch Character controls. Never move the player automatically as a consequence of a political result. Normal CK3 death and succession rules still apply.
 
 0.1.18 gives the Commons the power to bring down a ministry after denying supply. The player can also accept a resignation. The alternative ministry favours smaller requests. No election is triggered. The sovereign can pay 35 gold for one of two royal train routes. For a five-minute test, see BritishPlaytest.txt. Record which choices you made and what happened.
 
 0.1.17 gives Dublin its own playable executive under Cosgrave in 1929. The two British sovereigns now begin below the vassal limit. Parliament still has exactly 40 seats. The vote record shows the next opportunity to seek funds. The initial record survived CK3's internal save, load and first calendar day in both starts. See Parliament.txt, BritishPlaytest.txt, MapChanges.txt and PlaytestResults.txt.
 
 CURRENT REVIEW QUESTIONS
+1. Can you find Baldwin through the normal 1929 picker? Can you switch freely after resigning?
+2. Is it clear who can bring a bill forward, who pays and what you keep after leaving office?
+3. In a dedicated Westminster window, what would you most want to know before approaching an undecided MP?
+
+0.1.18 REVIEW QUESTIONS
 1. After the Commons refuses supply, is it clear that voting Aye removes the ministry? Does the change affect your next request?
 2. Does 35 gold seem worth the local opinion bonus? Which route did you choose?
 3. When you switch away and return, or save and reload, do both Westminster records and the tour date survive?
@@ -25,8 +34,15 @@ CAMPAIGN STABILITY
 The automated calendar paused with a player assigned. Without a human player the same 0.1.17 start ran from January 1929 to November 1933. The 0.1.18 observer runs reached January 1904 and January 1932, including the next supply vote in each start. The precise cause of the pause with a player remains open. In regular play, record any date where dismissing a prompt and unpausing do not let you continue. See PlaytestResults.txt for the limits of the checks.
 
 NEXT PLAYABLE CHECKPOINTS
-0.1.19 proposal — Start with Berlin and Vienna. At both starts, verify who holds the capital county, who answers to whom and who inherits. Resolve overlapping titles one region at a time. Keep the British checks running. Address playtest blockers first and use the results to tune grants and tours. The territorial approximation in Ireland still needs player feedback.
-Later work — Build outward toward elections, distinct national governments, industry, mobilization and conditional crises.
+Focus new work on Britain in 1929 and keep 1901 playable. Resolve playtest blockers first. Keep the 40-seat cap and a hereditary Crown while the premiership changes hands.
+
+0.1.20 proposal — A dedicated Westminster screen. Start with the sitting ministry, a clearly named roster, the motion and Ayes, Noes and undecided members. Keep the Speaker and the premier inside the 40. The first native Assembly experiment kept the succession but seated nobody under the trial government. See PlaytestResults.txt. Plan a custom interface around the working parliamentary rules.
+0.1.21 proposal — Laws, decrees, lobbying and hooks. Keep the voting thresholds appropriate to the proposal and constitution.
+0.1.22 proposal — Parties, general elections and an opposition career. Separate losing a party majority from handing office to someone in the same party.
+0.1.23 proposal — Balance powers of ministers, Parliament and the Crown.
+0.1.24 proposal — Improve scenario discovery while preserving the ordinary character picker and in-game switching.
+
+Then adapt the working institutions to 1901. Berlin and Vienna remain the first continental candidates. Verify capital ownership, lieges and succession before expanding toward industry, mobilization and conditional crises. The Irish settlement still needs playtest feedback.
 
 Handle new design notes at the next related checkpoint. Flag changes that alter these priorities, the two start dates, player control or a core mechanic. Keep the larger conversion plan below. Its older progress reports are historical snapshots.
 

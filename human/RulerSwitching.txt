@@ -1,4 +1,17 @@
-﻿RULER SWITCHING • 0.1.18
+﻿RULER SWITCHING • 0.1.19
+
+Keep the character when the office changes
+Start in 1929 as Stanley Baldwin on Europe Rulers 9. After resignation
+or losing confidence, continue as Baldwin on the Conservative benches.
+Neville Chamberlain can take office. Either man still has his own family
+title. The mod leaves CK3's character selection and switch rules intact.
+Use a non-Ironman game for switching.
+
+An engine test first confirmed the player was still Baldwin one day
+after leaving office. It then explicitly switched to Chamberlain and
+back. Check the visible menu separately, especially how easy it is to
+find a family without a county. The test does not guarantee how those
+characters appear on the map.
 
 Quick comparison
 Start a fresh, non-Ironman game as Britain, pause, then open the game

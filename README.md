@@ -3,8 +3,13 @@
 CK3 conversion for 1 January 1901 and 1 January 1929. This checkout targets
 CK3 1.21.2 and Roads to Power. Silk & Silver adds member opinion and
 ministerial preparation to [Westminster](human/Parliament.txt).
-In 0.1.18, a Commons defeat opens a confidence motion. A peacetime
-sovereign can also [arrange a royal tour](human/RoyalStanding.txt).
+In **0.1.19**, choose **1929 → Europe Rulers 9 → Stanley Baldwin**.
+Open the British Parliament under Decisions → Realm. If the ministry
+falls, keep playing Baldwin or choose a different character yourself.
+A peacetime sovereign can also [arrange a royal tour](human/RoyalStanding.txt).
+
+Mike created the original mod and directs the design. Codex contributed
+implementation, testing and documentation.
 See [player instructions](human/PlayerGuide.txt), [ruler switching](human/RulerSwitching.txt),
 [royal standing](human/RoyalStanding.txt) and [current priorities](human/WarMaster.txt).
 
@@ -13,7 +18,16 @@ See [player instructions](human/PlayerGuide.txt), [ruler switching](human/RulerS
 Open [human](human/README.md) for the roadmap, playtest guide and historical
 notes. Edit those files directly. In text files start each critique line with
 `>>` to keep it out of the ZIP. The release reads only the files in
-`data/release_docs.txt`. Extra notes and the review index stay local.
+`data/release_docs.txt`. The playtest notes and index stay out of the player ZIP.
+Tracked text, including review lines, is part of the GitHub source backup.
+
+## Source backups
+
+Back up completed, tagged checkpoints to
+[spathanasf2/ck3-mike-mod](https://github.com/spathanasf2/ck3-mike-mod).
+The main branch and version tags preserve the source used to rebuild each
+release. Keep generated archives, test profiles, local saves and extra
+copies of the old mod outside Git.
 
 ## Working on the mod
 
@@ -41,9 +55,18 @@ python -m tools.build --game "$game"
 python -m tools.playtest --game "$game"
 python -m tools.playtest --game "$game" --succession
 python -m tools.playtest --game "$game" --succession --without-silk
+python -m tools.premier --game "$game"
+python -m tools.premier --game "$game" --confidence
+python -m tools.premier --game "$game" --without-silk
 python -m tools.continuity --game "$game" --first-day
 python -m tools.continuity --game "$game"
 ```
+
+The premier test starts with Baldwin and verifies a resignation or a
+controlled confidence defeat before it deliberately changes character.
+The Assembly experiment is separate. Running python -m tools.assembly_trial
+with the same game argument reports missing native seats on CK3 1.21.2.
+See [the experiment results](human/PlaytestResults.txt) before revisiting it.
 
 The Windows playtest uses the existing release ZIP. It starts a hidden CK3
 process for each date with no graphics and exits after history setup. Add

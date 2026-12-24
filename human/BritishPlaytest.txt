@@ -1,4 +1,22 @@
-﻿British realm playtest • 0.1.18
+﻿British realm playtest • 0.1.19
+
+Five minutes as Stanley Baldwin
+Choose 1929 → Europe Rulers 9 → Stanley Baldwin. Save while paused.
+
+1. Open Decisions → Realm → Open the British Parliament. Consider
+   resignation, cancel and reopen. You should still have both bills.
+2. Confirm a resignation before voting. Are you still Baldwin? Can you
+   see Chamberlain in office? Westminster should now be read-only for you.
+3. Advance a day, then try Switch Character. Look for Chamberlain and
+   George V. Note where you found them or the exact tooltip if blocked.
+4. Reload your starting save. This time seek 75 gold. Check the Crown's
+   balance, your own balance and the date of the next bill. If the
+   Commons refuses, adjourn and return to the confidence motion.
+5. If you lose office, save and reload as the same person. Verify that
+   changing characters remains your choice. Report any automatic switch.
+
+A resignation replaces the premier within the same party. Elections
+and the separate Parliament window are still in development.
 
 Two quick checks as Victoria or George V
 1. Open the British Parliament under Decisions → Realm. Seek 75 gold.

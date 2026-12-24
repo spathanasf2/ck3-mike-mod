@@ -19,7 +19,7 @@ def realm_seats(year):
         return {r["title"]: r[f"county_{year}"] for r in csv.DictReader(f) if r[f"county_{year}"]}
 
 
-def prepare(game, year, release, succession=False, without_silk=False):
+def prepare(game, year, release, succession=False, without_silk=False, *, diagnostics=True):
     workspace = ROOT / "build"
     workspace.mkdir(exist_ok=True)
     profile = Path(tempfile.mkdtemp(prefix=f"v{release}-{year}-", dir=workspace))
@@ -33,6 +33,8 @@ def prepare(game, year, release, succession=False, without_silk=False):
     if without_silk:
         settings["disabled_dlcs"].append("dlc/dlc031_ep5/dlc031.dlc")
     (profile / "dlc_load.json").write_text(json.dumps(settings), encoding="utf-8")
+    if not diagnostics:
+        return profile
     probe = ROOT / "tools/probe/zz_w20c_probe.txt"
     action = profile / folder / "common/on_action" / probe.name
     action.parent.mkdir(exist_ok=True)

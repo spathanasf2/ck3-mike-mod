@@ -1,0 +1,186 @@
+namespace = w20cpremier
+
+# Only injected in a disposable profile. Begin AFTER CK3 assigns the player.
+w20cpremier.1 = {
+	type = character_event
+	hidden = yes
+	immediate = {
+		debug_log = "W20C_PM date [GetCurrentDate.GetString]"
+		if = { limit = { has_dlc_feature = silk_and_silver } debug_log = "W20C_PM silk on" }
+		else = { debug_log = "W20C_PM silk off" }
+		if = {
+			limit = {
+				this = character:1300000373
+				is_ai = no
+				primary_title = title:c_nf_w20c_1929_173
+				is_playable_character = yes
+				w20c_parliament_premier_trigger = yes
+				w20c_parliament_can_step_down_trigger = yes
+				w20c_parliament_open_trigger = yes
+				w20c_parliament_crown_trigger = no
+				character:1300000339 = {
+					is_playable_character = yes
+					primary_title = title:c_nf_w20c_1929_139
+					w20c_parliament_backbench_trigger = yes
+					w20c_parliament_open_trigger = no
+				}
+			}
+			debug_log = "W20C_PM Baldwin in office"
+		}
+		if = { limit = { has_domicile = yes } debug_log = "W20C_PM domicile" }
+		save_scope_value_as = { name = pm_gold value = gold }
+		save_scope_value_as = { name = pm_prestige value = prestige }
+		title:e_britannia.holder = {
+			save_scope_value_as = { name = royal_gold value = gold }
+			save_scope_value_as = { name = royal_prestige value = prestige }
+		}
+		if = {
+			limit = { has_character_flag = w20c_test_confidence }
+			w20c_parliament_vote_effect = { GRANT = 25 RESISTANCE = 0 }
+			if = {
+				limit = {
+					gold = scope:pm_gold prestige = scope:pm_prestige
+					title:e_britannia = { var:w20c_supply_grant = 25 has_variable = w20c_supply_closed }
+					title:e_britannia.holder = {
+						OR = {
+							AND = {
+								title:e_britannia = { var:w20c_supply_passed = 1 }
+								gold = { value = scope:royal_gold add = 25 }
+								prestige = scope:royal_prestige
+							}
+							AND = {
+								title:e_britannia = { var:w20c_supply_passed = 0 }
+								gold = scope:royal_gold
+								prestige = { value = scope:royal_prestige subtract = 25 }
+							}
+						}
+					}
+				}
+				debug_log = "W20C_PM Crown settled bill"
+			}
+			# Exercise a definite loss regardless of the random supply outcome.
+			title:e_britannia = {
+				set_variable = { name = w20c_confidence_pending value = 1 }
+				set_variable = { name = w20c_confidence_noes value = 15 }
+			}
+			if = {
+				limit = {
+					w20c_parliament_challenge_trigger = yes
+					w20c_parliament_can_step_down_trigger = no
+				}
+				debug_log = "W20C_PM contested"
+			}
+			title:e_britannia = { w20c_parliament_confidence_return_effect = yes }
+			if = {
+				limit = {
+					title:e_britannia = {
+						var:w20c_confidence_result = 2 var:w20c_confidence_ayes = 17
+						var:w20c_confidence_noes = 15 has_variable = w20c_supply_closed
+					}
+				}
+				debug_log = "W20C_PM lost confidence"
+			}
+		}
+		else = {
+			save_scope_value_as = { name = w20c_departure_term value = 1 }
+			w20c_parliament_step_down_effect = yes
+			w20c_parliament_step_down_effect = yes
+			if = {
+				limit = {
+					gold = scope:pm_gold prestige = scope:pm_prestige
+					title:e_britannia.holder = { gold = scope:royal_gold prestige = scope:royal_prestige }
+					title:e_britannia = {
+						var:w20c_confidence_result = 4
+						NOT = { has_variable = w20c_supply_grant }
+						NOT = { has_variable = w20c_supply_closed }
+					}
+				}
+				debug_log = "W20C_PM resigned before supply"
+			}
+		}
+		# An outgoing premier cannot use a stale button or cast another bill.
+		w20c_parliament_vote_effect = { GRANT = 75 RESISTANCE = 20 }
+		if = {
+			limit = {
+				is_ai = no is_playable_character = yes
+				w20c_parliament_backbench_trigger = yes
+				w20c_parliament_reader_trigger = yes
+				w20c_parliament_executive_trigger = no
+				title:e_britannia = {
+					var:w20c_ministry_term = 2 has_variable = w20c_alternate_ministry
+					has_variable = w20c_resignation_closed
+					NOT = { has_variable = w20c_confidence_pending }
+					trigger_if = {
+						limit = { character:1300000373 = { has_character_flag = w20c_test_confidence } }
+						var:w20c_supply_grant = 25
+					}
+					trigger_else = { NOT = { has_variable = w20c_supply_grant } }
+				}
+			}
+			debug_log = "W20C_PM still Baldwin"
+		}
+		trigger_event = { id = w20cpremier.2 days = 1 }
+	}
+}
+
+w20cpremier.2 = {
+	type = character_event
+	hidden = yes
+	immediate = {
+		debug_log = "W20C_PM next [GetCurrentDate.GetString]"
+		if = {
+			limit = {
+				this = character:1300000373 is_ai = no
+				primary_title = title:c_nf_w20c_1929_173
+				w20c_parliament_backbench_trigger = yes
+				character:1300000339 = {
+					is_ai = yes w20c_parliament_premier_trigger = yes
+					primary_title = title:c_nf_w20c_1929_139
+					w20c_parliament_can_step_down_trigger = no
+				}
+				title:e_britannia.holder = {
+					w20c_parliament_crown_trigger = yes
+					is_ai = yes this = character:1300000259
+					capital_province.barony = title:b_london
+					player_heir = character:1300000560
+				}
+			}
+			debug_log = "W20C_PM office only"
+		}
+		# Simulate a deliberate player switch only after verifying continuity.
+		set_player_character = character:1300000339
+		character:1300000339 = {
+			if = {
+				limit = { is_ai = no character:1300000373 = { is_ai = yes } w20c_parliament_premier_trigger = yes }
+				debug_log = "W20C_PM switched to Chamberlain"
+			}
+			w20c_parliament_step_down_effect = yes
+			if = {
+				limit = { character:1300000373 = { has_character_flag = w20c_test_confidence } }
+				w20c_parliament_vote_effect = { GRANT = 75 RESISTANCE = 20 }
+				if = {
+					limit = { w20c_parliament_open_trigger = no title:e_britannia = { var:w20c_supply_grant = 25 } }
+					debug_log = "W20C_PM deadline held"
+				}
+			}
+			else_if = {
+				limit = { w20c_parliament_open_trigger = yes }
+				w20c_parliament_vote_effect = { GRANT = 25 RESISTANCE = 0 }
+				if = {
+					limit = { w20c_parliament_open_trigger = no title:e_britannia = { var:w20c_supply_grant = 25 } }
+					debug_log = "W20C_PM successor proposed"
+				}
+			}
+			set_player_character = character:1300000373
+		}
+		if = {
+			limit = {
+				is_ai = no w20c_parliament_backbench_trigger = yes
+				character:1300000339 = { is_ai = yes w20c_parliament_premier_trigger = yes }
+				title:e_britannia = { var:w20c_ministry_term = 2 has_variable = w20c_supply_closed }
+			}
+			debug_log = "W20C_PM switched back"
+		}
+		debug_log = "W20C_PM END"
+	}
+}

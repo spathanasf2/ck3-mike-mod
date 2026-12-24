@@ -10,12 +10,22 @@ w20c_parliament_decision = {
 	picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
 	is_shown = {
 		is_ai = no
-		w20c_parliament_crown_trigger = yes
+		w20c_parliament_reader_trigger = yes
 	}
 	effect = {
-		custom_tooltip = w20c_parliament_decision_effect
 		if = {
-			limit = { w20c_parliament_challenge_trigger = yes }
+			limit = { w20c_parliament_backbench_trigger = yes }
+			custom_tooltip = w20c_parliament.0001.reader.tt
+		}
+		else = {
+			custom_tooltip = w20c_parliament_decision_effect
+			if = {
+				limit = { w20c_parliament_premier_trigger = yes }
+				custom_tooltip = w20c_parliament.0001.office.tt
+			}
+		}
+		if = {
+			limit = { title:e_britannia = { has_variable = w20c_confidence_pending } }
 			custom_tooltip = w20c_parliament.0001.pending
 		}
 		if = {

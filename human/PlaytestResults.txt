@@ -1,4 +1,58 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.18  |  23 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.19  |  23 December 2026
+Playing the person through a change of ministry
+
+Five release checks passed in CK3 1.21.2 on Windows with Roads to Power.
+The separate Assembly experiment found a limitation described below.
+
+1929, 2–3 January              What the engine recorded
+Voluntary resignation          Baldwin stayed playable with his family title.
+Without Silk & Silver          Same transfer and first bill under Chamberlain.
+Controlled 17–15 defeat        Baldwin stayed in play. The annual lock held.
+
+All three started as Baldwin and checked his player status after CK3's
+internal reload. The handover changed the ministry once. The next day
+Baldwin still had player control. Only then did the test deliberately
+switch to Chamberlain, check his authority and switch back to Baldwin.
+The outgoing MP could read Parliament and could not initiate another bill.
+The Crown retained London and its heir. The two voluntary cases started
+before supply. In the third, the Crown settled a bill and a test-only
+motion forced the defeat independently of that bill's random tally.
+
+The 1901 and 1929 Crown tests separately passed forced succession, 95
+British county checks in each start and all 36 and 51 named landed ruler
+checks respectively. The two landless politicians are tested separately.
+
+Native Assembly experiment • excluded from the release
+An isolated 1929 test added a government with feudal mechanics, the
+assembly rule, noble families, a membership law and a majority threshold.
+We marked exactly 33 prospective Commons members and seven peers after
+the lobby. These were sample vassals, not a historical list of MPs.
+
+On 3 January the British Crown and both politicians were still playable.
+Both the title's roster and vassal membership checks found zero seated
+members. Two opposite approval checks both allowed the action. A Swedish
+comparison using the standard republic government reported members and
+distinguished the same controls. No actual vote was cast in that trial.
+The result rules out this configuration for release. Other approaches
+remain possible. The ordinary Republic screen also checks government type.
+
+Reproduction from the project root with $game set to the CK3 game folder
+python -m tools.premier --game "$game"
+python -m tools.premier --game "$game" --without-silk
+python -m tools.premier --game "$game" --confidence
+python -m tools.playtest --game "$game" --succession
+python -m tools.assembly_trial --game "$game"
+The last command reports the missing seats and returns a failing exit
+code. It writes the test configuration only to a disposable profile.
+
+Still to check in a normal game
+Confirm the visible character picker and switch menu, event layout and
+named saves. Scripted changes of control cannot verify a clickable menu.
+The earlier three-year observer runs below apply to 0.1.18. They do not
+establish long-term player stability for this build. Earlier history,
+trade, heraldry and map warnings remain.
+
+THE WARS OF THE 20TH CENTURY  |  0.1.18  |  23 December 2026
 Three years at Westminster
 
 What passed in CK3 1.21.2 on Windows
