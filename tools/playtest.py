@@ -12,6 +12,7 @@ import zipfile
 
 from . import parliament_probe, realm_check, royal_probe, royal_tour_probe, switch_check
 from .script import read
+from .realms import table
 from .validate import HUMAN, ROOT, SOURCE, version
 
 
@@ -123,11 +124,13 @@ def analyze(profile, year, release, succession=False):
     mod = profile / f"mod/20th_Century_Wars_{release}"
     rulers = switch_check.targets(mod, year)
     seats = realm_seats(year)
+    # Tibet had an emperor above it in 1901, although CK3 gives it imperial rank.
+    vassals = {r["title"] for r in table("states.csv") if r["overlord"] and r["year"] in ("both", str(year))}
     for key in rulers:
         required = {"matched", "alive", "ruler", "landed", "county", "capital", "own_capital", "playable"}
         if key in seats:
             required.add("seat")
-        if key.startswith(("e_", "h_")):
+        if key.startswith(("e_", "h_")) and key not in vassals:
             required.add("independent")
         missing = required - switches.get(key, set())
         if missing:

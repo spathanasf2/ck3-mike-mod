@@ -101,6 +101,6 @@ w20c_switch = {{
 def parse(log_text: str) -> dict[str, set[str]]:
     """Group W20C_SWITCH observations from a single profile's debug.log."""
     results = {}
-    for title, tag in re.findall(r"(?m)\bW20C_SWITCH (\w+) (\w+)\r?$", log_text):
+    for title, tag in re.findall(r"(?m)\bW20C_SWITCH ([\w-]+) (\w+)\r?$", log_text):
         results.setdefault(title, set()).add(tag)
     return results

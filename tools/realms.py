@@ -28,6 +28,7 @@ PLACES = MOD / "localization/english/w20c_places_l_english.yml"
 YEARS = (1901, 1929)
 # Parliament reads the shape of these realms. Only Oriel moves, in 1929.
 ISLES = {"e_britannia", "k_scotland", "k_ireland", "k_wales", "d_cornwall"}
+NORTHERN = {"c_orkney", "c_shetland", "d_northern_isles"}      # CK3 files them under Norway
 UNFROZEN = {(1929, "c_oriel")}
 # People without a state: each local group keeps its own chief.
 STATELESS = {"NONE", "SOM"}
@@ -101,7 +102,7 @@ class Realms:
         self.top = {o: s["title"] for o, s in self.states.items()}
         self.reserved = {t: o for o, t in self.top.items()}
         self.frozen = {c for c, up in atlas.chain.items() if up and up[-1] in ISLES and (year, c) not in UNFROZEN}
-        self.frozen |= {t for c in list(self.frozen) for t in atlas.chain[c]}
+        self.frozen |= {t for c in list(self.frozen) for t in atlas.chain[c]} | NORTHERN
         # Religious offices, noble houses and other titles without land stay as they are.
         self.land = set(atlas.chain) | {t for up in atlas.chain.values() for t in up} | set(self.reserved)
         self.seats = {r["title"]: r[f"county_{year}"] for r in seats() if r[f"county_{year}"]}
@@ -395,16 +396,16 @@ class Realms:
             if t[0] in "kd" and h != "0" and h[:2] in ("11", "12") and h not in landed and t not in self.frozen | self.offices:
                 hold[t] = "0"
         self.home, self.heads, self.unions = home, heads, unions
-        # Every county's own seat is held by its count. Other holdings stay local.
+        # Every county's own seat is held by its count. Other holdings stay with
+        # local barons. A lord who lost the county does not keep a castle in it.
+        lords = {h for t, h in hold.items() if t[0] in "hekdc" and h != "0"}
         for b, c in a.baronies.items():
             if c not in a.chain or b not in hold or c in self.frozen:
                 continue
             h = hold[b]
             if b == a.capital.get(c):
                 hold[b] = hold[c]
-            elif h != "0" and h != hold[c] and h in home and home[h] != self.group[c]:
-                hold[b] = hold[c]
-            elif h != "0" and h[:2] == "13" and h != hold[c]:
+            elif h != "0" and h != hold[c] and h in lords:
                 hold[b] = hold[c]
 
     # --- who answers to whom ---------------------------------------------------------

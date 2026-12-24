@@ -210,7 +210,7 @@ d_courland,Courland,Courland,unit 1901; historical region 1929
 d_crimea,Crimea,Crimea,historical region 1901; unit 1929
 d_croatia,Modrus-Fiume,Primorje-Krajina,"county 1901, unit 1929"
 d_currezia,Eastern Switzerland,Eastern Switzerland,geographical region
-d_cyprus,Cyprus,Cyprus,unit
+d_cyprus,Cyprus and Malta,Cyprus and Malta,unit
 d_cyrenaica,Benghazi,Cyrenaica,unit
 d_dadhipadra,Indore,Indore,unit and main town
 d_dagomba,Gonja,Tamale,"historical region 1901, main town 1929"
@@ -386,7 +386,7 @@ d_jinshang,Hingan,Ankang,main town
 d_julich,Aix-la-Chapelle,Aachen,main town
 d_juyan,Etsin Gol,Etsin Gol,river region
 d_jylland,Jutland,Jutland,geographical region
-d_kaabu,Goa and Timor,Goa and Timor,colonies
+d_kaabu,Portuguese Colonies,Portuguese Colonies,colonies
 d_kabul,Kabul,Kabul,unit
 d_kaffa,Kaffa,Kaffa,unit
 d_kagha,Katagum,Maiduguri,unit; 1929 main town
@@ -918,7 +918,7 @@ k_bihar,Behar,Bihar,"historical region 1901, unit 1929"
 k_bjarmaland,Northern Russia,Northern Russia,wider region
 k_blemmyia,Eastern Sudan,Eastern Sudan and Aden,"part of the unit, with Aden 1929"
 k_bohemia,Austria and Bohemia,,wider region
-k_borgu,Togoland,Dahomey,unit
+k_borgu,German Africa,Dahomey,unit
 k_brittany,Brittany,Brittany,"historical region, same land as the duchy"
 k_burgundy,Southeastern France,Eastern France,"wider region, with Alsace-Lorraine 1929"
 k_buryatia,Transbaikalia,Transbaikalia,wider region

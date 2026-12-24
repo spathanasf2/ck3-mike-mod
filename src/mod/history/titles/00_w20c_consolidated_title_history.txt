@@ -7718,7 +7718,7 @@ b_Goryeo_Yanggwan_Gwangju = {
 
 b_Goryeo_Yanggwan_Gyeonju = {
 	1901.1.1 = {
-		holder = 1100003330
+		holder = 1300000090
 	}
 	1929.1.1 = {
 		holder = 1200003330
@@ -9851,10 +9851,10 @@ b_PHI_Balabac = {
 
 b_PHI_Batangan = {
 	1901.1.1 = {
-		holder = 1100001747
+		holder = 1300031078
 	}
 	1929.1.1 = {
-		holder = 1200001747
+		holder = 1300031079
 	}
 }
 
@@ -9905,10 +9905,10 @@ b_PHI_Binalbagan = {
 
 b_PHI_Binangonan = {
 	1901.1.1 = {
-		holder = 1100001747
+		holder = 1300031078
 	}
 	1929.1.1 = {
-		holder = 1200001747
+		holder = 1300031079
 	}
 }
 
@@ -10202,10 +10202,10 @@ b_PHI_Kankabatok = {
 
 b_PHI_Kapampangan = {
 	1901.1.1 = {
-		holder = 1100001747
+		holder = 1300031078
 	}
 	1929.1.1 = {
-		holder = 1200001747
+		holder = 1300031079
 	}
 }
 
@@ -17249,10 +17249,10 @@ b_arles = {
 
 b_arlon = {
 	1901.1.1 = {
-		holder = 1100000345
+		holder = 1300000007
 	}
 	1929.1.1 = {
-		holder = 1200000345
+		holder = 1300000233
 	}
 }
 
@@ -20516,7 +20516,7 @@ b_ban_pang = {
 
 b_banam = {
 	1901.1.1 = {
-		holder = 1100002665
+		holder = 1300031070
 	}
 	1929.1.1 = {
 		holder = 1200002665
@@ -22289,10 +22289,10 @@ b_bekwai = {
 
 b_belapura = {
 	1901.1.1 = {
-		holder = 1100004363
+		holder = 1300000317
 	}
 	1929.1.1 = {
-		holder = 1200004363
+		holder = 1300000317
 	}
 }
 
@@ -24440,7 +24440,7 @@ b_boksanbanya = {
 
 b_bokthang = {
 	1901.1.1 = {
-		holder = 1100000938
+		holder = 1300031069
 	}
 	1929.1.1 = {
 		holder = 1200000938
@@ -33341,7 +33341,7 @@ b_dikutateni = {
 
 b_dikwa = {
 	1901.1.1 = {
-		holder = 1100004568
+		holder = 1300031004
 	}
 	1929.1.1 = {
 		holder = 1200004568
@@ -39182,7 +39182,7 @@ b_galway = {
 
 b_gambaru = {
 	1901.1.1 = {
-		holder = 1100004568
+		holder = 1300031005
 	}
 	1929.1.1 = {
 		holder = 1200004568
@@ -43676,7 +43676,7 @@ b_harjumaa = {
 		holder = 1100001060
 	}
 	1929.1.1 = {
-		holder = 1200001060
+		holder = 1300000222
 	}
 }
 
@@ -44402,10 +44402,10 @@ b_heshun = {
 
 b_hetauda = {
 	1901.1.1 = {
-		holder = 1100000801
+		holder = 1300031037
 	}
 	1929.1.1 = {
-		holder = 1200000801
+		holder = 1300031039
 	}
 }
 
@@ -51089,7 +51089,7 @@ b_kangra = {
 
 b_kangyu = {
 	1901.1.1 = {
-		holder = 1100000938
+		holder = 1300031069
 	}
 	1929.1.1 = {
 		holder = 1200000938
@@ -65114,7 +65114,7 @@ b_masyaf = {
 		holder = 1100004207
 	}
 	1929.1.1 = {
-		holder = 1200004207
+		holder = 1300031065
 	}
 }
 
@@ -65219,7 +65219,7 @@ b_matomai = {
 
 b_matrah = {
 	1901.1.1 = {
-		holder = 1100002470
+		holder = 1300031040
 	}
 	1929.1.1 = {
 		holder = 1200002470
@@ -72086,7 +72086,7 @@ b_nose = {
 
 b_noteborg = {
 	1901.1.1 = {
-		holder = 1100000052
+		holder = 1300000153
 	}
 	1929.1.1 = {
 		holder = 1200000052
@@ -74183,10 +74183,10 @@ b_ostfurstenfeld = {
 
 b_osthammar = {
 	1901.1.1 = {
-		holder = 1100000523
+		holder = 1300000155
 	}
 	1929.1.1 = {
-		holder = 1200000523
+		holder = 1300000265
 	}
 }
 
@@ -76229,7 +76229,7 @@ b_phnom_penh = {
 		holder = 1300000505
 	}
 	1929.1.1 = {
-		holder = 1200004272
+		holder = 1300000369
 	}
 }
 
@@ -79151,7 +79151,7 @@ b_qumisha = {
 
 b_qundo = {
 	1901.1.1 = {
-		holder = 1100000938
+		holder = 1300031069
 	}
 	1929.1.1 = {
 		holder = 1200000938
@@ -92057,10 +92057,10 @@ b_tanadaris = {
 
 b_tanahun = {
 	1901.1.1 = {
-		holder = 1100000696
+		holder = 1300031036
 	}
 	1929.1.1 = {
-		holder = 1200000696
+		holder = 1300031038
 	}
 }
 
@@ -204168,13 +204168,13 @@ d_currezia = {
 d_cyprus = {
 	1901.1.1 = {
 		holder = 1100003368
-		liege = k_cyprus
+		liege = e_britannia
 		de_jure_liege = k_cyprus
 		name = w20c_region_d_cyprus_1901
 	}
 	1929.1.1 = {
 		holder = 1200003368
-		liege = k_cyprus
+		liege = e_britannia
 		de_jure_liege = k_cyprus
 		name = w20c_region_d_cyprus_1929
 	}
@@ -212591,13 +212591,13 @@ d_north_saikaido = {
 d_northern_isles = {
 	1901.1.1 = {
 		holder = 1100001567
-		liege = k_cyprus
-		de_jure_liege = k_cyprus
+		liege = k_scotland
+		de_jure_liege = k_scotland
 	}
 	1929.1.1 = {
 		holder = 1200001567
-		liege = k_cyprus
-		de_jure_liege = k_cyprus
+		liege = k_scotland
+		de_jure_liege = k_scotland
 	}
 }
 
@@ -220300,14 +220300,14 @@ k_cumbria = {
 
 k_cyprus = {
 	1901.1.1 = {
-		holder = 1100003368
-		liege = e_britannia
+		holder = 0
+		liege = 0
 		de_jure_liege = e_britannia
 		name = w20c_region_k_cyprus_1901
 	}
 	1929.1.1 = {
-		holder = 1200003368
-		liege = e_britannia
+		holder = 0
+		liege = 0
 		de_jure_liege = e_britannia
 		name = w20c_region_k_cyprus_1929
 	}

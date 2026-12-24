@@ -216,7 +216,7 @@ b_Goryeo_Yanggwan_Dangseong,c_dangseong,1100003330,1200003330
 b_Goryeo_Yanggwan_Goeju,no_holding,1100000760,1200000760
 b_Goryeo_Yanggwan_Gongju,c_gongju,1100000760,1200000760
 b_Goryeo_Yanggwan_Gwangju,c_gwangju,1100003330,1200003330
-b_Goryeo_Yanggwan_Gyeonju,no_holding,1100003330,1200003330
+b_Goryeo_Yanggwan_Gyeonju,no_holding,1300000090,1200003330
 b_Goryeo_Yanggwan_Hongju,c_hongju,1100000760,1200000760
 b_Goryeo_Yanggwan_Jangyeon,no_holding,1100000760,1200000760
 b_Goryeo_Yanggwan_Wonju,c_wonju,1100002492,1200002492
@@ -317,13 +317,13 @@ b_PHI_Apayo,c_PHI_igorot,1100002385,1200002385
 b_PHI_Babuyan,c_PHI_ivatan,1100003747,1200003747
 b_PHI_Bagua_Inged,c_PHI_cotabato,1100003690,1200003690
 b_PHI_Balabac,no_holding,1100000996,1200000996
-b_PHI_Batangan,no_holding,1100001747,1200001747
+b_PHI_Batangan,no_holding,1300031078,1300031079
 b_PHI_Baybay,c_PHI_tandaya,1100000792,1200000792
 b_PHI_Benguet,no_holding,1100001222,1200001222
 b_PHI_Bigan,c_PHI_samtoy,1100003747,1200003747
 b_PHI_Binalatongan,c_PHI_pangasinan,1100003747,1200003747
 b_PHI_Binalbagan,c_PHI_buglas,1100000792,1200000792
-b_PHI_Binangonan,no_holding,1100001747,1200001747
+b_PHI_Binangonan,no_holding,1300031078,1300031079
 b_PHI_Bolinao,no_holding,1100001401,1200001401
 b_PHI_Bool,c_PHI_bool_and_cebu,1100003917,1200003917
 b_PHI_Borongan,no_holding,1100004449,1200004449
@@ -336,7 +336,7 @@ b_PHI_Ibat,c_PHI_ibalong,1100001747,1200001747
 b_PHI_Ilongot,no_holding,1100003637,1200003637
 b_PHI_Irong_Irong,c_PHI_panay,1100000792,1200000792
 b_PHI_Kalinga,no_holding,1100002385,1200002385
-b_PHI_Kapampangan,no_holding,1100001747,1200001747
+b_PHI_Kapampangan,no_holding,1300031078,1300031079
 b_PHI_Kirino,no_holding,1100004334,1200004334
 b_PHI_Magugpo,c_PHI_mandaya,1100003965,1200003965
 b_PHI_Malita,c_PHI_sarangani,1100003965,1200003965
@@ -648,7 +648,7 @@ b_ariksar,c_ariksar,1100004664,1200004664
 b_arkalyk,c_arkalyk,1100002540,1200002540
 b_arkat,c_arkat,1100003261,1200003261
 b_arles,c_arles,1100003108,1200003108
-b_arlon,no_holding,1100000345,1200000345
+b_arlon,no_holding,1300000007,1300000233
 b_armagnac,c_armagnac,1100001367,1200001367
 b_arnhem,c_arnhem,1100000889,1200000889
 b_arnsberg,c_arnsberg,1100003933,1200003933
@@ -876,7 +876,7 @@ b_bekdas,c_bekdas,1100000138,1200000138
 b_bekes,c_bekes,1100002173,1200001918
 b_beksima,c_beksima,1100000376,1200004047
 b_bekwai,no_holding,1100000136,1200000136
-b_belapura,no_holding,1100004363,1200004363
+b_belapura,no_holding,1300000317,1300000317
 b_belebey,c_belebey,1100000686,1200000686
 b_beljan,no_holding,1100002300,1200002300
 b_bellac,c_bellac,1100002909,1200002909
@@ -1379,7 +1379,7 @@ b_diez,no_holding,1100002105,1200002105
 b_diglipur,no_holding,1100000035,1200000035
 b_dih-e-khalaf,c_upper_ghur,1100002932,1200002932
 b_dijon,c_dijon,1100003510,1200003510
-b_dikwa,no_holding,1100004568,1200004568
+b_dikwa,no_holding,1300031004,1200004568
 b_dilsbo,no_holding,1100000594,1200000594
 b_dimapur,c_dimapur,1100000046,1200000046
 b_dinawar,c_dinawar,1100000329,1200000329
@@ -1874,7 +1874,7 @@ b_hapsal,c_wiek,1100002136,1200002136
 b_harar,c_harar,1100002771,1200002771
 b_hargaya,c_hargaya,1100004159,1200004159
 b_haripunjaya,c_haripunjaya,1100001676,1200001676
-b_harjumaa,no_holding,1100001060,1200001060
+b_harjumaa,no_holding,1100001060,1300000222
 b_harlau,no_holding,1100002820,1200000478
 b_harran,c_harran,1100000951,1200000951
 b_harshnath,c_vairata,1100000537,1200000537
@@ -3166,7 +3166,7 @@ b_northri_eystridali,c_eystridalir,1100003422,1200003422
 b_northri_gudbrandsdali,no_holding,1100000166,1200000166
 b_norwegian_lister,no_holding,1100003959,1200003959
 b_norwich,c_norfolk,1100000514,1200000514
-b_noteborg,no_holding,1100000052,1200000052
+b_noteborg,no_holding,1300000153,1200000052
 b_nottingham,c_nottinghamshire,1100001858,1200001858
 b_novara,c_novara,1100000763,1200000763
 b_novgorod,c_novgorod,1100000350,1200000350
@@ -3262,7 +3262,7 @@ b_oslosyslar,c_vingulmork,1100002223,1300000269
 b_osmova,no_holding,1100004454,1200004454
 b_osnabruck,c_osnabruck,1100002551,1200002551
 b_ostavall,no_holding,1100001641,1200001641
-b_osthammar,no_holding,1100000523,1200000523
+b_osthammar,no_holding,1300000155,1300000265
 b_ostrov_BJA,no_holding,1100000921,1200000921
 b_otepaa,no_holding,1100000492,1200000492
 b_otrar,c_otrar,1100000199,1200000199
@@ -3362,7 +3362,7 @@ b_phetchabun,c_phetchabun,1100004326,1200004326
 b_philadelphia,c_lydia,1100000573,1200000573
 b_philippopolis,c_philippopolis,1100002124,1200002124
 b_philomelium,c_philomelium,1100003485,1200003485
-b_phnom_penh,no_holding,1300000505,1200004272
+b_phnom_penh,no_holding,1300000505,1300000369
 b_phocaea,c_aeolis,1100003881,1200003881
 b_piacenza,c_piacenza,1100001064,1200001064
 b_piatra_neamnt,c_neamnt,1100002820,1200000478

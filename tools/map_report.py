@@ -25,6 +25,9 @@ so CK3 offers a de jure war. Nobody else gets one. A claim always covers a
 whole county, so disputes over a village, an islet or a river bank are
 listed below but left out of the game.
 
+The pictures in human/maps show the result. Stripes mark claimed land, in
+the colour of the claimant.
+
 Counties cut by a real border go to the state that held most of the land,
 or the capital. Danzig, Kuwait and Doha stand for their states although
 their counties are larger than they were.
