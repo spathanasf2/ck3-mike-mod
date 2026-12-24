@@ -4,6 +4,7 @@ w20c_hiring_macdonald_trigger = {
 	w20c_elector_trigger = yes
 	w20c_mp_22_trigger = yes
 	w20c_parliament_member_trigger = yes
+	is_incapable = no
 }
 
 w20c_can_offer_hiring_trigger = {

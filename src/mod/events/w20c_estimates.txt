@@ -14,6 +14,8 @@ w20cestimates.1 = {
 			}
 			title:e_britannia = { w20c_end_estimates_effect = yes }
 			w20c_parliament_vote_effect = { GRANT = 25 RESISTANCE = 0 }
+			w20c_report_supply_effect = yes
+			w20c_prompt_confidence_effect = yes
 		}
 		else_if = {
 			limit = {
@@ -22,8 +24,13 @@ w20cestimates.1 = {
 			}
 			title:e_britannia = { w20c_end_estimates_effect = yes }
 			w20c_parliament_challenge_effect = yes
+			w20c_report_confidence_effect = yes
 		}
-		else = { title:e_britannia = { w20c_end_estimates_effect = yes } }
+		else = {
+			title:e_britannia = { w20c_end_estimates_effect = yes }
+			w20c_report_cancelled_effect = yes
+			w20c_prompt_confidence_effect = yes
+		}
 	}
 }
 
@@ -37,6 +44,8 @@ w20cestimates.2 = {
 		if = {
 			limit = { w20c_estimates_active_trigger = no }
 			title:e_britannia = { w20c_end_estimates_effect = yes }
+			w20c_report_cancelled_effect = yes
+			w20c_prompt_confidence_effect = yes
 		}
 		else_if = {
 			limit = { title:e_britannia = { has_variable = w20c_estimates_vote_day } }

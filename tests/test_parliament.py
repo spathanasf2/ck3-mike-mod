@@ -155,7 +155,7 @@ class ParliamentTests(unittest.TestCase):
         for body, value in [(self.vote, "republic_assembly_preparation_skill_value"),
                             (self.effects["w20c_parliament_bench_effect"], "ai_law_approval_opinion_value")]:
             self.assertIn("has_dlc_feature = silk_and_silver", body)
-            self.assertIn("exists = scope:proposer", body)
+            self.assertIn("w20c_premier_found_trigger = yes", body)
             self.assertIn(value, body)
 
     def test_only_british_player_can_call_a_division_and_review_is_free(self):

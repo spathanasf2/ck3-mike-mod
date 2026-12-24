@@ -83,10 +83,10 @@ def draw(panel, rows):
                h=42,when=both(available,REVIEW))
     panel.button(14,100,236,"poll_cancel","Cancel schedule",gui("cancel_election","Execute"),RESET,
                  when=both(cancel,neg(CUTOFF)),valid=cancel)
-    panel.text(266,94,600,"poll_booked","Scheduled. Check here on 5 June if other business intervenes.",
+    panel.text(266,94,600,"poll_booked","Scheduled. If other business is in the way on 5 June, the House tries again each day.",
                h=48,when=both(cancel,neg(CUTOFF)))
     blocked = both(neg(NEW),neg(available),neg(both(cancel,neg(CUTOFF))))
-    panel.text(14,94,864,"poll_blocked","A vote, confidence dispute, regency or missing candidate can delay the June transfer. Retry during 1929.",
+    panel.text(14,94,864,"poll_blocked","A vote, a confidence dispute, a regency or an absent minister can hold this up. The six are MacDonald, Snowden, Henderson, Clynes, Alexander and Greenwood.",
                h=50,font=15,when=both(blocked,gui("election_player")))
     panel.text(14,94,862,"poll_reader","Formation is available in 1929 to the executive or, under AI leadership, a parliamentary family.",
                h=48,font=15,when=both(blocked,neg(gui("election_player"))))

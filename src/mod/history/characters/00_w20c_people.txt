@@ -5009,7 +5009,7 @@
 
 1300000209 = {
 	father = 1300000405
-	name = "Alexander I of Yugoslavia"
+	name = "Alexander I Karađorđević"
 	dynasty_house = house_w20c_karadjordjevic
 	faith = orthodox
 	culture = "serbian"
@@ -7929,7 +7929,7 @@
 }
 
 1300000338 = {
-	name = "Mustafa Kemal Atatürk"
+	name = "Mustafa Kemal Pasha"
 	dynasty_house = house_w20c_1929_138
 	faith = sunni
 	rite = hanafi
@@ -11095,7 +11095,9 @@
 	1972.5.28 = { death = yes }
 	1917.7.17 = { dynasty_house = house_w20c_windsor_british }
 	1936.1.20 = { name = "Edward VIII" }
-	1910.6.23 = { name = "Edward, Prince of Wales" }
+	# A dated name cannot be changed in play. An effect leaves room for the
+	# regnal name this heir takes on accession.
+	1910.6.23 = { effect = { change_first_name = w20c_styled_prince_of_wales } }
 }
 
 1300000561 = {
@@ -11113,7 +11115,7 @@
 	1923.4.26 = {
 		add_spouse = 1300000568
 	}
-	1920.6.3 = { name = "Albert, Duke of York" }
+	1920.6.3 = { effect = { change_first_name = w20c_styled_duke_of_york } }
 }
 
 1300000562 = {

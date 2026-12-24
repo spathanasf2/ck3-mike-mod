@@ -23,8 +23,20 @@ class ElectionTests(unittest.TestCase):
         self.assertIn("current_date >= 1929.6.5",rules["w20c_election_ready_trigger"])
         self.assertIn("current_date < 1930.1.1",rules["w20c_election_ready_trigger"])
         self.assertIn("is_ai = no",rules["w20c_election_player_trigger"])
+        # Only the three returned ministers are needed. The other four seats
+        # vote through their family titles.
         for seat in election.new_members():
-            self.assertIn("has_title = title:c_nf_w20c_return_"+seat,rules["w20c_election_candidates_trigger"])
+            check = self.assertIn if seat in ("10", "11", "12") else self.assertNotIn
+            check("has_title = title:c_nf_w20c_return_"+seat,rules["w20c_election_candidates_trigger"])
+        # The opening callback, every booking and every accession share one retry.
+        retry = dict(blocks(event))["w20celection.2"]
+        self.assertIn("this = title:e_britannia.holder", retry)
+        self.assertIn("current_date < 1930.1.1", retry)
+        self.assertIn("w20celection.2 days = 1", retry)
+        for path in ("w20c_election.txt", "w20c_constitution.txt"):
+            self.assertIn("w20celection.2 days = 1", read(MOD / "common/scripted_effects" / path))
+        debate = dict(blocks(read(MOD / "common/scripted_triggers/w20c_debate.txt")))
+        self.assertIn("current_date < 1929.5.21", debate["w20c_can_schedule_division_trigger"])
 
     def test_transfer_never_spends_or_reopens_a_division(self):
         effects = read(MOD / "common/scripted_effects/w20c_election.txt")

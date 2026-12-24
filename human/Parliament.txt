@@ -1,5 +1,5 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • THE PRIME MINISTER • 0.1.32
+WESTMINSTER • THE PRIME MINISTER • 0.1.33
 
 Who governs Britain?
 
@@ -172,7 +172,7 @@ Leaving office
 
 Open Ministry details. Choose Consider offering my resignation and review the proposed successor. Cancel to stay in office or confirm the handover. In a Conservative reshuffle an eligible outgoing premier takes Health. Another voluntary resignation is unavailable for a year after a change of ministry. A confidence challenge still takes priority. If a Commons defeat is unresolved, use its proceedings to resign or put the question to MPs.
 
-The opening majority can change leaders. After June, a Labour resignation brings back a Conservative government in the same elected House. The displaced premier remains playable. You keep your character through a change of office. Ordinary CK3 death and family succession are separate.
+The opening majority can change leaders. After June, a Labour resignation brings back a Conservative government in the same elected House. If the House then votes that government out, MacDonald returns. The displaced premier remains playable. You keep your character through a change of office. Ordinary CK3 death and family succession are separate.
 
 Reading the Westminster window
 
@@ -190,7 +190,7 @@ holder. ElectorFamilies.txt describes the succession limits.
 
 If the Commons refuses supply
 
-Select Confidence in the 1929 window or open the challenge through Open the British Parliament. The defeated bill costs the sovereign 25 prestige and pays nothing. You can adjourn without paying again. An unresolved challenge blocks the next supply bill even after the date shown.
+Select Confidence in the 1929 window or open the challenge through Open the British Parliament. If both offices are run by the computer, the motion goes to the House within 21 days. The defeated bill costs the sovereign 25 prestige and pays nothing. You can adjourn without paying again. An unresolved challenge blocks the next supply bill even after the date shown.
 
 • Let the Commons divide. The motion says the House has NO confidence in the ministry. Seventeen Ayes bring it down. At 16–16 the Speaker votes No and the ministry survives. The seven peers have no vote here.
 • Accept the ministry's resignation. The next government takes office immediately without another division.
@@ -204,7 +204,7 @@ Start     First premier              Alternative                 Commons seat
 1901      Lord Salisbury, Lords      Arthur Balfour              One of 19 Unionists
 1929      Stanley Baldwin, Commons   Neville Chamberlain         One of 21 Conservatives
 
-Balfour and Chamberlain put economy first. Their MPs are three percentage points more likely to support ordinary supply and three points less likely to support expanded supply. An unavailable premier leaves an acting minister in the same seat. See Election.txt for the optional 1929 election and LabourMinistry.txt for MacDonald's Cabinet.
+Balfour and Chamberlain put economy first. Their MPs are three percentage points more likely to support ordinary supply and three points less likely to support expanded supply. If a premier cannot serve, another leader who can takes office. An acting minister fills the seat only when nobody can. See Election.txt for the optional 1929 election and LabourMinistry.txt for MacDonald's Cabinet.
 
 Historical basis and design choices
 
@@ -227,7 +227,7 @@ Would you risk losing 25 prestige for a chance at 75 gold, or would you take the
 
 Playing as Britain
 
-Start on 1 January 1901 or 1 January 1929 as the independent British sovereign. Open Decisions → Realm → Open the British Parliament. The decision also works for a successor whose primary title remains e_britannia under the British government for that date. In 1929 the sitting playable premier can also initiate the vote. The AI does not initiate it.
+Start on 1 January 1901 or 1 January 1929 as the independent British sovereign. Open Decisions → Realm → Open the British Parliament. The decision also works for a successor whose primary title remains e_britannia under the British government for that date. In 1929 the sitting playable premier can also initiate the vote. From March 1929 a computer-run ministry calls the vote itself. A player on the throne is asked first. See GovernmentBusiness.txt.
 
 Read the balance in the Commons and the Lords. Ask the ministry to seek 25 gold in ordinary supply or press for 75 gold at greater risk. A defeat costs 25 prestige and releases no gold. A successful bill pays the requested amount once. Closing the session without a division costs nothing. Reopen the decision to read the last vote, including support on each bench.
 
@@ -235,7 +235,7 @@ Once a division is held, both requests are unavailable for twelve months. The re
 
 Who votes
 
-Each House is reduced to a fixed number of seats. The 40 include the Prime Minister and Speaker. The Crown has no vote. These are representative seats, without 40 additional characters. The seven peers are a design choice that keeps most seats in the elected House.
+Each House is reduced to a fixed number of seats. The 40 include the Prime Minister and Speaker. The Crown has no vote. In 1901 these are representative seats without individual characters. In 1929 every seat has a named holder. The seven peers are a design choice that keeps most seats in the elected House.
 
 Start       Ordinary Commons seats                                     Chair     Peers    Total
 1901        19 Unionist, 9 Liberal and other, 4 Irish Nationalist      1         7        40

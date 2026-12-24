@@ -1,4 +1,39 @@
-﻿British realm playtest • 0.1.32
+﻿British realm playtest • 0.1.33
+
+START HERE   •   Fresh 1929 game, no earlier saves needed
+
+Choose 0.1.33 - Choose a Character in releases\Compare, then 1929 →
+Westminster. The other 0.1.33 shortcuts open the same version. Use a new
+save name. Your 0.1.32 campaigns stay in their own profile.
+
+1   Does the government feel alive?
+    Play Winston Churchill. Unpause in January and leave Westminster
+    alone. From March to September you should get a supply letter and a
+    Roads letter. Vote from the supply letter. Is it clear what you were
+    asked, when the House votes and what happened?
+
+2   Does the window behave?
+    The Westminster button moves up when CK3's army buttons or another
+    map mode need the space. Escape should close the window. The current
+    tab should look pressed in. Overview → Public accounts should open
+    on Laws with Silk & Silver.
+
+3   Try the throne
+    Play George V, or Victoria in 1901. The Prime Minister should ask for
+    an audience within three months. Is one audience with every choice
+    easier than looking for the decision?
+
+4   Break a ministry
+    As MacDonald, vote No on supply. If the grant fails, the confidence
+    motion follows by itself. Schedule the June handover and see whether
+    it arrives. Save, reload and check the date again.
+
+Leave comments in human\PlaytestNotes.txt or begin a new line with >>
+in a guide. Useful details are the build, date, character, UI scale,
+exact tooltip and what changed after loading.
+
+Earlier checks
+British realm playtest • 0.1.32
 
 START HERE   •   Fresh 1929 game, no earlier saves needed
 

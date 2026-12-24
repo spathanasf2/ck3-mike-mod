@@ -3,7 +3,7 @@
 CK3 conversion for 1 January 1901 and 1 January 1929. This checkout targets
 CK3 1.21.2 with Roads to Power. Add Silk & Silver for Assembly laws and decrees.
 
-For **0.1.32**, choose **New Game → 1929 → Westminster**. Start with
+For **0.1.33**, choose **New Game → 1929 → Westminster**. Start with
 [the short playtest](human/MorningReview.txt).
 On **Families**, switch between Roads, Supply and Confidence to
 read commitments under each portrait. Use [a hook to secure a family vote](human/Pressure.txt), start
@@ -20,6 +20,9 @@ vote or [schedule a debate](human/Debate.txt) under an AI Prime Minister. **Asse
 CK3's republic view for the native law test. Its graphical controls
 still need a [playtest](human/BritishPlaytest.txt).
 
+The government [runs its own business](human/GovernmentBusiness.txt) from March 1929 and writes to
+you when the House divides. A player on the throne gets an audience.
+
 Regular Select Character and Switch Character remain available.
 A change of government leaves the player in control of their character.
 The 1901 start keeps the Crown's parliamentary decision.
@@ -27,7 +30,7 @@ See [the Cabinet reports](human/CabinetPapers.txt) for local unrest and illness.
 See [the latest findings](human/PlaytestResults.txt).
 
 Mike created the original mod and directs the design. Codex contributed
-implementation, testing and documentation.
+implementation, testing and documentation up to 0.1.32. Claude continues from 0.1.33.
 See [player instructions](human/PlayerGuide.txt), [ruler switching](human/RulerSwitching.txt),
 [royal standing](human/RoyalStanding.txt) and [current priorities](human/WarMaster.txt).
 
@@ -84,6 +87,17 @@ python -m tools.election_probe --game "$game" --case calendar
 python -m tools.election_probe --game "$game" --case votes
 python -m tools.election_probe --game "$game" --case continuity
 python -m tools.voice_probe --game "$game"
+python -m tools.business_probe --game "$game" --case disputes
+python -m tools.business_probe --game "$game" --case resigns
+python -m tools.business_probe --game "$game" --case line
+python -m tools.business_probe --game "$game" --case line_1901
+python -m tools.business_probe --game "$game" --case calendar
+python -m tools.business_probe --game "$game" --case member
+python -m tools.business_probe --game "$game" --case successors
+python -m tools.business_probe --game "$game" --case accession
+python -m tools.business_probe --game "$game" --case audience
+python -m tools.business_probe --game "$game" --case victoria
+python -m tools.business_probe --game "$game" --case early
 python -m tools.estimates_probe --game "$game" --case sitting
 python -m tools.estimates_probe --game "$game" --case reload
 python -m tools.estimates_probe --game "$game" --case takeover
@@ -106,6 +120,14 @@ python -m tools.bill_reload --game "$game" --after-vote
 python -m tools.bill_reload --game "$game" --majority --after-vote
 python -m tools.continuity --game "$game" --first-day
 python -m tools.continuity --game "$game"
+```
+
+One command runs that whole list, several at a time when memory allows.
+It reads the list above, so add new checks there.
+
+```powershell
+python -m tools.checks --game "$game"
+python -m tools.checks --game "$game" --only business
 ```
 
 The premier test starts with Baldwin and verifies a resignation or a

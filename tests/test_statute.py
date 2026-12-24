@@ -113,7 +113,7 @@ class StatuteTests(unittest.TestCase):
                             ("vote", "republic_assembly_preparation_skill_value")):
             effect = self.effects[f"w20c_bill_{part}_effect"]
             self.assertIn("has_dlc_feature = silk_and_silver", effect)
-            self.assertIn("exists = scope:proposer", effect)
+            self.assertIn("w20c_premier_found_trigger = yes", effect)
             self.assertIn(value, effect)
 
     def test_both_houses_must_approve_enactment_and_repeal(self):

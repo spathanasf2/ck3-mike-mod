@@ -5952,7 +5952,7 @@
 1100000648 = {
 	name = "Israel"
 	culture = "armenian"
-	faith = miaphysitism
+	faith = armenian_apostolic
 	1863.3.5 = {
 		birth = yes
 	}
@@ -11572,7 +11572,7 @@
 1100001256 = {
 	name = "Ramadan"
 	culture = "levantine"
-	faith = sunni
+	faith = samaritan
 	1855.1.11 = {
 		birth = yes
 	}
@@ -14184,8 +14184,8 @@
 
 1100001541 = {
 	name = "Welf"
-	culture = "bavarian"
-	faith = catholic
+	culture = "greek"
+	faith = orthodox
 	1872.10.3 = {
 		birth = yes
 	}
@@ -27632,7 +27632,7 @@
 1100003008 = {
 	name = "Omerjan"
 	culture = "yughur"
-	faith = vajrayana_faith
+	faith = manichaean_faith
 	1865.12.7 = {
 		birth = yes
 	}
@@ -35605,7 +35605,7 @@
 1100003878 = {
 	name = "Manasseh"
 	culture = "egyptian"
-	faith = sunni
+	faith = miaphysitism
 	1867.3.3 = {
 		birth = yes
 	}
@@ -38931,7 +38931,7 @@
 1100004241 = {
 	name = "Abdullah"
 	culture = "yemeni"
-	faith = sunni
+	faith = nestorian
 	1869.5.25 = {
 		birth = yes
 	}
@@ -49300,7 +49300,7 @@
 1200000648 = {
 	name = "Varaz-Trdat"
 	culture = "armenian"
-	faith = miaphysitism
+	faith = armenian_apostolic
 	1872.6.23 = {
 		birth = yes
 	}
@@ -54916,7 +54916,7 @@
 1200001256 = {
 	name = "Abd-al-Rahman"
 	culture = "levantine"
-	faith = sunni
+	faith = samaritan
 	1892.1.7 = {
 		birth = yes
 	}
@@ -57528,8 +57528,8 @@
 
 1200001541 = {
 	name = "Sigiboto"
-	culture = "bavarian"
-	faith = catholic
+	culture = "greek"
+	faith = orthodox
 	1878.7.22 = {
 		birth = yes
 	}
@@ -70979,7 +70979,7 @@
 1200003008 = {
 	name = "Hoshur"
 	culture = "yughur"
-	faith = vajrayana_faith
+	faith = manichaean_faith
 	1903.7.13 = {
 		birth = yes
 	}
@@ -78957,7 +78957,7 @@
 1200003878 = {
 	name = "Baktmar"
 	culture = "egyptian"
-	faith = sunni
+	faith = miaphysitism
 	1896.3.1 = {
 		birth = yes
 	}
@@ -82283,7 +82283,7 @@
 1200004241 = {
 	name = "Sahba"
 	culture = "yemeni"
-	faith = sunni
+	faith = nestorian
 	1878.7.4 = {
 		birth = yes
 	}

@@ -22,7 +22,9 @@ w20c_schedule = {
 			trigger_event = { id = w20ccontinuity.1 days = 1 }
 		}
 		# Anchor the later checks on a younger courtier. The sovereign may die.
+		# So may a child, and the checks would go with him, so spare him.
 		character:1300000560 ?= {
+			add_trait = immortal
 			trigger_event = { id = w20ccontinuity.2 days = 364 }
 			trigger_event = { id = w20ccontinuity.3 days = 365 }
 			trigger_event = { id = w20ccontinuity.4 days = 366 }

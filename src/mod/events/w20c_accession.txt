@@ -1,0 +1,32 @@
+﻿namespace = w20caccession
+
+# The Crown passes by CK3's own succession. This notice changes nothing.
+w20caccession.1 = {
+	type = character_event
+	theme = realm
+	title = w20caccession.1.t
+	trigger = {
+		is_ai = no
+		exists = scope:w20c_sovereign
+		scope:w20c_sovereign = { is_alive = yes w20c_parliament_crown_trigger = yes }
+		w20c_parliament_reader_trigger = yes
+	}
+	left_portrait = { character = scope:w20c_sovereign animation = personality_honorable }
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { this = scope:w20c_sovereign }
+				desc = w20caccession.1.self
+			}
+			desc = w20caccession.1.subject
+		}
+		first_valid = {
+			triggered_desc = {
+				trigger = { game_start_date = 1901.1.1 }
+				desc = w20caccession.1.early
+			}
+			desc = w20caccession.1.late
+		}
+	}
+	option = { name = w20caccession.1.close }
+}

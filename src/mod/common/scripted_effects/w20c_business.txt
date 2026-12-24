@@ -1,0 +1,199 @@
+﻿# Sovereign scope. Fill a vacant premiership first. This also catches an
+# incapable Prime Minister, for whom CK3 has no separate callback.
+w20c_government_business_effect = {
+	w20c_parliament_ministry_effect = yes
+	if = {
+		limit = {
+			w20c_premier_found_trigger = no
+			title:e_britannia = { w20c_any_leader_ready_trigger = yes }
+		}
+		trigger_event = { id = w20cministry.1 days = 1 }
+	}
+	else_if = {
+		limit = { is_ai = no }
+		w20c_request_audience_effect = yes
+	}
+	else_if = {
+		limit = {
+			game_start_date = 1929.1.1
+			w20c_premier_found_trigger = yes
+		}
+		if = {
+			limit = { scope:proposer = { is_ai = yes } }
+			w20c_crown_business_effect = yes
+		}
+		else = { w20c_remind_premier_effect = yes }
+	}
+}
+
+# Sovereign scope, with both offices run by the computer. Only one matter
+# goes to the House at a time. The scheduler keeps every existing check.
+w20c_crown_business_effect = {
+	w20c_fund_works_effect = yes
+	if = {
+		limit = {
+			w20c_estimates_active_trigger = no
+			title:e_britannia = { has_variable = w20c_confidence_pending }
+		}
+		random_vassal = {
+			limit = { is_ai = yes w20c_can_schedule_confidence_trigger = yes }
+			w20c_schedule_estimates_effect = { KIND = 2 }
+		}
+		w20c_announce_sitting_effect = yes
+	}
+	else_if = {
+		limit = {
+			w20c_business_season_trigger = yes
+			w20c_estimates_active_trigger = no
+			NOT = { title:e_britannia = { has_variable = w20c_supply_closed } }
+		}
+		random_vassal = {
+			limit = { is_ai = yes w20c_can_schedule_supply_trigger = yes }
+			w20c_schedule_estimates_effect = { KIND = 1 }
+		}
+		w20c_announce_sitting_effect = yes
+	}
+	else_if = {
+		limit = { w20c_business_season_trigger = yes }
+		scope:proposer = { w20c_table_roads_effect = yes }
+	}
+}
+
+# Any scope. A computer-run Crown puts a disputed ministry to the House after
+# a fortnight. Ask again whenever the prompt or the sitting may have been lost.
+# Extra prompts find nothing to do.
+w20c_prompt_confidence_effect = {
+	if = {
+		limit = { title:e_britannia = { has_variable = w20c_confidence_pending } }
+		title:e_britannia.holder = { trigger_event = { id = w20cbusiness.5 days = 14 } }
+	}
+}
+
+# Premier scope. The House gets the ordinary fortnight to debate the bill.
+w20c_table_roads_effect = {
+	if = {
+		limit = { w20c_can_table_roads_trigger = yes }
+		w20c_schedule_division_effect = yes
+		if = {
+			limit = { w20c_debate_active_trigger = yes }
+			w20c_save_premier_effect = yes
+			w20c_announce_debate_effect = yes
+		}
+	}
+}
+
+w20c_announce_debate_effect = {
+	every_player = {
+		limit = { w20c_parliament_reader_trigger = yes }
+		trigger_event = w20cbusiness.2
+	}
+}
+
+# Sovereign scope. The scheduler can refuse. Announce only a booked sitting.
+w20c_announce_sitting_effect = {
+	if = {
+		limit = { w20c_estimates_active_trigger = yes }
+		title:e_britannia.var:w20c_estimates_premier = { w20c_save_premier_effect = yes }
+		every_player = {
+			limit = { w20c_parliament_reader_trigger = yes }
+			trigger_event = w20cbusiness.1
+		}
+	}
+}
+
+# Sovereign scope. Parliament has already authorised the money. Leave a human
+# Crown or premier to decide for themselves when to spend it.
+w20c_fund_works_effect = {
+	w20c_parliament_ministry_effect = yes
+	if = {
+		limit = {
+			is_ai = yes
+			w20c_premier_found_trigger = yes
+			gold >= 50
+			scope:proposer = { w20c_can_fund_roads_trigger = yes }
+		}
+		scope:proposer = { w20c_roads_order_effect = yes }
+		w20c_announce_works_effect = yes
+	}
+}
+
+w20c_announce_works_effect = {
+	every_player = {
+		limit = { w20c_parliament_reader_trigger = yes }
+		send_interface_message = {
+			type = event_toast_text_neutral
+			title = w20c_business_works.t
+			desc = w20c_business_works.desc
+			left_icon = scope:proposer
+		}
+	}
+}
+
+# Any scope. Results of divisions the player did not call in person.
+w20c_report_supply_effect = {
+	every_player = {
+		limit = { w20c_parliament_reader_trigger = yes }
+		trigger_event = w20c_parliament.0002
+	}
+}
+w20c_report_confidence_effect = {
+	every_player = {
+		limit = { w20c_parliament_reader_trigger = yes }
+		trigger_event = w20c_parliament.0004
+	}
+}
+w20c_report_bill_effect = {
+	every_player = {
+		limit = { w20c_parliament_reader_trigger = yes }
+		trigger_event = w20cbusiness.3
+	}
+}
+w20c_report_cancelled_effect = {
+	every_player = {
+		limit = { w20c_parliament_reader_trigger = yes }
+		send_interface_message = {
+			type = event_toast_text_neutral
+			title = w20c_business_cancelled.t
+			desc = w20c_business_cancelled.desc
+		}
+	}
+}
+
+# Sovereign scope. A human premier keeps the timetable, with one reminder a
+# quarter once the House can hear estimates again.
+w20c_remind_premier_effect = {
+	if = {
+		limit = {
+			title:e_britannia = {
+				NOR = {
+					has_variable = w20c_supply_closed
+					has_variable = w20c_confidence_pending
+				}
+			}
+		}
+		every_player = {
+			limit = { w20c_parliament_premier_trigger = yes }
+			send_interface_message = {
+				type = event_toast_text_neutral
+				title = w20c_business_reminder.t
+				desc = w20c_business_reminder.desc
+			}
+		}
+	}
+}
+
+# Sovereign scope. The Prime Minister waits on a player who wears the Crown.
+w20c_request_audience_effect = {
+	if = {
+		limit = { w20c_audience_trigger = yes }
+		trigger_event = w20caudience.1
+	}
+}
+
+# Any scope. A player who has just taken office receives a commission.
+w20c_greet_premier_effect = {
+	every_player = {
+		limit = { w20c_parliament_premier_trigger = yes }
+		trigger_event = { id = w20cministry.2 days = 1 }
+	}
+}

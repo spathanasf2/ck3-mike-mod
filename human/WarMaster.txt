@@ -1,10 +1,12 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.32
+Document version 0.1.33
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
 CURRENT STATUS — 24 December 2026
+0.1.33 The government runs its own business and tells the player about it.
+
 0.1.32 One Westminster build to playtest across the January and June governments.
 
 0.1.31 Read Cabinet reports on tax protests and local outbreaks.
@@ -40,6 +42,9 @@ Player choice is a standing design rule. Preserve CK3's Select Character and Swi
 0.1.18 gives the Commons the power to bring down a ministry after denying supply. The player can also accept a resignation. The alternative ministry favours smaller requests. No election is triggered. The sovereign can pay 35 gold for one of two royal train routes. For a five-minute test, see BritishPlaytest.txt. Record which choices you made and what happened.
 
 0.1.17 gives Dublin its own playable executive under Cosgrave in 1929. The two British sovereigns now begin below the vassal limit. Parliament still has exactly 40 seats. The vote record shows the next opportunity to seek funds. The initial record survived CK3's internal save, load and first calendar day in both starts. See Parliament.txt, BritishPlaytest.txt, MapChanges.txt and PlaytestResults.txt.
+
+PRIORITY CHANGE IN 0.1.33
+Flagged as this file asks. Until now the computer never opened a vote, so a player outside the executive could wait years for something to happen. A computer-run Crown and ministry now bring forward their own business from March 1929. A player in either office still decides everything. This came before any new bill or election work. See GovernmentBusiness.txt.
 
 CURRENT REVIEW QUESTIONS
 1. Does Assembly open from Baldwin and show Public accounts under Laws? Can he propose a change and see the balance of votes? Check the same view from a member's family.
@@ -84,7 +89,8 @@ Current priorities
 1. Test the native Assembly from Baldwin and a family seat. Check the journey back to Westminster and manual reloads of the timed debate. Check the new local notices against any conflicting illness or revolt event. The historical pandemic flag and Cabinet authority are in place. Record the title and exact wording of any remaining clash.
 2. Check the six Westminster cards on screen and capture the missing portraits. Preserve the ordinary picker and Switch Character.
 3. Check manual saves around the 5 June transfer. Compare the old register and current families. Check outgoing and incoming careers. The election is optional. See Election.txt.
-4. Test family votes in both Houses. Check whether a member can put pressure on other MPs without overriding earlier commitments. Explore Liberal support for a minority government.
+4. Watch one full year from a back bench. Are four government items a year too many, too few or about right? Question Time for members is planned next.
+5. Test family votes in both Houses. Check whether a member can put pressure on other MPs without overriding earlier commitments. Explore Liberal support for a minority government.
 
 Defer substantial art work until language and event conflicts are addressed and a change of government works through a saved game.
 

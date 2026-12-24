@@ -162,6 +162,14 @@ def installed_checks(game, base, custom, dynasties, errors):
     installed = database("landed_titles", r'^\s*([bcdkeh]_[^\s=#]+)\s*=\s*\{')
     if not installed:
         raise ValueError("--game must point to the CK3 game directory")
+    # Our copy of CK3's primogeniture list must differ only by the British line.
+    rule = "historical_succession_access_single_heir_succession_law_trigger"
+    ours, native = [dict(blocks(read(path / "common/scripted_triggers" / name))).get(rule, "").split()
+                    for path, name in ((SOURCE / "mod", "zz_w20c_succession.txt"),
+                                       (game, "00_succession_triggers.txt"))]
+    britain = ["has_title", "=", "title:e_britannia"]
+    if not any(native == ours[:i] + ours[i+3:] for i in range(len(ours)) if ours[i:i+3] == britain):
+        errors.append(f"CK3 changed {rule}; update zz_w20c_succession.txt")
     for key in sorted(base - installed):
         errors.append(f"Unknown installed title {key}")
     text = "\n".join([*custom.values(), *dynasties.values()])

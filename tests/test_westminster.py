@@ -28,7 +28,7 @@ class WestminsterTests(unittest.TestCase):
         actions.update(blocks(read(MOD / "common/scripted_guis/w20c_voices.txt")))
         actions.update(blocks(read(MOD / "common/scripted_guis/w20c_estimates.txt")))
         actions.update(blocks(laws))
-        for key in ("w20c_house_launcher", "w20c_house_window"):
+        for key in ("w20c_house_launcher", "w20c_house_window", "w20c_house_bridge"):
             self.assertEqual(registered.count(f"gui/w20c_westminster.gui = {key}"), 1)
             self.assertEqual(panel.count(f'name = "{key}"'), 1)
         self.assertEqual(panel.count("{"), panel.count("}"))

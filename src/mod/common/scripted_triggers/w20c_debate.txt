@@ -17,6 +17,13 @@ w20c_can_schedule_division_trigger = {
 	w20c_elector_trigger = yes
 	w20c_parliament_member_trigger = yes
 	w20c_debate_active_trigger = no
+	title:e_britannia = {
+		OR = {
+			NOT = { has_variable = w20c_election_requested }
+			current_date < 1929.5.21
+			current_date >= 1930.1.1
+		}
+	}
 	OR = {
 		w20c_debate_leader_trigger = yes
 		character:1300000358 ?= { is_ai = yes w20c_debate_leader_trigger = yes }

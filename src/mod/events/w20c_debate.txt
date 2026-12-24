@@ -13,7 +13,10 @@ w20cdebate.1 = {
 			}
 			w20c_debate_reply_effect = yes
 		}
-		else = { title:e_britannia = { w20c_end_debate_effect = yes } }
+		else = {
+			title:e_britannia = { w20c_end_debate_effect = yes }
+			w20c_report_cancelled_effect = yes
+		}
 	}
 }
 
@@ -28,8 +31,16 @@ w20cdebate.2 = {
 			limit = { w20c_debate_active_trigger = yes }
 			title:e_britannia = { w20c_end_debate_effect = yes }
 			w20c_bill_vote_effect = yes
+			w20c_report_bill_effect = yes
+			if = {
+				limit = { is_ai = yes title:e_britannia = { has_variable = w20c_roads_act } }
+				title:e_britannia.holder = { trigger_event = { id = w20cbusiness.4 days = 7 } }
+			}
 		}
-		else = { title:e_britannia = { w20c_end_debate_effect = yes } }
+		else = {
+			title:e_britannia = { w20c_end_debate_effect = yes }
+			w20c_report_cancelled_effect = yes
+		}
 	}
 }
 
@@ -43,6 +54,7 @@ w20cdebate.3 = {
 		if = {
 			limit = { w20c_debate_active_trigger = no }
 			title:e_britannia = { w20c_end_debate_effect = yes }
+			w20c_report_cancelled_effect = yes
 		}
 		else_if = {
 			limit = { title:e_britannia = { has_variable = w20c_debate_vote_day } }

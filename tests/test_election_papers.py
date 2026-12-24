@@ -37,7 +37,7 @@ class ElectionPapersTests(unittest.TestCase):
             self.assertIn("w20c_parliament_observer_trigger = yes", session[family])
             self.assertIn("w20c_elector_trigger = no", session[family])
             self.assertIn("no seat", self.text[family])
-        self.assertIn("exists = scope:proposer", session["0001.family"])
+        self.assertIn("w20c_premier_found_trigger = yes", session["0001.family"])
         self.assertNotIn("proposer.", self.text["0001.family_acting"])
         self.assertNotIn("As a member", self.text["0001.reader.tt"])
         self.assertIn("w20c_elector_trigger = yes", self.routes(4)["0004.backbench"])
@@ -91,9 +91,16 @@ class ElectionPapersTests(unittest.TestCase):
 
     def test_successor_on_both_routes_matches_the_minority_handover(self):
         for n in (3, 5):
-            candidates = list(self.routes(n).items())[:3]
-            self.assertEqual(["0003.elected_baldwin", "0003.elected_chamberlain", "0003.elected_acting"],
-                             [key for key, _ in candidates])
+            routes = self.routes(n)
+            # The House sends for Labour first. A voluntary departure tries the
+            # premier's own party first.
+            order = ["0003.elected_baldwin", "0003.elected_chamberlain"]
+            order.insert(0 if n == 3 else 2, "0003.elected_macdonald")
+            self.assertEqual(order + ["0003.elected_acting" if n == 3 else "0005.acting"], list(routes)[:4])
+            labour = routes["0003.elected_macdonald"]
+            self.assertIn("NOT = { has_variable = w20c_labour_ministry }", labour)
+            self.assertIn("w20c_labour_leader_ready_trigger = yes", labour)
+            candidates = [(key, routes[key]) for key in order if "macdonald" not in key]
             for key, trigger in candidates:
                 self.assertIn("has_variable = w20c_new_house", trigger)
                 self.assertIn("Conservative minority", self.text[key])

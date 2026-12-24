@@ -1,4 +1,58 @@
-﻿0.1.32   •   One Westminster build to playtest across the January and June governments.
+﻿0.1.33   •   The government runs its own business.
+
+What changed since 0.1.32
+
+• The government now runs itself. It calls supply votes, answers
+  confidence challenges, brings in the Roads bill and pays for works.
+• You hear about it. Letters announce each division, and the result
+  comes to you. A player on the throne gets an audience instead.
+• Changes of ministry no longer get stuck when a leader dies, becomes
+  incapable or loses the House. Heirs to the Crown take their real names.
+
+START HERE   •   Fresh 1929 game, no earlier saves needed
+
+Choose 0.1.33 - Choose a Character in releases\Compare, then 1929 →
+Westminster. The other 0.1.33 shortcuts open the same version. Use a new
+save name. Your 0.1.32 campaigns stay in their own profile.
+
+1   Does the government feel alive?
+    Play Winston Churchill. Unpause in January and leave Westminster
+    alone. From March to September you should get a supply letter and a
+    Roads letter. Vote from the supply letter. Is it clear what you were
+    asked, when the House votes and what happened?
+
+2   Does the window behave?
+    The Westminster button moves up when CK3's army buttons or another
+    map mode need the space. Escape should close the window. The current
+    tab should look pressed in. Overview → Public accounts should open
+    on Laws with Silk & Silver.
+
+3   Try the throne
+    Play George V, or Victoria in 1901. The Prime Minister should ask for
+    an audience within three months. Is one audience with every choice
+    easier than looking for the decision?
+
+4   Break a ministry
+    As MacDonald, vote No on supply. If the grant fails, the confidence
+    motion follows by itself. Schedule the June handover and see whether
+    it arrives. Save, reload and check the date again.
+
+Leave comments in human\PlaytestNotes.txt or begin a new line with >>
+in a guide. Useful details are the build, date, character, UI scale,
+exact tooltip and what changed after loading.
+
+What we checked
+
+All 47 automated CK3 checks passed on this build, in 1901 and 1929 and
+with and without Silk & Silver. They cover the timetable, letters,
+confidence, resignations, the June handover and the succession.
+
+Nobody has looked at this version on screen yet. The button position,
+Escape, the pressed tabs and a save you make yourself still need eyes.
+See PlaytestResults.txt.
+
+Earlier checkpoint
+0.1.32   •   One Westminster build to playtest across the January and June governments.
 
 What changed since 0.1.26
 

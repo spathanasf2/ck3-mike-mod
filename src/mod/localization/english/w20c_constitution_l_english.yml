@@ -1,6 +1,12 @@
 ﻿l_english:
  w20c_constitutional_government:0 "Constitutional Monarchy"
- w20c_constitutional_government_adj:0 "British"
+ w20c_constitutional_government_adjective:0 "Constitutional"
+ w20c_constitutional_government_realm:0 "Constitutional Monarchy"
+ w20c_constitutional_government_vassals_label:0 "Families at Westminster and [vassals|E] under a [vassal_contract|E]"
+ w20c_constitutional_government_opinion:0 "Constitutional [rulers|E] opinion"
+ w20c_constitutional_government_vassal_opinion:0 "Constitutional [vassal|E] opinion"
+ w20c_constitutional_government_filter_option:0 "Constitutional"
+ w20c_constitutional_government_filter_option_desc:0 "[rulers|E] of a constitutional monarchy"
  w20c_constitutional_government_desc:0 "The sovereign holds the hereditary Crown. The Prime Minister leads the House of Ministers and answers to Parliament."
  w20c_constitutional_government_with_icon:0 "Constitutional Monarchy"
  w20c_houses_of_parliament:0 "Houses of Parliament"

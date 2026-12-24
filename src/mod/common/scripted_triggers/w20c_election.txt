@@ -77,8 +77,9 @@ w20c_election_clear_trigger = {
 	}
 }
 
-# All six members of the historical Cabinet must be available. Three
-# are still outside the January sample when this is evaluated.
+# All six members of the historical Cabinet must be available. Three are still
+# outside the January sample when this is evaluated. The other four returned
+# families vote through their titles, so one death cannot stop the handover.
 w20c_transition_candidate_trigger = {
 	is_alive = yes
 	exists = liege
@@ -130,30 +131,6 @@ w20c_election_candidates_trigger = {
 		w20c_parliament_member_trigger = yes
 		liege = title:e_britannia.holder
 		has_title = title:c_nf_w20c_return_12
-	}
-	exists = character:1300029216
-	character:1300029216 ?= {
-		w20c_parliament_member_trigger = yes
-		liege = title:e_britannia.holder
-		has_title = title:c_nf_w20c_return_16
-	}
-	exists = character:1300029217
-	character:1300029217 ?= {
-		w20c_parliament_member_trigger = yes
-		liege = title:e_britannia.holder
-		has_title = title:c_nf_w20c_return_17
-	}
-	exists = character:1300029220
-	character:1300029220 ?= {
-		w20c_parliament_member_trigger = yes
-		liege = title:e_britannia.holder
-		has_title = title:c_nf_w20c_return_20
-	}
-	exists = character:1300029221
-	character:1300029221 ?= {
-		w20c_parliament_member_trigger = yes
-		liege = title:e_britannia.holder
-		has_title = title:c_nf_w20c_return_21
 	}
 }
 

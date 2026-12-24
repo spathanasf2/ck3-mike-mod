@@ -1,0 +1,33 @@
+﻿# New sovereign scope. History entries dated after the start never apply in
+# play, so an heir takes the regnal name when the Crown passes.
+w20c_accession_effect = {
+	if = {
+		limit = { this = character:1300000054 }
+		change_first_name = w20c_regnal_edward_vii
+	}
+	else_if = {
+		limit = { this = character:1300000259 }
+		change_first_name = w20c_regnal_george_v
+	}
+	else_if = {
+		limit = { this = character:1300000560 }
+		change_first_name = w20c_regnal_edward_viii
+	}
+	else_if = {
+		limit = { this = character:1300000561 }
+		change_first_name = w20c_regnal_george_vi
+	}
+	else_if = {
+		limit = { this = character:1300000571 }
+		change_first_name = w20c_regnal_elizabeth_ii
+	}
+	save_scope_as = w20c_sovereign
+	w20c_announce_accession_effect = yes
+}
+
+w20c_announce_accession_effect = {
+	every_player = {
+		limit = { w20c_parliament_reader_trigger = yes }
+		trigger_event = { id = w20caccession.1 days = 1 }
+	}
+}

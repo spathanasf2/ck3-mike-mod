@@ -10,7 +10,7 @@ w20c_bill_bench_effect = {
 	if = {
 		limit = {
 			has_dlc_feature = silk_and_silver
-			exists = scope:proposer
+			w20c_premier_found_trigger = yes
 			exists = character:$MEMBER$
 			character:$MEMBER$ ?= { w20c_parliament_member_trigger = yes }
 		}
@@ -248,7 +248,7 @@ w20c_bill_vote_effect = {
 		w20c_parliament_ministry_effect = yes
 		save_scope_value_as = { name = w20c_bill_preparation value = 0 }
 		if = {
-			limit = { has_dlc_feature = silk_and_silver exists = scope:proposer }
+			limit = { has_dlc_feature = silk_and_silver w20c_premier_found_trigger = yes }
 			scope:proposer = {
 				save_scope_value_as = {
 					name = w20c_bill_preparation

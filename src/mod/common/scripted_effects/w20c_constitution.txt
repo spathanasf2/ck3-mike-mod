@@ -4,9 +4,17 @@ w20c_commission_premier_effect = {
         limit = { game_start_date = 1929.1.1 primary_title = title:e_britannia }
         w20c_parliament_ministry_effect = yes
         if = {
-            limit = { exists = scope:proposer scope:proposer = { liege = title:e_britannia.holder } }
+            limit = { w20c_premier_found_trigger = yes scope:proposer = { liege = title:e_britannia.holder } }
+            # CK3's introduction describes a regent for a ruler who cannot rule.
+            scope:proposer = {
+                if = {
+                    limit = { NOT = { has_character_flag = has_had_diarch_intro_event_flag } }
+                    add_character_flag = has_had_diarch_intro_event_flag
+                }
+            }
             if = {
                 limit = { has_active_diarchy = no }
+                designate_diarch = scope:proposer
                 try_start_diarchy = w20c_premiership
             }
             if = {
@@ -37,7 +45,17 @@ w20c_open_parliament_effect = {
             add_realm_law_skip_effects = w20c_parliamentary_majority
         }
         title:e_britannia = {
-            if = { limit = { has_variable = w20c_estimates_id } w20c_end_estimates_effect = yes }
+            if = {
+                limit = { has_variable = w20c_estimates_id }
+                w20c_end_estimates_effect = yes
+                w20c_report_cancelled_effect = yes
+            }
+            w20c_prompt_confidence_effect = yes
+            # The dated handover was waiting on the late sovereign.
+            if = {
+                limit = { has_variable = w20c_election_requested }
+                holder = { trigger_event = { id = w20celection.2 days = 1 } }
+            }
         }
         update_assembly = yes
         w20c_ministers_install_effect = yes

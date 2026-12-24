@@ -1,0 +1,173 @@
+﻿namespace = w20cbusiness
+
+# The order paper for a sitting called by the government. A member can commit
+# a vote from the letter through the same rules as Westminster.
+w20cbusiness.1 = {
+	type = letter_event
+	opening = { desc = w20cbusiness.opening }
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { title:e_britannia = { var:w20c_estimates_kind = 2 } }
+				desc = w20cbusiness.1.confidence
+			}
+			desc = w20cbusiness.1.supply
+		}
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					OR = {
+						w20c_can_declare_supply_trigger = yes
+						w20c_can_declare_confidence_trigger = yes
+					}
+				}
+				desc = w20cbusiness.1.vote
+			}
+			triggered_desc = {
+				trigger = { w20c_vote_committed_trigger = yes }
+				desc = w20cbusiness.1.committed
+			}
+			desc = w20cbusiness.1.read
+		}
+	}
+	sender = scope:proposer
+	trigger = {
+		is_ai = no
+		w20c_premier_found_trigger = yes
+		w20c_parliament_reader_trigger = yes
+		w20c_estimates_active_trigger = yes
+	}
+	option = {
+		name = w20cbusiness.1.aye
+		trigger = { w20c_can_declare_supply_trigger = yes }
+		custom_tooltip = w20cbusiness.1.aye.tt
+		hidden_effect = { w20c_declare_supply_effect = { LIST = w20c_supply_voice_ayes } }
+	}
+	option = {
+		name = w20cbusiness.1.no
+		trigger = { w20c_can_declare_supply_trigger = yes }
+		custom_tooltip = w20cbusiness.1.no.tt
+		hidden_effect = { w20c_declare_supply_effect = { LIST = w20c_supply_voice_noes } }
+	}
+	option = {
+		name = w20cbusiness.1.remove
+		trigger = { w20c_can_declare_confidence_trigger = yes }
+		custom_tooltip = w20cbusiness.1.remove.tt
+		hidden_effect = { w20c_declare_confidence_effect = { LIST = w20c_confidence_voice_ayes } }
+	}
+	option = {
+		name = w20cbusiness.1.keep
+		trigger = { w20c_can_declare_confidence_trigger = yes }
+		custom_tooltip = w20cbusiness.1.keep.tt
+		hidden_effect = { w20c_declare_confidence_effect = { LIST = w20c_confidence_voice_noes } }
+	}
+	option = { name = w20cbusiness.later }
+}
+
+# The government opens a debate on the Road Improvement Bill.
+w20cbusiness.2 = {
+	type = letter_event
+	opening = { desc = w20cbusiness.opening }
+	desc = {
+		desc = w20cbusiness.2.desc
+		first_valid = {
+			triggered_desc = {
+				trigger = { this = character:1300000358 w20c_can_offer_hiring_trigger = yes }
+				desc = w20cbusiness.2.hiring
+			}
+			triggered_desc = {
+				trigger = { w20c_elector_trigger = yes }
+				desc = w20cbusiness.2.member
+			}
+			desc = w20cbusiness.1.read
+		}
+	}
+	sender = scope:proposer
+	trigger = {
+		is_ai = no
+		w20c_premier_found_trigger = yes
+		w20c_parliament_reader_trigger = yes
+		w20c_debate_active_trigger = yes
+	}
+	option = { name = w20cbusiness.later }
+}
+
+# The return on a Roads bill. It reads the record and changes nothing.
+w20cbusiness.3 = {
+	type = character_event
+	theme = realm
+	title = w20cbusiness.3.t
+	left_portrait = { character = root animation = personality_rational }
+	trigger = {
+		is_ai = no
+		w20c_parliament_reader_trigger = yes
+		title:e_britannia = { has_variable = w20c_bill_passed }
+	}
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { title:e_britannia = { var:w20c_bill_repeal = 1 } }
+				desc = w20cbusiness.3.repeal
+			}
+			desc = w20cbusiness.3.enact
+		}
+		desc = w20cbusiness.3.commons
+		first_valid = {
+			triggered_desc = {
+				trigger = { title:e_britannia = { var:w20c_bill_ayes > 16 } }
+				desc = w20cbusiness.3.lords
+			}
+			desc = w20cbusiness.3.stopped
+		}
+		first_valid = {
+			triggered_desc = {
+				trigger = { title:e_britannia = { var:w20c_bill_passed = 0 } }
+				desc = w20cbusiness.3.failed
+			}
+			triggered_desc = {
+				trigger = { title:e_britannia = { var:w20c_bill_repeal = 1 } }
+				desc = w20cbusiness.3.repealed
+			}
+			triggered_desc = {
+				trigger = { title:e_britannia = { has_variable = w20c_hiring_due } }
+				desc = w20cbusiness.3.local
+			}
+			desc = w20cbusiness.3.passed
+		}
+	}
+	option = { name = w20c_parliament.0002.close }
+}
+
+# A week after an Act passes, the ministry looks at its first order. A player
+# on the throne is asked for the money.
+w20cbusiness.4 = {
+	type = character_event
+	hidden = yes
+	trigger = { w20c_parliament_crown_trigger = yes }
+	immediate = {
+		if = {
+			limit = { is_ai = yes }
+			w20c_fund_works_effect = yes
+		}
+		else = {
+			title:e_britannia = {
+				if = { limit = { has_variable = w20c_audience_rest } remove_variable = w20c_audience_rest }
+			}
+			w20c_request_audience_effect = yes
+		}
+	}
+}
+
+# A fortnight after a Commons defeat, the challenge goes to the House. This
+# leaves the player time to choose the date first.
+w20cbusiness.5 = {
+	type = character_event
+	hidden = yes
+	trigger = {
+		is_ai = yes
+		w20c_parliament_crown_trigger = yes
+		w20c_estimates_active_trigger = no
+		title:e_britannia = { has_variable = w20c_confidence_pending }
+	}
+	immediate = { w20c_government_business_effect = yes }
+}

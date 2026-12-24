@@ -56,8 +56,10 @@ class LabourMinistryTests(unittest.TestCase):
     def test_party_transfer_requires_a_full_incoming_cabinet_and_vacates_outgoing_posts(self):
         election = definitions("common/scripted_triggers", "w20c_election.txt")
         gate = election["w20c_election_candidates_trigger"]
-        for seat in ("22", "26", "23", "10", "11", "12", "16", "17", "20", "21"):
+        for seat in ("22", "26", "23", "10", "11", "12"):
             self.assertIn("exists = character:" + self.members[seat], gate)
+        for seat in ("16", "17", "20", "21"):
+            self.assertNotIn(self.members[seat], gate)
         self.assertEqual(gate.count("w20c_transition_candidate_trigger = yes"), 6)
         self.assertIn("can_be_councillor_basics_trigger = yes", election["w20c_transition_candidate_trigger"])
         change = self.effects["w20c_change_party_cabinet_effect"]
@@ -125,8 +127,15 @@ class LabourMinistryTests(unittest.TestCase):
         self.assertIn("w20c_labour_cabinet_trigger = yes", notify)
         self.assertIn("id = w20cministry.1 days = 1", notify)
         event = definitions("events", "w20c_ministry_events.txt")["w20cministry.1"]
-        immediate = dict(blocks(dict(blocks(event))["immediate"]))
-        self.assertIn("exists = scope:proposer", immediate["if"])
-        self.assertNotIn("w20c_parliament_replace_effect", immediate["if"])
-        self.assertIn("w20c_parliament_replace_effect = yes", immediate["else"])
-        self.assertEqual(immediate["else"].count("is_alive = yes"), 2)
+        found, vacant, assembly = [body for _, body in blocks(dict(blocks(event))["immediate"])]
+        self.assertIn("w20c_premier_found_trigger = yes", found)
+        self.assertNotIn("w20c_parliament_replace_effect", found)
+        self.assertIn("limit = { w20c_any_leader_ready_trigger = yes }", vacant)
+        self.assertIn("w20c_parliament_replace_effect = yes", vacant)
+        self.assertIn("game_start_date = 1929.1.1", assembly)
+        # A dead character has no liege. Check life first for every leader.
+        rules = definitions("common/scripted_triggers", "w20c_parliament_triggers.txt")
+        for leader, people in (("original", 2), ("economy", 2), ("labour", 1)):
+            rule = rules[f"w20c_{leader}_leader_ready_trigger"]
+            self.assertEqual(len(re.findall(r"is_alive = yes\s+exists = liege", rule)), people)
+            self.assertIn(f"w20c_{leader}_leader_ready_trigger = yes", rules["w20c_any_leader_ready_trigger"])

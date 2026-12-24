@@ -5,14 +5,11 @@
 w20cministry.1 = {
     type = character_event
     hidden = yes
-    trigger = {
-        game_start_date = 1929.1.1
-        w20c_parliament_crown_trigger = yes
-    }
+    trigger = { w20c_parliament_crown_trigger = yes }
     immediate = {
         w20c_parliament_ministry_effect = yes
         if = {
-            limit = { exists = scope:proposer }
+            limit = { w20c_premier_found_trigger = yes }
             w20c_install_prime_minister_effect = yes
             if = {
                 limit = { NOT = { diarch ?= scope:proposer } }
@@ -22,23 +19,14 @@ w20cministry.1 = {
         else = {
             # Any outstanding confidence question still belongs to the Commons.
             title:e_britannia = {
-                w20c_whips_clear_effect = yes
                 if = {
-                    limit = {
-                        OR = {
-                            character:1300000373 ?= {
-                                is_alive = yes
-                                exists = liege
-                                w20c_parliament_conservative_trigger = yes
-                            }
-                            character:1300000339 ?= {
-                                is_alive = yes
-                                exists = liege
-                                w20c_parliament_conservative_trigger = yes
-                            }
-                        }
-                    }
+                    limit = { game_start_date = 1929.1.1 }
+                    w20c_whips_clear_effect = yes
+                }
+                if = {
+                    limit = { w20c_any_leader_ready_trigger = yes }
                     w20c_parliament_replace_effect = yes
+                    w20c_prompt_confidence_effect = yes
                 }
                 else_if = {
                     limit = { holder = { has_diarchy_type = w20c_premiership } }
@@ -46,6 +34,37 @@ w20cministry.1 = {
                 }
             }
         }
-        update_assembly = yes
+        if = {
+            limit = { game_start_date = 1929.1.1 }
+            update_assembly = yes
+        }
     }
+}
+
+# The commission for a player who has just taken office. A computer-run
+# premier needs no letter. Reading it changes nothing.
+w20cministry.2 = {
+    type = letter_event
+    opening = { desc = w20cministry.2.opening }
+    desc = {
+        desc = w20cministry.2.desc
+        first_valid = {
+            triggered_desc = {
+                trigger = { title:e_britannia = { has_variable = w20c_ministry_kept } }
+                desc = w20cministry.2.kept
+            }
+            triggered_desc = {
+                trigger = { title:e_britannia = { has_variable = w20c_new_house } }
+                desc = w20cministry.2.minority
+            }
+            desc = w20cministry.2.majority
+        }
+        desc = w20cministry.2.duties
+    }
+    sender = title:e_britannia.holder
+    trigger = {
+        is_ai = no
+        w20c_parliament_premier_trigger = yes
+    }
+    option = { name = w20cministry.2.accept }
 }

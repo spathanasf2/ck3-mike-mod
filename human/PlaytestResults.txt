@@ -1,4 +1,32 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.32  |  24 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.33  |  24 December 2026
+All 47 CK3 checks in the project README passed on this build. Each ran in
+its own disposable campaign without graphics.
+
+Without a player, the government asked for supply, brought in the Roads
+bill and settled any dispute within 1929. Churchill received his letters
+and could commit a vote. George V and Victoria received audiences. When
+Baldwin became incapable, Chamberlain took over. When Chamberlain died
+too, the new House turned to MacDonald.
+
+The Crown passed whole in both starts. 1929 went from George V to Edward
+VIII, George VI and Elizabeth II. 1901 went from Victoria to Edward VII
+and George V. Each took the right name.
+
+A second review of the script found twelve faults, all now corrected. The
+worst could freeze Parliament until 1930 when supply failed in May with
+the June election booked. New checks cover that and a resignation that
+kept the same premier in office.
+
+Two checks failed at first and passed after we changed the checks. Each
+waited on one person, and that person could die first. To rule out lost
+timers we gave a year-long timer to 85,946 characters over two runs. All
+81,535 who lived out the year received theirs.
+
+Not checked: anything on screen, a save made by a player, and a full year
+played by hand.
+
+Previous checkpoint
+THE WARS OF THE 20TH CENTURY  |  0.1.32  |  24 December 2026
 The 1901 and 1929 startup and succession reports matched the previous
 release for every gameplay field. Each run covered all 95 British
 county relationships. One category of engine errors fell from 836 to

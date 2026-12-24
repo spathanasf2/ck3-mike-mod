@@ -1,0 +1,79 @@
+﻿# Sovereign scope. January and February belong to the player. After that a
+# computer-run Crown and ministry bring forward their own business.
+w20c_business_season_trigger = {
+	game_start_date = 1929.1.1
+	current_date >= 1929.3.1
+}
+
+# Premier scope. The first Act is worth the House's time. The computer never
+# asks Parliament to repeal its own Act.
+w20c_can_table_roads_trigger = {
+	is_ai = yes
+	title:e_britannia = { NOT = { has_variable = w20c_roads_act } }
+	w20c_can_schedule_division_trigger = yes
+}
+
+# Premier scope. A computer-run Crown keeps a reserve after paying for works.
+w20c_can_fund_roads_trigger = {
+	is_ai = yes
+	w20c_order_open_trigger = yes
+}
+
+# Sovereign scope. The business a computer-run Prime Minister can put to a
+# player on the throne. In 1901 there are no Roads papers.
+w20c_audience_supply_trigger = {
+	w20c_parliament_open_trigger = yes
+	w20c_estimates_active_trigger = no
+	trigger_if = {
+		limit = { game_start_date = 1929.1.1 }
+		w20c_debate_active_trigger = no
+	}
+}
+w20c_audience_roads_trigger = {
+	game_start_date = 1929.1.1
+	OR = {
+		character:1300000373 ?= { is_alive = yes w20c_can_table_roads_trigger = yes w20c_parliament_premier_trigger = yes }
+		character:1300000339 ?= { is_alive = yes w20c_can_table_roads_trigger = yes w20c_parliament_premier_trigger = yes }
+		character:1300000358 ?= { is_alive = yes w20c_can_table_roads_trigger = yes w20c_parliament_premier_trigger = yes }
+	}
+}
+w20c_audience_works_trigger = {
+	game_start_date = 1929.1.1
+	OR = {
+		character:1300000373 ?= { is_alive = yes w20c_can_fund_roads_trigger = yes }
+		character:1300000339 ?= { is_alive = yes w20c_can_fund_roads_trigger = yes }
+		character:1300000358 ?= { is_alive = yes w20c_can_fund_roads_trigger = yes }
+	}
+}
+w20c_audience_trigger = {
+	is_ai = no
+	w20c_parliament_crown_trigger = yes
+	is_imprisoned = no
+	NOT = { title:e_britannia = { has_variable = w20c_audience_rest } }
+	OR = {
+		w20c_audience_supply_trigger = yes
+		w20c_parliament_challenge_trigger = yes
+		w20c_audience_roads_trigger = yes
+		w20c_audience_works_trigger = yes
+	}
+}
+
+# Member scope. The seat already has an answer to the question that is booked.
+w20c_vote_committed_trigger = {
+	OR = {
+		AND = {
+			title:e_britannia = { var:w20c_estimates_kind = 1 }
+			OR = {
+				w20c_member_vote_trigger = { LIST = w20c_supply_voice_ayes }
+				w20c_member_vote_trigger = { LIST = w20c_supply_voice_noes }
+			}
+		}
+		AND = {
+			title:e_britannia = { var:w20c_estimates_kind = 2 }
+			OR = {
+				w20c_member_vote_trigger = { LIST = w20c_confidence_voice_ayes }
+				w20c_member_vote_trigger = { LIST = w20c_confidence_voice_noes }
+			}
+		}
+	}
+}

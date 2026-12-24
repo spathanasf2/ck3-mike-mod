@@ -1,0 +1,11 @@
+﻿# Four times a year the Crown's government looks at its unfinished business.
+# The pulse follows whoever holds the Crown, so an accession needs no restart.
+quarterly_playable_pulse = { on_actions = { w20c_government_business } }
+w20c_government_business = {
+	trigger = {
+		exists = title:e_britannia.holder
+		this = title:e_britannia.holder
+		w20c_parliament_crown_trigger = yes
+	}
+	effect = { w20c_government_business_effect = yes }
+}

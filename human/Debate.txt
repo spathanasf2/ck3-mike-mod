@@ -14,7 +14,8 @@ The Speaker still votes only to break a tie.
 Starting a debate books a division fourteen days later. Until then the
 Prime Minister cannot call an early vote. You can still negotiate and
 declare your vote under the ordinary rules. Existing pledges and declared
-votes stand. If no player requests a debate, no timer starts.
+votes stand. From March a computer-run government can open this debate
+itself. See GovernmentBusiness.txt.
 
 The first week
 

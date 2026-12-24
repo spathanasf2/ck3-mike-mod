@@ -12,9 +12,10 @@ or sitting premier can make the choice. In a single-player game where
 both are computer controlled, a parliamentary family can choose it too.
 
 A division already in progress, a confidence challenge, a regency or
-an unavailable candidate can delay the change. If it does not happen
-on 5 June, settle the outstanding question, then use Review transfer
-and Form government before 1930. A missed date is never a second vote.
+an unavailable minister can delay the change. If it does not happen
+on 5 June, the House tries again each day until the year ends. You can
+also use Review transfer and Form government. The six incoming ministers
+must be able to serve. A missed date is never a second vote.
 
 Who occupies the seats?
 

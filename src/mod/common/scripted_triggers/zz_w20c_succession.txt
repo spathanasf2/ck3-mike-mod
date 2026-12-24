@@ -1,0 +1,42 @@
+﻿# CK3 1.21.2's list of realms that use primogeniture from the start, with
+# Britain added. Without it the default partition gives Scotland, Wales or
+# Bengal to a younger child when the sovereign dies.
+historical_succession_access_single_heir_succession_law_trigger = {
+	trigger_if = {
+		limit = { government_has_mechanic = administrative }
+		OR = {
+			tgp_japan_single_heir_succession_override_trigger = yes
+			tgp_korea_single_heir_succession_override_trigger = yes
+			has_title = title:e_hindustan
+			has_title = title:h_china
+			AND = {
+				is_independent_ruler = yes
+				government_has_flag = government_is_steppe_admin
+			}
+		}
+	}
+	trigger_else = {
+		OR = {
+			has_title = title:e_britannia # The Crown passes whole.
+			has_title = title:k_austria
+			is_roman_emperor_trigger = yes
+			AND = {
+				OR = {
+					has_title = title:h_carolingian
+					has_title = title:e_france
+				}
+				is_target_in_global_variable_list = {
+					name = unavailable_unique_decisions
+					target = flag:flag_reformed_carolingian_empire
+				}
+			}
+			has_title = title:e_hindustan
+			has_title = title:h_china
+			AND = {
+				government_has_flag = government_is_japan_feudal
+				is_independent_ruler = yes
+			}
+			#Add any subsequent exceptions here.
+		}
+	}
+}

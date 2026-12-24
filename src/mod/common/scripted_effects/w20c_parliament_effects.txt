@@ -2,6 +2,9 @@
 # leaves an anonymous acting ministry in the same seat. Never grant a title.
 w20c_parliament_ministry_effect = {
 	if = { limit = { exists = scope:proposer } clear_saved_scope = proposer }
+	# CK3 can clear a scope saved in this event. One handed down from an earlier
+	# event can only be replaced, so record whether this search found anybody.
+	save_scope_value_as = { name = w20c_premier_found value = 0 }
 	if = {
 		limit = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
 		w20c_parliament_alternate_effect = yes
@@ -11,7 +14,7 @@ w20c_parliament_ministry_effect = {
 		character:1300000358 ?= {
 			if = {
 				limit = { is_alive = yes exists = liege w20c_hiring_macdonald_trigger = yes }
-				save_scope_as = proposer
+				w20c_save_premier_effect = yes
 			}
 		}
 	}
@@ -19,19 +22,24 @@ w20c_parliament_ministry_effect = {
 		limit = { game_start_date = 1901.1.1 }
 		character:1300000174 ?= {
 			if = {
-				limit = { w20c_parliament_member_trigger = yes }
-				save_scope_as = proposer # Salisbury, Lords
+				limit = { w20c_parliament_member_trigger = yes is_incapable = no }
+				w20c_save_premier_effect = yes # Salisbury, Lords
 			}
 		}
 	}
 	else = {
 		character:1300000373 ?= {
 			if = {
-				limit = { w20c_parliament_member_trigger = yes w20c_elector_trigger = yes }
-				save_scope_as = proposer # Baldwin, Commons
+				limit = { w20c_parliament_member_trigger = yes w20c_elector_trigger = yes is_incapable = no }
+				w20c_save_premier_effect = yes # Baldwin, Commons
 			}
 		}
 	}
+}
+
+w20c_save_premier_effect = {
+	save_scope_as = proposer
+	save_scope_value_as = { name = w20c_premier_found value = 1 }
 }
 
 w20c_parliament_alternate_effect = {
@@ -39,16 +47,16 @@ w20c_parliament_alternate_effect = {
 		limit = { game_start_date = 1901.1.1 }
 		character:1300000022 ?= {
 			if = {
-				limit = { w20c_parliament_member_trigger = yes }
-				save_scope_as = proposer # Arthur Balfour
+				limit = { w20c_parliament_member_trigger = yes is_incapable = no }
+				w20c_save_premier_effect = yes # Arthur Balfour
 			}
 		}
 	}
 	else = {
 		character:1300000339 ?= {
 			if = {
-				limit = { w20c_parliament_member_trigger = yes w20c_elector_trigger = yes }
-				save_scope_as = proposer # Neville Chamberlain
+				limit = { w20c_parliament_member_trigger = yes w20c_elector_trigger = yes is_incapable = no }
+				w20c_save_premier_effect = yes # Neville Chamberlain
 			}
 		}
 	}
@@ -64,7 +72,7 @@ w20c_parliament_session_effect = {
 		title:e_britannia.holder = { save_scope_as = w20c_counterpart }
 	}
 	else_if = {
-		limit = { exists = scope:proposer }
+		limit = { w20c_premier_found_trigger = yes }
 		scope:proposer = { save_scope_as = w20c_counterpart }
 	}
 }
@@ -97,7 +105,7 @@ w20c_parliament_bench_effect = {
 	if = {
 		limit = {
 			has_dlc_feature = silk_and_silver
-			exists = scope:proposer
+			w20c_premier_found_trigger = yes
 			exists = character:$MEMBER$
 			character:$MEMBER$ ?= { w20c_parliament_member_trigger = yes }
 		}
@@ -198,7 +206,7 @@ w20c_parliament_vote_effect = {
 		w20c_parliament_ministry_effect = yes
 		save_scope_value_as = { name = w20c_preparation value = 0 }
 		if = {
-			limit = { has_dlc_feature = silk_and_silver exists = scope:proposer }
+			limit = { has_dlc_feature = silk_and_silver w20c_premier_found_trigger = yes }
 			scope:proposer = {
 				save_scope_value_as = {
 					name = w20c_preparation
@@ -307,27 +315,76 @@ w20c_parliament_check_defeat_effect = {
 	}
 }
 
-# After a Labour resignation or defeat, try a Conservative ministry
-# in the elected House. Keep the division, family titles and deadlines.
+# Title scope. A Labour resignation or defeat brings in the Conservatives.
+# If a Conservative ministry loses the elected House, the Crown sends for the
+# largest party. Otherwise the two Conservative leaders succeed each other.
+# If only the sitting leader can serve, the ministry carries on. If nobody can,
+# an acting minister fills the seat until a leader returns.
 w20c_parliament_replace_effect = {
 	w20c_end_estimates_effect = yes
+	if = { limit = { has_variable = w20c_ministry_kept } remove_variable = w20c_ministry_kept }
 	if = {
 		limit = { has_variable = w20c_labour_ministry }
-		remove_variable = w20c_labour_ministry
 		if = {
 			limit = {
-				NOT = { character:1300000373 ?= { w20c_parliament_conservative_trigger = yes } }
-				character:1300000339 ?= { w20c_parliament_conservative_trigger = yes }
+				w20c_labour_leader_ready_trigger = yes
+				w20c_original_leader_ready_trigger = no
+				w20c_economy_leader_ready_trigger = no
 			}
-			set_variable = { name = w20c_alternate_ministry value = 1 }
+			set_variable = { name = w20c_ministry_kept value = 1 }
 		}
+		else = {
+			remove_variable = w20c_labour_ministry
+			if = {
+				limit = {
+					w20c_original_leader_ready_trigger = no
+					w20c_economy_leader_ready_trigger = yes
+				}
+				set_variable = { name = w20c_alternate_ministry value = 1 }
+			}
+			save_scope_value_as = { name = w20c_party_changed value = yes }
+		}
+	}
+	else_if = {
+		limit = {
+			w20c_labour_leader_ready_trigger = yes
+			OR = {
+				exists = scope:w20c_lost_house
+				# Without a defeat, the other Conservative leader comes first.
+				AND = {
+					has_variable = w20c_alternate_ministry
+					w20c_original_leader_ready_trigger = no
+				}
+				AND = {
+					NOT = { has_variable = w20c_alternate_ministry }
+					w20c_economy_leader_ready_trigger = no
+				}
+			}
+		}
+		if = { limit = { has_variable = w20c_alternate_ministry } remove_variable = w20c_alternate_ministry }
+		set_variable = { name = w20c_labour_ministry value = 1 }
 		save_scope_value_as = { name = w20c_party_changed value = yes }
 	}
 	else_if = {
 		limit = { has_variable = w20c_alternate_ministry }
-		remove_variable = w20c_alternate_ministry
+		if = {
+			limit = {
+				w20c_original_leader_ready_trigger = no
+				w20c_economy_leader_ready_trigger = yes
+			}
+			set_variable = { name = w20c_ministry_kept value = 1 }
+		}
+		else = { remove_variable = w20c_alternate_ministry }
+	}
+	else_if = {
+		limit = {
+			w20c_economy_leader_ready_trigger = no
+			w20c_original_leader_ready_trigger = yes
+		}
+		set_variable = { name = w20c_ministry_kept value = 1 }
 	}
 	else = { set_variable = { name = w20c_alternate_ministry value = 1 } }
+	if = { limit = { exists = scope:w20c_lost_house } clear_saved_scope = w20c_lost_house }
 	if = {
 		limit = { NOT = { has_variable = w20c_ministry_term } }
 		set_variable = { name = w20c_ministry_term value = 1 }
@@ -351,6 +408,7 @@ w20c_parliament_replace_effect = {
 		}
 		w20c_whips_clear_effect = yes # Commitments belong to the outgoing ministry.
 		set_variable = { name = w20c_resignation_closed value = 1 years = 1 }
+		w20c_greet_premier_effect = yes
 	}
 }
 
@@ -372,6 +430,7 @@ w20c_parliament_confidence_return_effect = {
 		if = {
 			limit = { var:w20c_confidence_ayes > var:w20c_confidence_noes }
 			set_variable = { name = w20c_confidence_result value = 2 }
+			save_scope_value_as = { name = w20c_lost_house value = yes }
 			w20c_parliament_replace_effect = yes
 		}
 		else = { set_variable = { name = w20c_confidence_result value = 1 } }
@@ -447,6 +506,7 @@ w20c_parliament_resignation_effect = {
 			set_variable = { name = w20c_confidence_result value = 3 }
 			set_variable = { name = w20c_confidence_ayes value = 0 }
 			set_variable = { name = w20c_confidence_noes value = 0 }
+			save_scope_value_as = { name = w20c_lost_house value = yes }
 			w20c_parliament_replace_effect = yes
 		}
 	}

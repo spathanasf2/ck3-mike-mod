@@ -1,0 +1,7 @@
+﻿l_english:
+ e_britannia:0 "Great Britain"
+ e_britannia_adj:0 "British"
+ REPUBLIC_GOVERNMENT_HEADER:0 "[GetPlayer.GetHighestWithGovernmentRule( 'uses_assembly' ).GetPrimaryTitle.GetAdjectiveNoTooltip] Assembly"
+ REPUBLIC_LAWS_HEADER:0 "Laws:"
+ REPUBLIC_WINDOW_DECREE_EXPLAIN:0 "[SelectLocalization(Character.GetGovernment.HasGovernmentFlag( 'w20c_british_constitution' ),'w20c_native_decrees','w20c_native_decrees_other')]"
+ REPUBLIC_WINDOW_LAW_EXPLAIN:0 "[SelectLocalization(Character.GetGovernment.HasGovernmentFlag( 'w20c_british_constitution' ),'w20c_native_laws','w20c_native_laws_other')]"

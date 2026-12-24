@@ -4,15 +4,24 @@ on_imprison = { on_actions = { w20c_notify_ministry } }
 on_release_from_prison = { on_actions = { w20c_notify_ministry } }
 w20c_notify_ministry = {
     trigger = {
-        game_start_date = 1929.1.1
         OR = {
-            this = character:1300000373
-            this = character:1300000339
             AND = {
-                w20c_labour_cabinet_trigger = yes
+                game_start_date = 1901.1.1
                 OR = {
+                    this = character:1300000174
+                    this = character:1300000022
+                }
+            }
+            AND = {
+                game_start_date = 1929.1.1
+                OR = {
+                    this = character:1300000373
+                    this = character:1300000339
                     this = character:1300000358
-                    this = character:1300029212
+                    AND = {
+                        w20c_labour_cabinet_trigger = yes
+                        this = character:1300029212
+                    }
                 }
             }
         }

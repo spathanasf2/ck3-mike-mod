@@ -1,0 +1,61 @@
+﻿THE GOVERNMENT'S TIMETABLE
+
+From 0.1.33 the government does its own work. In earlier builds nothing
+came before the House unless you asked for it. This guide says what the
+computer does, when it does it and what still waits for you.
+
+If you play a member, a peer or the Speaker in 1929
+
+January and February are yours. Request a sitting or open a debate as
+before. From 1 March the ministry looks at its business once a quarter
+and takes the first item that is due.
+
+1. If Parliament has passed the Roads Act, the ministry orders the works.
+   The Crown pays, and keeps at least 25 gold in hand.
+2. If the Commons has refused supply, the confidence motion is put to
+   the House. This also happens 21 days after the defeat at the latest,
+   so a dispute can no longer hang over the House for ever. If the
+   sovereign dies or the sitting is cancelled, the three weeks start again.
+3. If the annual supply vote is due, the premier asks for 25 gold.
+4. If there is no Roads Act, the premier brings in the bill. The debate
+   takes 14 days. The computer never tries to repeal the Act.
+
+A letter tells you the question and the date. On supply and confidence
+you can commit your vote from the letter or decide later at Westminster.
+The result comes to you when the House divides. MacDonald also learns
+that he can still ask for local hiring.
+
+If you play the Prime Minister
+
+Nothing is called for you. One notice a quarter tells you when the House
+can hear the estimates again. If you take office during play, you get a
+letter from the Palace.
+
+If you wear the Crown, in 1901 or 1929
+
+The Prime Minister asks for an audience when there is business. You can
+put supply to the vote, settle a confidence challenge, bring in the Roads
+bill or pay for the works, at the usual price. Closing the audience costs
+nothing. The Prime Minister then stays away for about six months. In 1901
+the audience covers supply and confidence. The Roads bill belongs to 1929.
+
+Who can form a ministry?
+
+A leader must be alive, free, in the realm and able to serve. An
+incapable premier now leaves office like an absent one.
+
+- When a Conservative leader falls, the other takes over if they can.
+- When Labour falls, the first Conservative leader able to serve returns.
+- After the June handover, a Conservative ministry that loses the
+  confidence of the House gives way to MacDonald.
+- If nobody else can serve, the same ministry carries on.
+
+When the Crown passes
+
+The whole realm goes to the eldest heir. Before 0.1.33 CK3 divided it, and
+a younger child could walk away with Scotland, Wales or Bengal.
+
+The heir takes the historical name: Edward VII, George V, Edward VIII,
+George VI or Elizabeth II. The ministry stays in office and a booked June handover goes
+ahead under the new sovereign. Death still follows the normal CK3 rules.
+Nothing forces Queen Victoria to die on 22 January 1901.

@@ -1247,11 +1247,11 @@
 
   c_nf_w20c_1929_008:0 "House of Albert I of Belgium"
 
-  dynn_w20c_1929_009:0 "Dynasty of Alexander I of Yugoslavia"
+  dynn_w20c_1929_009:0 "Dynasty of Alexander I Karađorđević"
 
-  house_w20c_1929_009:0 "House of Alexander I of Yugoslavia"
+  house_w20c_1929_009:0 "House of Alexander I Karađorđević"
 
-  c_nf_w20c_1929_009:0 "House of Alexander I of Yugoslavia"
+  c_nf_w20c_1929_009:0 "House of Alexander I Karađorđević"
 
   dynn_w20c_1929_010:0 "Dynasty of Alexander Zaimis"
 
@@ -2000,11 +2000,11 @@
 
   c_nf_w20c_1929_137:0 "House of Muhammad Iqbal"
 
-  dynn_w20c_1929_138:0 "Dynasty of Mustafa Kemal Atatürk"
+  dynn_w20c_1929_138:0 "Dynasty of Mustafa Kemal Pasha"
 
-  house_w20c_1929_138:0 "House of Mustafa Kemal Atatürk"
+  house_w20c_1929_138:0 "House of Mustafa Kemal Pasha"
 
-  c_nf_w20c_1929_138:0 "House of Mustafa Kemal Atatürk"
+  c_nf_w20c_1929_138:0 "House of Mustafa Kemal Pasha"
 
   dynn_w20c_1929_139:0 "Dynasty of Neville Chamberlain"
 
@@ -2510,7 +2510,7 @@
 
   bookmark_w20c_1929_008:0 "Albert I of Belgium"
 
-  bookmark_w20c_1929_009:0 "Alexander I of Yugoslavia"
+  bookmark_w20c_1929_009:0 "Alexander I Karađorđević"
 
   bookmark_w20c_1929_010:0 "Pavlos Kountouriotis"
 
@@ -2710,7 +2710,7 @@
 
   bookmark_w20c_1929_134:0 "Mohammed V of Morocco"
 
-  bookmark_w20c_1929_138:0 "Mustafa Kemal Atatürk"
+  bookmark_w20c_1929_138:0 "Mustafa Kemal Pasha"
 
   bookmark_w20c_1929_160:0 "Reza Shah Pahlavi"
 

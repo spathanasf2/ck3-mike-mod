@@ -5,6 +5,9 @@ one question to a vote. Both the Crown and the Prime Minister must be
 computer controlled. You need a seat in the current House. A family that
 has lost its seat can still read the papers.
 
+You do not have to ask. From March a computer-run government brings both
+questions to the House itself. See GovernmentBusiness.txt.
+
 Your vote
 
 A declaration binds your family's seat. It expires when that division
@@ -46,10 +49,10 @@ manually. The player can choose expanded supply or respond to a defeat
 with a resignation. A member's request never makes those choices.
 
 Finish a Roads debate before requesting a division. If the June election
-is booked, the last day to request a debate beforehand is 27 May. After
-that, wait for the new House or cancel the election request. If confidence
-is already in dispute and blocks formation, cancel the election request
-first, settle the motion, then return to the Election tab.
+is booked, the last day to request a supply debate beforehand is 27 May.
+After that, wait for the new House or cancel the election request. If
+confidence is already in dispute, the motion still goes ahead and the
+handover waits for the result.
 
 A change of sovereign, premier or ministry cancels the request. It also
 lapses if the requesting member loses eligibility or a player takes over

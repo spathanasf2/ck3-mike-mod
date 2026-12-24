@@ -18,11 +18,13 @@ w20c_estimates_premier_trigger = {
 
 # Title scope. Check the sitting itself without consulting either scheduler.
 # An election booked in the spring still leaves time for earlier divisions.
+# The handover waits for a disputed ministry, so that motion is never shut out.
 w20c_estimates_floor_trigger = {
 	game_start_date = 1929.1.1
 	NOT = { has_variable = w20c_debate_id }
 	OR = {
 		NOT = { has_variable = w20c_election_requested }
+		has_variable = w20c_confidence_pending
 		current_date < 1929.6.5
 		current_date >= 1930.1.1
 	}
@@ -47,6 +49,7 @@ w20c_can_schedule_estimates_trigger = {
 		w20c_estimates_floor_trigger = yes
 		OR = {
 			NOT = { has_variable = w20c_election_requested }
+			has_variable = w20c_confidence_pending
 			current_date < 1929.5.28
 			current_date >= 1930.1.1
 		}

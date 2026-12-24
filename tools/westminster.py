@@ -16,6 +16,10 @@ SWITCH = "GetVariableSystem.Clear('w20c_house_motion')"
 LAWS = "GetVariableSystem.Exists('w20c_house_laws')"
 LEAVE_LAWS = "GetVariableSystem.Clear('w20c_house_laws')"
 SMALL = "GetVariableSystem.Clear('w20c_house_large')"
+# CK3 puts Raise All Armies, Disband All and the map-mode title at the foot
+# of the screen. Step above them while any of those is showing.
+CROWDED = ("Or(Not(IsMapMode('realms')),Or(And(GetPlayer.IsAtWar,"
+           "Not(GetPlayer.HasRaisedRegiments)),PlayerShouldDisbandAll))")
 
 
 def seats(path=ROSTER):
@@ -95,12 +99,13 @@ class Window:
             text = "{label}" {show(when)} {hover}
         }}''')
 
-    def button(self, x, y, w, key, label, *actions, when="", tip="", valid=""):
+    def button(self, x, y, w, key, label, *actions, when="", tip="", valid="", down=""):
         onclick = "\n".join(f'onclick = "[{action}]"' for action in actions)
         hover = f'tooltip = "{self.loc(key + "_tt", tip)}"' if tip else ""
         enabled = f'enabled = "[{valid}]"' if valid else ""
+        active = f'down = "[{down}]"' if down else ""
         self.parts.append(f'''button_standard = {{
-            {area(x,y,w,34)} text = "{self.loc(key,label)}" {show(when)} {hover} {enabled}
+            {area(x,y,w,34)} text = "{self.loc(key,label)}" {show(when)} {hover} {enabled} {active}
             {onclick}
         }}''')
 
@@ -114,13 +119,15 @@ class Window:
             name = "w20c_house_launcher"
             layer = hud_layer
             parentanchor = bottom|hcenter
-            size = {{ 166 34 }} position = {{ 0 -12 }}
+            size = {{ 166 34 }} position = {{ 0 -12 }} allow_outside = yes
             {show(both(access, neg(OPEN)))}
         ''')
         from . import voices
-        self.button(0, 0, 166, "entry", "Westminster", voices.RESET, voices.CLEAR, RESET, SWITCH, SMALL, LEAVE_LAWS, government.HOME,
+        for y, clear in ((0, neg(CROWDED)), (-168, CROWDED)):
+            self.button(0, y, 166, "entry", "Westminster", voices.RESET, voices.CLEAR, RESET, SWITCH, SMALL, LEAVE_LAWS, government.HOME,
                     "CloseGameView('government_republic')",
                     "GetVariableSystem.Toggle('w20c_house_open')",
+                    when=clear,
                     tip="Meet the House of Ministers, inspect the parliamentary families and review business in both Houses.")
         self.end()
         self.parts.append(f'''window = {{
@@ -141,15 +148,17 @@ class Window:
         self.loc("con_pm", "[" + choose(gui("alternate"), "nev", "stan") + "]")
         self.loc("nev", "Neville Chamberlain")
         self.loc("stan", "Stanley Baldwin")
-        self.button(508, 15, 105, "tab_supply", "Supply", SWITCH, RESET, LEAVE_LAWS, voices.RESET, voices.CLEAR)
+        self.button(508, 15, 105, "tab_supply", "Supply", SWITCH, RESET, LEAVE_LAWS, voices.RESET, voices.CLEAR,
+                    down=both(neg(MOTION), neg(LAWS)))
         self.button(619, 15, 142, "tab_confidence", "Confidence", voices.RESET,
-                    "GetVariableSystem.Set('w20c_house_motion','yes')", RESET, LEAVE_LAWS)
+                    "GetVariableSystem.Set('w20c_house_motion','yes')", RESET, LEAVE_LAWS,
+                    down=both(MOTION, neg(LAWS)))
         self.button(767, 15, 103, "tab_laws", "Roads", SWITCH, RESET,
                     "GetVariableSystem.Clear('w20c_house_last')",
                     "GetVariableSystem.Clear('w20c_house_review')",
                     "GetVariableSystem.Clear('w20c_house_timetable')",
                     "GetVariableSystem.Set('w20c_house_laws','yes')",
-                    tip="Examine the Road Improvement Bill, seek pledges and issue orders.")
+                    down=LAWS, tip="Examine the Road Improvement Bill, seek pledges and issue orders.")
         self.group(0,0,940,648,neg(LAWS))
         self.group(23, 57, 894, 48, dark=True)
         self.summary()
@@ -313,8 +322,21 @@ def generate(path=ROSTER):
     westminster_laws.draw(panel, rows)
     panel.end()  # register
     government.draw(panel, rows)
-    panel.parts.append(f'button_close = {{ position = {{ 886 14 }} size = {{ 32 32 }} onclick = "[{CLOSE}]" }}')
+    panel.parts.append(f'button_close = {{ position = {{ 886 14 }} size = {{ 32 32 }} shortcut = "close_window" tooltip = "CLOSE_TOOLTIP" onclick = "[{CLOSE}]" }}')
     panel.end()  # Westminster window
+    # CK3 returns its Assembly to Decrees each time that window opens. Wait for
+    # that, then turn to Laws if Westminster asked for it.
+    panel.parts.append("""widget = {
+        name = "w20c_house_bridge"
+        size = { 0 0 } alwaystransparent = yes
+        state = {
+            name = open_laws
+            trigger_when = "[And(GetVariableSystem.Exists('w20c_open_laws'),IsGameViewOpen('government_republic'))]"
+            delay = 0.1
+            on_finish = "[GetVariableSystem.Set('government_republic_assembly','laws')]"
+            on_finish = "[GetVariableSystem.Clear('w20c_open_laws')]"
+        }
+    }""")
     output = "\n".join(panel.parts) + "\n"
     if output.count("{") != output.count("}"):
         raise ValueError("Unbalanced Westminster panel")

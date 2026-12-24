@@ -18,7 +18,7 @@ w20c_parliament.0001 = {
 	desc = {
 		first_valid = {
 			triggered_desc = {
-				trigger = { w20c_parliament_observer_trigger = yes w20c_elector_trigger = no exists = scope:proposer }
+				trigger = { w20c_parliament_observer_trigger = yes w20c_elector_trigger = no w20c_premier_found_trigger = yes }
 				desc = w20c_parliament.0001.family
 			}
 			triggered_desc = {
@@ -26,7 +26,7 @@ w20c_parliament.0001 = {
 				desc = w20c_parliament.0001.family_acting
 			}
 			triggered_desc = {
-				trigger = { w20c_parliament_observer_trigger = yes exists = scope:proposer }
+				trigger = { w20c_parliament_observer_trigger = yes w20c_premier_found_trigger = yes }
 				desc = w20c_parliament.0001.reader
 			}
 			triggered_desc = {
@@ -49,7 +49,7 @@ w20c_parliament.0001 = {
 				desc = w20c_parliament.0001.office
 			}
 			triggered_desc = {
-				trigger = { NOT = { exists = scope:proposer } }
+				trigger = { w20c_premier_found_trigger = no }
 				desc = w20c_parliament.0001.acting
 			}
 			triggered_desc = {
@@ -114,7 +114,7 @@ w20c_parliament.0001 = {
 				desc = w20c_parliament.0001.reader_ready
 			}
 			triggered_desc = {
-				trigger = { has_dlc_feature = silk_and_silver exists = scope:proposer }
+				trigger = { has_dlc_feature = silk_and_silver w20c_premier_found_trigger = yes }
 				desc = w20c_parliament.0001.prepared
 			}
 			desc = w20c_parliament.0001.baseline
@@ -286,6 +286,15 @@ w20c_parliament.0003 = {
 			triggered_desc = {
 				trigger = {
 					title:e_britannia = {
+						NOT = { has_variable = w20c_labour_ministry }
+						w20c_labour_leader_ready_trigger = yes
+					}
+				}
+				desc = w20c_parliament.0003.elected_macdonald
+			}
+			triggered_desc = {
+				trigger = {
+					title:e_britannia = {
 						has_variable = w20c_new_house
 						OR = { has_variable = w20c_labour_ministry has_variable = w20c_alternate_ministry }
 					}
@@ -305,22 +314,20 @@ w20c_parliament.0003 = {
 				desc = w20c_parliament.0003.elected_acting
 			}
 			triggered_desc = {
-				trigger = { title:e_britannia = { has_variable = w20c_alternate_ministry } }
+				trigger = { title:e_britannia = { has_variable = w20c_alternate_ministry w20c_original_leader_ready_trigger = yes } }
 				desc = w20c_parliament.0003.return
 			}
 			triggered_desc = {
 				trigger = {
 					game_start_date = 1901.1.1
-					exists = character:1300000022
-					character:1300000022 ?= { w20c_parliament_member_trigger = yes }
+					title:e_britannia = { NOT = { has_variable = w20c_alternate_ministry } w20c_economy_leader_ready_trigger = yes }
 				}
 				desc = w20c_parliament.0003.balfour
 			}
 			triggered_desc = {
 				trigger = {
 					game_start_date = 1929.1.1
-					exists = character:1300000339
-					character:1300000339 ?= { w20c_parliament_member_trigger = yes }
+					title:e_britannia = { NOT = { has_variable = w20c_alternate_ministry } w20c_economy_leader_ready_trigger = yes }
 				}
 				desc = w20c_parliament.0003.chamberlain
 			}
@@ -401,6 +408,10 @@ w20c_parliament.0004 = {
 		}
 		first_valid = {
 			triggered_desc = {
+				trigger = { title:e_britannia = { var:w20c_confidence_result = 2 has_variable = w20c_ministry_kept } }
+				desc = w20c_parliament.0004.kept
+			}
+			triggered_desc = {
 				trigger = { title:e_britannia = { var:w20c_confidence_result = 2 } }
 				desc = w20c_parliament.0004.lost
 			}
@@ -412,12 +423,16 @@ w20c_parliament.0004 = {
 				trigger = { title:e_britannia = { var:w20c_confidence_result = 1 } }
 				desc = w20c_parliament.0004.survived
 			}
+			triggered_desc = {
+				trigger = { title:e_britannia = { has_variable = w20c_ministry_kept } }
+				desc = w20c_parliament.0004.unmoved
+			}
 			desc = w20c_parliament.0004.transition
 		}
 		desc = w20c_parliament.0004.term
 		first_valid = {
 			triggered_desc = {
-				trigger = { exists = scope:proposer }
+				trigger = { w20c_premier_found_trigger = yes }
 				desc = w20c_parliament.0004.premier
 			}
 			desc = w20c_parliament.0004.acting
@@ -501,22 +516,29 @@ w20c_parliament.0005 = {
 				desc = w20c_parliament.0003.elected_chamberlain
 			}
 			triggered_desc = {
+				trigger = {
+					title:e_britannia = {
+						NOT = { has_variable = w20c_labour_ministry }
+						w20c_labour_leader_ready_trigger = yes
+					}
+				}
+				desc = w20c_parliament.0003.elected_macdonald
+			}
+			triggered_desc = {
 				trigger = { title:e_britannia = { has_variable = w20c_new_house } }
-				desc = w20c_parliament.0003.elected_acting
+				desc = w20c_parliament.0005.acting
 			}
 			triggered_desc = {
 				trigger = {
 					this = character:1300000373
-					exists = character:1300000339
-					character:1300000339 ?= { w20c_parliament_member_trigger = yes }
+					title:e_britannia = { w20c_economy_leader_ready_trigger = yes }
 				}
 				desc = w20c_parliament.0005.chamberlain
 			}
 			triggered_desc = {
 				trigger = {
 					this = character:1300000339
-					exists = character:1300000373
-					character:1300000373 ?= { w20c_parliament_member_trigger = yes }
+					title:e_britannia = { w20c_original_leader_ready_trigger = yes }
 				}
 				desc = w20c_parliament.0005.baldwin
 			}

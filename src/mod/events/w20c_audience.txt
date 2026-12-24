@@ -1,0 +1,90 @@
+﻿namespace = w20caudience
+
+# The Prime Minister brings the government's business to a player on the
+# throne. Every option uses the same rules and price as Westminster.
+w20caudience.1 = {
+	type = character_event
+	theme = realm
+	title = w20caudience.1.t
+	trigger = { w20c_audience_trigger = yes }
+	immediate = {
+		w20c_parliament_session_effect = yes
+		title:e_britannia = { set_variable = { name = w20c_audience_rest value = 1 days = 60 } }
+	}
+	left_portrait = { character = root animation = personality_rational }
+	right_portrait = {
+		trigger = { exists = scope:w20c_counterpart }
+		character = scope:w20c_counterpart
+		animation = personality_honorable
+	}
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { w20c_premier_found_trigger = yes }
+				desc = w20caudience.1.premier
+			}
+			desc = w20caudience.1.acting
+		}
+		triggered_desc = {
+			trigger = { w20c_parliament_challenge_trigger = yes }
+			desc = w20caudience.1.challenge
+		}
+		triggered_desc = {
+			trigger = { w20c_audience_supply_trigger = yes }
+			desc = w20caudience.1.supply
+		}
+		triggered_desc = {
+			trigger = { w20c_audience_roads_trigger = yes }
+			desc = w20caudience.1.roads
+		}
+		triggered_desc = {
+			trigger = { w20c_audience_works_trigger = yes }
+			desc = w20caudience.1.works
+		}
+	}
+	option = {
+		name = w20c_parliament.0001.challenge
+		trigger = { w20c_parliament_challenge_trigger = yes }
+		hidden_effect = { trigger_event = w20c_parliament.0003 }
+	}
+	option = {
+		name = w20c_parliament.0001.ordinary
+		trigger = { w20c_audience_supply_trigger = yes }
+		custom_tooltip = w20c_parliament.0001.ordinary.tt
+		hidden_effect = {
+			w20c_parliament_vote_effect = { GRANT = 25 RESISTANCE = 0 }
+			trigger_event = w20c_parliament.0002
+		}
+	}
+	option = {
+		name = w20c_parliament.0001.extra
+		trigger = { w20c_audience_supply_trigger = yes }
+		custom_tooltip = w20c_parliament.0001.extra.tt
+		hidden_effect = {
+			w20c_parliament_vote_effect = { GRANT = 75 RESISTANCE = 20 }
+			trigger_event = w20c_parliament.0002
+		}
+	}
+	option = {
+		name = w20caudience.1.table
+		trigger = { w20c_premier_found_trigger = yes w20c_audience_roads_trigger = yes }
+		custom_tooltip = w20caudience.1.table.tt
+		hidden_effect = { scope:proposer = { w20c_table_roads_effect = yes } }
+	}
+	option = {
+		name = w20caudience.1.fund
+		trigger = { w20c_premier_found_trigger = yes w20c_audience_works_trigger = yes }
+		custom_tooltip = w20caudience.1.fund.tt
+		hidden_effect = {
+			scope:proposer = { w20c_roads_order_effect = yes }
+			w20c_announce_works_effect = yes
+		}
+	}
+	option = {
+		name = w20caudience.1.rest
+		custom_tooltip = w20caudience.1.rest.tt
+		hidden_effect = {
+			title:e_britannia = { set_variable = { name = w20c_audience_rest value = 1 days = 170 } }
+		}
+	}
+}

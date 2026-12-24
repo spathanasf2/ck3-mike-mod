@@ -1,0 +1,16 @@
+﻿# CK3's 1178 setup founds medieval orders at every later start. It would name
+# Queen Victoria or George V as founder of the Norman Benedictines and move
+# baronies to pay for them. Neither twentieth-century start calls for it.
+set_up_historical_monastic_orders_effect = {
+	if = { limit = { always = no } add_gold = 0 }
+}
+set_up_historical_military_orders_effect = {
+	if = { limit = { always = no } add_gold = 0 }
+}
+
+# The same setup makes medieval princes each other's tributaries. With All
+# Under Heaven it would also take Vietnam from France for China. The dated
+# history already says who rules whom.
+setup_tributaries_effect = {
+	if = { limit = { always = no } add_gold = 0 }
+}

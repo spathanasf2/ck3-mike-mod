@@ -1,2 +1,3 @@
 ﻿gui/w20c_westminster.gui = w20c_house_launcher
 gui/w20c_westminster.gui = w20c_house_window
+gui/w20c_westminster.gui = w20c_house_bridge

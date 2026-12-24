@@ -32,7 +32,8 @@ def titles():
 
 
 def portrait(panel, source, x=5, y=1, compact=False):
-    size = "size = { 74 78 }" if compact else ""
+    # The type's inner button has a fixed size. Shrink both together.
+    size = ('size = { 74 78 } blockoverride "portrait_button" { size = { 70 87 } }' if compact else "")
     panel.parts.append(f"""portrait_head_small = {{
         {size} position = {{ {x} {y} }} datacontext = "[{source}]"
         visible = "[Character.IsValid]"
@@ -175,10 +176,10 @@ def family_roll(panel, rows):
     seats = titles()
     for page in range(4):
         start = page * 10
-        panel.button(487 + 99*page, 0, 95, f"page_{page}", f"{start+1}–{start+10}",
-                     f"GetVariableSystem.Set('w20c_house_families','{page}')" if page else PAGES)
         visible = (f"GetVariableSystem.HasValue('w20c_house_families','{page}')" if page
                    else neg("GetVariableSystem.Exists('w20c_house_families')"))
+        panel.button(487 + 99*page, 0, 95, f"page_{page}", f"{start+1}–{start+10}",
+                     f"GetVariableSystem.Set('w20c_house_families','{page}')" if page else PAGES, down=visible)
         panel.group(24, 43, 892, 486, visible)
         for i, row in enumerate(rows[start:start+10]):
             n = start+i
@@ -202,7 +203,7 @@ def overview(panel):
     panel.group(24, 61, 892, 568, neg("GetVariableSystem.Exists('w20c_house_page')"))
     panel.group(0, 0, 440, 97, dark=True)
     portrait(panel, CROWN, 6, 3)
-    panel.text(100, 7, 326, "sovereign", "Sovereign   •   Empire of Britannia", h=24)
+    panel.text(100, 7, 326, "sovereign", "Sovereign   •   United Kingdom", h=24)
     name(panel, CROWN, "king", 100, 31, 325, 32, 22)
     panel.text(100, 63, 328, "crown_role", "Hereditary Crown", h=25)
     panel.end()
@@ -254,7 +255,7 @@ def overview(panel):
                h=30, when=both(WAIT,idle))
     panel.text(15, 170, 415, "assembly_header", "#high Assembly   •   Laws and decrees#!", h=33, font=20)
     panel.button(13, 213, 413, "assembly_laws", "Public accounts   •   Assembly laws",
-                 *native("assembly"), "GetVariableSystem.Set('government_republic_assembly','laws')",
+                 "GetVariableSystem.Set('w20c_open_laws','yes')", *native("assembly"),
                  when=ACCESS, tip="Open the Assembly and choose Laws. The Prime Minister can propose a change to Treasury oversight.")
     panel.text(15,213,413,"outside_assembly","No seat this term. Families shows the current roll.",h=34,
                when=both(SILK,neg(ACCESS)))
@@ -283,8 +284,10 @@ def draw(panel, rows):
     from . import election
     panel.text(26, 8, 185, "header", "#high Westminster#!", h=45, font=25)
     panel.button(208, 15, 141, "general_election", "Election", election.OPEN, election.RESET,
+                 down=election.PAGE,
                  tip="Review the general election and the changing ministry.")
-    panel.button(355, 15, 161, "overview", "Overview", HOME)
+    panel.button(355, 15, 161, "overview", "Overview", HOME,
+                 down=neg("GetVariableSystem.Exists('w20c_house_page')"))
     panel.button(522, 15, 169, "assembly", "Assembly", *native("assembly"), when=both(ACCESS,neg(SESSION)),
                  tip="Open the Assembly. Use the Laws tab for Public accounts.")
     panel.button(522,15,169,"current_session","Live vote",CLOSE,"InGameBottomBar.OpenVotingSessionInfo",
@@ -292,7 +295,7 @@ def draw(panel, rows):
     panel.button(522, 15, 169, "register", "Divisions", RESET, SWITCH, SMALL, LEAVE_LAWS,
                  PAPERS, when=neg(ACCESS))
     panel.button(697, 15, 173, "families", "Families",
-                 "GetVariableSystem.Set('w20c_house_page','families')", PAGES, CLEAR_FILTER)
+                 "GetVariableSystem.Set('w20c_house_page','families')", PAGES, CLEAR_FILTER, down=FAMILIES)
     overview(panel)
     family_roll(panel, rows)
     election.draw(panel, rows)

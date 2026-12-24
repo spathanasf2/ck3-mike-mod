@@ -6,3 +6,22 @@ w20celection.1 = {
 	trigger = { title:e_britannia = { has_variable = w20c_election_requested } }
 	immediate = { title:e_britannia = { w20c_election_transfer_effect = yes } }
 }
+
+# A debate, a dispute or a regency can still be running on 5 June. Look again
+# each day until the House can receive a new ministry or the year ends.
+w20celection.2 = {
+	type = character_event
+	hidden = yes
+	trigger = {
+		this = title:e_britannia.holder
+		current_date < 1930.1.1
+		title:e_britannia = { has_variable = w20c_election_requested }
+	}
+	immediate = {
+		title:e_britannia = { w20c_election_transfer_effect = yes }
+		if = {
+			limit = { title:e_britannia = { has_variable = w20c_election_requested } }
+			trigger_event = { id = w20celection.2 days = 1 }
+		}
+	}
+}

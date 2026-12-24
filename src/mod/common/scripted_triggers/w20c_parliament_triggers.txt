@@ -21,6 +21,65 @@ w20c_parliament_conservative_trigger = {
 	exists = title:e_britannia.holder
 	title:e_britannia.holder ?= { w20c_parliament_crown_trigger = yes }
 	w20c_parliament_member_trigger = yes
+	is_incapable = no
+}
+
+# Title scope. Each start has two leaders of the governing party. Check that a
+# leader can serve before the Crown sends for him. The ministry must not pass
+# to a man who is dead, imprisoned or incapable while another could govern.
+w20c_original_leader_ready_trigger = {
+	OR = {
+		AND = {
+			game_start_date = 1901.1.1
+			exists = character:1300000174
+			character:1300000174 ?= { # Salisbury
+				is_alive = yes
+				exists = liege
+				w20c_parliament_member_trigger = yes
+				is_incapable = no
+			}
+		}
+		AND = {
+			game_start_date = 1929.1.1
+			exists = character:1300000373
+			character:1300000373 ?= { is_alive = yes exists = liege w20c_parliament_conservative_trigger = yes } # Baldwin
+		}
+	}
+}
+w20c_economy_leader_ready_trigger = {
+	OR = {
+		AND = {
+			game_start_date = 1901.1.1
+			exists = character:1300000022
+			character:1300000022 ?= { # Balfour
+				is_alive = yes
+				exists = liege
+				w20c_parliament_member_trigger = yes
+				is_incapable = no
+			}
+		}
+		AND = {
+			game_start_date = 1929.1.1
+			exists = character:1300000339
+			character:1300000339 ?= { is_alive = yes exists = liege w20c_parliament_conservative_trigger = yes } # Chamberlain
+		}
+	}
+}
+
+# Labour can form a government only in the House elected in May 1929.
+w20c_labour_leader_ready_trigger = {
+	game_start_date = 1929.1.1
+	has_variable = w20c_new_house
+	exists = character:1300000358
+	character:1300000358 ?= { is_alive = yes exists = liege w20c_hiring_macdonald_trigger = yes }
+}
+
+w20c_any_leader_ready_trigger = {
+	OR = {
+		w20c_original_leader_ready_trigger = yes
+		w20c_economy_leader_ready_trigger = yes
+		w20c_labour_leader_ready_trigger = yes
+	}
 }
 
 w20c_parliament_premier_trigger = {
@@ -73,6 +132,15 @@ w20c_parliament_open_trigger = {
 	w20c_parliament_executive_trigger = yes
 	NOT = { title:e_britannia = { has_variable = w20c_supply_closed } }
 	NOT = { title:e_britannia = { has_variable = w20c_confidence_pending } }
+}
+
+# Any scope. True when the last search saved a premier who can serve.
+w20c_premier_found_trigger = {
+	exists = scope:proposer
+	trigger_if = {
+		limit = { exists = scope:w20c_premier_found }
+		scope:w20c_premier_found = 1
+	}
 }
 
 w20c_parliament_challenge_trigger = {

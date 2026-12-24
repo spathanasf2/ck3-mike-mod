@@ -1,0 +1,23 @@
+﻿# The sovereign is a King or Queen although the title has imperial rank.
+w20c_british_king = {
+	type = character
+	gender = male
+	special = holder
+	tier = empire
+	priority = 500
+	titles = { e_britannia }
+}
+w20c_british_queen = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 500
+	titles = { e_britannia }
+}
+w20c_british_realm = {
+	type = title
+	tier = empire
+	priority = 500
+	titles = { e_britannia }
+}

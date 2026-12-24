@@ -1,5 +1,45 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.33 — 24 December 2026
+
+The government
+- A computer-run ministry now calls supply, answers confidence challenges,
+  brings in the Roads bill and pays for authorised works. Letters announce
+  each division and report the result. See GovernmentBusiness.txt.
+- A player on the throne gets an audience with the Prime Minister in 1901
+  and 1929. A player who becomes premier gets a commission.
+- A disputed ministry always faces the House, even with the June election
+  booked or after the sovereign dies. The handover waits for the result.
+- A leader who is dead, absent, imprisoned or incapable is never handed the
+  ministry. After June, a defeated Conservative ministry gives way to
+  Labour. If nobody else can serve, the ministry carries on.
+- The June handover retries every day until the year ends and survives a
+  change of sovereign. It needs the six ministers, no longer all ten people.
+- CK3's regent letters no longer greet a new Prime Minister.
+
+Names and history
+- The British Crown passes whole to the eldest heir. Until now CK3 split it
+  like a medieval realm, and Scotland, Wales or Bengal could go to a
+  younger child when the sovereign died.
+- The realm is Great Britain and its rulers are King or Queen. Heirs take
+  their regnal names. Assembly text no longer talks about a republic.
+- All 143 New Game cards have an office and a description for their date.
+- Alexander I and Mustafa Kemal use the names they had in January 1929.
+- CK3's medieval setup no longer founds monastic and military orders in
+  1901 and 1929, and no longer turns princes into each other's tributaries.
+  With All Under Heaven it no longer takes Vietnam from France.
+- Six religious heads now follow their own faith. Children have a childhood
+  trait until 16. Three misplaced baronies have the right holder. Medieval
+  merchants no longer claim trade posts.
+- 37 of the 47 Westminster families and 19 ruling houses show their own
+  shield. The ten best known families, including Baldwin, Churchill and
+  MacDonald, still use one that CK3 invents.
+
+Westminster window
+- The map button stays clear of the army and map-mode controls. Escape
+  closes the window. The current tab looks pressed in. Compact Cabinet
+  portraits fit their frames. Public accounts opens on Laws.
+
 0.1.32 — 24 December 2026
 
 - Removed 836 rejected historical court appointments from the packaged
