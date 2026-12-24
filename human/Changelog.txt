@@ -1,5 +1,14 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.31 — 24 December 2026
+
+- The 1929 ministry papers report a growing county tax protest against
+  the Crown and outbreaks affecting British Middlesex. See CabinetPapers.txt.
+- The notices leave ordinary illnesses, faction demands, wars and
+  overseas outbreaks alone. The original CK3 letters can still appear.
+- Disposable test profiles share identical bookmark graphics on systems
+  that support hard links. Release files and player profiles stay independent.
+
 0.1.30 — 24 December 2026
 
 - Families now shows Roads, Supply or Confidence commitments under

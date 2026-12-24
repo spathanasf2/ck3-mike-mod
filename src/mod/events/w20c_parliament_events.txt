@@ -127,6 +127,14 @@ w20c_parliament.0001 = {
 			}
 			desc = w20c_parliament.0001.renew
 		}
+		triggered_desc = {
+			trigger = { w20c_bulletin_tax_trigger = yes }
+			desc = w20c_parliament.0001.tax_protest
+		}
+		triggered_desc = {
+			trigger = { w20c_bulletin_health_trigger = yes }
+			desc = w20c_parliament.0001.outbreak
+		}
 	}
 
 	option = {

@@ -1,0 +1,39 @@
+﻿# Character scope. The sitting checks the reader and the current sovereign
+# separately, so ministers and families see the same reports as the Crown.
+w20c_bulletin_reader_trigger = {
+	game_start_date = 1929.1.1
+	exists = title:e_britannia.holder
+	w20c_parliament_reader_trigger = yes
+	title:e_britannia.holder ?= {
+		w20c_parliament_crown_trigger = yes
+		has_government = w20c_constitutional_government
+	}
+}
+
+# This is an early warning, before the faction has gone to war. Require an
+# actual county in the protest. A low opinion score alone is insufficient.
+w20c_bulletin_tax_trigger = {
+	w20c_bulletin_reader_trigger = yes
+	title:e_britannia.holder ?= {
+		any_targeting_faction = {
+			faction_type = peasant_faction
+			any_faction_county_member = {}
+			faction_discontent > 50
+			NOT = { exists = faction_war }
+		}
+	}
+}
+
+# Any infection in a holding of Middlesex qualifies while the county remains
+# under the Crown, even when the sovereign has granted it to a vassal.
+w20c_bulletin_health_trigger = {
+	w20c_bulletin_reader_trigger = yes
+	title:c_middlesex = {
+		exists = holder
+		OR = {
+			holder = title:e_britannia.holder
+			holder.top_liege = title:e_britannia.holder
+		}
+		has_province_with_epidemic = { intensity = any }
+	}
+}

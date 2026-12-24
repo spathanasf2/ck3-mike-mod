@@ -1,4 +1,21 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.30  |  24 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.31  |  24 December 2026
+The CK3 test created a temporary county faction against George V.
+Discontent at 50 produced no notice. Raising it to 51 triggered a tax
+warning and lowering it to 50 cleared it. An outbreak in Paris did
+not trigger the Middlesex notice. An outbreak in London did. We checked
+the Crown, Baldwin, a peer and a foreign ruler with and without Silk
+& Silver. The conditions were exercised directly. Text placement and
+native event letters still need a screen check.
+
+The 1901 and 1929 startup and succession checks passed, including 95
+county relationships in each year. Victoria had no access to the new
+reports or Assembly. The Roads test saw a 24–8 Commons vote followed by
+a Lords rejection, 3–4. Controlled divisions covered a tie, a veto,
+passage, ordering once and repeal. CK3's internal reload preserved both
+pre-vote commitments and the final roll with funded works in Middlesex.
+
+Previous checkpoint
+THE WARS OF THE 20TH CENTURY  |  0.1.30  |  24 December 2026
 CK3 passed 90 checks each with and without Silk & Silver. We tested
 the packaged law proposal, decree visibility and access conditions as
 the King, the premier, members of both Houses and the seven incoming

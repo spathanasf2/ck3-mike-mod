@@ -3,7 +3,7 @@
 CK3 conversion for 1 January 1901 and 1 January 1929. This checkout targets
 CK3 1.21.2 with Roads to Power. Add Silk & Silver for Assembly laws and decrees.
 
-For **0.1.30**, choose **New Game → 1929 → Westminster**.
+For **0.1.31**, choose **New Game → 1929 → Westminster**.
 On **Families**, switch between Roads, Supply and Confidence to
 read commitments under each portrait. Use [a hook to secure a family vote](human/Pressure.txt), start
 [a member-led supply division](human/SupplyDebate.txt) or
@@ -22,6 +22,7 @@ still need a [playtest](human/BritishPlaytest.txt).
 Regular Select Character and Switch Character remain available.
 A change of government leaves the player in control of their character.
 The 1901 start keeps the Crown's parliamentary decision.
+See [the Cabinet reports](human/CabinetPapers.txt) for local unrest and illness.
 See [the latest findings](human/PlaytestResults.txt).
 
 Mike created the original mod and directs the design. Codex contributed

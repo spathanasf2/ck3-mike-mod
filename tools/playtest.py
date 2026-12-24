@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 import csv
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -19,6 +20,32 @@ def realm_seats(year):
         return {r["title"]: r[f"county_{year}"] for r in csv.DictReader(f) if r[f"county_{year}"]}
 
 
+def stage_bookmark(profile, name, data):
+    """Share immutable texture bytes only among disposable CK3 checks."""
+    target = profile / name
+    if not target.resolve().is_relative_to(profile.resolve()):
+        raise ValueError("Unsafe bookmark archive path")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    pool = profile.parent / "probe-textures"
+    pool.mkdir(exist_ok=True)
+    if pool.resolve().parent != profile.parent.resolve():
+        raise ValueError("Unexpected probe cache path")
+    cached = pool / (hashlib.sha256(data).hexdigest() + ".dds")
+    try:
+        with cached.open("xb") as stream:
+            stream.write(data)
+    except FileExistsError:
+        # An unfinished write, a modified texture or a link must not leak
+        # into other runs. Use a private copy from the release instead.
+        if cached.is_symlink() or cached.read_bytes() != data:
+            target.write_bytes(data)
+            return
+    try:
+        target.hardlink_to(cached)
+    except OSError:  # Filesystem has no hardlink support.
+        target.write_bytes(data)
+
+
 def prepare(game, year, release, succession=False, without_silk=False, *, diagnostics=True):
     workspace = ROOT / "build"
     workspace.mkdir(exist_ok=True)
@@ -26,7 +53,11 @@ def prepare(game, year, release, succession=False, without_silk=False, *, diagno
     archive = ROOT / "releases" / f"20th_Century_Wars_v{release}.zip"
     with zipfile.ZipFile(archive) as bundle:
         for name in bundle.namelist():
-            if name.startswith("mod/"):
+            if not name.startswith("mod/"):
+                continue
+            if name.startswith(f"mod/20th_Century_Wars_{release}/gfx/interface/bookmarks/") and name.endswith(".dds"):
+                stage_bookmark(profile, name, bundle.read(name))
+            else:
                 bundle.extract(name, profile)
     folder = f"mod/20th_Century_Wars_{release}"
     settings = {"disabled_dlcs": [], "enabled_mods": [folder + ".mod"]}
@@ -105,6 +136,8 @@ def analyze(profile, year, release, succession=False):
     issues.extend(parliament_probe.check(year, debug))
     issues.extend(royal_tour_probe.check(year, debug))
     britain = re.findall(r": W20C_BRITAIN (.+)", debug)
+    if year == 1901 and "no Westminster bulletins or Assembly" not in britain:
+        issues.append("Missing 1901 exclusion check for the Westminster bulletins and Assembly")
     issues.extend(realm_check.check_britain(year, britain))
     if json.loads(read(profile / "dlc_load.json"))["disabled_dlcs"] and "W20C_PARLIAMENT silk off" not in debug:
         issues.append("Expected Silk & Silver to be disabled in this test")

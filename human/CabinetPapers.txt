@@ -1,0 +1,23 @@
+CABINET PAPERS IN THE 1929 CAMPAIGN
+
+Open Westminster, choose Supply or Confidence, then select Ministry
+details. The Crown, the premier and families with access to the papers
+can read two short reports. Reopen the papers to check current conditions.
+
+Tax protest
+
+This warning appears when a county protest against the Crown reaches
+more than 50 discontent and has yet to become a war. This is an early
+warning. If the protesters issue a demand, concessions reduce control
+in the affected counties. Refusal starts an armed revolt. The sovereign
+answers the demand in CK3's usual letter.
+
+Middlesex outbreak
+
+This report appears when an epidemic affects a holding in Middlesex
+while the county is in the British realm. Higher epidemic resistance
+lowers the infection rate. The Minister of Health gives the sovereign's
+own domain two points of resistance while carrying out public health work.
+
+Both reports can appear together. Reading them costs nothing and changes
+neither the parliamentary timetable nor the outcome of a protest or illness.

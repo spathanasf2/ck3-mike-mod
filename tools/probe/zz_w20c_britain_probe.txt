@@ -7,6 +7,16 @@ w20c_britain_probe = {
 		if = { limit = { game_start_date = 1901.1.1 } debug_log = "W20C_BRITAIN date 1901" }
 		else_if = { limit = { game_start_date = 1929.1.1 } debug_log = "W20C_BRITAIN date 1929" }
 		title:e_britannia.holder ?= {
+			if = {
+				limit = {
+					game_start_date = 1901.1.1
+					w20c_bulletin_reader_trigger = no
+					w20c_bulletin_tax_trigger = no
+					w20c_bulletin_health_trigger = no
+					w20c_assembly_access_trigger = no
+				}
+				debug_log = "W20C_BRITAIN no Westminster bulletins or Assembly"
+			}
 			debug_log = "W20C_BRITAIN vassals [GetTitleByKey('e_britannia').GetHolder.GetNumVassalsTowardsLimit] limit [GetTitleByKey('e_britannia').GetHolder.GetVassalLimit]"
 			debug_log = "W20C_BRITAIN direct [GetDataModelSize(GetTitleByKey('e_britannia').GetHolder.GetVassals)]"
 			if = { limit = { vassal_limit_available < 0 } debug_log = "W20C_BRITAIN capacity exceeded" }

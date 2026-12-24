@@ -1,5 +1,6 @@
 BritishPlaytest.txt
 BritishRoyalFamily.txt
+CabinetPapers.txt
 Changelog.txt
 CharacterAudit.txt
 Characters01.txt

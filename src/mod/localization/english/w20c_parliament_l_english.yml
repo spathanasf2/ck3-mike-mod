@@ -20,6 +20,8 @@
  w20c_parliament.0001.depart:0 "Consider offering my resignation."
  w20c_parliament.0001.depart.tt:0 "Review the prospective successor and the consequences before deciding."
  w20c_parliament.0001.renew:0 "\nVoluntary resignation is available again from #V [GetCurrentDateWithDiff( GetVarTimeRemaining( GetTitleByKey('e_britannia').MakeScope, 'w20c_resignation_closed' ) )]#!."
+ w20c_parliament.0001.tax_protest:0 "\n#bold Tax protest#!   Concessions weaken county control. Refusal risks armed revolt."
+ w20c_parliament.0001.outbreak:0 "\n#bold Middlesex outbreak#!   Greater epidemic resistance lowers the local infection rate."
  w20c_parliament.0001.salisbury:0 "Prime Minister #V Lord Salisbury#! speaks for the ministry in the Lords. His colleagues put the estimates before the Commons."
  w20c_parliament.0001.baldwin:0 "Prime Minister #V Stanley Baldwin#! takes his place on the Conservative front bench. The estimates are before the Commons."
  w20c_parliament.0001.alternate:0 "Prime Minister #V [proposer.GetFirstName]#! leads the Commons majority. The new front bench favours ordinary supply and resists larger estimates."

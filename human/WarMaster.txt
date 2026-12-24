@@ -1,10 +1,12 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.30
+Document version 0.1.31
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
 CURRENT STATUS — 24 December 2026
+0.1.31 Read Cabinet reports on tax protests and local outbreaks.
+
 0.1.30 Read the division from the family portraits.
 
 0.1.29 Use a hook to secure a family vote.

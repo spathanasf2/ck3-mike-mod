@@ -1,5 +1,5 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • THE PRIME MINISTER • 0.1.30
+WESTMINSTER • THE PRIME MINISTER • 0.1.31
 
 Who governs Britain?
 
@@ -41,6 +41,10 @@ Speaker breaks ties. Peers are eligible on supply only if it reaches
 them. A vote on confidence belongs to the Commons alone. See Pressure.txt
 for using a hook through Families. An asterisk beside a pending vote
 means a hook secured it. The live Assembly has its own voting rules.
+
+Ministry details can report an approaching tax protest against the Crown
+or an outbreak affecting Middlesex. See CabinetPapers.txt for the exact
+conditions. Reading the notice leaves the current question open.
 
 Which voting rules apply?
 

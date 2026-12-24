@@ -1,4 +1,4 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.30
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.31
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
 
 Start a fresh 1929 test campaign. Open Westminster at the bottom of
@@ -11,9 +11,9 @@ INSTALL ON WINDOWS
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.30.mod and
-   mod\20th_Century_Wars_0.1.30\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.30 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.1.31.mod and
+   mod\20th_Century_Wars_0.1.31\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.1.31 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
 
 CHOOSE A CAREER • 1929
@@ -92,8 +92,10 @@ SUPPLY AND CONFIDENCE AS PRIME MINISTER • 1929
    You can still read the record and declare your own roads vote.
    Use CK3's Switch Character if you want a different character.
 
-The first handover is within the Conservative Party. General elections
-and opposition leadership are planned. Decisions → Realm → Open the
+Without the optional election, the first handover stays within the
+Conservative Party. The June transfer brings Labour into office.
+See CabinetPapers.txt for reports on unrest and outbreaks in Ministry
+details. Decisions → Realm → Open the
 British Parliament remains available and uses the same vote and timer.
 Royal tours remain exclusive to the sovereign. The 1901 campaign keeps
 the original event interface.

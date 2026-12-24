@@ -1,4 +1,15 @@
-﻿British realm playtest • 0.1.30
+﻿British realm playtest • 0.1.31
+
+Open Westminster → Supply → Ministry details. On a quiet day neither
+report should appear. During a Middlesex outbreak look for the local
+health notice. A county protest against the Crown can also appear
+before the counties issue their demands. See CabinetPapers.txt.
+
+The first screen check is still the Families and Assembly test below.
+Please use a fresh game and a new save name.
+
+Earlier checks
+British realm playtest • 0.1.30
 
 Use a fresh 1929 start. This is the first screen check to run.
 
