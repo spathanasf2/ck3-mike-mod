@@ -1,4 +1,18 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.25  |  24 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.26  |  24 December 2026
+CK3 reached all six families using the new bookmark and their title
+keys. In separate tests starting as Bondfield, Cripps, Churchill and
+Lloyd George, each run completed 48 checks including the forty seats.
+MacDonald kept his declared No through a timed division. Baldwin lost
+confidence, retained his family and could switch to Chamberlain and back.
+
+The tests launched without graphics. They bypass picker clicks and used
+scripts to exercise voting and character changes. Bookmark portraits
+are missing. The project has instructions in PortraitExport.txt for a
+future graphical session. These tests do not establish that the native
+Assembly works on screen or that older saves are compatible.
+
+Previous checkpoint
+THE WARS OF THE 20TH CENTURY  |  0.1.25  |  24 December 2026
 In isolated CK3 runs, MacDonald scheduled the vote and kept his No
 through Baldwin's acceptance and the division. The player stayed
 MacDonald with Silk & Silver both on and off. An observer run with

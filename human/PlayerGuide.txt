@@ -1,4 +1,4 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.25
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.26
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
 
 Start a fresh 1929 test campaign. Open Westminster at the bottom of
@@ -11,10 +11,25 @@ INSTALL ON WINDOWS
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.25.mod and
-   mod\20th_Century_Wars_0.1.25\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.25 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.1.26.mod and
+   mod\20th_Century_Wars_0.1.26\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.1.26 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
+
+CHOOSE A CAREER • 1929
+In New Game, choose 1 January 1929 → Westminster. All six cards open
+the same world. The Prime Minister has moved here from Europe Rulers 9.
+
+Stanley Baldwin        Chair the Cabinet, lobby MPs and seek supply.
+Ramsay MacDonald       Ask for local jobs and schedule a debate.
+Winston Churchill      Take a position on the cost from the Treasury.
+Margaret Bondfield     Cast a personal Labour vote for Wallsend.
+David Lloyd George     Supply a Liberal vote in a close division.
+Charles Cripps         As Lord Parmoor, vote in the upper House.
+
+Look for the name and role if you see a silhouette. You can still
+select other characters. George V is in Europe Rulers 4. The in-game
+Switch Character button remains available under the usual game rules.
 
 THE OPPOSITION • 1929
 Play Ramsay MacDonald and open Westminster → Roads. Choose Offer local
@@ -24,7 +39,7 @@ An AI Baldwin answers on day seven. The division is due on day fourteen.
 See Debate.txt for conditions, including the Speaker and the Lords.
 
 THE ROAD IMPROVEMENT BILL • 1929
-1. Start as Stanley Baldwin on Europe Rulers 9. Open Westminster at the
+1. Choose Stanley Baldwin under Westminster. Open Westminster at the
    bottom of the map and choose Roads. The premier can call an immediate vote.
 2. Compare the named MPs. The percentages are starting chances. Lobby
    spends 10 personal prestige to guarantee an Aye, up to three times
@@ -42,7 +57,7 @@ THE ROAD IMPROVEMENT BILL • 1929
    Try BritishPlaytest.txt for the full save and reload checks.
 
 SUPPLY AND CONFIDENCE AS PRIME MINISTER • 1929
-1. Choose 1 January 1929 → Europe Rulers 9 → Stanley Baldwin. Use a
+1. Choose 1 January 1929 → Westminster → Stanley Baldwin. Use a
    fresh, non-Ironman game with Roads to Power. The administrative
    family title is Baldwin's personal base. George V remains sovereign.
 2. Open Westminster → Supply. Hover over a

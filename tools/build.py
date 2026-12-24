@@ -6,7 +6,7 @@ import re
 import tempfile
 import zipfile
 
-from . import markers, names, westminster
+from . import bookmarks, markers, names, westminster
 from .script import blocks, read, scalar
 from .validate import HUMAN, ROOT, SOURCE, RANK, check
 
@@ -58,6 +58,7 @@ def content():
             key = p.relative_to(MOD).as_posix()
             yield key, generated[key].encode("utf-8-sig") if key in generated else p.read_bytes()
     yield "localization/english/w20c_names_l_english.yml", labels.encode("utf-8-sig")
+    yield from bookmarks.shared_backgrounds(MOD)
     yield from markers.generate(MOD)
     yield from westminster.generate()
 

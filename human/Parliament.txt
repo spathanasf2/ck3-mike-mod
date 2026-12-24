@@ -1,5 +1,5 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • THE PRIME MINISTER • 0.1.25
+WESTMINSTER • THE PRIME MINISTER • 0.1.26
 
 Who governs Britain?
 
@@ -137,12 +137,12 @@ https://lordslibrary.parliament.uk/parliament-act-1949-reducing-the-power-to-del
 
 One ministry, two playable Conservatives
 
-On 1 January 1929 choose Stanley Baldwin in Europe Rulers 9. His personal family title makes him playable with Roads to Power. Click Westminster at the bottom of the map. The King remains in London with his own heir and retains control of royal tours. A change of ministry does not transfer anyone's family title or player control.
+On 1 January 1929 choose Stanley Baldwin in Westminster. His personal family title makes him playable with Roads to Power. Click Westminster at the bottom of the map. The King remains in London with his own heir and retains control of royal tours. A change of ministry does not transfer anyone's family title or player control.
 
 Role                         What you can do
 George V or his successor    Ask for supply, settle challenges, review the records and arrange royal tours.
 Sitting Prime Minister       Lead legislation, seek supply, settle challenges and offer a resignation.
-Other MP or peer             Review business and declare a roads vote if eligible.
+Other MP or peer             Review business, schedule debate under an AI premier and declare a roads vote if eligible.
 
 Baldwin and Neville Chamberlain are the two eligible premiers in this first 1929 trial. They share the Crown's record and annual deadline. Winning a vote pays the Crown. A failed grant costs the sovereign prestige. Switching characters provides no additional grant. The 1901 start retains the original Crown controls.
 

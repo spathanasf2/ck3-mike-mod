@@ -801,6 +801,99 @@ bm_w20c_1901_africa_01 = {
 	}
 }
 
+bm_w20c_1929_westminster = {
+	start_date = 1929.1.1
+	is_playable = yes
+	group = bm_group_w20c_1929
+	requires_dlc_flag = roads_to_power
+	recommended = yes
+	weight = { value = 100 }
+	character = {
+		name = "bookmark_w20c_1929_173"
+		dynasty_house = house_w20c_1929_173
+		dynasty_splendor_level = 1
+		type = male
+		birth = 1867.08.03
+		title = c_nf_w20c_1929_173
+		history_id = 1300000373
+		government = administrative_government
+		culture = english
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 495 300 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_westminster_22"
+		dynasty_house = house_w20c_1929_158
+		dynasty_splendor_level = 1
+		type = male
+		birth = 1866.10.12
+		title = c_nf_w20c_1929_158
+		history_id = 1300000358
+		government = administrative_government
+		culture = scottish
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 865 300 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_westminster_03"
+		dynasty_house = house_w20c_1929_194
+		dynasty_splendor_level = 1
+		type = male
+		birth = 1874.11.30
+		title = c_nf_w20c_1929_194
+		history_id = 1300000394
+		government = administrative_government
+		culture = english
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1235 300 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_westminster_28"
+		dynasty_house = house_w20c_westminster_28
+		dynasty_splendor_level = 1
+		type = female
+		birth = 1873.03.17
+		title = c_nf_w20c_westminster_28
+		history_id = 1300019228
+		government = administrative_government
+		culture = english
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 495 710 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_westminster_30"
+		dynasty_house = house_w20c_1929_040
+		dynasty_splendor_level = 1
+		type = male
+		birth = 1863.01.17
+		title = c_nf_w20c_1929_040
+		history_id = 1300000240
+		government = administrative_government
+		culture = welsh
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 865 710 }
+		animation = personality_rational
+	}
+	character = {
+		name = "bookmark_w20c_1929_westminster_39"
+		dynasty_house = house_w20c_westminster_39
+		dynasty_splendor_level = 1
+		type = male
+		birth = 1852.10.03
+		title = c_nf_w20c_westminster_39
+		history_id = 1300019239
+		government = administrative_government
+		culture = english
+		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
+		position = { 1235 710 }
+		animation = personality_rational
+	}
+}
+
 bm_w20c_1929_europe_01 = {
 	start_date = 1929.1.1
 	is_playable = yes
@@ -1443,20 +1536,6 @@ bm_w20c_1929_europe_09 = {
 		culture = french
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
 		position = { 400 400 }
-		animation = personality_rational
-	}
-	character = {
-		name = "bookmark_w20c_1929_173"
-		dynasty_house = house_w20c_1929_173
-		dynasty_splendor_level = 1
-		type = male
-		birth = 1867.08.03
-		title = c_nf_w20c_1929_173
-		history_id = 1300000373
-		government = administrative_government
-		culture = english
-		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_MEDIUM"
-		position = { 250 300 }
 		animation = personality_rational
 	}
 	character = {

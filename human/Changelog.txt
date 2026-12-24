@@ -1,5 +1,14 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.26 — 24 December 2026
+
+- Added a recommended Westminster page to 1 January 1929. Baldwin moved
+  here from Europe Rulers 9. The four other leaders remain on that page.
+- Added MacDonald, Churchill, Bondfield, Lloyd George and Cripps to the
+  picker. Each uses the same family and office as in the campaign.
+- Preserved both years, all earlier selectable people, Select Character,
+  Switch Character and the forty Westminster shortcuts.
+
 0.1.25 — 24 December 2026
 
 - Added a 14-day Roads timetable for the Prime Minister or, under a

@@ -10,7 +10,7 @@ from .script import read
 from .validate import ROOT, SOURCE, version
 
 BALDWIN = "c_nf_w20c_1929_173"
-BOOKMARK = "1929_europe_09"
+BOOKMARK = "1929_westminster"
 
 
 def stage(profile, release, *, confidence=False):

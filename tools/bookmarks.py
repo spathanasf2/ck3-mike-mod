@@ -24,8 +24,28 @@ def _date(value: str) -> date | None:
         return None
 
 
+# The shipped regional backgrounds share identical bytes. Reuse the same
+# selector art under CK3's required filename until this page has its own.
+WESTMINSTER = "bm_w20c_1929_westminster"
+
+
 def _background(mod: Path, key: str) -> Path:
     return mod / "gfx/interface/bookmarks" / f"{key}.dds"
+
+
+def background_source(mod: Path, key: str) -> Path:
+    path = _background(mod, key)
+    if key == WESTMINSTER and not path.exists():
+        return _background(mod, "bm_w20c_1929_europe_09")
+    return path
+
+
+def shared_backgrounds(mod: Path):
+    """Publish a second filename only when dedicated art is absent."""
+    dest = _background(mod, WESTMINSTER)
+    src = background_source(mod, WESTMINSTER)
+    if src != dest:
+        yield dest.relative_to(mod).as_posix(), src.read_bytes()
 
 
 def stats(mod: Path) -> dict[str, int]:
@@ -34,7 +54,7 @@ def stats(mod: Path) -> dict[str, int]:
     leaders = set()
     for key, body in _entries(mod, "bookmarks"):
         totals["bookmarks"] += 1
-        totals["backgrounds"] += _background(mod, key).is_file()
+        totals["backgrounds"] += background_source(mod, key).is_file()
         start = _date(scalar(body, "start_date"))
         cards = _cards(body)
         if start and start.year in (1901, 1929):
@@ -118,7 +138,7 @@ def validate(
         for field in (key, key + "_desc"):
             if field not in labels:
                 errors.append(f"missing English localization {field}")
-        art = _background(mod, key)
+        art = background_source(mod, key)
         if not art.is_file():
             errors.append(f"missing bookmark background {art.name}")
         else:

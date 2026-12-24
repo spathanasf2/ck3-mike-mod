@@ -1,0 +1,39 @@
+﻿WESTMINSTER PORTRAITS • OPTIONAL DEVELOPER CHECK
+
+The six Westminster cards use existing playable family heads. A
+front-end portrait is separate from the live character portrait.
+The 0.1.26 runs had no graphics. No portrait export was made. Missing
+portraits can produce silhouettes in the picker.
+
+For the next graphical development session
+
+1. Use a dedicated test profile for 0.1.26 or later, with debug mode.
+   Start a new 1929 Westminster campaign. Keep it paused on 1 January.
+   Inspect the six in-game characters before taking their appearances
+   as the basis of the front-end portraits.
+2. In that game's debug console, run dump_bookmark_portraits. CK3
+   writes character text files into the test profile. This can also
+   produce exports for other characters on that date. Keep the game
+   installation and ordinary CK3 profiles unchanged.
+3. From the project directory use the folder containing the generated
+   text files in place of EXPORT_FOLDER below.
+
+   python -m tools.westminster_portraits "EXPORT_FOLDER"
+
+   The checker reads only the six Westminster names. It compares each
+   entry to the history ID and portrait type, then checks for gene data.
+   The default operation writes nothing. If a check fails, inspect the
+   game version and export before attempting an import.
+4. After reviewing the matching files, the project import command is
+
+   python -m tools.westminster_portraits "EXPORT_FOLDER" --install
+
+   This creates src/mod/common/bookmark_portraits/w20c_westminster.txt
+   and refuses to overwrite an existing file or add duplicate records.
+   The importer has only been tested against sample text. Rebuild a
+   fresh checkpoint, check all six cards in New Game and compare them
+   with their in-game counterparts. The portraits represent gameplay
+   appearances and have no claim to historical likeness.
+
+The installed CK3 reference is common/bookmark_portraits/_bookmark_portraits.info.
+This note and the importer stay in the project, outside the mod ZIP.

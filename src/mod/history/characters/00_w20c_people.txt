@@ -8357,7 +8357,7 @@
 }
 
 1300000358 = {
-	name = "Ramsay Macdonald"
+	name = "Ramsay MacDonald"
 	dynasty_house = house_w20c_1929_158
 	faith = christian_faith
 	culture = "scottish"

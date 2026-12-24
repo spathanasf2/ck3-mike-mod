@@ -20,7 +20,7 @@ if ($settings.enabled_mods.Count -ne 1 -or $settings.enabled_mods[0] -ne "mod/20
 $common = '-userdir="' + $profile + '" -gdpr-compliant'
 $starts = [ordered]@{
     "$version - Choose a Character.lnk" = $common
-    "$version - Stanley Baldwin 1929.lnk" = $common + ' -skip -bookmark=bm_w20c_1929_europe_09 -play=c_nf_w20c_1929_173 -random_seed=12345'
+    "$version - Stanley Baldwin 1929.lnk" = $common + ' -skip -bookmark=bm_w20c_1929_westminster -play=c_nf_w20c_1929_173 -random_seed=12345'
 }
 # Source the family keys from the same ordered title filters as Westminster.
 $seats = @(Import-Csv -LiteralPath (Join-Path $root 'data/westminster_1929.csv') -Encoding UTF8)
@@ -36,7 +36,7 @@ for ($i = 0; $i -lt $seats.Count; $i++) {
         throw "Unexpected Westminster roster entry at $i"
     }
     $filename = "$($row.seat) - $($row.name) ($($row.group)).lnk"
-    $starts[(Join-Path $bench $filename)] = $common + " -skip -bookmark=bm_w20c_1929_europe_09 -play=$key -random_seed=12345"
+    $starts[(Join-Path $bench $filename)] = $common + " -skip -bookmark=bm_w20c_1929_westminster -play=$key -random_seed=12345"
 }
 $wsh = New-Object -ComObject WScript.Shell
 foreach ($name in $starts.Keys) {

@@ -1,4 +1,39 @@
-﻿0.1.25   •   Play a Roads debate from the opposition benches.
+﻿0.1.26   •   Six careers on the Westminster page.
+
+Start here
+
+Open 0.1.26 - Choose a Character. In New Game choose 1929 → Westminster.
+Roads to Power is required. Use a new non-Ironman game with No End Date.
+
+1. Can you see and select all six names? Check the ordinary character
+   picker and Back. Tell us if the two rows overlap either side panel.
+   Missing portraits can appear as silhouettes.
+2. Pick Ramsay MacDonald. Open Westminster on the map, choose Roads,
+   Offer local hiring, No, then 14-day debate → Start debate. Check
+   the reply after a week and seat 22 after the vote. You should still
+   be MacDonald. Try a new save and reload during the debate.
+3. As Baldwin in a fresh start try Assembly → Laws → Public accounts.
+   Can you sponsor a change? Check the Families view during the vote.
+   With Silk & Silver this is the native voting test. Roads uses our
+   separate Commons and Lords register.
+
+For a direct start use 0.1.26 - Parliament and choose seat 22 or 01.
+Record feedback in human/PlaytestNotes.txt in the project.
+
+CK3 reached all six families using the new bookmark and their title
+keys. In separate tests starting as Bondfield, Cripps, Churchill and
+Lloyd George, each run completed 48 checks including the forty seats.
+MacDonald kept his declared No through a timed division. Baldwin lost
+confidence, retained his family and could switch to Chamberlain and back.
+
+The tests launched without graphics. They bypass picker clicks and used
+scripts to exercise voting and character changes. Bookmark portraits
+are missing. The project has instructions in PortraitExport.txt for a
+future graphical session. These tests do not establish that the native
+Assembly works on screen or that older saves are compatible.
+
+Earlier checkpoint
+0.1.25   •   Play a Roads debate from the opposition benches.
 
 Try Ramsay MacDonald, seat 22, in the 1929 Parliament shortcuts.
 
