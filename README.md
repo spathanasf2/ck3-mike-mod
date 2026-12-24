@@ -3,8 +3,9 @@
 CK3 conversion for 1 January 1901 and 1 January 1929. This checkout targets
 CK3 1.21.2 with Roads to Power. Add Silk & Silver for Assembly laws and decrees.
 
-For **0.1.29**, choose **New Game → 1929 → Westminster**.
-Use [a hook to secure a family vote](human/Pressure.txt), start
+For **0.1.30**, choose **New Game → 1929 → Westminster**.
+On **Families**, switch between Roads, Supply and Confidence to
+read commitments under each portrait. Use [a hook to secure a family vote](human/Pressure.txt), start
 [a member-led supply division](human/SupplyDebate.txt) or
 open **Westminster → Election** for the [optional June handover](human/Election.txt).
 Try **Stanley Baldwin** for the Cabinet or **Ramsay MacDonald** to

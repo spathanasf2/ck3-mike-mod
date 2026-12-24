@@ -96,3 +96,16 @@ w20c_elector_trigger = {
     is_alive = yes
     OR = { w20c_commons_seat_trigger = yes w20c_lords_seat_trigger = yes }
 }
+
+# Reading Westminster's register does not confer a native Assembly seat.
+w20c_assembly_access_trigger = {
+    game_start_date = 1929.1.1
+    has_dlc_feature = silk_and_silver
+    OR = {
+        w20c_parliament_crown_trigger = yes
+        AND = {
+            w20c_elector_trigger = yes
+            is_assembly_member = yes
+        }
+    }
+}

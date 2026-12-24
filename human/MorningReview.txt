@@ -1,4 +1,33 @@
-﻿0.1.29   •   Use a hook to secure a family vote.
+﻿0.1.30   •   Read the division from the family portraits.
+
+Use a fresh 1929 start. This is the first screen check to run.
+
+1. As Baldwin, open Westminster → Families. Choose 21–30. Switch
+   between Supply, Confidence and Roads. Look for the same ten people.
+   Check for cut-off labels. On 31–40, the last seven are peers.
+2. With Silk & Silver, open Overview → Public accounts. Choose Laws
+   if CK3 opens Decrees. Can Baldwin propose the select committee?
+   If so, look for Live vote in Westminster, or the stock vote icon.
+3. During the vote try Families → Interactions and the actual CK3
+   voting window from a member's seat. After the vote, check that
+   the previous question reappears. Record anything missing.
+4. After a scheduled June handover, look at seats 10–12 again. An
+   outgoing MP can read the register. MacDonald now proposes the law.
+
+CK3 passed 90 checks each with and without Silk & Silver. We tested
+the packaged law proposal, decree visibility and access conditions as
+the King, the premier, members of both Houses and the seven incoming
+and outgoing families. A controlled test advanced the handover date.
+The first run stopped advancing after the challenge. The completed runs
+settled both questions in one event. Labour lost supply 1–31. The 31–1 no-confidence vote restored Baldwin.
+The permission to propose Public accounts followed the premiership
+and was unavailable during the challenge or without Silk & Silver.
+
+These were scripted checks. The native window, portrait menu, tab
+selection and voting controls still need an on-screen test.
+
+Earlier checkpoint
+0.1.29   •   Use a hook to secure a family vote.
 
 Try a fresh 1929 game as Baldwin or another sitting MP.
 

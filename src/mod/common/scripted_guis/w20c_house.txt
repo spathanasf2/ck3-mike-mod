@@ -178,3 +178,15 @@ w20c_house_native_bound = {
         is_forced_voter = yes
     }
 }
+w20c_house_assembly_access = {
+    scope = character
+    is_shown = { w20c_assembly_access_trigger = yes }
+}
+w20c_house_native_seated = {
+    scope = character
+    is_shown = { is_assembly_member = yes }
+}
+w20c_house_next_grant = {
+    scope = character
+    is_shown = { w20c_pressure_supply_window_trigger = yes }
+}

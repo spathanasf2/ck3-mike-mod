@@ -1,5 +1,5 @@
-﻿name="The Wars of the 20th Century 0.1.29"
-version="0.1.29"
+﻿name="The Wars of the 20th Century 0.1.30"
+version="0.1.30"
 supported_version="1.21.*"
 replace_path="history/characters"
 replace_path="history/characters/han"

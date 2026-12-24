@@ -14,6 +14,9 @@ class FamiliesTabTests(unittest.TestCase):
         panel = westminster.Window()
         government.family_roll(panel, westminster.seats())
         cls.labels = panel.labels
+        register = westminster.Window()
+        register.roster(westminster.seats())
+        cls.labels_for_register = register.labels
         root = dict(blocks("\n".join(panel.parts)))["widget"]
         cls.pages = [[card for kind, card in blocks(page) if kind == "widget"]
                      for kind, page in blocks(root) if kind == "widget"]
@@ -46,7 +49,22 @@ class FamiliesTabTests(unittest.TestCase):
                     self.assertIn(both(source+".IsValid", neg(source+".IsLocalPlayer")), card)
                     keys = [scalar(body, "text").removeprefix("w20c_house_")
                             for kind, body in blocks(card) if kind == "text_single"]
-                    holder, _, place, party, position, native = keys
+                    holder, _, place, party, roads_done, position, grant, closed, motion, idle, native = keys
+                    self.assertEqual((roads_done,closed,idle),("roads_done","supply_closed","confidence_closed"))
+                    self.assertEqual(grant,"supply_seat_"+seat)
+                    self.assertEqual(motion,"confidence_seat_"+seat)
+                    if int(seat) > 33:
+                        self.assertEqual(self.labels[motion],"Commons only")
+                    elif seat == "33":
+                        self.assertEqual(self.labels[grant],"Casting No on a tie")
+                        self.assertEqual(self.labels[motion],self.labels[grant])
+                    else:
+                        for caption,which in ((grant,"supply"),(motion,"confidence")):
+                            self.assertEqual(self.labels[caption],self.labels_for_register["promised_"+
+                                             ("motion_" if which == "confidence" else "vote_")+seat])
+                    self.assertIn(government.CONFIDENCE,card)
+                    self.assertIn(government.SUPPLY,card)
+                    self.assertIn(government.ROADS,card)
                     self.assertIn(source+".GetFirstNameNoTooltip", self.labels[holder])
                     self.assertEqual(self.labels[party], row["group"])
                     if seat not in ("02", "22"):
@@ -54,9 +72,12 @@ class FamiliesTabTests(unittest.TestCase):
                     self.assertEqual(position, "position_speaker" if seat == "33" else "position_"+seat)
                     key = seat + ("_returned" if changed else "")
                     self.assertEqual(native, "session_"+key)
-                    self.assertIn("w20c_house_session_other_"+key, self.labels[native])
+                    active = "session_active_"+key
+                    self.assertIn("w20c_house_session_other_"+key, self.labels[active])
+                    self.assertIn("w20c_house_session_unseated",self.labels[native])
+                    self.assertIn(f"w20c_house_native_seated').IsShown(GuiScope.SetRoot({source}.MakeScope)", self.labels[native])
                     for vote in ("aye", "bound", "no"):
-                        caption = self.labels["session_other_"+key if vote == "no" else native]
+                        caption = self.labels["session_other_"+key if vote == "no" else active]
                         self.assertIn(f"w20c_house_native_{vote}').IsShown(GuiScope.SetRoot({source}.MakeScope)", caption)
 
     def test_constituencies_change_with_the_house(self):
@@ -82,3 +103,17 @@ class FamiliesTabTests(unittest.TestCase):
             self.assertEqual(self.labels["position_"+seat], select(guard, "position_pledge", "voluntary_"+seat))
             self.assertIn(gui("ayes_"+seat), self.labels["voluntary_"+seat])
             self.assertIn(gui("noes_"+seat), self.labels["not_yes_"+seat])
+
+    def test_only_members_and_crown_can_open_native_session_from_westminster(self):
+        shell = westminster.Window()
+        government.draw(shell,westminster.seats())
+        root = dict(blocks("\n".join(shell.parts)))["widget"]
+        top = {scalar(body,"text"):body for key,body in blocks(root) if key == "button_standard"}
+        session = top["w20c_house_current_session"]
+        self.assertIn(government.SESSION,session)
+        self.assertIn("InGameBottomBar.OpenVotingSessionInfo",session)
+        self.assertIn(government.ACCESS,government.SESSION)
+        self.assertIn(government.LIVE,government.SESSION)
+        self.assertIn(both(government.ACCESS,neg(government.SESSION)),top["w20c_house_assembly"])
+        self.assertIn(neg(government.ACCESS),top["w20c_house_register"])
+        self.assertIn(government.CLEAR_FILTER,top["w20c_house_families"])

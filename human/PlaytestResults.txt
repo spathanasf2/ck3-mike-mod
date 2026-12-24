@@ -1,4 +1,18 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.29  |  24 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.30  |  24 December 2026
+CK3 passed 90 checks each with and without Silk & Silver. We tested
+the packaged law proposal, decree visibility and access conditions as
+the King, the premier, members of both Houses and the seven incoming
+and outgoing families. A controlled test advanced the handover date.
+The first run stopped advancing after the challenge. The completed runs
+settled both questions in one event. Labour lost supply 1–31. The 31–1 no-confidence vote restored Baldwin.
+The permission to propose Public accounts followed the premiership
+and was unavailable during the challenge or without Silk & Silver.
+
+These were scripted checks. The native window, portrait menu, tab
+selection and voting controls still need an on-screen test.
+
+Previous checkpoint
+THE WARS OF THE 20TH CENTURY  |  0.1.29  |  24 December 2026
 In two disposable CK3 campaigns the same 39 checks passed with and
 without Silk & Silver. The test gave weak hooks to specific members.
 A weak hook secured one vote. A second demand failed without charge,

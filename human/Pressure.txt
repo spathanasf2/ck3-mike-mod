@@ -29,6 +29,7 @@ the supply choices. An Aye seeks to remove the ministry. A No keeps it
 in office. Only MPs can be pressed on confidence. A peer can still use a
 hook on an MP.
 
+Choose Supply or Confidence on Families to check the current position.
 An asterisk beside a pending vote means a hook secured it. Hover over
 the vote for a reminder. The final register records how each member voted.
 

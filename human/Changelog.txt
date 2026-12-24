@@ -1,5 +1,14 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.30 — 24 December 2026
+
+- Families now shows Roads, Supply or Confidence commitments under
+  each member's name. Switching questions keeps the same ten portraits.
+  A live Assembly session takes priority while it lasts.
+- The Crown and seated members have an Assembly shortcut. When CK3
+  offers a live session, the shortcut opens the native voting window.
+  Other readers can still consult the Westminster registers.
+
 0.1.29 — 24 December 2026
 
 - Sitting members can call in a hook on a computer-controlled member

@@ -1,4 +1,4 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.29
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.30
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
 
 Start a fresh 1929 test campaign. Open Westminster at the bottom of
@@ -11,9 +11,9 @@ INSTALL ON WINDOWS
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.29.mod and
-   mod\20th_Century_Wars_0.1.29\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.29 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.1.30.mod and
+   mod\20th_Century_Wars_0.1.30\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.1.30 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
 
 CHOOSE A CAREER • 1929
@@ -35,6 +35,13 @@ ELECTION • 1929
 Westminster → Election → Review transfer lets you schedule MacDonald's
 government for 5 June. A vote or a regency may delay it. See Election.txt
 and LabourMinistry.txt. Unscheduled campaigns keep the January House.
+
+FOLLOW THE VOTE • 1929
+Under Families, choose Roads, Supply or Confidence. The portraits
+stay in seat order. The label beside each portrait shows a commitment
+on that question. Use Interactions to seek support. A live Assembly
+vote takes precedence while it lasts. Live vote opens CK3's session
+when the game offers it. Your role decides whether you may vote.
 
 VOTING AS A MEMBER • 1929
 Open Westminster → Supply. Aye supports a grant, No opposes it.

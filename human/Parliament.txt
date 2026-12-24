@@ -1,5 +1,5 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • THE PRIME MINISTER • 0.1.29
+WESTMINSTER • THE PRIME MINISTER • 0.1.30
 
 Who governs Britain?
 
@@ -13,7 +13,14 @@ including diplomacy, warfare and appointments to ordinary council posts.
 
 Open Westminster for the Cabinet. The Families tab follows the current
 holders of the 40 family titles. The first page includes Churchill.
-Click his portrait to inspect his character. Right-click or choose
+Choose Roads, Supply or Confidence to read current commitments. The
+three views leave the vote itself unchanged. A live Assembly session
+replaces these labels with its own positions. Use Live vote when CK3
+offers a session, or use its normal voting icon. Only the Crown and
+sitting members see the Assembly shortcut. If the Assembly opens on
+Decrees, choose Laws to see Public accounts.
+
+Click a portrait to inspect the character. Right-click or choose
 Interactions for available parliamentary actions. Use Switch Character
 to play someone else. An office change never moves you to the new premier.
 

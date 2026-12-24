@@ -47,6 +47,32 @@ def name(panel, source, key, x, y, width, height=26, font=18):
 
 
 LIVE = gui("native_vote")
+ACCESS = gui("assembly_access")
+SESSION = both(ACCESS, LIVE, "InGameBottomBar.HasOngoingVotingSession")
+CLEAR_FILTER = "GetVariableSystem.Clear('w20c_family_vote')"
+SUPPLY = "GetVariableSystem.HasValue('w20c_family_vote','supply')"
+CONFIDENCE = "GetVariableSystem.HasValue('w20c_family_vote','confidence')"
+ROADS = neg("GetVariableSystem.Exists('w20c_family_vote')")
+
+
+def family_ballots(panel, seat):
+    """Reuse the register's pending commitments, never the previous return."""
+    from .voices import pending_badge
+    for motion in (False, True):
+        show = both(neg(LIVE), CONFIDENCE if motion else SUPPLY)
+        kind = "confidence" if motion else "supply"
+        ready = gui("pending" if motion else "next_grant")
+        if int(seat) > 33 and motion:
+            caption = "Commons only"
+        elif seat == "33":
+            caption = "Casting No on a tie"
+        else:
+            caption = pending_badge(panel,seat,motion)
+        panel.text(99,64,174,kind+"_seat_"+seat,caption,when=both(show,ready),h=25,
+                   tip="Aye removes the ministry. No keeps it." if motion else
+                       "A commitment applies to either grant. The Commons votes first.")
+        panel.text(99,64,174,kind+"_closed","No motion" if motion else "Supply closed",
+                   when=both(show,neg(ready)),h=25)
 
 
 def native_position(panel, source, key):
@@ -62,7 +88,9 @@ def native_position(panel, source, key):
     panel.loc("session_other_"+key, select(vote("no"), "session_no", "session_free"))
     label = (select(vote("aye"), "session_yes", "session_other_"+key)
              + select(vote("bound"), "session_forced", "session_empty"))
-    panel.text(99, 64, 174, "session_"+key, label, h=25,
+    panel.loc("session_unseated", "No Assembly seat")
+    panel.loc("session_active_"+key, label)
+    panel.text(99, 64, 174, "session_"+key, select(vote("seated"),"session_active_"+key,"session_unseated"), h=25,
                when=both(LIVE,source+".IsValid"),
                tip="Live Assembly vote. Use Interactions to see available ways to influence this member.")
 
@@ -71,7 +99,8 @@ def vote_status(panel, row):
     """Show the pending roads commitment beside the family controlling that seat."""
     from .westminster_laws import MP, WAIT, select
     seat = row["seat"]
-    show = both(neg(WAIT),neg(LIVE))
+    show = both(neg(WAIT),neg(LIVE),ROADS)
+    panel.text(99,64,174,"roads_done","Division closed",h=25,when=both(WAIT,neg(LIVE),ROADS))
     if seat == "33":
         panel.text(99, 64, 174, "position_speaker", "Casting No on a tie", h=25, when=show)
         return
@@ -119,21 +148,29 @@ def family_card(panel, n, row, title, when="", *, incoming=False):
     panel.text(99, 44, 172, f"party_{n}{suffix}", row["group"], h=22)
     # Roads declarations resolve by numbered seat. Native votes follow its current holder.
     vote_status(panel, row)
+    family_ballots(panel, seat)
     native_position(panel, source, seat+suffix)
     panel.button(274, 53, 157, "member_menu", "Interactions",
                  f"ToggleFilteredCharacterInteractionMenu({source},'assembly_interaction')",
                  valid=both(source+".IsValid", neg(source+".IsLocalPlayer")),
-                 tip="Use a hook to bind an eligible member on supply or confidence. Right-click for all interactions.")
+                 tip="Review appointments, lobby over Roads or use a hook for supply or confidence. Right-click for all interactions.")
     panel.end()
 
 
 def family_roll(panel, rows):
     from .election import new_members
+    from .westminster_laws import select
     incoming = new_members()
     returned = gui("new_house")
     panel.group(0, 60, 940, 574, FAMILIES)
-    panel.text(27, 0, 438, "family_roll", "#high Families#!    •    Roads vote", h=35, font=21, when=both(neg(gui("bill_wait")),neg(LIVE)))
-    panel.text(27, 0, 438, "family_closed", "#high Families#!    •    Roads division closed", h=35, font=21, when=both(gui("bill_wait"),neg(LIVE)))
+    for n,(tag,title,active) in enumerate((("roads","Roads",ROADS),("supply","Supply",SUPPLY),
+                                           ("confidence","Confidence",CONFIDENCE))):
+        panel.loc("family_"+tag+"_active","#high "+title+"#!")
+        panel.loc("family_"+tag+"_plain",title)
+        label = select(active,"family_"+tag+"_active","family_"+tag+"_plain")
+        panel.button(25+148*n,0,144,"filter_"+tag,label,
+                     CLEAR_FILTER if not n else f"GetVariableSystem.Set('w20c_family_vote','{tag}')",
+                     when=neg(LIVE),tip="Show this question beside each family. This view never casts a vote.")
     panel.text(27, 0, 438, "live_header", "#high Families#!    •    Assembly voting now", h=35, font=21, when=LIVE)
     seats = titles()
     for page in range(4):
@@ -152,9 +189,12 @@ def family_roll(panel, rows):
             else:
                 family_card(panel, n, row, seats[n])
         panel.end()
-    panel.text(27, 532, 890, "family_guide",
-               "Use Interactions to lobby, bind a vote or appoint a minister. A * beside a pending vote means a hook was used.",
-               h=35, align="center")
+    for key,when,guide in (
+            ("assembly", LIVE, "Live Assembly positions   •   Use Interactions to seek support."),
+            ("roads", both(neg(LIVE),ROADS), "Roads   •   Use Interactions to lobby an MP or nominate a minister."),
+            ("supply", both(neg(LIVE),SUPPLY), "Supply   •   * marks a hook. Commitments apply to either grant. The Commons votes first."),
+            ("confidence", both(neg(LIVE),CONFIDENCE), "Confidence   •   * marks a hook. Aye removes the ministry. No keeps it. Only MPs vote.")):
+        panel.text(27,532,890,"guide_"+key,guide,when=when,h=35,align="center")
     panel.end()
 
 
@@ -215,8 +255,10 @@ def overview(panel):
     panel.text(15, 170, 415, "assembly_header", "#high Assembly   •   Laws and decrees#!", h=33, font=20)
     panel.button(13, 213, 413, "assembly_laws", "Public accounts   •   Assembly laws",
                  *native("assembly"), "GetVariableSystem.Set('government_republic_assembly','laws')",
-                 when=SILK, tip="Open the Assembly and choose Laws. The Prime Minister can propose a change to Treasury oversight.")
-    panel.text(15, 251, 409, "law_help", "The Prime Minister proposes changes to scrutiny.", h=27, when=both(SILK,neg(LIVE)))
+                 when=ACCESS, tip="Open the Assembly and choose Laws. The Prime Minister can propose a change to Treasury oversight.")
+    panel.text(15,213,413,"outside_assembly","No seat this term. Families shows the current roll.",h=34,
+               when=both(SILK,neg(ACCESS)))
+    panel.text(15, 251, 409, "law_help", "Choose Laws in Assembly for Public accounts.", h=27, when=both(ACCESS,neg(LIVE)))
     panel.text(15, 251, 409, "session_now", "#P Voting now#!    See Families for the live roll.", h=27, when=LIVE)
     panel.text(15, 278, 409, "law_help2", "Current law   •   [" + CROWN + ".GetActiveLawInGroupWithFlag('w20c_public_accounts').GetNameNoTooltip]", h=27, when=SILK)
     panel.button(13, 322, 413, "decree", "Decree   •   Fund London Relief",
@@ -243,12 +285,14 @@ def draw(panel, rows):
     panel.button(208, 15, 141, "general_election", "Election", election.OPEN, election.RESET,
                  tip="Review the general election and the changing ministry.")
     panel.button(355, 15, 161, "overview", "Overview", HOME)
-    panel.button(522, 15, 169, "assembly", "Assembly", *native("assembly"), when=SILK,
+    panel.button(522, 15, 169, "assembly", "Assembly", *native("assembly"), when=both(ACCESS,neg(SESSION)),
                  tip="Open the Assembly. Use the Laws tab for Public accounts.")
+    panel.button(522,15,169,"current_session","Live vote",CLOSE,"InGameBottomBar.OpenVotingSessionInfo",
+                 when=SESSION,tip="Open the current Assembly vote. CK3 shows your options for this question.")
     panel.button(522, 15, 169, "register", "Divisions", RESET, SWITCH, SMALL, LEAVE_LAWS,
-                 PAPERS, when=neg(SILK))
+                 PAPERS, when=neg(ACCESS))
     panel.button(697, 15, 173, "families", "Families",
-                 "GetVariableSystem.Set('w20c_house_page','families')", PAGES)
+                 "GetVariableSystem.Set('w20c_house_page','families')", PAGES, CLEAR_FILTER)
     overview(panel)
     family_roll(panel, rows)
     election.draw(panel, rows)

@@ -52,6 +52,12 @@ follow the ministry.
 
 Public accounts in the Assembly
 
+Open Assembly → Laws. With Silk & Silver, the current Prime Minister
+can propose a change unless a confidence challenge is pending. When
+a vote is under way, Live vote opens CK3's voting window if a session
+is available to you. Families shows how members stand. After a change
+of government, verify the new premier has proposal rights.
+
 The proposed select committee gives MPs greater scrutiny of government
 expenditure. Commons members have an incentive to support it. Peers
 tend to resist and a serving Chancellor of the Exchequer has a particular
@@ -93,8 +99,9 @@ still eligible. The transfer leaves the other four council appointments
 alone. The two men exchange roles again if Baldwin returns. Nobody
 inherits a place in the Cabinet by succeeding to a family title.
 
-This exchange is an alternate history. In June 1929 Ramsay MacDonald
-succeeded Baldwin. Neville Chamberlain first became Prime Minister in
+These changes within the Conservative Party are an alternate history.
+For the optional election transfer see LabourMinistry.txt. In June 1929
+Ramsay MacDonald succeeded Baldwin. Neville Chamberlain first became Prime Minister in
 1937. Austen Chamberlain held the Foreign Office in the opening Cabinet.
 
 Sources
