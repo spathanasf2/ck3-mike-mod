@@ -140,3 +140,37 @@ w20c_house_divide = {
         }
     }
 }
+
+# A live vote is separate from the two-House roads register. Read it
+# from the engine to avoid retaining an abandoned proposal or stale tally.
+w20c_house_native_vote = {
+    scope = character
+    is_shown = {
+        has_dlc_feature = silk_and_silver
+        title:e_britannia.holder ?= { ongoing_voting_session = yes }
+    }
+}
+w20c_house_native_aye = {
+    scope = character
+    is_shown = {
+        is_assembly_member = yes
+        liege ?= { ongoing_voting_session = yes }
+        is_voting_for = yes
+    }
+}
+w20c_house_native_no = {
+    scope = character
+    is_shown = {
+        is_assembly_member = yes
+        liege ?= { ongoing_voting_session = yes }
+        is_voting_against = yes
+    }
+}
+w20c_house_native_bound = {
+    scope = character
+    is_shown = {
+        is_assembly_member = yes
+        liege ?= { ongoing_voting_session = yes }
+        is_forced_voter = yes
+    }
+}

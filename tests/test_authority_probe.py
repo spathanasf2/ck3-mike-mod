@@ -29,15 +29,15 @@ class AuthorityProbeTests(unittest.TestCase):
                 government = read(folder/trial.GOV)
                 laws = dict(blocks(read(folder/trial.LAWS)))
                 baseline = dict(blocks(read(MOD/trial.LAWS)))
-                self.assertEqual("government_uses_crown_authority" in government, case == "release")
+                self.assertEqual("government_uses_crown_authority" in government, case == "legacy")
                 authority = laws.pop("w20c_cabinet_authority")
                 original = baseline.pop("w20c_cabinet_authority")
                 self.assertEqual(laws, baseline)
-                if case in ("cabinet", "basic"):
+                if case in ("release", "cabinet", "basic"):
                     self.assertIn("flag = authority_level_0", authority)
                     for flag in ("can_have_tributaries", "can_change_partition_succession_laws"):
                         self.assertEqual(f"flag = {flag}" in authority, case == "cabinet")
                     self.assertNotIn("title_revocation_allowed", authority)
                     self.assertNotIn("vassal_retraction_allowed", authority)
                 else:
-                    self.assertEqual(authority, original)
+                    self.assertEqual(authority, original.replace("\n    flag = authority_level_0", ""))

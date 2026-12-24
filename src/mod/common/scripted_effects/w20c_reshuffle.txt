@@ -1,0 +1,77 @@
+﻿# Retain the individual appointment on the Crown, never on a family title.
+w20c_review_minister_effect = {
+    save_scope_value_as = { name = w20c_departure_term value = 1 }
+    title:e_britannia = {
+        if = {
+            limit = { has_variable = w20c_ministry_term }
+            save_scope_value_as = { name = w20c_departure_term value = var:w20c_ministry_term }
+        }
+    }
+}
+
+w20c_install_nominee_effect = {
+    title:e_britannia.holder = {
+        assign_councillor_type = {
+            type = councillor_$POST$
+            target = scope:w20c_nominee
+            remove_existing_councillor = yes
+        }
+    }
+}
+
+w20c_reshuffle_effect = {
+    if = {
+        limit = { w20c_reshuffle_choice_trigger = { POST = $POST$ } }
+        w20c_install_nominee_effect = { POST = $POST$ }
+        if = {
+            limit = {
+                scope:w20c_nominee = {
+                    is_councillor_of = title:e_britannia.holder
+                    has_council_position = councillor_$POST$
+                }
+            }
+            title:e_britannia = {
+                set_variable = { name = w20c_saved_councillor_$POST$ value = scope:w20c_nominee }
+            }
+        }
+    }
+}
+
+# Called after the default appointments when a royal succession creates a new council.
+w20c_restore_portfolio_effect = {
+    if = {
+        limit = { has_variable = w20c_saved_councillor_$POST$ }
+        if = {
+            limit = {
+                var:w20c_saved_councillor_$POST$ ?= {
+                    w20c_eligible_minister_trigger = yes
+                    can_be_$POST$_trigger = { COURT_OWNER = title:e_britannia.holder }
+                }
+            }
+            if = {
+                limit = {
+                    var:w20c_saved_councillor_$POST$ = {
+                        NOT = { has_council_position = councillor_$POST$ }
+                    }
+                }
+                holder = {
+                    assign_councillor_type = {
+                        type = councillor_$POST$
+                        target = title:e_britannia.var:w20c_saved_councillor_$POST$
+                        remove_existing_councillor = yes
+                    }
+                }
+            }
+        }
+        else = { remove_variable = w20c_saved_councillor_$POST$ }
+    }
+}
+
+w20c_restore_cabinet_effect = {
+    title:e_britannia = {
+        w20c_restore_portfolio_effect = { POST = steward }
+        w20c_restore_portfolio_effect = { POST = chancellor }
+        w20c_restore_portfolio_effect = { POST = spymaster }
+        w20c_restore_portfolio_effect = { POST = marshal }
+    }
+}

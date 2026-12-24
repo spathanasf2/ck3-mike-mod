@@ -1,5 +1,11 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.23 — 24 December 2026
+
+- Replaced the 1929 Crown Authority group with a fixed constitutional minimum. The law grants no additional power to revoke titles, retract vassals, take tributaries or alter partition.
+- The Prime Minister can offer the Treasury, Foreign Office, Home Office or Admiralty to an eligible member of Parliament. A confidence challenge suspends appointments.
+- The Cabinet screen reports the active Public accounts law. The Families roll changes to live Assembly positions during a native vote.
+
 0.1.22 — 23 December 2026
 
 - Kept George V as the legal holder of Britannia. Gave Stanley Baldwin a separate premiership and added the House of Ministers to Westminster.

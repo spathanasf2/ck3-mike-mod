@@ -3,8 +3,9 @@
 CK3 conversion for 1 January 1901 and 1 January 1929. This checkout targets
 CK3 1.21.2 with Roads to Power. Add Silk & Silver for Assembly laws and decrees.
 
-For **0.1.22**, choose **1929 → Europe Rulers 9 → Stanley Baldwin**.
-Open **Westminster** at the bottom of the map. George V holds Britannia.
+For **0.1.23**, choose **1929 → Europe Rulers 9 → Stanley Baldwin**.
+Open **Westminster** at the bottom of the map. Use **Families → Interactions**
+to review a Cabinet appointment or see how members lean in an active vote. George V holds Britannia.
 Baldwin chairs the [House of Ministers](human/Ministers.txt).
 Open **Families** to inspect all [40 political households](human/ElectorFamilies.txt)
 or **Roads** for a two-House division. A member can commit a personal
@@ -61,6 +62,9 @@ For a stronger check, use the game folder from your own CK3 installation.
 ```powershell
 $game = 'C:\Program Files (x86)\Steam\steamapps\common\Crusader Kings III\game'
 python -m tools.build --game "$game"
+python -m tools.authority_probe --game "$game" --case release
+python -m tools.cabinet_probe --game "$game"
+python -m tools.portfolio_probe --game "$game"
 python -m tools.ministry_probe --game "$game"
 python -m tools.elector_probe --game "$game"
 python -m tools.elector_probe --game "$game" --start-seat 34

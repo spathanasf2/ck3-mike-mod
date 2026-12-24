@@ -9,6 +9,9 @@ w20c_appoint_minister_effect = {
 			character:$MEMBER$ ?= {
 				w20c_minister_available_trigger = yes
 				NOT = { has_council_position = $OFFICE$ }
+                # If Westminster chose a successor, leave this portfolio
+                # open for restoration instead of appointing twice.
+                NOT = { title:e_britannia = { has_variable = w20c_saved_$OFFICE$ } }
 			}
 		}
 		if = {

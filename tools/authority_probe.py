@@ -9,7 +9,7 @@ from .script import read
 from .validate import SOURCE, version
 
 
-CASES = ("release", "remove", "cabinet", "basic")
+CASES = ("release", "remove", "cabinet", "basic", "legacy")
 GOV = "common/governments/w20c_constitution.txt"
 LAWS = "common/laws/w20c_constitution.txt"
 FLAGS = ("authority_level_0", "authority_level_1", "title_revocation_allowed",
@@ -43,21 +43,24 @@ def variant(mod, case):
     path = mod / GOV
     government = read(path)
     flag = "government_uses_crown_authority"
-    if government.count(flag) != 1:
+    marker = "government_uses_legitimacy"
+    if marker not in government:
         raise ValueError("Review the current British government")
-    path.write_bytes(government.replace(flag,"").encode("utf-8-sig"))
+    updated = government.replace(flag + " ", "")
+    if case == "legacy":
+        updated = updated.replace(marker, flag + " " + marker)
+    path.write_bytes(updated.encode("utf-8-sig"))
+    path = mod / LAWS
+    laws = read(path).replace("\n    flag = authority_level_0", "")
+    key = "w20c_cabinet_authority = {"
+    if laws.count(key) != 1:
+        raise ValueError("Review the current Cabinet law")
+    text = key
     if case in ("cabinet", "basic"):
-        # Put the basic law tier on the permanent British Assembly authority law.
-        # Compare a bare tier with one that also enables tributaries and partition changes.
-        path = mod / LAWS
-        laws = read(path)
-        key = "w20c_cabinet_authority = {"
-        if laws.count(key) != 1:
-            raise ValueError("Review the current Cabinet law")
-        text = key + "\n    flag = authority_level_0"
-        if case == "cabinet":
-            text += "\n    flag = can_have_tributaries\n    flag = can_change_partition_succession_laws"
-        path.write_bytes(laws.replace(key,text).encode("utf-8-sig"))
+        text += "\n    flag = authority_level_0"
+    if case == "cabinet":
+        text += "\n    flag = can_have_tributaries\n    flag = can_change_partition_succession_laws"
+    path.write_bytes(laws.replace(key,text).encode("utf-8-sig"))
 
 
 def stage(mod, case):
@@ -94,6 +97,15 @@ def run(game, case):
         if set(observed) != set(CHECKS):
             issues.append(f"{point} missing checks")
         samples[point] = observed
+    if case == "release":
+        for point, data in samples.items():
+            expected = {"lowest": "yes", "liberty": "no", "ireland": "yes",
+                        "eligible_vassal": "yes", "premier_can_legislate": "yes",
+                        "title_revocation_allowed": "no", "vassal_retraction_allowed": "no",
+                        "can_change_partition_succession_laws": "no", "can_have_tributaries": "no"}
+            for key, value in expected.items():
+                if data.get(key) != value:
+                    issues.append(f"{point} expected {key} {value}")
     report = dict(release=release, case=case, samples=samples, issues=issues)
     (profile/"result.json").write_text(json.dumps(report,indent=2)+"\n", encoding="utf-8")
     print(samples["opening"], "stable", len({str(d) for d in samples.values()}) == 1, issues, flush=True)

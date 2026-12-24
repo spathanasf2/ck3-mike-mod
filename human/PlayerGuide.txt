@@ -1,4 +1,4 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.22
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.23
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
 
 Start a fresh 1929 test campaign. Open Westminster at the bottom of
@@ -11,9 +11,9 @@ INSTALL ON WINDOWS
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.22.mod and
-   mod\20th_Century_Wars_0.1.22\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.22 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.1.23.mod and
+   mod\20th_Century_Wars_0.1.23\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.1.23 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
 
 THE ROAD IMPROVEMENT BILL • 1929

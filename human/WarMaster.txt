@@ -1,10 +1,12 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.22
+Document version 0.1.23
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
-CURRENT STATUS — 23 December 2026
+CURRENT STATUS — 24 December 2026
+0.1.23 Baldwin can reshuffle the Cabinet.
+
 The British Isles are the playtesters' reference for future regional work. Keep both starts distinct. Test the personal domain, actual chain of command and succession alongside the appearance of each realm. There are 718 named people, 9,440 provisional map rulers and 138 cards for 136 leaders across 32 scenarios.
 
 0.1.22 gives George V the hereditary title and Baldwin the premiership of Britannia. Six Cabinet offices and all 40 playable family heads now participate in the 1929 government. Public accounts and London relief use native approval. Roads, supply and confidence keep their British division rules. Read Ministers.txt and ElectorFamilies.txt. The native Assembly screen and player saves are the first manual checks before expanding this system.

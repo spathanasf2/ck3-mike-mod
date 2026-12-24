@@ -1,5 +1,5 @@
 ﻿THE WARS OF THE 20TH CENTURY
-WESTMINSTER • THE PRIME MINISTER • 0.1.22
+WESTMINSTER • THE PRIME MINISTER • 0.1.23
 
 Who governs Britain?
 
@@ -17,6 +17,13 @@ Click his portrait to inspect his character. Right-click or choose
 Interactions for available parliamentary actions. Use Switch Character
 to play someone else. An office change never moves you to the new premier.
 
+The permanent Cabinet law carries the minimum authority level in 1929.
+Britannia no longer uses the medieval Crown Authority group. This leaves
+ordinary illness and unrest in place. The minimum level blocks the
+authority condition for the medieval liberty demand. The change adds
+no permission to revoke titles or retract vassals. It has no effect on
+Victoria in 1901.
+
 Which voting rules apply?
 
 Assembly opens the game's own government view with Silk & Silver. The
@@ -24,7 +31,9 @@ native Assembly counts 33 major and seven minor members. It considers
 a law as one voting body. Try Laws → Public accounts. The Prime Minister
 can propose replacing Treasury oversight with a select committee. The
 committee adds 2% to domain taxes and costs 0.25 monthly prestige. Public
-accounts and London relief both use the game's approval machinery. The
+accounts and London relief both use the game's approval machinery. During a native
+voting session, Families shows the live For, Against or Undecided
+position instead of the roads preview. Bound marks forced votes. The
 Crown can find Fund London Relief in Westminster or Decisions. It costs
 25 gold for 15 popular opinion in Middlesex, at most once per year.
 A pending confidence motion blocks this decree.

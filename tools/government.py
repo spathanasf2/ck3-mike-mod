@@ -46,11 +46,32 @@ def name(panel, source, key, x, y, width, height=26, font=18):
                h=height, font=font, when=neg(source+".IsValid"))
 
 
+LIVE = gui("native_vote")
+
+
+def native_position(panel, source, seat):
+    from .westminster_laws import select
+    def vote(name):
+        return (f"GetScriptedGui('w20c_house_native_{name}').IsShown("
+                f"GuiScope.SetRoot({source}.MakeScope).End)")
+    panel.loc("session_yes", "#P For#!")
+    panel.loc("session_no", "#N Against#!")
+    panel.loc("session_free", "Undecided")
+    panel.loc("session_forced", "   •   Bound")
+    panel.loc("session_empty", "")
+    panel.loc("session_other_"+seat, select(vote("no"), "session_no", "session_free"))
+    label = (select(vote("aye"), "session_yes", "session_other_"+seat)
+             + select(vote("bound"), "session_forced", "session_empty"))
+    panel.text(99, 64, 174, "session_"+seat, label, h=25,
+               when=both(LIVE,source+".IsValid"),
+               tip="Live Assembly vote. Use Interactions to see available ways to influence this member.")
+
+
 def vote_status(panel, row):
     """Show the pending roads commitment beside the family controlling that seat."""
     from .westminster_laws import MP, WAIT, select
     seat = row["seat"]
-    show = neg(WAIT)
+    show = both(neg(WAIT),neg(LIVE))
     if seat == "33":
         panel.text(99, 64, 174, "position_speaker", "Casting No on a tie", h=25, when=show)
         return
@@ -73,8 +94,9 @@ def vote_status(panel, row):
 
 def family_roll(panel, rows):
     panel.group(0, 60, 940, 574, FAMILIES)
-    panel.text(27, 0, 438, "family_roll", "#high Families#!    •    Roads vote", h=35, font=21, when=neg(gui("bill_wait")))
-    panel.text(27, 0, 438, "family_closed", "#high Families#!    •    Roads division closed", h=35, font=21, when=gui("bill_wait"))
+    panel.text(27, 0, 438, "family_roll", "#high Families#!    •    Roads vote", h=35, font=21, when=both(neg(gui("bill_wait")),neg(LIVE)))
+    panel.text(27, 0, 438, "family_closed", "#high Families#!    •    Roads division closed", h=35, font=21, when=both(gui("bill_wait"),neg(LIVE)))
+    panel.text(27, 0, 438, "live_header", "#high Families#!    •    Assembly voting now", h=35, font=21, when=LIVE)
     seats = titles()
     for page in range(4):
         start = page * 10
@@ -92,6 +114,7 @@ def family_roll(panel, rows):
             panel.text(99, 23, 330, f"seat_{n}", f"{row['seat']}    {row['constituency']}", h=22)
             panel.text(99, 44, 172, f"party_{n}", row["group"], h=22)
             vote_status(panel, row)
+            native_position(panel, source, row["seat"])
             panel.button(274, 53, 157, "member_menu", "Interactions",
                          f"ToggleFilteredCharacterInteractionMenu({source},'assembly_interaction')",
                          valid=both(source+".IsValid", neg(source+".IsLocalPlayer")),
@@ -99,7 +122,7 @@ def family_roll(panel, rows):
             panel.end()
         panel.end()
     panel.text(27, 532, 890, "family_guide",
-               "Click a portrait to inspect the family head. Use Switch Character in the pause menu to change players.",
+               "Use Interactions to lobby or appoint a minister. Change players with Switch Character in the pause menu.",
                h=35, align="center")
     panel.end()
 
@@ -142,8 +165,9 @@ def overview(panel):
     panel.button(13, 213, 413, "assembly_laws", "Public accounts   •   Assembly laws",
                  *native("assembly"), "GetVariableSystem.Set('government_republic_assembly','laws')",
                  when=SILK, tip="Open the Assembly and choose Laws. The Prime Minister can propose a change to Treasury oversight.")
-    panel.text(15, 251, 409, "law_help", "The Prime Minister proposes changes to scrutiny.", h=27, when=SILK)
-    panel.text(15, 278, 409, "law_help2", "Choose Laws to open or follow a division.", h=27, when=SILK)
+    panel.text(15, 251, 409, "law_help", "The Prime Minister proposes changes to scrutiny.", h=27, when=both(SILK,neg(LIVE)))
+    panel.text(15, 251, 409, "session_now", "#P Voting now#!    See Families for the live roll.", h=27, when=LIVE)
+    panel.text(15, 278, 409, "law_help2", "Current law   •   [" + CROWN + ".GetActiveLawInGroupWithFlag('w20c_public_accounts').GetNameNoTooltip]", h=27, when=SILK)
     panel.button(13, 322, 413, "decree", "Decree   •   Fund London Relief",
                  CLOSE, f"ToggleGameViewData('decision_detail',{DECREE})",
                  when=both(SILK,gui("sovereign")), valid=DECREE+".IsShownForPlayer",

@@ -29,3 +29,8 @@
  w20c_scrutiny_unconvinced:0 "Prefers Treasury officials to handle audits"
  w20c_scrutiny_chancellor:0 "Protects the Treasury's authority"
  w20c_scrutiny_cabinet:0 "Prefers ministerial discretion"
+ w20c_houses_of_parliament_effects:0 "$w20c_houses_of_parliament_desc$"
+ w20c_parliamentary_majority_effects:0 "$w20c_parliamentary_majority_desc$"
+ w20c_cabinet_authority_effects:0 "$w20c_cabinet_authority_desc$"
+ w20c_ordinary_scrutiny_effects:0 "$w20c_ordinary_scrutiny_desc$"
+ w20c_select_committee_effects:0 "$w20c_select_committee_desc$"

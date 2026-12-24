@@ -27,6 +27,8 @@ w20c_parliamentary_majority = {
 }
 
 w20c_cabinet_authority = {
+    # Keep the constitutional minimum in the liberty check after the monthly update.
+    flag = authority_level_0
     law_group_type = republic_assembly_authority_laws
     index = 7
     can_have = { government_has_flag = w20c_british_constitution }

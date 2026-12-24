@@ -91,12 +91,12 @@ All four kept Ireland's tax, levy and revocation protections and let the
 serving Prime Minister bring a roads bill. All passed the 40-seat roster,
 ministerial handover, royal succession and vacant premiership checks.
 
-Recommendation for the next build
+Decision for 0.1.23
 
-Test the Cabinet with the lowest tier alone. Keep the extra powers out
-unless the political design requires them. Inspect the realm law screen
-and the full liberty demand conditions before adopting it. These trials
-changed only temporary copies. The released rules remain in 0.1.22.
+The 0.1.23 government uses the lowest tier alone. It keeps the extra
+powers out. Inspect the realm law screen and the full liberty demand
+conditions during a regular playtest. The old government remains in
+0.1.22 and is available to the comparison tool as the legacy case.
 
 Run the comparison from the project folder after building the ZIP.
 python -m tools.authority_probe --game "$game"

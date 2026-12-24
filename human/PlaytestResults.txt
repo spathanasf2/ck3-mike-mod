@@ -1,4 +1,20 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.22  |  23 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.23  |  24 December 2026
+The 1929 Crown kept the minimum authority level through February and
+royal succession in an isolated CK3 trial. The tested medieval liberty
+condition remained blocked. Irish protections and all 40 family seats
+survived. Four authority comparisons are documented in PeriodAudit.txt
+in the source project.
+
+A human Baldwin test replaced Churchill with Horne. A confidence motion
+blocked the appointment until resolved. Edward retained Horne and the
+next premier could appoint Eden to the Foreign Office. Neither an old
+premier nor an outdated review could finish the appointment. A second
+trial retained Horne and 40 Assembly members through the next month.
+These checks invoked script directly. The native Assembly controls, Cabinet
+review window, text fit and right-click menu need a visual check.
+
+Previous checkpoint
+THE WARS OF THE 20TH CENTURY  |  0.1.22  |  23 December 2026
 The Cabinet and forty political families
 
 Start in BritishPlaytest.txt for the manual checks. The tests below ran

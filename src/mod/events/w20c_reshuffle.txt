@@ -1,0 +1,40 @@
+﻿namespace = w20ccabinet
+
+w20ccabinet.1 = {
+    type = character_event
+    theme = realm
+    title = w20ccabinet.1.t
+    desc = w20ccabinet.1.desc
+    trigger = {
+        w20c_can_reshuffle_trigger = yes
+        scope:w20c_nominee ?= { w20c_cabinet_candidate_trigger = yes }
+    }
+    immediate = { w20c_review_minister_effect = yes }
+    left_portrait = { character = root animation = personality_rational }
+    right_portrait = { character = scope:w20c_nominee animation = personality_honorable }
+    option = {
+        name = w20ccabinet.1.steward
+        trigger = { w20c_reshuffle_choice_trigger = { POST = steward } }
+        custom_tooltip = w20ccabinet.1.steward.hint
+        hidden_effect = { w20c_reshuffle_effect = { POST = steward } }
+    }
+    option = {
+        name = w20ccabinet.1.chancellor
+        trigger = { w20c_reshuffle_choice_trigger = { POST = chancellor } }
+        custom_tooltip = w20ccabinet.1.chancellor.hint
+        hidden_effect = { w20c_reshuffle_effect = { POST = chancellor } }
+    }
+    option = {
+        name = w20ccabinet.1.spymaster
+        trigger = { w20c_reshuffle_choice_trigger = { POST = spymaster } }
+        custom_tooltip = w20ccabinet.1.spymaster.hint
+        hidden_effect = { w20c_reshuffle_effect = { POST = spymaster } }
+    }
+    option = {
+        name = w20ccabinet.1.marshal
+        trigger = { w20c_reshuffle_choice_trigger = { POST = marshal } }
+        custom_tooltip = w20ccabinet.1.marshal.hint
+        hidden_effect = { w20c_reshuffle_effect = { POST = marshal } }
+    }
+    option = { name = w20ccabinet.1.cancel }
+}

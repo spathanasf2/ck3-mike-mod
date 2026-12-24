@@ -38,6 +38,7 @@ w20c_open_parliament_effect = {
         }
         update_assembly = yes
         w20c_ministers_install_effect = yes
+        w20c_restore_cabinet_effect = yes
         w20c_commission_premier_effect = yes
     }
 }

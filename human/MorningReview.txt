@@ -1,4 +1,37 @@
-﻿0.1.22   •   FIRST LOOK FOR MIKE AND FRANK
+﻿0.1.23   •   Baldwin can reshuffle the Cabinet.
+
+Start 0.1.23 as Stanley Baldwin and pause on 1 January 1929.
+Open Westminster → Families → 11–20. Find Robert Horne in seat 18.
+Use Interactions or right-click his portrait. Choose Consider for the
+Cabinet. Cancel once. Check that Churchill still holds the Treasury.
+
+Open the review again and appoint Horne to the Exchequer. Return to
+Overview. Check Horne's portrait and Churchill's continued parliamentary
+seat. During a confidence challenge check that no appointment is possible.
+After a handover the new premier can make the next appointment. Your
+character should stay the same.
+
+In Assembly → Laws try proposing Select committee oversight. Check
+whether Families shows live positions and forced votes until the session
+ends. The regular roads preview should then return. A named save before
+and after the reshuffle would also help.
+
+The 1929 Crown kept the minimum authority level through February and
+royal succession in an isolated CK3 trial. The tested medieval liberty
+condition remained blocked. Irish protections and all 40 family seats
+survived. Four authority comparisons are documented in PeriodAudit.txt
+in the source project.
+
+A human Baldwin test replaced Churchill with Horne. A confidence motion
+blocked the appointment until resolved. Edward retained Horne and the
+next premier could appoint Eden to the Foreign Office. Neither an old
+premier nor an outdated review could finish the appointment. A second
+trial retained Horne and 40 Assembly members through the next month.
+These checks invoked script directly. The native Assembly controls, Cabinet
+review window, text fit and right-click menu need a visual check.
+
+Earlier checkpoint
+0.1.22   •   FIRST LOOK FOR MIKE AND FRANK
 
 In releases\Compare choose 0.1.22 - Stanley Baldwin 1929. Start fresh.
 The ordinary Choose a Character shortcut remains beside it. The folder

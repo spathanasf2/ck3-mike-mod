@@ -18,7 +18,7 @@ w20c_constitutional_government = {
         w20c_british_constitution government_has_assembly
         government_is_feudal government_is_settled government_is_settled_non_tribal
         government_uses_domain_limit government_uses_royal_court
-        government_uses_crown_authority government_uses_legitimacy
+        government_uses_legitimacy
     }
     color = { 95 47 80 }
     character_modifier = { vassal_limit = 30 }

@@ -1,0 +1,29 @@
+﻿w20c_reshuffle_interaction = {
+    category = interaction_category_diplomacy
+    filter_tags = { assembly_interaction }
+    common_interaction = yes
+    icon = scroll_scales
+    desc = w20c_reshuffle_interaction_desc
+    use_diplomatic_range = no
+    auto_accept = yes
+    is_available = { w20c_can_reshuffle_trigger = yes }
+    is_shown = {
+        scope:actor = { w20c_can_reshuffle_trigger = yes }
+        scope:recipient = { w20c_cabinet_candidate_trigger = yes }
+    }
+    on_accept = {
+        scope:actor = {
+            if = {
+                limit = {
+                    w20c_can_reshuffle_trigger = yes
+                    scope:recipient = { w20c_cabinet_candidate_trigger = yes }
+                }
+                custom_tooltip = w20c_reshuffle_interaction_result
+                hidden_effect = {
+                    scope:recipient = { save_scope_as = w20c_nominee }
+                    trigger_event = w20ccabinet.1
+                }
+            }
+        }
+    }
+}

@@ -1,4 +1,23 @@
-﻿British realm playtest • 0.1.22
+﻿British realm playtest • 0.1.23
+
+Start 0.1.23 as Stanley Baldwin and pause on 1 January 1929.
+Open Westminster → Families → 11–20. Find Robert Horne in seat 18.
+Use Interactions or right-click his portrait. Choose Consider for the
+Cabinet. Cancel once. Check that Churchill still holds the Treasury.
+
+Open the review again and appoint Horne to the Exchequer. Return to
+Overview. Check Horne's portrait and Churchill's continued parliamentary
+seat. During a confidence challenge check that no appointment is possible.
+After a handover the new premier can make the next appointment. Your
+character should stay the same.
+
+In Assembly → Laws try proposing Select committee oversight. Check
+whether Families shows live positions and forced votes until the session
+ends. The regular roads preview should then return. A named save before
+and after the reshuffle would also help.
+
+Earlier checks
+British realm playtest • 0.1.22
 
 First look • 1929 with Silk & Silver
 

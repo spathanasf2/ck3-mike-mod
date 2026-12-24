@@ -1,4 +1,4 @@
-THE BRITISH CABINET ON 1 JANUARY 1929
+﻿THE BRITISH CABINET ON 1 JANUARY 1929
 
 George V holds the Crown. Stanley Baldwin heads the government and chairs
 the Cabinet. Westminster brings six offices from his second administration
@@ -26,6 +26,29 @@ start. They carry standing assignments. Chairing the Cabinet gives the
 sovereign one point of Diplomacy. The Minister of Health oversees public
 health, giving the sovereign's domain two points of Epidemic Resistance.
 These bonuses and the choice of six portfolios are gameplay decisions.
+
+Cabinet appointments from 0.1.23
+
+Play the sitting Prime Minister. Choose Westminster → Families and click
+Interactions beside an eligible member, or right-click their portrait.
+Choose Consider for the Cabinet. Review the nominee’s skills. Choosing
+one of the available offices confirms the change. Leave the Cabinet as
+it is cancels the review. An appointment has no gold or prestige fee.
+
+Exchequer uses Stewardship, Foreign uses Diplomacy, Home uses Intrigue
+and Admiralty uses Martial. Choosing someone with a different skill
+profile changes the sovereign’s actual CK3 council. The Speaker, the
+two leadership candidates and current councillors cannot be nominated.
+The game checks each person’s eligibility for each role. A confidence
+dispute blocks reshuffling. An earlier premier cannot finish a review
+after a handover. The opening six posts and the sources at the end
+describe the starting Cabinet. Later appointments are player choices.
+
+Westminster appointments follow the government through a royal
+succession while the nominee remains eligible. CK3 still gives a player
+sovereign access to the ordinary council. Appointments made there are
+outside the Westminster record. Prime Minister and Health continue to
+follow the ministry.
 
 Public accounts in the Assembly
 

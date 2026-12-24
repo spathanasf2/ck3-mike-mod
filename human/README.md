@@ -13,10 +13,10 @@ Unmarked edits to the listed guides appear in the next ZIP. This index
 and new files you create here stay out of the ZIP. Comments remain in
 the shared project, including its Git history.
 
-For 0.1.22, open [the local shortcuts](../releases/Compare). Choose
+For 0.1.23, open [the local shortcuts](../releases/Compare). Choose
 **Stanley Baldwin 1929** for a quick start or **Choose a Character** for
 CK3's main menu and the normal New Game picker. Both use the same profile.
-**0.1.22 - Parliament** has a direct start for each member. The earlier
+**0.1.23 - Parliament** has a direct start for each member. The earlier
 shortcuts remain available. [Morning review](MorningReview.txt) lists
 the three checks that still need eyes on the screen.
 

@@ -1,0 +1,39 @@
+﻿# A motion of no confidence must be resolved before reshuffling.
+w20c_can_reshuffle_trigger = {
+    is_ai = no
+    w20c_parliament_premier_trigger = yes
+    title:e_britannia.holder.diarch ?= this
+    title:e_britannia = {
+        NOT = { has_variable = w20c_confidence_pending }
+        holder = { w20c_cabinet_owner_trigger = yes }
+    }
+}
+
+w20c_eligible_minister_trigger = {
+    w20c_elector_trigger = yes
+    w20c_minister_available_trigger = yes
+    is_ceremonial_liege = no
+    is_imprisoned = no
+    NOT = { has_title = title:c_nf_w20c_westminster_33 }
+    w20c_parliament_conservative_trigger = no
+}
+
+w20c_cabinet_candidate_trigger = {
+    w20c_eligible_minister_trigger = yes
+    NOT = { is_councillor_of = title:e_britannia.holder }
+    OR = {
+        can_be_steward_trigger = { COURT_OWNER = title:e_britannia.holder }
+        can_be_chancellor_trigger = { COURT_OWNER = title:e_britannia.holder }
+        can_be_spymaster_trigger = { COURT_OWNER = title:e_britannia.holder }
+        can_be_marshal_trigger = { COURT_OWNER = title:e_britannia.holder }
+    }
+}
+
+w20c_reshuffle_choice_trigger = {
+    w20c_can_reshuffle_trigger = yes
+    w20c_parliament_same_term_trigger = yes
+    scope:w20c_nominee ?= {
+        w20c_cabinet_candidate_trigger = yes
+        can_be_$POST$_trigger = { COURT_OWNER = title:e_britannia.holder }
+    }
+}
