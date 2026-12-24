@@ -43,6 +43,12 @@ class RealmTests(unittest.TestCase):
                 if title[0] in "cdke" and lord != "0" and title not in r.frozen and title not in r.offices:
                     self.assertEqual(realms.rank(title) - 1, realms.rank(lord), (year, title, lord))
 
+    def test_old_claims_are_cleared_at_both_starts(self):
+        action = read(realms.MOD / "common/on_action/05_w20c_map.txt")
+        for part in ("on_game_start", "w20c_clear_old_claims_effect = yes", "1901.1.1", "1929.1.1"):
+            self.assertIn(part, action)
+        self.assertIn("w20c_living_claim_trigger = no", read(realms.MOD / "common/scripted_effects/w20c_map.txt"))
+
     def test_well_known_borders(self):
         owner = {y: r.owner for y, r in self.years.items()}
         for county, early, late in (("c_poznanska", "DEU", "POL"), ("c_strassburg", "DEU", "FRA"),

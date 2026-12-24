@@ -1,0 +1,12 @@
+﻿# Clear claims that no longer mean anything on the start date. See Documentation/MapReport.txt.
+on_game_start = { on_actions = { w20c_old_claims } }
+
+w20c_old_claims = {
+	trigger = {
+		OR = {
+			game_start_date = 1901.1.1
+			game_start_date = 1929.1.1
+		}
+	}
+	effect = { w20c_clear_old_claims_effect = yes }
+}

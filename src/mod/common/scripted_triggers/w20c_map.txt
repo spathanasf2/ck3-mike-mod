@@ -1,0 +1,31 @@
+﻿# Title scope, with scope:w20c_claimant. Families keep a claim to their own
+# crown. So do the houses that had lost one and still said so.
+w20c_living_claim_trigger = {
+	OR = {
+		AND = {
+			exists = holder
+			exists = holder.house
+			exists = scope:w20c_claimant.house
+			holder.house = scope:w20c_claimant.house
+		}
+		# A child who already rules another country has left the line.
+		AND = {
+			scope:w20c_claimant = { is_independent_ruler = no }
+			holder ?= { any_child = { this = scope:w20c_claimant } }
+		}
+		AND = {
+			game_start_date = 1929.1.1
+			exists = scope:w20c_claimant.house
+			OR = {
+				AND = {
+					scope:w20c_claimant.house = house:house_w20c_habsburg_lorraine
+					OR = { this = title:k_austria this = title:k_hungary this = title:c_vienna }
+				}
+				AND = {
+					scope:w20c_claimant.house = house:house_w20c_qajar
+					OR = { this = title:e_persia this = title:k_persia this = title:c_rayy }
+				}
+			}
+		}
+	}
+}

@@ -40,7 +40,7 @@ def script(titles, year):
         lines.append(f"title:{r['title']}.holder = {{ if = {{ limit = {{ vassal_count > vassal_limit }} "
                      f'debug_log = "W20C_MAP limit {owner}" }} '
                      f'if = {{ limit = {{ NOT = {{ is_playable_character = yes }} }} debug_log = "W20C_MAP unplayable {owner}" }} }}')
-    lines.append("set_global_variable = { name = w20c_claims value = 0 } every_living_character = { limit = { any_claim = { count >= 1 } } "
+    lines.append("w20c_clear_old_claims_effect = yes set_global_variable = { name = w20c_claims value = 0 } every_living_character = { limit = { any_claim = { count >= 1 } } "
                  "change_global_variable = { name = w20c_claims add = 1 } } "
                  "debug_log = \"W20C_MAP claims [GetGlobalVariable('w20c_claims').GetValue]\"")
     for owner in ("GBR", "CHN", "RUS"):

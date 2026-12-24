@@ -1,0 +1,1080 @@
+title,name_1901,name_1929,basis
+d_BAL_amnok_jangryeong,Tunghwa,Tunghwa,main town
+d_BAL_anwon,Ussuri,Ussuri,river region
+d_BAL_buyeo,Kwanchengtze,Changchun,main town
+d_BAL_cheolli,Sansing,Ilan,main town
+d_BAL_dongpyeong,Hulin,Hulin,main town
+d_BAL_hoewon,Lower Sungari,Lower Sungari,geographical region
+d_BAL_moe_su,Kirin,Harbin,main town
+d_BAL_parhae,Ninguta,Chientao,"main town 1901, historical region 1929"
+d_BAL_southern_balhae,Hamgyong,Kankyo,"unit, Japanese reading 1929"
+d_BAL_yeojintang,Vladivostok,Vladivostok,main town
+d_BOR_barune,North Borneo,North Borneo,unit
+d_BOR_kutai,Koetei,Koetei,historical region
+d_BOR_nan_sarunai,Bandjermasin,Bandjermasin,main town
+d_BOR_santubong,Sarawak,Sarawak,unit
+d_BOR_tanjungpura,West Borneo,West Borneo,unit
+d_EM_onon,Onon,Onon,river region
+d_EM_wajiezi,Nerchinsk,Nerchinsk,historical region and main town
+d_EM_yujuelu,Argun,Argun,river region
+d_IDO_bali,Bali and Lombok,Bali and Lombok,unit
+d_IDO_lesser_sunda,Flores,Flores,main island
+d_IDO_timor,Timor,Timor,unit
+d_JAV_mataram,Central and East Java,Central and East Java,geographical region
+d_JAV_taruma,West Java,West Java,"geographical region 1901, unit 1929"
+d_LIAO_dongjing,Mukden,Mukden,main town
+d_LIAO_linhuang,Barin,Barin,historical region (Mongol banners)
+d_LIAO_shangjing,Khorchin,Taonan,"historical region 1901, main town 1929"
+d_LIAO_zhongjing,Jehol,Jehol,"main town 1901, unit 1929"
+d_MAL_langkasuka,Southern Siam,Southern Siam,wider region
+d_MAL_pahang,Malaya,Malaya,wider region of the Malay states and Singapore
+d_PHI_butuan,Eastern Mindanao,Eastern Mindanao,geographical region
+d_PHI_cagayan,Cagayan,Cagayan,historical region
+d_PHI_ilocana,Ilocos,Ilocos,historical region
+d_PHI_maguindanao,Mindanao and Sulu,Mindanao and Sulu,geographical region
+d_PHI_sandao,Palawan,Palawan,island
+d_PHI_tondo,Manila,Manila,main town
+d_PHI_visayas,Visayas,Visayas,island group
+d_SUM_aceh,Achin,Atjeh,"unit, spelling of the date"
+d_SUM_jambi,Djambi,Djambi,main town
+d_SUM_minangkabau,Benkoelen,Benkoelen,unit
+d_SUM_palembang,Palembang,Palembang,unit
+d_SUM_riau,Siak,Siak,historical region
+d_SW_dashiweiguo,Upper Amur,Upper Amur,river region
+d_SW_heicheziguo,Barga,Barga,historical region
+d_SW_lingxiguo,Kumara,Huma,main town
+d_SW_puyudao,Aigun,Taheiho,main town
+d_SW_qingxingan,Butha,Butha,historical region
+d_SW_ruzheguo,Tsitsihar,Tsitsihar,main town
+d_SW_sushenguo,Hulan,Hulan,main town
+d_SuMa_halmahera,Ternate,Ternate,"unit 1901, main town 1929"
+d_SuMa_konawe,Boeton,Boeton,historical region
+d_SuMa_luwu,Macassar,Makassar,main town
+d_SuMa_maluku,Amboina,Amboina,"unit 1901, main town 1929"
+d_SuMa_minahasa,Menado,Menado,unit
+d_SuMa_tompotika,Posso,Poso,main town
+d_aarjetje,Swedish Lapland,Swedish Lapland,historical region
+d_abkhazia,Kutais,Kutais,unit 1901; main town 1929
+d_achaia,Peloponnesus,Peloponnesus,geographical region
+d_adal,Harar,Harar,unit
+d_adiukru,Bingerville,Bingerville,main town
+d_adrar,Adrar,Adrar,unit 1901; historical region 1929
+d_aegean_islands,Archipelago,Aegean Islands,unit 1901; geographical name 1929
+d_agder,Christiansand,Agder,main town 1901; historical region 1929
+d_air,Aïr,Aïr,historical region
+d_ajmer,Jaipur,Jaipur,unit
+d_akaltay,Markakol,Markakol,main place
+d_akara_dasarna,Bhopal,Bhopal,unit and main town
+d_aksai_chin,Aksai Chin,Aksai Chin,unit
+d_aksay,Altyn Tagh,Altyn Tagh,mountain region
+d_aksum,Tigré,Tigré,unit
+d_al-hasa,Trucial Oman,Hasa,historical region; 1929 unit
+d_al-said,Upper Egypt,Upper Egypt,historical region
+d_al-wahat,Libyan Desert,Western Desert,geographical region; unit in 1929
+d_ala_tau,Tomsk,Tomsk,unit 1901; main town 1929
+d_alakol,Lepsinsk,Lepsinsk,main town
+d_alania,Ciscaucasia,Ciscaucasia,geographical region
+d_aleppo,Aleppo,Aleppo,unit 1901; main town 1929
+d_alexandria,Alexandria,Alexandria,main town
+d_aley,Zmeinogorsk,Rubtsovsk,main town
+d_algarve,Algarve,Algarve,historical region
+d_alger,Algiers,Algiers,unit
+d_alsace,Alsace,Alsace,historical region
+d_altaishan,Ongudai,Oirotia,main place 1901; unit 1929
+d_altay,Altai,Altai,historical region
+d_alwa,Khartoum,Khartoum,unit and main town
+d_amdo,Tangla,Tangla,mountain region
+d_amman,Belka,,historical region
+d_anartta,Cutch and Nawanagar,Cutch and Nawanagar,units
+d_anatolia,Konia,Konya,unit
+d_ancona,Ancona,Ancona,main town
+d_angara,Balagansk,Cheremkhovo,main town
+d_angkor,Korat,Northern Cambodia,main town; 1929 part of the unit
+d_angkor_borey,Battambang,Pnom-Penh,main town
+d_angria,Hanover,Hanover,unit
+d_anhalt,Prussian Saxony,Prussian Saxony,unit
+d_anjou,Anjou and Maine,Anjou and Maine,historical regions
+d_antioch,Antioch,Alexandretta,main town 1901; unit 1929
+d_anupa,Khandesh,Khandesh,historical region
+d_apulia,Apulia,Apulia,historical region
+d_aqtobe,Orenburg,Orenburg,unit 1901; main town 1929
+d_aquitaine,Charente,Charente,geographical region
+d_aragon,Aragon,Aragon,historical region
+d_arakan,Arakan,Arakan,historical region
+d_aral_il,Kazalinsk,Kazalinsk,main town
+d_aral_karakum,Irgiz,Irgiz,main town
+d_arkhangai,Western Khangai,Western Khangai,geographical region
+d_armagnac,Gascony,Gascony,historical region
+d_armeniac,Amasia,Amasia,main town
+d_artois,Artois,Artois,historical region
+d_ashanti,Gold Coast,Gold Coast,unit
+d_asir,Wadi Dawasir,Wadi Dawasir,main place
+d_asturias,Asturias,Asturias,historical region
+d_atbasar,Atbasar,Atbasar,main town
+d_athens,Attica,Attica,unit
+d_atyrau,Guryev,Guryev,main town
+d_augsburg,Augsburg,Augsburg,main town
+d_auvergne,Auvergne,Auvergne,historical region
+d_azerbaijan,Azerbaijan,Azerbaijan,unit
+d_azov,Kuban,Kuban,unit 1901; historical region 1929
+d_bacs,Bácska,Voivodina,historical region
+d_badajoz,Extremadura,Extremadura,historical region
+d_badakhshan,Badakhshan,Badakhshan,unit
+d_baghdad,Baghdad,Baghdad,unit 1901; main town 1929
+d_baguirmi,Bagirmi,Bagirmi,historical region
+d_baigaluuls,North Baikal,North Baikal,geographical region
+d_baigaur,Cochin-China,Cochin-China,unit
+d_bali,Bale,Bale,unit
+d_balkh,Afghan Turkestan,Afghan Turkestan,unit
+d_baltiyul,Baltistan,Baltistan,historical region
+d_bambuk,Kayes,Kayes,main town
+d_baqlin,Kassala,Kassala,unit
+d_baqu,Suiting,Tahsien,main town
+d_bar,Lorraine,Verdun,historical region; main town in 1929
+d_baraba_steppe,Baraba,Baraba,geographical region
+d_barcelona,Catalonia,Catalonia,historical region
+d_bargujin_tukum,Bodaibo,Bodaibo,main town
+d_barsuki,Barsuki,Chelkar,geographical region 1901; main town 1929
+d_bashkiria,Ufa,Bashkiria,unit
+d_basra,Basra,Basra,unit
+d_batang,Batang,Batang,main town
+d_bavaria,Upper Bavaria,Upper Bavaria,part of unit
+d_bazin,Suakin,Port Sudan,"unit and main town 1901, main town 1929"
+d_beja,Lisbon and Alemtejo,Lisbon and Alentejo,main town and historical region
+d_bejaia,Lesser Kabylia,Lesser Kabylia,historical region
+d_benevento,Molise,Molise,historical region
+d_benin,Benin,Benin,main town and historical region
+d_bergslagen,Bergslagen,Bergslagen,historical region
+d_berry,Berry and Touraine,Berry and Touraine,historical regions
+d_beshbalik,Urumchi,Urumchi,main town
+d_betpa,Betpak-Dala,Betpak-Dala,geographical region
+d_bhakkar,Upper Sind,Upper Sind,historical region
+d_biansong,Kaifeng,Kaifeng,main town
+d_biarmia,Archangel,Karelia,main town 1901; unit 1929
+d_bihar,Nagyvárad,Crișana,"main town 1901, historical region 1929"
+d_binning,Kingyang,Kingyang,main town
+d_blue_khakassia,Minusinsk,Minusinsk,main town
+d_bobo,Sikasso,Sikasso,main town
+d_bohemia,Bohemia,Bohemia,unit
+d_bonde_la_ufa,Ukamba,Nairobi,"unit 1901, main town 1929"
+d_borgu,Borgu,Borgu,historical region
+d_bornu,Bornu,Bornu,"unit 1901, historical region 1929"
+d_bosna,Central Bosnia,Central Bosnia,geographical region
+d_bourbon,Bourbonnais and Marche,Bourbonnais and Marche,historical regions
+d_boyul,Chamdo,Pome,main town
+d_brabant,Brabant,Brabant,historical region
+d_brittany,Brittany,Brittany,historical region
+d_brong,Northern Ashanti,Northern Ashanti,part of the unit
+d_bucellaria,Angora,Angora,main town
+d_bugeac,Bessarabia,Bessarabia,unit 1901; historical region 1929
+d_bugurslan,Sterlitamak,Sterlitamak,main town
+d_bukgye,South Pyongan,South Heian,"unit, Japanese reading 1929"
+d_bukovina,Bukovina,Bukovina,"unit 1901, historical region 1929"
+d_bulgaria,Macedonia,South Serbia,historical region 1901; official regional name 1929
+d_burgundy,Burgundy,Burgundy,historical region
+d_cairo,Cairo,Cairo,main town
+d_calabria,Calabria,Calabria,historical region
+d_canarias,Canary Islands,Canary Islands,unit
+d_cangjing,Tsangchow,Tsanghsien,main town
+d_cantabria,Santander,Santander,main town
+d_cappadocia,Nigde,Nigde,main town
+d_capua,Naples,Naples,main town
+d_carinthia,Carinthia,Carinthia,unit
+d_castilla,Old Castile,Old Castile,historical region
+d_cephalonia,Ionian Islands,Ionian Islands,historical region
+d_chah,Tashkent,Tashkent,main town
+d_chakla,Tachienlu,Tachienlu,main town
+d_chaldia,Trebizond,Trebizond,unit 1901; main town 1929
+d_cham,Bayreuth,Bayreuth,main town
+d_champagne,Champagne,Champagne,historical region
+d_charkliq,Charkhlik,Charkhlik,main town
+d_charsianon,Kaisarieh,Kayseri,main town
+d_chengde,Chengting,Chengting,main town
+d_chenxu,Juning,Junan,main town
+d_chera_nadu,Malabar,Malabar,historical region
+d_chernigov,Chernigov,Chernigov,historical region and main town
+d_cherven_cities,Przemysl,Przemyśl,main town
+d_chola_nadu,Tanjore,Tanjore,main town
+d_chudia,Kargopol,Kargopol,historical region and town
+d_chuna_valley,Bratsk,Bratsk,main town
+d_chungju,Chungchong,Chusei,"unit, Japanese reading 1929"
+d_chuvashia,Saratov,Saratov,unit 1901; main town 1929
+d_cibyrrhaeot,Adalia,Adalia,main town
+d_cilicia,Adana,Adana,unit 1901; main town 1929
+d_ciscaucasia,Daghestan,Daghestan,historical region 1901; unit 1929
+d_coimbra,Beira,Beira,historical region
+d_conyi,Changtang,Changtang,unit
+d_cordoba,Cordova,Cordova,main town
+d_corsica,Corsica,Corsica,unit
+d_courland,Courland,Courland,unit 1901; historical region 1929
+d_crimea,Crimea,Crimea,historical region 1901; unit 1929
+d_croatia,Modrus-Fiume,Primorje-Krajina,"county 1901, unit 1929"
+d_currezia,Eastern Switzerland,Eastern Switzerland,geographical region
+d_cyprus,Cyprus,Cyprus,unit
+d_cyrenaica,Benghazi,Cyrenaica,unit
+d_dadhipadra,Indore,Indore,unit and main town
+d_dagomba,Gonja,Tamale,"historical region 1901, main town 1929"
+d_dahala,Jubbulpore,Jubbulpore,main town
+d_dahlaks,Eritrea,Eritrea,unit
+d_dakhina_desa,Colombo,Colombo,main town
+d_daksina_kosala,Chhattisgarh,Chhattisgarh,historical region
+d_dali,Tali,Tali,main town
+d_dalir,Hedemarken,Hedmark,largest unit
+d_dalmatia,Dalmatia,Dalmatia,"unit 1901, historical region 1929"
+d_damascus,Damascus,Damascus,main town
+d_damot,Wallega,Wallega,unit
+d_danakil,Danakil,Danakil,historical region
+d_dandakaranya,Bastar,Bastar,unit
+d_darfur,Darfur,Darfur,unit
+d_dauphine,Dauphiné,Dauphiné,historical region
+d_dauria,Barguzin,Barguzin,main town
+d_dawaro,Arussi,Arussi,unit
+d_daylam,Gilan,Gilan,unit of the main town
+d_dege,Derge,Derge,main town
+d_degelen,Degelen,Degelen,main place
+d_delta,Lower Egypt,Lower Egypt,historical region
+d_dendi,Zinder,Niamey,"main town, seat of the military territory 1901 and capital of Niger 1929"
+d_devagiri,Aurangabad,Aurangabad,main town
+d_diafunu,Nioro,Nioro,main town
+d_dingjiang,Kiukiang,Kiukiang,main town
+d_diyarbakr,Diyarbekir,Diyarbekir,unit 1901; main town 1929
+d_diyarmudar,Rakka,Jezireh,main town 1901; historical region 1929
+d_diyarrabia,Mosul,Mosul,main town 1901; unit 1929
+d_djolof,Saint-Louis,Dakar,main town
+d_dobrudja,Dobrudja,Dobrudja,historical region
+d_don_valley,Tsaritsyn,Stalingrad,main town
+d_dongchuan,Mienchow,Mienyang,main town
+d_donggye,Wonsan,Gensan,"main town, Japanese reading 1929"
+d_dongji,Honanfu,Loyang,main town
+d_duklja,,Montenegro,historical region
+d_duortnoseatnu,Finmark,Finnmark,unit
+d_dyrrachion,Albania,Albania,historical region 1901; country 1929
+d_dzayul,Zayul,Zayul,historical region
+d_east_bando,Chiba,Chiba,unit
+d_east_franconia,Franconia,Franconia,historical region
+d_east_sanindo,Tottori,Tottori,main town
+d_east_sanyodo,Okayama,Okayama,unit
+d_eastern_desert,Eastern Desert,Eastern Desert,geographical region
+d_eastern_sayan,Eastern Sayan,Eastern Sayan,geographical region
+d_edessa,Aintab,Gaziantep,main town
+d_em_tataria,Setsen Khan,Undurkhan,"historical khanate 1901, main town 1929"
+d_em_wuguguo,San Beise,Bayan Tumen,main town
+d_eman_amar,Middle Amur,Birobidzhan,river region 1901; main town 1929
+d_eman_boli,Khabarovsk,Khabarovsk,main town
+d_eman_bureya,Bureya,Bureya,river region
+d_eman_nivkhia,Nikolayevsk,Nikolayevsk,main town
+d_eman_samagero,Amgun,Amgun,river region
+d_eman_sikhotebei,Sikhote-Alin,Sikhote-Alin,geographical region
+d_emilia,Emilia,Emilia,historical region
+d_ephese,Smyrna,Smyrna,main town
+d_epirus,Aetolia,Epirus,historical region
+d_esthonia,Esthonia,Estonia,unit 1901; country 1929
+d_euphrates,Ana,Dulaim,main town 1901; unit 1929
+d_eweland,Lome,British Togoland,main town; unit in 1929
+d_eyue,Wuchang,Wuchang,main town
+d_fars,Fars,Fars,unit
+d_fengxiang,Fengsiang,Fengsiang,main town
+d_ferghana,Ferghana,Ferghana,unit 1901; historical region 1929
+d_fes,Fez,Fez,"unit 1901, main town 1929"
+d_fezzan,Fezzan,Fezzan,historical region
+d_finland,Southern Finland,Southern Finland,part of country
+d_flanders,Flanders,Flanders,historical region
+d_frisia,Friesland,Friesland,unit
+d_friuli,Trieste,Venezia Giulia,"main town 1901, region 1929"
+d_fufang,Yenan,Yenan,main town
+d_futa_jalon,Futa Jallon,Futa Jallon,historical region
+d_gabes,Sfax,Sfax,main town
+d_gaeseong,Songdo,Kaijo,"main town, Japanese reading 1929"
+d_gainlho,Labrang,Labrang,main town
+d_galicia,Galicia,Galicia,historical region
+d_gandhara,Rawalpindi and Peshawar,Rawalpindi and Peshawar,main towns
+d_gangavadi,Mysore,Mysore,unit
+d_gansu,Suchow,Kiuchuan,main town
+d_gaoliang,Luichow,Luichow,main town
+d_garabogazkol,Krasnovodsk,Krasnovodsk,main town
+d_gascogne,Guienne and Gascony,Guienne and Gascony,historical region
+d_gauda,Murshidabad,Murshidabad,main town
+d_gelre,Gelderland,Gelderland,unit
+d_genoa,Liguria,Liguria,historical region
+d_georgia,Tiflis,Tiflis,unit 1901; main town 1929
+d_ghat,Ghat and Ghadames,Ghat,main towns
+d_ghur,Ghor,Ghor,historical region
+d_giemajohka,Lapland,Finnish Lapland,historical region
+d_gobi_altai,Gobi Altai,Gobi Altai,mountain region
+d_gobi_dadaels,Eastern Gobi,Eastern Gobi,geographical region
+d_gobi_ongi,Central Gobi,Central Gobi,geographical region
+d_gobi_shatuoguo,Silingol,Silingol,historical region (Mongol league)
+d_gobir,Gobir and Ader,Southern Niger,historical regions 1901; part of colony 1929
+d_gojjam,Gojam,Gojam,unit
+d_golog,Golok,Golok,tribal region
+d_gondar,Begemder,Begemder,unit
+d_gotland,Gotland,Gotland,unit
+d_granada,Granada,Granada,main town; historical region
+d_greater_armenia,Erivan,Erivan,main town
+d_grodno,Grodno,Białystok,unit
+d_guasha,Ansi,Tunhwang,main town
+d_guiguan,Kweilin,Kweilin,main town
+d_guoldat,Kola,Murmansk,geographical region 1901; main town 1929
+d_gurbantunggut,Kobuk,Kobuk,main town
+d_gurgan,Atrek,Atrek,river region
+d_gurjara_mandala,Ahmedabad,Ahmedabad,main town
+d_gwangju,Kyonggi,Keiki,"unit, Japanese reading 1929"
+d_gyalrong,Sungpan,Sungpan,main town
+d_gyaman,Bondoukou,Bondoukou,main town
+d_gyeongju,North Kyongsang,North Keisho,"unit, Japanese reading 1929"
+d_gyoju,Kangwon,Kogen,"unit, Japanese reading 1929"
+d_gyor,Western Transdanubia,Western Transdanubia,geographical region
+d_hadramawt,Hadramaut,Hadramaut,historical region
+d_haeju,Hwanghae,Kokai,"unit, Japanese reading 1929"
+d_hafun,Italian Somaliland,Mijertein,"unit 1901, historical region 1929"
+d_hai_dong,Langson,Langson,main town
+d_halogaland,Nordland,Nordland,unit
+d_halych,Eastern Galicia,Eastern Galicia,historical region
+d_hamadan,Hamadan,Hamadan,unit and main town
+d_handumans,Andaman and Nicobar,Andaman and Nicobar,unit
+d_haripunjaya,Chiengmai,Chiengmai,main town
+d_haritanaka,Hissar,Hissar,main town
+d_hedong,Taiyuan,Taiyuan,main town
+d_herat,Herat,Herat,unit
+d_hesse,Hesse-Nassau,Hesse-Nassau,unit
+d_hexi,Liangchow,Wuwei,main town
+d_heyang,Weihwei,Weihwei,main town
+d_hezhong,Pingyang,Linfen,main town
+d_hitakami,Sendai,Sendai,main town
+d_hokurikudo,Hokuriku,Hokuriku,historical region
+d_holland,North Holland,North Holland,unit
+d_holstein,Schleswig-Holstein,Schleswig-Holstein,unit
+d_homs,Homs and Hama,Homs and Hama,main towns
+d_hormuz,Bandar Abbas,Bandar Abbas,main town
+d_huainan,Yangchow,Yangchow,main town
+d_huaixi,Anking,Anking,main town
+d_huichuan,Ningyuan,Sichang,main town
+d_huixun,Eastern Kwangtung,Eastern Kwangtung,part of unit
+d_hunan,Changsha,Changsha,main town
+d_ibadan,Dahomey,Lower Dahomey,"unit 1901, part of the unit 1929"
+d_iceland,Iceland,,unit
+d_ife,Lagos,Lagos,unit and main town
+d_igboland,Calabar,Calabar,main town
+d_ili-alatau,Ili,Ili,historical region
+d_indrapura,Hué,Hué,main town
+d_isfahan,Isfahan,Isfahan,unit
+d_ishim,Ishim,Ishim,main town
+d_istria,Istria,Istria,unit
+d_itil,Trans-Volga,Trans-Volga,geographical region
+d_jabal_kufs,Persian Baluchistan,Persian Baluchistan,historical region
+d_jalmat,Bugulma,Bugulma,main town
+d_jamtland,Jämtland,Jämtland,unit
+d_jangladesh,Bikaner,Bikaner,unit
+d_jawf,Jauf,Jauf,main town
+d_jawf-al-yamani,Marib,Marib,main town
+d_jejakabhukti,Bundelkhand,Bundelkhand,historical region
+d_jemba,Lower Emba,Lower Emba,river region
+d_jenne,Segou,Segou,main town
+d_jeonju,North Cholla,North Zenra,"unit, Japanese reading 1929"
+d_jerid,Southern Tunisia,Southern Tunisia,part of the unit
+d_jharkand,Chota Nagpur,Chota Nagpur,historical region
+d_jianchuan,Likiang,Likiang,main town
+d_jiangdong,Nanking,Nanking,main town
+d_jiangxi,Nanchang,Nanchang,main town
+d_jianning,Western Fukien,Western Fukien,part of unit
+d_jinghiz,Chingiz-Tau,Chingiz-Tau,main place
+d_jingjiang,Wuchow,Wuchow,main town
+d_jingnan,Hankow,Hankow,main town
+d_jingyuan,Pingliang,Pingliang,main town
+d_jinju,South Kyongsang,South Keisho,"unit, Japanese reading 1929"
+d_jinshang,Hingan,Ankang,main town
+d_julich,Aix-la-Chapelle,Aachen,main town
+d_juyan,Etsin Gol,Etsin Gol,river region
+d_jylland,Jutland,Jutland,geographical region
+d_kaabu,Goa and Timor,Goa and Timor,colonies
+d_kabul,Kabul,Kabul,unit
+d_kaffa,Kaffa,Kaffa,unit
+d_kagha,Katagum,Maiduguri,unit; 1929 main town
+d_kairouan,Kairouan,Kairouan,main town
+d_kalinga,Vizagapatam,Vizagapatam,main town
+d_kalyani,Gulbarga,Gulbarga,main town
+d_kamarupanagara,Cooch Behar,Cooch Behar,unit
+d_kanem,Kanem,Kanem,historical region
+d_kaniaga,Kaarta,Kaarta,historical region
+d_kano,Kano,Kano,unit
+d_kanyakubja,Lucknow,Lucknow,main town
+d_kara_khoja,Turfan,Turfan,main town
+d_karabas,Spassky Zavod,Karaganda,main place
+d_karachev,Oryol,Oryol,unit 1901; main town 1929
+d_karashar,Karashar,Karashar,main town
+d_karelia,Karelia,Viipuri,historical region 1901; unit 1929
+d_kargassia,Usinsk,Usinsk,frontier district
+d_karkaraly,Karkaralinsk,Karkaralinsk,main town
+d_kasa,Portuguese Guinea,Portuguese Guinea,unit
+d_kashgar,Kashgar,Kashgar,main town
+d_kasi,Benares,Benares,main town
+d_kasmira,Kashmir,Kashmir,historical region
+d_katsina,Zaria,Zaria,unit
+d_katu_yaryk,Ulagan,Ulagan,main place
+d_kawar,Kawar,Kawar,unit 1901; historical region 1929
+d_kawkaw,Gao,Gao,main town
+d_kazakh,Akmolinsk,Akmolinsk,unit 1901; main town 1929
+d_kazan,Kazan,Kazan,unit 1901; main town 1929
+d_kazym,Surgut,Surgut,main town
+d_kebbi,Sokoto,Sokoto,main town
+d_kentarlau,Bakanas,Bakanas,main place
+d_kermanshah,Luristan,Luristan,unit
+d_khakass_hollow,Abakan,Khakassia,main town; 1929 Khakass okrug
+d_khasa,Western Nepal,Western Nepal,part of country
+d_khazaria,Astrakhan,Astrakhan,unit
+d_khopyor,Khoper,Khoper,river region
+d_khorezm,,Khorezm,historical region
+d_khotan,Khotan,Khotan,main town
+d_khovd,Kobdo,Kobdo,main town
+d_khovsgol,Kosogol,Kosogol,lake region
+d_khuttal,Eastern Bukhara,Tajikistan,"historical region 1901, unit 1929"
+d_khuzestan,Arabistan,Khuzistan,unit
+d_kiev,Kiev,Kiev,unit
+d_kinai,Kinai,Kinai,historical region
+d_kinnaur,Bashahr,Bashahr,unit
+d_kirman,Kerman,Kerman,unit
+d_kizilyedisan,Kherson,Odessa,unit; 1929 main town
+d_kohestan,Birjand,Birjand,main town
+d_kokturgay,Ulu-Jilanchik,Ulu-Jilanchik,river district
+d_kolobrzeg,Kolberg,Kolberg,main town
+d_konda,Konda,Konda,river region
+d_kong,Kong,Bouaké,"historical region 1901, main town 1929"
+d_konkana,Konkan,Konkan,historical region
+d_kono,Sierra Leone,Sierra Leone,unit
+d_kordofan,Kordofan,Kordofan,unit
+d_krain,Carniola,Slovenia,"unit 1901, historical region 1929"
+d_krete,Crete,Crete,unit
+d_kroumerie,Constantine,Constantine,unit and main town
+d_kru,Sassandra,Sassandra,main town
+d_kufa,Lower Euphrates,Lower Euphrates,river region
+d_kuizhong,Wanhsien,Wanhsien,main town
+d_kulyndy_steppe,Barnaul,Barnaul,main town and district
+d_kurdistan,Southern Kurdistan,Southern Kurdistan,historical region
+d_kurgan,Kurgan,Kurgan,main town
+d_kurmanchal,Kumaon,Kumaon,historical region
+d_kuru,Delhi,Delhi,main town
+d_kush-murun,Kushmurun,Kushmurun,main place
+d_kuyavia,Lodz,Kuyavia,main town; 1929 historical region
+d_kwararafa,Bauchi,Bauchi,unit; main town
+d_ladakh,Ladakh,Ladakh,historical region
+d_lahore,Lahore,Lahore,main town
+d_lam_tay,Upper Tonkin,Upper Tonkin,part of the unit
+d_langshan,Western Ordos,Western Ordos,geographical region
+d_languedoc,Languedoc,Languedoc,historical region
+d_lanikaz,Omsk,Omsk,main town
+d_lasta,Wollo,Wollo,unit
+d_lata,Surat,Surat,main town
+d_latgalians,Lettish Livonia,Vidzeme,historical region
+d_latium,Latium,Latium,historical region
+d_lausitz,Lusatia,Lusatia,historical region
+d_lebanon,Beirut,,unit
+d_lena,Upper Lena,Upper Lena,river region
+d_leon,Leon,Leon,historical region
+d_lesser_poland,Lesser Poland,Lesser Poland,historical region
+d_levedia,Kharkov,Kharkov,main town
+d_lhasa,Lhasa,Lhasa,main town
+d_lhatok,Markham,Markham,main town and district
+d_lhoyul,Abor and Mishmi Hills,Abor and Dafla Hills,hill tracts
+d_liaoxi,Chinchow,Chinchow,main town
+d_liege,Liège,Liège,main town
+d_lilang,Paoning,Langchung,main town
+d_limbuwan,Dhankuta,Dhankuta,unit
+d_lingling,Yungchow,Lingling,main town
+d_lingnan,Canton,Canton,main town
+d_lingtsang,Dengko,Dengko,main town
+d_litang,Litang,Litang,main town
+d_lithuanians,Vilna,Wilno,unit
+d_liuqiu,Taiwan,Taiwan,unit
+d_livonia,Livonia,Southern Estonia,unit; 1929 part of the state
+d_lobi,Bobo-Dioulasso,Bobo-Dioulasso,main town
+d_loma,Kissidougou,Kissidougou,main town
+d_lombardia,Lombardy,Lombardy,historical region
+d_longyou,Lanchow,Lanchow,main town
+d_lop_buri,Bangkok,Bangkok,main town
+d_loulan,Lop Desert,Lop Desert,geographical region
+d_lower_bosna,Northern Bosnia,Northern Bosnia,geographical region
+d_lower_gurma,Gurma,Gurma,historical region
+d_lower_lorraine,Rhineland,Rhineland,unit
+d_lower_silesia,Lower Silesia,Lower Silesia,historical region; unit in 1929
+d_luki,Torzhok,Torzhok,main town
+d_luodian,Hingyi,Hingyi,main town
+d_luoshi,Anshun,Anshun,main town
+d_lyonnais,Lyonnais,Lyonnais,historical region
+d_macva,Belgrade,Belgrade,unit; main town
+d_magadha,Patna,Patna,main town
+d_mahra,Mukalla,Mukalla,main town
+d_makran,Kalat,Kalat,unit
+d_makuria,Dongola,Dongola,main town and historical region
+d_malho,Rebkong,Rebkong,main town
+d_mallorca,Balearic Islands,Balearic Islands,unit
+d_mamprusi,Mamprusi,Upper Dahomey,"historical region 1901, part of the unit 1929"
+d_manatau,Temir,Temir,main town and district
+d_manding,Bamako,Bamako,main town
+d_marrakesh,Marrakesh,Marrakesh,unit and main town
+d_martyuba,Vetluga,Vetluga,main town
+d_maru,Jodhpur,Jodhpur,unit
+d_masuria,Masuria,Masuria,historical region
+d_mathura,Agra,Agra,main town
+d_mazovia,Warsaw,Warsaw,unit
+d_mecca,Mecca,Mecca,main town
+d_medapata,Udaipur,Udaipur,unit
+d_medina,Medina,Medina,main town
+d_meissen,Dresden,Dresden,main town
+d_mema,Macina,Macina,historical region
+d_menas,Kushiro,Kushiro,main town
+d_merv,Merv,Merv,main town
+d_mesopotamia,Upper Euphrates,Upper Euphrates,river region
+d_minsk,Minsk,Minsk,unit
+d_mogadishu,Hawiya,Mogadishu,clan country; 1929 main town
+d_moldova,Moldavia,Moldavia,historical region
+d_mombasa,Zanzibar,Mombasa,"unit and main town 1901, main town 1929"
+d_mongnai,Shan States,Shan States,unit
+d_monyul,Monyul,Monyul,historical region
+d_mora,Aussa,Aussa,unit
+d_moravia,Moravia,Moravia-Silesia,unit
+d_mordvinia,Morshansk,Morshansk,main town
+d_muang_sua,Luang Prabang,Luang Prabang,main town and native kingdom
+d_mugodzhar_hills,Mugodzhar,Mugodzhar,hill region
+d_mukdahan,Udon,Udon,unit
+d_multan,Multan,Multan,main town
+d_muntenia,Muntenia,Muntenia,historical region
+d_murcia,Murcia,Murcia,historical region
+d_muyunkum,Muyun-Kum,Muyun-Kum,desert region
+d_mzab,Mzab,Mzab,historical region
+d_nadia,Calcutta,Calcutta,main town
+d_nagchu,Nagchuka,Nagchuka,main town
+d_nagormo,Tsaidam,Tsaidam,geographical region
+d_naiman_gobi,Dzungarian Gobi,Dzungarian Gobi,geographical region
+d_najd,Hail,Hail,main town
+d_naju,South Cholla,South Zenra,"unit, Japanese reading 1929"
+d_nangqen,Jyekundo,Jyekundo,main town
+d_nankaido,Shikoku,Shikoku,geographical region
+d_naqis,Red Sea Hills,Red Sea Hills,geographical region
+d_nasa,Askhabad,Ashkhabad,main town
+d_nasikya,Poona,Poona,main town
+d_navarra,Navarre,Navarre,unit
+d_nepal,Khatmandu,Katmandu,main town
+d_ngamring,Shetongmon,Shetongmon,main town and district
+d_ngari,Ngari,Ngari,unit
+d_nghe_an,Northern Annam,Northern Annam,part of the unit
+d_nias,Nias and Mentawei,Nias and Mentawei,island groups
+d_nishapur,Meshed,Meshed,main town
+d_nizhny_novgorod,Nizhny Novgorod,Nizhny Novgorod,main town
+d_nobatia,Lower Nubia,Lower Nubia,historical region
+d_nordgau,Upper Palatinate,Upper Palatinate,historical region
+d_nordmark,Mecklenburg,Mecklenburg,unit
+d_normandy,Normandy,Normandy,historical region
+d_norrland,Västernorrland,Västernorrland,unit
+d_north_saikaido,Fukuoka,Fukuoka,unit
+d_novgorod,Novgorod,Novgorod,unit; 1929 historical region
+d_novosil,Mtsensk,Mtsensk,main town
+d_nulambavadi,Bellary,Bellary,main town
+d_nupe,Nupe,Nupe,unit; historical region
+d_nushiro,Akita,Akita,main town
+d_nyima,Naktsang,Naktsang,district of Shentsa
+d_nyingchi,Kongpo,Kongpo,unit
+d_nyitra,Upper Hungary,Western Slovakia,"historical region 1901, part of unit 1929"
+d_ogrash,Urga,Ulan Bator,main town
+d_oltenia,Oltenia,Oltenia,historical region
+d_opolye,Moscow,Moscow,main town
+d_opsikion,Brusa,Brusa,unit 1901; main town 1929
+d_optimatoi,Ismid,Kocaeli,unit
+d_orkhon,Orkhon,Orkhon,river region
+d_orleans,Orléanais,Orléanais,historical region
+d_osrushana,Samarkand,Jizzakh,unit; 1929 main town
+d_ostergotland,Östergötland,Östergötland,unit
+d_osterreich,Lower Austria,Lower Austria,unit
+d_ostfalen,Brunswick,Brunswick,unit; historical region
+d_ostmark,Brandenburg,Brandenburg,unit
+d_ostyaki,Tyumen,Tyumen,main town
+d_oultrejourdain,Kerak,Beersheba,main town
+d_ovorkhangai,Sain Noyan Khan,Southern Khangai,"historical khanate 1901, geographical region 1929"
+d_oyo,Oyo and Ilorin,Oyo and Ilorin,main towns
+d_pagan,Mandalay,Mandalay,main town
+d_palestine,Jerusalem,Jerusalem,unit 1901; main town 1929
+d_palmyra,Palmyra,Deir ez Zor,historical region 1901; main town 1929
+d_pamir,Gilgit,Gilgit,main town
+d_pandya_nadu,Madura,Madura,main town
+d_paphlagonia,Kastamuni,Kastamonu,unit
+d_papua,Dutch New Guinea,Dutch New Guinea,colonial name of main part
+d_para_lauhitya,Sylhet and Manipur,Sylhet and Manipur,main town and unit
+d_paro,Western Bhutan,Western Bhutan,geographical region
+d_passau,Lower Bavaria,Lower Bavaria,part of unit
+d_pate,Lamu,Lamu,main town
+d_pecheneg,Uralsk,Uralsk,main town
+d_pelym,Pelym,Pelym,main town
+d_pereyaslavl,Poltava,Poltava,unit
+d_perm,Perm,Perm,unit
+d_philippopolis,Eastern Rumelia,Southern Bulgaria,"historical region 1901, geographical region 1929"
+d_phonsavan,Vientiane,Vientiane,main town
+d_piedmonte,Piedmont,Piedmont,historical region
+d_pinghai,Chuanchow,Chuanchow,main town
+d_pinsk,Bobruisk,Bobruisk,main town
+d_pisa,Pisa,Pisa,unit and main town
+d_pohjanmaa,Ostrobothnia,Ostrobothnia,historical region
+d_poitou,Poitou,Poitou,historical region
+d_polotsk,Vitebsk,Vitebsk,unit
+d_pomerelia,West Prussia,,unit
+d_pommerania,Stettin,Stettin,main town
+d_porto,Oporto,Oporto,main town
+d_provence,Provence,Provence,historical region
+d_prussia,East Prussia,East Prussia,unit
+d_purang,Purang,Purang,district of Taklakot
+d_qamdo,Jyade,Chamdo,"historical region 1901, main town 1929"
+d_qianzhong,Tsunyi,Tsunyi,main town
+d_qilian,Nan Shan,Nan Shan,mountain region
+d_qincheng,Tsinchow,Tienshui,main town
+d_qiongguan,Hainan,Hainan,island
+d_qiongnan,Kiating,Kiating,main town
+d_qumarleb,Oring Nor,Oring Nor,lake region
+d_qyzylsaryarka,Ulutau,Ulutau,hill region
+d_racakonda,Hyderabad,Hyderabad,unit and main town
+d_ragusa,Ragusa,Dubrovnik,main town
+d_raichur_doab,Dharwar,Dharwar,main town
+d_ramannadesa,Pegu,Pegu,historical region
+d_rashka,Kossovo,Raška,unit 1901; historical region 1929
+d_ratanakiri,Stung-Treng,Stung-Treng,main town
+d_ratanpur,Bilaspur,Bilaspur,main town
+d_rattapadi,Kolhapur,Kolhapur,unit and main town
+d_rayy,Teheran,Tehran,unit and main town
+d_red_levedia,Aleksandrovsk,Zaporozhye,main town
+d_rif,Rif,Spanish Morocco,"historical region 1901, unit 1929"
+d_romagna,Romagna,Romagna,historical region
+d_rongguan,Watlam,Watlam,main town
+d_rugen,Stralsund,Stralsund,main town; government district
+d_ruhunu,Eastern Ceylon,Eastern Ceylon,part of the unit
+d_rutog,Rudok,Rudok,main town
+d_ruucuu,Okinawa,Okinawa,unit
+d_ryazan,Ryazan,Ryazan,unit
+d_sagya,Sakya,Sakya,main town
+d_sahaliyan,Sakhalin,Karafuto,unit
+d_sakmara,Beloretsk,Beloretsk,main town
+d_salair,Salair,Novosibirsk,hill region; 1929 main town
+d_salamat,Salamat,Salamat,historical region
+d_salerno,Basilicata,Basilicata,historical region
+d_salzburg,Upper Austria,Upper Austria,unit
+d_samalo,Boran and Rendile,Northern Frontier,tribal region 1901; unit 1929
+d_samarra,Kerkuk,Kirkuk,main town
+d_samogitia,Samogitia,Samogitia,historical region
+d_sanaa,Yemen,Yemen,unit 1901; country 1929
+d_sanaag,Las Khorai,Burao,main town
+d_sanggan,Kalgan,Kalgan,main town
+d_sapi,Konakry,Conakry,main town
+d_saran,Kozlov,Kozlov,main town
+d_sardinia,Sardinia,Sardinia,historical region
+d_saryarka,Kurgaldzhin,Kurgaldzhin,lake district
+d_saryupara,Fyzabad,Fyzabad,main town
+d_saurashtra,Kathiawar,Kathiawar,historical region
+d_sauvira,Lower Sind,Lower Sind,historical region
+d_savalu,Sokodé,French Togoland,main town; unit in 1929
+d_savo,Savolax,Savo,historical region
+d_savoie,Savoy,Savoy,historical region
+d_sebasteia,Sivas,Sivas,unit
+d_selenga_valley,Selenga,Selenga,river region
+d_semey,Semipalatinsk,Semipalatinsk,unit
+d_semigallia,Semigallia,Zemgale,historical region
+d_sennar,Sennar,Fung,unit
+d_sevilla,Seville,Seville,main town
+d_shabelle,Ogaden,Ogaden,historical region
+d_shamir,Abu Hamed,Abu Hamed,main town
+d_shammar,Northern Hejaz,Northern Hejaz,part of unit
+d_shanguo,Shanchow,Shanchow,main town
+d_sharka,Sidamo,Sidamo,unit
+d_shimen,Chaotung,Chaotung,main town
+d_shirvan,Baku,Baku,unit; 1929 main town
+d_shoria,Kuznetsk,Kuznetsk,main town
+d_showa,Shoa,Shoa,unit
+d_shuofang,Ningsia,Ningsia,"main town 1901, unit 1929"
+d_sibir,Tobolsk,Tobolsk,unit
+d_sicily,Sicily,Sicily,historical region
+d_silla,Futa Toro,Futa Toro,historical region
+d_sinai,Sinai,Sinai,unit
+d_sinhala,Northern Ceylon,Northern Ceylon,part of the unit
+d_sipsongpanna,Sipsong Panna,Sipsong Panna,historical region
+d_sistan,Farah,Farah,unit
+d_sjaelland,Zealand,Zealand,main island
+d_skane,Skåne,Skåne,historical region
+d_slavonia,Croatia-Slavonia,Croatia-Slavonia,"unit 1901, historical region 1929"
+d_slawno,Stolp,Stolp,main town
+d_slesvig,Ribe,Ribe,unit
+d_smaland,Småland,Småland,historical region
+d_smolensk,Smolensk,Smolensk,unit
+d_socotra,Socotra,Socotra,unit
+d_soghd,Bukhara,Samarkand,"unit 1901, main town 1929"
+d_somogy,Southern Transdanubia,Southern Transdanubia,geographical region
+d_sous,Sus,Draa,"unit 1901, geographical region 1929"
+d_south_saikaido,Kagoshima,Kagoshima,unit
+d_spoleto,Umbria and Abruzzi,Umbria and Abruzzi,historical regions
+d_sriksetra,Prome,Prome,main town
+d_steyermark,Styria,Styria,unit
+d_stravani,Jaisalmer,Jaisalmer,unit
+d_strymon,Rhodope,Rhodope,geographical region
+d_sudovia,Suwalki,Kaunas,unit; 1929 main town
+d_suhma,Midnapore,Midnapore,main town
+d_sukhothai,Pitsanulok,Pitsanulok,unit; main town
+d_sum,Sapporo,Sapporo,main town
+d_sutiya,Upper Assam,Upper Assam,historical region
+d_svealand,Stockholm,Stockholm,unit; main town
+d_swabia,Württemberg,Württemberg,unit
+d_syr_darya,Perovsk,Kzyl-Orda,main town
+d_syrmia,Syrmia,Syrmia,"county 1901, unit 1929"
+d_syrte,Sirte,Sirte,geographical region
+d_tabaristan,Mazandaran,Mazandaran,unit
+d_tadmekka,Adrar des Iforas,Adrar des Iforas,historical region
+d_tafilalt,Tafilalt,High Atlas,"unit 1901, geographical region 1929"
+d_tagant,Tagant,Tagant,unit 1901; historical region 1929
+d_tagaung,Chindwin,Chindwin,geographical region
+d_taghaza,Tuat,Saoura,historical region
+d_tahert,Tiaret,Tiaret,main town
+d_taizz,Aden,Aden,unit and main town
+d_takrur,Trarza,Trarza,unit 1901; historical region 1929
+d_talas_alatau,Pishpek,Kirghizia,main town; 1929 unit
+d_tambov,Tambov,Tambov,unit
+d_tamna,Quelpart,Saishu,name of the island
+d_tana,Rostov-on-Don,Rostov-on-Don,main town
+d_tannu_ola,Tannu-Ola,Tannu-Ola,mountain region
+d_tao-klarjeti,Akhaltsikh,Akhaltsikhe,main town
+d_tara,Tara,Tara,main town
+d_tarbagatai,Tarbagatai,Tarbagatai,historical region
+d_temes,Banat,Banat,historical region
+d_tengchong,Myitkyina,Myitkyina,main town
+d_thang_long,Hanoi,Hanoi,main town
+d_thessalonika,Salonica,Salonica,unit
+d_thessaly,Thessaly,Thessaly,historical region
+d_thrace,Thrace,Eastern Thrace,historical region
+d_thracesia,Sarukhan,Manisa,sanjak 1901; unit 1929
+d_thuringia,Thuringia,Thuringia,historical region; unit in 1929
+d_tiande,Hotao,Hotao,historical region
+d_tibesti,,Borkou,historical region
+d_timbuktu,Timbuktu,Timbuktu,main town
+d_tirabhukti,Tirhut,Tirhut,historical region
+d_tlemcen,Oran,Oran,unit and main town
+d_tobol-ishim,Petropavlovsk,Petropavlovsk,main town
+d_togina,Upper Yenisei,Kyzyl,"river region 1901, main town 1929"
+d_tokaido,Nagoya,Nagoya,main town
+d_tokumbay,Kulan-Utmes,Kulan-Utmes,river district
+d_toledo,New Castile,New Castile,historical region
+d_tondai_nadu,Carnatic,Carnatic,historical region
+d_tonghai,Mengtsz,Mengtsz,main town
+d_toro,Odienné,Odienné,main town
+d_tosali,Cuttack,Cuttack,main town
+d_tosando,Gifu,Gifu,unit
+d_toscana,Tuscany,Tuscany,historical region
+d_touat,Tidikelt,Tuat,historical region
+d_toulouse,Toulouse,Toulouse,main town
+d_trandalog,Trondhjem,Trondhjem,main town
+d_transcarpathia,Máramaros,Maramureș,county
+d_transcaspiana,Mangyshlak,Mangyshlak,peninsula and district
+d_transjurania,Western Switzerland,Western Switzerland,geographical region
+d_transylvania,Transylvania,Transylvania,historical region
+d_transylvanian_alps,Argesh,Argeș,historical region and unit
+d_tripolitania,Tripoli,Tripolitania,unit
+d_tsagaanbaigal,Irkutsk,Irkutsk,unit; main town
+d_tun_sun,Tenasserim,Tenasserim,historical region
+d_tunis,Tunis,Tunis,main town
+d_tuodong,Yunnanfu,Yunnanfu,main town
+d_turgay,Turgai,Turgai,unit
+d_turnovo,Northern Bulgaria,Northern Bulgaria,geographical region
+d_turov,Polesia,Polesie,historical region; 1929 unit
+d_tuyuhun,Lake Kokonor,Lake Kokonor,lake region
+d_tyrol,Tyrol,Tyrol,unit
+d_ubsunur_hollow,Ubsa Nor,Ubsa Nor,lake region
+d_uda_valley,Verkhneudinsk,Verkhneudinsk,main town
+d_udayagiri,Guntur,Guntur,main town
+d_udmurtia,Vyatka,Vyatka,unit
+d_ungvar,Kassa,Eastern Slovakia,"town of the larger part 1901, part of unit 1929"
+d_upper_burgundy,Franche-Comté,Franche-Comté,historical region
+d_upper_gurma,Liptako,Liptako,historical region
+d_upper_lombardy,Valtellina,Trentino and Valtellina,"historical region, with Trento 1929"
+d_upper_lorraine,Moselle,Lorraine,river basin; historical region in 1929
+d_upper_silesia,Upper Silesia,Upper Silesia,historical region; unit in 1929
+d_ural,Upper Kama,Upper Kama,river region
+d_uraltau,Zlatoust,Zlatoust,main town
+d_urdunn,Galilee,Galilee,historical region
+d_usora,Herzegovina,Herzegovina,historical region
+d_ustyug,Northern Dvina,Northern Dvina,river region
+d_utrecht,Utrecht and Overijssel,Utrecht and Overijssel,units
+d_uzboy,Uzboy,Uzboy,river region
+d_valencia,Valencia,Valencia,historical region
+d_valois,Île-de-France,Île-de-France,historical region
+d_vanga,Eastern Bengal,Eastern Bengal,historical region
+d_varendra,Dacca,Dacca,main town
+d_vaspurakan,Van,Van and Kars,main towns
+d_vastergotland,Gothenburg,Gothenburg,unit; main town
+d_vasyugan_mire,Vasyugan,Vasyugan,river region
+d_vengi,Godavari,Godavari,geographical region
+d_venice,Venice,Venice,unit
+d_vepsia,Cherepovets,Cherepovets,main town
+d_verona,Verona,Verona,unit and main town
+d_vestlandi,Bergen,Bergen,main town
+d_vidharba,Nagpur,Nagpur,main town
+d_vidin,Nish,Timok,main town; 1929 unit
+d_vijaya,Southern Annam,Southern Annam,part of the unit
+d_viken,Christiania,Oslo,main town
+d_viscaya,Biscay,Biscay,historical region
+d_visegrad,Budapest,Budapest,main town
+d_vodamayutja,Rohilkhand,Rohilkhand,historical region
+d_vogulia,Ekaterinburg,Sverdlovsk,main town
+d_volga_bulgaria,Samara,Samara,unit; main town
+d_volhynia,Volhynia,Volhynia,unit
+d_vologda,Vologda,Vologda,unit
+d_voronezh,Voronezh,Voronezh,unit; main town
+d_vuovdisamieana,Norrbotten,Norrbotten,unit
+d_vyadhapura,Eastern Cambodia,Eastern Cambodia,part of the unit
+d_wadai,,Wadai,historical region
+d_wagadu,Hodh,Hodh,historical region
+d_wagadugu,Mossi,Mossi,historical region
+d_wandala,Adamawa,Northern Cameroon,unit
+d_warangal,Warangal,Warangal,main town
+d_wasit,Kut el Amara,Kut,main town 1901; unit 1929
+d_weibo,Lintsing,Lintsing,main town
+d_weiwu,Foochow,Foochow,main town
+d_wenyon,Maryland,Maryland,unit
+d_west_ajuraan,Jubaland,Jubaland,historical region
+d_west_bando,Tokyo,Tokyo,main town
+d_west_darfur,Dar Masalit,Western Darfur,sultanate 1901; part of unit 1929
+d_west_franconia,Hesse-Darmstadt,Hesse,unit
+d_west_sanindo,Shimane,Shimane,unit
+d_west_sanyodo,Hiroshima,Hiroshima,main town
+d_western_sayan,Western Sayan,Western Sayan,mountain region
+d_westfalen,Westphalia,Westphalia,unit
+d_wielkopolska,Posen,Poznań,unit
+d_worodugu,Séguéla,Séguéla,main town
+d_wuli,Gambia,Gambia,unit
+d_wuxi,Western Hunan,Western Hunan,part of unit
+d_wuxin,Chungking,Chungking,main town
+d_xiangdeng,Siangyang,Siangyang,main town
+d_xiasui,Yulin,Yulin,main town
+d_xichuan,Chengtu,Chengtu,main town
+d_xigaze,Shigatse,Shigatse,main town
+d_xinan,Kweihwa,Kweisui,main town
+d_xingfeng,Fenghsien,Fenghsien,main town
+d_xingming,Shunteh,Singtai,main town
+d_xingyuan,Hanchung,Hanchung,main town
+d_xining,Sining,Sining,main town
+d_xiutu,Alashan,Alashan,historical region
+d_xiyuan,Poseh,Poseh,main town
+d_xuanshe,Southern Anhwei,Southern Anhwei,part of unit
+d_xusi,Hsuchow,Hsuchow,main town
+d_yamama,Nejd,Nejd,unit
+d_yanhai,Southern Shantung,Southern Shantung,part of unit
+d_yanmen,Wutai,Wutai,main town
+d_yanyun_yuyi,Dolonnor,Dolonnor,main town
+d_yarlung,Lhokha,Lhokha,unit
+d_yatenga,Bandiagara,Bandiagara,main town
+d_yazd,Yezd,Yazd,unit and main town
+d_yedisan,Ekaterinoslav,Dnepropetrovsk,main town
+d_yenisei_kan,Krasnoyarsk,Krasnoyarsk,main town
+d_yideng,Tingchow,Tinghsien,main town
+d_yingmo,Paoting,Paoting,main town
+d_yinsheng,Puerh,Puerh,main town
+d_yongchang,Yungchang,Paoshan,main town
+d_yongguan,Nanning,Nanning,main town
+d_yongxing,Sian,Sian,main town
+d_youzhou,Peking,Peiping,main town
+d_yukju,North Pyongan,North Heian,"unit, Japanese reading 1929"
+d_yuncao,Western Shantung,Western Shantung,part of unit
+d_yunshuo,Tatung,Tatung,main town
+d_zab,Aurès,Aurès,historical region
+d_zabulistan,Kandahar,Kandahar,unit
+d_zadoi,Dzato,Dzato,main place
+d_zaila,Berbera,Berbera,main town
+d_zammour,Zemmour,Zemmour,historical region
+d_zangke,Kweiyang,Kweiyang,main town
+d_zanskar,Zanskar,Zanskar,historical region
+d_zanzibar,Tanga,Zanzibar,main town; unit in 1929
+d_zavkhan,Uliasutai,Uliasutai,main town
+d_zelu,Luan,Changchih,main town
+d_zhaoxin,Southern Kiangsi,Southern Kiangsi,part of unit
+d_zhedong,Eastern Chekiang,Eastern Chekiang,part of unit
+d_zhenghua,Chengchow,Chengchow,main town
+d_zhetysu,Verny,Alma-Ata,main town
+d_zhexi,Hangchow,Hangchow,main town
+d_ziqing,Eastern Shantung,Eastern Shantung,part of unit
+k_abyssinia,Abyssinia,Abyssinia,historical region
+k_adal,Harar and Danakil,Harar and Danakil,historical regions
+k_africa,Tunisia,Tunisia,unit
+k_ajuraan,,Eritrea and Somaliland,units
+k_akan,Gold Coast and Ashanti,Gold Coast and Ashanti,units
+k_amdo,Kokonor,Tsinghai,unit
+k_amur,Priamur,Soviet Far East,general-government; 1929 region
+k_anatolia,Central Anatolia,,geographical region
+k_anbiya,,Western Sahara,geographical region
+k_andalusia,Andalusia,Andalusia,historical region
+k_andhra,Northern Circars,Andhra,historical region
+k_angara,Eastern Siberia,Eastern Siberia,wider region
+k_aquitaine,Aquitaine,Aquitaine,historical region
+k_aragon,Aragon and Catalonia,Aragon and Catalonia,historical regions
+k_armenia,Turkish Armenia,,period English name
+k_aynumosir,Yezo,Hokkaido,"usual atlas name 1901, unit 1929"
+k_azuma,Eastern Japan,Eastern Japan,wider region
+k_baekje,Southwestern Korea,Southwestern Chosen,wider region
+k_bale,,Ogaden,historical region
+k_balhae,Southern Manchuria,Southern Manchuria,geographical region
+k_bashkiria,Southern Urals,Southern Urals,wider region
+k_bavaria,Bavaria,Bavaria,unit
+k_bengal,Bengal,Bengal,unit
+k_bihar,Behar,Bihar,"historical region 1901, unit 1929"
+k_bjarmaland,Northern Russia,Northern Russia,wider region
+k_blemmyia,Eastern Sudan,Eastern Sudan and Aden,"part of the unit, with Aden 1929"
+k_bohemia,Austria and Bohemia,,wider region
+k_borgu,Togoland,Dahomey,unit
+k_brittany,Brittany,Brittany,"historical region, same land as the duchy"
+k_burgundy,Southeastern France,Eastern France,"wider region, with Alsace-Lorraine 1929"
+k_buryatia,Transbaikalia,Transbaikalia,wider region
+k_caspian_steppe,Caspian Steppe,Western Kazakstan,wider region
+k_castille,Castile,Castile,historical region
+k_caucasus,Caucasia,Caucasia,wider region
+k_champa,Annam,Annam,unit
+k_chenla,Laos,Laos,unit
+k_croatia,Bosnia and Croatia,,wider region
+k_cuman,Turgai and Akmolinsk,Turgai and Akmolinsk,two units
+k_cyprus,Cyprus and Malta,Cyprus and Malta,units
+k_daibei,Northern Shansi,Suiyuan,part of unit; unit in 1929
+k_dali,Yunnan,Yunnan,unit
+k_damot,Southern Ethiopia,Southern Ethiopia,geographical region
+k_darfur,,Darfur and Kordofan,units
+k_daylam,Northern Persia,Northern Persia,wider region
+k_delhi,Delhi and Agra,Delhi and Agra,main towns
+k_dongchuan,Eastern Szechwan,Eastern Szechwan,part of unit
+k_dzungaria,Dzungaria,Dzungaria,historical region
+k_east_francia,Western Germany,Western Germany,geographical region
+k_epirus,Tripoli and Albania,,unit and historical region
+k_esthonia,Esthonia and Livonia,,two units
+k_finland,Finland,,unit
+k_france,Northern France,Northern France,wider region
+k_frisia,Holland,Holland,English name of the country
+k_fujian,Fukien,Fukien,unit
+k_funan,Cambodia and Cochinchina,Cambodia and Cochinchina,units
+k_galicia-volhynia,Austrian Galicia,,unit
+k_georgia,Transcaucasia,Transcaucasia,wider region
+k_ghana,French Sudan,French Sudan,"usual atlas name 1901, unit 1929"
+k_gobi,Gobi,Gobi,geographical region
+k_goguryeo,Northern Korea,Northern Chosen,wider region
+k_gondwana,Central Provinces,Central Provinces,unit
+k_guannei,Shensi,Shensi,unit
+k_guge,Western Tibet,Western Tibet,wider region
+k_guinea,Ivory Coast and Guinea,Ivory Coast and Guinea,units
+k_gujarat,Gujarat,Gujarat,historical region
+k_gur,Northern Territories,Upper Volta,unit
+k_gurma,Dahomey and Mossi,Niger Bend,"unit and historical region 1901, geographical region 1929"
+k_gyalrong,Amdo,Amdo,historical region
+k_hausaland,,Hausaland,historical region
+k_hebei,Southern Chihli,Southern Hopeh,part of unit
+k_hedong,Shansi,Shansi,unit
+k_henan,Honan,Honan,unit
+k_hexi,Kansu,Kansu,unit
+k_hitakami,Tohoku,Tohoku,historical region
+k_huainan,Anhwei,Anhwei,unit
+k_hujung_medini,,British Malaya and Borneo,wider region
+k_hunan,Hunan,Hunan,unit
+k_hungary,Hungary,,unit
+k_igbo-benue,,Niger and Benue,geographical region
+k_italy,Northern Italy,Northern Italy,wider region
+k_jazira,Upper Mesopotamia,,geographical region
+k_jenne,Middle Niger,Middle Niger,geographical region
+k_jerusalem,Palestine and Hejaz,,historical regions
+k_jiangdong,Kiangnan,Kiangnan,historical region
+k_jiangxi,Kiangsi,Kiangsi,unit
+k_kamarupa,Assam,Assam,unit
+k_kanem,,Bornu and Gombe,historical region and main town
+k_karnata,Karnatak,Karnatak,historical region
+k_kashmir,Jammu and Kashmir,Jammu and Kashmir,unit
+k_khakassia,Upper Yenisei,Upper Yenisei,river region
+k_kham,Kham,Kham,historical region
+k_khitan,Inner Mongolia,Inner Mongolia,unit; geographical region
+k_khorasan,Khorasan,Khorasan,unit
+k_khotan,Eastern Turkestan,Eastern Turkestan,historical region
+k_kipchak,Upper Irtysh,Eastern Kazakstan,river region; 1929 wider region
+k_kong,Upper Ivory Coast,Upper Ivory Coast,part of the unit
+k_kosala,Oudh,Oudh,historical region
+k_kuizhou,Upper Yangtze,Upper Yangtze,geographical region
+k_lanka,Ceylon,Ceylon,unit
+k_leon,Leon and Asturias,Leon and Asturias,historical regions
+k_liangzhe,Chekiang,Chekiang,unit
+k_lingnan,Kwangtung,Kwangtung,unit
+k_lingxi,Kwangsi,Kwangsi,unit
+k_lithuania,Lithuania and Courland,,historical regions
+k_liuqiu,Formosa,Formosa,usual atlas name of the island
+k_luzhen,Lower Sungari,Lower Sungari,geographical region
+k_maghreb,,Morocco,unit
+k_maharastra,Deccan,Deccan,historical region
+k_makran,Baluchistan,Baluchistan,historical region
+k_malayadvipa,Sumatra,Sumatra,island
+k_mali,Upper Niger,Upper Niger,geographical region
+k_maluku,Moluccas and Timor,Moluccas and Timor,island groups
+k_malwa,Central India,Central India,group of units
+k_maryul,Ladakh and Baltistan,Ladakh and Baltistan,historical regions
+k_mesopotamia,Turkish Arabia,,period English name
+k_mordvinia,Central Black Earth,Central Black Earth,wider region; 1929 unit
+k_naimania,Western Mongolia,Western Mongolia,geographical region
+k_navarra,Navarre and Biscay,Navarre and Biscay,historical regions
+k_nikaea,Western Anatolia,,geographical region
+k_novgorod,Novgorod and Pskov,Leningrad,two units; 1929 unit
+k_nubia,Sudan,Sudan,unit
+k_ob,Western Siberia,Western Siberia,wider region
+k_oghuz_il,Transcaspia,Ustyurt,unit; 1929 plateau region
+k_opolye,Central Russia,Central Russia,wider region
+k_orissa,Orissa,Orissa,historical region
+k_otuken,Central Mongolia,Central Mongolia,geographical region
+k_pagan,Burma,Burma,unit
+k_permia,Perm and Vyatka,Perm and Vyatka,two units
+k_persia,Central and South Persia,Central and South Persia,wider region
+k_poland,Silesia and Posen,,units
+k_pomerania,Prussia,Prussia,state
+k_pontic_steppe,New Russia,Southern Ukraine,historical region; 1929 wider region
+k_pontus,Northern Anatolia,,geographical region
+k_punjab,Punjab,Punjab,unit
+k_qara_dala,Ishim Steppe,Northern Kazakstan,steppe region; 1929 wider region
+k_qianzhong,Kweichow,Kweichow,unit
+k_qingxu,Shantung,Shantung,unit
+k_rajputana,Rajputana,Rajputana,group of units
+k_raole,Jehol,Jehol,main town; unit in 1929
+k_romagna,Central Italy,Central Italy,wider region
+k_ruthenia,Little Russia,Ukraine,historical region; 1929 unit
+k_ruucuu,Luchu,Ryukyu,usual atlas name of the islands
+k_sahara,,Central Sahara,geographical region
+k_sao,Chad,Chad,unit
+k_sapmi,Lapland,,historical region
+k_sardinia,Sardinia,Sardinia,"historical region, same land as the duchy"
+k_saryarka,Kirghiz Steppe,Central Kazakstan,steppe region; 1929 wider region
+k_saxony,Lower Saxony,Lower Saxony,historical region
+k_shannan,Hupeh,Hupeh,unit
+k_shiwei,Heilungkiang,Heilungkiang,unit
+k_sibir,Middle Irtysh,Middle Irtysh,river region
+k_sicily,Southern Italy,Southern Italy,wider region
+k_silla,Eastern Korea,Eastern Chosen,wider region
+k_sindh,Sind,Sind,historical region
+k_songhay,Songhai,Niger,"historical region 1901, unit 1929"
+k_sorbia,Saxony,Saxony,unit
+k_spanish_galicia,Galicia,Galicia,"historical region, same land as the duchy"
+k_sulawesi,Celebes,Celebes,island
+k_syr_darya,Turkestan,Southern Kazakstan,general-government; 1929 wider region
+k_syria,Syria,,historical region
+k_tahert,Algeria,Algeria,unit
+k_takrur,Senegal,Senegal,unit
+k_tamilakam,Madras,Madras,unit
+k_tanjungnagara,Dutch Borneo,Dutch Borneo,colonial name
+k_telingana,Telingana,Telingana,historical region
+k_thessalonika,Rumelia,,historical region
+k_transoxiana,,Soviet Central Asia,wider region
+k_tsang,Tsang,Tsang,unit
+k_tsukushi,Kiushiu,Kyushu,"geographical region, spelling of the date"
+k_tuva,Tannu Uriankhai,,unit
+k_u,Central Tibet,Central Tibet,wider region
+k_valencia,Valencia and Murcia,Valencia and Murcia,historical regions
+k_venice,Venetia,Venetia,historical region
+k_viet,Tonkin,Tonkin,unit
+k_volga_bulgaria,Middle Volga,Middle Volga,wider region
+k_white_rus,White Russia,White Russia,historical region
+k_xia,Ordos and Alashan,Ningsia,historical regions; unit in 1929
+k_xichuan,Western Szechwan,Western Szechwan,part of unit
+k_xingyuan,Northern Szechwan,Northern Szechwan,part of unit
+k_yamato,Western Japan,Western Japan,wider region
+k_yavakadvipa,Java,Java,island
+k_yemen,Aden and Somaliland,,units
+k_yorubaland,Nigeria,Yorubaland,"group of units 1901, historical region 1929"
+k_youji,Chihli,Hopeh,unit
+k_yugra,Trans-Urals,Trans-Urals,wider region
+k_zanj,British East Africa,Kenya,unit
+k_zhetysu,Semirechye,Semirechye,unit; historical region

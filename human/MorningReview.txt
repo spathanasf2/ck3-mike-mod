@@ -1,4 +1,37 @@
-﻿0.1.33   •   The government runs its own business.
+﻿0.1.34   •   The real borders of 1901 and 1929.
+
+What changed since 0.1.33
+
+• Every county follows its real government on each date. About twenty
+  missing states are on the map, with their own rulers.
+• De jure wars are possible only where a government truly claimed the land.
+• Counties, duchies and kingdoms have the names of the time.
+• Parliament is unchanged and on hold.
+
+START HERE   •   New games in both years, no earlier saves needed
+
+Choose 0.1.34 - Choose a Character in releases\Compare. Use a new save name.
+
+1   Does the map look right?
+    Open 1901, then 1929, in the realms map mode. Look first at the part of
+    the world you know best. Compare with human\maps.
+
+2   Do the names read well?
+    Names follow the English atlases of the time. Tell us about any that
+    look wrong, and about any medieval name still on the map.
+
+3   Are the right quarrels open?
+    Play Hungary, Lithuania or Persia in 1929 and look at Declare War. You
+    should see a de jure case for the land each really claimed.
+
+4   Do the disputes that we left out matter?
+    MapReport.txt lists them. Alsace in 1901 and South Tyrol in 1929 are
+    there, because no government claimed them on those dates.
+
+@@RESULTS@@
+
+Earlier checkpoint
+0.1.33   •   The government runs its own business.
 
 What changed since 0.1.32
 

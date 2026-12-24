@@ -1,0 +1,13 @@
+﻿# CK3 hands a claim to every grandchild of a crowned head, and some medieval
+# pretenders in the old records never died. Kings would go to war over both.
+w20c_clear_old_claims_effect = {
+	every_living_character = {
+		limit = { any_claim = { count >= 1 } }
+		save_temporary_scope_as = w20c_claimant
+		every_claim = {
+			limit = { w20c_living_claim_trigger = no }
+			save_temporary_scope_as = w20c_old_claim
+			scope:w20c_claimant = { remove_claim = scope:w20c_old_claim }
+		}
+	}
+}

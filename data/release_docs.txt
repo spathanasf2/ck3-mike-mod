@@ -15,6 +15,7 @@ Events.txt
 GovernmentBusiness.txt
 HabsburgRomanovFamilies.txt
 MapChanges.txt
+MapReport.txt
 IncomingFamilies.txt
 LabourMinistry.txt
 LocalHiring.txt

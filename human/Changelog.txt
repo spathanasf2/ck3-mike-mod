@@ -1,5 +1,31 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.34 — 24 December 2026
+
+The map of 1901 and 1929
+- Every one of the 3,549 counties was checked for both dates: its name, its
+  government and its province. 744 now change state between the starts.
+- States that were missing are on the map: Montenegro, Crete, Tibet, Nepal,
+  Bhutan, Bukhara, Khiva, Jabal Shammar, Kuwait, Qatar, Bahrain, Oman, the
+  Trucial Coast, Liberia, Sokoto, Bornu, Wadai and Darfur in 1901. Danzig,
+  the Saar, Palestine, Transjordan, Asir and Mongolia join them in 1929.
+- Austria-Hungary, the Ottoman Empire, the Netherlands with the Indies, and
+  Korea are whole. Medieval realms such as Pontus, Galicia-Volhynia, Damot
+  and Jazira are gone.
+- 81 historical rulers were added, from Nikola of Montenegro to the
+  thirteenth Dalai Lama. Estimated dates are marked in data/map/people.csv.
+- Counties, duchies and kingdoms carry the names of the date: Lemberg in
+  1901 and Lwow in 1929, Christiania and then Oslo.
+
+De jure land and disputes
+- De jure land follows the real states. A government has a de jure case only
+  for land that it truly claimed on the start date. See MapReport.txt for all
+  of them, and for the claims that were left out and why.
+- Medieval pretenders and royal cousins lose their claims at the start.
+  Families keep a claim to their own crown. So do the Habsburgs and the
+  Qajars in 1929.
+- In Ireland, Oriel is with Northern Ireland, where most of it lay.
+
 0.1.33 — 24 December 2026
 
 The government

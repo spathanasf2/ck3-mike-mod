@@ -3,7 +3,7 @@
 CK3 conversion for 1 January 1901 and 1 January 1929. This checkout targets
 CK3 1.21.2 with Roads to Power. Add Silk & Silver for Assembly laws and decrees.
 
-For **0.1.33**, choose **New Game → 1929 → Westminster**. Start with
+For **0.1.34**, choose **New Game → 1929 → Westminster**. Start with
 [the short playtest](human/MorningReview.txt).
 On **Families**, switch between Roads, Supply and Confidence to
 read commitments under each portrait. Use [a hook to secure a family vote](human/Pressure.txt), start
@@ -119,7 +119,19 @@ python -m tools.bill_reload --game "$game"
 python -m tools.bill_reload --game "$game" --after-vote
 python -m tools.bill_reload --game "$game" --majority --after-vote
 python -m tools.continuity --game "$game" --first-day
+python -m tools.map_probe --game "$game" --year 1901
+python -m tools.map_probe --game "$game" --year 1929
 python -m tools.continuity --game "$game"
+```
+
+The map is generated. `data/map/counties.csv` says who governed each county on
+both dates, and the dispute tables in `data/map/review` hold the sources. After
+an edit there, rebuild the title history and check it.
+
+```powershell
+python -m tools.realms --write
+python -m tools.map_check
+python -m tools.map_report
 ```
 
 One command runs that whole list, several at a time when memory allows.
