@@ -579,7 +579,7 @@ class Realms:
                     self.liege[c] = above
         # Someone with two provinces answers to one lord, and so do his church and guild.
         first = {}
-        for n in sorted(self.plan.nodes, key=lambda n: (n.rank, n.owner, n.slug)):
+        for n in sorted(self.plan.nodes, key=lambda n: (n.rank, n.title, n.owner)):
             if not n.ruler or n.ruler == self.rulers[n.owner] or n.rank == 4:
                 continue
             main = first.setdefault(n.ruler, n)
@@ -740,7 +740,7 @@ def province_seats(years):
     for y, r in years.items():
         homes = r.plan.seats(r.heads)
         first = set()
-        for n in r.plan.nodes:
+        for n in sorted(r.plan.nodes, key=lambda n: (n.rank, n.title, n.owner)):
             if n.rank < 4 and id(n) in homes and n.ruler not in first:
                 first.add(n.ruler)
                 if (n.title, y) in known:
@@ -780,8 +780,31 @@ def names(atlas, years):
     return use, text
 
 
+def accessions(years):
+    """title -> {date: holder}. The day on which a ruler really came to his crown or office."""
+    path, found = ROOT / "data/realms/accessions.csv", {}
+    if not path.is_file():
+        return found
+    with path.open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    day = lambda text: tuple(map(int, text.split(".")))
+    for row in sorted(rows, key=lambda row: (row["year"], row["place"])):
+        y, date = int(row["year"]), day(row["since"])
+        r = years[y]
+        places = {f"{n.owner}:{n.slug}": n.title for n in r.plan.nodes}
+        title = places.get(row["place"], "") if ":" in row["place"] else row["place"]
+        if not title or title in r.frozen or r.holder.get(title) != row["holder"] or date >= (y, 1, 1):
+            continue
+        if y == 1929 and date <= (1901, 1, 1):      # he was there in 1901 already
+            continue
+        found.setdefault(title, {})[".".join(map(str, date))] = row["holder"]
+    return found
+
+
 def render(atlas, years, text):
     use, words = names(atlas, years)
+    since = accessions(years)
+    day = lambda text: tuple(map(int, text.split(".")))
     out, last = [], 0
     pattern = re.compile(r"^([hekdcb]_\S+) = \{\n(.*?)^\}\n", re.M | re.S)
     for m in pattern.finditer(text):
@@ -813,7 +836,7 @@ def render(atlas, years, text):
             continue
         body = []
         dated = dict(re.findall(r"^\t(\d+\.\d+\.\d+) = \{\n(.*?)^\t\}\n", m[2], re.M | re.S))
-        if set(dated) != {"1901.1.1", "1929.1.1"}:
+        if not {"1901.1.1", "1929.1.1"} <= set(dated):
             raise ValueError(f"{key}: unexpected dates")
         for y in YEARS:
             r, fields = years[y], {}
@@ -829,6 +852,9 @@ def render(atlas, years, text):
                     fields["de_jure_liege"] = r.dejure.get(key) or "0"
                 if key in use[y]:
                     fields["name"] = use[y][key]
+            for date, holder in sorted(since.get(key, {}).items(), key=lambda x: day(x[0])):
+                if (day(date) < (1901, 1, 1)) == (y == 1901):
+                    body.append(f"\t{date} = {{\n\t\tholder = {holder}\n\t}}\n")
             body.append(f"\t{y}.1.1 = {{\n{record(dated[f'{y}.1.1'], fields)}\t}}\n")
         out += [text[last:m.start()], f"{key} = {{\n{''.join(body)}}}\n"]
         last = m.end()

@@ -46,7 +46,7 @@ w20c_house_succession_law = {
 	succession = {
 		order_of_succession = election
 		election_type = w20c_house_election
-		gender_law = male_only
+		gender_law = equal
 	}
 	flag = elective_succession_law
 	ai_will_do = { value = 0 }

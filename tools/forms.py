@@ -5,6 +5,7 @@ data/map/forms.csv gives every state its name and form. A row without a realm
 word is a name that stands alone, like the Ottoman Empire. The law changes
 nothing else.
 """
+import re
 from collections import defaultdict
 
 LAWS = "common/laws/04_w20c_state_forms.txt"
@@ -49,8 +50,13 @@ def generate(rows, slug):
                       "\tflavourization_rules = {\n\t\ttop_liege = no\n\t\tignore_top_liege_government = yes\n\t}\n}\n")
             name = f"{key}_{tier}"
             script += [f"{name}_ruler = {{\n\ttype = character\n\tgender = male\n\tspecial = holder\n" + common,
-                       f"{name}_lady = {{\n\ttype = character\n\tgender = female\n\tspecial = holder\n" + common]
+                       f"{name}_lady = {{\n\ttype = character\n\tgender = female\n\tspecial = holder\n"
+                       + (common.replace("\t\ttop_liege", "\t\tonly_holder = yes\n\t\ttop_liege") if lady == ruler else common)]
             words.update({f"{name}_ruler": ruler, f"{name}_lady": lady})
+            if lady == ruler:       # a president's wife is not a president
+                script.append(f"{name}_wife = {{\n\ttype = character\n\tgender = female\n\tspecial = holder\n"
+                              + common.replace("priority = 600", "priority = 599"))
+                words[f"{name}_wife"] = "Lady" if re.search("Governor|Commissioner|Viceroy|Lieutenant|Resident|Agent", ruler) else "Madame"
             if realm:
                 script.append(f"{name}_realm = {{\n\ttype = title\n" + common)
                 words[f"{name}_realm"] = realm

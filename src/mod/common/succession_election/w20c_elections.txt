@@ -30,6 +30,10 @@ w20c_office_election = {
 			trigger_if = {
 				limit = { NOT = { this = scope:holder } }
 				NOT = { is_close_family_of = scope:holder }
+				OR = {
+					is_male = yes
+					has_claim_on = scope:title
+				}
 			}
 		}
 	}
@@ -63,7 +67,6 @@ w20c_house_election = {
 			w20c_named = { type = title_claimants }
 		}
 		limit = {
-			is_male = yes
 			is_imprisoned = no
 			is_incapable = no
 			NOT = { this = scope:holder }
@@ -72,7 +75,10 @@ w20c_house_election = {
 				has_character_flag = w20c_candidate_2
 				has_character_flag = w20c_candidate_3
 				has_character_flag = w20c_candidate_4
-				dynasty ?= scope:holder.dynasty
+				AND = {
+					is_male = yes
+					dynasty ?= scope:holder.dynasty
+				}
 			}
 		}
 	}

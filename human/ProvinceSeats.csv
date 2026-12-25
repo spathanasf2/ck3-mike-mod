@@ -80,7 +80,7 @@ d_courland,c_mezotne,
 d_crimea,,c_perekop
 d_croatia,c_gacka,
 d_cyprus,c_nicosia,c_nicosia
-d_cyrenaica,c_barqa,
+d_cyrenaica,c_barqa,c_barqa
 d_dadhipadra,c_dhara,c_dhara
 d_dagomba,c_gonja,c_gonja
 d_dahlaks,c_serae,c_serae
@@ -146,7 +146,6 @@ d_ibadan,c_ibadan,c_ibadan
 d_iceland,c_vestisland,
 d_ife,c_ife,c_ife
 d_igboland,,c_igbo
-d_ili-alatau,c_iliq,
 d_isfahan,c_isfahan,
 d_istria,c_aquileia,
 d_itil,,c_ukek
@@ -275,7 +274,7 @@ d_savalu,,c_ewe
 d_savo,,c_pielinen
 d_sebasteia,c_sebasteia,
 d_sennar,,c_sennar
-d_sharka,,c_dara
+d_sharka,c_sidamo,c_dara
 d_shirvan,c_shirvan,c_shirvan
 d_shuofang,,c_huaiyuan
 d_sibir,c_tobol,
@@ -293,7 +292,6 @@ d_strymon,,c_mosynopolis
 d_sukhothai,c_phetchabun,
 d_svealand,,c_aland
 d_swabia,c_grunningen,c_grunningen
-d_syrte,,c_tripolitana
 d_tafilalt,c_tudgha,
 d_talas_alatau,,c_balashagun
 d_tana,c_tana,
@@ -356,7 +354,6 @@ d_w20c_hamburg,c_hamburg,c_hamburg
 d_w20c_hanover,c_hannover,c_hannover
 d_w20c_harar,c_harar,
 d_w20c_igala,c_igala,c_igala
-d_w20c_jibat_mecha,c_damot,
 d_w20c_jimma,c_innarya,c_innarya
 d_w20c_johor,c_MAL_gelanggi,c_MAL_gelanggi
 d_w20c_kababish,,c_wadi_el-milk
@@ -393,7 +390,6 @@ d_w20c_muri,,c_kwararafa
 d_w20c_namur,c_namur,c_namur
 d_w20c_nan,c_nan_asia,
 d_w20c_nawanagar,,c_dvaraka
-d_w20c_nishapur,c_nishapur,
 d_w20c_north_brabant,c_taxandria,c_taxandria
 d_w20c_northern_ireland,,c_oriel
 d_w20c_northern_nigeria,,c_kaduna
@@ -522,6 +518,7 @@ k_malayadvipa,c_JAV_sunda,c_JAV_sunda
 k_malwa,c_sarangpur,c_sarangpur
 k_mesopotamia,c_baghdad,
 k_mordvinia,,c_saratov
+k_naimania,c_uliastai,
 k_nubia,c_alodia,c_alodia
 k_ob,,c_ob
 k_persia,c_tustar,c_shiraz
@@ -538,6 +535,7 @@ k_tahert,c_algier,c_algier
 k_transoxiana,,c_samarkand
 k_volga_bulgaria,,c_nizhny_novgorod
 k_w20c_aden,,c_mandab
+k_w20c_fars,c_shiraz,
 k_w20c_harar,,c_harar
 k_w20c_indochina,,c_thang_long
 k_w20c_kerman,,c_kirman

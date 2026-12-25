@@ -1,0 +1,91 @@
+"""Crowns and offices must pass as they did, and pacts must bind the right states."""
+import re
+import unittest
+
+from tools import realms, succession
+from tools.script import blocks, read
+
+
+class SuccessionTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.years = realms.build()[1]
+        cls.rules = succession.rules(cls.years)
+        cls.pacts = succession.table("pacts.csv")
+
+    def test_files_are_in_step_with_the_tables(self):
+        for path, text in succession.outputs(self.years).items():
+            self.assertEqual(text, read(path), f"Run python -m tools.succession --write ({path.name})")
+
+    def test_every_state_and_province_has_a_rule(self):
+        for y, r in self.years.items():
+            for title in r.top.values():
+                if title not in succession.PARKED:
+                    self.assertIn((title, y), self.rules)
+        self.assertGreater(len(self.rules), 1200)
+
+    def test_presidents_are_elected_and_never_followed_by_family(self):
+        for title, year in (("e_france", 1901), ("e_france", 1929), ("e_germany", 1929), ("k_poland", 1929), ("k_switzerland", 1901)):
+            kind, term, heirs = self.rules[title, year]
+            self.assertEqual("office", kind)
+            self.assertTrue(term and heirs)
+        self.assertIn("NOT = { is_close_family_of = scope:holder }", succession.ELECTION)
+        self.assertNotIn(("e_france", 1901), succession.AGAIN)
+
+    def test_monarchies_follow_their_own_house(self):
+        for title, year, kind in (("e_russia", 1901, "men"), ("e_anatolia", 1901, "eldest"), ("e_nusantara", 1929, "any"),
+                                  ("e_carpathia", 1901, "house"), ("k_arabia", 1929, "house"), ("e_tibet", 1901, "reborn")):
+            self.assertEqual(kind, self.rules[title, year][0], (title, year))
+
+    def test_a_term_uses_the_group_that_ck3_counts(self):
+        laws = dict(blocks(read(succession.LAWS)))
+        for n in succession.TERMS:
+            self.assertIn("republic_assembly_term_length_laws", laws[f"w20c_term_{n}"])
+        self.assertIn("use_term_length = yes", laws["w20c_office_succession_law"])
+
+    def test_the_great_alliances(self):
+        bound = {(r["year"], *sorted((r["title_a"], r["title_b"]))) for r in self.pacts if r["kind"] == "alliance"}
+        for pact in (("1901", "e_carpathia", "e_germany"), ("1901", "e_germany", "e_italy"), ("1901", "e_france", "e_russia"),
+                     ("1929", "e_france", "k_poland"), ("1929", "k_bohemia", "k_serbia"), ("1929", "k_dacia", "k_serbia"),
+                     ("1929", "e_italy", "k_albania")):
+            self.assertIn(pact, bound)
+        self.assertNotIn(("1901", "e_britannia", "e_france"), bound)
+        self.assertNotIn(("1929", "e_france", "e_russia"), bound)
+
+    def test_every_pact_has_a_source_and_was_in_force(self):
+        states = {str(y): set(r.top.values()) | succession.PARKED for y, r in self.years.items()}
+        for r in self.pacts:
+            self.assertTrue(r["source"].startswith("http"), r["name"])
+            self.assertLessEqual({r["title_a"], r["title_b"]}, states[r["year"]], r["name"])
+            if r["signed"]:
+                self.assertLess(tuple(map(int, r["signed"].split("."))), (int(r["year"]), 1, 1), r["name"])
+
+    def test_capitals(self):
+        text = read(succession.EFFECTS)
+        early, late = text[text.index("w20c_capitals_effect"):].split("game_start_date = 1929.1.1")
+        for part, title, county in ((early, "e_germany", "c_berlin"), (late, "k_anatolia", "c_galatia"), (early, "e_anatolia", "c_byzantion"),
+                                    (early, "k_norway", "c_vingulmork"), (late, "e_russia", "c_moskva"), (early, "e_russia", "c_vodi")):
+            self.assertRegex(part, rf"title:{title} = \{{ set_capital_county = title:{re.escape(county)} \}}")
+
+    def test_rulers_reign_since_their_real_accession(self):
+        titles = dict(blocks(read(realms.TITLES)))
+        for title, date in (("e_germany", "1888.6.15"), ("e_russia", "1894.11.1"), ("e_anatolia", "1876.8.31"),
+                            ("e_france", "1899.2.18"), ("e_italy", "1900.7.29"), ("k_hungary", "1920.3.1")):
+            self.assertIn(date, dict(blocks(titles[title])), title)
+        since = realms.accessions(self.years)
+        self.assertGreater(len(since), 500)
+
+    def test_medieval_realms_cannot_be_founded(self):
+        closed = dict(blocks(read(realms.MOD / "common/decisions/zz_w20c_medieval_decisions.txt")))
+        self.assertIn("restore_holy_roman_empire_decision", closed)
+        self.assertTrue(all("is_shown = { always = no }" in body for body in closed.values()))
+        for kept in ("unite_the_southern_slavs_decision", "found_kingdom_of_albania_decision", "create_israel_kingdom_decision"):
+            self.assertNotIn(kept, closed)
+
+    def test_only_men_and_named_candidates_stand_for_office(self):
+        self.assertIn("has_claim_on = scope:title", succession.ELECTION)
+        self.assertIn("is_male = yes", succession.POOL)
+
+
+if __name__ == "__main__":
+    unittest.main()

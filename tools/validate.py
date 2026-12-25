@@ -51,13 +51,18 @@ def version(mod: Path) -> str:
 
 def dated_titles(records, errors):
     result = {y: {} for y in YEARS}
+    reigns = []
     for key, body in records.items():
         if not re.match(r"^[hekdcb]_", key):
             errors.append(f"Unrecognized title key {key}")
             continue
         for stamp, entry in blocks(body):
             if stamp not in ("1901.1.1", "1929.1.1"):
-                errors.append(f"{key}: unexpected history date {stamp}")
+                # An earlier date only says since when the ruler of the start has been there.
+                if not re.fullmatch(r"\s*holder\s*=\s*1300\d{6}\s*", entry) or tuple(map(int, stamp.split("."))) > (1929, 1, 1):
+                    errors.append(f"{key}: unexpected history date {stamp}")
+                else:
+                    reigns.append((key, stamp, scalar(entry, "holder")))
                 continue
             year = int(stamp[:4])
             if key in result[year]:
@@ -82,6 +87,10 @@ def dated_titles(records, errors):
             result[year][key] = fields
         if not key.startswith("c_nf_w20c_") and any(key not in result[y] for y in YEARS):
             errors.append(f"{key} needs both starts")
+    for key, stamp, holder in reigns:
+        start = 1901 if tuple(map(int, stamp.split("."))) < (1901, 1, 1) else 1929
+        if result[start].get(key, {}).get("holder") != holder:
+            errors.append(f"{key}: {holder} reigns since {stamp} but does not hold it in {start}")
     return result
 
 

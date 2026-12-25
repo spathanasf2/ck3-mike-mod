@@ -29,6 +29,8 @@ AGAIN = {("e_germany", 1929), ("k_austria", 1929), ("k_bohemia", 1929), ("k_finl
          ("e_russia", 1929), ("h_china", 1929), ("e_mongolia", 1929), ("k_tuva", 1929), ("k_bavaria", 1929),
          ("k_swabia", 1929), ("k_syria", 1929), ("k_hungary", 1929)}
 PARKED = {"e_britannia", "k_ireland"}      # their constitutions are written elsewhere
+# The holder at the start who did not stand again when his term ended, though his successors could.
+RETIRING = {("k_finland", 1929), ("k_esthonia", 1929), ("k_livonia", 1929)}
 RULING = {"1300000070"}                    # Franz Ferdinand holds the title of his family
 OFFICE = {"presidential", "party", "dictatorship", "council", "regency", "appointed"}
 TERMS = (1, 2, 3, 4, 5, 6, 7)
@@ -61,22 +63,22 @@ def rule(law, women):
 
 
 def lineage():
-    """Fathers of everyone in the mod's own history files."""
+    """Parents of everyone in the mod's own history files."""
     from .build import PEOPLE
     from .script import blocks, read, scalar
     fathers = {}
     for path in PEOPLE:
         for key, body in blocks(read(MOD / path)):
             if key.startswith("13"):
-                fathers[key] = scalar(body, "father")
+                fathers[key] = scalar(body, "father"), scalar(body, "mother")
     return fathers
 
 
 def near(heir, ruler, fathers):
     """Will CK3's own inheritance find him: a son, grandson, brother or nephew?"""
-    up = lambda x: fathers.get(x, "")
-    line = [ruler, up(ruler)]
-    return any(a and a in line for a in (up(heir), up(up(heir))))
+    up = lambda x: fathers.get(x, ("", ""))
+    line = {ruler, *up(ruler)} - {""}
+    return any(a in line for a in (*up(heir), *up(up(heir)[0]), *up(up(heir)[1])))
 
 
 def rules(years):
@@ -122,7 +124,7 @@ LAW = """{key} = {{
 BODIES = {
     "men": "\t\torder_of_succession = inheritance\n\t\ttraversal_order = children\n\t\trank = oldest\n\t\ttitle_division = single_heir\n\t\tgender_law = male_only\n",
     "any": "\t\torder_of_succession = inheritance\n\t\ttraversal_order = children\n\t\trank = oldest\n\t\ttitle_division = single_heir\n\t\tgender_law = male_preference\n",
-    "house": "\t\torder_of_succession = election\n\t\telection_type = w20c_house_election\n\t\tgender_law = male_only\n",
+    "house": "\t\torder_of_succession = election\n\t\telection_type = w20c_house_election\n\t\tgender_law = equal\n",
     "eldest": "\t\torder_of_succession = inheritance\n\t\ttraversal_order = dynasty_house\n\t\trank = oldest\n\t\ttitle_division = single_heir\n\t\tgender_law = male_only\n",
     "office": "\t\torder_of_succession = election\n\t\telection_type = w20c_office_election\n\t\tallow_same_successor = yes\n\t\tuse_term_length = yes\n\t\tgender_law = equal\n",
     "sent": "\t\torder_of_succession = generate\n\t\tpool_character_config = w20c_official\n",
@@ -177,6 +179,10 @@ w20c_office_election = {
 			trigger_if = {
 				limit = { NOT = { this = scope:holder } }
 				NOT = { is_close_family_of = scope:holder }
+				OR = {
+					is_male = yes
+					has_claim_on = scope:title
+				}
 			}
 		}
 	}
@@ -210,7 +216,6 @@ w20c_house_election = {
 			w20c_named = { type = title_claimants }
 		}
 		limit = {
-			is_male = yes
 			is_imprisoned = no
 			is_incapable = no
 			NOT = { this = scope:holder }
@@ -219,7 +224,10 @@ w20c_house_election = {
 				has_character_flag = w20c_candidate_2
 				has_character_flag = w20c_candidate_3
 				has_character_flag = w20c_candidate_4
-				dynasty ?= scope:holder.dynasty
+				AND = {
+					is_male = yes
+					dynasty ?= scope:holder.dynasty
+				}
 			}
 		}
 	}
@@ -241,6 +249,7 @@ POOL = """# A new official comes from the government that sends him.
 w20c_official = {
 	valid_character = {
 		is_ruler = no
+		is_male = yes
 		is_adult = yes
 		is_claimant = no
 		is_betrothed = no
@@ -289,7 +298,7 @@ def effects(years):
     out.append("\t\t\t\t}\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = { scope:w20c_office = { has_variable = w20c_term } }\n"
                "\t\t\t\tswitch = {\n\t\t\t\t\ttrigger = scope:w20c_office.var:w20c_term\n")
     out += [f"\t\t\t\t\t{n} = {{ w20c_set_law = {{ LAW = w20c_term_{n} }} }}\n" for n in TERMS]
-    out.append("\t\t\t\t}\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = { scope:w20c_office = { has_variable = w20c_again } }\n"
+    out.append("\t\t\t\t}\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = {\n\t\t\t\t\tscope:w20c_office = { has_variable = w20c_again }\n\t\t\t\t\tNOT = { has_character_flag = w20c_retires }\n\t\t\t\t}\n"
                "\t\t\t\tadd_character_flag = w20c_may_run_again\n\t\t\t}\n"
                "\t\t\telse_if = {\n\t\t\t\tlimit = { has_character_flag = w20c_may_run_again }\n\t\t\t\tremove_character_flag = w20c_may_run_again\n\t\t\t}\n"
                "\t\t\t# He goes back to his family when he leaves office, and a player goes with him.\n"
@@ -308,7 +317,7 @@ def effects(years):
                "\t\t\tNOT = { any_claimant = { count >= 3 is_adult = yes is_incapable = no is_imprisoned = no NOT = { this = prev.holder } } }\n\t\t}\n"
                "\t\tsave_scope_as = w20c_office\n\t\tholder = {\n\t\t\tsave_scope_as = w20c_president\n"
                "\t\t\tordered_courtier = {\n\t\t\t\tmax = 2\n\t\t\t\tcheck_range_bounds = no\n"
-               "\t\t\t\tlimit = {\n\t\t\t\t\tis_adult = yes\n\t\t\t\t\tage < 72\n\t\t\t\t\tis_incapable = no\n\t\t\t\t\tis_imprisoned = no\n"
+               "\t\t\t\tlimit = {\n\t\t\t\t\tis_male = yes\n\t\t\t\t\tis_adult = yes\n\t\t\t\t\tage < 72\n\t\t\t\t\tis_incapable = no\n\t\t\t\t\tis_imprisoned = no\n"
                "\t\t\t\t\tNOT = { is_close_family_of = scope:w20c_president }\n\t\t\t\t\tNOT = { has_claim_on = scope:w20c_office }\n"
                "\t\t\t\t\tculture = { has_same_culture_heritage = scope:w20c_president.culture }\n\t\t\t\t}\n"
                "\t\t\t\torder_by = {\n\t\t\t\t\tvalue = prestige\n\t\t\t\t\tadd = { value = diplomacy multiply = 40 }\n\t\t\t\t}\n"
@@ -316,11 +325,12 @@ def effects(years):
                "# Title scope. A ruling family of whom history gives no heir gets a young kinsman, so that the line goes on.\n"
                "w20c_ensure_heir_effect = {\n\tif = {\n\t\tlimit = {\n\t\t\texists = holder.house\n\t\t\tOR = { var:w20c_rule ?= flag:men var:w20c_rule ?= flag:house var:w20c_rule ?= flag:any }\n"
                "\t\t\tholder = {\n\t\t\t\tis_male = yes\n\t\t\t\tage >= 20\n"
-               "\t\t\t\tNOT = { any_close_or_extended_family_member = { is_male = yes is_alive = yes dynasty = prev.dynasty } }\n\t\t\t}\n\t\t}\n"
+               "\t\t\t\tNOT = { any_close_or_extended_family_member = { is_male = yes is_alive = yes dynasty = prev.dynasty } }\n\t\t\t}\n"
+               "\t\t\tNOT = { any_claimant = { is_alive = yes OR = { has_character_flag = w20c_candidate_1 has_character_flag = w20c_candidate_2 } } }\n\t\t}\n"
                "\t\tholder = {\n\t\t\tsave_scope_as = w20c_head\n\t\t\tcreate_character = {\n\t\t\t\tlocation = scope:w20c_head.capital_province\n"
                "\t\t\t\tgender = male\n\t\t\t\tage = { 1 16 }\n\t\t\t\tculture = scope:w20c_head.culture\n\t\t\t\tfaith = scope:w20c_head.faith\n"
                "\t\t\t\tdynasty_house = scope:w20c_head.house\n\t\t\t\tfather = scope:w20c_head\n\t\t\t\tsave_scope_as = w20c_son\n\t\t\t}\n"
-               "\t\t\tadd_courtier = scope:w20c_son\n\t\t}\n\t}\n}\n\n"
+               "\t\t}\n\t}\n}\n\n"
                "w20c_office = {\n\ttitle:$TITLE$ = {\n\t\tset_variable = { name = w20c_rule value = flag:$RULE$ }\n"
                "\t\tadd_to_global_variable_list = { name = w20c_offices target = this }\n\t}\n}\n\n"
                "w20c_candidate = {\n\tcharacter:$WHO$ ?= {\n\t\tif = {\n\t\t\tlimit = { is_alive = yes }\n"
@@ -335,6 +345,8 @@ def effects(years):
             out.append(f"\t\tw20c_office = {{ TITLE = {t} RULE = {kind} }}\n")
             if term:
                 out.append(f"\t\ttitle:{t} = {{ set_variable = {{ name = w20c_term value = {term} }} }}\n")
+            if (t, y) in RETIRING:
+                out.append(f"\t\ttitle:{t}.holder = {{ add_character_flag = w20c_retires }}\n")
             if (t, y) in AGAIN:
                 out.append(f"\t\ttitle:{t} = {{ set_variable = w20c_again }}\n")
             if kind in ("office", "house"):
@@ -457,6 +469,29 @@ w20c_office_gained = {
 		scope:title = { OR = { has_variable = w20c_rule has_variable = w20c_style } }
 	}
 	effect = {
+		# An old president has had his turn. Where the office goes round every year, he may come back.
+		if = {
+			limit = {
+				scope:title = { var:w20c_rule ?= flag:office }
+				exists = scope:previous_holder
+				NOT = { scope:previous_holder = root }
+				scope:previous_holder = { is_alive = yes }
+			}
+			if = {
+				limit = { scope:title = { var:w20c_term ?= 1 } }
+				scope:previous_holder = {
+					remove_character_flag = w20c_retires
+					if = {
+						limit = { NOT = { has_claim_on = scope:title } }
+						add_unpressed_claim = scope:title
+					}
+				}
+			}
+			else_if = {
+				limit = { scope:previous_holder = { has_claim_on = scope:title } }
+				scope:previous_holder = { remove_claim = scope:title }
+			}
+		}
 		scope:title = {
 			w20c_take_office_effect = yes
 			w20c_refill_candidates_effect = yes

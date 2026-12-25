@@ -1,0 +1,504 @@
+﻿# CK3 lets rulers found medieval realms by decision. On his second day the computer's Kaiser
+# dissolved the German Empire to restore the Holy Roman Empire. These decisions belong to
+# another age and are closed. Those that suit the century stay, such as uniting the South
+# Slavs, founding Albania or Israel, or restoring Rome.
+# Small republics may not turn feudal either.
+restore_holy_roman_empire_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds" }
+	desc = restore_holy_roman_empire_decision_desc
+	selection_tooltip = restore_holy_roman_empire_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+reform_carolingian_empire_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds" }
+	desc = reform_carolingian_empire_decision_desc
+	selection_tooltip = reform_carolingian_empire_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+unify_burgundy_kingdom_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
+	desc = unify_burgundy_kingdom_decision_desc
+	selection_tooltip = unify_burgundy_kingdom_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+empower_sicilian_parliament_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+	desc = empower_sicilian_parliament_decision_desc
+	selection_tooltip = empower_sicilian_parliament_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+promote_gothic_innovations_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_misc.dds" }
+	desc = promote_gothic_innovations_decision_desc
+	selection_tooltip = promote_gothic_innovations_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+establish_norman_culture_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+	desc = establish_norman_culture_decision_desc
+	selection_tooltip = establish_norman_culture_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+establish_italo_norman_culture_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+	desc = establish_italo_norman_culture_decision_desc
+	selection_tooltip = establish_italo_norman_culture_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+establish_the_electorate_of_saxony_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
+	desc = establish_the_electorate_of_saxony_decision_desc
+	selection_tooltip = establish_the_electorate_of_saxony_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+decision_restore_carantania = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_castle_view.dds" }
+	desc = decision_restore_carantania
+	selection_tooltip = decision_restore_carantania
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+form_portugal_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
+	desc = form_portugal_decision_desc
+	selection_tooltip = form_portugal_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+form_the_kingdom_of_aragon_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
+	desc = form_the_kingdom_of_aragon_decision_desc
+	selection_tooltip = form_the_kingdom_of_aragon_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+unite_the_spanish_thrones_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
+	desc = unite_the_spanish_thrones_decision_desc
+	selection_tooltip = unite_the_spanish_thrones_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+avenge_the_battle_of_tours_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	desc = avenge_the_battle_of_tours_decision_desc
+	selection_tooltip = avenge_the_battle_of_tours_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+restore_old_vasconia_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
+	desc = restore_old_vasconia_decision_desc
+	selection_tooltip = restore_old_vasconia_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+found_kingdom_toledo_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
+	desc = found_kingdom_toledo_decision_desc
+	selection_tooltip = found_kingdom_toledo_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+merge_aquitaine_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
+	desc = merge_aquitaine_decision_desc
+	selection_tooltip = merge_aquitaine_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+found_kingdom_of_livonia_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
+	desc = found_kingdom_of_livonia_decision_desc
+	selection_tooltip = found_kingdom_of_livonia_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+promote_hungarian_settlement_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+	desc = promote_hungarian_settlement_decision_desc
+	selection_tooltip = promote_hungarian_settlement_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+launch_hungarian_migration_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	desc = launch_hungarian_migration_decision_desc
+	selection_tooltip = launch_hungarian_migration_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+revive_magyar_paganism_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds" }
+	desc = revive_magyar_paganism_decision_desc
+	selection_tooltip = revive_magyar_paganism_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+accuse_krstjani_of_heresy_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds" }
+	desc = accuse_krstjani_of_heresy_decision_desc
+	selection_tooltip = accuse_krstjani_of_heresy_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+establish_novgorodian_culture_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+	desc = establish_novgorodian_culture_decision_desc
+	selection_tooltip = establish_novgorodian_culture_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+found_capital_of_the_rus_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/fp1_decision_raise_runestone.dds" }
+	desc = found_capital_of_the_rus_decision_desc
+	selection_tooltip = found_capital_of_the_rus_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+embrace_english_culture_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+	desc = embrace_english_culture_decision_desc
+	selection_tooltip = embrace_english_culture_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+england_request_laudabiliter_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_misc.dds" }
+	desc = england_request_laudabiliter_decision_desc
+	selection_tooltip = england_request_laudabiliter_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+negotiate_the_danelaw_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
+	desc = negotiate_the_danelaw_decision_desc
+	selection_tooltip = negotiate_the_danelaw_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+formalise_the_daneland_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
+	desc = formalise_the_daneland_decision_desc
+	selection_tooltip = formalise_the_daneland_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+restore_dumnonia_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
+	desc = restore_dumnonia_decision_desc
+	selection_tooltip = restore_dumnonia_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+form_cumbria_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_castle_view.dds" }
+	desc = form_cumbria_decision_desc
+	selection_tooltip = form_cumbria_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+establish_norse_gael_culture_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+	desc = establish_norse_gael_culture_decision_desc
+	selection_tooltip = establish_norse_gael_culture_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+secure_high_kingdom_north_sea_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/fp1_decision_raise_runestone.dds" }
+	desc = secure_high_kingdom_north_sea_decision_desc
+	selection_tooltip = secure_high_kingdom_north_sea_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+elevate_mann_and_the_isles_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
+	desc = elevate_mann_and_the_isles_decision_desc
+	selection_tooltip = elevate_mann_and_the_isles_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+forge_the_jomsvikings_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/fp1_decision_forge_jomsvikings.dds" }
+	desc = forge_the_jomsvikings_decision_desc
+	selection_tooltip = forge_the_jomsvikings_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+form_rum_sultanate_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/fp3/fp3_decision_concession.dds" }
+	desc = form_rum_sultanate_decision_desc
+	selection_tooltip = form_rum_sultanate_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+create_outremer_empire_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	desc = create_outremer_empire_decision_desc
+	selection_tooltip = create_outremer_empire_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+found_empire_of_beth_nahrain_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_personal_religious.dds" }
+	desc = found_empire_of_beth_nahrain_decision
+	selection_tooltip = found_empire_of_beth_nahrain_decision
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+form_bosporan_kingdom_decision = {
+	picture = { reference = "gfx/interface/illustrations/event_scenes/ep3_medi_estate.dds" }
+	desc = form_bosporan_kingdom_decision_desc
+	selection_tooltip = form_bosporan_kingdom_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+legitimize_latin_dominion_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/ep3_decision_hold_triumph.dds" }
+	desc = legitimize_latin_dominion_decision_desc
+	selection_tooltip = legitimize_latin_dominion_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+split_roman_empire_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/ep3_decision_hold_triumph.dds" }
+	desc = split_roman_empire_decision_desc
+	selection_tooltip = split_roman_empire_decision
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+found_varangian_guard_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/ep3_decision_varangian_guard.dds" }
+	desc = found_varangian_guard_decision_desc
+	selection_tooltip = found_varangian_guard_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+become_greatest_of_khans_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	desc = become_greatest_of_khans_decision_desc
+	selection_tooltip = become_greatest_of_khans_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+mpo_become_greatest_of_khans_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/mpo_decision_great_khan.dds" }
+	desc = mpo_become_greatest_of_khans_decision_desc
+	selection_tooltip = mpo_become_greatest_of_khans_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+submit_to_the_great_khan_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/mpo_decision_great_khan.dds" }
+	desc = submit_to_the_great_khan_decision
+	selection_tooltip = submit_to_the_great_khan_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+establish_yamagate_in_samarkand_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds" }
+	desc = establish_yamagate_in_samarkand_decision_desc
+	selection_tooltip = establish_yamagate_in_samarkand_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+found_the_hanseatic_league_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/gdp_republic_trade_ships.dds" }
+	desc = found_the_hanseatic_league_decision_desc
+	selection_tooltip = found_the_hanseatic_league_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+gdp_venetian_supremacy_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/gdp_republic_trade_ships.dds" }
+	desc = gdp_venetian_supremacy_decision_desc
+	selection_tooltip = gdp_venetian_supremacy_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+form_majapahit_empire_decision = {
+	picture = { reference = "gfx/interface/illustrations/event_scenes/tgp_asia_throne_room.dds" }
+	desc = form_majapahit_empire_decision_desc
+	selection_tooltip = form_majapahit_empire_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+tgp_korea_unify_goryeo_decision = {
+	picture = { reference = "gfx/interface/illustrations/activity_splash_screens/tour_arrival_asia_welcome.dds" }
+	desc = tgp_korea_unify_goryeo_decision_desc
+	selection_tooltip = tgp_korea_unify_goryeo_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+tgp_japan_become_shogun_decision = {
+	picture = { reference = "gfx/interface/illustrations/event_story/tgp_japanese_shogunate.dds" }
+	desc = tgp_japan_become_shogun_decision_desc
+	selection_tooltip = tgp_japan_become_shogun_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}
+
+convert_to_feudalism_from_administrative_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+	desc = convert_to_feudalism_from_administrative_decision_desc
+	selection_tooltip = convert_to_feudalism_from_administrative_decision_tooltip
+	ai_check_interval = 0
+	is_shown = { always = no }
+	effect = { }
+	ai_will_do = { base = 0 }
+}

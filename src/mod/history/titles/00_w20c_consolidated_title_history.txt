@@ -199489,11 +199489,17 @@ d_BAL_amnok_jangryeong = {
 }
 
 d_BAL_anwon = {
+	1899.1.16 = {
+		holder = 1300033329
+	}
 	1901.1.1 = {
 		holder = 1300033329
 		liege = k_amur
 		de_jure_liege = k_amur
 		name = w20c_state_d_bal_anwon_1901
+	}
+	1928.10.1 = {
+		holder = 1300033365
 	}
 	1929.1.1 = {
 		holder = 1300033365
@@ -199570,6 +199576,9 @@ d_BAL_moe_su = {
 		de_jure_liege = 0
 		name = w20c_region_d_bal_moe_su_1901
 	}
+	1928.11.12 = {
+		holder = 1300033623
+	}
 	1929.1.1 = {
 		holder = 1300033623
 		liege = k_shiwei
@@ -199579,11 +199588,17 @@ d_BAL_moe_su = {
 }
 
 d_BAL_parhae = {
+	1899.9.1 = {
+		holder = 1300033587
+	}
 	1901.1.1 = {
 		holder = 1300033587
 		liege = h_china
 		de_jure_liege = k_shiwei
 		name = w20c_state_d_bal_parhae_1901
+	}
+	1924.4.1 = {
+		holder = 1300033620
 	}
 	1929.1.1 = {
 		holder = 1300033620
@@ -199624,11 +199639,17 @@ d_BAL_yeojintang = {
 }
 
 d_BOR_barune = {
+	1900.1.1 = {
+		holder = 1300033108
+	}
 	1901.1.1 = {
 		holder = 1300033108
 		liege = e_britannia
 		de_jure_liege = k_tanjungnagara
 		name = w20c_state_d_bor_barune_1901
+	}
+	1926.10.1 = {
+		holder = 1300033126
 	}
 	1929.1.1 = {
 		holder = 1300033126
@@ -199669,11 +199690,17 @@ d_BOR_nan_sarunai = {
 }
 
 d_BOR_santubong = {
+	1868.6.11 = {
+		holder = 1300032213
+	}
 	1901.1.1 = {
 		holder = 1300032213
 		liege = e_britannia
 		de_jure_liege = k_tanjungnagara
 		name = w20c_state_d_bor_santubong_1901
+	}
+	1917.5.17 = {
+		holder = 1300033127
 	}
 	1929.1.1 = {
 		holder = 1300033127
@@ -199714,6 +199741,9 @@ d_EM_onon = {
 }
 
 d_EM_wajiezi = {
+	1893.6.8 = {
+		holder = 1300033328
+	}
 	1901.1.1 = {
 		holder = 1300033328
 		liege = k_amur
@@ -199774,11 +199804,17 @@ d_IDO_lesser_sunda = {
 }
 
 d_IDO_timor = {
+	1894.5.11 = {
+		holder = 1300033483
+	}
 	1901.1.1 = {
 		holder = 1300033483
 		liege = k_portugal
 		de_jure_liege = k_portugal
 		name = w20c_state_d_ido_timor_1901
+	}
+	1928.12.22 = {
+		holder = 1300033484
 	}
 	1929.1.1 = {
 		holder = 1300033484
@@ -199819,11 +199855,17 @@ d_JAV_taruma = {
 }
 
 d_LIAO_dongjing = {
+	1899.8.28 = {
+		holder = 1300033304
+	}
 	1901.1.1 = {
 		holder = 1300033304
 		liege = e_russia
 		de_jure_liege = k_ob
 		name = w20c_state_d_liao_dongjing_1901
+	}
+	1927.12.17 = {
+		holder = 1300033645
 	}
 	1929.1.1 = {
 		holder = 1300033645
@@ -199864,11 +199906,17 @@ d_LIAO_shangjing = {
 }
 
 d_LIAO_zhongjing = {
+	1898.1.1 = {
+		holder = 1300033597
+	}
 	1901.1.1 = {
 		holder = 1300033597
 		liege = k_raole
 		de_jure_liege = k_raole
 		name = w20c_state_d_liao_zhongjing_1901
+	}
+	1926.4.5 = {
+		holder = 1300033622
 	}
 	1929.1.1 = {
 		holder = 1300033622
@@ -199879,6 +199927,9 @@ d_LIAO_zhongjing = {
 }
 
 d_MAL_langkasuka = {
+	1896.4.1 = {
+		holder = 1300033658
+	}
 	1901.1.1 = {
 		holder = 1300033658
 		liege = k_siam
@@ -199894,11 +199945,17 @@ d_MAL_langkasuka = {
 }
 
 d_MAL_pahang = {
+	1882.8.6 = {
+		holder = 1300033163
+	}
 	1901.1.1 = {
 		holder = 1300033163
 		liege = k_hujung_medini
 		de_jure_liege = k_hujung_medini
 		name = w20c_state_d_mal_pahang_1901
+	}
+	1917.6.19 = {
+		holder = 1300033195
 	}
 	1929.1.1 = {
 		holder = 1300033195
@@ -199924,6 +199981,9 @@ d_PHI_butuan = {
 }
 
 d_PHI_cagayan = {
+	1899.1.23 = {
+		holder = 1300032211
+	}
 	1901.1.1 = {
 		holder = 1300032211
 		liege = k_lusung
@@ -199999,6 +200059,9 @@ d_PHI_tondo = {
 }
 
 d_PHI_visayas = {
+	1900.5.25 = {
+		holder = 1300033650
+	}
 	1901.1.1 = {
 		holder = 1300033650
 		liege = k_lusung
@@ -200014,6 +200077,9 @@ d_PHI_visayas = {
 }
 
 d_SUM_aceh = {
+	1898.1.1 = {
+		holder = 1300032214
+	}
 	1901.1.1 = {
 		holder = 1300032214
 		liege = k_malayadvipa
@@ -200074,11 +200140,17 @@ d_SUM_palembang = {
 }
 
 d_SUM_riau = {
+	1889.1.1 = {
+		holder = 1300033468
+	}
 	1901.1.1 = {
 		holder = 1300033468
 		liege = k_malayadvipa
 		de_jure_liege = k_malayadvipa
 		name = w20c_state_d_sum_riau_1901
+	}
+	1908.4.1 = {
+		holder = 1300033469
 	}
 	1929.1.1 = {
 		holder = 1300033469
@@ -200089,11 +200161,17 @@ d_SUM_riau = {
 }
 
 d_SW_dashiweiguo = {
+	1900.12.20 = {
+		holder = 1300033588
+	}
 	1901.1.1 = {
 		holder = 1300033588
 		liege = h_china
 		de_jure_liege = k_shiwei
 		name = w20c_state_d_sw_dashiweiguo_1901
+	}
+	1928.12.31 = {
+		holder = 1300033621
 	}
 	1929.1.1 = {
 		holder = 1300033621
@@ -200224,6 +200302,9 @@ d_SuMa_konawe = {
 }
 
 d_SuMa_luwu = {
+	1898.1.1 = {
+		holder = 1300033464
+	}
 	1901.1.1 = {
 		holder = 1300033464
 		liege = k_malayadvipa
@@ -200284,11 +200365,17 @@ d_SuMa_tompotika = {
 }
 
 d_aarjetje = {
+	1900.1.1 = {
+		holder = 1300033551
+	}
 	1901.1.1 = {
 		holder = 1300033551
 		liege = k_sweden
 		de_jure_liege = k_sweden
 		name = w20c_state_d_aarjetje_1901
+	}
+	1928.1.1 = {
+		holder = 1300033555
 	}
 	1929.1.1 = {
 		holder = 1300033555
@@ -200299,11 +200386,17 @@ d_aarjetje = {
 }
 
 d_abkhazia = {
+	1898.7.31 = {
+		holder = 1300033314
+	}
 	1901.1.1 = {
 		holder = 1300033314
 		liege = k_georgia
 		de_jure_liege = k_georgia
 		name = w20c_state_d_abkhazia_1901
+	}
+	1922.2.17 = {
+		holder = 1300033374
 	}
 	1929.1.1 = {
 		holder = 1300033374
@@ -200365,6 +200458,9 @@ d_adrar = {
 		de_jure_liege = k_aquitaine
 		name = w20c_region_d_adrar_1901
 	}
+	1928.1.13 = {
+		holder = 1300033423
+	}
 	1929.1.1 = {
 		holder = 1300033423
 		liege = k_ghana
@@ -200374,6 +200470,9 @@ d_adrar = {
 }
 
 d_aegean_islands = {
+	1893.1.1 = {
+		holder = 1300033514
+	}
 	1901.1.1 = {
 		holder = 1300033514
 		liege = e_anatolia
@@ -200389,6 +200488,9 @@ d_aegean_islands = {
 }
 
 d_agder = {
+	1889.1.1 = {
+		holder = 1300033560
+	}
 	1901.1.1 = {
 		holder = 1300033560
 		liege = k_norway
@@ -200419,11 +200521,17 @@ d_air = {
 }
 
 d_ajmer = {
+	1880.9.18 = {
+		holder = 1300033134
+	}
 	1901.1.1 = {
 		holder = 1300033134
 		liege = k_rajputana
 		de_jure_liege = k_rajputana
 		name = w20c_state_d_ajmer_1901
+	}
+	1922.9.7 = {
+		holder = 1300033174
 	}
 	1929.1.1 = {
 		holder = 1300033174
@@ -200449,11 +200557,17 @@ d_akaltay = {
 }
 
 d_akara_dasarna = {
+	1868.10.30 = {
+		holder = 1300033131
+	}
 	1901.1.1 = {
 		holder = 1300033131
 		liege = k_malwa
 		de_jure_liege = k_malwa
 		name = w20c_state_d_akara_dasarna_1901
+	}
+	1926.4.29 = {
+		holder = 1300033171
 	}
 	1929.1.1 = {
 		holder = 1300033171
@@ -200513,6 +200627,9 @@ d_aksum = {
 		de_jure_liege = k_w20c_tigray
 		name = w20c_region_d_aksum_1901
 	}
+	1910.1.1 = {
+		holder = 1300033686
+	}
 	1929.1.1 = {
 		holder = 1300033686
 		liege = e_abyssinia
@@ -200527,6 +200644,9 @@ d_al-hasa = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_al_hasa_1901
+	}
+	1913.1.1 = {
+		holder = 1300033723
 	}
 	1929.1.1 = {
 		holder = 1300033723
@@ -200597,11 +200717,17 @@ d_alakol = {
 }
 
 d_alania = {
+	1896.10.31 = {
+		holder = 1300033318
+	}
 	1901.1.1 = {
 		holder = 1300033318
 		liege = k_georgia
 		de_jure_liege = k_georgia
 		name = w20c_state_d_alania_1901
+	}
+	1921.12.1 = {
+		holder = 1300033356
 	}
 	1929.1.1 = {
 		holder = 1300033356
@@ -200633,6 +200759,9 @@ d_aleppo = {
 		de_jure_liege = k_syria
 		name = w20c_region_d_aleppo_1901
 	}
+	1928.2.14 = {
+		holder = 1300031067
+	}
 	1929.1.1 = {
 		holder = 1300031067
 		liege = k_syria
@@ -200647,6 +200776,9 @@ d_alexandria = {
 		liege = k_egypt
 		de_jure_liege = k_egypt
 		name = w20c_state_d_alexandria_1901
+	}
+	1925.3.18 = {
+		holder = 1300033084
 	}
 	1929.1.1 = {
 		holder = 1300033084
@@ -200702,6 +200834,9 @@ d_alger = {
 }
 
 d_alsace = {
+	1894.1.1 = {
+		holder = 1300033198
+	}
 	1901.1.1 = {
 		holder = 1300033198
 		liege = e_germany
@@ -200723,6 +200858,9 @@ d_altaishan = {
 		de_jure_liege = 0
 		name = w20c_region_d_altaishan_1901
 	}
+	1924.1.1 = {
+		holder = 1300033363
+	}
 	1929.1.1 = {
 		holder = 1300033363
 		liege = k_ob
@@ -200732,6 +200870,9 @@ d_altaishan = {
 }
 
 d_altay = {
+	1899.10.14 = {
+		holder = 1300033591
+	}
 	1901.1.1 = {
 		holder = 1300033591
 		liege = h_china
@@ -200752,6 +200893,9 @@ d_alwa = {
 		liege = k_nubia
 		de_jure_liege = k_nubia
 		name = w20c_state_d_alwa_1901
+	}
+	1928.1.1 = {
+		holder = 1300033043
 	}
 	1929.1.1 = {
 		holder = 1300033043
@@ -200796,6 +200940,9 @@ d_amman = {
 		de_jure_liege = 0
 		name = w20c_region_d_amman_1901
 	}
+	1921.3.29 = {
+		holder = 1300000203
+	}
 	1929.1.1 = {
 		holder = 1300000203
 		liege = e_britannia
@@ -200820,6 +200967,9 @@ d_anartta = {
 }
 
 d_anatolia = {
+	1898.1.1 = {
+		holder = 1300033503
+	}
 	1901.1.1 = {
 		holder = 1300033503
 		liege = e_anatolia
@@ -200865,6 +201015,9 @@ d_angara = {
 }
 
 d_angkor = {
+	1893.12.10 = {
+		holder = 1300033656
+	}
 	1901.1.1 = {
 		holder = 1300033656
 		liege = k_siam
@@ -200901,6 +201054,9 @@ d_angria = {
 		de_jure_liege = k_saxony
 		name = w20c_state_d_angria_1901
 	}
+	1920.12.1 = {
+		holder = 1300033258
+	}
 	1929.1.1 = {
 		holder = 1300033258
 		liege = e_germany
@@ -200910,11 +201066,17 @@ d_angria = {
 }
 
 d_anhalt = {
+	1871.5.22 = {
+		holder = 1300033199
+	}
 	1901.1.1 = {
 		holder = 1300033199
 		liege = e_germany
 		de_jure_liege = k_east_francia
 		name = w20c_state_d_anhalt_1901
+	}
+	1924.11.25 = {
+		holder = 1300033256
 	}
 	1929.1.1 = {
 		holder = 1300033256
@@ -200968,6 +201130,9 @@ d_antioch = {
 }
 
 d_anupa = {
+	1894.12.14 = {
+		holder = 1300033133
+	}
 	1901.1.1 = {
 		holder = 1300033133
 		liege = k_malwa
@@ -201016,6 +201181,9 @@ d_aqtobe = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_aqtobe_1901
+	}
+	1928.5.1 = {
+		holder = 1300033352
 	}
 	1929.1.1 = {
 		holder = 1300033352
@@ -201195,6 +201363,9 @@ d_asir = {
 		de_jure_liege = 0
 		name = w20c_region_d_asir_1901
 	}
+	1924.1.1 = {
+		holder = 1300033727
+	}
 	1929.1.1 = {
 		holder = 1300033727
 		liege = k_arabia
@@ -201234,11 +201405,17 @@ d_atbasar = {
 }
 
 d_athens = {
+	1863.6.6 = {
+		holder = 1300000080
+	}
 	1901.1.1 = {
 		holder = 1300000080
 		liege = k_hellas
 		de_jure_liege = k_hellas
 		name = w20c_region_d_athens_1901
+	}
+	1926.8.24 = {
+		holder = 1300000401
 	}
 	1929.1.1 = {
 		holder = 1300000401
@@ -201262,6 +201439,9 @@ d_athonite_hermits = {
 }
 
 d_atyrau = {
+	1899.4.16 = {
+		holder = 1300033309
+	}
 	1901.1.1 = {
 		holder = 1300033309
 		liege = e_russia
@@ -201335,6 +201515,9 @@ d_azerbaijan = {
 }
 
 d_azov = {
+	1892.3.4 = {
+		holder = 1300033311
+	}
 	1901.1.1 = {
 		holder = 1300033311
 		liege = k_georgia
@@ -201451,11 +201634,17 @@ d_bahr_al_maghrib_raiders = {
 }
 
 d_bahrain = {
+	1869.12.1 = {
+		holder = 1300031002
+	}
 	1901.1.1 = {
 		holder = 1300031002
 		liege = 0
 		de_jure_liege = k_jerusalem
 		name = w20c_state_d_bahrain_1901
+	}
+	1923.5.26 = {
+		holder = 1300031003
 	}
 	1929.1.1 = {
 		holder = 1300031003
@@ -201481,11 +201670,17 @@ d_baigaluuls = {
 }
 
 d_baigaur = {
+	1900.11.1 = {
+		holder = 1300033401
+	}
 	1901.1.1 = {
 		holder = 1300033401
 		liege = k_funan
 		de_jure_liege = k_funan
 		name = w20c_state_d_baigaur_1901
+	}
+	1926.12.30 = {
+		holder = 1300033430
 	}
 	1929.1.1 = {
 		holder = 1300033430
@@ -201575,6 +201770,9 @@ d_baqlin = {
 		de_jure_liege = k_nubia
 		name = w20c_state_d_baqlin_1901
 	}
+	1926.1.1 = {
+		holder = 1300033046
+	}
 	1929.1.1 = {
 		holder = 1300033046
 		liege = k_nubia
@@ -201614,6 +201812,9 @@ d_bar = {
 }
 
 d_baraba_steppe = {
+	1900.2.15 = {
+		holder = 1300033308
+	}
 	1901.1.1 = {
 		holder = 1300033308
 		liege = e_russia
@@ -201644,6 +201845,9 @@ d_barcelona = {
 }
 
 d_bargujin_tukum = {
+	1892.5.5 = {
+		holder = 1300033327
+	}
 	1901.1.1 = {
 		holder = 1300033327
 		liege = k_angara
@@ -201674,11 +201878,17 @@ d_barsuki = {
 }
 
 d_bashkiria = {
+	1896.11.10 = {
+		holder = 1300033338
+	}
 	1901.1.1 = {
 		holder = 1300033338
 		liege = k_bashkiria
 		de_jure_liege = k_bashkiria
 		name = w20c_state_d_bashkiria_1901
+	}
+	1927.1.1 = {
+		holder = 1300033360
 	}
 	1929.1.1 = {
 		holder = 1300033360
@@ -201689,6 +201899,9 @@ d_bashkiria = {
 }
 
 d_basra = {
+	1900.1.1 = {
+		holder = 1300033495
+	}
 	1901.1.1 = {
 		holder = 1300033495
 		liege = k_mesopotamia
@@ -201704,11 +201917,17 @@ d_basra = {
 }
 
 d_bassa = {
+	1900.12.11 = {
+		holder = 1300031021
+	}
 	1901.1.1 = {
 		holder = 1300031021
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_d_bassa_1901
+	}
+	1920.1.5 = {
+		holder = 1300031022
 	}
 	1929.1.1 = {
 		holder = 1300031022
@@ -201779,6 +201998,9 @@ d_bedford = {
 }
 
 d_beja = {
+	1889.10.19 = {
+		holder = 1300000040
+	}
 	1901.1.1 = {
 		holder = 1300000040
 		liege = k_portugal
@@ -201869,6 +202091,9 @@ d_benin = {
 		de_jure_liege = k_igbo-benue
 		name = w20c_region_d_benin_1901
 	}
+	1914.7.24 = {
+		holder = 1300033072
+	}
 	1929.1.1 = {
 		holder = 1300033072
 		liege = k_igbo-benue
@@ -201923,6 +202148,9 @@ d_beshbalik = {
 }
 
 d_betpa = {
+	1890.11.15 = {
+		holder = 1300033300
+	}
 	1901.1.1 = {
 		holder = 1300033300
 		liege = k_saryarka
@@ -201943,6 +202171,9 @@ d_bhakkar = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_bhakkar_1901
+	}
+	1921.2.8 = {
+		holder = 1300033186
 	}
 	1929.1.1 = {
 		holder = 1300033186
@@ -201973,6 +202204,9 @@ d_biarmia = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_biarmia_1901
+	}
+	1927.5.1 = {
+		holder = 1300033345
 	}
 	1929.1.1 = {
 		holder = 1300033345
@@ -202069,11 +202303,17 @@ d_boeotians = {
 }
 
 d_bohemia = {
+	1896.2.13 = {
+		holder = 1300033233
+	}
 	1901.1.1 = {
 		holder = 1300033233
 		liege = e_carpathia
 		de_jure_liege = k_bohemia
 		name = w20c_state_d_bohemia_1901
+	}
+	1928.12.1 = {
+		holder = 1300033275
 	}
 	1929.1.1 = {
 		holder = 1300033275
@@ -202099,11 +202339,17 @@ d_bonde_la_ufa = {
 }
 
 d_borgu = {
+	1895.1.1 = {
+		holder = 1300033016
+	}
 	1901.1.1 = {
 		holder = 1300033016
 		liege = k_borgu
 		de_jure_liege = k_borgu
 		name = w20c_state_d_borgu_1901
+	}
+	1924.11.6 = {
+		holder = 1300033066
 	}
 	1929.1.1 = {
 		holder = 1300033066
@@ -202120,6 +202366,9 @@ d_bornu = {
 		de_jure_liege = k_guinea
 		name = w20c_state_d_bornu_1901
 	}
+	1922.1.1 = {
+		holder = 1300033062
+	}
 	1929.1.1 = {
 		holder = 1300033062
 		liege = k_igbo-benue
@@ -202129,6 +202378,9 @@ d_bornu = {
 }
 
 d_bosna = {
+	1882.8.9 = {
+		holder = 1300033239
+	}
 	1901.1.1 = {
 		holder = 1300033239
 		liege = e_carpathia
@@ -202174,11 +202426,17 @@ d_boyul = {
 }
 
 d_brabant = {
+	1900.12.16 = {
+		holder = 1300033434
+	}
 	1901.1.1 = {
 		holder = 1300033434
 		liege = k_lotharingia
 		de_jure_liege = k_lotharingia
 		name = w20c_state_d_brabant_1901
+	}
+	1923.11.8 = {
+		holder = 1300033441
 	}
 	1929.1.1 = {
 		holder = 1300033441
@@ -202204,11 +202462,17 @@ d_brittany = {
 }
 
 d_brong = {
+	1900.1.1 = {
+		holder = 1300033023
+	}
 	1901.1.1 = {
 		holder = 1300033023
 		liege = k_akan
 		de_jure_liege = k_akan
 		name = w20c_state_d_brong_1901
+	}
+	1923.1.1 = {
+		holder = 1300033074
 	}
 	1929.1.1 = {
 		holder = 1300033074
@@ -202247,11 +202511,17 @@ d_bucellaria = {
 }
 
 d_bugeac = {
+	1899.7.22 = {
+		holder = 1300033341
+	}
 	1901.1.1 = {
 		holder = 1300033341
 		liege = k_pontic_steppe
 		de_jure_liege = k_pontic_steppe
 		name = w20c_state_d_bugeac_1901
+	}
+	1928.11.10 = {
+		holder = 1300033542
 	}
 	1929.1.1 = {
 		holder = 1300033542
@@ -202292,11 +202562,17 @@ d_bukgye = {
 }
 
 d_bukovina = {
+	1897.12.16 = {
+		holder = 1300033237
+	}
 	1901.1.1 = {
 		holder = 1300033237
 		liege = e_carpathia
 		de_jure_liege = k_galicia-volhynia
 		name = w20c_state_d_bukovina_1901
+	}
+	1928.11.10 = {
+		holder = 1300033543
 	}
 	1929.1.1 = {
 		holder = 1300033543
@@ -202335,11 +202611,17 @@ d_bulls_rishabha = {
 }
 
 d_bumthang = {
+	1882.1.1 = {
+		holder = 1300031007
+	}
 	1901.1.1 = {
 		holder = 1300031007
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_d_bumthang_1901
+	}
+	1926.8.21 = {
+		holder = 1300031008
 	}
 	1929.1.1 = {
 		holder = 1300031008
@@ -202365,11 +202647,17 @@ d_burgundy = {
 }
 
 d_cairo = {
+	1892.1.7 = {
+		holder = 1300000001
+	}
 	1901.1.1 = {
 		holder = 1300000001
 		liege = k_egypt
 		de_jure_liege = k_egypt
 		name = w20c_region_d_cairo_1901
+	}
+	1917.10.9 = {
+		holder = 1300000256
 	}
 	1929.1.1 = {
 		holder = 1300000256
@@ -202498,11 +202786,17 @@ d_capua = {
 }
 
 d_carinthia = {
+	1897.12.14 = {
+		holder = 1300033229
+	}
 	1901.1.1 = {
 		holder = 1300033229
 		liege = e_carpathia
 		de_jure_liege = k_bohemia
 		name = w20c_state_d_carinthia_1901
+	}
+	1927.6.15 = {
+		holder = 1300033269
 	}
 	1929.1.1 = {
 		holder = 1300033269
@@ -203301,6 +203595,9 @@ d_chakla = {
 }
 
 d_chaldia = {
+	1892.1.1 = {
+		holder = 1300033513
+	}
 	1901.1.1 = {
 		holder = 1300033513
 		liege = k_pontus
@@ -203361,6 +203658,9 @@ d_charkliq = {
 }
 
 d_charsianon = {
+	1895.1.1 = {
+		holder = 1300033504
+	}
 	1901.1.1 = {
 		holder = 1300033504
 		liege = e_anatolia
@@ -203376,11 +203676,17 @@ d_charsianon = {
 }
 
 d_chengde = {
+	1900.7.8 = {
+		holder = 1300000132
+	}
 	1901.1.1 = {
 		holder = 1300000132
 		liege = h_china
 		de_jure_liege = k_hebei
 		name = w20c_state_d_chengde_1901
+	}
+	1928.6.26 = {
+		holder = 1300033616
 	}
 	1929.1.1 = {
 		holder = 1300033616
@@ -203391,11 +203697,17 @@ d_chengde = {
 }
 
 d_chenxu = {
+	1900.10.10 = {
+		holder = 1300033584
+	}
 	1901.1.1 = {
 		holder = 1300033584
 		liege = h_china
 		de_jure_liege = k_henan
 		name = w20c_state_d_chenxu_1901
+	}
+	1928.12.18 = {
+		holder = 1300033609
 	}
 	1929.1.1 = {
 		holder = 1300033609
@@ -203406,11 +203718,17 @@ d_chenxu = {
 }
 
 d_chera_nadu = {
+	1893.8.3 = {
+		holder = 1300033162
+	}
 	1901.1.1 = {
 		holder = 1300033162
 		liege = k_lanka
 		de_jure_liege = k_lanka
 		name = w20c_state_d_chera_nadu_1901
+	}
+	1914.12.7 = {
+		holder = 1300033179
 	}
 	1929.1.1 = {
 		holder = 1300033179
@@ -203442,6 +203760,9 @@ d_cherven_cities = {
 		de_jure_liege = 0
 		name = w20c_region_d_cherven_cities_1901
 	}
+	1928.7.9 = {
+		holder = 1300033284
+	}
 	1929.1.1 = {
 		holder = 1300033284
 		liege = k_poland
@@ -203451,11 +203772,17 @@ d_cherven_cities = {
 }
 
 d_chola_nadu = {
+	1900.12.28 = {
+		holder = 1300033091
+	}
 	1901.1.1 = {
 		holder = 1300033091
 		liege = k_bengal
 		de_jure_liege = k_bengal
 		name = w20c_state_d_chola_nadu_1901
+	}
+	1924.4.14 = {
+		holder = 1300033109
 	}
 	1929.1.1 = {
 		holder = 1300033109
@@ -203554,6 +203881,9 @@ d_cibyrrhaeot = {
 }
 
 d_cilicia = {
+	1898.1.1 = {
+		holder = 1300033505
+	}
 	1901.1.1 = {
 		holder = 1300033505
 		liege = e_anatolia
@@ -203569,11 +203899,17 @@ d_cilicia = {
 }
 
 d_ciscaucasia = {
+	1896.4.22 = {
+		holder = 1300033313
+	}
 	1901.1.1 = {
 		holder = 1300033313
 		liege = k_georgia
 		de_jure_liege = k_georgia
 		name = w20c_state_d_ciscaucasia_1901
+	}
+	1921.12.5 = {
+		holder = 1300033357
 	}
 	1929.1.1 = {
 		holder = 1300033357
@@ -204051,6 +204387,9 @@ d_corsica = {
 }
 
 d_courland = {
+	1892.1.1 = {
+		holder = 1300033305
+	}
 	1901.1.1 = {
 		holder = 1300033305
 		liege = k_esthonia
@@ -204072,6 +204411,9 @@ d_crimea = {
 		de_jure_liege = k_pontic_steppe
 		name = w20c_region_d_crimea_1901
 	}
+	1928.1.28 = {
+		holder = 1300033358
+	}
 	1929.1.1 = {
 		holder = 1300033358
 		liege = e_russia
@@ -204081,6 +204423,9 @@ d_crimea = {
 }
 
 d_croatia = {
+	1897.11.23 = {
+		holder = 1300033241
+	}
 	1901.1.1 = {
 		holder = 1300033241
 		liege = k_hungary
@@ -204124,11 +204469,17 @@ d_currezia = {
 }
 
 d_cyprus = {
+	1898.4.23 = {
+		holder = 1300033005
+	}
 	1901.1.1 = {
 		holder = 1300033005
 		liege = e_britannia
 		de_jure_liege = k_anatolia
 		name = w20c_state_d_cyprus_1901
+	}
+	1926.11.30 = {
+		holder = 1300033037
 	}
 	1929.1.1 = {
 		holder = 1300033037
@@ -204139,11 +204490,17 @@ d_cyprus = {
 }
 
 d_cyrenaica = {
+	1893.1.1 = {
+		holder = 1300033521
+	}
 	1901.1.1 = {
 		holder = 1300033521
 		liege = e_anatolia
 		de_jure_liege = k_epirus
 		name = w20c_state_d_cyrenaica_1901
+	}
+	1928.12.18 = {
+		holder = 1300000353
 	}
 	1929.1.1 = {
 		holder = 1300000353
@@ -204154,11 +204511,17 @@ d_cyrenaica = {
 }
 
 d_dadhipadra = {
+	1886.6.17 = {
+		holder = 1300033130
+	}
 	1901.1.1 = {
 		holder = 1300033130
 		liege = e_britannia
 		de_jure_liege = k_gujarat
 		name = w20c_state_d_dadhipadra_1901
+	}
+	1926.2.26 = {
+		holder = 1300033170
 	}
 	1929.1.1 = {
 		holder = 1300033170
@@ -204169,11 +204532,17 @@ d_dadhipadra = {
 }
 
 d_dagomba = {
+	1896.1.1 = {
+		holder = 1300033025
+	}
 	1901.1.1 = {
 		holder = 1300033025
 		liege = k_akan
 		de_jure_liege = k_akan
 		name = w20c_state_d_dagomba_1901
+	}
+	1912.1.1 = {
+		holder = 1300033076
 	}
 	1929.1.1 = {
 		holder = 1300033076
@@ -204199,11 +204568,17 @@ d_dahala = {
 }
 
 d_dahlaks = {
+	1897.12.16 = {
+		holder = 1300033526
+	}
 	1901.1.1 = {
 		holder = 1300033526
 		liege = e_italy
 		de_jure_liege = k_sicily
 		name = w20c_state_d_dahlaks_1901
+	}
+	1928.6.1 = {
+		holder = 1300033528
 	}
 	1929.1.1 = {
 		holder = 1300033528
@@ -204229,6 +204604,9 @@ d_dakhina_desa = {
 }
 
 d_daksina_kosala = {
+	1899.11.27 = {
+		holder = 1300033096
+	}
 	1901.1.1 = {
 		holder = 1300033096
 		liege = k_bengal
@@ -204259,6 +204637,9 @@ d_dali = {
 }
 
 d_dalir = {
+	1898.1.1 = {
+		holder = 1300033559
+	}
 	1901.1.1 = {
 		holder = 1300033559
 		liege = k_norway
@@ -204274,6 +204655,9 @@ d_dalir = {
 }
 
 d_dalmatia = {
+	1890.10.1 = {
+		holder = 1300033238
+	}
 	1901.1.1 = {
 		holder = 1300033238
 		liege = e_carpathia
@@ -204289,11 +204673,17 @@ d_dalmatia = {
 }
 
 d_damascus = {
+	1897.7.1 = {
+		holder = 1300033499
+	}
 	1901.1.1 = {
 		holder = 1300033499
 		liege = e_anatolia
 		de_jure_liege = k_jerusalem
 		name = w20c_state_d_damascus_1901
+	}
+	1927.1.1 = {
+		holder = 1300031064
 	}
 	1929.1.1 = {
 		holder = 1300031064
@@ -204309,6 +204699,9 @@ d_damot = {
 		liege = e_abyssinia
 		de_jure_liege = k_damot
 		name = w20c_state_d_damot_1901
+	}
+	1908.1.1 = {
+		holder = 1300033681
 	}
 	1929.1.1 = {
 		holder = 1300033681
@@ -204355,6 +204748,9 @@ d_darfur = {
 		de_jure_liege = k_darfur
 		name = w20c_state_d_darfur_1901
 	}
+	1928.1.1 = {
+		holder = 1300033040
+	}
 	1929.1.1 = {
 		holder = 1300033040
 		liege = k_nubia
@@ -204385,6 +204781,9 @@ d_dauria = {
 		de_jure_liege = 0
 		name = w20c_region_d_dauria_1901
 	}
+	1928.12.1 = {
+		holder = 1300033364
+	}
 	1929.1.1 = {
 		holder = 1300033364
 		liege = e_russia
@@ -204414,6 +204813,9 @@ d_daylam = {
 		liege = e_persia
 		de_jure_liege = 0
 		name = w20c_state_d_daylam_1901
+	}
+	1928.3.21 = {
+		holder = 1300033717
 	}
 	1929.1.1 = {
 		holder = 1300033717
@@ -204484,6 +204886,9 @@ d_delta = {
 }
 
 d_dendi = {
+	1900.12.20 = {
+		holder = 1300033397
+	}
 	1901.1.1 = {
 		holder = 1300033397
 		liege = k_gurma
@@ -204557,11 +204962,17 @@ d_dingjiang = {
 }
 
 d_diyarbakr = {
+	1896.1.1 = {
+		holder = 1300033508
+	}
 	1901.1.1 = {
 		holder = 1300033508
 		liege = k_pontus
 		de_jure_liege = k_pontus
 		name = w20c_state_d_diyarbakr_1901
+	}
+	1928.1.1 = {
+		holder = 1300033533
 	}
 	1929.1.1 = {
 		holder = 1300033533
@@ -204602,6 +205013,9 @@ d_diyarrabia = {
 }
 
 d_djolof = {
+	1895.11.3 = {
+		holder = 1300033407
+	}
 	1901.1.1 = {
 		holder = 1300033407
 		liege = k_gurma
@@ -204666,6 +205080,9 @@ d_dongchuan = {
 		de_jure_liege = k_dongchuan
 		name = w20c_region_d_dongchuan_1901
 	}
+	1926.1.1 = {
+		holder = 1300033628
+	}
 	1929.1.1 = {
 		holder = 1300033628
 		liege = h_china
@@ -204705,6 +205122,9 @@ d_dongji = {
 }
 
 d_duklja = {
+	1860.8.13 = {
+		holder = 1300031023
+	}
 	1901.1.1 = {
 		holder = 1300031023
 		liege = 0
@@ -204720,11 +205140,17 @@ d_duklja = {
 }
 
 d_duortnoseatnu = {
+	1889.1.1 = {
+		holder = 1300033563
+	}
 	1901.1.1 = {
 		holder = 1300033563
 		liege = k_norway
 		de_jure_liege = k_norway
 		name = w20c_state_d_duortnoseatnu_1901
+	}
+	1928.1.1 = {
+		holder = 1300033566
 	}
 	1929.1.1 = {
 		holder = 1300033566
@@ -204735,6 +205161,9 @@ d_duortnoseatnu = {
 }
 
 d_dyrrachion = {
+	1897.10.1 = {
+		holder = 1300033518
+	}
 	1901.1.1 = {
 		holder = 1300033518
 		liege = e_anatolia
@@ -205057,11 +205486,17 @@ d_emilia = {
 }
 
 d_ephese = {
+	1895.11.1 = {
+		holder = 1300032163
+	}
 	1901.1.1 = {
 		holder = 1300032163
 		liege = e_anatolia
 		de_jure_liege = k_nikaea
 		name = w20c_state_d_ephese_1901
+	}
+	1926.1.1 = {
+		holder = 1300033534
 	}
 	1929.1.1 = {
 		holder = 1300033534
@@ -205077,6 +205512,9 @@ d_epirus = {
 		liege = k_hellas
 		de_jure_liege = k_hellas
 		name = w20c_state_d_epirus_1901
+	}
+	1928.7.4 = {
+		holder = 1300033539
 	}
 	1929.1.1 = {
 		holder = 1300033539
@@ -205113,6 +205551,9 @@ d_erzerum = {
 }
 
 d_esthonia = {
+	1894.11.6 = {
+		holder = 1300033306
+	}
 	1901.1.1 = {
 		holder = 1300033306
 		liege = k_esthonia
@@ -206183,11 +206624,17 @@ d_evergetine_cenobites = {
 }
 
 d_eweland = {
+	1898.4.18 = {
+		holder = 1300033212
+	}
 	1901.1.1 = {
 		holder = 1300033212
 		liege = e_germany
 		de_jure_liege = k_east_francia
 		name = w20c_state_d_eweland_1901
+	}
+	1927.7.19 = {
+		holder = 1300033073
 	}
 	1929.1.1 = {
 		holder = 1300033073
@@ -206243,6 +206690,9 @@ d_fengxiang = {
 }
 
 d_ferghana = {
+	1898.7.16 = {
+		holder = 1300033322
+	}
 	1901.1.1 = {
 		holder = 1300033322
 		liege = k_syr_darya
@@ -206258,6 +206708,9 @@ d_ferghana = {
 }
 
 d_fes = {
+	1894.6.9 = {
+		holder = 1300000002
+	}
 	1901.1.1 = {
 		holder = 1300000002
 		liege = k_maghreb
@@ -206288,11 +206741,17 @@ d_fezzan = {
 }
 
 d_finland = {
+	1898.8.29 = {
+		holder = 1300032046
+	}
 	1901.1.1 = {
 		holder = 1300032046
 		liege = e_russia
 		de_jure_liege = k_finland
 		name = w20c_state_d_finland_1901
+	}
+	1919.1.1 = {
+		holder = 1300033381
 	}
 	1929.1.1 = {
 		holder = 1300033381
@@ -206308,6 +206767,9 @@ d_flanders = {
 		liege = k_lotharingia
 		de_jure_liege = k_lotharingia
 		name = w20c_state_d_flanders_1901
+	}
+	1918.10.22 = {
+		holder = 1300033442
 	}
 	1929.1.1 = {
 		holder = 1300033442
@@ -206370,11 +206832,17 @@ d_franciscans = {
 }
 
 d_frisia = {
+	1878.9.1 = {
+		holder = 1300033449
+	}
 	1901.1.1 = {
 		holder = 1300033449
 		liege = e_nusantara
 		de_jure_liege = k_frisia
 		name = w20c_state_d_frisia_1901
+	}
+	1909.9.1 = {
+		holder = 1300033450
 	}
 	1929.1.1 = {
 		holder = 1300033450
@@ -206400,11 +206868,17 @@ d_friuli = {
 }
 
 d_fufang = {
+	1900.9.26 = {
+		holder = 1300033581
+	}
 	1901.1.1 = {
 		holder = 1300033581
 		liege = k_guannei
 		de_jure_liege = k_guannei
 		name = w20c_state_d_fufang_1901
+	}
+	1917.1.1 = {
+		holder = 1300033615
 	}
 	1929.1.1 = {
 		holder = 1300033615
@@ -206415,11 +206889,17 @@ d_fufang = {
 }
 
 d_futa_jalon = {
+	1900.11.2 = {
+		holder = 1300033394
+	}
 	1901.1.1 = {
 		holder = 1300033394
 		liege = k_gurma
 		de_jure_liege = k_gurma
 		name = w20c_state_d_futa_jalon_1901
+	}
+	1915.10.23 = {
+		holder = 1300033418
 	}
 	1929.1.1 = {
 		holder = 1300033418
@@ -206430,11 +206910,17 @@ d_futa_jalon = {
 }
 
 d_gabes = {
+	1882.10.28 = {
+		holder = 1300032178
+	}
 	1901.1.1 = {
 		holder = 1300032178
 		liege = e_france
 		de_jure_liege = k_burgundy
 		name = w20c_state_d_gabes_1901
+	}
+	1922.7.10 = {
+		holder = 1300033411
 	}
 	1929.1.1 = {
 		holder = 1300033411
@@ -206491,6 +206977,9 @@ d_gainlho = {
 		liege = k_guannei
 		de_jure_liege = k_guannei
 		name = w20c_state_d_gainlho_1901
+	}
+	1902.1.1 = {
+		holder = 1300033636
 	}
 	1929.1.1 = {
 		holder = 1300033636
@@ -206580,6 +207069,9 @@ d_gansu = {
 		de_jure_liege = k_guannei
 		name = w20c_region_d_gansu_1901
 	}
+	1927.6.25 = {
+		holder = 1300033611
+	}
 	1929.1.1 = {
 		holder = 1300033611
 		liege = k_guannei
@@ -206640,6 +207132,9 @@ d_gauda = {
 		de_jure_liege = 0
 		name = w20c_region_d_gauda_1901
 	}
+	1927.3.28 = {
+		holder = 1300033111
+	}
 	1929.1.1 = {
 		holder = 1300033111
 		liege = k_bengal
@@ -206662,11 +207157,17 @@ d_gayomarthianism = {
 }
 
 d_gelre = {
+	1880.6.1 = {
+		holder = 1300033457
+	}
 	1901.1.1 = {
 		holder = 1300033457
 		liege = e_nusantara
 		de_jure_liege = k_frisia
 		name = w20c_state_d_gelre_1901
+	}
+	1925.4.16 = {
+		holder = 1300033458
 	}
 	1929.1.1 = {
 		holder = 1300033458
@@ -206834,6 +207335,9 @@ d_giemajohka = {
 		de_jure_liege = 0
 		name = w20c_region_d_giemajohka_1901
 	}
+	1925.1.1 = {
+		holder = 1300033386
+	}
 	1929.1.1 = {
 		holder = 1300033386
 		liege = k_finland
@@ -206907,6 +207411,9 @@ d_gobi_ongi = {
 		de_jure_liege = k_gobi
 		name = w20c_state_d_gobi_ongi_1901
 	}
+	1927.11.16 = {
+		holder = 1300031024
+	}
 	1929.1.1 = {
 		holder = 1300031024
 		liege = e_mongolia
@@ -206921,6 +207428,9 @@ d_gobi_shatuoguo = {
 		liege = k_w20c_chahar
 		de_jure_liege = k_w20c_chahar
 		name = w20c_state_d_gobi_shatuoguo_1901
+	}
+	1908.1.1 = {
+		holder = 1300033638
 	}
 	1929.1.1 = {
 		holder = 1300033638
@@ -206946,11 +207456,17 @@ d_gobir = {
 }
 
 d_gojjam = {
+	1899.1.1 = {
+		holder = 1300033673
+	}
 	1901.1.1 = {
 		holder = 1300033673
 		liege = e_abyssinia
 		de_jure_liege = k_damot
 		name = w20c_state_d_gojjam_1901
+	}
+	1907.1.1 = {
+		holder = 1300033672
 	}
 	1929.1.1 = {
 		holder = 1300033672
@@ -206976,11 +207492,17 @@ d_golog = {
 }
 
 d_gondar = {
+	1900.1.1 = {
+		holder = 1300032267
+	}
 	1901.1.1 = {
 		holder = 1300032267
 		liege = e_abyssinia
 		de_jure_liege = k_damot
 		name = w20c_state_d_gondar_1901
+	}
+	1916.1.1 = {
+		holder = 1300032267
 	}
 	1929.1.1 = {
 		holder = 1300032267
@@ -206991,11 +207513,17 @@ d_gondar = {
 }
 
 d_gotland = {
+	1900.12.7 = {
+		holder = 1300033554
+	}
 	1901.1.1 = {
 		holder = 1300033554
 		liege = k_sweden
 		de_jure_liege = k_sweden
 		name = w20c_state_d_gotland_1901
+	}
+	1927.1.1 = {
+		holder = 1300033558
 	}
 	1929.1.1 = {
 		holder = 1300033558
@@ -207021,11 +207549,17 @@ d_granada = {
 }
 
 d_greater_armenia = {
+	1896.3.3 = {
+		holder = 1300033315
+	}
 	1901.1.1 = {
 		holder = 1300033315
 		liege = k_georgia
 		de_jure_liege = k_georgia
 		name = w20c_state_d_greater_armenia_1901
+	}
+	1927.10.28 = {
+		holder = 1300033536
 	}
 	1929.1.1 = {
 		holder = 1300033536
@@ -207041,6 +207575,9 @@ d_grodno = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_grodno_1901
+	}
+	1927.11.24 = {
+		holder = 1300033279
 	}
 	1929.1.1 = {
 		holder = 1300033279
@@ -207066,11 +207603,17 @@ d_guasha = {
 }
 
 d_guiguan = {
+	1897.1.1 = {
+		holder = 1300033577
+	}
 	1901.1.1 = {
 		holder = 1300033577
 		liege = k_lingnan
 		de_jure_liege = k_lingnan
 		name = w20c_state_d_guiguan_1901
+	}
+	1924.11.11 = {
+		holder = 1300033605
 	}
 	1929.1.1 = {
 		holder = 1300033605
@@ -207094,6 +207637,9 @@ d_guntherian_benedictines = {
 }
 
 d_guoldat = {
+	1893.6.15 = {
+		holder = 1300033331
+	}
 	1901.1.1 = {
 		holder = 1300033331
 		liege = k_bjarmaland
@@ -207109,6 +207655,9 @@ d_guoldat = {
 }
 
 d_gurbantunggut = {
+	1897.11.11 = {
+		holder = 1300033590
+	}
 	1901.1.1 = {
 		holder = 1300033590
 		liege = h_china
@@ -207139,11 +207688,17 @@ d_gurgan = {
 }
 
 d_gurjara_mandala = {
+	1875.5.25 = {
+		holder = 1300032197
+	}
 	1901.1.1 = {
 		holder = 1300032197
 		liege = e_britannia
 		de_jure_liege = k_gujarat
 		name = w20c_state_d_gurjara_mandala_1901
+	}
+	1911.5.1 = {
+		holder = 1300033185
 	}
 	1929.1.1 = {
 		holder = 1300033185
@@ -207167,6 +207722,9 @@ d_gurloesian_benedictines = {
 }
 
 d_gwangju = {
+	1864.1.21 = {
+		holder = 1300000090
+	}
 	1901.1.1 = {
 		holder = 1300000090
 		liege = e_goryeo
@@ -207203,6 +207761,9 @@ d_gyalrong = {
 		de_jure_liege = k_dongchuan
 		name = w20c_state_d_gyalrong_1901
 	}
+	1926.1.1 = {
+		holder = 1300033627
+	}
 	1929.1.1 = {
 		holder = 1300033627
 		liege = h_china
@@ -207212,6 +207773,9 @@ d_gyalrong = {
 }
 
 d_gyaman = {
+	1898.9.11 = {
+		holder = 1300033395
+	}
 	1901.1.1 = {
 		holder = 1300033395
 		liege = k_gurma
@@ -207317,11 +207881,17 @@ d_hafun = {
 }
 
 d_hai_dong = {
+	1897.7.26 = {
+		holder = 1300033400
+	}
 	1901.1.1 = {
 		holder = 1300033400
 		liege = k_funan
 		de_jure_liege = k_funan
 		name = w20c_state_d_hai_dong_1901
+	}
+	1925.12.2 = {
+		holder = 1300033429
 	}
 	1929.1.1 = {
 		holder = 1300033429
@@ -207338,6 +207908,9 @@ d_halogaland = {
 		de_jure_liege = 0
 		name = w20c_region_d_halogaland_1901
 	}
+	1922.1.1 = {
+		holder = 1300033568
+	}
 	1929.1.1 = {
 		holder = 1300033568
 		liege = k_norway
@@ -207347,11 +207920,17 @@ d_halogaland = {
 }
 
 d_halych = {
+	1898.4.7 = {
+		holder = 1300033236
+	}
 	1901.1.1 = {
 		holder = 1300033236
 		liege = e_carpathia
 		de_jure_liege = k_galicia-volhynia
 		name = w20c_state_d_halych_1901
+	}
+	1928.10.30 = {
+		holder = 1300033290
 	}
 	1929.1.1 = {
 		holder = 1300033290
@@ -207377,11 +207956,17 @@ d_hamadan = {
 }
 
 d_handumans = {
+	1900.1.31 = {
+		holder = 1300033101
+	}
 	1901.1.1 = {
 		holder = 1300033101
 		liege = k_bengal
 		de_jure_liege = k_bengal
 		name = w20c_state_d_handumans_1901
+	}
+	1928.8.1 = {
+		holder = 1300033120
 	}
 	1929.1.1 = {
 		holder = 1300033120
@@ -207392,11 +207977,17 @@ d_handumans = {
 }
 
 d_haripunjaya = {
+	1897.1.1 = {
+		holder = 1300033661
+	}
 	1901.1.1 = {
 		holder = 1300033661
 		liege = k_siam
 		de_jure_liege = k_siam
 		name = w20c_state_d_haripunjaya_1901
+	}
+	1928.4.1 = {
+		holder = 1300033670
 	}
 	1929.1.1 = {
 		holder = 1300033670
@@ -207461,6 +208052,9 @@ d_haymanot = {
 }
 
 d_hedong = {
+	1900.9.26 = {
+		holder = 1300033585
+	}
 	1901.1.1 = {
 		holder = 1300033585
 		liege = h_china
@@ -207476,6 +208070,9 @@ d_hedong = {
 }
 
 d_herat = {
+	1887.1.1 = {
+		holder = 1300033165
+	}
 	1901.1.1 = {
 		holder = 1300033165
 		liege = k_kabulistan
@@ -207506,11 +208103,17 @@ d_hereford = {
 }
 
 d_hesse = {
+	1898.9.1 = {
+		holder = 1300033216
+	}
 	1901.1.1 = {
 		holder = 1300033216
 		liege = k_pomerania
 		de_jure_liege = k_pomerania
 		name = w20c_state_d_hesse_1901
+	}
+	1919.1.1 = {
+		holder = 1300033254
 	}
 	1929.1.1 = {
 		holder = 1300033254
@@ -207609,6 +208212,9 @@ d_hokurikudo = {
 }
 
 d_holland = {
+	1890.11.23 = {
+		holder = 1300000194
+	}
 	1901.1.1 = {
 		holder = 1300000194
 		liege = e_nusantara
@@ -207629,6 +208235,9 @@ d_holstein = {
 		liege = e_germany
 		de_jure_liege = k_saxony
 		name = w20c_state_d_holstein_1901
+	}
+	1926.1.1 = {
+		holder = 1300033263
 	}
 	1929.1.1 = {
 		holder = 1300033263
@@ -207657,6 +208266,9 @@ d_homs = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_homs_1901
+	}
+	1925.7.16 = {
+		holder = 1300031065
 	}
 	1929.1.1 = {
 		holder = 1300031065
@@ -207687,6 +208299,9 @@ d_huainan = {
 		liege = k_jiangxi
 		de_jure_liege = k_jiangxi
 		name = w20c_region_d_huainan_1901
+	}
+	1927.3.1 = {
+		holder = 1300033599
 	}
 	1929.1.1 = {
 		holder = 1300033599
@@ -207761,6 +208376,9 @@ d_hunan = {
 		de_jure_liege = 0
 		name = w20c_region_d_hunan_1901
 	}
+	1928.5.28 = {
+		holder = 1300033604
+	}
 	1929.1.1 = {
 		holder = 1300033604
 		liege = k_lingxi
@@ -207770,11 +208388,17 @@ d_hunan = {
 }
 
 d_ibadan = {
+	1897.1.1 = {
+		holder = 1300033019
+	}
 	1901.1.1 = {
 		holder = 1300033019
 		liege = k_yorubaland
 		de_jure_liege = k_yorubaland
 		name = w20c_state_d_ibadan_1901
+	}
+	1925.1.1 = {
+		holder = 1300033070
 	}
 	1929.1.1 = {
 		holder = 1300033070
@@ -207811,11 +208435,17 @@ d_iberian_cluniacs = {
 }
 
 d_iceland = {
+	1886.1.21 = {
+		holder = 1300033548
+	}
 	1901.1.1 = {
 		holder = 1300033548
 		liege = k_denmark
 		de_jure_liege = k_denmark
 		name = w20c_state_d_iceland_1901
+	}
+	1918.12.1 = {
+		holder = 1300000236
 	}
 	1929.1.1 = {
 		holder = 1300000236
@@ -207839,11 +208469,17 @@ d_iconoclast = {
 }
 
 d_ife = {
+	1894.1.1 = {
+		holder = 1300033020
+	}
 	1901.1.1 = {
 		holder = 1300033020
 		liege = k_yorubaland
 		de_jure_liege = k_yorubaland
 		name = w20c_state_d_ife_1901
+	}
+	1910.1.1 = {
+		holder = 1300033071
 	}
 	1929.1.1 = {
 		holder = 1300033071
@@ -207860,6 +208496,9 @@ d_igboland = {
 		de_jure_liege = 0
 		name = w20c_region_d_igboland_1901
 	}
+	1925.10.17 = {
+		holder = 1300033053
+	}
 	1929.1.1 = {
 		holder = 1300033053
 		liege = k_igbo-benue
@@ -207869,6 +208508,9 @@ d_igboland = {
 }
 
 d_ili-alatau = {
+	1890.6.1 = {
+		holder = 1300033589
+	}
 	1901.1.1 = {
 		holder = 1300033589
 		liege = k_naimania
@@ -207938,6 +208580,9 @@ d_indrapura = {
 }
 
 d_isfahan = {
+	1872.1.1 = {
+		holder = 1300033696
+	}
 	1901.1.1 = {
 		holder = 1300033696
 		liege = e_persia
@@ -207981,6 +208626,9 @@ d_ismaili = {
 }
 
 d_istria = {
+	1897.12.14 = {
+		holder = 1300033231
+	}
 	1901.1.1 = {
 		holder = 1300033231
 		liege = e_carpathia
@@ -208001,6 +208649,9 @@ d_itil = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_itil_1901
+	}
+	1924.1.12 = {
+		holder = 1300033354
 	}
 	1929.1.1 = {
 		holder = 1300033354
@@ -208032,6 +208683,9 @@ d_jalmat = {
 		de_jure_liege = 0
 		name = w20c_region_d_jalmat_1901
 	}
+	1928.6.7 = {
+		holder = 1300033359
+	}
 	1929.1.1 = {
 		holder = 1300033359
 		liege = e_russia
@@ -208056,6 +208710,9 @@ d_jamtland = {
 }
 
 d_jangladesh = {
+	1887.8.19 = {
+		holder = 1300032198
+	}
 	1901.1.1 = {
 		holder = 1300032198
 		liege = k_rajputana
@@ -208076,6 +208733,9 @@ d_jawf = {
 		liege = k_arabia
 		de_jure_liege = k_arabia
 		name = w20c_state_d_jawf_1901
+	}
+	1928.1.1 = {
+		holder = 1300033726
 	}
 	1929.1.1 = {
 		holder = 1300033726
@@ -208107,6 +208767,9 @@ d_jejakabhukti = {
 		de_jure_liege = k_malwa
 		name = w20c_state_d_jejakabhukti_1901
 	}
+	1902.6.20 = {
+		holder = 1300033173
+	}
 	1929.1.1 = {
 		holder = 1300033173
 		liege = k_malwa
@@ -208137,6 +208800,9 @@ d_jenne = {
 		de_jure_liege = 0
 		name = w20c_region_d_jenne_1901
 	}
+	1921.8.20 = {
+		holder = 1300033417
+	}
 	1929.1.1 = {
 		holder = 1300033417
 		liege = k_ghana
@@ -208161,11 +208827,17 @@ d_jeonju = {
 }
 
 d_jerid = {
+	1900.11.15 = {
+		holder = 1300033391
+	}
 	1901.1.1 = {
 		holder = 1300033391
 		liege = e_france
 		de_jure_liege = k_burgundy
 		name = w20c_state_d_jerid_1901
+	}
+	1921.1.1 = {
+		holder = 1300033412
 	}
 	1929.1.1 = {
 		holder = 1300033412
@@ -208176,6 +208848,9 @@ d_jerid = {
 }
 
 d_jharkand = {
+	1898.4.7 = {
+		holder = 1300033093
+	}
 	1901.1.1 = {
 		holder = 1300033093
 		liege = k_bengal
@@ -208197,6 +208872,9 @@ d_jianchuan = {
 		de_jure_liege = 0
 		name = w20c_region_d_jianchuan_1901
 	}
+	1924.1.1 = {
+		holder = 1300033639
+	}
 	1929.1.1 = {
 		holder = 1300033639
 		liege = k_xichuan
@@ -208206,11 +208884,17 @@ d_jianchuan = {
 }
 
 d_jiangdong = {
+	1900.11.1 = {
+		holder = 1300033570
+	}
 	1901.1.1 = {
 		holder = 1300033570
 		liege = k_jiangxi
 		de_jure_liege = k_jiangxi
 		name = w20c_state_d_jiangdong_1901
+	}
+	1928.10.10 = {
+		holder = 1300000235
 	}
 	1929.1.1 = {
 		holder = 1300000235
@@ -208221,11 +208905,17 @@ d_jiangdong = {
 }
 
 d_jiangxi = {
+	1900.11.17 = {
+		holder = 1300033572
+	}
 	1901.1.1 = {
 		holder = 1300033572
 		liege = k_jiangxi
 		de_jure_liege = k_jiangxi
 		name = w20c_state_d_jiangxi_1901
+	}
+	1927.11.7 = {
+		holder = 1300033603
 	}
 	1929.1.1 = {
 		holder = 1300033603
@@ -208354,11 +209044,17 @@ d_jomsvikings = {
 }
 
 d_julich = {
+	1893.11.1 = {
+		holder = 1300033461
+	}
 	1901.1.1 = {
 		holder = 1300033461
 		liege = e_nusantara
 		de_jure_liege = k_frisia
 		name = w20c_state_d_julich_1901
+	}
+	1918.11.1 = {
+		holder = 1300033462
 	}
 	1929.1.1 = {
 		holder = 1300033462
@@ -208427,11 +209123,17 @@ d_kabarism = {
 }
 
 d_kabul = {
+	1895.5.1 = {
+		holder = 1300033153
+	}
 	1901.1.1 = {
 		holder = 1300033153
 		liege = k_bengal
 		de_jure_liege = k_bengal
 		name = w20c_state_d_kabul_1901
+	}
+	1928.12.14 = {
+		holder = 1300032249
 	}
 	1929.1.1 = {
 		holder = 1300032249
@@ -208448,6 +209150,9 @@ d_kaffa = {
 		de_jure_liege = k_damot
 		name = w20c_state_d_kaffa_1901
 	}
+	1928.1.1 = {
+		holder = 1300033691
+	}
 	1929.1.1 = {
 		holder = 1300033691
 		liege = e_abyssinia
@@ -208457,11 +209162,17 @@ d_kaffa = {
 }
 
 d_kagha = {
+	1898.1.1 = {
+		holder = 1300031059
+	}
 	1901.1.1 = {
 		holder = 1300031059
 		liege = k_hausaland
 		de_jure_liege = k_guinea
 		name = w20c_state_d_kagha_1901
+	}
+	1922.1.1 = {
+		holder = 1300033060
 	}
 	1929.1.1 = {
 		holder = 1300033060
@@ -208547,6 +209258,9 @@ d_kanem = {
 }
 
 d_kaniaga = {
+	1899.10.17 = {
+		holder = 1300033393
+	}
 	1901.1.1 = {
 		holder = 1300033393
 		liege = k_gurma
@@ -208562,11 +209276,17 @@ d_kaniaga = {
 }
 
 d_kano = {
+	1895.3.16 = {
+		holder = 1300031053
+	}
 	1901.1.1 = {
 		holder = 1300031053
 		liege = k_hausaland
 		de_jure_liege = k_guinea
 		name = w20c_state_d_kano_1901
+	}
+	1926.4.1 = {
+		holder = 1300033056
 	}
 	1929.1.1 = {
 		holder = 1300033056
@@ -208577,11 +209297,17 @@ d_kano = {
 }
 
 d_kanyakubja = {
+	1895.11.6 = {
+		holder = 1300033094
+	}
 	1901.1.1 = {
 		holder = 1300033094
 		liege = k_bengal
 		de_jure_liege = k_bengal
 		name = w20c_state_d_kanyakubja_1901
+	}
+	1928.8.9 = {
+		holder = 1300033112
 	}
 	1929.1.1 = {
 		holder = 1300033112
@@ -208592,6 +209318,9 @@ d_kanyakubja = {
 }
 
 d_kara_khoja = {
+	1881.1.1 = {
+		holder = 1300033595
+	}
 	1901.1.1 = {
 		holder = 1300033595
 		liege = k_khotan
@@ -208671,6 +209400,9 @@ d_karelia = {
 		de_jure_liege = 0
 		name = w20c_region_d_karelia_1901
 	}
+	1925.1.1 = {
+		holder = 1300033382
+	}
 	1929.1.1 = {
 		holder = 1300033382
 		liege = k_finland
@@ -208710,11 +209442,17 @@ d_karkaraly = {
 }
 
 d_kasa = {
+	1900.7.12 = {
+		holder = 1300033479
+	}
 	1901.1.1 = {
 		holder = 1300033479
 		liege = k_portugal
 		de_jure_liege = k_portugal
 		name = w20c_state_d_kasa_1901
+	}
+	1927.4.10 = {
+		holder = 1300033480
 	}
 	1929.1.1 = {
 		holder = 1300033480
@@ -208730,6 +209468,9 @@ d_kashgar = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_kashgar_1901
+	}
+	1924.1.1 = {
+		holder = 1300033637
 	}
 	1929.1.1 = {
 		holder = 1300033637
@@ -208770,11 +209511,17 @@ d_kasmira = {
 }
 
 d_katsina = {
+	1895.1.1 = {
+		holder = 1300033694
+	}
 	1901.1.1 = {
 		holder = 1300033694
 		liege = k_hausaland
 		de_jure_liege = k_guinea
 		name = w20c_state_d_katsina_1901
+	}
+	1906.11.1 = {
+		holder = 1300033057
 	}
 	1929.1.1 = {
 		holder = 1300033057
@@ -208805,6 +209552,9 @@ d_kawar = {
 		liege = 0
 		de_jure_liege = k_epirus
 		name = w20c_region_d_kawar_1901
+	}
+	1922.12.26 = {
+		holder = 1300033421
 	}
 	1929.1.1 = {
 		holder = 1300033421
@@ -208851,6 +209601,9 @@ d_kazan = {
 		de_jure_liege = 0
 		name = w20c_region_d_kazan_1901
 	}
+	1926.12.10 = {
+		holder = 1300033350
+	}
 	1929.1.1 = {
 		holder = 1300033350
 		liege = k_volga_bulgaria
@@ -208875,11 +209628,17 @@ d_kazym = {
 }
 
 d_kebbi = {
+	1898.1.1 = {
+		holder = 1300031054
+	}
 	1901.1.1 = {
 		holder = 1300031054
 		liege = k_hausaland
 		de_jure_liege = k_guinea
 		name = w20c_state_d_kebbi_1901
+	}
+	1903.4.1 = {
+		holder = 1300031056
 	}
 	1929.1.1 = {
 		holder = 1300031056
@@ -208890,6 +209649,9 @@ d_kebbi = {
 }
 
 d_kentarlau = {
+	1891.7.27 = {
+		holder = 1300033320
+	}
 	1901.1.1 = {
 		holder = 1300033320
 		liege = k_saryarka
@@ -208905,11 +209667,17 @@ d_kentarlau = {
 }
 
 d_kermanshah = {
+	1898.5.22 = {
+		holder = 1300033705
+	}
 	1901.1.1 = {
 		holder = 1300033705
 		liege = e_persia
 		de_jure_liege = 0
 		name = w20c_state_d_kermanshah_1901
+	}
+	1928.6.20 = {
+		holder = 1300033704
 	}
 	1929.1.1 = {
 		holder = 1300033704
@@ -208950,6 +209718,9 @@ d_khasa = {
 }
 
 d_khazaria = {
+	1895.11.16 = {
+		holder = 1300033336
+	}
 	1901.1.1 = {
 		holder = 1300033336
 		liege = k_volga_bulgaria
@@ -208980,11 +209751,17 @@ d_khopyor = {
 }
 
 d_khorezm = {
+	1864.9.10 = {
+		holder = 1300031017
+	}
 	1901.1.1 = {
 		holder = 1300031017
 		liege = e_russia
 		de_jure_liege = 0
 		name = w20c_state_d_khorezm_1901
+	}
+	1925.4.1 = {
+		holder = 1300033367
 	}
 	1929.1.1 = {
 		holder = 1300033367
@@ -209025,6 +209802,9 @@ d_khovd = {
 }
 
 d_khovsgol = {
+	1870.1.1 = {
+		holder = 1300032228
+	}
 	1901.1.1 = {
 		holder = 1300032228
 		liege = k_gobi
@@ -209072,6 +209852,9 @@ d_khuttal = {
 		de_jure_liege = k_transoxiana
 		name = w20c_state_d_khuttal_1901
 	}
+	1926.12.16 = {
+		holder = 1300033378
+	}
 	1929.1.1 = {
 		holder = 1300033378
 		liege = k_transoxiana
@@ -209081,6 +209864,9 @@ d_khuttal = {
 }
 
 d_khuzestan = {
+	1897.6.2 = {
+		holder = 1300032172
+	}
 	1901.1.1 = {
 		holder = 1300032172
 		liege = k_persia
@@ -209096,6 +209882,9 @@ d_khuzestan = {
 }
 
 d_kiev = {
+	1898.1.13 = {
+		holder = 1300033297
+	}
 	1901.1.1 = {
 		holder = 1300033297
 		liege = e_russia
@@ -209156,6 +209945,9 @@ d_kirman = {
 }
 
 d_kizilyedisan = {
+	1897.6.25 = {
+		holder = 1300033340
+	}
 	1901.1.1 = {
 		holder = 1300033340
 		liege = k_pontic_steppe
@@ -209370,11 +210162,17 @@ d_kokturgay = {
 }
 
 d_kolobrzeg = {
+	1900.1.1 = {
+		holder = 1300033217
+	}
 	1901.1.1 = {
 		holder = 1300033217
 		liege = k_pomerania
 		de_jure_liege = k_pomerania
 		name = w20c_state_d_kolobrzeg_1901
+	}
+	1919.3.27 = {
+		holder = 1300033245
 	}
 	1929.1.1 = {
 		holder = 1300033245
@@ -209406,6 +210204,9 @@ d_kong = {
 		de_jure_liege = 0
 		name = w20c_region_d_kong_1901
 	}
+	1925.7.2 = {
+		holder = 1300033419
+	}
 	1929.1.1 = {
 		holder = 1300033419
 		liege = k_ghana
@@ -209415,11 +210216,17 @@ d_kong = {
 }
 
 d_konkana = {
+	1900.1.1 = {
+		holder = 1300033481
+	}
 	1901.1.1 = {
 		holder = 1300033481
 		liege = k_portugal
 		de_jure_liege = k_portugal
 		name = w20c_state_d_konkana_1901
+	}
+	1927.1.1 = {
+		holder = 1300033482
 	}
 	1929.1.1 = {
 		holder = 1300033482
@@ -209430,11 +210237,17 @@ d_konkana = {
 }
 
 d_kono = {
+	1900.12.11 = {
+		holder = 1300033027
+	}
 	1901.1.1 = {
 		holder = 1300033027
 		liege = e_britannia
 		de_jure_liege = k_guinea
 		name = w20c_state_d_kono_1901
+	}
+	1927.9.24 = {
+		holder = 1300033079
 	}
 	1929.1.1 = {
 		holder = 1300033079
@@ -209451,6 +210264,9 @@ d_kordofan = {
 		de_jure_liege = k_nubia
 		name = w20c_state_d_kordofan_1901
 	}
+	1928.1.1 = {
+		holder = 1300033039
+	}
 	1929.1.1 = {
 		holder = 1300033039
 		liege = k_nubia
@@ -209460,11 +210276,17 @@ d_kordofan = {
 }
 
 d_krain = {
+	1892.10.26 = {
+		holder = 1300033232
+	}
 	1901.1.1 = {
 		holder = 1300033232
 		liege = e_carpathia
 		de_jure_liege = k_croatia
 		name = w20c_state_d_krain_1901
+	}
+	1927.1.1 = {
+		holder = 1300033546
 	}
 	1929.1.1 = {
 		holder = 1300033546
@@ -209480,6 +210302,9 @@ d_krete = {
 		liege = k_krete
 		de_jure_liege = k_krete
 		name = w20c_state_d_krete_1901
+	}
+	1928.3.10 = {
+		holder = 1300033540
 	}
 	1929.1.1 = {
 		holder = 1300033540
@@ -209565,6 +210390,9 @@ d_kulyndy_steppe = {
 }
 
 d_kurdistan = {
+	1899.2.1 = {
+		holder = 1300033497
+	}
 	1901.1.1 = {
 		holder = 1300033497
 		liege = k_mesopotamia
@@ -209646,6 +210474,9 @@ d_kuyavia = {
 		de_jure_liege = 0
 		name = w20c_region_d_kuyavia_1901
 	}
+	1926.7.1 = {
+		holder = 1300033282
+	}
 	1929.1.1 = {
 		holder = 1300033282
 		liege = k_poland
@@ -209655,11 +210486,17 @@ d_kuyavia = {
 }
 
 d_kwararafa = {
+	1871.1.1 = {
+		holder = 1300033017
+	}
 	1901.1.1 = {
 		holder = 1300033017
 		liege = k_borgu
 		de_jure_liege = k_borgu
 		name = w20c_state_d_kwararafa_1901
+	}
+	1907.1.1 = {
+		holder = 1300033059
 	}
 	1929.1.1 = {
 		holder = 1300033059
@@ -210608,11 +211445,17 @@ d_ladakh = {
 }
 
 d_lahore = {
+	1897.3.6 = {
+		holder = 1300033095
+	}
 	1901.1.1 = {
 		holder = 1300033095
 		liege = k_bengal
 		de_jure_liege = k_bengal
 		name = w20c_state_d_lahore_1901
+	}
+	1928.8.9 = {
+		holder = 1300033114
 	}
 	1929.1.1 = {
 		holder = 1300033114
@@ -210698,11 +211541,17 @@ d_lanikaz = {
 }
 
 d_lasta = {
+	1874.1.1 = {
+		holder = 1300033674
+	}
 	1901.1.1 = {
 		holder = 1300033674
 		liege = e_abyssinia
 		de_jure_liege = k_damot
 		name = w20c_state_d_lasta_1901
+	}
+	1927.1.1 = {
+		holder = 1300033688
 	}
 	1929.1.1 = {
 		holder = 1300033688
@@ -210756,6 +211605,9 @@ d_latin_benedictines = {
 }
 
 d_latium = {
+	1900.7.29 = {
+		holder = 1300000189
+	}
 	1901.1.1 = {
 		holder = 1300000189
 		liege = e_italy
@@ -210784,11 +211636,17 @@ d_latros_hesychasts = {
 }
 
 d_lausitz = {
+	1899.9.30 = {
+		holder = 1300032021
+	}
 	1901.1.1 = {
 		holder = 1300032021
 		liege = k_pomerania
 		de_jure_liege = k_pomerania
 		name = w20c_state_d_lausitz_1901
+	}
+	1919.1.1 = {
+		holder = 1300033244
 	}
 	1929.1.1 = {
 		holder = 1300033244
@@ -210799,11 +211657,17 @@ d_lausitz = {
 }
 
 d_lebanon = {
+	1897.7.1 = {
+		holder = 1300033500
+	}
 	1901.1.1 = {
 		holder = 1300033500
 		liege = e_anatolia
 		de_jure_liege = k_jerusalem
 		name = w20c_state_d_lebanon_1901
+	}
+	1926.5.26 = {
+		holder = 1300000231
 	}
 	1929.1.1 = {
 		holder = 1300000231
@@ -210889,6 +211753,9 @@ d_levedia = {
 }
 
 d_lhasa = {
+	1879.7.31 = {
+		holder = 1300031071
+	}
 	1901.1.1 = {
 		holder = 1300031071
 		liege = e_tibet
@@ -210949,11 +211816,17 @@ d_liaoxi = {
 }
 
 d_liege = {
+	1882.1.1 = {
+		holder = 1300033437
+	}
 	1901.1.1 = {
 		holder = 1300033437
 		liege = k_lotharingia
 		de_jure_liege = k_lotharingia
 		name = w20c_state_d_liege_1901
+	}
+	1927.5.24 = {
+		holder = 1300033445
 	}
 	1929.1.1 = {
 		holder = 1300033445
@@ -211054,11 +211927,17 @@ d_litang = {
 }
 
 d_lithuanians = {
+	1897.12.18 = {
+		holder = 1300033296
+	}
 	1901.1.1 = {
 		holder = 1300033296
 		liege = e_russia
 		de_jure_liege = k_lithuania
 		name = w20c_state_d_lithuanians_1901
+	}
+	1926.5.18 = {
+		holder = 1300033293
 	}
 	1929.1.1 = {
 		holder = 1300033293
@@ -211069,11 +211948,17 @@ d_lithuanians = {
 }
 
 d_liuqiu = {
+	1898.2.26 = {
+		holder = 1300032236
+	}
 	1901.1.1 = {
 		holder = 1300032236
 		liege = e_japan
 		de_jure_liege = k_liuqiu
 		name = w20c_state_d_liuqiu_1901
+	}
+	1928.6.16 = {
+		holder = 1300033643
 	}
 	1929.1.1 = {
 		holder = 1300033643
@@ -211159,6 +212044,9 @@ d_longyou = {
 }
 
 d_lop_buri = {
+	1895.4.1 = {
+		holder = 1300033655
+	}
 	1901.1.1 = {
 		holder = 1300033655
 		liege = k_siam
@@ -211219,6 +212107,9 @@ d_lower_bosna = {
 }
 
 d_lower_gurma = {
+	1900.11.26 = {
+		holder = 1300033396
+	}
 	1901.1.1 = {
 		holder = 1300033396
 		liege = k_gurma
@@ -211234,11 +212125,17 @@ d_lower_gurma = {
 }
 
 d_lower_lorraine = {
+	1890.2.2 = {
+		holder = 1300033219
+	}
 	1901.1.1 = {
 		holder = 1300033219
 		liege = k_pomerania
 		de_jure_liege = k_pomerania
 		name = w20c_state_d_lower_lorraine_1901
+	}
+	1922.1.1 = {
+		holder = 1300033253
 	}
 	1929.1.1 = {
 		holder = 1300033253
@@ -211249,11 +212146,17 @@ d_lower_lorraine = {
 }
 
 d_lower_silesia = {
+	1894.10.3 = {
+		holder = 1300033222
+	}
 	1901.1.1 = {
 		holder = 1300033222
 		liege = k_pomerania
 		de_jure_liege = k_pomerania
 		name = w20c_state_d_lower_silesia_1901
+	}
+	1928.9.1 = {
+		holder = 1300033247
 	}
 	1929.1.1 = {
 		holder = 1300033247
@@ -211264,6 +212167,9 @@ d_lower_silesia = {
 }
 
 d_luki = {
+	1897.11.19 = {
+		holder = 1300033334
+	}
 	1901.1.1 = {
 		holder = 1300033334
 		liege = k_opolye
@@ -211279,11 +212185,17 @@ d_luki = {
 }
 
 d_luodian = {
+	1900.3.14 = {
+		holder = 1300033579
+	}
 	1901.1.1 = {
 		holder = 1300033579
 		liege = k_dali
 		de_jure_liege = k_dali
 		name = w20c_state_d_luodian_1901
+	}
+	1926.6.1 = {
+		holder = 1300033608
 	}
 	1929.1.1 = {
 		holder = 1300033608
@@ -211309,11 +212221,17 @@ d_luoshi = {
 }
 
 d_luxembourg = {
+	1890.11.23 = {
+		holder = 1300000007
+	}
 	1901.1.1 = {
 		holder = 1300000007
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_d_luxembourg_1901
+	}
+	1919.1.15 = {
+		holder = 1300000233
 	}
 	1929.1.1 = {
 		holder = 1300000233
@@ -211339,11 +212257,17 @@ d_lyonnais = {
 }
 
 d_macva = {
+	1889.3.6 = {
+		holder = 1300000010
+	}
 	1901.1.1 = {
 		holder = 1300000010
 		liege = k_serbia
 		de_jure_liege = k_serbia
 		name = w20c_region_d_macva_1901
+	}
+	1921.8.16 = {
+		holder = 1300000209
 	}
 	1929.1.1 = {
 		holder = 1300000209
@@ -211384,11 +212308,17 @@ d_mahra = {
 }
 
 d_makran = {
+	1900.11.20 = {
+		holder = 1300033099
+	}
 	1901.1.1 = {
 		holder = 1300033099
 		liege = k_bengal
 		de_jure_liege = k_bengal
 		name = w20c_state_d_makran_1901
+	}
+	1927.11.4 = {
+		holder = 1300033119
 	}
 	1929.1.1 = {
 		holder = 1300033119
@@ -211399,6 +212329,9 @@ d_makran = {
 }
 
 d_makuria = {
+	1900.12.10 = {
+		holder = 1300033007
+	}
 	1901.1.1 = {
 		holder = 1300033007
 		liege = k_nubia
@@ -211463,6 +212396,9 @@ d_mamprusi = {
 		de_jure_liege = 0
 		name = w20c_region_d_mamprusi_1901
 	}
+	1915.1.1 = {
+		holder = 1300033077
+	}
 	1929.1.1 = {
 		holder = 1300033077
 		liege = k_akan
@@ -211521,6 +212457,9 @@ d_marrakesh = {
 		de_jure_liege = k_maghreb
 		name = w20c_state_d_marrakesh_1901
 	}
+	1925.10.4 = {
+		holder = 1300033413
+	}
 	1929.1.1 = {
 		holder = 1300033413
 		liege = e_france
@@ -211558,11 +212497,17 @@ d_martyuba = {
 }
 
 d_maru = {
+	1895.10.11 = {
+		holder = 1300033135
+	}
 	1901.1.1 = {
 		holder = 1300033135
 		liege = k_rajputana
 		de_jure_liege = k_rajputana
 		name = w20c_state_d_maru_1901
+	}
+	1918.10.3 = {
+		holder = 1300033175
 	}
 	1929.1.1 = {
 		holder = 1300033175
@@ -211601,6 +212546,9 @@ d_masuria = {
 }
 
 d_mathura = {
+	1900.8.27 = {
+		holder = 1300033139
+	}
 	1901.1.1 = {
 		holder = 1300033139
 		liege = k_rajputana
@@ -211655,11 +212603,17 @@ d_mazdayasna = {
 }
 
 d_mazovia = {
+	1900.11.30 = {
+		holder = 1300033295
+	}
 	1901.1.1 = {
 		holder = 1300033295
 		liege = e_russia
 		de_jure_liege = k_poland
 		name = w20c_state_d_mazovia_1901
+	}
+	1927.11.28 = {
+		holder = 1300033292
 	}
 	1929.1.1 = {
 		holder = 1300033292
@@ -211700,6 +212654,9 @@ d_mecca = {
 }
 
 d_medapata = {
+	1885.3.4 = {
+		holder = 1300033136
+	}
 	1901.1.1 = {
 		holder = 1300033136
 		liege = k_rajputana
@@ -211715,11 +212672,17 @@ d_medapata = {
 }
 
 d_medina = {
+	1895.6.1 = {
+		holder = 1300033493
+	}
 	1901.1.1 = {
 		holder = 1300033493
 		liege = e_anatolia
 		de_jure_liege = k_jerusalem
 		name = w20c_state_d_medina_1901
+	}
+	1926.2.9 = {
+		holder = 1300032252
 	}
 	1929.1.1 = {
 		holder = 1300032252
@@ -211730,11 +212693,17 @@ d_medina = {
 }
 
 d_meissen = {
+	1873.10.29 = {
+		holder = 1300033201
+	}
 	1901.1.1 = {
 		holder = 1300033201
 		liege = e_germany
 		de_jure_liege = k_sorbia
 		name = w20c_state_d_meissen_1901
+	}
+	1924.1.4 = {
+		holder = 1300033266
 	}
 	1929.1.1 = {
 		holder = 1300033266
@@ -211760,11 +212729,17 @@ d_mema = {
 }
 
 d_menas = {
+	1898.11.12 = {
+		holder = 1300033642
+	}
 	1901.1.1 = {
 		holder = 1300033642
 		liege = e_japan
 		de_jure_liege = k_aynumosir
 		name = w20c_state_d_menas_1901
+	}
+	1927.4.30 = {
+		holder = 1300033647
 	}
 	1929.1.1 = {
 		holder = 1300033647
@@ -211790,6 +212765,9 @@ d_merv = {
 }
 
 d_mesopotamia = {
+	1895.1.1 = {
+		holder = 1300033511
+	}
 	1901.1.1 = {
 		holder = 1300033511
 		liege = k_pontus
@@ -211838,6 +212816,9 @@ d_mogadishu = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_mogadishu_1901
+	}
+	1928.6.5 = {
+		holder = 1300033529
 	}
 	1929.1.1 = {
 		holder = 1300033529
@@ -211921,11 +212902,17 @@ d_monyul = {
 }
 
 d_mora = {
+	1862.1.1 = {
+		holder = 1300033682
+	}
 	1901.1.1 = {
 		holder = 1300033682
 		liege = e_abyssinia
 		de_jure_liege = k_damot
 		name = w20c_state_d_mora_1901
+	}
+	1927.1.1 = {
+		holder = 1300033683
 	}
 	1929.1.1 = {
 		holder = 1300033683
@@ -211936,11 +212923,17 @@ d_mora = {
 }
 
 d_moravia = {
+	1900.2.15 = {
+		holder = 1300033234
+	}
 	1901.1.1 = {
 		holder = 1300033234
 		liege = e_carpathia
 		de_jure_liege = k_bohemia
 		name = w20c_state_d_moravia_1901
+	}
+	1928.12.1 = {
+		holder = 1300033276
 	}
 	1929.1.1 = {
 		holder = 1300033276
@@ -211971,6 +212964,9 @@ d_mordvinia = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_mordvinia_1901
+	}
+	1926.11.22 = {
+		holder = 1300033348
 	}
 	1929.1.1 = {
 		holder = 1300033348
@@ -212032,6 +213028,9 @@ d_multan = {
 		de_jure_liege = 0
 		name = w20c_region_d_multan_1901
 	}
+	1907.2.15 = {
+		holder = 1300033187
+	}
 	1929.1.1 = {
 		holder = 1300033187
 		liege = e_britannia
@@ -212056,11 +213055,17 @@ d_munster = {
 }
 
 d_muntenia = {
+	1866.5.22 = {
+		holder = 1300000404
+	}
 	1901.1.1 = {
 		holder = 1300000404
 		liege = k_dacia
 		de_jure_liege = k_dacia
 		name = w20c_region_d_muntenia_1901
+	}
+	1927.7.20 = {
+		holder = 1300000324
 	}
 	1929.1.1 = {
 		holder = 1300000324
@@ -212099,6 +213104,9 @@ d_muwalladi = {
 }
 
 d_muyunkum = {
+	1892.8.11 = {
+		holder = 1300033321
+	}
 	1901.1.1 = {
 		holder = 1300033321
 		liege = k_syr_darya
@@ -212189,6 +213197,9 @@ d_naiman_gobi = {
 }
 
 d_najd = {
+	1900.5.1 = {
+		holder = 1300033721
+	}
 	1901.1.1 = {
 		holder = 1300033721
 		liege = k_arabia
@@ -212322,11 +213333,17 @@ d_navarra = {
 }
 
 d_nepal = {
+	1881.5.17 = {
+		holder = 1300031037
+	}
 	1901.1.1 = {
 		holder = 1300031037
 		liege = k_himalaya
 		de_jure_liege = k_himalaya
 		name = w20c_region_d_nepal_1901
+	}
+	1911.12.11 = {
+		holder = 1300031039
 	}
 	1929.1.1 = {
 		holder = 1300031039
@@ -212397,6 +213414,9 @@ d_nias = {
 }
 
 d_nishapur = {
+	1872.3.11 = {
+		holder = 1300033714
+	}
 	1901.1.1 = {
 		holder = 1300033714
 		liege = k_khorasan
@@ -212425,11 +213445,17 @@ d_nizari = {
 }
 
 d_nizhny_novgorod = {
+	1897.6.9 = {
+		holder = 1300033335
+	}
 	1901.1.1 = {
 		holder = 1300033335
 		liege = k_opolye
 		de_jure_liege = k_opolye
 		name = w20c_state_d_nizhny_novgorod_1901
+	}
+	1925.3.1 = {
+		holder = 1300033346
 	}
 	1929.1.1 = {
 		holder = 1300033346
@@ -212470,11 +213496,17 @@ d_nordgau = {
 }
 
 d_nordmark = {
+	1897.4.10 = {
+		holder = 1300033205
+	}
 	1901.1.1 = {
 		holder = 1300033205
 		liege = e_germany
 		de_jure_liege = k_saxony
 		name = w20c_state_d_nordmark_1901
+	}
+	1926.7.8 = {
+		holder = 1300033264
 	}
 	1929.1.1 = {
 		holder = 1300033264
@@ -212601,11 +213633,17 @@ d_northumberland = {
 }
 
 d_novgorod = {
+	1894.11.1 = {
+		holder = 1300000153
+	}
 	1901.1.1 = {
 		holder = 1300000153
 		liege = e_russia
 		de_jure_liege = k_novgorod
 		name = w20c_region_d_novgorod_1901
+	}
+	1926.1.8 = {
+		holder = 1300032154
 	}
 	1929.1.1 = {
 		holder = 1300032154
@@ -212646,11 +213684,17 @@ d_nulambavadi = {
 }
 
 d_nupe = {
+	1877.7.29 = {
+		holder = 1300031055
+	}
 	1901.1.1 = {
 		holder = 1300031055
 		liege = k_hausaland
 		de_jure_liege = k_guinea
 		name = w20c_state_d_nupe_1901
+	}
+	1917.5.1 = {
+		holder = 1300033065
 	}
 	1929.1.1 = {
 		holder = 1300033065
@@ -212712,6 +213756,9 @@ d_nyitra = {
 		de_jure_liege = k_hungary
 		name = w20c_state_d_nyitra_1901
 	}
+	1928.7.1 = {
+		holder = 1300033277
+	}
 	1929.1.1 = {
 		holder = 1300033277
 		liege = k_bohemia
@@ -212751,11 +213798,17 @@ d_oltenia = {
 }
 
 d_oman = {
+	1888.6.4 = {
+		holder = 1300031040
+	}
 	1901.1.1 = {
 		holder = 1300031040
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_d_oman_1901
+	}
+	1913.10.9 = {
+		holder = 1300031042
 	}
 	1929.1.1 = {
 		holder = 1300031042
@@ -212766,11 +213819,17 @@ d_oman = {
 }
 
 d_opolye = {
+	1891.3.10 = {
+		holder = 1300000517
+	}
 	1901.1.1 = {
 		holder = 1300000517
 		liege = e_russia
 		de_jure_liege = k_mordvinia
 		name = w20c_state_d_opolye_1901
+	}
+	1922.12.30 = {
+		holder = 1300000326
 	}
 	1929.1.1 = {
 		holder = 1300000326
@@ -212781,6 +213840,9 @@ d_opolye = {
 }
 
 d_opsikion = {
+	1897.1.1 = {
+		holder = 1300033502
+	}
 	1901.1.1 = {
 		holder = 1300033502
 		liege = e_anatolia
@@ -212796,6 +213858,9 @@ d_opsikion = {
 }
 
 d_optimatoi = {
+	1876.8.31 = {
+		holder = 1300000004
+	}
 	1901.1.1 = {
 		holder = 1300000004
 		liege = e_anatolia
@@ -212854,6 +213919,9 @@ d_orleans = {
 }
 
 d_osrushana = {
+	1899.10.29 = {
+		holder = 1300033323
+	}
 	1901.1.1 = {
 		holder = 1300033323
 		liege = k_syr_darya
@@ -212884,11 +213952,17 @@ d_ostergotland = {
 }
 
 d_osterreich = {
+	1889.10.17 = {
+		holder = 1300033225
+	}
 	1901.1.1 = {
 		holder = 1300033225
 		liege = e_carpathia
 		de_jure_liege = k_bohemia
 		name = w20c_state_d_osterreich_1901
+	}
+	1922.6.9 = {
+		holder = 1300033270
 	}
 	1929.1.1 = {
 		holder = 1300033270
@@ -212899,11 +213973,17 @@ d_osterreich = {
 }
 
 d_ostfalen = {
+	1885.11.2 = {
+		holder = 1300033203
+	}
 	1901.1.1 = {
 		holder = 1300033203
 		liege = e_germany
 		de_jure_liege = k_saxony
 		name = w20c_state_d_ostfalen_1901
+	}
+	1927.12.14 = {
+		holder = 1300033259
 	}
 	1929.1.1 = {
 		holder = 1300033259
@@ -212920,6 +214000,9 @@ d_ostmark = {
 		de_jure_liege = k_pomerania
 		name = w20c_region_d_ostmark_1901
 	}
+	1925.5.12 = {
+		holder = 1300000347
+	}
 	1929.1.1 = {
 		holder = 1300000347
 		liege = e_germany
@@ -212934,6 +214017,9 @@ d_ostyaki = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_ostyaki_1901
+	}
+	1927.3.1 = {
+		holder = 1300033361
 	}
 	1929.1.1 = {
 		holder = 1300033361
@@ -212972,6 +214058,9 @@ d_oultrejourdain = {
 }
 
 d_ovorkhangai = {
+	1896.1.1 = {
+		holder = 1300033596
+	}
 	1901.1.1 = {
 		holder = 1300033596
 		liege = k_naimania
@@ -212987,11 +214076,17 @@ d_ovorkhangai = {
 }
 
 d_oyo = {
+	1896.1.1 = {
+		holder = 1300033015
+	}
 	1901.1.1 = {
 		holder = 1300033015
 		liege = k_borgu
 		de_jure_liege = k_borgu
 		name = w20c_state_d_oyo_1901
+	}
+	1920.2.17 = {
+		holder = 1300033064
 	}
 	1929.1.1 = {
 		holder = 1300033064
@@ -213002,11 +214097,17 @@ d_oyo = {
 }
 
 d_pagan = {
+	1897.5.1 = {
+		holder = 1300033098
+	}
 	1901.1.1 = {
 		holder = 1300033098
 		liege = k_bengal
 		de_jure_liege = k_bengal
 		name = w20c_state_d_pagan_1901
+	}
+	1927.12.20 = {
+		holder = 1300033117
 	}
 	1929.1.1 = {
 		holder = 1300033117
@@ -213017,11 +214118,17 @@ d_pagan = {
 }
 
 d_palestine = {
+	1897.1.1 = {
+		holder = 1300033522
+	}
 	1901.1.1 = {
 		holder = 1300033522
 		liege = e_anatolia
 		de_jure_liege = k_jerusalem
 		name = w20c_state_d_palestine_1901
+	}
+	1928.12.6 = {
+		holder = 1300031043
 	}
 	1929.1.1 = {
 		holder = 1300031043
@@ -213047,6 +214154,9 @@ d_palmyra = {
 }
 
 d_pamir = {
+	1892.9.15 = {
+		holder = 1300033164
+	}
 	1901.1.1 = {
 		holder = 1300033164
 		liege = k_kashmir
@@ -213077,6 +214187,9 @@ d_pandya_nadu = {
 }
 
 d_paphlagonia = {
+	1897.1.1 = {
+		holder = 1300033506
+	}
 	1901.1.1 = {
 		holder = 1300033506
 		liege = e_anatolia
@@ -213107,11 +214220,17 @@ d_papua = {
 }
 
 d_para_lauhitya = {
+	1900.8.1 = {
+		holder = 1300033097
+	}
 	1901.1.1 = {
 		holder = 1300033097
 		liege = k_bengal
 		de_jure_liege = k_bengal
 		name = w20c_state_d_para_lauhitya_1901
+	}
+	1927.6.28 = {
+		holder = 1300033116
 	}
 	1929.1.1 = {
 		holder = 1300033116
@@ -213127,6 +214246,9 @@ d_paro = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_paro_1901
+	}
+	1914.12.5 = {
+		holder = 1300033190
 	}
 	1929.1.1 = {
 		holder = 1300033190
@@ -213253,6 +214375,9 @@ d_perm = {
 }
 
 d_philippopolis = {
+	1887.8.14 = {
+		holder = 1300000067
+	}
 	1901.1.1 = {
 		holder = 1300000067
 		liege = k_bulgaria
@@ -213268,11 +214393,17 @@ d_philippopolis = {
 }
 
 d_phonsavan = {
+	1899.2.11 = {
+		holder = 1300033402
+	}
 	1901.1.1 = {
 		holder = 1300033402
 		liege = k_funan
 		de_jure_liege = k_funan
 		name = w20c_state_d_phonsavan_1901
+	}
+	1918.5.3 = {
+		holder = 1300033431
 	}
 	1929.1.1 = {
 		holder = 1300033431
@@ -213313,11 +214444,17 @@ d_pinghai = {
 }
 
 d_pinsk = {
+	1886.2.23 = {
+		holder = 1300033339
+	}
 	1901.1.1 = {
 		holder = 1300033339
 		liege = k_white_rus
 		de_jure_liege = k_white_rus
 		name = w20c_state_d_pinsk_1901
+	}
+	1926.9.24 = {
+		holder = 1300033285
 	}
 	1929.1.1 = {
 		holder = 1300033285
@@ -213349,6 +214486,9 @@ d_pohjanmaa = {
 		de_jure_liege = 0
 		name = w20c_region_d_pohjanmaa_1901
 	}
+	1920.1.1 = {
+		holder = 1300033385
+	}
 	1929.1.1 = {
 		holder = 1300033385
 		liege = k_finland
@@ -213379,6 +214519,9 @@ d_polotsk = {
 		de_jure_liege = k_white_rus
 		name = w20c_region_d_polotsk_1901
 	}
+	1928.12.1 = {
+		holder = 1300033371
+	}
 	1929.1.1 = {
 		holder = 1300033371
 		liege = e_russia
@@ -213388,11 +214531,17 @@ d_polotsk = {
 }
 
 d_pomerelia = {
+	1891.8.1 = {
+		holder = 1300033214
+	}
 	1901.1.1 = {
 		holder = 1300033214
 		liege = k_pomerania
 		de_jure_liege = k_pomerania
 		name = w20c_state_d_pomerelia_1901
+	}
+	1920.12.6 = {
+		holder = 1300031012
 	}
 	1929.1.1 = {
 		holder = 1300031012
@@ -213408,6 +214557,9 @@ d_pommerania = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_pommerania_1901
+	}
+	1922.7.1 = {
+		holder = 1300033246
 	}
 	1929.1.1 = {
 		holder = 1300033246
@@ -213515,11 +214667,17 @@ d_provence = {
 }
 
 d_prussia = {
+	1895.3.12 = {
+		holder = 1300033213
+	}
 	1901.1.1 = {
 		holder = 1300033213
 		liege = k_pomerania
 		de_jure_liege = k_pomerania
 		name = w20c_state_d_prussia_1901
+	}
+	1920.3.16 = {
+		holder = 1300033243
 	}
 	1929.1.1 = {
 		holder = 1300033243
@@ -213530,6 +214688,9 @@ d_prussia = {
 }
 
 d_purang = {
+	1893.1.1 = {
+		holder = 1300033167
+	}
 	1901.1.1 = {
 		holder = 1300033167
 		liege = k_himalaya
@@ -213610,6 +214771,9 @@ d_qiongguan = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_qiongguan_1901
+	}
+	1928.11.27 = {
+		holder = 1300033607
 	}
 	1929.1.1 = {
 		holder = 1300033607
@@ -213725,6 +214889,9 @@ d_ramannadesa = {
 }
 
 d_rashka = {
+	1900.4.1 = {
+		holder = 1300033517
+	}
 	1901.1.1 = {
 		holder = 1300033517
 		liege = e_anatolia
@@ -213755,11 +214922,17 @@ d_ratanakiri = {
 }
 
 d_ratanpur = {
+	1880.1.1 = {
+		holder = 1300033132
+	}
 	1901.1.1 = {
 		holder = 1300033132
 		liege = k_malwa
 		de_jure_liege = k_malwa
 		name = w20c_state_d_ratanpur_1901
+	}
+	1918.11.1 = {
+		holder = 1300033172
 	}
 	1929.1.1 = {
 		holder = 1300033172
@@ -213785,11 +214958,17 @@ d_rattapadi = {
 }
 
 d_rayy = {
+	1896.5.1 = {
+		holder = 1300000151
+	}
 	1901.1.1 = {
 		holder = 1300000151
 		liege = e_persia
 		de_jure_liege = 0
 		name = w20c_region_d_rayy_1901
+	}
+	1925.12.15 = {
+		holder = 1300000360
 	}
 	1929.1.1 = {
 		holder = 1300000360
@@ -213815,6 +214994,9 @@ d_red_levedia = {
 }
 
 d_rif = {
+	1883.1.1 = {
+		holder = 1300033492
+	}
 	1901.1.1 = {
 		holder = 1300033492
 		liege = k_maghreb
@@ -213931,6 +215113,9 @@ d_rutog = {
 }
 
 d_ruucuu = {
+	1892.7.20 = {
+		holder = 1300033641
+	}
 	1901.1.1 = {
 		holder = 1300033641
 		liege = e_japan
@@ -213980,6 +215165,9 @@ d_sagya = {
 		de_jure_liege = k_tsang
 		name = w20c_state_d_sagya_1901
 	}
+	1915.1.1 = {
+		holder = 1300031072
+	}
 	1929.1.1 = {
 		holder = 1300031072
 		liege = e_tibet
@@ -213989,11 +215177,17 @@ d_sagya = {
 }
 
 d_sahaliyan = {
+	1898.5.20 = {
+		holder = 1300033330
+	}
 	1901.1.1 = {
 		holder = 1300033330
 		liege = k_amur
 		de_jure_liege = k_amur
 		name = w20c_state_d_sahaliyan_1901
+	}
+	1927.7.27 = {
+		holder = 1300033646
 	}
 	1929.1.1 = {
 		holder = 1300033646
@@ -214043,6 +215237,9 @@ d_saint_patrick = {
 }
 
 d_sakmara = {
+	1899.10.15 = {
+		holder = 1300033337
+	}
 	1901.1.1 = {
 		holder = 1300033337
 		liege = k_bashkiria
@@ -214103,11 +215300,17 @@ d_salerno = {
 }
 
 d_salzburg = {
+	1890.6.24 = {
+		holder = 1300033226
+	}
 	1901.1.1 = {
 		holder = 1300033226
 		liege = e_carpathia
 		de_jure_liege = k_bohemia
 		name = w20c_state_d_salzburg_1901
+	}
+	1927.2.23 = {
+		holder = 1300033274
 	}
 	1929.1.1 = {
 		holder = 1300033274
@@ -214196,6 +215399,9 @@ d_sanaag = {
 		liege = k_adal
 		de_jure_liege = k_adal
 		name = w20c_state_d_sanaag_1901
+	}
+	1910.1.1 = {
+		holder = 1300033032
 	}
 	1929.1.1 = {
 		holder = 1300033032
@@ -214328,6 +215534,9 @@ d_saurashtra = {
 		de_jure_liege = 0
 		name = w20c_region_d_saurashtra_1901
 	}
+	1911.1.22 = {
+		holder = 1300033183
+	}
 	1929.1.1 = {
 		holder = 1300033183
 		liege = k_gujarat
@@ -214337,11 +215546,17 @@ d_saurashtra = {
 }
 
 d_sauvira = {
+	1900.2.17 = {
+		holder = 1300033092
+	}
 	1901.1.1 = {
 		holder = 1300033092
 		liege = k_bengal
 		de_jure_liege = k_bengal
 		name = w20c_state_d_sauvira_1901
+	}
+	1928.12.8 = {
+		holder = 1300033110
 	}
 	1929.1.1 = {
 		holder = 1300033110
@@ -214358,6 +215573,9 @@ d_savalu = {
 		de_jure_liege = 0
 		name = w20c_region_d_savalu_1901
 	}
+	1922.1.31 = {
+		holder = 1300033424
+	}
 	1929.1.1 = {
 		holder = 1300033424
 		liege = e_france
@@ -214372,6 +215590,9 @@ d_savo = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_savo_1901
+	}
+	1918.1.1 = {
+		holder = 1300033384
 	}
 	1929.1.1 = {
 		holder = 1300033384
@@ -214397,6 +215618,9 @@ d_savoie = {
 }
 
 d_sebasteia = {
+	1897.1.1 = {
+		holder = 1300033507
+	}
 	1901.1.1 = {
 		holder = 1300033507
 		liege = k_pontus
@@ -214462,6 +215686,9 @@ d_sennar = {
 		liege = k_nubia
 		de_jure_liege = k_nubia
 		name = w20c_state_d_sennar_1901
+	}
+	1927.1.1 = {
+		holder = 1300033045
 	}
 	1929.1.1 = {
 		holder = 1300033045
@@ -214547,11 +215774,17 @@ d_shanguo = {
 }
 
 d_sharka = {
+	1897.1.1 = {
+		holder = 1300032180
+	}
 	1901.1.1 = {
 		holder = 1300032180
 		liege = e_abyssinia
 		de_jure_liege = k_damot
 		name = w20c_state_d_sharka_1901
+	}
+	1928.1.1 = {
+		holder = 1300033690
 	}
 	1929.1.1 = {
 		holder = 1300033690
@@ -214590,11 +215823,17 @@ d_shimen = {
 }
 
 d_shirvan = {
+	1899.6.30 = {
+		holder = 1300033316
+	}
 	1901.1.1 = {
 		holder = 1300033316
 		liege = k_georgia
 		de_jure_liege = k_georgia
 		name = w20c_state_d_shirvan_1901
+	}
+	1926.1.21 = {
+		holder = 1300033375
 	}
 	1929.1.1 = {
 		holder = 1300033375
@@ -214626,6 +215865,9 @@ d_showa = {
 		de_jure_liege = k_abyssinia
 		name = w20c_region_d_showa_1901
 	}
+	1916.9.27 = {
+		holder = 1300000246
+	}
 	1929.1.1 = {
 		holder = 1300000246
 		liege = e_abyssinia
@@ -214641,6 +215883,9 @@ d_shuofang = {
 		de_jure_liege = 0
 		name = w20c_region_d_shuofang_1901
 	}
+	1928.11.1 = {
+		holder = 1300033612
+	}
 	1929.1.1 = {
 		holder = 1300033612
 		liege = k_guannei
@@ -214650,6 +215895,9 @@ d_shuofang = {
 }
 
 d_sibir = {
+	1896.4.24 = {
+		holder = 1300033307
+	}
 	1901.1.1 = {
 		holder = 1300033307
 		liege = e_russia
@@ -214671,6 +215919,9 @@ d_sicily = {
 		de_jure_liege = k_sicily
 		name = w20c_state_d_sicily_1901
 	}
+	1925.11.1 = {
+		holder = 1300033531
+	}
 	1929.1.1 = {
 		holder = 1300033531
 		liege = e_italy
@@ -214686,6 +215937,9 @@ d_silla = {
 		de_jure_liege = k_gurma
 		name = w20c_region_d_silla_1901
 	}
+	1926.10.23 = {
+		holder = 1300033416
+	}
 	1929.1.1 = {
 		holder = 1300033416
 		liege = k_ghana
@@ -214700,6 +215954,9 @@ d_sinai = {
 		liege = k_egypt
 		de_jure_liege = k_egypt
 		name = w20c_state_d_sinai_1901
+	}
+	1923.1.1 = {
+		holder = 1300033083
 	}
 	1929.1.1 = {
 		holder = 1300033083
@@ -214783,11 +216040,17 @@ d_sjaelland = {
 }
 
 d_skane = {
+	1892.1.1 = {
+		holder = 1300033552
+	}
 	1901.1.1 = {
 		holder = 1300033552
 		liege = k_sweden
 		de_jure_liege = k_sweden
 		name = w20c_state_d_skane_1901
+	}
+	1925.1.1 = {
+		holder = 1300033556
 	}
 	1929.1.1 = {
 		holder = 1300033556
@@ -214811,6 +216074,9 @@ d_sky_lords = {
 }
 
 d_slavonia = {
+	1883.12.4 = {
+		holder = 1300033240
+	}
 	1901.1.1 = {
 		holder = 1300033240
 		liege = k_hungary
@@ -214877,6 +216143,9 @@ d_smolensk = {
 		de_jure_liege = 0
 		name = w20c_region_d_smolensk_1901
 	}
+	1928.11.27 = {
+		holder = 1300032147
+	}
 	1929.1.1 = {
 		holder = 1300032147
 		liege = e_russia
@@ -214886,11 +216155,17 @@ d_smolensk = {
 }
 
 d_socotra = {
+	1875.1.1 = {
+		holder = 1300033011
+	}
 	1901.1.1 = {
 		holder = 1300033011
 		liege = k_yemen
 		de_jure_liege = k_yemen
 		name = w20c_state_d_socotra_1901
+	}
+	1907.1.1 = {
+		holder = 1300033049
 	}
 	1929.1.1 = {
 		holder = 1300033049
@@ -214901,6 +216176,9 @@ d_socotra = {
 }
 
 d_soghd = {
+	1885.11.12 = {
+		holder = 1300031009
+	}
 	1901.1.1 = {
 		holder = 1300031009
 		liege = k_transoxiana
@@ -214972,6 +216250,9 @@ d_sons_of_the_covenant = {
 }
 
 d_sous = {
+	1897.1.1 = {
+		holder = 1300032177
+	}
 	1901.1.1 = {
 		holder = 1300032177
 		liege = k_maghreb
@@ -215058,11 +216339,17 @@ d_st_denis_benedictines = {
 }
 
 d_steyermark = {
+	1898.12.1 = {
+		holder = 1300033228
+	}
 	1901.1.1 = {
 		holder = 1300033228
 		liege = e_carpathia
 		de_jure_liege = k_bohemia
 		name = w20c_state_d_steyermark_1901
+	}
+	1928.4.23 = {
+		holder = 1300033272
 	}
 	1929.1.1 = {
 		holder = 1300033272
@@ -215073,11 +216360,17 @@ d_steyermark = {
 }
 
 d_stravani = {
+	1891.4.12 = {
+		holder = 1300033137
+	}
 	1901.1.1 = {
 		holder = 1300033137
 		liege = k_rajputana
 		de_jure_liege = k_rajputana
 		name = w20c_state_d_stravani_1901
+	}
+	1914.7.9 = {
+		holder = 1300033176
 	}
 	1929.1.1 = {
 		holder = 1300033176
@@ -215093,6 +216386,9 @@ d_strymon = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_strymon_1901
+	}
+	1928.7.4 = {
+		holder = 1300033538
 	}
 	1929.1.1 = {
 		holder = 1300033538
@@ -215146,6 +216442,9 @@ d_suhma = {
 }
 
 d_sukhothai = {
+	1894.4.1 = {
+		holder = 1300033657
+	}
 	1901.1.1 = {
 		holder = 1300033657
 		liege = k_siam
@@ -215217,11 +216516,17 @@ d_sutiya = {
 }
 
 d_svealand = {
+	1872.9.18 = {
+		holder = 1300000155
+	}
 	1901.1.1 = {
 		holder = 1300000155
 		liege = k_sweden
 		de_jure_liege = k_sweden
 		name = w20c_region_d_svealand_1901
+	}
+	1922.10.17 = {
+		holder = 1300033387
 	}
 	1929.1.1 = {
 		holder = 1300033387
@@ -215232,11 +216537,17 @@ d_svealand = {
 }
 
 d_swabia = {
+	1899.11.14 = {
+		holder = 1300033224
+	}
 	1901.1.1 = {
 		holder = 1300033224
 		liege = k_pomerania
 		de_jure_liege = k_pomerania
 		name = w20c_state_d_swabia_1901
+	}
+	1926.5.1 = {
+		holder = 1300033255
 	}
 	1929.1.1 = {
 		holder = 1300033255
@@ -215309,6 +216620,9 @@ d_syrte = {
 		de_jure_liege = k_africa
 		name = w20c_region_d_syrte_1901
 	}
+	1928.12.18 = {
+		holder = 1300000353
+	}
 	1929.1.1 = {
 		holder = 1300000353
 		liege = e_italy
@@ -215348,6 +216662,9 @@ d_tadmekka = {
 }
 
 d_tafilalt = {
+	1886.1.1 = {
+		holder = 1300033491
+	}
 	1901.1.1 = {
 		holder = 1300033491
 		liege = k_maghreb
@@ -215459,6 +216776,9 @@ d_talas_alatau = {
 		de_jure_liege = 0
 		name = w20c_region_d_talas_alatau_1901
 	}
+	1927.3.12 = {
+		holder = 1300033368
+	}
 	1929.1.1 = {
 		holder = 1300033368
 		liege = e_russia
@@ -215498,6 +216818,9 @@ d_tamna = {
 }
 
 d_tana = {
+	1900.3.7 = {
+		holder = 1300033299
+	}
 	1901.1.1 = {
 		holder = 1300033299
 		liege = e_russia
@@ -215518,6 +216841,9 @@ d_tannu_ola = {
 		liege = k_naimania
 		de_jure_liege = k_naimania
 		name = w20c_state_d_tannu_ola_1901
+	}
+	1908.1.1 = {
+		holder = 1300033389
 	}
 	1929.1.1 = {
 		holder = 1300033389
@@ -215578,6 +216904,9 @@ d_temes = {
 		liege = k_hungary
 		de_jure_liege = k_hungary
 		name = w20c_state_d_temes_1901
+	}
+	1928.11.10 = {
+		holder = 1300033544
 	}
 	1929.1.1 = {
 		holder = 1300033544
@@ -215644,11 +216973,17 @@ d_the_isles = {
 }
 
 d_thessalonika = {
+	1899.1.1 = {
+		holder = 1300033516
+	}
 	1901.1.1 = {
 		holder = 1300033516
 		liege = e_anatolia
 		de_jure_liege = k_thessalonika
 		name = w20c_state_d_thessalonika_1901
+	}
+	1928.7.4 = {
+		holder = 1300033537
 	}
 	1929.1.1 = {
 		holder = 1300033537
@@ -215674,11 +217009,17 @@ d_thessaly = {
 }
 
 d_thrace = {
+	1895.1.1 = {
+		holder = 1300033515
+	}
 	1901.1.1 = {
 		holder = 1300033515
 		liege = e_anatolia
 		de_jure_liege = k_thessalonika
 		name = w20c_state_d_thrace_1901
+	}
+	1928.10.14 = {
+		holder = 1300033535
 	}
 	1929.1.1 = {
 		holder = 1300033535
@@ -215704,11 +217045,17 @@ d_thracesia = {
 }
 
 d_thuringia = {
+	1853.7.8 = {
+		holder = 1300033202
+	}
 	1901.1.1 = {
 		holder = 1300033202
 		liege = e_germany
 		de_jure_liege = k_east_francia
 		name = w20c_state_d_thuringia_1901
+	}
+	1928.11.6 = {
+		holder = 1300033267
 	}
 	1929.1.1 = {
 		holder = 1300033267
@@ -215725,6 +217072,9 @@ d_tiande = {
 		de_jure_liege = k_xia
 		name = w20c_region_d_tiande_1901
 	}
+	1928.12.1 = {
+		holder = 1300033617
+	}
 	1929.1.1 = {
 		holder = 1300033617
 		liege = k_hedong
@@ -215734,6 +217084,9 @@ d_tiande = {
 }
 
 d_tibesti = {
+	1859.9.7 = {
+		holder = 1300031048
+	}
 	1901.1.1 = {
 		holder = 1300031048
 		liege = 0
@@ -215827,6 +217180,9 @@ d_togina = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_togina_1901
+	}
+	1923.10.1 = {
+		holder = 1300031077
 	}
 	1929.1.1 = {
 		holder = 1300031077
@@ -215933,6 +217289,9 @@ d_tosali = {
 		de_jure_liege = 0
 		name = w20c_region_d_tosali_1901
 	}
+	1927.4.7 = {
+		holder = 1300033113
+	}
 	1929.1.1 = {
 		holder = 1300033113
 		liege = k_bengal
@@ -216002,6 +217361,9 @@ d_toulouse = {
 }
 
 d_trandalog = {
+	1894.1.1 = {
+		holder = 1300033562
+	}
 	1901.1.1 = {
 		holder = 1300033562
 		liege = k_norway
@@ -216023,6 +217385,9 @@ d_transcarpathia = {
 		de_jure_liege = k_hungary
 		name = w20c_state_d_transcarpathia_1901
 	}
+	1923.1.1 = {
+		holder = 1300033278
+	}
 	1929.1.1 = {
 		holder = 1300033278
 		liege = k_bohemia
@@ -216032,6 +217397,9 @@ d_transcarpathia = {
 }
 
 d_transcaspiana = {
+	1898.10.31 = {
+		holder = 1300033325
+	}
 	1901.1.1 = {
 		holder = 1300033325
 		liege = k_syr_darya
@@ -216167,6 +217535,9 @@ d_tuodong = {
 }
 
 d_turgay = {
+	1900.2.11 = {
+		holder = 1300033310
+	}
 	1901.1.1 = {
 		holder = 1300033310
 		liege = e_russia
@@ -216216,6 +217587,9 @@ d_turov = {
 		de_jure_liege = 0
 		name = w20c_region_d_turov_1901
 	}
+	1926.12.23 = {
+		holder = 1300033286
+	}
 	1929.1.1 = {
 		holder = 1300033286
 		liege = k_poland
@@ -216231,6 +217605,9 @@ d_tuyuhun = {
 		de_jure_liege = k_amdo
 		name = w20c_region_d_tuyuhun_1901
 	}
+	1915.10.1 = {
+		holder = 1300033613
+	}
 	1929.1.1 = {
 		holder = 1300033613
 		liege = k_guannei
@@ -216240,11 +217617,17 @@ d_tuyuhun = {
 }
 
 d_tyrol = {
+	1890.6.24 = {
+		holder = 1300033230
+	}
 	1901.1.1 = {
 		holder = 1300033230
 		liege = e_carpathia
 		de_jure_liege = k_bohemia
 		name = w20c_state_d_tyrol_1901
+	}
+	1921.6.7 = {
+		holder = 1300033273
 	}
 	1929.1.1 = {
 		holder = 1300033273
@@ -216431,11 +217814,17 @@ d_upper_lorraine = {
 }
 
 d_upper_silesia = {
+	1898.11.30 = {
+		holder = 1300033235
+	}
 	1901.1.1 = {
 		holder = 1300033235
 		liege = e_carpathia
 		de_jure_liege = k_bohemia
 		name = w20c_state_d_upper_silesia_1901
+	}
+	1923.7.24 = {
+		holder = 1300033248
 	}
 	1929.1.1 = {
 		holder = 1300033248
@@ -216534,11 +217923,17 @@ d_ustyug = {
 }
 
 d_utrecht = {
+	1888.9.1 = {
+		holder = 1300033453
+	}
 	1901.1.1 = {
 		holder = 1300033453
 		liege = e_nusantara
 		de_jure_liege = k_frisia
 		name = w20c_state_d_utrecht_1901
+	}
+	1917.10.1 = {
+		holder = 1300033454
 	}
 	1929.1.1 = {
 		holder = 1300033454
@@ -216554,6 +217949,9 @@ d_uzboy = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_uzboy_1901
+	}
+	1925.2.20 = {
+		holder = 1300033379
 	}
 	1929.1.1 = {
 		holder = 1300033379
@@ -216592,11 +217990,17 @@ d_vallombrosans = {
 }
 
 d_valois = {
+	1899.2.18 = {
+		holder = 1300000058
+	}
 	1901.1.1 = {
 		holder = 1300000058
 		liege = e_france
 		de_jure_liege = k_france
 		name = w20c_region_d_valois_1901
+	}
+	1924.6.13 = {
+		holder = 1300000257
 	}
 	1929.1.1 = {
 		holder = 1300000257
@@ -216637,6 +218041,9 @@ d_varendra = {
 }
 
 d_vaspurakan = {
+	1900.1.1 = {
+		holder = 1300033509
+	}
 	1901.1.1 = {
 		holder = 1300033509
 		liege = k_pontus
@@ -216742,6 +218149,9 @@ d_verona = {
 }
 
 d_vestlandi = {
+	1884.1.1 = {
+		holder = 1300033561
+	}
 	1901.1.1 = {
 		holder = 1300033561
 		liege = k_norway
@@ -216762,6 +218172,9 @@ d_vidharba = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_vidharba_1901
+	}
+	1927.12.16 = {
+		holder = 1300033115
 	}
 	1929.1.1 = {
 		holder = 1300033115
@@ -216802,11 +218215,17 @@ d_vijaya = {
 }
 
 d_viken = {
+	1872.9.18 = {
+		holder = 1300000155
+	}
 	1901.1.1 = {
 		holder = 1300000155
 		liege = k_norway
 		de_jure_liege = k_norway
 		name = w20c_region_d_viken_1901
+	}
+	1905.11.18 = {
+		holder = 1300000269
 	}
 	1929.1.1 = {
 		holder = 1300000269
@@ -216837,6 +218256,9 @@ d_visegrad = {
 		liege = k_hungary
 		de_jure_liege = k_hungary
 		name = w20c_region_d_visegrad_1901
+	}
+	1920.3.1 = {
+		holder = 1300000328
 	}
 	1929.1.1 = {
 		holder = 1300000328
@@ -216898,6 +218320,9 @@ d_volhynia = {
 		de_jure_liege = 0
 		name = w20c_region_d_volhynia_1901
 	}
+	1928.7.9 = {
+		holder = 1300033294
+	}
 	1929.1.1 = {
 		holder = 1300033294
 		liege = k_poland
@@ -216907,6 +218332,9 @@ d_volhynia = {
 }
 
 d_vologda = {
+	1896.8.11 = {
+		holder = 1300033333
+	}
 	1901.1.1 = {
 		holder = 1300033333
 		liege = k_opolye
@@ -216927,6 +218355,9 @@ d_voronezh = {
 		liege = e_russia
 		de_jure_liege = k_mordvinia
 		name = w20c_state_d_voronezh_1901
+	}
+	1928.8.1 = {
+		holder = 1300033351
 	}
 	1929.1.1 = {
 		holder = 1300033351
@@ -216967,11 +218398,17 @@ d_vyadhapura = {
 }
 
 d_wadai = {
+	1898.8.1 = {
+		holder = 1300031082
+	}
 	1901.1.1 = {
 		holder = 1300031082
 		liege = 0
 		de_jure_liege = k_burgundy
 		name = w20c_state_d_wadai_1901
+	}
+	1926.1.26 = {
+		holder = 1300033427
 	}
 	1929.1.1 = {
 		holder = 1300033427
@@ -217003,6 +218440,9 @@ d_wagadugu = {
 		de_jure_liege = 0
 		name = w20c_region_d_wagadugu_1901
 	}
+	1928.1.13 = {
+		holder = 1300033422
+	}
 	1929.1.1 = {
 		holder = 1300033422
 		liege = k_ghana
@@ -217027,11 +218467,17 @@ d_wandala = {
 }
 
 d_warangal = {
+	1869.2.26 = {
+		holder = 1300032199
+	}
 	1901.1.1 = {
 		holder = 1300032199
 		liege = e_britannia
 		de_jure_liege = k_telingana
 		name = w20c_state_d_warangal_1901
+	}
+	1911.8.29 = {
+		holder = 1300000330
 	}
 	1929.1.1 = {
 		holder = 1300000330
@@ -217121,6 +218567,9 @@ d_west_ajuraan = {
 		de_jure_liege = 0
 		name = w20c_region_d_west_ajuraan_1901
 	}
+	1922.1.1 = {
+		holder = 1300033692
+	}
 	1929.1.1 = {
 		holder = 1300033692
 		liege = k_w20c_harar
@@ -217130,11 +218579,17 @@ d_west_ajuraan = {
 }
 
 d_west_bando = {
+	1867.2.13 = {
+		holder = 1300000145
+	}
 	1901.1.1 = {
 		holder = 1300000145
 		liege = e_japan
 		de_jure_liege = k_azuma
 		name = w20c_region_d_west_bando_1901
+	}
+	1926.12.25 = {
+		holder = 1300000274
 	}
 	1929.1.1 = {
 		holder = 1300000274
@@ -217160,11 +218615,17 @@ d_west_darfur = {
 }
 
 d_west_franconia = {
+	1892.3.13 = {
+		holder = 1300000519
+	}
 	1901.1.1 = {
 		holder = 1300000519
 		liege = e_germany
 		de_jure_liege = k_east_francia
 		name = w20c_state_d_west_franconia_1901
+	}
+	1928.2.14 = {
+		holder = 1300033261
 	}
 	1929.1.1 = {
 		holder = 1300033261
@@ -217235,11 +218696,17 @@ d_western_sayan = {
 }
 
 d_westfalen = {
+	1893.5.12 = {
+		holder = 1300033207
+	}
 	1901.1.1 = {
 		holder = 1300033207
 		liege = e_germany
 		de_jure_liege = k_saxony
 		name = w20c_state_d_westfalen_1901
+	}
+	1920.9.1 = {
+		holder = 1300033268
 	}
 	1929.1.1 = {
 		holder = 1300033268
@@ -217250,11 +218717,17 @@ d_westfalen = {
 }
 
 d_wielkopolska = {
+	1899.10.9 = {
+		holder = 1300033218
+	}
 	1901.1.1 = {
 		holder = 1300033218
 		liege = k_pomerania
 		de_jure_liege = k_pomerania
 		name = w20c_state_d_wielkopolska_1901
+	}
+	1928.5.9 = {
+		holder = 1300033288
 	}
 	1929.1.1 = {
 		holder = 1300033288
@@ -217280,11 +218753,17 @@ d_worodugu = {
 }
 
 d_wuli = {
+	1900.3.21 = {
+		holder = 1300033026
+	}
 	1901.1.1 = {
 		holder = 1300033026
 		liege = e_britannia
 		de_jure_liege = k_kaabu
 		name = w20c_state_d_wuli_1901
+	}
+	1928.11.29 = {
+		holder = 1300033078
 	}
 	1929.1.1 = {
 		holder = 1300033078
@@ -217295,11 +218774,17 @@ d_wuli = {
 }
 
 d_wuxi = {
+	1898.10.1 = {
+		holder = 1300033575
+	}
 	1901.1.1 = {
 		holder = 1300033575
 		liege = k_shannan
 		de_jure_liege = k_shannan
 		name = w20c_state_d_wuxi_1901
+	}
+	1920.1.1 = {
+		holder = 1300033634
 	}
 	1929.1.1 = {
 		holder = 1300033634
@@ -217315,6 +218800,9 @@ d_wuxin = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_wuxin_1901
+	}
+	1926.1.1 = {
+		holder = 1300033625
 	}
 	1929.1.1 = {
 		holder = 1300033625
@@ -217370,6 +218858,9 @@ d_xichuan = {
 }
 
 d_xigaze = {
+	1888.1.1 = {
+		holder = 1300031070
+	}
 	1901.1.1 = {
 		holder = 1300031070
 		liege = e_tibet
@@ -217490,11 +218981,17 @@ d_xiyuan = {
 }
 
 d_xuanshe = {
+	1899.10.1 = {
+		holder = 1300033571
+	}
 	1901.1.1 = {
 		holder = 1300033571
 		liege = k_jiangxi
 		de_jure_liege = k_jiangxi
 		name = w20c_state_d_xuanshe_1901
+	}
+	1927.3.27 = {
+		holder = 1300033601
 	}
 	1929.1.1 = {
 		holder = 1300033601
@@ -217520,6 +219017,9 @@ d_xusi = {
 }
 
 d_yamama = {
+	1891.1.1 = {
+		holder = 1300033720
+	}
 	1901.1.1 = {
 		holder = 1300033720
 		liege = k_arabia
@@ -217571,6 +219071,9 @@ d_yanyun_yuyi = {
 		de_jure_liege = k_w20c_chahar
 		name = w20c_region_d_yanyun_yuyi_1901
 	}
+	1928.11.1 = {
+		holder = 1300033618
+	}
 	1929.1.1 = {
 		holder = 1300033618
 		liege = k_hedong
@@ -217610,6 +219113,9 @@ d_yatenga = {
 }
 
 d_yazd = {
+	1894.1.1 = {
+		holder = 1300033697
+	}
 	1901.1.1 = {
 		holder = 1300033697
 		liege = e_persia
@@ -217631,6 +219137,9 @@ d_yedisan = {
 		de_jure_liege = 0
 		name = w20c_region_d_yedisan_1901
 	}
+	1928.12.27 = {
+		holder = 1300033370
+	}
 	1929.1.1 = {
 		holder = 1300033370
 		liege = k_pontic_steppe
@@ -217640,6 +219149,9 @@ d_yedisan = {
 }
 
 d_yenisei_kan = {
+	1898.1.21 = {
+		holder = 1300033326
+	}
 	1901.1.1 = {
 		holder = 1300033326
 		liege = k_angara
@@ -217736,6 +219248,9 @@ d_yongxing = {
 		de_jure_liege = 0
 		name = w20c_region_d_yongxing_1901
 	}
+	1927.11.1 = {
+		holder = 1300033610
+	}
 	1929.1.1 = {
 		holder = 1300033610
 		liege = k_guannei
@@ -217760,6 +219275,9 @@ d_york = {
 }
 
 d_youzhou = {
+	1875.2.25 = {
+		holder = 1300000403
+	}
 	1901.1.1 = {
 		holder = 1300000403
 		liege = h_china
@@ -217795,6 +219313,9 @@ d_yuncao = {
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_region_d_yuncao_1901
+	}
+	1928.5.1 = {
+		holder = 1300033614
 	}
 	1929.1.1 = {
 		holder = 1300033614
@@ -217891,11 +219412,17 @@ d_zadoi = {
 }
 
 d_zaila = {
+	1900.12.6 = {
+		holder = 1300033399
+	}
 	1901.1.1 = {
 		holder = 1300033399
 		liege = e_france
 		de_jure_liege = k_burgundy
 		name = w20c_state_d_zaila_1901
+	}
+	1924.5.18 = {
+		holder = 1300033428
 	}
 	1929.1.1 = {
 		holder = 1300033428
@@ -217951,11 +219478,17 @@ d_zanskar = {
 }
 
 d_zanzibar = {
+	1896.8.27 = {
+		holder = 1300032183
+	}
 	1901.1.1 = {
 		holder = 1300032183
 		liege = e_britannia
 		de_jure_liege = k_cyprus
 		name = w20c_state_d_zanzibar_1901
+	}
+	1911.12.8 = {
+		holder = 1300000304
 	}
 	1929.1.1 = {
 		holder = 1300000304
@@ -218050,11 +219583,17 @@ d_zhaoxin = {
 }
 
 d_zhedong = {
+	1900.11.25 = {
+		holder = 1300033574
+	}
 	1901.1.1 = {
 		holder = 1300033574
 		liege = k_fujian
 		de_jure_liege = k_fujian
 		name = w20c_state_d_zhedong_1901
+	}
+	1928.11.1 = {
+		holder = 1300033600
 	}
 	1929.1.1 = {
 		holder = 1300033600
@@ -218080,6 +219619,9 @@ d_zhenghua = {
 }
 
 d_zhetysu = {
+	1890.11.5 = {
+		holder = 1300033324
+	}
 	1901.1.1 = {
 		holder = 1300033324
 		liege = k_syr_darya
@@ -218101,6 +219643,9 @@ d_zhexi = {
 		de_jure_liege = 0
 		name = w20c_region_d_zhexi_1901
 	}
+	1927.9.17 = {
+		holder = 1300033635
+	}
 	1929.1.1 = {
 		holder = 1300033635
 		liege = h_china
@@ -218110,11 +219655,17 @@ d_zhexi = {
 }
 
 d_ziqing = {
+	1899.12.6 = {
+		holder = 1300000200
+	}
 	1901.1.1 = {
 		holder = 1300000200
 		liege = h_china
 		de_jure_liege = k_qingxu
 		name = w20c_state_d_ziqing_1901
+	}
+	1928.1.1 = {
+		holder = 1300033633
 	}
 	1929.1.1 = {
 		holder = 1300033633
@@ -218164,11 +219715,17 @@ e_aarlud_khanate = {
 }
 
 e_abyssinia = {
+	1889.3.1 = {
+		holder = 1300000146
+	}
 	1901.1.1 = {
 		holder = 1300000146
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_e_abyssinia_1901
+	}
+	1916.9.27 = {
+		holder = 1300000246
 	}
 	1929.1.1 = {
 		holder = 1300000246
@@ -218218,6 +219775,9 @@ e_amur = {
 }
 
 e_anatolia = {
+	1876.8.31 = {
+		holder = 1300000004
+	}
 	1901.1.1 = {
 		holder = 1300000004
 		liege = 0
@@ -218388,6 +219948,9 @@ e_byzantium = {
 }
 
 e_carpathia = {
+	1848.12.2 = {
+		holder = 1300000071
+	}
 	1901.1.1 = {
 		holder = 1300000071
 		liege = 0
@@ -218454,11 +220017,17 @@ e_deccan = {
 }
 
 e_france = {
+	1899.2.18 = {
+		holder = 1300000058
+	}
 	1901.1.1 = {
 		holder = 1300000058
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_e_france_1901
+	}
+	1924.6.13 = {
+		holder = 1300000257
 	}
 	1929.1.1 = {
 		holder = 1300000257
@@ -218469,11 +220038,17 @@ e_france = {
 }
 
 e_germany = {
+	1888.6.15 = {
+		holder = 1300000193
+	}
 	1901.1.1 = {
 		holder = 1300000193
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_e_germany_1901
+	}
+	1925.5.12 = {
+		holder = 1300000347
 	}
 	1929.1.1 = {
 		holder = 1300000347
@@ -218497,6 +220072,9 @@ e_golden_horde = {
 }
 
 e_goryeo = {
+	1864.1.21 = {
+		holder = 1300000090
+	}
 	1901.1.1 = {
 		holder = 1300000090
 		liege = 0
@@ -218602,6 +220180,9 @@ e_illyria = {
 }
 
 e_italy = {
+	1900.7.29 = {
+		holder = 1300000189
+	}
 	1901.1.1 = {
 		holder = 1300000189
 		liege = 0
@@ -218617,11 +220198,17 @@ e_italy = {
 }
 
 e_japan = {
+	1867.2.13 = {
+		holder = 1300000145
+	}
 	1901.1.1 = {
 		holder = 1300000145
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_e_japan_1901
+	}
+	1926.12.25 = {
+		holder = 1300000274
 	}
 	1929.1.1 = {
 		holder = 1300000274
@@ -218936,6 +220523,9 @@ e_mongolia = {
 		liege = 0
 		de_jure_liege = h_china
 	}
+	1927.11.16 = {
+		holder = 1300031024
+	}
 	1929.1.1 = {
 		holder = 1300031024
 		liege = 0
@@ -218958,6 +220548,9 @@ e_north_sea = {
 }
 
 e_nusantara = {
+	1890.11.23 = {
+		holder = 1300000194
+	}
 	1901.1.1 = {
 		holder = 1300000194
 		liege = 0
@@ -219012,11 +220605,17 @@ e_outremer = {
 }
 
 e_persia = {
+	1896.5.1 = {
+		holder = 1300000151
+	}
 	1901.1.1 = {
 		holder = 1300000151
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_e_persia_1901
+	}
+	1925.12.15 = {
+		holder = 1300000360
 	}
 	1929.1.1 = {
 		holder = 1300000360
@@ -219053,11 +220652,17 @@ e_red_horde = {
 }
 
 e_russia = {
+	1894.11.1 = {
+		holder = 1300000153
+	}
 	1901.1.1 = {
 		holder = 1300000153
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_e_russia_1901
+	}
+	1922.12.30 = {
+		holder = 1300000326
 	}
 	1929.1.1 = {
 		holder = 1300000326
@@ -219120,6 +220725,9 @@ e_slavia = {
 }
 
 e_spain = {
+	1886.5.17 = {
+		holder = 1300000014
+	}
 	1901.1.1 = {
 		holder = 1300000014
 		liege = 0
@@ -219174,6 +220782,9 @@ e_tartaria = {
 }
 
 e_tibet = {
+	1879.7.31 = {
+		holder = 1300031071
+	}
 	1901.1.1 = {
 		holder = 1300031071
 		liege = h_china
@@ -219345,11 +220956,17 @@ h_carolingian = {
 }
 
 h_china = {
+	1875.2.25 = {
+		holder = 1300000403
+	}
 	1901.1.1 = {
 		holder = 1300000403
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_h_china_1901
+	}
+	1928.10.10 = {
+		holder = 1300000235
 	}
 	1929.1.1 = {
 		holder = 1300000235
@@ -219438,6 +221055,9 @@ h_roman_republic = {
 }
 
 k_abyssinia = {
+	1889.3.1 = {
+		holder = 1300000146
+	}
 	1901.1.1 = {
 		holder = 1300000146
 		liege = e_abyssinia
@@ -219453,11 +221073,17 @@ k_abyssinia = {
 }
 
 k_adal = {
+	1898.10.1 = {
+		holder = 1300033031
+	}
 	1901.1.1 = {
 		holder = 1300033031
 		liege = e_britannia
 		de_jure_liege = e_britannia
 		name = w20c_state_k_adal_1901
+	}
+	1925.11.29 = {
+		holder = 1300033082
 	}
 	1929.1.1 = {
 		holder = 1300033082
@@ -219481,6 +221107,9 @@ k_adiukru = {
 }
 
 k_africa = {
+	1900.7.1 = {
+		holder = 1300033501
+	}
 	1901.1.1 = {
 		holder = 1300033501
 		liege = e_anatolia
@@ -219510,11 +221139,17 @@ k_ajuraan = {
 }
 
 k_akan = {
+	1900.12.17 = {
+		holder = 1300033022
+	}
 	1901.1.1 = {
 		holder = 1300033022
 		liege = e_britannia
 		de_jure_liege = e_britannia
 		name = w20c_state_k_akan_1901
+	}
+	1927.7.19 = {
+		holder = 1300033073
 	}
 	1929.1.1 = {
 		holder = 1300033073
@@ -219530,6 +221165,9 @@ k_albania = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1928.9.1 = {
+		holder = 1300000206
+	}
 	1929.1.1 = {
 		holder = 1300000206
 		liege = 0
@@ -219539,6 +221177,9 @@ k_albania = {
 }
 
 k_amdo = {
+	1898.12.11 = {
+		holder = 1300033594
+	}
 	1901.1.1 = {
 		holder = 1300033594
 		liege = h_china
@@ -219554,6 +221195,9 @@ k_amdo = {
 }
 
 k_amur = {
+	1898.4.9 = {
+		holder = 1300033303
+	}
 	1901.1.1 = {
 		holder = 1300033303
 		liege = e_russia
@@ -219574,6 +221218,9 @@ k_anatolia = {
 		liege = 0
 		de_jure_liege = e_anatolia
 		name = w20c_region_k_anatolia_1901
+	}
+	1923.10.29 = {
+		holder = 1300000338
 	}
 	1929.1.1 = {
 		holder = 1300000338
@@ -219628,6 +221275,9 @@ k_andhra = {
 }
 
 k_angara = {
+	1900.5.3 = {
+		holder = 1300033302
+	}
 	1901.1.1 = {
 		holder = 1300033302
 		liege = e_russia
@@ -219658,11 +221308,17 @@ k_aquitaine = {
 }
 
 k_arabia = {
+	1897.12.1 = {
+		holder = 1300031016
+	}
 	1901.1.1 = {
 		holder = 1300031016
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_arabia_1901
+	}
+	1926.1.8 = {
+		holder = 1300000201
 	}
 	1929.1.1 = {
 		holder = 1300000201
@@ -219732,6 +221388,9 @@ k_austria = {
 		holder = 1300000071
 		liege = e_carpathia
 		de_jure_liege = 0
+	}
+	1928.12.10 = {
+		holder = 1300000402
 	}
 	1929.1.1 = {
 		holder = 1300000402
@@ -219827,6 +221486,9 @@ k_bale = {
 }
 
 k_balhae = {
+	1899.5.4 = {
+		holder = 1300033586
+	}
 	1901.1.1 = {
 		holder = 1300033586
 		liege = h_china
@@ -219857,11 +221519,17 @@ k_bashkiria = {
 }
 
 k_bavaria = {
+	1886.6.13 = {
+		holder = 1300000156
+	}
 	1901.1.1 = {
 		holder = 1300000156
 		liege = e_germany
 		de_jure_liege = e_germany
 		name = w20c_state_k_bavaria_1901
+	}
+	1924.6.30 = {
+		holder = 1300000506
 	}
 	1929.1.1 = {
 		holder = 1300000506
@@ -219885,11 +221553,17 @@ k_bene_israel = {
 }
 
 k_bengal = {
+	1899.1.6 = {
+		holder = 1300000081
+	}
 	1901.1.1 = {
 		holder = 1300000081
 		liege = e_britannia
 		de_jure_liege = e_britannia
 		name = w20c_state_k_bengal_1901
+	}
+	1926.4.3 = {
+		holder = 1300000244
 	}
 	1929.1.1 = {
 		holder = 1300000244
@@ -219951,6 +221625,9 @@ k_bohemia = {
 		de_jure_liege = e_carpathia
 		name = w20c_region_k_bohemia_1901
 	}
+	1918.11.14 = {
+		holder = 1300000188
+	}
 	1929.1.1 = {
 		holder = 1300000188
 		liege = 0
@@ -219960,6 +221637,9 @@ k_bohemia = {
 }
 
 k_borgu = {
+	1900.1.1 = {
+		holder = 1300000072
+	}
 	1901.1.1 = {
 		holder = 1300000072
 		liege = e_britannia
@@ -220016,11 +221696,17 @@ k_brittany = {
 }
 
 k_brunei = {
+	1885.5.30 = {
+		holder = 1300000502
+	}
 	1901.1.1 = {
 		holder = 1300000502
 		liege = e_britannia
 		de_jure_liege = e_britannia
 		name = w20c_state_k_brunei_1901
+	}
+	1924.9.11 = {
+		holder = 1300000205
 	}
 	1929.1.1 = {
 		holder = 1300000205
@@ -220031,11 +221717,17 @@ k_brunei = {
 }
 
 k_bulgaria = {
+	1887.8.14 = {
+		holder = 1300000067
+	}
 	1901.1.1 = {
 		holder = 1300000067
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_bulgaria_1901
+	}
+	1918.10.3 = {
+		holder = 1300000229
 	}
 	1929.1.1 = {
 		holder = 1300000229
@@ -220177,6 +221869,9 @@ k_caucasus = {
 		de_jure_liege = e_russia
 		name = w20c_region_k_caucasus_1901
 	}
+	1928.1.1 = {
+		holder = 1300033355
+	}
 	1929.1.1 = {
 		holder = 1300033355
 		liege = e_russia
@@ -220201,11 +221896,17 @@ k_champa = {
 }
 
 k_chenla = {
+	1860.10.19 = {
+		holder = 1300000505
+	}
 	1901.1.1 = {
 		holder = 1300000505
 		liege = e_france
 		de_jure_liege = e_france
 		name = w20c_state_k_chenla_1901
+	}
+	1927.8.9 = {
+		holder = 1300000369
 	}
 	1929.1.1 = {
 		holder = 1300000369
@@ -220275,6 +221976,9 @@ k_cuman = {
 		de_jure_liege = e_russia
 		name = w20c_region_k_cuman_1901
 	}
+	1925.9.12 = {
+		holder = 1300033366
+	}
 	1929.1.1 = {
 		holder = 1300033366
 		liege = e_russia
@@ -220312,11 +222016,17 @@ k_cyprus = {
 }
 
 k_dacia = {
+	1866.5.22 = {
+		holder = 1300000404
+	}
 	1901.1.1 = {
 		holder = 1300000404
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_dacia_1901
+	}
+	1927.7.20 = {
+		holder = 1300000324
 	}
 	1929.1.1 = {
 		holder = 1300000324
@@ -220342,11 +222052,17 @@ k_daibei = {
 }
 
 k_dali = {
+	1900.12.5 = {
+		holder = 1300033578
+	}
 	1901.1.1 = {
 		holder = 1300033578
 		liege = h_china
 		de_jure_liege = e_liangyi
 		name = w20c_state_k_dali_1901
+	}
+	1927.8.1 = {
+		holder = 1300032301
 	}
 	1929.1.1 = {
 		holder = 1300032301
@@ -220398,6 +222114,9 @@ k_danelaw = {
 }
 
 k_darfur = {
+	1898.9.1 = {
+		holder = 1300031011
+	}
 	1901.1.1 = {
 		holder = 1300031011
 		liege = 0
@@ -220443,11 +222162,17 @@ k_delhi = {
 }
 
 k_denmark = {
+	1863.11.15 = {
+		holder = 1300000043
+	}
 	1901.1.1 = {
 		holder = 1300000043
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_denmark_1901
+	}
+	1912.5.14 = {
+		holder = 1300000236
 	}
 	1929.1.1 = {
 		holder = 1300000236
@@ -220458,6 +222183,9 @@ k_denmark = {
 }
 
 k_dongchuan = {
+	1898.7.12 = {
+		holder = 1300033583
+	}
 	1901.1.1 = {
 		holder = 1300033583
 		liege = h_china
@@ -220516,11 +222244,17 @@ k_east_francia = {
 }
 
 k_egypt = {
+	1892.1.7 = {
+		holder = 1300000001
+	}
 	1901.1.1 = {
 		holder = 1300000001
 		liege = e_britannia
 		de_jure_liege = 0
 		name = w20c_state_k_egypt_1901
+	}
+	1917.10.9 = {
+		holder = 1300000256
 	}
 	1929.1.1 = {
 		holder = 1300000256
@@ -220577,6 +222311,9 @@ k_esthonia = {
 		de_jure_liege = e_russia
 		name = w20c_state_k_esthonia_1901
 	}
+	1928.12.4 = {
+		holder = 1300000222
+	}
 	1929.1.1 = {
 		holder = 1300000222
 		liege = 0
@@ -220604,6 +222341,9 @@ k_finland = {
 		liege = e_russia
 		de_jure_liege = e_russia
 		name = w20c_region_k_finland_1901
+	}
+	1925.3.1 = {
+		holder = 1300000309
 	}
 	1929.1.1 = {
 		holder = 1300000309
@@ -220657,11 +222397,17 @@ k_frisia = {
 }
 
 k_fujian = {
+	1898.10.25 = {
+		holder = 1300033573
+	}
 	1901.1.1 = {
 		holder = 1300033573
 		liege = h_china
 		de_jure_liege = e_jingyang
 		name = w20c_state_k_fujian_1901
+	}
+	1927.5.1 = {
+		holder = 1300033602
 	}
 	1929.1.1 = {
 		holder = 1300033602
@@ -220672,6 +222418,9 @@ k_fujian = {
 }
 
 k_funan = {
+	1897.2.13 = {
+		holder = 1300032210
+	}
 	1901.1.1 = {
 		holder = 1300032210
 		liege = e_france
@@ -220714,11 +222463,17 @@ k_genoa = {
 }
 
 k_georgia = {
+	1896.12.24 = {
+		holder = 1300033298
+	}
 	1901.1.1 = {
 		holder = 1300033298
 		liege = e_russia
 		de_jure_liege = e_russia
 		name = w20c_state_k_georgia_1901
+	}
+	1926.12.8 = {
+		holder = 1300033372
 	}
 	1929.1.1 = {
 		holder = 1300033372
@@ -220748,6 +222503,9 @@ k_ghana = {
 		de_jure_liege = 0
 		name = w20c_region_k_ghana_1901
 	}
+	1923.3.18 = {
+		holder = 1300033415
+	}
 	1929.1.1 = {
 		holder = 1300033415
 		liege = e_france
@@ -220757,6 +222515,9 @@ k_ghana = {
 }
 
 k_gobi = {
+	1899.5.30 = {
+		holder = 1300033593
+	}
 	1901.1.1 = {
 		holder = 1300033593
 		liege = h_china
@@ -220777,6 +222538,9 @@ k_goguryeo = {
 		liege = 0
 		de_jure_liege = e_goryeo
 		name = w20c_region_k_goguryeo_1901
+	}
+	1927.12.10 = {
+		holder = 1300033644
 	}
 	1929.1.1 = {
 		holder = 1300033644
@@ -220802,11 +222566,17 @@ k_gondwana = {
 }
 
 k_guannei = {
+	1900.12.5 = {
+		holder = 1300033580
+	}
 	1901.1.1 = {
 		holder = 1300033580
 		liege = h_china
 		de_jure_liege = e_yongliang
 		name = w20c_state_k_guannei_1901
+	}
+	1927.1.1 = {
+		holder = 1300000253
 	}
 	1929.1.1 = {
 		holder = 1300000253
@@ -220866,6 +222636,9 @@ k_gujarat = {
 		de_jure_liege = e_britannia
 		name = w20c_region_k_gujarat_1901
 	}
+	1928.5.19 = {
+		holder = 1300033123
+	}
 	1929.1.1 = {
 		holder = 1300033123
 		liege = e_britannia
@@ -220890,6 +222663,9 @@ k_gur = {
 }
 
 k_gurma = {
+	1900.11.1 = {
+		holder = 1300033392
+	}
 	1901.1.1 = {
 		holder = 1300033392
 		liege = e_france
@@ -220933,6 +222709,9 @@ k_hansa = {
 }
 
 k_hausaland = {
+	1891.3.25 = {
+		holder = 1300031050
+	}
 	1901.1.1 = {
 		holder = 1300031050
 		liege = 0
@@ -220969,6 +222748,9 @@ k_hedong = {
 		de_jure_liege = e_zhongyuan
 		name = w20c_region_k_hedong_1901
 	}
+	1917.9.3 = {
+		holder = 1300000397
+	}
 	1929.1.1 = {
 		holder = 1300000397
 		liege = h_china
@@ -220978,11 +222760,17 @@ k_hedong = {
 }
 
 k_hellas = {
+	1863.6.6 = {
+		holder = 1300000080
+	}
 	1901.1.1 = {
 		holder = 1300000080
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_hellas_1901
+	}
+	1926.8.24 = {
+		holder = 1300000401
 	}
 	1929.1.1 = {
 		holder = 1300000401
@@ -221023,11 +222811,17 @@ k_hexi = {
 }
 
 k_himalaya = {
+	1881.5.17 = {
+		holder = 1300031037
+	}
 	1901.1.1 = {
 		holder = 1300031037
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_himalaya_1901
+	}
+	1911.12.11 = {
+		holder = 1300031039
 	}
 	1929.1.1 = {
 		holder = 1300031039
@@ -221068,11 +222862,17 @@ k_huainan = {
 }
 
 k_hujung_medini = {
+	1896.1.1 = {
+		holder = 1300033107
+	}
 	1901.1.1 = {
 		holder = 1300033107
 		liege = e_britannia
 		de_jure_liege = e_britannia
 		name = w20c_state_k_hujung_medini_1901
+	}
+	1926.5.9 = {
+		holder = 1300033125
 	}
 	1929.1.1 = {
 		holder = 1300033125
@@ -221098,11 +222898,17 @@ k_hunan = {
 }
 
 k_hungary = {
+	1899.2.26 = {
+		holder = 1300000121
+	}
 	1901.1.1 = {
 		holder = 1300000121
 		liege = e_carpathia
 		de_jure_liege = e_carpathia
 		name = w20c_state_k_hungary_1901
+	}
+	1920.3.1 = {
+		holder = 1300000328
 	}
 	1929.1.1 = {
 		holder = 1300000328
@@ -221113,11 +222919,17 @@ k_hungary = {
 }
 
 k_igbo-benue = {
+	1900.1.1 = {
+		holder = 1300033013
+	}
 	1901.1.1 = {
 		holder = 1300033013
 		liege = e_britannia
 		de_jure_liege = e_britannia
 		name = w20c_state_k_igbo_benue_1901
+	}
+	1925.11.13 = {
+		holder = 1300033051
 	}
 	1929.1.1 = {
 		holder = 1300033051
@@ -221204,6 +223016,9 @@ k_jerusalem = {
 		de_jure_liege = e_anatolia
 		name = w20c_region_k_jerusalem_1901
 	}
+	1928.12.6 = {
+		holder = 1300031043
+	}
 	1929.1.1 = {
 		holder = 1300031043
 		liege = e_britannia
@@ -221228,6 +223043,9 @@ k_jiangdong = {
 }
 
 k_jiangxi = {
+	1890.11.22 = {
+		holder = 1300033569
+	}
 	1901.1.1 = {
 		holder = 1300033569
 		liege = h_china
@@ -221269,11 +223087,17 @@ k_kabisay-an = {
 }
 
 k_kabulistan = {
+	1880.7.20 = {
+		holder = 1300000501
+	}
 	1901.1.1 = {
 		holder = 1300000501
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_kabulistan_1901
+	}
+	1919.2.21 = {
+		holder = 1300000213
 	}
 	1929.1.1 = {
 		holder = 1300000213
@@ -221299,6 +223123,9 @@ k_kamarupa = {
 }
 
 k_kanem = {
+	1900.4.22 = {
+		holder = 1300031005
+	}
 	1901.1.1 = {
 		holder = 1300031005
 		liege = 0
@@ -221327,6 +223154,9 @@ k_karaman = {
 }
 
 k_karnata = {
+	1894.12.28 = {
+		holder = 1300000317
+	}
 	1901.1.1 = {
 		holder = 1300000317
 		liege = e_britannia
@@ -221342,11 +223172,17 @@ k_karnata = {
 }
 
 k_kashmir = {
+	1885.9.12 = {
+		holder = 1300000503
+	}
 	1901.1.1 = {
 		holder = 1300000503
 		liege = e_britannia
 		de_jure_liege = e_britannia
 		name = w20c_state_k_kashmir_1901
+	}
+	1925.9.23 = {
+		holder = 1300000316
 	}
 	1929.1.1 = {
 		holder = 1300000316
@@ -221408,6 +223244,9 @@ k_khorasan = {
 		de_jure_liege = e_persia
 		name = w20c_state_k_khorasan_1901
 	}
+	1928.1.1 = {
+		holder = 1300032247
+	}
 	1929.1.1 = {
 		holder = 1300032247
 		liege = e_persia
@@ -221417,11 +223256,17 @@ k_khorasan = {
 }
 
 k_khotan = {
+	1895.1.1 = {
+		holder = 1300033582
+	}
 	1901.1.1 = {
 		holder = 1300033582
 		liege = h_china
 		de_jure_liege = e_yongliang
 		name = w20c_state_k_khotan_1901
+	}
+	1928.7.9 = {
+		holder = 1300033624
 	}
 	1929.1.1 = {
 		holder = 1300033624
@@ -221477,6 +223322,9 @@ k_kosala = {
 }
 
 k_krete = {
+	1898.12.21 = {
+		holder = 1300031010
+	}
 	1901.1.1 = {
 		holder = 1300031010
 		liege = 0
@@ -221506,11 +223354,17 @@ k_kuizhou = {
 }
 
 k_lanka = {
+	1896.2.10 = {
+		holder = 1300033105
+	}
 	1901.1.1 = {
 		holder = 1300033105
 		liege = e_britannia
 		de_jure_liege = e_britannia
 		name = w20c_state_k_lanka_1901
+	}
+	1928.8.20 = {
+		holder = 1300033124
 	}
 	1929.1.1 = {
 		holder = 1300033124
@@ -221536,11 +223390,17 @@ k_leon = {
 }
 
 k_lhomon = {
+	1895.12.15 = {
+		holder = 1300000439
+	}
 	1901.1.1 = {
 		holder = 1300000439
 		liege = e_france
 		de_jure_liege = e_france
 		name = w20c_state_k_lhomon_1901
+	}
+	1904.3.26 = {
+		holder = 1300000368
 	}
 	1929.1.1 = {
 		holder = 1300000368
@@ -221566,11 +223426,17 @@ k_liangzhe = {
 }
 
 k_lingnan = {
+	1900.9.26 = {
+		holder = 1300033576
+	}
 	1901.1.1 = {
 		holder = 1300033576
 		liege = h_china
 		de_jure_liege = e_jingyang
 		name = w20c_state_k_lingnan_1901
+	}
+	1928.3.1 = {
+		holder = 1300033606
 	}
 	1929.1.1 = {
 		holder = 1300033606
@@ -221602,6 +223468,9 @@ k_lithuania = {
 		de_jure_liege = e_russia
 		name = w20c_region_k_lithuania_1901
 	}
+	1926.12.19 = {
+		holder = 1300000216
+	}
 	1929.1.1 = {
 		holder = 1300000216
 		liege = 0
@@ -221631,6 +223500,9 @@ k_livonia = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1927.4.8 = {
+		holder = 1300000267
+	}
 	1929.1.1 = {
 		holder = 1300000267
 		liege = 0
@@ -221640,11 +223512,17 @@ k_livonia = {
 }
 
 k_lotharingia = {
+	1865.12.17 = {
+		holder = 1300000130
+	}
 	1901.1.1 = {
 		holder = 1300000130
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_lotharingia_1901
+	}
+	1909.12.23 = {
+		holder = 1300000208
 	}
 	1929.1.1 = {
 		holder = 1300000208
@@ -221655,11 +223533,17 @@ k_lotharingia = {
 }
 
 k_lusung = {
+	1900.5.5 = {
+		holder = 1300031078
+	}
 	1901.1.1 = {
 		holder = 1300031078
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_lusung_1901
+	}
+	1928.3.1 = {
+		holder = 1300031079
 	}
 	1929.1.1 = {
 		holder = 1300031079
@@ -221685,11 +223569,17 @@ k_luzhen = {
 }
 
 k_maghreb = {
+	1894.6.9 = {
+		holder = 1300000002
+	}
 	1901.1.1 = {
 		holder = 1300000002
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_maghreb_1901
+	}
+	1927.11.18 = {
+		holder = 1300000334
 	}
 	1929.1.1 = {
 		holder = 1300000334
@@ -221743,11 +223633,17 @@ k_makran = {
 }
 
 k_malayadvipa = {
+	1899.10.3 = {
+		holder = 1300033463
+	}
 	1901.1.1 = {
 		holder = 1300033463
 		liege = e_nusantara
 		de_jure_liege = e_nusantara
 		name = w20c_state_k_malayadvipa_1901
+	}
+	1926.9.7 = {
+		holder = 1300032277
 	}
 	1929.1.1 = {
 		holder = 1300032277
@@ -221870,11 +223766,17 @@ k_mentese = {
 }
 
 k_mesopotamia = {
+	1899.2.1 = {
+		holder = 1300033496
+	}
 	1901.1.1 = {
 		holder = 1300033496
 		liege = e_anatolia
 		de_jure_liege = e_anatolia
 		name = w20c_state_k_mesopotamia_1901
+	}
+	1921.8.23 = {
+		holder = 1300000252
 	}
 	1929.1.1 = {
 		holder = 1300000252
@@ -221917,6 +223819,9 @@ k_mordvinia = {
 		de_jure_liege = e_russia
 		name = w20c_region_k_mordvinia_1901
 	}
+	1928.10.1 = {
+		holder = 1300033353
+	}
 	1929.1.1 = {
 		holder = 1300033353
 		liege = e_russia
@@ -221939,6 +223844,9 @@ k_naiman = {
 }
 
 k_naimania = {
+	1898.10.27 = {
+		holder = 1300033589
+	}
 	1901.1.1 = {
 		holder = 1300033589
 		liege = h_china
@@ -221996,11 +223904,17 @@ k_nikaea = {
 }
 
 k_norway = {
+	1872.9.18 = {
+		holder = 1300000155
+	}
 	1901.1.1 = {
 		holder = 1300000155
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_norway_1901
+	}
+	1905.11.18 = {
+		holder = 1300000269
 	}
 	1929.1.1 = {
 		holder = 1300000269
@@ -222026,11 +223940,17 @@ k_novgorod = {
 }
 
 k_nubia = {
+	1899.12.22 = {
+		holder = 1300033006
+	}
 	1901.1.1 = {
 		holder = 1300033006
 		liege = e_britannia
 		de_jure_liege = e_britannia
 		name = w20c_state_k_nubia_1901
+	}
+	1926.10.31 = {
+		holder = 1300033038
 	}
 	1929.1.1 = {
 		holder = 1300033038
@@ -222046,6 +223966,9 @@ k_ob = {
 		liege = 0
 		de_jure_liege = e_russia
 		name = w20c_region_k_ob_1901
+	}
+	1926.3.1 = {
+		holder = 1300033362
 	}
 	1929.1.1 = {
 		holder = 1300033362
@@ -222245,6 +224168,9 @@ k_poland = {
 		de_jure_liege = e_russia
 		name = w20c_region_k_poland_1901
 	}
+	1926.6.4 = {
+		holder = 1300000280
+	}
 	1929.1.1 = {
 		holder = 1300000280
 		liege = 0
@@ -222254,11 +224180,17 @@ k_poland = {
 }
 
 k_pomerania = {
+	1888.6.15 = {
+		holder = 1300000193
+	}
 	1901.1.1 = {
 		holder = 1300000193
 		liege = e_germany
 		de_jure_liege = e_germany
 		name = w20c_region_k_pomerania_1901
+	}
+	1925.4.6 = {
+		holder = 1300033242
 	}
 	1929.1.1 = {
 		holder = 1300033242
@@ -222274,6 +224206,9 @@ k_pontic_steppe = {
 		liege = e_russia
 		de_jure_liege = e_russia
 		name = w20c_state_k_pontic_steppe_1901
+	}
+	1928.7.14 = {
+		holder = 1300033369
 	}
 	1929.1.1 = {
 		holder = 1300033369
@@ -222298,11 +224233,17 @@ k_pontus = {
 }
 
 k_portugal = {
+	1889.10.19 = {
+		holder = 1300000040
+	}
 	1901.1.1 = {
 		holder = 1300000040
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_portugal_1901
+	}
+	1926.7.9 = {
+		holder = 1300000342
 	}
 	1929.1.1 = {
 		holder = 1300000342
@@ -222373,11 +224314,17 @@ k_qingxu = {
 }
 
 k_rajputana = {
+	1900.5.1 = {
+		holder = 1300033103
+	}
 	1901.1.1 = {
 		holder = 1300033103
 		liege = e_britannia
 		de_jure_liege = e_britannia
 		name = w20c_state_k_rajputana_1901
+	}
+	1927.3.14 = {
+		holder = 1300033121
 	}
 	1929.1.1 = {
 		holder = 1300033121
@@ -222488,11 +224435,17 @@ k_sakya_trizin = {
 }
 
 k_sao = {
+	1900.5.29 = {
+		holder = 1300033398
+	}
 	1901.1.1 = {
 		holder = 1300033398
 		liege = e_france
 		de_jure_liege = e_france
 		name = w20c_state_k_sao_1901
+	}
+	1924.10.16 = {
+		holder = 1300033425
 	}
 	1929.1.1 = {
 		holder = 1300033425
@@ -222588,11 +224541,17 @@ k_scotland = {
 }
 
 k_serbia = {
+	1889.3.6 = {
+		holder = 1300000010
+	}
 	1901.1.1 = {
 		holder = 1300000010
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_serbia_1901
+	}
+	1921.8.16 = {
+		holder = 1300000209
 	}
 	1929.1.1 = {
 		holder = 1300000209
@@ -222603,6 +224562,9 @@ k_serbia = {
 }
 
 k_shannan = {
+	1896.1.1 = {
+		holder = 1300032219
+	}
 	1901.1.1 = {
 		holder = 1300032219
 		liege = h_china
@@ -222624,6 +224586,9 @@ k_shiwei = {
 		de_jure_liege = e_andong
 		name = w20c_region_k_shiwei_1901
 	}
+	1928.6.4 = {
+		holder = 1300000398
+	}
 	1929.1.1 = {
 		holder = 1300000398
 		liege = h_china
@@ -222633,11 +224598,17 @@ k_shiwei = {
 }
 
 k_siam = {
+	1868.10.1 = {
+		holder = 1300000044
+	}
 	1901.1.1 = {
 		holder = 1300000044
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_siam_1901
+	}
+	1925.11.25 = {
+		holder = 1300000355
 	}
 	1929.1.1 = {
 		holder = 1300000355
@@ -222768,11 +224739,17 @@ k_sulawesi = {
 }
 
 k_swabia = {
+	1891.10.6 = {
+		holder = 1300000196
+	}
 	1901.1.1 = {
 		holder = 1300000196
 		liege = e_germany
 		de_jure_liege = e_germany
 		name = w20c_state_k_swabia_1901
+	}
+	1928.6.8 = {
+		holder = 1300000507
 	}
 	1929.1.1 = {
 		holder = 1300000507
@@ -222783,11 +224760,17 @@ k_swabia = {
 }
 
 k_sweden = {
+	1872.9.18 = {
+		holder = 1300000155
+	}
 	1901.1.1 = {
 		holder = 1300000155
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_k_sweden_1901
+	}
+	1907.12.8 = {
+		holder = 1300000265
 	}
 	1929.1.1 = {
 		holder = 1300000265
@@ -222813,6 +224796,9 @@ k_switzerland = {
 }
 
 k_syr_darya = {
+	1898.4.9 = {
+		holder = 1300033301
+	}
 	1901.1.1 = {
 		holder = 1300033301
 		liege = e_russia
@@ -222828,11 +224814,17 @@ k_syr_darya = {
 }
 
 k_syria = {
+	1900.7.1 = {
+		holder = 1300033498
+	}
 	1901.1.1 = {
 		holder = 1300033498
 		liege = e_anatolia
 		de_jure_liege = e_anatolia
 		name = w20c_state_k_syria_1901
+	}
+	1928.2.14 = {
+		holder = 1300031067
 	}
 	1929.1.1 = {
 		holder = 1300031067
@@ -222843,11 +224835,17 @@ k_syria = {
 }
 
 k_tahert = {
+	1900.10.3 = {
+		holder = 1300033390
+	}
 	1901.1.1 = {
 		holder = 1300033390
 		liege = e_france
 		de_jure_liege = e_france
 		name = w20c_state_k_tahert_1901
+	}
+	1927.11.20 = {
+		holder = 1300033409
 	}
 	1929.1.1 = {
 		holder = 1300033409
@@ -222971,11 +224969,17 @@ k_toro = {
 }
 
 k_transoxiana = {
+	1885.11.12 = {
+		holder = 1300031009
+	}
 	1901.1.1 = {
 		holder = 1300031009
 		liege = e_russia
 		de_jure_liege = 0
 		name = w20c_state_k_transoxiana_1901
+	}
+	1925.2.17 = {
+		holder = 1300033377
 	}
 	1929.1.1 = {
 		holder = 1300033377
@@ -223061,6 +225065,9 @@ k_tuva = {
 		de_jure_liege = 0
 		name = w20c_region_k_tuva_1901
 	}
+	1923.10.1 = {
+		holder = 1300031077
+	}
 	1929.1.1 = {
 		holder = 1300031077
 		liege = 0
@@ -223115,11 +225122,17 @@ k_venice = {
 }
 
 k_viet = {
+	1889.2.1 = {
+		holder = 1300000504
+	}
 	1901.1.1 = {
 		holder = 1300000504
 		liege = e_france
 		de_jure_liege = e_france
 		name = w20c_state_k_viet_1901
+	}
+	1926.1.8 = {
+		holder = 1300000225
 	}
 	1929.1.1 = {
 		holder = 1300000225
@@ -223148,6 +225161,9 @@ k_volga_bulgaria = {
 		liege = e_russia
 		de_jure_liege = e_russia
 		name = w20c_state_k_volga_bulgaria_1901
+	}
+	1924.1.1 = {
+		holder = 1300033347
 	}
 	1929.1.1 = {
 		holder = 1300033347
@@ -223220,6 +225236,9 @@ k_xichuan = {
 		de_jure_liege = 0
 		name = w20c_region_k_xichuan_1901
 	}
+	1928.10.1 = {
+		holder = 1300033626
+	}
 	1929.1.1 = {
 		holder = 1300033626
 		liege = h_china
@@ -223274,11 +225293,17 @@ k_yavakadvipa = {
 }
 
 k_yemen = {
+	1900.6.30 = {
+		holder = 1300033009
+	}
 	1901.1.1 = {
 		holder = 1300033009
 		liege = e_britannia
 		de_jure_liege = e_britannia
 		name = w20c_state_k_yemen_1901
+	}
+	1904.6.4 = {
+		holder = 1300000396
 	}
 	1929.1.1 = {
 		holder = 1300000396
@@ -223302,6 +225327,9 @@ k_yongson_throne = {
 }
 
 k_yorubaland = {
+	1899.5.1 = {
+		holder = 1300033014
+	}
 	1901.1.1 = {
 		holder = 1300033014
 		liege = e_britannia
@@ -223347,11 +225375,17 @@ k_yugra = {
 }
 
 k_zanj = {
+	1900.12.30 = {
+		holder = 1300033028
+	}
 	1901.1.1 = {
 		holder = 1300033028
 		liege = e_britannia
 		de_jure_liege = e_britannia
 		name = w20c_state_k_zanj_1901
+	}
+	1925.10.3 = {
+		holder = 1300033080
 	}
 	1929.1.1 = {
 		holder = 1300033080
@@ -223382,6 +225416,9 @@ d_w20c_saar = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1927.6.9 = {
+		holder = 1300031046
+	}
 	1929.1.1 = {
 		holder = 1300031046
 		liege = 0
@@ -223396,6 +225433,9 @@ d_w20c_asir = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1926.1.1 = {
+		holder = 1300031001
+	}
 	1929.1.1 = {
 		holder = 1300031001
 		liege = 0
@@ -223405,11 +225445,17 @@ d_w20c_asir = {
 }
 
 d_w20c_kuwait = {
+	1896.5.18 = {
+		holder = 1300031018
+	}
 	1901.1.1 = {
 		holder = 1300031018
 		liege = 0
 		de_jure_liege = k_jerusalem
 		name = w20c_state_d_w20c_kuwait_1901
+	}
+	1921.3.24 = {
+		holder = 1300031019
 	}
 	1929.1.1 = {
 		holder = 1300031019
@@ -223420,11 +225466,17 @@ d_w20c_kuwait = {
 }
 
 d_w20c_qatar = {
+	1878.12.18 = {
+		holder = 1300031044
+	}
 	1901.1.1 = {
 		holder = 1300031044
 		liege = 0
 		de_jure_liege = k_jerusalem
 		name = w20c_state_d_w20c_qatar_1901
+	}
+	1913.7.17 = {
+		holder = 1300031045
 	}
 	1929.1.1 = {
 		holder = 1300031045
@@ -223435,11 +225487,17 @@ d_w20c_qatar = {
 }
 
 d_w20c_trucial = {
+	1855.1.1 = {
+		holder = 1300031074
+	}
 	1901.1.1 = {
 		holder = 1300031074
 		liege = 0
 		de_jure_liege = 0
 		name = w20c_state_d_w20c_trucial_1901
+	}
+	1928.1.1 = {
+		holder = 1300031075
 	}
 	1929.1.1 = {
 		holder = 1300031075
@@ -223469,6 +225527,9 @@ d_w20c_aegean_islands = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1922.11.16 = {
+		holder = 1300033530
+	}
 	1929.1.1 = {
 		holder = 1300033530
 		liege = e_italy
@@ -223496,6 +225557,9 @@ d_w20c_ankara = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1923.10.29 = {
+		holder = 1300000338
 	}
 	1929.1.1 = {
 		holder = 1300000338
@@ -223537,6 +225601,9 @@ d_w20c_armenia = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1928.4.8 = {
+		holder = 1300033376
+	}
 	1929.1.1 = {
 		holder = 1300033376
 		liege = k_georgia
@@ -223546,11 +225613,17 @@ d_w20c_armenia = {
 }
 
 d_w20c_asahan = {
+	1888.6.27 = {
+		holder = 1300033472
+	}
 	1901.1.1 = {
 		holder = 1300033472
 		liege = k_malayadvipa
 		de_jure_liege = k_malayadvipa
 		name = w20c_state_d_w20c_asahan_1901
+	}
+	1915.7.7 = {
+		holder = 1300033473
 	}
 	1929.1.1 = {
 		holder = 1300033473
@@ -223575,11 +225648,17 @@ d_w20c_atlas_marches = {
 }
 
 d_w20c_baden = {
+	1856.9.5 = {
+		holder = 1300033200
+	}
 	1901.1.1 = {
 		holder = 1300033200
 		liege = e_germany
 		de_jure_liege = k_east_francia
 		name = w20c_state_d_w20c_baden_1901
+	}
+	1928.11.23 = {
+		holder = 1300033257
 	}
 	1929.1.1 = {
 		holder = 1300033257
@@ -223595,6 +225674,9 @@ d_w20c_baghdad = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1921.8.23 = {
+		holder = 1300000252
+	}
 	1929.1.1 = {
 		holder = 1300000252
 		liege = k_mesopotamia
@@ -223603,6 +225685,9 @@ d_w20c_baghdad = {
 }
 
 d_w20c_bagirmi = {
+	1885.1.1 = {
+		holder = 1300033404
+	}
 	1901.1.1 = {
 		holder = 1300033404
 		liege = k_sao
@@ -223646,10 +225731,16 @@ d_w20c_bale = {
 }
 
 d_w20c_bangkok = {
+	1868.10.1 = {
+		holder = 1300000044
+	}
 	1901.1.1 = {
 		holder = 1300000044
 		liege = k_siam
 		de_jure_liege = k_siam
+	}
+	1925.11.25 = {
+		holder = 1300000355
 	}
 	1929.1.1 = {
 		holder = 1300000355
@@ -223659,6 +225750,9 @@ d_w20c_bangkok = {
 }
 
 d_w20c_battambang = {
+	1892.4.1 = {
+		holder = 1300033659
+	}
 	1901.1.1 = {
 		holder = 1300033659
 		liege = k_siam
@@ -223673,6 +225767,9 @@ d_w20c_battambang = {
 }
 
 d_w20c_bauchi = {
+	1883.1.1 = {
+		holder = 1300031060
+	}
 	1901.1.1 = {
 		holder = 1300031060
 		liege = k_hausaland
@@ -223702,11 +225799,17 @@ d_w20c_bav_palatinate = {
 }
 
 d_w20c_belgian_limburg = {
+	1894.6.13 = {
+		holder = 1300033438
+	}
 	1901.1.1 = {
 		holder = 1300033438
 		liege = k_lotharingia
 		de_jure_liege = k_lotharingia
 		name = w20c_state_d_w20c_belgian_limburg_1901
+	}
+	1928.1.1 = {
+		holder = 1300033446
 	}
 	1929.1.1 = {
 		holder = 1300033446
@@ -223717,11 +225820,17 @@ d_w20c_belgian_limburg = {
 }
 
 d_w20c_belgian_luxembourg = {
+	1891.1.1 = {
+		holder = 1300033439
+	}
 	1901.1.1 = {
 		holder = 1300033439
 		liege = k_lotharingia
 		de_jure_liege = k_lotharingia
 		name = w20c_state_d_w20c_belgian_luxembourg_1901
+	}
+	1918.1.1 = {
+		holder = 1300033447
 	}
 	1929.1.1 = {
 		holder = 1300033447
@@ -223732,6 +225841,9 @@ d_w20c_belgian_luxembourg = {
 }
 
 d_w20c_bornu = {
+	1900.4.22 = {
+		holder = 1300031005
+	}
 	1901.1.1 = {
 		holder = 1300031005
 		liege = k_kanem
@@ -223745,10 +225857,16 @@ d_w20c_bornu = {
 }
 
 d_w20c_brabant = {
+	1865.12.17 = {
+		holder = 1300000130
+	}
 	1901.1.1 = {
 		holder = 1300000130
 		liege = k_lotharingia
 		de_jure_liege = k_lotharingia
+	}
+	1909.12.23 = {
+		holder = 1300000208
 	}
 	1929.1.1 = {
 		holder = 1300000208
@@ -223772,6 +225890,9 @@ d_w20c_campania = {
 }
 
 d_w20c_canea = {
+	1898.12.21 = {
+		holder = 1300031010
+	}
 	1901.1.1 = {
 		holder = 1300031010
 		liege = k_krete
@@ -223827,6 +225948,9 @@ d_w20c_chinkangshan = {
 }
 
 d_w20c_coburg_gotha = {
+	1900.7.30 = {
+		holder = 1300000546
+	}
 	1901.1.1 = {
 		holder = 1300000546
 		liege = e_germany
@@ -223859,6 +225983,9 @@ d_w20c_dahomey = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1928.8.29 = {
+		holder = 1300033420
 	}
 	1929.1.1 = {
 		holder = 1300033420
@@ -223897,11 +226024,17 @@ d_w20c_darfur_south = {
 }
 
 d_w20c_deli = {
+	1873.10.24 = {
+		holder = 1300033470
+	}
 	1901.1.1 = {
 		holder = 1300033470
 		liege = k_malayadvipa
 		de_jure_liege = k_malayadvipa
 		name = w20c_state_d_w20c_deli_1901
+	}
+	1924.9.11 = {
+		holder = 1300033471
 	}
 	1929.1.1 = {
 		holder = 1300033471
@@ -223939,11 +226072,17 @@ d_w20c_dutch_east_indies_home = {
 }
 
 d_w20c_east_flanders = {
+	1885.8.25 = {
+		holder = 1300033435
+	}
 	1901.1.1 = {
 		holder = 1300033435
 		liege = k_lotharingia
 		de_jure_liege = k_lotharingia
 		name = w20c_state_d_w20c_east_flanders_1901
+	}
+	1921.1.30 = {
+		holder = 1300033443
 	}
 	1929.1.1 = {
 		holder = 1300033443
@@ -223959,6 +226098,9 @@ d_w20c_east_java = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1928.7.1 = {
+		holder = 1300033465
+	}
 	1929.1.1 = {
 		holder = 1300033465
 		liege = k_malayadvipa
@@ -223968,6 +226110,9 @@ d_w20c_east_java = {
 }
 
 d_w20c_elizavetpol = {
+	1900.7.25 = {
+		holder = 1300033317
+	}
 	1901.1.1 = {
 		holder = 1300033317
 		liege = k_georgia
@@ -223982,6 +226127,9 @@ d_w20c_elizavetpol = {
 }
 
 d_w20c_erzerum = {
+	1895.1.1 = {
+		holder = 1300033510
+	}
 	1901.1.1 = {
 		holder = 1300033510
 		liege = k_pontus
@@ -224002,6 +226150,9 @@ d_w20c_estremadura = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1926.7.9 = {
+		holder = 1300000342
+	}
 	1929.1.1 = {
 		holder = 1300000342
 		liege = k_portugal
@@ -224010,11 +226161,17 @@ d_w20c_estremadura = {
 }
 
 d_w20c_faroes = {
+	1897.4.1 = {
+		holder = 1300033549
+	}
 	1901.1.1 = {
 		holder = 1300033549
 		liege = k_denmark
 		de_jure_liege = k_denmark
 		name = w20c_state_d_w20c_faroes_1901
+	}
+	1920.5.1 = {
+		holder = 1300033550
 	}
 	1929.1.1 = {
 		holder = 1300033550
@@ -224057,6 +226214,9 @@ d_w20c_georgia = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1924.8.1 = {
+		holder = 1300033373
+	}
 	1929.1.1 = {
 		holder = 1300033373
 		liege = k_georgia
@@ -224066,6 +226226,9 @@ d_w20c_georgia = {
 }
 
 d_w20c_german_east_africa = {
+	1896.12.3 = {
+		holder = 1300033211
+	}
 	1901.1.1 = {
 		holder = 1300033211
 		liege = e_germany
@@ -224080,6 +226243,9 @@ d_w20c_german_east_africa = {
 }
 
 d_w20c_gojjam = {
+	1881.1.20 = {
+		holder = 1300033671
+	}
 	1901.1.1 = {
 		holder = 1300033671
 		liege = e_abyssinia
@@ -224094,11 +226260,17 @@ d_w20c_gojjam = {
 }
 
 d_w20c_gothenburg = {
+	1897.1.1 = {
+		holder = 1300033553
+	}
 	1901.1.1 = {
 		holder = 1300033553
 		liege = k_sweden
 		de_jure_liege = k_sweden
 		name = w20c_state_d_w20c_gothenburg_1901
+	}
+	1917.1.1 = {
+		holder = 1300033557
 	}
 	1929.1.1 = {
 		holder = 1300033557
@@ -224137,11 +226309,17 @@ d_w20c_great_plain = {
 }
 
 d_w20c_groningen = {
+	1892.12.9 = {
+		holder = 1300033451
+	}
 	1901.1.1 = {
 		holder = 1300033451
 		liege = e_nusantara
 		de_jure_liege = k_frisia
 		name = w20c_state_d_w20c_groningen_1901
+	}
+	1925.6.1 = {
+		holder = 1300033452
 	}
 	1929.1.1 = {
 		holder = 1300033452
@@ -224156,6 +226334,9 @@ d_w20c_gwandu = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1918.1.1 = {
+		holder = 1300033055
 	}
 	1929.1.1 = {
 		holder = 1300033055
@@ -224180,10 +226361,16 @@ d_w20c_gwari = {
 }
 
 d_w20c_hail = {
+	1897.12.1 = {
+		holder = 1300031016
+	}
 	1901.1.1 = {
 		holder = 1300031016
 		liege = k_arabia
 		de_jure_liege = k_arabia
+	}
+	1923.1.1 = {
+		holder = 1300033724
 	}
 	1929.1.1 = {
 		holder = 1300033724
@@ -224194,11 +226381,17 @@ d_w20c_hail = {
 }
 
 d_w20c_hainaut = {
+	1893.1.1 = {
+		holder = 1300033436
+	}
 	1901.1.1 = {
 		holder = 1300033436
 		liege = k_lotharingia
 		de_jure_liege = k_lotharingia
 		name = w20c_state_d_w20c_hainaut_1901
+	}
+	1918.1.1 = {
+		holder = 1300033444
 	}
 	1929.1.1 = {
 		holder = 1300033444
@@ -224209,11 +226402,17 @@ d_w20c_hainaut = {
 }
 
 d_w20c_hamburg = {
+	1900.9.15 = {
+		holder = 1300033209
+	}
 	1901.1.1 = {
 		holder = 1300033209
 		liege = e_germany
 		de_jure_liege = k_saxony
 		name = w20c_state_d_w20c_hamburg_1901
+	}
+	1924.1.9 = {
+		holder = 1300033260
 	}
 	1929.1.1 = {
 		holder = 1300033260
@@ -224224,11 +226423,17 @@ d_w20c_hamburg = {
 }
 
 d_w20c_hanover = {
+	1898.1.1 = {
+		holder = 1300033215
+	}
 	1901.1.1 = {
 		holder = 1300033215
 		liege = k_pomerania
 		de_jure_liege = k_pomerania
 		name = w20c_state_d_w20c_hanover_1901
+	}
+	1920.9.1 = {
+		holder = 1300033251
 	}
 	1929.1.1 = {
 		holder = 1300033251
@@ -224244,6 +226449,9 @@ d_w20c_harju = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1928.12.4 = {
+		holder = 1300000222
+	}
 	1929.1.1 = {
 		holder = 1300000222
 		liege = k_esthonia
@@ -224252,11 +226460,17 @@ d_w20c_harju = {
 }
 
 d_w20c_igala = {
+	1900.1.1 = {
+		holder = 1300033021
+	}
 	1901.1.1 = {
 		holder = 1300033021
 		liege = k_igbo-benue
 		de_jure_liege = k_igbo-benue
 		name = w20c_state_d_w20c_igala_1901
+	}
+	1926.1.1 = {
+		holder = 1300033068
 	}
 	1929.1.1 = {
 		holder = 1300033068
@@ -224280,6 +226494,9 @@ d_w20c_indochina_home = {
 }
 
 d_w20c_jibat_mecha = {
+	1897.1.1 = {
+		holder = 1300032180
+	}
 	1901.1.1 = {
 		holder = 1300032180
 		liege = e_abyssinia
@@ -224294,6 +226511,9 @@ d_w20c_jibat_mecha = {
 }
 
 d_w20c_jimma = {
+	1878.1.1 = {
+		holder = 1300033677
+	}
 	1901.1.1 = {
 		holder = 1300033677
 		liege = e_abyssinia
@@ -224323,11 +226543,17 @@ d_w20c_kababish = {
 }
 
 d_w20c_kaffa = {
+	1897.1.1 = {
+		holder = 1300033676
+	}
 	1901.1.1 = {
 		holder = 1300033676
 		liege = e_abyssinia
 		de_jure_liege = k_damot
 		name = w20c_state_d_w20c_kaffa_1901
+	}
+	1928.1.1 = {
+		holder = 1300033689
 	}
 	1929.1.1 = {
 		holder = 1300033689
@@ -224357,6 +226583,9 @@ d_w20c_karelia = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1923.9.4 = {
+		holder = 1300033344
+	}
 	1929.1.1 = {
 		holder = 1300033344
 		liege = e_russia
@@ -224380,11 +226609,17 @@ d_w20c_karshi = {
 }
 
 d_w20c_katagum = {
+	1896.1.1 = {
+		holder = 1300031049
+	}
 	1901.1.1 = {
 		holder = 1300031049
 		liege = k_hausaland
 		de_jure_liege = k_guinea
 		name = w20c_state_d_w20c_katagum_1901
+	}
+	1909.1.1 = {
+		holder = 1300033061
 	}
 	1929.1.1 = {
 		holder = 1300033061
@@ -224395,6 +226630,9 @@ d_w20c_katagum = {
 }
 
 d_w20c_katsina = {
+	1887.1.1 = {
+		holder = 1300031051
+	}
 	1901.1.1 = {
 		holder = 1300031051
 		liege = k_hausaland
@@ -224414,6 +226652,9 @@ d_w20c_kaunas = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1926.12.19 = {
+		holder = 1300000216
+	}
 	1929.1.1 = {
 		holder = 1300000216
 		liege = k_lithuania
@@ -224422,6 +226663,9 @@ d_w20c_kaunas = {
 }
 
 d_w20c_kedah = {
+	1881.9.22 = {
+		holder = 1300033196
+	}
 	1901.1.1 = {
 		holder = 1300033196
 		liege = k_siam
@@ -224436,11 +226680,17 @@ d_w20c_kedah = {
 }
 
 d_w20c_kelantan = {
+	1900.2.9 = {
+		holder = 1300033667
+	}
 	1901.1.1 = {
 		holder = 1300033667
 		liege = k_siam
 		de_jure_liege = k_siam
 		name = w20c_state_d_w20c_kelantan_1901
+	}
+	1920.12.20 = {
+		holder = 1300033197
 	}
 	1929.1.1 = {
 		holder = 1300033197
@@ -224513,6 +226763,9 @@ d_w20c_kielce = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1927.10.21 = {
+		holder = 1300033280
+	}
 	1929.1.1 = {
 		holder = 1300033280
 		liege = k_poland
@@ -224536,6 +226789,9 @@ d_w20c_kirkuk = {
 }
 
 d_w20c_kontagora = {
+	1880.1.1 = {
+		holder = 1300031056
+	}
 	1901.1.1 = {
 		holder = 1300031056
 		liege = k_hausaland
@@ -224585,6 +226841,9 @@ d_w20c_kumasi = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1926.11.12 = {
+		holder = 1300032184
+	}
 	1929.1.1 = {
 		holder = 1300032184
 		liege = k_akan
@@ -224622,6 +226881,9 @@ d_w20c_lagos_home = {
 }
 
 d_w20c_lampang = {
+	1897.1.3 = {
+		holder = 1300033662
+	}
 	1901.1.1 = {
 		holder = 1300033662
 		liege = k_siam
@@ -224650,11 +226912,17 @@ d_w20c_latgale = {
 }
 
 d_w20c_lippe = {
+	1897.7.10 = {
+		holder = 1300033206
+	}
 	1901.1.1 = {
 		holder = 1300033206
 		liege = e_germany
 		de_jure_liege = k_saxony
 		name = w20c_state_d_w20c_lippe_1901
+	}
+	1921.6.14 = {
+		holder = 1300033262
 	}
 	1929.1.1 = {
 		holder = 1300033262
@@ -224665,11 +226933,17 @@ d_w20c_lippe = {
 }
 
 d_w20c_lower_aulaqi = {
+	1900.1.1 = {
+		holder = 1300033012
+	}
 	1901.1.1 = {
 		holder = 1300033012
 		liege = k_yemen
 		de_jure_liege = k_yemen
 		name = w20c_state_d_w20c_lower_aulaqi_1901
+	}
+	1924.1.1 = {
+		holder = 1300033050
 	}
 	1929.1.1 = {
 		holder = 1300033050
@@ -224684,6 +226958,9 @@ d_w20c_lublin = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1926.11.3 = {
+		holder = 1300033283
 	}
 	1929.1.1 = {
 		holder = 1300033283
@@ -224724,6 +227001,9 @@ d_w20c_madeira = {
 }
 
 d_w20c_madrid = {
+	1886.5.17 = {
+		holder = 1300000014
+	}
 	1901.1.1 = {
 		holder = 1300000014
 		liege = e_spain
@@ -224737,11 +227017,17 @@ d_w20c_madrid = {
 }
 
 d_w20c_malta = {
+	1898.12.31 = {
+		holder = 1300033004
+	}
 	1901.1.1 = {
 		holder = 1300033004
 		liege = e_britannia
 		de_jure_liege = k_cyprus
 		name = w20c_state_d_w20c_malta_1901
+	}
+	1927.8.15 = {
+		holder = 1300033036
 	}
 	1929.1.1 = {
 		holder = 1300033036
@@ -224752,6 +227038,9 @@ d_w20c_malta = {
 }
 
 d_w20c_mandara = {
+	1894.1.1 = {
+		holder = 1300031006
+	}
 	1901.1.1 = {
 		holder = 1300031006
 		liege = k_kanem
@@ -224780,10 +227069,16 @@ d_w20c_manga = {
 }
 
 d_w20c_manila = {
+	1900.5.5 = {
+		holder = 1300031078
+	}
 	1901.1.1 = {
 		holder = 1300031078
 		liege = k_lusung
 		de_jure_liege = k_lusung
+	}
+	1928.3.1 = {
+		holder = 1300031079
 	}
 	1929.1.1 = {
 		holder = 1300031079
@@ -224798,6 +227093,9 @@ d_w20c_maribor = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1927.1.1 = {
+		holder = 1300033547
+	}
 	1929.1.1 = {
 		holder = 1300033547
 		liege = k_serbia
@@ -224807,10 +227105,16 @@ d_w20c_maribor = {
 }
 
 d_w20c_marrakesh = {
+	1894.6.9 = {
+		holder = 1300000002
+	}
 	1901.1.1 = {
 		holder = 1300000002
 		liege = k_maghreb
 		de_jure_liege = k_maghreb
+	}
+	1912.1.1 = {
+		holder = 1300033414
 	}
 	1929.1.1 = {
 		holder = 1300033414
@@ -224821,6 +227125,9 @@ d_w20c_marrakesh = {
 }
 
 d_w20c_mecca = {
+	1882.8.30 = {
+		holder = 1300033523
+	}
 	1901.1.1 = {
 		holder = 1300033523
 		liege = e_anatolia
@@ -224840,6 +227147,9 @@ d_w20c_memel = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1927.1.1 = {
+		holder = 1300033388
+	}
 	1929.1.1 = {
 		holder = 1300033388
 		liege = k_lithuania
@@ -224853,6 +227163,9 @@ d_w20c_mikkeli = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1927.1.1 = {
+		holder = 1300033383
 	}
 	1929.1.1 = {
 		holder = 1300033383
@@ -224877,6 +227190,9 @@ d_w20c_mindoro = {
 }
 
 d_w20c_monastir = {
+	1895.1.1 = {
+		holder = 1300033520
+	}
 	1901.1.1 = {
 		holder = 1300033520
 		liege = e_anatolia
@@ -224924,6 +227240,9 @@ d_w20c_muri = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1903.1.1 = {
+		holder = 1300033067
+	}
 	1929.1.1 = {
 		holder = 1300033067
 		liege = k_igbo-benue
@@ -224948,11 +227267,17 @@ d_w20c_nakhon_sawan = {
 }
 
 d_w20c_namur = {
+	1884.6.9 = {
+		holder = 1300033440
+	}
 	1901.1.1 = {
 		holder = 1300033440
 		liege = k_lotharingia
 		de_jure_liege = k_lotharingia
 		name = w20c_state_d_w20c_namur_1901
+	}
+	1918.11.1 = {
+		holder = 1300033448
 	}
 	1929.1.1 = {
 		holder = 1300033448
@@ -224963,6 +227288,9 @@ d_w20c_namur = {
 }
 
 d_w20c_nan = {
+	1892.1.1 = {
+		holder = 1300033663
+	}
 	1901.1.1 = {
 		holder = 1300033663
 		liege = k_siam
@@ -224981,6 +227309,9 @@ d_w20c_nejd = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1921.8.22 = {
+		holder = 1300000201
 	}
 	1929.1.1 = {
 		holder = 1300000201
@@ -225046,11 +227377,17 @@ d_w20c_nishapur = {
 }
 
 d_w20c_north_brabant = {
+	1894.8.16 = {
+		holder = 1300033459
+	}
 	1901.1.1 = {
 		holder = 1300033459
 		liege = e_nusantara
 		de_jure_liege = k_frisia
 		name = w20c_state_d_w20c_north_brabant_1901
+	}
+	1928.9.16 = {
+		holder = 1300033460
 	}
 	1929.1.1 = {
 		holder = 1300033460
@@ -225066,6 +227403,9 @@ d_w20c_northern_ireland = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1921.6.7 = {
+		holder = 1300033034
+	}
 	1929.1.1 = {
 		holder = 1300033034
 		liege = e_britannia
@@ -225079,6 +227419,9 @@ d_w20c_northern_nigeria = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1925.9.11 = {
+		holder = 1300033052
 	}
 	1929.1.1 = {
 		holder = 1300033052
@@ -225102,11 +227445,17 @@ d_w20c_northern_nigeria_home = {
 }
 
 d_w20c_northern_territories = {
+	1899.1.1 = {
+		holder = 1300033024
+	}
 	1901.1.1 = {
 		holder = 1300033024
 		liege = k_akan
 		de_jure_liege = k_akan
 		name = w20c_state_d_w20c_northern_territories_1901
+	}
+	1924.1.1 = {
+		holder = 1300033075
 	}
 	1929.1.1 = {
 		holder = 1300033075
@@ -225117,11 +227466,17 @@ d_w20c_northern_territories = {
 }
 
 d_w20c_nupe = {
+	1899.1.1 = {
+		holder = 1300031052
+	}
 	1901.1.1 = {
 		holder = 1300031052
 		liege = k_hausaland
 		de_jure_liege = k_guinea
 		name = w20c_state_d_w20c_nupe_1901
+	}
+	1926.1.1 = {
+		holder = 1300033063
 	}
 	1929.1.1 = {
 		holder = 1300033063
@@ -225146,6 +227501,9 @@ d_w20c_nyarong = {
 }
 
 d_w20c_odessa = {
+	1898.1.1 = {
+		holder = 1300033332
+	}
 	1901.1.1 = {
 		holder = 1300033332
 		liege = k_pontic_steppe
@@ -225160,11 +227518,17 @@ d_w20c_odessa = {
 }
 
 d_w20c_oldenburg = {
+	1900.6.13 = {
+		holder = 1300033204
+	}
 	1901.1.1 = {
 		holder = 1300033204
 		liege = e_germany
 		de_jure_liege = k_saxony
 		name = w20c_state_d_w20c_oldenburg_1901
+	}
+	1923.4.17 = {
+		holder = 1300033265
 	}
 	1929.1.1 = {
 		holder = 1300033265
@@ -225175,11 +227539,17 @@ d_w20c_oldenburg = {
 }
 
 d_w20c_overijssel = {
+	1893.12.1 = {
+		holder = 1300033455
+	}
 	1901.1.1 = {
 		holder = 1300033455
 		liege = e_nusantara
 		de_jure_liege = k_frisia
 		name = w20c_state_d_w20c_overijssel_1901
+	}
+	1925.6.1 = {
+		holder = 1300033456
 	}
 	1929.1.1 = {
 		holder = 1300033456
@@ -225190,11 +227560,17 @@ d_w20c_overijssel = {
 }
 
 d_w20c_oyo = {
+	1876.1.1 = {
+		holder = 1300033018
+	}
 	1901.1.1 = {
 		holder = 1300033018
 		liege = k_yorubaland
 		de_jure_liege = k_yorubaland
 		name = w20c_state_d_w20c_oyo_1901
+	}
+	1911.1.15 = {
+		holder = 1300033069
 	}
 	1929.1.1 = {
 		holder = 1300033069
@@ -225238,6 +227614,9 @@ d_w20c_peking = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1928.6.1 = {
+		holder = 1300033619
+	}
 	1929.1.1 = {
 		holder = 1300033619
 		liege = k_hedong
@@ -225247,6 +227626,9 @@ d_w20c_peking = {
 }
 
 d_w20c_persian_kurdistan = {
+	1900.1.1 = {
+		holder = 1300033706
+	}
 	1901.1.1 = {
 		holder = 1300033706
 		liege = e_persia
@@ -225277,6 +227659,9 @@ d_w20c_persian_luristan = {
 }
 
 d_w20c_phuket = {
+	1900.4.1 = {
+		holder = 1300033660
+	}
 	1901.1.1 = {
 		holder = 1300033660
 		liege = k_siam
@@ -225297,6 +227682,9 @@ d_w20c_pirin = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1928.1.1 = {
+		holder = 1300033541
+	}
 	1929.1.1 = {
 		holder = 1300033541
 		liege = k_bulgaria
@@ -225310,6 +227698,9 @@ d_w20c_polish_silesia = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1926.9.6 = {
+		holder = 1300033289
 	}
 	1929.1.1 = {
 		holder = 1300033289
@@ -225325,6 +227716,9 @@ d_w20c_pomorze = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1928.7.28 = {
+		holder = 1300033287
+	}
 	1929.1.1 = {
 		holder = 1300033287
 		liege = k_poland
@@ -225338,6 +227732,9 @@ d_w20c_prague = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1918.11.14 = {
+		holder = 1300000188
 	}
 	1929.1.1 = {
 		holder = 1300000188
@@ -225360,11 +227757,17 @@ d_w20c_prussia_home = {
 }
 
 d_w20c_prussian_saxony = {
+	1898.1.1 = {
+		holder = 1300033220
+	}
 	1901.1.1 = {
 		holder = 1300033220
 		liege = k_pomerania
 		de_jure_liege = k_pomerania
 		name = w20c_state_d_w20c_prussian_saxony_1901
+	}
+	1927.1.1 = {
+		holder = 1300033249
 	}
 	1929.1.1 = {
 		holder = 1300033249
@@ -225375,6 +227778,9 @@ d_w20c_prussian_saxony = {
 }
 
 d_w20c_pusht_i_kuh = {
+	1900.1.1 = {
+		holder = 1300033709
+	}
 	1901.1.1 = {
 		holder = 1300033709
 		liege = e_persia
@@ -225405,6 +227811,9 @@ d_w20c_qain = {
 }
 
 d_w20c_qashqai = {
+	1898.1.1 = {
+		holder = 1300033710
+	}
 	1901.1.1 = {
 		holder = 1300033710
 		liege = k_w20c_fars
@@ -225433,6 +227842,9 @@ d_w20c_qasim = {
 }
 
 d_w20c_qazvin = {
+	1898.5.22 = {
+		holder = 1300033703
+	}
 	1901.1.1 = {
 		holder = 1300033703
 		liege = e_persia
@@ -225482,6 +227894,9 @@ d_w20c_riga = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1927.4.8 = {
+		holder = 1300000267
+	}
 	1929.1.1 = {
 		holder = 1300000267
 		liege = k_livonia
@@ -225504,11 +227919,17 @@ d_w20c_sada = {
 }
 
 d_w20c_salzburg = {
+	1897.1.1 = {
+		holder = 1300033227
+	}
 	1901.1.1 = {
 		holder = 1300033227
 		liege = e_carpathia
 		de_jure_liege = k_bohemia
 		name = w20c_state_d_w20c_salzburg_1901
+	}
+	1922.5.4 = {
+		holder = 1300033271
 	}
 	1929.1.1 = {
 		holder = 1300033271
@@ -225519,6 +227940,9 @@ d_w20c_salzburg = {
 }
 
 d_w20c_samar = {
+	1899.12.31 = {
+		holder = 1300033653
+	}
 	1901.1.1 = {
 		holder = 1300033653
 		liege = k_lusung
@@ -225533,6 +227957,9 @@ d_w20c_samar = {
 }
 
 d_w20c_samos = {
+	1900.8.16 = {
+		holder = 1300033524
+	}
 	1901.1.1 = {
 		holder = 1300033524
 		liege = e_anatolia
@@ -225552,6 +227979,9 @@ d_w20c_sanaa = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1904.6.4 = {
+		holder = 1300000396
+	}
 	1929.1.1 = {
 		holder = 1300000396
 		liege = k_yemen
@@ -225560,11 +227990,17 @@ d_w20c_sanaa = {
 }
 
 d_w20c_schleswig_holstein = {
+	1897.8.7 = {
+		holder = 1300033221
+	}
 	1901.1.1 = {
 		holder = 1300033221
 		liege = k_pomerania
 		de_jure_liege = k_pomerania
 		name = w20c_state_d_w20c_schleswig_holstein_1901
+	}
+	1919.3.10 = {
+		holder = 1300033250
 	}
 	1929.1.1 = {
 		holder = 1300033250
@@ -225575,11 +228011,17 @@ d_w20c_schleswig_holstein = {
 }
 
 d_w20c_scutari = {
+	1898.1.1 = {
+		holder = 1300033519
+	}
 	1901.1.1 = {
 		holder = 1300033519
 		liege = e_anatolia
 		de_jure_liege = k_epirus
 		name = w20c_state_d_w20c_scutari_1901
+	}
+	1925.1.1 = {
+		holder = 1300033545
 	}
 	1929.1.1 = {
 		holder = 1300033545
@@ -225619,6 +228061,9 @@ d_w20c_shantung_railway = {
 }
 
 d_w20c_sidamo = {
+	1898.1.1 = {
+		holder = 1300033678
+	}
 	1901.1.1 = {
 		holder = 1300033678
 		liege = e_abyssinia
@@ -225661,10 +228106,16 @@ d_w20c_sirhan = {
 }
 
 d_w20c_sofia = {
+	1887.8.14 = {
+		holder = 1300000067
+	}
 	1901.1.1 = {
 		holder = 1300000067
 		liege = k_bulgaria
 		de_jure_liege = k_bulgaria
+	}
+	1918.10.3 = {
+		holder = 1300000229
 	}
 	1929.1.1 = {
 		holder = 1300000229
@@ -225674,10 +228125,16 @@ d_w20c_sofia = {
 }
 
 d_w20c_sokoto = {
+	1891.3.25 = {
+		holder = 1300031050
+	}
 	1901.1.1 = {
 		holder = 1300031050
 		liege = k_hausaland
 		de_jure_liege = k_guinea
+	}
+	1924.8.21 = {
+		holder = 1300033054
 	}
 	1929.1.1 = {
 		holder = 1300033054
@@ -225721,6 +228178,9 @@ d_w20c_southern_nejd = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1926.1.8 = {
+		holder = 1300032251
+	}
 	1929.1.1 = {
 		holder = 1300032251
 		liege = k_arabia
@@ -225745,6 +228205,9 @@ d_w20c_st_gallen = {
 }
 
 d_w20c_stavropol = {
+	1887.3.24 = {
+		holder = 1300033319
+	}
 	1901.1.1 = {
 		holder = 1300033319
 		liege = e_russia
@@ -225791,6 +228254,9 @@ d_w20c_sulaimaniya = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1927.1.1 = {
+		holder = 1300033085
+	}
 	1929.1.1 = {
 		holder = 1300033085
 		liege = k_mesopotamia
@@ -225833,6 +228299,9 @@ d_w20c_svealand = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1907.12.8 = {
+		holder = 1300000265
+	}
 	1929.1.1 = {
 		holder = 1300000265
 		liege = k_sweden
@@ -225841,6 +228310,9 @@ d_w20c_svealand = {
 }
 
 d_w20c_tafilalt = {
+	1900.6.18 = {
+		holder = 1300033491
+	}
 	1901.1.1 = {
 		holder = 1300033491
 		liege = k_maghreb
@@ -225859,6 +228331,9 @@ d_w20c_taiz = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1919.1.1 = {
+		holder = 1300033731
 	}
 	1929.1.1 = {
 		holder = 1300033731
@@ -225888,6 +228363,9 @@ d_w20c_tanganyika = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1925.3.5 = {
+		holder = 1300033081
+	}
 	1929.1.1 = {
 		holder = 1300033081
 		liege = e_britannia
@@ -225901,6 +228379,9 @@ d_w20c_tarnopol = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1928.11.28 = {
+		holder = 1300033291
 	}
 	1929.1.1 = {
 		holder = 1300033291
@@ -225925,6 +228406,9 @@ d_w20c_taza_ujda = {
 }
 
 d_w20c_tegali = {
+	1898.1.1 = {
+		holder = 1300033008
+	}
 	1901.1.1 = {
 		holder = 1300033008
 		liege = k_nubia
@@ -225939,6 +228423,9 @@ d_w20c_tegali = {
 }
 
 d_w20c_terek = {
+	1899.8.9 = {
+		holder = 1300033312
+	}
 	1901.1.1 = {
 		holder = 1300033312
 		liege = k_georgia
@@ -225957,6 +228444,9 @@ d_w20c_tetuan = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1925.11.8 = {
+		holder = 1300033488
 	}
 	1929.1.1 = {
 		holder = 1300033488
@@ -225986,6 +228476,9 @@ d_w20c_tirana = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1928.9.1 = {
+		holder = 1300000206
+	}
 	1929.1.1 = {
 		holder = 1300000206
 		liege = k_albania
@@ -225998,6 +228491,9 @@ d_w20c_tromso = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1928.1.1 = {
+		holder = 1300033567
 	}
 	1929.1.1 = {
 		holder = 1300033567
@@ -226027,6 +228523,9 @@ d_w20c_turku = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1922.1.1 = {
+		holder = 1300033380
+	}
 	1929.1.1 = {
 		holder = 1300033380
 		liege = k_finland
@@ -226040,6 +228539,9 @@ d_w20c_ubangi_shari = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1917.7.17 = {
+		holder = 1300033426
 	}
 	1929.1.1 = {
 		holder = 1300033426
@@ -226064,11 +228566,17 @@ d_w20c_upper_egypt = {
 }
 
 d_w20c_urgell = {
+	1879.3.23 = {
+		holder = 1300033485
+	}
 	1901.1.1 = {
 		holder = 1300033485
 		liege = e_spain
 		de_jure_liege = k_aragon
 		name = w20c_state_d_w20c_urgell_1901
+	}
+	1920.5.23 = {
+		holder = 1300033486
 	}
 	1929.1.1 = {
 		holder = 1300033486
@@ -226098,6 +228606,9 @@ d_w20c_uusimaa = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1925.3.1 = {
+		holder = 1300000309
+	}
 	1929.1.1 = {
 		holder = 1300000309
 		liege = k_finland
@@ -226106,6 +228617,9 @@ d_w20c_uusimaa = {
 }
 
 d_w20c_van = {
+	1898.1.1 = {
+		holder = 1300033512
+	}
 	1901.1.1 = {
 		holder = 1300033512
 		liege = k_pontus
@@ -226134,10 +228648,16 @@ d_w20c_varna = {
 }
 
 d_w20c_vienna = {
+	1848.12.2 = {
+		holder = 1300000071
+	}
 	1901.1.1 = {
 		holder = 1300000071
 		liege = e_carpathia
 		de_jure_liege = k_bohemia
+	}
+	1928.12.10 = {
+		holder = 1300000402
 	}
 	1929.1.1 = {
 		holder = 1300000402
@@ -226166,6 +228686,9 @@ d_w20c_votyak = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1927.8.1 = {
+		holder = 1300033349
+	}
 	1929.1.1 = {
 		holder = 1300033349
 		liege = k_volga_bulgaria
@@ -226175,11 +228698,17 @@ d_w20c_votyak = {
 }
 
 d_w20c_wag_lasta = {
+	1897.1.1 = {
+		holder = 1300033684
+	}
 	1901.1.1 = {
 		holder = 1300033684
 		liege = e_abyssinia
 		de_jure_liege = k_damot
 		name = w20c_state_d_w20c_wag_lasta_1901
+	}
+	1921.1.1 = {
+		holder = 1300033685
 	}
 	1929.1.1 = {
 		holder = 1300033685
@@ -226194,6 +228723,9 @@ d_w20c_warsaw_city = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1926.6.4 = {
+		holder = 1300000280
 	}
 	1929.1.1 = {
 		holder = 1300000280
@@ -226246,11 +228778,17 @@ d_w20c_western_serbia = {
 }
 
 d_w20c_westphalia = {
+	1899.9.16 = {
+		holder = 1300033223
+	}
 	1901.1.1 = {
 		holder = 1300033223
 		liege = k_pomerania
 		de_jure_liege = k_pomerania
 		name = w20c_state_d_w20c_westphalia_1901
+	}
+	1922.4.28 = {
+		holder = 1300033252
 	}
 	1929.1.1 = {
 		holder = 1300033252
@@ -226265,6 +228803,9 @@ d_w20c_white_nile = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1927.1.1 = {
+		holder = 1300033044
 	}
 	1929.1.1 = {
 		holder = 1300033044
@@ -226288,11 +228829,17 @@ d_w20c_wurttemberg_home = {
 }
 
 d_w20c_yogyakarta = {
+	1877.12.22 = {
+		holder = 1300033466
+	}
 	1901.1.1 = {
 		holder = 1300033466
 		liege = k_malayadvipa
 		de_jure_liege = k_malayadvipa
 		name = w20c_state_d_w20c_yogyakarta_1901
+	}
+	1921.2.8 = {
+		holder = 1300033467
 	}
 	1929.1.1 = {
 		holder = 1300033467
@@ -226303,6 +228850,9 @@ d_w20c_yogyakarta = {
 }
 
 d_w20c_zaian = {
+	1886.1.1 = {
+		holder = 1300033489
+	}
 	1901.1.1 = {
 		holder = 1300033489
 		liege = k_maghreb
@@ -226317,11 +228867,17 @@ d_w20c_zaian = {
 }
 
 d_w20c_zaria = {
+	1897.4.17 = {
+		holder = 1300031058
+	}
 	1901.1.1 = {
 		holder = 1300031058
 		liege = k_hausaland
 		de_jure_liege = k_guinea
 		name = w20c_state_d_w20c_zaria_1901
+	}
+	1924.1.1 = {
+		holder = 1300033058
 	}
 	1929.1.1 = {
 		holder = 1300033058
@@ -226332,10 +228888,16 @@ d_w20c_zaria = {
 }
 
 d_w20c_zealand = {
+	1863.11.15 = {
+		holder = 1300000043
+	}
 	1901.1.1 = {
 		holder = 1300000043
 		liege = k_denmark
 		de_jure_liege = k_denmark
+	}
+	1912.5.14 = {
+		holder = 1300000236
 	}
 	1929.1.1 = {
 		holder = 1300000236
@@ -226379,6 +228941,9 @@ k_w20c_aden = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1928.4.22 = {
+		holder = 1300033047
+	}
 	1929.1.1 = {
 		holder = 1300033047
 		liege = e_britannia
@@ -226421,6 +228986,9 @@ k_w20c_harar = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1910.1.1 = {
+		holder = 1300000377
+	}
 	1929.1.1 = {
 		holder = 1300000377
 		liege = e_abyssinia
@@ -226434,6 +229002,9 @@ k_w20c_indochina = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1928.12.26 = {
+		holder = 1300032278
 	}
 	1929.1.1 = {
 		holder = 1300032278
@@ -226450,6 +229021,9 @@ k_w20c_kerman = {
 		de_jure_liege = e_persia
 		name = w20c_state_k_w20c_kerman_1901
 	}
+	1928.5.5 = {
+		holder = 1300033718
+	}
 	1929.1.1 = {
 		holder = 1300033718
 		liege = e_persia
@@ -226464,6 +229038,9 @@ k_w20c_spanish_morocco = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1928.11.3 = {
+		holder = 1300033487
+	}
 	1929.1.1 = {
 		holder = 1300033487
 		liege = e_spain
@@ -226473,6 +229050,9 @@ k_w20c_spanish_morocco = {
 }
 
 k_w20c_tigray = {
+	1900.6.1 = {
+		holder = 1300033675
+	}
 	1901.1.1 = {
 		holder = 1300033675
 		liege = e_abyssinia
@@ -226487,6 +229067,9 @@ k_w20c_tigray = {
 }
 
 k_w20c_yemen = {
+	1898.5.1 = {
+		holder = 1300033494
+	}
 	1901.1.1 = {
 		holder = 1300033494
 		liege = e_anatolia
@@ -226501,6 +229084,9 @@ k_w20c_yemen = {
 }
 
 d_w20c_adamawa = {
+	1890.1.1 = {
+		holder = 1300031061
+	}
 	1901.1.1 = {
 		holder = 1300031061
 		liege = k_hausaland
@@ -226542,6 +229128,9 @@ d_w20c_chala = {
 }
 
 d_w20c_darfur_centre = {
+	1898.9.1 = {
+		holder = 1300031011
+	}
 	1901.1.1 = {
 		holder = 1300031011
 		liege = k_darfur
@@ -226555,6 +229144,9 @@ d_w20c_darfur_centre = {
 }
 
 d_w20c_harar = {
+	1887.1.1 = {
+		holder = 1300000452
+	}
 	1901.1.1 = {
 		holder = 1300000452
 		liege = e_abyssinia
@@ -226597,6 +229189,9 @@ d_w20c_jubaland = {
 }
 
 d_w20c_majeerteen = {
+	1860.1.1 = {
+		holder = 1300031014
+	}
 	1901.1.1 = {
 		holder = 1300031014
 		liege = e_italy
@@ -226611,6 +229206,9 @@ d_w20c_majeerteen = {
 }
 
 d_w20c_obbia = {
+	1878.4.1 = {
+		holder = 1300031015
+	}
 	1901.1.1 = {
 		holder = 1300031015
 		liege = e_italy
@@ -226639,11 +229237,17 @@ d_w20c_powo = {
 }
 
 d_w20c_quaiti = {
+	1881.11.10 = {
+		holder = 1300033010
+	}
 	1901.1.1 = {
 		holder = 1300033010
 		liege = k_yemen
 		de_jure_liege = k_yemen
 		name = w20c_state_d_w20c_quaiti_1901
+	}
+	1922.6.1 = {
+		holder = 1300033048
 	}
 	1929.1.1 = {
 		holder = 1300033048
@@ -226654,6 +229258,9 @@ d_w20c_quaiti = {
 }
 
 d_w20c_somaliland = {
+	1898.5.1 = {
+		holder = 1300033527
+	}
 	1901.1.1 = {
 		holder = 1300033527
 		liege = e_italy
@@ -226700,6 +229307,9 @@ d_w20c_bhavnagar = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1919.7.16 = {
+		holder = 1300033181
+	}
 	1929.1.1 = {
 		holder = 1300033181
 		liege = k_gujarat
@@ -226737,11 +229347,17 @@ d_w20c_doti = {
 }
 
 d_w20c_gwalior = {
+	1886.6.20 = {
+		holder = 1300033129
+	}
 	1901.1.1 = {
 		holder = 1300033129
 		liege = e_britannia
 		de_jure_liege = k_gujarat
 		name = w20c_state_d_w20c_gwalior_1901
+	}
+	1925.6.5 = {
+		holder = 1300033169
 	}
 	1929.1.1 = {
 		holder = 1300033169
@@ -226752,6 +229368,9 @@ d_w20c_gwalior = {
 }
 
 d_w20c_johor = {
+	1895.6.4 = {
+		holder = 1300000279
+	}
 	1901.1.1 = {
 		holder = 1300000279
 		liege = e_britannia
@@ -226767,10 +229386,16 @@ d_w20c_johor = {
 }
 
 d_w20c_kabul = {
+	1880.7.20 = {
+		holder = 1300000501
+	}
 	1901.1.1 = {
 		holder = 1300000501
 		liege = k_kabulistan
 		de_jure_liege = k_kabulistan
+	}
+	1919.2.21 = {
+		holder = 1300000213
 	}
 	1929.1.1 = {
 		holder = 1300000213
@@ -226780,11 +229405,17 @@ d_w20c_kabul = {
 }
 
 d_w20c_kaski = {
+	1885.11.22 = {
+		holder = 1300031036
+	}
 	1901.1.1 = {
 		holder = 1300031036
 		liege = k_himalaya
 		de_jure_liege = k_himalaya
 		name = w20c_state_d_w20c_kaski_1901
+	}
+	1901.6.27 = {
+		holder = 1300031038
 	}
 	1929.1.1 = {
 		holder = 1300031038
@@ -226795,6 +229426,9 @@ d_w20c_kaski = {
 }
 
 d_w20c_kotah = {
+	1889.6.11 = {
+		holder = 1300033138
+	}
 	1901.1.1 = {
 		holder = 1300033138
 		liege = k_rajputana
@@ -226828,6 +229462,9 @@ d_w20c_maldives = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1903.3.12 = {
+		holder = 1300033194
+	}
 	1929.1.1 = {
 		holder = 1300033194
 		liege = k_lanka
@@ -226841,6 +229478,9 @@ d_w20c_morvi = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1922.6.11 = {
+		holder = 1300033184
 	}
 	1929.1.1 = {
 		holder = 1300033184
@@ -226870,6 +229510,9 @@ d_w20c_nawanagar = {
 		liege = 0
 		de_jure_liege = 0
 	}
+	1907.3.12 = {
+		holder = 1300033182
+	}
 	1929.1.1 = {
 		holder = 1300033182
 		liege = k_gujarat
@@ -226883,6 +229526,9 @@ d_w20c_nwfp = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1923.7.7 = {
+		holder = 1300033118
 	}
 	1929.1.1 = {
 		holder = 1300033118
@@ -226921,6 +229567,9 @@ d_w20c_rajputana_home = {
 }
 
 d_w20c_riau_lingga = {
+	1885.2.18 = {
+		holder = 1300033474
+	}
 	1901.1.1 = {
 		holder = 1300033474
 		liege = k_malayadvipa
@@ -226935,11 +229584,17 @@ d_w20c_riau_lingga = {
 }
 
 d_w20c_sirohi = {
+	1875.1.1 = {
+		holder = 1300033140
+	}
 	1901.1.1 = {
 		holder = 1300033140
 		liege = k_rajputana
 		de_jure_liege = k_rajputana
 		name = w20c_state_d_w20c_sirohi_1901
+	}
+	1920.4.29 = {
+		holder = 1300033177
 	}
 	1929.1.1 = {
 		holder = 1300033177
@@ -226950,6 +229605,9 @@ d_w20c_sirohi = {
 }
 
 d_w20c_straits_settlements = {
+	1899.12.7 = {
+		holder = 1300033106
+	}
 	1901.1.1 = {
 		holder = 1300033106
 		liege = e_britannia
@@ -226992,11 +229650,17 @@ d_w20c_tarai = {
 }
 
 d_w20c_travancore = {
+	1885.8.4 = {
+		holder = 1300033141
+	}
 	1901.1.1 = {
 		holder = 1300033141
 		liege = e_britannia
 		de_jure_liege = k_tamilakam
 		name = w20c_state_d_w20c_travancore_1901
+	}
+	1924.8.7 = {
+		holder = 1300033178
 	}
 	1929.1.1 = {
 		holder = 1300033178
@@ -227024,6 +229688,9 @@ k_w20c_straits_settlements = {
 		holder = 0
 		liege = 0
 		de_jure_liege = 0
+	}
+	1927.6.3 = {
+		holder = 1300033108
 	}
 	1929.1.1 = {
 		holder = 1300033108

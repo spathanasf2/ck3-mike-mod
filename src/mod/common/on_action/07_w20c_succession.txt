@@ -40,6 +40,29 @@ w20c_office_gained = {
 		scope:title = { OR = { has_variable = w20c_rule has_variable = w20c_style } }
 	}
 	effect = {
+		# An old president has had his turn. Where the office goes round every year, he may come back.
+		if = {
+			limit = {
+				scope:title = { var:w20c_rule ?= flag:office }
+				exists = scope:previous_holder
+				NOT = { scope:previous_holder = root }
+				scope:previous_holder = { is_alive = yes }
+			}
+			if = {
+				limit = { scope:title = { var:w20c_term ?= 1 } }
+				scope:previous_holder = {
+					remove_character_flag = w20c_retires
+					if = {
+						limit = { NOT = { has_claim_on = scope:title } }
+						add_unpressed_claim = scope:title
+					}
+				}
+			}
+			else_if = {
+				limit = { scope:previous_holder = { has_claim_on = scope:title } }
+				scope:previous_holder = { remove_claim = scope:title }
+			}
+		}
 		scope:title = {
 			w20c_take_office_effect = yes
 			w20c_refill_candidates_effect = yes

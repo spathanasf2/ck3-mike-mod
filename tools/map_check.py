@@ -12,7 +12,8 @@ def history():
     result = {}
     for key, body in blocks(read(TITLES)):
         now, dated = dict(NONE), {}
-        entries = {int(stamp[:4]): entry for stamp, entry in blocks(body)}
+        # Other dates only say since when a ruler has been there.
+        entries = {int(stamp[:4]): entry for stamp, entry in blocks(body) if stamp in ("1901.1.1", "1929.1.1")}
         for year in YEARS:
             if year in entries:
                 now.update({f: scalar(entries[year], f) for f in NONE if scalar(entries[year], f)})
