@@ -1,5 +1,44 @@
 ﻿THE WARS OF THE 20TH CENTURY  |  0.1.37  |  24 December 2026
-@@RESULTS@@
+All 49 CK3 checks in the project README passed on this build. Each ran in
+its own disposable campaign without graphics. Two of them first failed,
+because they still expected the King to hold Bengal himself. It belongs to
+the Viceroy now, so we corrected the two tests and ran them again.
+
+We played every throne and every elected office on both dates, 125 in all,
+and let the ruler die. In 123 of them the campaign went on: with the man who
+got the crown, or with the family of the president. It ends for the Dalai
+Lama, because nobody inherits from him. The King of Servia failed in this
+quick test, which changes players faster than the electors can vote. Played
+from the start, his crown went to his father Milan and the campaign went on.
+We also let Loubet and Moscicki lose their office. Both stayed in the
+player's hands, with their family title and an estate.
+
+We let the computer play eight years from each start on this build. Franz
+Ferdinand, Muhammad Ali of Persia, Tafari and Edward VIII followed as they
+should. Doumergue left office in 1931, Barclay took over Liberia in 1931,
+and Masaryk, Miklas and Kemal stayed on. Most states still held exactly
+their own land.
+
+What went less well in those runs
+- CK3's popular risings still break up the largest empires. Of 585 counties
+  Russia kept 52 by 1909, and in the 1929 game 234 of 511 by 1937. In other
+  runs Britain lost Ireland, Scotland or Egypt. New rulers with medieval
+  names take over there. The same happened before this update.
+- When the named candidates are gone, unknown politicians are elected. France
+  had a President Gelduin in 1932.
+- In the 1929 game Tibet fell to China, and Egypt came under Britain.
+
+We looked at the game in a window on both starts: Loubet, the page of the
+Republic, the French elections of 1901 and 1929, Curzon, Franz Joseph and
+Chiang Kai-shek. Two of the pictures are in human/maps. The last fixes after
+that, to terms, names and houses, were checked without graphics.
+
+Independent readers checked the provinces, rulers, heirs and pacts against
+other sources and corrected about 460 entries. About a third of the provinces
+have no known governor yet. Some lesser-known people have estimated dates.
+
+Not checked: clicking through windows, a war that calls in an ally, and
+saving and reloading a campaign played by hand.
 
 Previous checkpoint
 THE WARS OF THE 20TH CENTURY  |  0.1.36  |  24 December 2026

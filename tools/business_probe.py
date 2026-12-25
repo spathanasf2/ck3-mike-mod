@@ -267,13 +267,13 @@ def resigns():
 def line():
     return crown_line(1929, CHURCHILL, ((GEORGE, "King George V "), ("1300000560", "King Edward VIII "),
                                         ("1300000561", "King George VI "), ("1300000571", "Queen Elizabeth II ")),
-                      ("k_england", "k_scotland", "k_wales", "k_bengal"))
+                      ("k_england", "k_scotland", "k_wales"))          # Bengal is the Viceroy's
 
 
 def line_1901():
     return crown_line(1901, "1300000174", ((VICTORIA, "Queen Victoria "), ("1300000054", "King Edward VII "),
                                            (GEORGE, "King George V "), ("1300000560", "King Edward VIII ")),
-                      ("k_england", "k_scotland", "k_wales", "k_ireland", "k_bengal"))
+                      ("k_england", "k_scotland", "k_wales", "k_ireland"))
 
 
 CASES = {"disputes": disputes, "resigns": resigns, "line": line, "line_1901": line_1901, "calendar": calendar, "member": member, "successors": successors,

@@ -37,7 +37,13 @@ Realms.txt lists every state with its provinces, heirs and alliances.
 
 What we checked
 
-@@RESULTS@@
+All 49 automated checks passed on this build. We played every throne and
+office on both dates and let the ruler die, and the campaign goes on
+everywhere except for the Dalai Lama. We also let the computer play eight
+years from each start and looked at both starts on screen.
+
+We have not clicked through the windows, seen an ally join a war, or saved
+and reloaded a campaign by hand. Tell us if any of that goes wrong.
 
 Earlier checkpoint
 0.1.36   •   The rulers, families and key figures of 1901 and 1929.

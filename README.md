@@ -130,7 +130,11 @@ an edit there, rebuild the title history and check it.
 
 ```powershell
 python -m tools.realms --write
+python -m tools.people --write
+python -m tools.succession --write
 python -m tools.map_check
+python -m tools.realms_report --write
+python -m tools.people_report --write
 python -m tools.map_report
 ```
 
