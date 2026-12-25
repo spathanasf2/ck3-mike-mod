@@ -1,5 +1,76 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.2.0 — 25 December 2026
+
+The industrial age
+- Two new eras follow CK3's medieval ones: Early Industrial and Late
+  Industrial. Each has fifteen innovations, from the Steam Engine, Railways
+  and Vaccination to Tanks, Wireless and Mass Production.
+- Ten innovations of the early era open the way to the late one, as in CK3's
+  own eras.
+- Each innovation has one clear job. None of them gives extra levies or
+  extra regiments.
+- Peoples discover innovations within years and not decades. By our estimate
+  a leading people finds about eleven between 1901 and 1929, a poor one six.
+
+Who knows what at the start
+- All 230 cultures have their own list for both dates. About 780 of its
+  1,300 entries have a source. The rest is our estimate.
+- 1901: the French know 25 of the 30, the Germans 24, the British 22, the
+  Japanese 20 and the Chinese 9. The least any people knows is 4.
+- 1929: Britain, France, Germany, Japan and northern Italy know all thirty.
+  The Chinese know 21, Persians and Koreans 9. The least is 6.
+- 36 of 100 counties are in the late era in 1901 and 52 in 1929.
+- The count is no ranking of power. Bulgaria knows as many early innovations
+  as Britain in 1901. Prosperity shows the difference.
+- Every people knows all ordinary innovations of the Middle Ages. By CK3's
+  rules this has two side effects. About half of all lords, 1,154 of 2,410
+  in 1901, now start with a single heir instead of dividing their land. And
+  one war can win all the land a ruler rightly claims from a neighbour.
+
+Money and prices
+- Every county has a real prosperity for each date, from 3 to 100. It comes
+  from income per head, industry, cities, coalfields and ports. London has
+  100, Dortmund 87 and Kano 15 in 1901. Until now all counties had 0.
+- The hundred leading counties pay about five and a half times the old taxes
+  in 1901 and about eight times in 1929. Poor counties pay one and a half
+  times. These are estimates.
+- The rulers of Britain, France and Germany earn five to six times as much
+  as in 0.1.38 in 1901 and six to nine times in 1929. We read this from the
+  third day of new games.
+- Soldiers, hired companies, buildings, wages, feasts and gifts cost more in
+  each new era. A building costs what the people of the place would pay.
+- A great power with a year's income saved can fight a full war for about
+  two years in 1901 and two to three in 1929, instead of seven to nine
+  months. This is an estimate.
+- Prosperity also feeds armies. Rich land supplies far more men than poor.
+- Every rank may own two private regiments fewer, because all peoples now
+  know the innovations that add some. The total stays about the same.
+- Starting a war of choice costs more prestige than the medieval innovations
+  would allow, and the computer wants such wars only half as much.
+
+What is left of the Middle Ages goes
+- The Black Death no longer breaks out in January 1901.
+- About 11,900 medieval people who never died, such as Genghis Khan and
+  Saladin, are laid to rest before the game begins.
+- No pope or caliph calls a crusade. Ordinary holy wars are still possible.
+- The struggle for Iberia, the Guelphs and Ghibellines and the migrations of
+  the Great Steppe are over before either start.
+- Great epidemics stay rare, although the world is richer.
+- Presidents need no coronation.
+- Athens, Salonica and 24 other counties in and around Greece no longer
+  count as backwaters.
+
+What did not change
+- The rules of the popular risings. In about 250 northern and island counties
+  they may be up to a tenth larger. Without the plague 1901 may be quieter.
+- Parliament. Its new form is planned for 0.2.1.
+- The levy system. Levies.txt explains how one could fit the new age and
+  asks you for ten decisions.
+
+Read Economy.txt, Levies.txt and Prosperity.txt for the reasons and numbers.
+IndustryCultures.csv in the project lists what each people knows.
+
 0.1.38 — 25 December 2026
 
 Real politicians win the elections

@@ -101,6 +101,11 @@ def actor(text, row):
     return text[:-1] + "\n\t# Prices of the industrial age\n" + by_era(row, "scope:actor.culture", "multiply") + "}"
 
 
+def attacker(text, row):
+    """A value of wars that somebody chooses to start. Risings and factions do not read these."""
+    return text[:-1] + "\n\t# Wars of the industrial age\n" + by_era(row, "scope:attacker.culture", "multiply") + "}"
+
+
 def limit(text, row):
     """A sum of gold above which CK3 stops counting."""
     new = f"\tmax = {{\n\t\tvalue = {row['now_early']}\n{by_era(row, 'culture', 'value', chr(9) * 2)}\t}}"
@@ -129,7 +134,7 @@ def number(text, row):
     return f"{key} = {row['late']}"
 
 
-SHAPES = {"ladder": ladder, "actor": actor, "limit": limit, "share": share, "number": number}
+SHAPES = {"ladder": ladder, "actor": actor, "attacker": attacker, "limit": limit, "share": share, "number": number}
 
 
 def purse():
@@ -172,7 +177,7 @@ def english():
 
 def stale(game):
     """Constants that CK3 has changed since the table was made."""
-    text = re.sub(r"#[^\n]*", "", read(game / "common/defines/00_defines.txt"))
+    text = re.sub(r"#[^\n]*", "", "\n".join(read(game / "common/defines" / f) for f in ("00_defines.txt", "ai/00_ai.txt")))
     squeeze = lambda value: " ".join(value.split())
     found = []
     for r in table("economy_defines.csv"):

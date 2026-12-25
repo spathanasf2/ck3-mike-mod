@@ -353,6 +353,9 @@ class World:
         self.top, self.lord, self.held = self.realm()
         self.home = {}
         self.county = defaultdict(lambda: [0.0, 0.0, 0])       # tax, levies, holdings
+        # History names the people once for each county. An innovation pays in all its holdings (measured).
+        self.people = {baronies()[p][1]: place["culture"] for (p, y), place in places().items()
+                       if y == year and p in baronies() and place["culture"]}
         self.kind = {}
         self.dues = Counter()
         self.men = Counter()
@@ -406,14 +409,16 @@ class World:
                 continue
             flat, levies = holding(place)
             level = self.level.get(county, 0)
-            more, percent, *_ = self.known(place["culture"])
+            more, percent, *_ = self.known(self.people.get(county) or place["culture"])
             seat = person not in self.home and self.top.get(person, "b")[0] != "b" and county in self.held[person]
             if seat:
                 self.home[person] = county, *self.known(peoples().get(person, place["culture"]))[2:]
                 flat["civic"] += SEAT
             flat.update({k: v * self.flat for k, v in more.items()})
-            base = 1 + LOCAL + CONTROL
-            tax = sum(v * (base + percent[k] + percent["all"]) for k, v in flat.items()) * (1 + self.best * level / 100)
+            # Prosperity joins the sum with control and local bonuses. Measured in 0.2.0 on 25 December 2026:
+            # a county with 3.5 gold at full control pays 1.8 at control 20, and 18.2 with prosperity 100 on top.
+            base = 1 + LOCAL + CONTROL + self.best * level / 100
+            tax = sum(v * (base + percent[k] + percent["all"]) for k, v in flat.items())
             men = levies * LEVY_LOCAL
             self.county[county][0] += tax
             self.county[county][1] += men

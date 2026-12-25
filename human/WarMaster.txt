@@ -1,10 +1,11 @@
 ﻿THE WARS OF THE 20TH CENTURY
 WARMASTER — PROJECT OVERVIEW AND NUMBERED PLAN
 
-Document version 0.1.38
+Document version 0.2.0
 Test build CK3 1.21.2 (Florin), Steam on Windows
 
-CURRENT STATUS — 24 December 2026
+CURRENT STATUS — 25 December 2026
+0.2.0 The industrial age: two new eras, thirty innovations, real prosperity and dearer wars.
 0.1.38 Real politicians win the elections.
 0.1.37 Real provinces, successions, alliances and capitals.
 0.1.36 The rulers, families and key figures of 1901 and 1929.

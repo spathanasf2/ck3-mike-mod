@@ -1,4 +1,92 @@
-﻿0.1.38   •   Real politicians win the elections.
+﻿0.2.0   •   The industrial age.
+
+What changed since 0.1.38
+
+• Two new eras follow the medieval ones, Early and Late Industrial, with
+  fifteen innovations each. Every people has its own list for both dates.
+• Every county has a real prosperity. By our estimate rich counties pay five
+  to eight times the old taxes and poor ones one and a half times.
+• Soldiers, buildings, court life and gifts cost more in each new era.
+• The Black Death of 1901, the crusades and about 11,900 medieval people such
+  as Genghis Khan and Saladin are gone. Great epidemics stay rare.
+• The rules of the uprisings, Parliament and the levy system are unchanged.
+
+START HERE   •   New games in both years, no earlier saves needed
+
+Open 20th Century Wars in the releases folder and choose New Game. Use a new save name.
+Economy.txt, Levies.txt and Prosperity.txt give the reasons and the numbers.
+
+1   Do the new eras read well?
+    Play Wilhelm II in 1901 and open the innovations of his culture. All
+    fifteen early ones and nine late ones should be known. Do names, texts
+    and pictures fit? The pictures are stand-ins.
+
+2   Is the wealth in the right places?
+    Hover over London, Dortmund, Messina and Kano. Prosperity should say 100,
+    87, 42 and 15 in 1901, and 100, 99, 42 and 18 in 1929. Then look at the
+    part of the world you know best and tell us which county is wrong.
+
+3   Is money still worth something?
+    In 1929 play the lord of Lancashire, then Graeme Thomson in Nigeria.
+    Price a building, a feast and a regiment. Is anything far too cheap or
+    out of reach?
+
+4   How long can you fight?
+    Raise everything as Germany in 1901. You start with about nine months'
+    income saved. By our estimate that pays for a year and a half of full
+    war. Is that too short or too long?
+
+5   Are the Middle Ages gone?
+    Play 1901 for a few years. Tell us about any plague, crusade or medieval
+    name that you meet, and whether the uprisings feel the same.
+
+What we checked
+
+@@RESULTS@@
+
+DECISIONS   •   The ones that matter most, for both of you
+
+Each guide says what we recommend and what the game does until you decide.
+
+1   Must the leading counties of 1929 pay ten times the old taxes?
+    For now it is about eight, and more than ten in the best ten counties.
+    Economy.txt, decision 1.
+
+2   Are two years the right length for a full war?
+    One number changes it. Economy.txt, decision 2.
+
+3   What is left to discover in 1929?
+    The British, French, Germans and Japanese know all thirty innovations on
+    the first day. Economy.txt, decision 6.
+
+4   How many real men is one soldier, and what makes an army grow?
+    These two shape every later levy rule. Levies.txt, decisions 1 and 2.
+
+5   Do you want a conscription law, and where does it start?
+    It would put the powers close to their real order. Levies.txt, decision 3.
+
+6   May counts and dukes keep regiments of their own?
+    More money arms them too, so this one is urgent. Levies.txt, decision 4.
+
+7   Must rebels keep up with new weapons?
+    Your rule is that uprisings stay as strong as they are. In the colonies
+    the ruler's men now fight a little better than the rebels. Without the
+    plague 1901 may also see fewer risings. Economy.txt, RISINGS and
+    decision 8.
+
+8   Shall every lord have a single heir?
+    All peoples now know Primogeniture. So 1,154 of 2,410 lords have one heir
+    on the first day of 1901, 562 divide their land, and no clan lord has a
+    clan law (read from a test game). Crowns and offices with a law of the
+    mod keep it. We recommend it for feudal lords and want to look at the
+    clan lords first. No other guide has this yet.
+
+9   Shall the crash of 1929 come?
+    We start at the top of the boom and nothing ends it. Economy.txt,
+    decision 4.
+
+Earlier checkpoint
+0.1.38   •   Real politicians win the elections.
 
 What changed since 0.1.37
 

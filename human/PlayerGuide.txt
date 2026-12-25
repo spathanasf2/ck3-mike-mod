@@ -1,4 +1,4 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.38
+﻿THE WARS OF THE 20TH CENTURY  |  0.2.0
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
 
 Start a fresh 1929 test campaign. Open Westminster at the bottom of
@@ -11,9 +11,9 @@ INSTALL ON WINDOWS
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.38.mod and
-   mod\20th_Century_Wars_0.1.38\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.38 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.2.0.mod and
+   mod\20th_Century_Wars_0.2.0\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.2.0 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
 
 CHOOSE A CAREER • 1929
@@ -40,6 +40,12 @@ PRESIDENTS, HEIRS AND ALLIANCES • 1901 AND 1929
 Presidents are elected for a term and crowns follow their own house. When
 your president dies or leaves office, you go on as the head of his family.
 Real alliances are in force from the first day. Realms.txt lists them all.
+
+THE INDUSTRIAL AGE • 1901 AND 1929
+Two new eras with fifteen innovations each follow CK3's medieval ones. Rich
+counties pay far more than before, and soldiers, buildings and court life
+cost more. The number of innovations a people knows is no ranking of power:
+prosperity shows the difference. See Economy.txt and Prosperity.txt.
 
 ELECTION • 1929
 Westminster → Election → Review transfer lets you schedule MacDonald's
@@ -155,6 +161,7 @@ confidence and roads retain the British rules described in Parliament.txt.
 Those three divisions also work without Silk & Silver using base chances.
 
 WHAT TO READ IN DOCUMENTATION
+Economy.txt, Prosperity.txt and Levies.txt explain the industrial age.
 Parliament.txt explains voting. WestminsterRoster.txt gives sources for the names.
 RoyalStanding.txt covers the tour, prestige and four future dynasty ideas.
 RealmSeats.csv and RulerSwitching.txt cover the playability repair.

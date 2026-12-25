@@ -42,7 +42,7 @@ def version(mod: Path) -> str:
     if not re.fullmatch(r"\d+\.\d+\.\d+", release) or not scalar(descriptor, "name").endswith(" " + release):
         raise ValueError("Invalid descriptor name or version")
     paths = re.findall(r'(?m)^replace_path\s*=\s*"([^"]+)"', descriptor)
-    required = {"history/characters", "history/characters/han", "history/provinces",
+    required = {"history/characters", "history/characters/han", "history/cultures", "history/provinces",
                 "history/titles", "history/titles/ce3"}
     if set(paths) != required or len(paths) != len(required) or scalar(descriptor, "path"):
         raise ValueError("Invalid replacement paths or launcher path in inner descriptor")

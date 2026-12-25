@@ -62,9 +62,10 @@ the Sultan calls more men than any other ruler.
 
   * measured   ** with the Indian Army   *** weak source
 
-Persia stands level with Germany, and in income too, see Economy.txt. One of
-our soldiers means three Persians
-or 130 Russians. Population, conscription and industry play no part.
+Persia stands level with Germany. In 0.2.0 it still has nearly three
+quarters of Germany's income, see Economy.txt. One of our soldiers means
+three Persians or 130 Russians. Population, conscription and industry play
+no part.
 
 
 WHAT FIVE OR TEN TIMES THE MONEY DOES IF NOTHING ELSE CHANGES
@@ -93,8 +94,9 @@ WHAT FIVE OR TEN TIMES THE MONEY DOES IF NOTHING ELSE CHANGES
 
 WHAT 0.2.0 CHANGES WITHOUT TOUCHING THE LEVY RULES
 
-- War gets dearer with each new era. Economy.txt has the prices. They are
-  set for armies of today's size.
+- War gets dearer with each new era. A raised levy costs one and a half
+  times as much in the Early era and 2.7 times in the Late one. Economy.txt
+  has the other prices. They are set for armies of today's size.
 - Every culture now knows the medieval innovations, which add regiments and
   make them larger. 0.2.0 therefore takes two regiments from every rank, so
   their number stays about the same. They may still grow larger: an emperor
@@ -105,8 +107,9 @@ WHAT 0.2.0 CHANGES WITHOUT TOUCHING THE LEVY RULES
 - Prosperity feeds armies. At 0 a barony feeds 2,000 men, at 50 it feeds
   9,500. Industrial land can carry large armies, colonies still cannot.
 - The new military innovations give no extra men. National Conscription
-  fills the ranks faster and makes levies cheaper. Rifled Arms and Trench
-  Warfare make them slightly better.
+  fills the ranks faster and makes levies a little cheaper. Rifled Arms and
+  Trench Warfare make them slightly better. Machine Guns help the defender
+  and Tanks the attacker, a little too.
 
 
 HOW A LEVY SYSTEM COULD FIT THE NEW AGE
@@ -209,12 +212,14 @@ DECISION NEEDED 6. How long may a great power afford a full war?
   Recommended: two to four years, until its savings are gone. That means all
   levies raised cost 1.0 to 1.3 times the monthly income (estimate).
   This price is per man, so it hangs on decision 3. With universal service
-  29,000 German levies cost 1.3 times the new income at TODAY'S price. At
-  twice that price they cost 2.7 times, at three times 4. So when the law
-  brings more men, the higher price of the eras has to come off the levies
-  again. Mobilised reserves must be cheaper still, about a quarter of
+  29,000 German levies cost 1.5 times the income of 0.2.0 at TODAY'S price.
+  At the price of 0.2.0 they cost about 3.6 times that income. So when the
+  law brings more men, the higher price of the eras has to come off the
+  levies again. Mobilised reserves must be cheaper still, about a quarter of
   today's price, or a mobilised state is bankrupt within months.
-  Until then: the era prices of 0.2.0, which suit small armies only.
+  Until then: the era prices of 0.2.0, which suit small armies only. All
+  levies raised cost a leading power about 0.8 times its income in 1901 and
+  0.6 to 0.7 times in 1929 (estimate). Its regiments come on top.
 
 DECISION NEEDED 7. Hired companies?
   Recommended: closed to industrial cultures, open elsewhere, above all in

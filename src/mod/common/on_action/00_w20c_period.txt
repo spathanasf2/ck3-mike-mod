@@ -1,7 +1,15 @@
 ﻿# CK3 starts much of its medieval machinery at any date after 1178. Both starts of this mod lie far
 # beyond that age. See human/PeriodAudit.txt in the project. The players and the game rules are only
-# known after the lobby, so nothing here runs before.
+# known after the lobby, so nothing here runs before. CK3 skips that hook when nobody plays, so a second
+# one follows a day later. CK3's plague needs at least a fortnight to break out.
 on_game_start_after_lobby = { on_actions = { w20c_past_black_death w20c_past_middle_ages } }
+on_game_start = { on_actions = { w20c_past_day } }
+w20c_past_day = {
+	effect = {
+		trigger_event = { on_action = w20c_past_black_death days = 1 }
+		trigger_event = { on_action = w20c_past_middle_ages days = 1 }
+	}
+}
 
 # In the default historical, once-only setting the medieval pandemic has already occurred. Leave
 # repeat, random and all other diseases alone.
@@ -50,6 +58,11 @@ w20c_past_middle_ages = {
 				limit = { NOT = { situation_current_phase = concord } }
 				situation_top_sub_region = { change_phase = concord }
 			}
+		}
+		# CK3 marks 26 Greek counties, Athens and Salonica among them, as backwaters for good.
+		every_county = {
+			limit = { has_county_modifier = backwater_county_modifier }
+			remove_county_modifier = backwater_county_modifier
 		}
 	}
 }

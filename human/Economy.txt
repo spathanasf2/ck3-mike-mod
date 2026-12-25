@@ -2,28 +2,35 @@
 Money in an industrial age: how it works, what five and ten times the
 income would do, and what version 0.2.0 does
 
-For both designers. "Measured" means read from saved games of our own test
-runs. "Estimate" means calculated with tools/industry_model.py, which
-rebuilds the taxes of the whole world from the mod's files. Nothing in this
-paper has been seen in the running game yet. Gold is always gold a month
-unless it says otherwise.
+For both designers. "Measured" means read from the game by our test scripts:
+from saved games, or on the third day of a new game with nobody playing
+(25 December). "Estimate" means calculated with tools/industry_model.py,
+which rebuilds the taxes of the whole world from the mod's files. Longer
+games of 0.2.0 are not in these figures. Gold is always gold a month unless
+it says otherwise.
 
 IN SHORT
 
 - Our world was poor because every county started with prosperity 0. The
   counties now have a real prosperity for each date, and one number in the
   rules decides what it is worth.
-- 1901: the hundred leading industrial counties pay about five times what
-  they pay today. That goal is reached (estimate 5.2).
-- 1929: the same group pays about six times. TEN TIMES IS NOT REACHED, and
-  I advise against forcing it. Decision 1 says how to come closer.
+- "Today" in this paper means version 0.1.38.
+- The rulers of Britain, France and Germany earn between five and six times
+  as much as today in 1901, and six to nine times in 1929. All rulers
+  together earn 2.8 and 3.8 times as much (measured).
+- 1901: the hundred leading industrial counties pay about five and a half
+  times what they pay today. That goal is reached (estimate).
+- 1929: the same group pays about eight times, and the best ten of them more
+  than ten. TEN TIMES FOR ALL HUNDRED IS NOT QUITE REACHED, and I advise
+  against forcing it. Decision 1 says why.
 - Colonies and farming counties pay about one and a half times.
 - A flat "times five" was rejected. It would lift every castle in the Sudan
   like London and make war free.
 - Prices rise with the two new eras, war most of all. A great power with a
-  year's income saved can fight a full war for about two years. Today it is
-  ten months.
-- The private regiments of counts and dukes stay at about today's number.
+  year's income saved can fight a full war for about two years in 1901 and
+  two to three in 1929. Today it is seven to nine months.
+- The private regiments of counts and dukes stay near today's number. In
+  1929 the computer wants about a tenth more.
 - Popular risings keep the number of men they have today. Three things may
   still change them a little, see RISINGS.
 
@@ -69,7 +76,8 @@ WHAT A BLIND MULTIPLIER WOULD DO
   (all_tax_mult) joins the same sum as control. It gives about seven times,
   and control and opinion stop mattering. The bonus on a ruler's income
   counts again at every step from count to emperor and would give emperors
-  about forty times.
+  about forty times. Prosperity joins that sum too, but only rich counties
+  have much of it.
 - The rules of the game are read once for both starts. They cannot say five
   for 1901 and ten for 1929. Only what is set by date can: prosperity,
   innovations and eras.
@@ -78,60 +86,66 @@ Speed. Larger numbers cost nothing. What the computer buys with them does:
 buildings fill a third of a saved game (62 of 184 MB, measured), and filling
 every free slot would add about 50 MB. More regiments and longer wars mean
 more armies on the move. That is the second reason to let prices rise. With
-the values below a building costs a count about as many months of income as
-today, and the number of regiments stays, so I expect no slower game. Thirty
-more innovations for each culture add a fifth to a small monthly task.
+the values below a building costs most counts about as many months of income
+as today, and only rich counties build more easily. The number of regiments
+hardly changes. So I expect no clearly slower game. Thirty more innovations
+for each culture add a fifth to a small monthly task.
 
 
 WHAT WAS CHOSEN
 
-1. Prosperity carries the growth. At prosperity 100 a county now pays six
-   times the tax of a county at 0. In CK3 it is one and a quarter. A county
-   at 15 pays 1.75 times, one at 60 four times. The plan said "about 4" for
-   this number. I took 5, because the finished table of prosperity puts the
-   hundred leading counties at 72 in 1901, and with 5 they come out at five
-   times.
-2. The civic innovations add small fixed taxes in every holding. They bring
-   another tenth to a fifth in industrial counties.
+1. Prosperity carries the growth. At 100 it adds 3.5 to the sum in which
+   control and opinion stand as well (measured). At average control a county
+   at 100 therefore pays six times the tax of a county at 0. In CK3 it is a
+   third more. A county at 15 pays 1.75 times, one at 60 four times.
+   The number was 5 until we ran the game. The British Crown then earned
+   seven times its old income in 1901 (measured), so I lowered it.
+   One side effect: low control hardly hurts a rich county any more. One
+   county paid 2.3 gold at control 59 and 1.2 at control 20. At prosperity
+   100 it paid 10.5 and 9.4 (measured).
+2. The civic innovations add small fixed taxes in every holding. They raise
+   the tax of the leading counties by about a third in 1901 and nearly
+   double it in 1929. Mass Production is by far the largest: 0.60 gold a
+   month in each holding, nearly half of what all thirty bring together.
 3. The eras raise prices, see the next table.
 4. Money in events, wages, court life, activities, gifts and bribes get two
    steps more in the ladders that CK3 already has.
 5. Four of CK3's constants that count income were lowered, so that rich
    counties do not turn every balance upside down.
 
-Control was left alone in these tables. Raising it to 50 would bring a
-quarter more tax everywhere, but also a third more levies and rarer risings
-unless both are held back. The notes on prosperity show how. If you choose
-that, the number under 1 should fall from 5 to 3.5.
+Control was left alone. Raising it to 50 would bring poor counties about a
+quarter more tax and rich ones much less. It would also bring a third more
+levies and rarer risings, unless both are held back.
 
 What a county pays (estimate)
                         Today    1901            1929
-  London                  5.6    35.7   x6.4     36.9   x6.6
-  Paris                   8.0    48.3   x6.0     50.8   x6.4
-  Lancashire              3.1    19.6   x6.3     20.1   x6.5
-  Dortmund                3.1    18.4   x5.9     21.7   x7.0
-  Berlin                  2.3    14.0   x6.2     16.8   x7.5
-  Liege                   3.3    18.2   x5.5     21.6   x6.5
-  Kent                    4.5    20.9   x4.7     24.5   x5.5
-  Milan                   7.0    31.7   x4.5     37.3   x5.3
-  Budapest                4.1    17.6   x4.3     21.2   x5.2
-  Osaka                   3.7    15.7   x4.2     22.7   x6.1
-  Calcutta                2.3     7.9   x3.5      9.0   x3.9
-  100 leading counties                  x5.2            x6.0
-  2,000 poorest counties                x1.5            x1.6
-  whole world                           x2.4            x2.9
+  London                  5.6    35.6   x6.4     46.1   x8.2
+  Paris                   8.0    53.0   x6.6     75.0   x9.4
+  Lancashire              3.1    19.5   x6.3     25.2   x8.1
+  Dortmund                3.1    20.4   x6.6     33.0   x10.6
+  Berlin                  2.3    12.5   x5.5     17.3   x7.7
+  Liege                   3.3    18.1   x5.5     26.7   x8.1
+  Kent                    4.5    21.9   x4.9     33.1   x7.4
+  Milan                   7.0    32.3   x4.6     49.0   x7.0
+  Budapest                4.1    17.8   x4.4     24.1   x5.9
+  Osaka                   3.7    14.8   x4.0     27.3   x7.4
+  Calcutta                2.3     7.3   x3.2      8.2   x3.6
+  100 leading counties                  x5.5            x8.3
+  2,000 poorest counties                x1.5            x1.7
+  whole world                           x2.4            x3.4
 
-What rulers earn, middle ruler of each rank (estimate)
+What rulers earn, average of each rank on the third day (measured)
                               1901                   1929
                         Today   0.2.0          Today   0.2.0
-  Count, industrial       2.1     6.6  x2.9      2.1     5.7  x2.6
-  Count, elsewhere        1.7     2.7  x1.5      1.6     2.8  x1.7
-  Duke, industrial        3.0     9.4  x2.9      2.9     9.3  x3.1
-  Duke, elsewhere         1.9     2.9  x1.5      2.0     3.7  x1.7
-  King, industrial        3.8     9.3  x2.6      4.9    15.3  x3.0
-  King, elsewhere         4.7     7.6  x1.7      4.4     8.5  x1.9
-  "Industrial" means that his own culture has entered the Late Industrial
-  era. Governors in the colonies count here too and pull the figures down.
+  Counts                  1.7     4.4  x2.6      1.7     5.9  x3.5
+  Dukes                   2.4     7.8  x3.2      2.5    10.8  x4.3
+  Kings                   4.0     9.9  x2.5      4.4    15.1  x3.4
+  Emperors               11.9    44.5  x3.7     10.4    53.9  x5.2
+
+Industry makes the difference. The middle count of a people in the Late
+Industrial era earns 2.8 times as much as today in 1901 and 2.6 times in
+1929. Elsewhere it is 1.4 and 1.6 times (estimate). Governors in the colonies
+count with their own people and pull the first two figures down.
 
 
 PRICES
@@ -142,18 +156,23 @@ countries. They follow an income of about one and a half times. The Late
 prices follow the leading countries.
 
 One group is hit from both sides: lords of a Late Industrial culture over
-land of another people, above all governors in the colonies. They are 281 of
-2,406 rulers in 1901 and 475 of 2,414 in 1929 (estimate). Their income grows
-1.8 times, but soldiers cost them 2 to 2.4 times as much. For buildings they
-pay the price of the place. See decision 7.
+land of a people that is not there yet, above all governors in the colonies.
+They are 249 of 2,406 rulers in 1901 and 426 of 2,414 in 1929 (estimate).
+Their income grows 1.6 times, but regiments cost them twice as much and
+raised levies 2.6 times. For buildings they pay the price of the place. See
+decision 7.
+
+Tribal, nomad and herder lords, about 750 of the 2,400, pay none of the new
+prices except for buildings. That is CK3's own rule for its later eras.
 
                                  Today   Early         Late
                                          Industrial    Industrial
-  Raised levies                  1       1.5           2.4
+  Raised levies                  1       1.5           2.7
   Upkeep of regiments *          1.3     1.75          2.65
   A new regiment                 1       1.5           2.5
   Hired companies *              1.15    2.1           5.3
-  Buildings, districts, castles  1       1.5           2.9
+  Buildings **                   1       1.5           2.9
+  Districts, new castles         1       1.5           2.9
   Creating a title *             0.8     1.2           2.6
   Wages, table and court         1.5     2.25          4.5
   Feasts, hunts, tours           1       1.75          3.5
@@ -162,14 +181,23 @@ pay the price of the place. See decision 7.
 
   * with what the medieval eras and innovations already add or take off.
     Some innovations of the new eras take another tenth off a price.
+  ** the people of the place decide, not the ruler. For everything else in
+    this table it is the ruler's own culture.
 
 - Buildings rise less than rich counties do. A first building costs a count
-  in a rich industrial county 10 months of income in 1901 and 8 in 1929,
-  instead of 13, and brings in four to six times the money. In the lands of
-  the Early era it stays at 16 or 17 months. In poor counties of Late
-  Industrial peoples, above all in China in 1929, it rises from about 12 to
-  20. Investing pays where industry stands already.
-- Prestige, piety and influence were not touched. They keep wars rare.
+  in a rich industrial county 10 months of income in 1901 and 7 in 1929,
+  instead of 13, and brings in about three times the money. In the lands of
+  the Early era it stays at about 18 months. In poor counties of Late
+  Industrial peoples it rises from 14 to about 20, in China in 1929 from 9
+  to 13. Governors over a poorer people pay 23 months in 1901 and 19 in
+  1929, instead of 27 and 24. Investing pays best where industry stands
+  already (all estimates).
+- Wars of choice stay rare. Every people now knows three medieval
+  innovations that make starting a war a tenth cheaper in prestige each. The
+  new eras take that back with 1.4 times the price. The computer also wants
+  such wars only half as much, because it could now afford more of them.
+  Popular risings and factions do not read these two numbers.
+- Piety and influence were not touched.
 - Gifts rise as well, so money does not buy more loyalty than before.
 
 
@@ -178,54 +206,59 @@ WAR
 A full war here means: every levy raised, regiments worth a quarter of the
 income at rest and sent to the field, and a tenth for the court. The
 treasury holds twelve months of income at the start. (Measured: rulers begin
-with nine, and the computer saves fourteen to sixteen.)
+with nine, and the computer saves fourteen to sixteen.) The incomes are those
+of the third day (measured), the rest is an estimate.
 
   1901               Income          A month of war      Months until the
                      today  0.2.0    costs, in incomes   treasury is empty
                                      today   0.2.0       today   0.2.0
-  Britain            26     116      2.2     1.5         10      21
-  France             18      80      2.1     1.4         10      23
-  Germany            12      56      2.2     1.4          9      24
-  Austria-Hungary     9      39      2.2     1.5          9      21
-  Italy              13      43      2.0     1.6         11      17
-  Ottoman Empire     50     114      1.6     1.6         18      18
-  Japan               9      29      2.2     1.7          9      15
-  Russia             11      37      2.4     1.9          8      13
-  China              21      39      2.2     1.9          9      12
+  Britain            23     121      2.4     1.4          8      22
+  France             15      86      2.4     1.4          8      26
+  Germany            10      57      2.5     1.4          7      24
+  Austria-Hungary     8      36      2.5     1.6          7      18
+  Italy              11      44      2.3     1.6          8      17
+  Ottoman Empire     43     106      1.7     1.6         15      16
+  Japan               6      27      2.9     1.8          6      13
+  Russia              8      27      3.1     2.3          5       8
+  China              18      38      2.4     1.9          8      12
 
   1929
-  Britain            24     116      2.2     1.4          9      25
-  France             21     104      2.2     1.4         10      27
-  Italy              14      59      2.0     1.4         11      25
-  Japan              10      45      2.3     1.4          9      24
-  Poland              8      32      2.0     1.4         11      26
-  Soviet Union       11      41      2.0     1.5         11      21
-  Germany             7      46      2.1     1.2         10      47
-  Turkey             25      61      1.8     1.7         14      15
-  China              17      37      2.2     2.3         10       8
-  (all estimates; levies as today)
+  Britain            21     137      2.4     1.3          8      32
+  France             20     130      2.3     1.2          9      38
+  Italy              11      65      2.4     1.3          8      28
+  Japan               7      49      2.8     1.4          6      26
+  Poland              5      28      2.5     1.5          7      21
+  Soviet Union       10      39      2.2     1.5          9      19
+  Germany             7      59      2.2     1.0          9      85
+  Turkey             17      58      2.3     1.7          9      14
+  China              17      43      2.2     2.1          9      10
+  (Levies as today. After its first year 0.1.38 paid a little more: Germany
+  had 12 to 14 gold in January 1902.)
 
-- A year of full war costs a great power 16 to 19 months of income.
+- A year of full war costs Britain, France or Germany about 18 months of
+  income in 1901 and 14 to 17 in 1929. Before it was 28 to 32.
 - The first penalties come with the first gold owed: 10 per cent fewer
   levies and minus 5 opinion of the vassals. They double when the debt
-  reaches a year's income. Britain would get there after about three and a
-  half years. No great power can go on for ever. Small rich states nearly
-  can, because their armies are tiny: Denmark for eleven years in 1901,
-  Belgium for more than forty in 1929, Luxembourg and Estonia without end.
+  reaches a year's income. Britain would get there after nearly four years
+  in 1901 and more than five in 1929. No great power can go on for ever.
+  Small rich states nearly can, because their armies are tiny: Denmark for
+  about ten years in 1901 and Belgium for eight. In 1929 Denmark, Estonia,
+  Luxembourg, Danzig and the Saar have no end in this count.
 - Germany in 1929 holds out longest because its ruler can call only 3,500
   levies in this count. The game knows nothing of the treaty. The lords
   directly below him simply have half as many men as in 1901. It has a cheap
   army, not a great one.
 - The length hangs on the regiments. With what rulers may own on the first
-  day (14 per cent of income) Britain lasts 42 months in 1901, with all the
-  computer wants to own (35 per cent) only 15.
-- An old wrong remains. Clan lords pass on more, so in this count Persia
-  earns as much as Germany in 1901 (57 and 56) and more in 1929 (69 and 46),
-  and Morocco nearly as much as Russia in 1901 (35 and 37). Today the gap is
-  wider still: Persia 29, Germany 12. The cure is the tax of clan lords,
+  day (14 per cent of income) Britain lasts 46 months in 1901, with all the
+  computer wants to own (35 per cent) only 15. In 1929 the second figure is
+  19 months.
+- An old wrong remains. Clan lords pass on more, so Persia earns nearly
+  three quarters of what Germany earns in 1901 (42 and 57) and more in 1929
+  (74 and 59, all measured). Today the gap is wider still: Persia earns twice
+  as much as Germany in 1901 (20 and 10). The cure is the tax of clan lords,
   best together with decision 3 of Levies.txt.
-- Central Banking makes armies a tenth cheaper. It is not counted here and
-  adds three to five months for most powers.
+- Central Banking makes armies a tenth cheaper. It is counted here for the
+  levies. Of the powers above only China in 1901 has to do without it.
 - China in 1929 and Russia in 1901 pay the price of a modern army with the
   taxes of a farming country. That is hard and, I think, right.
 - When a new levy system makes armies larger, the price of a levy must fall
@@ -245,13 +278,13 @@ The brake needs no new law and has three parts:
   lords can use only one of the innovations and end with two fewer.
 - Upkeep, as in the table above.
 - The computer's wish. It wanted to spend 40 per cent of its income on
-  regiments, and up to 80 once a ruler earned more than 40 gold. Every great
-  power would have passed that mark. In an industrial culture it now wants
+  regiments, and up to 80 once a ruler earned more than 40 gold. Most great
+  powers would have passed that mark. In an industrial culture it now wants
   35 per cent from king upwards and 25 per cent below.
 
   Regiments the computer wants (estimate)   Today      1901       1929
-  counts and dukes                          293,000    263,000    296,000
-  kings and emperors                         31,000     42,000     46,000
+  counts and dukes                          294,000    252,000    318,000
+  kings and emperors                         31,000     39,000     48,000
 
 One regiment for each count, or none, is decision 4 of Levies.txt.
 
@@ -276,8 +309,9 @@ Three changes remain:
   tenth larger, because these peoples now know Bannus.
 - New weapons belong to a people. In a colony the ruler has them and the
   rebels do not. In 1929 British levies then fight there as if they were
-  about a fifth more numerous, in 1901 a twentieth to a sixth (estimate).
-  See decision 8.
+  nearly a fifth more numerous, in 1901 a twentieth to an eighth (estimate).
+  Rifled Arms, Machine Guns and Tanks are weaker than first planned, which
+  keeps the gap small. See decision 8.
 - The Black Death no longer breaks out in 1901. It made people angry. In our
   test runs 1901 had about 18 peasant and populist wars in eight years, 1929
   without the plague about 11. So 1901 may become quieter.
@@ -315,30 +349,47 @@ Colonial peoples learn faster than they did: the Bengalis 6 against 1.
 Once ten early innovations are known, the next era needs about 6 years at
 prosperity 65, 11 at 25 and 14 at 12.
 
-In the 1929 start 26 peoples know all thirty already, among them the British,
-French, Germans and Japanese. They have nothing left to find, see decision 6.
+In the 1929 start 26 of the 230 cultures know all thirty already. They belong
+to Britain, France, Germany, Japan and northern Italy. They have nothing left
+to find, see decision 6.
+
+The number of innovations is no ranking of power. Bulgaria, Romania and
+Greece know 13 early ones in 1901, as many as Britain, because half of the
+list is military and one works is enough for a mark. Prosperity and income
+show the difference.
 
 
 DECISIONS
 
 DECISION NEEDED 1. Must the leading counties of 1929 pay ten times?
-  The scale of prosperity ends at 100, and London, Paris and Lancashire are
-  close to it in 1901 already. So prosperity cannot double their taxes a
-  second time. Income per head rose by a sixth in Britain and by two thirds
-  in France between the two dates. It did not double.
-  Recommended: about seven times, nine in the best counties. Raise four
-  taxes in data/industry/innovations.csv: Mass Production to 0.60, Wireless
-  to 0.20, Electric Power to 0.15, Motor Car to 0.10. Then set the Late
-  figure for levies in era_prices.csv from 1.4 to 1.7, or wars grow too long.
-  For a true ten the tax number would have to be 9 instead of 5. Then 1901
-  would stand near nine times too, and colonies at two.
-  Until then: about six times.
+  Taken for now, and still yours to change: about eight times, and more than
+  ten in the best ten counties. In the first days of a game, when control is
+  low, the whole group stands near ten (estimate).
+  For that four taxes were raised: Mass Production from 0.20 to 0.60,
+  Wireless from 0.05 to 0.20, Electric Power from 0.08 to 0.15 and Motor Car
+  from 0.03 to 0.10 gold a month in each holding. The Late price of levies
+  went from 2.4 to 2.7, or wars would have grown too long.
+  Why not a lasting ten: the scale of prosperity ends at 100, and London,
+  Paris and Lancashire are close to it in 1901 already. So prosperity cannot
+  double their taxes a second time. Income per head rose by a sixth in
+  Britain and by two thirds in France between the two dates. It did not
+  double.
+  What it would take: a tax number of 4.5 instead of 3.5, but then 1901
+  stands at 6.7 times instead of 5.5. Or all taxes of the innovations half
+  as high again. In both cases Britain could fight for at least a third
+  longer in 1929.
+  The other way: with the four taxes at their old figures the group pays 5.1
+  times in 1901 and 6.3 in 1929, and the wars of 1929 are a quarter to a
+  third shorter.
+  Until then: the four higher taxes and the higher price of levies.
 
 DECISION NEEDED 2. Is two years the right length for a full war?
   Recommended: yes for 0.2.0, then look at a ten-year run of the computer.
   One number sets it: levy_maintenance in data/industry/era_prices.csv.
   Higher means shorter wars.
-  Until then: about two years for a great power, one for Russia and China.
+  Until then: about two years for Britain, France and Germany in 1901, and
+  two to three for Britain, France, Italy and Japan in 1929. A year or less
+  for Russia in 1901 and for China.
 
 DECISION NEEDED 3. May the burghers of rich towns rise as well?
   It would suit the age, but it is a new kind of rising and takes the place
@@ -372,7 +423,8 @@ DECISION NEEDED 7. Dear prices for governors in the colonies?
   Recommended: leave the rest for 0.2.0. Governors seldom raise an army.
   If they stand still in a ten-year run, give such lords a modifier that
   takes part of the price off.
-  Until then: they pay the full Late prices.
+  Until then: they pay the full Late prices for soldiers, districts and new
+  castles, and the price of the place for buildings.
 
 DECISION NEEDED 8. Must rebels in the colonies keep up with new weapons?
   The rule is that popular risings stay as strong as they are. Their numbers
@@ -380,8 +432,8 @@ DECISION NEEDED 8. Must rebels in the colonies keep up with new weapons?
   Recommended: accept it for 0.2.0, count the risings of a ten-year run and
   how many of them win. If they win less often than before, give rebels in
   such lands more men by the same share.
-  Until then: rebels of a people without the new weapons are at most a fifth
-  weaker against an industrial ruler.
+  Until then: rebels of a people without the new weapons are at most about a
+  sixth weaker against an industrial ruler.
 
 
 WHAT WAS LEFT ALONE
@@ -395,40 +447,46 @@ campaign.
 
 WHAT ONLY THE RUNNING GAME CAN TELL
 
-M1. Does prosperity multiply the tax or join the sum with control? I assumed
-    that it multiplies. If it joins the sum, rich counties pay about a
-    seventh more than in the tables, and the tax number should be 4.3.
-    Test: the same castle at control 30, prosperity 0 and 100. Six times
-    means multiply, about eight times means join.
+M1. ANSWERED on 25 December. Prosperity joins the sum with control and does
+    not multiply it. The tax number is 3.5 for that reason.
 M2. Do the prices of both eras add up, and does a levy pay only the levy
     price? Read the upkeep of one ruler with his army at home and raised.
-M3. Do rulers buy their first regiments at the new prices? I do not know, so
-    they may spend only 8 to 14 per cent of their income on the first day,
-    not 20 to 35. Compare regiments on 1 January.
+M3. ANSWERED IN PART. The great powers spend 7 to 14 per cent of their
+    income on everything together on the third day, instead of 17 to 30
+    (measured). So their first regiments seem to count the new prices.
+    Still open: how many men they own. Compare regiments on 1 January.
 M4. Do rebel leaders pay the new prices? If they do not, their larger purse
     lets a rising last longer than today. Then remove the file
     08_w20c_risings.txt.
 M5. Does the price for buildings also count for districts? Then districts
     cost too much. Read the price of one of each.
-M6. The first start must show each replaced value once in
-    database_conflicts.log and nothing new in error.log.
+M6. Do the new prices for events, wages and gifts arrive? CK3's logs do not
+    name replaced prices, so they prove nothing. Read one gift and one wage
+    in the window of an industrial ruler.
 M7. Ten years with the computer playing: income, savings, regiments, wars,
     buildings, risings and speed against a run of 0.1.38.
+M8. ANSWERED on 25 December. Every castle, city and temple of a county pays
+    the new taxes. We set the calculator to the measured income of 0.1.38
+    and let it work out 0.2.0. With all holdings it meets the measured
+    income of all rulers within 5 per cent at both starts. With one holding
+    for each county it falls 8 to 10 per cent short.
 
 
 HOW TO CHANGE IT
 
 Edit the tables in data/industry, then run the commands.
+  innovations.csv       the thirty innovations with their taxes and effects
   economy_defines.csv   the numbers from CK3's rules
   era_prices.csv        what each era adds to prices
-  price_steps.csv       events, wages, court, gifts, the computer's wishes
+  price_steps.csv       events, wages, gifts, wars, the computer's wishes
   prosperity.csv        the prosperity of each county, see Prosperity.txt
 
   python -m tools.industry_prices --game "$game" --write
   python -m tools.industry --write
-  python -m tools.industry_model          shows these tables again
+  python -m tools.industry_model          incomes, wars and regiments
+  python -m tools.industry_model --counties c_dortmund    single counties
   python -m tools.industry_model --pace   how fast peoples learn
   python -m tools.industry_model --fit    what five and ten times would need
 
-Run the first command again after every update of CK3. It copies 42 single
+Run the first command again after every update of CK3. It copies 44 single
 values from the game and adds our two steps. It stops if one has changed.

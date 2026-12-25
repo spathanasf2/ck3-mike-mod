@@ -1,8 +1,8 @@
 ﻿# Written by tools/industry_prices.py from data/industry/economy_defines.csv. Change the table, not this file.
 
 NDomain = {
-	# How much more a county pays at prosperity 100. This one number carries most of the growth. At prosperity 0 nothing changes.
-	TAX_AT_MAX_COUNTY_PROSPERITY = 5
+	# What prosperity 100 adds to the sum of local tax bonuses, in which low control takes 20 to 50 per cent off. This one number carries most of the growth. At prosperity 0 nothing changes. Measured in the game: with 5 the British Crown earned seven times what it earned in 0.1.38.
+	TAX_AT_MAX_COUNTY_PROSPERITY = 3.5
 }
 
 NCulture = {
@@ -36,4 +36,9 @@ NCharacter = {
 NArmy = {
 	# Private regiments by rank, from people without land to hegemons. Two fewer for each, because every culture now knows all four medieval innovations that add one.
 	REGIMENT_MAA_CAP_BY_TIER = { 0 0 0 1 2 3 4 }
+}
+
+NAI = {
+	# How readily the computer starts a war of its own choice. It has the money for more of them now. Risings and factions do not use this.
+	AI_BASE_WAR_CHANCE = 0.4
 }

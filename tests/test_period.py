@@ -28,7 +28,10 @@ class PeriodTests(unittest.TestCase):
         cls.disease = script("common/script_values/zz_w20c_disease.txt")
 
     def test_both_starts_are_covered_once_the_rules_are_known(self):
-        self.assertNotIn("on_game_start", self.action)
+        # CK3 skips the lobby hook when nobody plays. Without the second one the plague came in every test game.
+        self.assertEqual("w20c_past_day", words(dict(blocks(self.action["on_game_start"]))["on_actions"]))
+        for step in ("w20c_past_black_death", "w20c_past_middle_ages"):
+            self.assertIn(f"trigger_event = {{ on_action = {step} days = 1 }}", self.action["w20c_past_day"])
         called = words(dict(blocks(self.action["on_game_start_after_lobby"]))["on_actions"])
         self.assertEqual(called, "w20c_past_black_death w20c_past_middle_ages")
         for key in called.split():
@@ -51,6 +54,11 @@ class PeriodTests(unittest.TestCase):
                     "suitable_faith_for_any_ghw_trigger", "pam_heresy_c3_eligible_trigger"):
             self.assertEqual(scalar(self.rules[key], "always"), "no")
             self.assertNotIn("OR =", self.rules[key])
+
+    def test_greece_is_no_backwater(self):
+        effect = words(dict(blocks(self.action["w20c_past_middle_ages"]))["effect"])
+        self.assertIn("every_county = { limit = { has_county_modifier = backwater_county_modifier } "
+                      "remove_county_modifier = backwater_county_modifier }", effect)
 
     def test_situations_end_before_the_first_start_and_again_after_the_lobby(self):
         ended = {}

@@ -151,8 +151,10 @@ def render(history, found=None):
 
 
 def factor(prosperity, best=TAX_AT_BEST):
-    """How many times more tax a county pays than at prosperity 0, if the bonus multiplies."""
-    return 1 + best * prosperity / 100
+    """How many times more tax a county pays than at prosperity 0.
+
+    The bonus joins the sum with control, which takes 30 per cent off in the average county (measured)."""
+    return 1 + best * prosperity / 100 / .7
 
 
 def states():

@@ -15,10 +15,15 @@ the shared project, including its Git history.
 
 To play, open **20th Century Wars** in [the releases folder](../releases).
 It starts at CK3's main menu. Choose **New Game**, then the year and any
-character. It always holds the newest version, now 0.1.38, and keeps your
+character. It always holds the newest version, now 0.2.0, and keeps your
 settings and saved games. For Parliament choose **1929 → Westminster**.
 [Morning review](MorningReview.txt) lists checks that still need eyes on
 the screen.
+
+Version 0.2.0 brings the industrial age: two new eras with fifteen
+innovations each, a real prosperity for every county and higher prices. The
+number of innovations is no ranking of power. [Prosperity](Prosperity.txt)
+shows the difference, and [Economy](Economy.txt) explains the money.
 
 See [portrait export notes](PortraitExport.txt) for the missing selector portraits.
 Check [Cabinet reports](CabinetPapers.txt) under Ministry details.
@@ -50,7 +55,7 @@ Text saved in this project can enter GitHub source backups. Keep private details
 | Family status, royal tours and four proposed perks | [Royal standing](RoyalStanding.txt) |
 | British succession and the royal families | [British royal family](BritishRoyalFamily.txt), [Habsburgs and Romanovs](HabsburgRomanovFamilies.txt) and [Title succession](TitleSuccession.txt) |
 | Borders, capitals and changing rulers | [Map changes](MapChanges.txt) and [Ruler switching](RulerSwitching.txt) |
-| What five and ten times the income would do, prices, and seven decisions | [Economy](Economy.txt) and [Prosperity](Prosperity.txt) |
+| What five and ten times the income would do, prices, and eight decisions | [Economy](Economy.txt) and [Prosperity](Prosperity.txt) |
 | How levies could fit the industrial age, and ten decisions | [Levies](Levies.txt) |
 | What each people knows in 1901 and 1929 | [Cultures](IndustryCultures.csv) and [counties](IndustryCounties.csv) |
 | What passed and what still needs a player | [Playtest results](PlaytestResults.txt) and [Changelog](Changelog.txt) |

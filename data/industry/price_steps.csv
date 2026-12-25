@@ -41,3 +41,5 @@ gdp_merchant_values.txt,merchant_purchase_land_cost_scale_by_era,ladder,3,6,1.5,
 gdp_burgher_values.txt,burgher_faction_min_prosperity_value,number,101,101,20,"Prosperity from which burghers form a faction of their own. Above 100 it never happens, as in the mod until now."
 gdp_burgher_values.txt,burgher_faction_rich_prosperity_value,number,101,101,40,"As above, for counties without a city"
 gdp_burgher_values.txt,burgher_faction_join_prosperity_value,number,101,101,12,"Prosperity from which burghers join one"
+99_casus_belli_values.txt,common_cb_prestige_cost_multiplier_core,attacker,1.4,1.4,,"Prestige price of starting a war. Cancels three medieval discounts of a tenth each, which every people has now"
+00_war_values.txt,common_cb_ai_score_mult,attacker,0.5,0.5,,"How much the computer wants a war of its own choice. It has the money for more of them now"

@@ -66,7 +66,7 @@ def check(debug, year, *, first_day=False):
     return []
 
 
-def run_calendar(game, profile, key, done, *, player=None, disable_ai=False, seed=12345):
+def run_calendar(game, profile, key, done, *, player=None, disable_ai=False, seed=12345, minutes=5):
     """Run one hidden CK3 test until the supplied log marker or a timeout."""
     exe = game.parent / "binaries/ck3.exe"
     startup = subprocess.STARTUPINFO()
@@ -84,12 +84,12 @@ def run_calendar(game, profile, key, done, *, player=None, disable_ai=False, see
     with subprocess.Popen(args, cwd=exe.parent, startupinfo=startup,
                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
                           creationflags=subprocess.BELOW_NORMAL_PRIORITY_CLASS) as proc:
-        deadline = time.monotonic() + 300
+        deadline = time.monotonic() + 60 * minutes
         try:
             offset = 0
             while proc.poll() is None:
                 if time.monotonic() > deadline:
-                    stop = "Calendar check exceeded five minutes"
+                    stop = f"Calendar check exceeded {minutes} minutes"
                     break
                 if log.exists():
                     if time.time() - log.stat().st_mtime > 55:

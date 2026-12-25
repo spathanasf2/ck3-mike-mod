@@ -1,4 +1,13 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.38  |  25 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.2.0  |  25 December 2026
+@@RESULTS@@
+
+A test script read the incomes of the great powers and of each rank on the
+third day of new games. Economy.txt marks them as measured. County taxes and
+lengths of war are worked out from the files. The questions that only the
+game can answer stand near the end of Economy.txt and Levies.txt.
+
+Previous checkpoint
+THE WARS OF THE 20TH CENTURY  |  0.1.38  |  25 December 2026
 All 49 CK3 checks in the project README passed on this build. Each ran in
 its own disposable campaign without graphics. All 250 unit tests pass.
 
@@ -24,7 +33,7 @@ player goes on when he loses the office.
 
 Nobody has looked at this version on the screen yet.
 
-Previous checkpoint
+Before that
 THE WARS OF THE 20TH CENTURY  |  0.1.37  |  24 December 2026
 All 49 CK3 checks in the project README passed on this build. Each ran in
 its own disposable campaign without graphics. Two of them first failed,
