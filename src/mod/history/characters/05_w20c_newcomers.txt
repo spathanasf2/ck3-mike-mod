@@ -3940,7 +3940,7 @@
 }
 
 1300032177 = {
-	name = "Abd al-Hafid of Morocco"
+	name = "Abd al-Hafid"
 	dynasty_house = house_w20c_alaouite
 	father = 1300000434
 	faith = sunni
@@ -3967,7 +3967,7 @@
 }
 
 1300032178 = {
-	name = "Ali III of Tunis"
+	name = "Ali III"
 	dynasty_house = house_w20c_ali_iii_tunis
 	faith = sunni
 	rite = hanafi
@@ -4083,7 +4083,7 @@
 }
 
 1300032183 = {
-	name = "Hamoud of Zanzibar"
+	name = "Hamoud"
 	dynasty_house = house_w20c_al_busaid
 	faith = kharijite
 	rite = ibadi
@@ -4407,7 +4407,7 @@
 }
 
 1300032198 = {
-	name = "Ganga Singh of Bikaner"
+	name = "Ganga Singh"
 	dynasty_house = house_w20c_ganga_singh
 	faith = smartism
 	culture = "rajput"
@@ -8092,7 +8092,7 @@
 
 1300033048 = {
 	name = "Abdullah bin Isa"
-	dynasty_house = house_w20c_abdullah_mahra
+	dynasty_house = house_w20c_ali_mahra
 	faith = sunni
 	rite = shafii
 	culture = "yemeni"
@@ -8114,7 +8114,7 @@
 
 1300033049 = {
 	name = "Munassar bin Ali"
-	dynasty_house = house_w20c_munassar_aulaqi
+	dynasty_house = house_w20c_ali_aulaqi
 	faith = sunni
 	rite = shafii
 	culture = "yemeni"
@@ -8203,7 +8203,7 @@
 
 1300033053 = {
 	name = "Muhammadu Tambari"
-	dynasty_house = house_w20c_tambari
+	dynasty_house = house_w20c_map_dan_fodio
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
@@ -8226,7 +8226,7 @@
 
 1300033054 = {
 	name = "Usman dan Khaliru"
-	dynasty_house = house_w20c_usman_gwandu
+	dynasty_house = house_w20c_map_dan_fodio
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
@@ -8249,7 +8249,7 @@
 
 1300033055 = {
 	name = "Abdullahi Bayero"
-	dynasty_house = house_w20c_abdullahi_bayero
+	dynasty_house = house_w20c_map_dabo
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
@@ -8321,7 +8321,7 @@
 
 1300033058 = {
 	name = "Yakubu dan Usman"
-	dynasty_house = house_w20c_yakubu_bauchi
+	dynasty_house = house_w20c_p31060
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
@@ -8367,7 +8367,7 @@
 
 1300033060 = {
 	name = "Abd al-Qadir dan Muhammadu"
-	dynasty_house = house_w20c_abd_al_qadir_katagum
+	dynasty_house = house_w20c_p31049
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
@@ -8390,7 +8390,7 @@
 
 1300033061 = {
 	name = "Umar Sanda Kura"
-	dynasty_house = house_w20c_sanda_kura
+	dynasty_house = house_w20c_map_al_kanemi
 	faith = sunni
 	rite = maliki
 	culture = "kanuri"
@@ -8437,7 +8437,7 @@
 
 1300033063 = {
 	name = "Abdulkadir dan Shuaibu"
-	dynasty_house = house_w20c_abdulkadir_ilorin
+	dynasty_house = house_w20c_sulaymanu_ilorin
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
@@ -8484,7 +8484,7 @@
 
 1300033065 = {
 	name = "Muhammadu Kitoro Gani"
-	dynasty_house = house_w20c_kitoro_gani
+	dynasty_house = house_w20c_kisan_dogo
 	faith = sunni
 	rite = maliki
 	culture = "gur"
@@ -8713,7 +8713,7 @@
 
 1300033075 = {
 	name = "Mahama Dangbonga"
-	dynasty_house = house_w20c_mahama_dangbonga
+	dynasty_house = house_w20c_pontomprong
 	faith = sunni
 	rite = maliki
 	culture = "guan"
@@ -9408,7 +9408,7 @@
 
 1300033106 = {
 	name = "Frank Swettenham"
-	dynasty_house = house_w20c_frank_swettenham
+	dynasty_house = house_w20c_alexander_swettenham
 	faith = christian_faith
 	culture = "english"
 	diplomacy = 18
@@ -9946,7 +9946,7 @@
 
 1300033130 = {
 	name = "Shah Jahan Begum"
-	dynasty_house = house_w20c_shah_jahan_begum
+	dynasty_house = house_w20c_sultan_jahan
 	female = yes
 	faith = sunni
 	rite = hanafi
@@ -10701,7 +10701,7 @@
 
 1300033164 = {
 	name = "Saad-ud-Din Khan"
-	dynasty_house = house_w20c_saad_ud_din_khan
+	dynasty_house = house_w20c_barakzai
 	faith = sunni
 	rite = hanafi
 	culture = "afghan"
@@ -10723,7 +10723,7 @@
 
 1300033165 = {
 	name = "Khadga Shumsher Jung Bahadur Rana"
-	dynasty_house = house_w20c_khadga_shumsher
+	dynasty_house = house_w20c_map_rana
 	faith = smartism
 	culture = "nepali"
 	diplomacy = 9
@@ -10812,7 +10812,7 @@
 
 1300033169 = {
 	name = "Yeshwant Rao Holkar II"
-	dynasty_house = house_w20c_yeshwant_rao_holkar
+	dynasty_house = house_w20c_shivaji_rao_holkar
 	faith = smartism
 	culture = "marathi"
 	diplomacy = 10
@@ -10834,7 +10834,7 @@
 
 1300033170 = {
 	name = "Hamidullah Khan"
-	dynasty_house = house_w20c_hamidullah_khan
+	dynasty_house = house_w20c_sultan_jahan
 	faith = sunni
 	rite = hanafi
 	culture = "hindustani"
@@ -11178,7 +11178,7 @@
 
 1300033185 = {
 	name = "Ali Nawaz Khan"
-	dynasty_house = house_w20c_ali_nawaz_talpur
+	dynasty_house = house_w20c_faiz_muhammad_talpur
 	faith = shia
 	rite = imami
 	culture = "sindhi"
@@ -11226,7 +11226,7 @@
 
 1300033187 = {
 	name = "Jagaddipendra Narayan"
-	dynasty_house = house_w20c_jagaddipendra_narayan
+	dynasty_house = house_w20c_nripendra_narayan
 	faith = smartism
 	culture = "assamese"
 	diplomacy = 12
@@ -11248,7 +11248,7 @@
 
 1300033188 = {
 	name = "Bir Bikram Kishore Manikya"
-	dynasty_house = house_w20c_bir_bikram_manikya
+	dynasty_house = house_w20c_radha_kishore_manikya
 	faith = vaishnava_faith
 	culture = "bengali"
 	diplomacy = 14
@@ -11340,7 +11340,7 @@
 
 1300033192 = {
 	name = "Sao Shwe Thaik"
-	dynasty_house = house_w20c_sao_shwe_thaik
+	dynasty_house = house_w20c_sao_mawng
 	faith = theravada_faith
 	rite = theravada
 	culture = "tai"
@@ -11363,7 +11363,7 @@
 
 1300033193 = {
 	name = "Shamsuddin III"
-	dynasty_house = house_w20c_shamsuddin_iii
+	dynasty_house = house_w20c_imaduddin_vi
 	faith = sunni
 	rite = shafii
 	culture = "sinhala"
@@ -11564,7 +11564,7 @@
 }
 
 1300033202 = {
-	name = "Albert of Prussia"
+	name = "Albert"
 	dynasty_house = house_w20c_hohenzollern
 	faith = christian_faith
 	culture = "german"
@@ -15667,7 +15667,7 @@
 
 1300033388 = {
 	name = "Mongush Buyan-Badyrgy"
-	dynasty_house = house_w20c_buyan_badyrgy
+	dynasty_house = house_w20c_map_mongush
 	faith = vajrayana_faith
 	rite = lamaism
 	culture = "uriankhai"
@@ -16139,7 +16139,7 @@
 
 1300033409 = {
 	name = "Akhamuk ag Ihemma"
-	dynasty_house = house_w20c_akhamuk
+	dynasty_house = house_w20c_map_kel_ghela
 	faith = sunni
 	rite = maliki
 	culture = "butr"
@@ -16163,7 +16163,7 @@
 
 1300033410 = {
 	name = "Muhammad al-Habib"
-	dynasty_house = house_w20c_habib_bey
+	dynasty_house = house_w20c_ali_iii_tunis
 	faith = sunni
 	rite = hanafi
 	culture = "maghrebi"
@@ -17247,7 +17247,7 @@
 
 1300033458 = {
 	name = "Arthur van Voorst tot Voorst"
-	dynasty_house = house_w20c_voorst_brabant
+	dynasty_house = house_w20c_voorst_overijssel
 	faith = catholic
 	rite = roman_rite
 	culture = "dutch"
@@ -17402,7 +17402,7 @@
 
 1300033465 = {
 	name = "Hamengkubuwono VII"
-	dynasty_house = house_w20c_hamengkubuwono_vii
+	dynasty_house = house_w20c_pakubuwono_x
 	faith = sunni
 	rite = shafii
 	culture = "javanese"
@@ -17423,7 +17423,7 @@
 
 1300033466 = {
 	name = "Hamengkubuwono VIII"
-	dynasty_house = house_w20c_hamengkubuwono_vii
+	dynasty_house = house_w20c_pakubuwono_x
 	father = 1300033465
 	faith = sunni
 	rite = shafii
@@ -17903,7 +17903,7 @@
 
 1300033487 = {
 	name = "Hassan ben el-Mehdi"
-	dynasty_house = house_w20c_khalifa_hassan
+	dynasty_house = house_w20c_alaouite
 	faith = sunni
 	rite = maliki
 	culture = "maghrebi"
@@ -17970,7 +17970,7 @@
 
 1300033490 = {
 	name = "Madani El Glaoui"
-	dynasty_house = house_w20c_madani_glaoui
+	dynasty_house = house_w20c_thami_glaoui
 	faith = sunni
 	rite = maliki
 	culture = "baranis"
@@ -21678,7 +21678,7 @@
 
 1300033654 = {
 	name = "Marupong Siriphat"
-	dynasty_house = house_w20c_marupong
+	dynasty_house = house_w20c_chakri
 	faith = theravada_faith
 	rite = theravada
 	culture = "tai"
@@ -21700,7 +21700,7 @@
 
 1300033655 = {
 	name = "Sanphasitthiprasong"
-	dynasty_house = house_w20c_sanphasit
+	dynasty_house = house_w20c_chakri
 	faith = theravada_faith
 	rite = theravada
 	culture = "tai"
@@ -21838,7 +21838,7 @@
 
 1300033661 = {
 	name = "Bunyawat Wongmanit"
-	dynasty_house = house_w20c_bunyawat
+	dynasty_house = house_w20c_inthawarorot
 	faith = theravada_faith
 	rite = theravada
 	culture = "tai"
@@ -21929,7 +21929,7 @@
 
 1300033666 = {
 	name = "Muhammad IV"
-	dynasty_house = house_w20c_muhammad_iv
+	dynasty_house = house_w20c_ismail_kelantan
 	faith = sunni
 	rite = shafii
 	culture = "malay"
@@ -21951,7 +21951,7 @@
 
 1300033667 = {
 	name = "Kaeo Nawarat"
-	dynasty_house = house_w20c_kaeo_nawarat
+	dynasty_house = house_w20c_inthawarorot
 	faith = theravada_faith
 	rite = theravada
 	culture = "tai"
@@ -21975,7 +21975,7 @@
 
 1300033668 = {
 	name = "Maha Phrom Surathada"
-	dynasty_house = house_w20c_maha_phrom
+	dynasty_house = house_w20c_suriyaphong
 	faith = theravada_faith
 	rite = theravada
 	culture = "tai"
@@ -21998,7 +21998,7 @@
 
 1300033669 = {
 	name = "Thotsasiriwong"
-	dynasty_house = house_w20c_thotsasiriwong
+	dynasty_house = house_w20c_chakri
 	faith = theravada_faith
 	rite = theravada
 	culture = "tai"
@@ -22116,7 +22116,7 @@
 
 1300033674 = {
 	name = "Welle Betul"
-	dynasty_house = house_w20c_welle_betul
+	dynasty_house = house_w20c_taytu
 	faith = miaphysitism
 	rite = coptic_rite
 	culture = "ethiopian"
@@ -22304,7 +22304,7 @@
 
 1300033682 = {
 	name = "Mahammad Yayyo"
-	dynasty_house = house_w20c_mahammad_yayyo
+	dynasty_house = house_w20c_mahammad_hanfare
 	faith = sunni
 	rite = shafii
 	culture = "afar"
@@ -22398,7 +22398,7 @@
 
 1300033686 = {
 	name = "Gugsa Araya Selassie"
-	dynasty_house = house_w20c_gugsa_araya
+	dynasty_house = house_w20c_seyoum_mengesha
 	faith = miaphysitism
 	rite = coptic_rite
 	culture = "ethiopian"
@@ -22612,7 +22612,7 @@
 
 1300033695 = {
 	name = "Massoud Mirza"
-	dynasty_house = house_w20c_zill_soltan
+	dynasty_house = house_w20c_qajar
 	faith = shia
 	rite = imami
 	culture = "persian"
@@ -22635,7 +22635,7 @@
 
 1300033696 = {
 	name = "Soltan Hossein Mirza"
-	dynasty_house = house_w20c_zill_soltan
+	dynasty_house = house_w20c_qajar
 	father = 1300033695
 	faith = shia
 	rite = imami
@@ -22659,7 +22659,7 @@
 
 1300033697 = {
 	name = "Akbar Masoud"
-	dynasty_house = house_w20c_zill_soltan
+	dynasty_house = house_w20c_qajar
 	father = 1300033695
 	faith = shia
 	rite = imami
@@ -22710,7 +22710,7 @@
 
 1300033699 = {
 	name = "Abolfath Mirza Moayyed"
-	dynasty_house = house_w20c_moayyed_dowleh
+	dynasty_house = house_w20c_qajar
 	faith = shia
 	rite = imami
 	culture = "persian"
@@ -22732,7 +22732,7 @@
 
 1300033700 = {
 	name = "Mohammad Taqi Mirza"
-	dynasty_house = house_w20c_rokn_dowleh
+	dynasty_house = house_w20c_qajar
 	faith = shia
 	rite = imami
 	culture = "persian"
@@ -22755,7 +22755,7 @@
 
 1300033701 = {
 	name = "Soltan Hossein Mirza Nayyer"
-	dynasty_house = house_w20c_nayyer_dowleh
+	dynasty_house = house_w20c_qajar
 	faith = shia
 	rite = imami
 	culture = "persian"
@@ -22778,7 +22778,7 @@
 
 1300033702 = {
 	name = "Badi al-Molk Mirza"
-	dynasty_house = house_w20c_emad_dowleh
+	dynasty_house = house_w20c_qajar
 	faith = shia
 	rite = imami
 	culture = "persian"
@@ -23010,7 +23010,7 @@
 
 1300033712 = {
 	name = "Mohammad Ebrahim Alam"
-	dynasty_house = house_w20c_shokat_molk_ebrahim
+	dynasty_house = house_w20c_shokat_molk_ismail
 	faith = shia
 	rite = imami
 	culture = "persian"
@@ -23245,7 +23245,7 @@
 
 1300033722 = {
 	name = "Abdullah bin Jiluwi"
-	dynasty_house = house_w20c_abdullah_jiluwi
+	dynasty_house = house_w20c_saud
 	faith = sunni
 	rite = hanbali
 	culture = "bedouin"
@@ -23269,7 +23269,7 @@
 
 1300033723 = {
 	name = "Abdulaziz bin Musaid"
-	dynasty_house = house_w20c_abdulaziz_musaid
+	dynasty_house = house_w20c_saud
 	faith = sunni
 	rite = hanbali
 	culture = "bedouin"
@@ -23511,7 +23511,7 @@
 
 1300033733 = {
 	name = "Muhsin bin al-Barak"
-	dynasty_house = house_w20c_muhsin_habili
+	dynasty_house = house_w20c_map_al_habili
 	faith = sunni
 	rite = shafii
 	culture = "yemeni"
@@ -26301,7 +26301,7 @@
 
 1300033847 = {
 	name = "Edwin Barclay"
-	dynasty_house = house_w20c_edwin_barclay
+	dynasty_house = house_w20c_arthur_barclay
 	faith = christian_faith
 	culture = "english"
 	diplomacy = 15
@@ -29151,7 +29151,7 @@
 
 1300033964 = {
 	name = "Adyg-Tulush Khemchik-ool"
-	dynasty_house = house_w20c_khemchik_ool
+	dynasty_house = house_w20c_chulydum
 	faith = vajrayana_faith
 	rite = lamaism
 	culture = "uriankhai"
@@ -29251,7 +29251,7 @@
 
 1300033968 = {
 	name = "Abdullah al-Wazir"
-	dynasty_house = house_w20c_abdullah_wazir
+	dynasty_house = house_w20c_ali_wazir
 	faith = shia
 	rite = zayidi
 	culture = "yemeni"
@@ -29373,7 +29373,7 @@
 
 1300033973 = {
 	name = "Masta Gumsumi"
-	dynasty_house = house_w20c_masta_gumsumi
+	dynasty_house = house_w20c_map_al_kanemi
 	faith = sunni
 	rite = maliki
 	culture = "kanuri"
@@ -29438,7 +29438,7 @@
 
 1300033976 = {
 	name = "Muhammad Ibrahim Khan"
-	dynasty_house = house_w20c_muhammad_ibrahim_herat
+	dynasty_house = house_w20c_barakzai
 	faith = sunni
 	rite = hanafi
 	culture = "afghan"
@@ -29462,7 +29462,7 @@
 
 1300033977 = {
 	name = "Abdul Karim Khan"
-	dynasty_house = house_w20c_saad_ud_din_khan
+	dynasty_house = house_w20c_barakzai
 	father = 1300033164
 	faith = sunni
 	rite = hanafi
@@ -29596,7 +29596,7 @@
 
 1300033983 = {
 	name = "Sao Hkun Kyaw Ho"
-	dynasty_house = house_w20c_hkun_kyaw_ho
+	dynasty_house = house_w20c_hkun_kyi_mongnai
 	faith = theravada_faith
 	rite = theravada
 	culture = "tai"
@@ -30091,7 +30091,7 @@
 
 1300034006 = {
 	name = "Zeyn al-Abedin Khan"
-	dynasty_house = house_w20c_hosam_molk
+	dynasty_house = house_w20c_naser_molk
 	faith = shia
 	rite = imami
 	culture = "persian"
@@ -30134,7 +30134,7 @@
 
 1300034008 = {
 	name = "Mishari bin Jiluwi"
-	dynasty_house = house_w20c_mishari_jiluwi
+	dynasty_house = house_w20c_saud
 	faith = sunni
 	rite = hanbali
 	culture = "bedouin"
@@ -30894,7 +30894,7 @@
 
 1300034042 = {
 	name = "Alangkan"
-	dynasty_house = house_w20c_alangkan
+	dynasty_house = house_w20c_chakri
 	faith = theravada_faith
 	rite = theravada
 	culture = "tai"
@@ -30917,7 +30917,7 @@
 
 1300034043 = {
 	name = "Watthana"
-	dynasty_house = house_w20c_watthana
+	dynasty_house = house_w20c_chakri
 	faith = theravada_faith
 	rite = theravada
 	culture = "tai"
@@ -31011,7 +31011,7 @@
 
 1300034047 = {
 	name = "Saritdet Chayangkun"
-	dynasty_house = house_w20c_saritdet
+	dynasty_house = house_w20c_chakri
 	faith = theravada_faith
 	rite = theravada
 	culture = "tai"

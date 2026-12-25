@@ -825,21 +825,11 @@ house_w20c_pawson,Pawson,1300033043
 house_w20c_nalder,Nalder,1300033044
 house_w20c_baily,Baily,1300033045
 house_w20c_symes,Symes,1300033046
-house_w20c_abdullah_mahra,Afrar,1300033048
-house_w20c_munassar_aulaqi,al-Awlaqi,1300033049
 house_w20c_graeme_thomson,Thomson,1300033050
 house_w20c_richmond_palmer,Palmer,1300033051
 house_w20c_ruxton,Ruxton,1300033052
-house_w20c_tambari,Dan Fodio,1300033053
-house_w20c_usman_gwandu,Dan Fodio,1300033054
-house_w20c_abdullahi_bayero,Dabo,1300033055
 house_w20c_dikko,Sullubawa,1300033056
-house_w20c_yakubu_bauchi,Yakubu,1300033058
-house_w20c_abd_al_qadir_katagum,Zaki,1300033060
-house_w20c_sanda_kura,al-Kanemi,1300033061
 house_w20c_saidu_nupe,Usman Zaki,1300033062
-house_w20c_abdulkadir_ilorin,Alimi,1300033063
-house_w20c_kitoro_gani,Wasangari,1300033065
 house_w20c_mafindi,Nya,1300033066
 house_w20c_ladigbolu,Agunloye,yorubadyn001
 house_w20c_oyewole_foko,Foko,1300033069
@@ -847,7 +837,6 @@ house_w20c_ademiluyi,Lafogido,yorubadyn001
 house_w20c_slater,Slater,1300033072
 house_w20c_john_maxwell,Maxwell,1300033073
 house_w20c_walker_leigh,Walker-Leigh,1300033074
-house_w20c_mahama_dangbonga,Jakpa,1300033075
 house_w20c_mahama_waafu,Gbewa,1300033076
 house_w20c_denham,Denham,1300033077
 house_w20c_joseph_byrne,Byrne,1300033078
@@ -878,7 +867,6 @@ house_w20c_curzon_wyllie,Wyllie,1300033102
 house_w20c_bayley,Bayley,1300033103
 house_w20c_ridgeway,Ridgeway,1300033104
 house_w20c_alexander_swettenham,Swettenham,1300033105
-house_w20c_frank_swettenham,Swettenham,1300033106
 house_w20c_hugh_clifford,Clifford,4010
 house_w20c_goschen_george,Goschen,1300033108
 house_w20c_sykes_frederick,Sykes,1300033109
@@ -901,7 +889,6 @@ house_w20c_lisseter_humphreys,Humphreys,1300033125
 house_w20c_frank_hudson,Hudson,1300033127
 house_w20c_madho_rao_scindia,Scindia,1300033128
 house_w20c_shivaji_rao_holkar,Holkar,1300033129
-house_w20c_shah_jahan_begum,Orakzai,1300033130
 house_w20c_venkat_raman_singh,Baghel,1044349
 house_w20c_ranjit_singh_barwani,Sisodia,1042098
 house_w20c_madho_singh_jaipur,Kachwaha,1044383
@@ -931,18 +918,9 @@ house_w20c_sao_mawng,Yawnghwe,1300033160
 house_w20c_imaduddin_vi,Huraa,1300033161
 house_w20c_ahmad_pahang,Bendahara,1300033162
 house_w20c_nazim_khan_hunza,Ayashkut,1300033163
-house_w20c_saad_ud_din_khan,Barakzai,1300033164
-house_w20c_khadga_shumsher,Rana,1300033165
 house_w20c_jamyang_pelbar,Bista,1300033166
 house_w20c_sangye_dorji,Sangye,1300033167
-house_w20c_yeshwant_rao_holkar,Holkar,1300033169
-house_w20c_hamidullah_khan,Orakzai,1300033170
 house_w20c_yadvendra_singh_panna,Bundela,1044351
-house_w20c_ali_nawaz_talpur,Talpur,1300033185
-house_w20c_jagaddipendra_narayan,Narayan,1300033187
-house_w20c_bir_bikram_manikya,Manikya,1300033188
-house_w20c_sao_shwe_thaik,Yawnghwe,1300033192
-house_w20c_shamsuddin_iii,Huraa,1300033193
 house_w20c_abdul_hamid_kedah,Kedah,1300033195
 house_w20c_ismail_kelantan,Kelantan,1300033196
 house_w20c_friedrich_anhalt,Ascania,226
@@ -1125,7 +1103,6 @@ house_w20c_sarlin,Sarlin,1300033384
 house_w20c_pehkonen,Pehkonen,1300033385
 house_w20c_fagerlund,Fagerlund,1300033386
 house_w20c_merkys,Merkys,1300033387
-house_w20c_buyan_badyrgy,Mongush,1300033388
 house_w20c_jonnart,Jonnart,1300033389
 house_w20c_benoit_tunis,Benoît,1300033390
 house_w20c_ballay,Ballay,1300033391
@@ -1146,8 +1123,6 @@ house_w20c_alfa_yaya,Diallo,1300033405
 house_w20c_bouna_ndiaye,Ndiaye,wolofdyn002
 house_w20c_gbon_coulibaly,Coulibaly,1300033407
 house_w20c_bordes,Bordes,1300033408
-house_w20c_akhamuk,Kel Ghela,1300033409
-house_w20c_habib_bey,Husainid,1300033410
 house_w20c_lucien_saint,Saint,1300033411
 house_w20c_steeg,Steeg,1300033412
 house_w20c_thami_glaoui,El Glaoui,1300033413
@@ -1194,14 +1169,12 @@ house_w20c_lycklama,Lycklama à Nijeholt,1300033454
 house_w20c_voorst_overijssel,van Voorst tot Voorst,1300033455
 house_w20c_mollerus,Mollerus van Westkerke,1300033456
 house_w20c_heemstra,van Heemstra,1300033457
-house_w20c_voorst_brabant,van Voorst tot Voorst,1300033458
 house_w20c_rijckevorsel,van Rijckevorsel,1300033459
 house_w20c_ruijs_gustave,Ruijs de Beerenbrouck,1300033460
 house_w20c_hovell_limburg,van Hövell tot Westerflier,1300033461
 house_w20c_rooseboom,Rooseboom,1300033462
 house_w20c_hoevell,van Hoëvell,1300033463
 house_w20c_hardeman,Hardeman,1300033464
-house_w20c_hamengkubuwono_vii,Mataram,1300033465
 house_w20c_hashim_siak,Siak,1300033467
 house_w20c_mamun_deli,Deli,1300033469
 house_w20c_asahan_husain,Asahan,1300033471
@@ -1218,10 +1191,8 @@ house_w20c_costa_tavares,Costa Tavares,1300033483
 house_w20c_casanas,Casañas,1300033484
 house_w20c_guitart,Guitart,1300033485
 house_w20c_jordana,Gómez-Jordana,1300033486
-house_w20c_khalifa_hassan,Alaouite,1300033487
 house_w20c_moha_ou_hammou,Zayani,1300033488
 house_w20c_aissa_ben_omar,al-Abdi,1300033489
-house_w20c_madani_glaoui,El Glaoui,1300033490
 house_w20c_torres_tangier,Torres,1300033491
 house_w20c_ratib,Ratib,1300033492
 house_w20c_hilmi_yemen,Hilmi,1300033493
@@ -1383,35 +1354,25 @@ house_w20c_kobbe,Kobbé,1300033650
 house_w20c_jamalul_kiram,Kiram,1300033651
 house_w20c_lukban,Lukbán,1300033652
 house_w20c_datu_piang,Piang,1300033653
-house_w20c_marupong,Chakri,1300033654
-house_w20c_sanphasit,Chakri,1300033655
 house_w20c_choei_kalyanamit,Kalyanamit,1300033656
 house_w20c_pan_sukhum,Sukhum,1300033657
 house_w20c_chum_aphaiwong,Aphaiwong,1300033658
 house_w20c_khaw_sim_bee,Khaw,1300033659
 house_w20c_inthawarorot,Chet Ton,1300033660
-house_w20c_bunyawat,Chet Ton,1300033661
 house_w20c_suriyaphong,Nan,1300033662
 house_w20c_ratsadanai,Na Champassak,1300033663
 house_w20c_abdul_kadir,Patani,1300033664
-house_w20c_muhammad_iv,Kelantan,1300033666
-house_w20c_kaeo_nawarat,Chet Ton,1300033667
-house_w20c_maha_phrom,Nan,1300033668
-house_w20c_thotsasiriwong,Chakri,1300033669
 house_w20c_tekle_haymanot_gojjam,Gojjam,1300033670
 house_w20c_mangasha_atikem,Atikem,1300033672
 house_w20c_mikael_wollo,Mammadoch,1300033673
-house_w20c_welle_betul,Semien,1300033674
 house_w20c_wolde_giyorgis,Aboye,1300033675
 house_w20c_abba_jifar,Jimma,1300033676
 house_w20c_balcha_safo,Safo,1300033677
 house_w20c_kumsa_moroda,Bakare,1300033678
 house_w20c_khojali_hassan,Watawit,1300033680
 house_w20c_mahammad_hanfare,Mudaito,1300033681
-house_w20c_mahammad_yayyo,Mudaito,1300033682
 house_w20c_gwangul_biru,Zagwe,101793
 house_w20c_seyoum_mengesha,Tigray,1300033685
-house_w20c_gugsa_araya,Tigray,1300033686
 house_w20c_imru,Abayneh,1300033687
 house_w20c_desta_damtew,Damtew,1300033688
 house_w20c_birru_wolde_gabriel,Wolde Gabriel,1300033689
@@ -1420,11 +1381,6 @@ house_w20c_olol_dinle,Garen,1300033691
 house_w20c_amadou_rufaou,Marua,1300033692
 house_w20c_abu_bakr_gwari,Gwari,1300033693
 house_w20c_muhammad_barrani,al-Barrani,1300033694
-house_w20c_zill_soltan,Qajar,1300033695
-house_w20c_moayyed_dowleh,Qajar,1300033699
-house_w20c_rokn_dowleh,Qajar,1300033700
-house_w20c_nayyer_dowleh,Qajar,1300033701
-house_w20c_emad_dowleh,Qajar,1300033702
 house_w20c_shahab_dowleh,Shams Molk-Ara,1300033703
 house_w20c_eqbal_dowleh,Ghaffari,1300033704
 house_w20c_naser_molk,Qaragozlu,1300033705
@@ -1434,7 +1390,6 @@ house_w20c_gholamreza_vali,Vali,1300033708
 house_w20c_zargham_dowleh,Qashqai,1300033709
 house_w20c_qavam_molk,Qavam,1300033710
 house_w20c_shokat_molk_ismail,Alam,1300033711
-house_w20c_shokat_molk_ebrahim,Alam,1300033712
 house_w20c_sahm_dowleh,Shadlu,1300033713
 house_w20c_darya_begi,Daryabeigi,1300033714
 house_w20c_ali_mansur,Mansur,1300033715
@@ -1444,8 +1399,6 @@ house_w20c_farajollah_aqevli,Aqevli,1300033718
 house_w20c_ajlan_riyadh,Al Ajlan,1300033719
 house_w20c_salim_subhan,Al Subhan,1300033720
 house_w20c_fahd_shaalan,Al Shaalan,1300033721
-house_w20c_abdullah_jiluwi,Al Saud,1300033722
-house_w20c_abdulaziz_musaid,Al Saud,1300033723
 house_w20c_abdulrahman_saeed,Al Saeed,1300033725
 house_w20c_abdullah_askar,Al Askar,1300033726
 house_w20c_faisal_duwaish,al-Duwaish,1300033727
@@ -1453,7 +1406,6 @@ house_w20c_sultan_bijad,Al Humaid,1300033728
 house_w20c_ali_wazir,al-Wazir,1300033730
 house_w20c_sulaiman_suwailim,Al Suwailim,1300033731
 house_w20c_isa_harthi,al-Harthi,1300033732
-house_w20c_muhsin_habili,al-Habili,1300033733
 house_w20c_makhammad_kumati,Kel Nan,1300033734
 house_w20c_san_nwe_cho,Hkamti,1300033735
 house_w20c_muhammad_ben_hassel,Ben Hassel,1300033736
@@ -1476,7 +1428,6 @@ house_w20c_zemp,Zemp,1300033839
 house_w20c_deucher,Deucher,1300033840
 house_w20c_comtesse,Comtesse,1300033841
 house_w20c_ruchet,Ruchet,1300033842
-house_w20c_edwin_barclay,Barclay,1300033847
 house_w20c_faulkner,Faulkner,1300033848
 house_w20c_yancy,Yancy,1300033849
 house_w20c_tubman,Tubman,1300033850
@@ -1544,22 +1495,17 @@ house_w20c_al_abid,al-Abid,1300033960
 house_w20c_subhi_barakat,Barakat,1300033961
 house_w20c_ahmad_nami,Nami,1300033962
 house_w20c_chulydum,Adyg-Tulush,1300033963
-house_w20c_khemchik_ool,Adyg-Tulush,1300033964
 house_w20c_toka,Salchak,1300033965
 house_w20c_donduk,Kuular,1300033966
-house_w20c_abdullah_wazir,al-Wazir,1300033968
 house_w20c_tj_oconnell,O'Connell,1300033970
 house_w20c_blythe,Blythe,1300033971
 house_w20c_costello,Costello,1300033972
-house_w20c_masta_gumsumi,al-Kanemi,1300033973
 house_w20c_stewart_ashanti,Stewart,1300033974
 house_w20c_yaqubi_arbil,al-Yaqubi,1300033975
-house_w20c_muhammad_ibrahim_herat,Barakzai,1300033976
 house_w20c_abdul_aziz_charkhi,Charkhi,1300033978
 house_w20c_tshering_penjor,Penjor,1300033979
 house_w20c_hkun_hsang_hsenwi,Hsenwi,1300033980
 house_w20c_hkun_kyi_mongnai,Mongnai,1300033982
-house_w20c_hkun_kyaw_ho,Mongnai,1300033983
 house_w20c_jam_kamal_khan,Aliani,1300033984
 house_w20c_pratap_rudra_sonpur,Chauhan,1044367
 house_w20c_raghunath_saran,Raksel,1300033988
@@ -1577,9 +1523,7 @@ house_w20c_gribsky,Gribsky,1300034002
 house_w20c_samoylov_alexei,Samoylov,1300034003
 house_w20c_bulygin_alexander,Bulygin,1300034004
 house_w20c_astanakul_hisar,Astanakul,1300034005
-house_w20c_hosam_molk,Qaragozlu,1300034006
 house_w20c_ala_dowleh,Davallu,1300034007
-house_w20c_mishari_jiluwi,Al Saud,1300034008
 house_w20c_bethune_flanders,de Bethune,1300034009
 house_w20c_jellesma,Jellesma,1300034010
 house_w20c_kroesen,Kroesen,1300034011
@@ -1612,12 +1556,9 @@ house_w20c_tani_takima,Tani,1300034038
 house_w20c_aoki_kaizo,Aoki,1300034039
 house_w20c_hosokawa_chohei,Hosokawa,1300034040
 house_w20c_john_early,Early,1300034041
-house_w20c_alangkan,Chakri,1300034042
-house_w20c_watthana,Chakri,1300034043
 house_w20c_phon_dechakhup,Dechakhup,1300034044
 house_w20c_thongkham_kanchanachot,Kanchanachot,1300034045
 house_w20c_prayun_isarasak,Isarasak,1300034046
-house_w20c_saritdet,Chakri,1300034047
 house_w20c_dao_chengen,Dao,1300034048
 house_w20c_dorje_sengge,Derge,1300034050
 house_w20c_jamyang_zhepa_5,Alo,1300034052

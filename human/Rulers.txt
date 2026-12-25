@@ -6,7 +6,7 @@ people already in the mod and 1359 new ones. Every person has a real family
 name, traits and skills from the historical record, and a source in
 data/people.
 
-458 people belong to dynasties that CK3 already had. Alfonso XIII is House
+460 people belong to dynasties that CK3 already had. Alfonso XIII is House
 Bourbon of the Bourbon dynasty, and Wilhelm II is House Hohenzollern. The
 others head families of their own.
 
@@ -1000,15 +1000,15 @@ Free City of Danzig
   Arthur Greiser, Ernst Ziehm, Hermann Rauschning
 
 French Republic and empire
-  Abd al-Hafid of Morocco, Abd el-Krim, Abdülmecid II, Afonso Costa, Albert
-  Lebrun, Alexander Kerensky, Anton Denikin, Armand Fallières, Auguste
-  Tournier, Basil Zaharoff, Blaise Diagne, Charles Maurras, Cường Để, Duy Tân,
-  Filippo Turati, Habib Bourguiba, Hubert Lyautey, Idris, Maurice Thorez,
-  Mohammed Ben Aarafa, Mohammed Nadir Khan, Nguyễn Thái Học, Nicholas
-  Nikolaevich of Russia, Noe Zhordania, Norodom Sihanouk, Norodom Suramarit,
-  Paul Doumer, Paul Reynaud, Pavel Milyukov, Phetsarath, Pierre Laval, Pierre
-  Marraud, Savang Vatthana, Sisowath Monipong, Sisowath Monireth, Yukanthor,
-  Édouard Daladier, Édouard Picanon
+  Abd al-Hafid, Abd el-Krim, Abdülmecid II, Afonso Costa, Albert Lebrun,
+  Alexander Kerensky, Anton Denikin, Armand Fallières, Auguste Tournier, Basil
+  Zaharoff, Blaise Diagne, Charles Maurras, Cường Để, Duy Tân, Filippo Turati,
+  Habib Bourguiba, Hubert Lyautey, Idris, Maurice Thorez, Mohammed Ben Aarafa,
+  Mohammed Nadir Khan, Nguyễn Thái Học, Nicholas Nikolaevich of Russia, Noe
+  Zhordania, Norodom Sihanouk, Norodom Suramarit, Paul Doumer, Paul Reynaud,
+  Pavel Milyukov, Phetsarath, Pierre Laval, Pierre Marraud, Savang Vatthana,
+  Sisowath Monipong, Sisowath Monireth, Yukanthor, Édouard Daladier, Édouard
+  Picanon
 
 French mandate of Syria
   Ahmad Nami, Hashim al-Atassi, Muhammad Ali al-Abid, Subhi Barakat

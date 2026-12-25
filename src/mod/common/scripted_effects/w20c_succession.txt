@@ -465,6 +465,7 @@ w20c_ensure_heir_effect = {
 				father = scope:w20c_head
 				save_scope_as = w20c_son
 			}
+			scope:w20c_son = { add_character_flag = w20c_kinsman }
 		}
 	}
 }

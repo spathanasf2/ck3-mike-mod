@@ -182,10 +182,10 @@ w20c_royal_standing = {
 			character:1300000504 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Thành Thái
 			character:1300000505 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Norodom
 			character:1300000009 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Albert I
-			character:1300000279 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Ibrahim of Johor
+			character:1300000279 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Ibrahim
 			character:1300000317 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Krishnaraja Wadiyar IV
 			character:1300000439 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Zakarine
-			character:1300000519 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Ernest Louis, Grand Duke of Hesse
+			character:1300000519 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Ernest Louis
 			character:1300000466 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Muhammad bin Yahya Hamid al-Din
 			character:1300000070 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Franz Ferdinand
 			character:1300000259 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # George, Duke of York
@@ -202,7 +202,7 @@ w20c_royal_standing = {
 			character:1300000460 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Elena
 			character:1300000630 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Marie Henriette
 			character:1300000675 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Charlotte, Empress of Mexico
-			character:1300000687 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Mikhail Alexandrovich, Grand Duke of Russia
+			character:1300000687 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Mikhail Alexandrovich
 			character:1300000406 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Frederik VIII
 			character:1300000409 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Taishō
 			character:1300000265 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Gustaf V
@@ -211,10 +211,10 @@ w20c_royal_standing = {
 			character:1300000435 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Vajiravudh
 			character:1300000584 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Constantine I
 			character:1300000432 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Muhammad Ali Shah Qajar
-			character:1300000412 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # William IV, Grand Duke of Luxembourg
+			character:1300000412 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # William IV
 			character:1300000446 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Mary of Teck
 			character:1300000537 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Arthur
-			character:1300000421 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Philippe, Count of Flanders
+			character:1300000421 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Philippe
 			character:1300000014 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 550 } } # Alfonso XIII
 			character:1300000174 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # Robert Gascoyne-Cecil
 			character:1300000022 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Arthur Balfour
@@ -275,7 +275,6 @@ w20c_royal_standing = {
 			character:1300000357 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 500 } } # Rabindranath Tagore
 			character:1300032203 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 800 } } # Swami Vivekananda
 			character:1300032204 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Jamsetji Tata
-			character:1300032198 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 600 } } # Ganga Singh of Bikaner
 			character:1300000132 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1200 } } # Li Hongzhang
 			character:1300000200 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Yuan Shikai
 			character:1300000410 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 400 } } # Sun Yat-sen
@@ -440,7 +439,7 @@ w20c_royal_standing = {
 			character:1300000396 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Yahya Muhammad Hamid al-Din
 			character:1300000113 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Johann II
 			character:1300000209 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Alexander I
-			character:1300000279 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Ibrahim of Johor
+			character:1300000279 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Ibrahim
 			character:1300000446 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Mary of Teck
 			character:1300000203 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Abdullah I
 			character:1300000206 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Zog I
@@ -474,9 +473,9 @@ w20c_royal_standing = {
 			character:1300000445 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Hussein bin Ali, Sharif of Mecca
 			character:1300000431 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Ahmad Shah Qajar
 			character:1300000425 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Puyi
-			character:1300000714 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Kirill Vladimirovich, Grand Duke of Russia
+			character:1300000714 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Kirill Vladimirovich
 			character:1300000686 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Xenia Alexandrovna of Russia
-			character:1300000356 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Nicholas of Romania
+			character:1300000356 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Nicholas
 			character:1300000537 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Arthur
 			character:1300000324 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Michael I
 			character:1300000205 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Ahmad Tajuddin
@@ -540,7 +539,6 @@ w20c_royal_standing = {
 			character:1300000287 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Jawaharlal Nehru
 			character:1300000336 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Muhammad Ali Jinnah
 			character:1300000357 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1300 } } # Rabindranath Tagore
-			character:1300032198 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Ganga Singh of Bikaner
 			character:1300000235 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # Chiang Kai-shek
 			character:1300000398 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 800 } } # Zhang Xueliang
 			character:1300000370 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Soong Ching-ling

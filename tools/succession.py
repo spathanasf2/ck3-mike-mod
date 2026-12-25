@@ -397,7 +397,7 @@ def effects(years):
                "\t\t\tNOT = { any_claimant = { is_alive = yes OR = { has_character_flag = w20c_candidate_1 has_character_flag = w20c_candidate_2 } } }\n\t\t}\n"
                "\t\tholder = {\n\t\t\tsave_scope_as = w20c_head\n\t\t\tcreate_character = {\n\t\t\t\tlocation = scope:w20c_head.capital_province\n"
                "\t\t\t\tgender = male\n\t\t\t\tage = { 1 16 }\n\t\t\t\tculture = scope:w20c_head.culture\n\t\t\t\tfaith = scope:w20c_head.faith\n"
-               "\t\t\t\tdynasty_house = scope:w20c_head.house\n\t\t\t\tfather = scope:w20c_head\n\t\t\t\tsave_scope_as = w20c_son\n\t\t\t}\n"
+               "\t\t\t\tdynasty_house = scope:w20c_head.house\n\t\t\t\tfather = scope:w20c_head\n\t\t\t\tsave_scope_as = w20c_son\n\t\t\t}\n\t\t\tscope:w20c_son = { add_character_flag = w20c_kinsman }\n"
                "\t\t}\n\t}\n}\n\n"
                "# A president's family has no claim to his office. When a player holds one and has no family in the\n"
                "# game, a child keeps the family title, so that the campaign does not end with him.\n"

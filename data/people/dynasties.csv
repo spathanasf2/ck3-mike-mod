@@ -727,27 +727,16 @@ dynasty,key,name,culture
 1300033044,,Nalder,english
 1300033045,,Baily,english
 1300033046,,Symes,english
-1300033048,,Afrar,yemeni
-1300033049,,al-Awlaqi,yemeni
 1300033050,,Thomson,english
 1300033051,,Palmer,english
 1300033052,,Ruxton,english
-1300033053,,Dan Fodio,pulaar
-1300033054,,Dan Fodio,pulaar
-1300033055,,Dabo,pulaar
 1300033056,,Sullubawa,pulaar
-1300033058,,Yakubu,pulaar
-1300033060,,Zaki,pulaar
-1300033061,,al-Kanemi,kanuri
 1300033062,,Usman Zaki,pulaar
-1300033063,,Alimi,pulaar
-1300033065,,Wasangari,gur
 1300033066,,Nya,pulaar
 1300033069,,Foko,yoruba
 1300033072,,Slater,english
 1300033073,,Maxwell,scottish
 1300033074,,Walker-Leigh,english
-1300033075,,Jakpa,guan
 1300033076,,Gbewa,mossi
 1300033077,,Denham,english
 1300033078,,Byrne,irish
@@ -778,7 +767,6 @@ dynasty,key,name,culture
 1300033103,,Bayley,english
 1300033104,,Ridgeway,english
 1300033105,,Swettenham,english
-1300033106,,Swettenham,english
 1300033108,,Goschen,english
 1300033109,,Sykes,english
 1300033110,,Jackson,english
@@ -800,7 +788,6 @@ dynasty,key,name,culture
 1300033127,,Hudson,english
 1300033128,,Scindia,marathi
 1300033129,,Holkar,marathi
-1300033130,,Orakzai,hindustani
 1300033138,,Sinsinwar,hindustani
 1300033142,,Bhonsle,marathi
 1300033144,,Gohil,gujarati
@@ -818,17 +805,8 @@ dynasty,key,name,culture
 1300033161,,Huraa,sinhala
 1300033162,,Bendahara,malay
 1300033163,,Ayashkut,kashmiri
-1300033164,,Barakzai,afghan
-1300033165,,Rana,nepali
 1300033166,,Bista,tsangpa
 1300033167,,Sangye,lhomon
-1300033169,,Holkar,marathi
-1300033170,,Orakzai,hindustani
-1300033185,,Talpur,sindhi
-1300033187,,Narayan,assamese
-1300033188,,Manikya,bengali
-1300033192,,Yawnghwe,tai
-1300033193,,Huraa,sinhala
 1300033195,,Kedah,malay
 1300033196,,Kelantan,malay
 1300033207,,Schultz,german
@@ -1002,7 +980,6 @@ dynasty,key,name,culture
 1300033385,,Pehkonen,finnish
 1300033386,,Fagerlund,swedish
 1300033387,,Merkys,lithuanian
-1300033388,,Mongush,uriankhai
 1300033389,,Jonnart,french
 1300033390,,Benoît,french
 1300033391,,Ballay,french
@@ -1022,8 +999,6 @@ dynasty,key,name,culture
 1300033405,,Diallo,pulaar
 1300033407,,Coulibaly,gur
 1300033408,,Bordes,french
-1300033409,,Kel Ghela,butr
-1300033410,,Husainid,maghrebi
 1300033411,,Saint,french
 1300033412,,Steeg,french
 1300033413,,El Glaoui,baranis
@@ -1070,14 +1045,12 @@ dynasty,key,name,culture
 1300033455,,van Voorst tot Voorst,dutch
 1300033456,,Mollerus van Westkerke,dutch
 1300033457,,van Heemstra,dutch
-1300033458,,van Voorst tot Voorst,dutch
 1300033459,,van Rijckevorsel,dutch
 1300033460,,Ruijs de Beerenbrouck,dutch
 1300033461,,van Hövell tot Westerflier,dutch
 1300033462,,Rooseboom,dutch
 1300033463,,van Hoëvell,dutch
 1300033464,,Hardeman,dutch
-1300033465,,Mataram,javanese
 1300033467,,Siak,malay
 1300033469,,Deli,malay
 1300033471,,Asahan,malay
@@ -1094,10 +1067,8 @@ dynasty,key,name,culture
 1300033484,,Casañas,catalan
 1300033485,,Guitart,catalan
 1300033486,,Gómez-Jordana,castilian
-1300033487,,Alaouite,maghrebi
 1300033488,,Zayani,baranis
 1300033489,,al-Abdi,maghrebi
-1300033490,,El Glaoui,baranis
 1300033491,,Torres,maghrebi
 1300033492,,Ratib,turkish
 1300033493,,Hilmi,turkish
@@ -1257,34 +1228,24 @@ dynasty,key,name,culture
 1300033651,,Kiram,malay
 1300033652,,Lukbán,tagalog
 1300033653,,Piang,malay
-1300033654,,Chakri,tai
-1300033655,,Chakri,tai
 1300033656,,Kalyanamit,tai
 1300033657,,Sukhum,tai
 1300033658,,Aphaiwong,khmer
 1300033659,,Khaw,han
 1300033660,,Chet Ton,tai
-1300033661,,Chet Ton,tai
 1300033662,,Nan,tai
 1300033663,,Na Champassak,tai
 1300033664,,Patani,malay
-1300033666,,Kelantan,malay
-1300033667,,Chet Ton,tai
-1300033668,,Nan,tai
-1300033669,,Chakri,tai
 1300033670,,Gojjam,ethiopian
 1300033672,,Atikem,ethiopian
 1300033673,,Mammadoch,ethiopian
-1300033674,,Semien,ethiopian
 1300033675,,Aboye,ethiopian
 1300033676,,Jimma,ethiopian
 1300033677,,Safo,ethiopian
 1300033678,,Bakare,ethiopian
 1300033680,,Watawit,nubian
 1300033681,,Mudaito,afar
-1300033682,,Mudaito,afar
 1300033685,,Tigray,ethiopian
-1300033686,,Tigray,ethiopian
 1300033687,,Abayneh,ethiopian
 1300033688,,Damtew,ethiopian
 1300033689,,Wolde Gabriel,ethiopian
@@ -1293,11 +1254,6 @@ dynasty,key,name,culture
 1300033692,,Marua,pulaar
 1300033693,,Gwari,hausa
 1300033694,,al-Barrani,bedouin
-1300033695,,Qajar,persian
-1300033699,,Qajar,persian
-1300033700,,Qajar,persian
-1300033701,,Qajar,persian
-1300033702,,Qajar,persian
 1300033703,,Qajar,persian
 1300033704,,Ghaffari,persian
 1300033705,,Qaragozlu,persian
@@ -1307,7 +1263,6 @@ dynasty,key,name,culture
 1300033709,,Qashqai,turkmen
 1300033710,,Qavam,persian
 1300033711,,Alam,persian
-1300033712,,Alam,persian
 1300033713,,Shadlu,kurdish
 1300033714,,Daryabeigi,persian
 1300033715,,Mansur,persian
@@ -1317,8 +1272,6 @@ dynasty,key,name,culture
 1300033719,,Al Ajlan,bedouin
 1300033720,,Al Subhan,bedouin
 1300033721,,Al Shaalan,bedouin
-1300033722,,Al Saud,bedouin
-1300033723,,Al Saud,bedouin
 1300033725,,Al Saeed,bedouin
 1300033726,,Al Askar,bedouin
 1300033727,,al-Duwaish,bedouin
@@ -1326,7 +1279,6 @@ dynasty,key,name,culture
 1300033730,,al-Wazir,yemeni
 1300033731,,Al Suwailim,bedouin
 1300033732,,al-Harthi,bedouin
-1300033733,,al-Habili,yemeni
 1300033734,,Kel Nan,butr
 1300033735,,Hkamti,tai
 1300033736,,Ben Hassel,bedouin
@@ -1345,7 +1297,6 @@ dynasty,key,name,culture
 1300033840,,Deucher,german
 1300033841,,Comtesse,french
 1300033842,,Ruchet,french
-1300033847,,Barclay,english
 1300033848,,Faulkner,english
 1300033849,,Yancy,english
 1300033850,,Tubman,english
@@ -1412,22 +1363,17 @@ dynasty,key,name,culture
 1300033961,,Barakat,turkish
 1300033962,,Nami,turkish
 1300033963,,Adyg-Tulush,uriankhai
-1300033964,,Adyg-Tulush,uriankhai
 1300033965,,Salchak,uriankhai
 1300033966,,Kuular,uriankhai
-1300033968,,al-Wazir,yemeni
 1300033970,,O'Connell,irish
 1300033971,,Blythe,irish
 1300033972,,Costello,irish
-1300033973,,al-Kanemi,kanuri
 1300033974,,Stewart,scottish
 1300033975,,al-Yaqubi,turkish
-1300033976,,Barakzai,afghan
 1300033978,,Charkhi,afghan
 1300033979,,Penjor,lhomon
 1300033980,,Hsenwi,tai
 1300033982,,Mongnai,tai
-1300033983,,Mongnai,tai
 1300033984,,Aliani,sindhi
 1300033988,,Raksel,hindustani
 1300033990,,Chandra,hindustani
@@ -1444,9 +1390,7 @@ dynasty,key,name,culture
 1300034003,,Samoylov,russian
 1300034004,,Bulygin,russian
 1300034005,,Astanakul,karluk
-1300034006,,Qaragozlu,persian
 1300034007,,Davallu,persian
-1300034008,,Al Saud,bedouin
 1300034009,,de Bethune,dutch
 1300034010,,Jellesma,dutch
 1300034011,,Kroesen,dutch
@@ -1478,12 +1422,9 @@ dynasty,key,name,culture
 1300034039,,Aoki,japanese
 1300034040,,Hosokawa,japanese
 1300034041,,Early,english
-1300034042,,Chakri,tai
-1300034043,,Chakri,tai
 1300034044,,Dechakhup,tai
 1300034045,,Kanchanachot,tai
 1300034046,,Isarasak,tai
-1300034047,,Chakri,tai
 1300034048,,Dao,tai
 1300034050,,Derge,bodpa
 1300034052,,Alo,bodpa

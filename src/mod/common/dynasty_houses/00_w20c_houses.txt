@@ -4128,16 +4128,6 @@ house_w20c_symes = {
 	dynasty = 1300033046
 }
 
-house_w20c_abdullah_mahra = {
-	name = "house_w20c_abdullah_mahra"
-	dynasty = 1300033048
-}
-
-house_w20c_munassar_aulaqi = {
-	name = "house_w20c_munassar_aulaqi"
-	dynasty = 1300033049
-}
-
 house_w20c_graeme_thomson = {
 	name = "house_w20c_graeme_thomson"
 	dynasty = 1300033050
@@ -4153,54 +4143,14 @@ house_w20c_ruxton = {
 	dynasty = 1300033052
 }
 
-house_w20c_tambari = {
-	name = "house_w20c_tambari"
-	dynasty = 1300033053
-}
-
-house_w20c_usman_gwandu = {
-	name = "house_w20c_usman_gwandu"
-	dynasty = 1300033054
-}
-
-house_w20c_abdullahi_bayero = {
-	name = "house_w20c_abdullahi_bayero"
-	dynasty = 1300033055
-}
-
 house_w20c_dikko = {
 	name = "house_w20c_dikko"
 	dynasty = 1300033056
 }
 
-house_w20c_yakubu_bauchi = {
-	name = "house_w20c_yakubu_bauchi"
-	dynasty = 1300033058
-}
-
-house_w20c_abd_al_qadir_katagum = {
-	name = "house_w20c_abd_al_qadir_katagum"
-	dynasty = 1300033060
-}
-
-house_w20c_sanda_kura = {
-	name = "house_w20c_sanda_kura"
-	dynasty = 1300033061
-}
-
 house_w20c_saidu_nupe = {
 	name = "house_w20c_saidu_nupe"
 	dynasty = 1300033062
-}
-
-house_w20c_abdulkadir_ilorin = {
-	name = "house_w20c_abdulkadir_ilorin"
-	dynasty = 1300033063
-}
-
-house_w20c_kitoro_gani = {
-	name = "house_w20c_kitoro_gani"
-	dynasty = 1300033065
 }
 
 house_w20c_mafindi = {
@@ -4236,11 +4186,6 @@ house_w20c_john_maxwell = {
 house_w20c_walker_leigh = {
 	name = "house_w20c_walker_leigh"
 	dynasty = 1300033074
-}
-
-house_w20c_mahama_dangbonga = {
-	name = "house_w20c_mahama_dangbonga"
-	dynasty = 1300033075
 }
 
 house_w20c_mahama_waafu = {
@@ -4393,11 +4338,6 @@ house_w20c_alexander_swettenham = {
 	dynasty = 1300033105
 }
 
-house_w20c_frank_swettenham = {
-	name = "house_w20c_frank_swettenham"
-	dynasty = 1300033106
-}
-
 house_w20c_hugh_clifford = {
 	name = "house_w20c_hugh_clifford"
 	dynasty = 4010
@@ -4506,11 +4446,6 @@ house_w20c_madho_rao_scindia = {
 house_w20c_shivaji_rao_holkar = {
 	name = "house_w20c_shivaji_rao_holkar"
 	dynasty = 1300033129
-}
-
-house_w20c_shah_jahan_begum = {
-	name = "house_w20c_shah_jahan_begum"
-	dynasty = 1300033130
 }
 
 house_w20c_venkat_raman_singh = {
@@ -4658,16 +4593,6 @@ house_w20c_nazim_khan_hunza = {
 	dynasty = 1300033163
 }
 
-house_w20c_saad_ud_din_khan = {
-	name = "house_w20c_saad_ud_din_khan"
-	dynasty = 1300033164
-}
-
-house_w20c_khadga_shumsher = {
-	name = "house_w20c_khadga_shumsher"
-	dynasty = 1300033165
-}
-
 house_w20c_jamyang_pelbar = {
 	name = "house_w20c_jamyang_pelbar"
 	dynasty = 1300033166
@@ -4678,44 +4603,9 @@ house_w20c_sangye_dorji = {
 	dynasty = 1300033167
 }
 
-house_w20c_yeshwant_rao_holkar = {
-	name = "house_w20c_yeshwant_rao_holkar"
-	dynasty = 1300033169
-}
-
-house_w20c_hamidullah_khan = {
-	name = "house_w20c_hamidullah_khan"
-	dynasty = 1300033170
-}
-
 house_w20c_yadvendra_singh_panna = {
 	name = "house_w20c_yadvendra_singh_panna"
 	dynasty = 1044351
-}
-
-house_w20c_ali_nawaz_talpur = {
-	name = "house_w20c_ali_nawaz_talpur"
-	dynasty = 1300033185
-}
-
-house_w20c_jagaddipendra_narayan = {
-	name = "house_w20c_jagaddipendra_narayan"
-	dynasty = 1300033187
-}
-
-house_w20c_bir_bikram_manikya = {
-	name = "house_w20c_bir_bikram_manikya"
-	dynasty = 1300033188
-}
-
-house_w20c_sao_shwe_thaik = {
-	name = "house_w20c_sao_shwe_thaik"
-	dynasty = 1300033192
-}
-
-house_w20c_shamsuddin_iii = {
-	name = "house_w20c_shamsuddin_iii"
-	dynasty = 1300033193
 }
 
 house_w20c_abdul_hamid_kedah = {
@@ -5628,11 +5518,6 @@ house_w20c_merkys = {
 	dynasty = 1300033387
 }
 
-house_w20c_buyan_badyrgy = {
-	name = "house_w20c_buyan_badyrgy"
-	dynasty = 1300033388
-}
-
 house_w20c_jonnart = {
 	name = "house_w20c_jonnart"
 	dynasty = 1300033389
@@ -5731,16 +5616,6 @@ house_w20c_gbon_coulibaly = {
 house_w20c_bordes = {
 	name = "house_w20c_bordes"
 	dynasty = 1300033408
-}
-
-house_w20c_akhamuk = {
-	name = "house_w20c_akhamuk"
-	dynasty = 1300033409
-}
-
-house_w20c_habib_bey = {
-	name = "house_w20c_habib_bey"
-	dynasty = 1300033410
 }
 
 house_w20c_lucien_saint = {
@@ -5973,11 +5848,6 @@ house_w20c_heemstra = {
 	dynasty = 1300033457
 }
 
-house_w20c_voorst_brabant = {
-	name = "house_w20c_voorst_brabant"
-	dynasty = 1300033458
-}
-
 house_w20c_rijckevorsel = {
 	name = "house_w20c_rijckevorsel"
 	dynasty = 1300033459
@@ -6006,11 +5876,6 @@ house_w20c_hoevell = {
 house_w20c_hardeman = {
 	name = "house_w20c_hardeman"
 	dynasty = 1300033464
-}
-
-house_w20c_hamengkubuwono_vii = {
-	name = "house_w20c_hamengkubuwono_vii"
-	dynasty = 1300033465
 }
 
 house_w20c_hashim_siak = {
@@ -6093,11 +5958,6 @@ house_w20c_jordana = {
 	dynasty = 1300033486
 }
 
-house_w20c_khalifa_hassan = {
-	name = "house_w20c_khalifa_hassan"
-	dynasty = 1300033487
-}
-
 house_w20c_moha_ou_hammou = {
 	name = "house_w20c_moha_ou_hammou"
 	dynasty = 1300033488
@@ -6106,11 +5966,6 @@ house_w20c_moha_ou_hammou = {
 house_w20c_aissa_ben_omar = {
 	name = "house_w20c_aissa_ben_omar"
 	dynasty = 1300033489
-}
-
-house_w20c_madani_glaoui = {
-	name = "house_w20c_madani_glaoui"
-	dynasty = 1300033490
 }
 
 house_w20c_torres_tangier = {
@@ -6918,16 +6773,6 @@ house_w20c_datu_piang = {
 	dynasty = 1300033653
 }
 
-house_w20c_marupong = {
-	name = "house_w20c_marupong"
-	dynasty = 1300033654
-}
-
-house_w20c_sanphasit = {
-	name = "house_w20c_sanphasit"
-	dynasty = 1300033655
-}
-
 house_w20c_choei_kalyanamit = {
 	name = "house_w20c_choei_kalyanamit"
 	dynasty = 1300033656
@@ -6953,11 +6798,6 @@ house_w20c_inthawarorot = {
 	dynasty = 1300033660
 }
 
-house_w20c_bunyawat = {
-	name = "house_w20c_bunyawat"
-	dynasty = 1300033661
-}
-
 house_w20c_suriyaphong = {
 	name = "house_w20c_suriyaphong"
 	dynasty = 1300033662
@@ -6973,26 +6813,6 @@ house_w20c_abdul_kadir = {
 	dynasty = 1300033664
 }
 
-house_w20c_muhammad_iv = {
-	name = "house_w20c_muhammad_iv"
-	dynasty = 1300033666
-}
-
-house_w20c_kaeo_nawarat = {
-	name = "house_w20c_kaeo_nawarat"
-	dynasty = 1300033667
-}
-
-house_w20c_maha_phrom = {
-	name = "house_w20c_maha_phrom"
-	dynasty = 1300033668
-}
-
-house_w20c_thotsasiriwong = {
-	name = "house_w20c_thotsasiriwong"
-	dynasty = 1300033669
-}
-
 house_w20c_tekle_haymanot_gojjam = {
 	name = "house_w20c_tekle_haymanot_gojjam"
 	dynasty = 1300033670
@@ -7006,11 +6826,6 @@ house_w20c_mangasha_atikem = {
 house_w20c_mikael_wollo = {
 	name = "house_w20c_mikael_wollo"
 	dynasty = 1300033673
-}
-
-house_w20c_welle_betul = {
-	name = "house_w20c_welle_betul"
-	dynasty = 1300033674
 }
 
 house_w20c_wolde_giyorgis = {
@@ -7043,11 +6858,6 @@ house_w20c_mahammad_hanfare = {
 	dynasty = 1300033681
 }
 
-house_w20c_mahammad_yayyo = {
-	name = "house_w20c_mahammad_yayyo"
-	dynasty = 1300033682
-}
-
 house_w20c_gwangul_biru = {
 	name = "house_w20c_gwangul_biru"
 	dynasty = 101793
@@ -7056,11 +6866,6 @@ house_w20c_gwangul_biru = {
 house_w20c_seyoum_mengesha = {
 	name = "house_w20c_seyoum_mengesha"
 	dynasty = 1300033685
-}
-
-house_w20c_gugsa_araya = {
-	name = "house_w20c_gugsa_araya"
-	dynasty = 1300033686
 }
 
 house_w20c_imru = {
@@ -7101,31 +6906,6 @@ house_w20c_abu_bakr_gwari = {
 house_w20c_muhammad_barrani = {
 	name = "house_w20c_muhammad_barrani"
 	dynasty = 1300033694
-}
-
-house_w20c_zill_soltan = {
-	name = "house_w20c_zill_soltan"
-	dynasty = 1300033695
-}
-
-house_w20c_moayyed_dowleh = {
-	name = "house_w20c_moayyed_dowleh"
-	dynasty = 1300033699
-}
-
-house_w20c_rokn_dowleh = {
-	name = "house_w20c_rokn_dowleh"
-	dynasty = 1300033700
-}
-
-house_w20c_nayyer_dowleh = {
-	name = "house_w20c_nayyer_dowleh"
-	dynasty = 1300033701
-}
-
-house_w20c_emad_dowleh = {
-	name = "house_w20c_emad_dowleh"
-	dynasty = 1300033702
 }
 
 house_w20c_shahab_dowleh = {
@@ -7173,11 +6953,6 @@ house_w20c_shokat_molk_ismail = {
 	dynasty = 1300033711
 }
 
-house_w20c_shokat_molk_ebrahim = {
-	name = "house_w20c_shokat_molk_ebrahim"
-	dynasty = 1300033712
-}
-
 house_w20c_sahm_dowleh = {
 	name = "house_w20c_sahm_dowleh"
 	dynasty = 1300033713
@@ -7223,16 +6998,6 @@ house_w20c_fahd_shaalan = {
 	dynasty = 1300033721
 }
 
-house_w20c_abdullah_jiluwi = {
-	name = "house_w20c_abdullah_jiluwi"
-	dynasty = 1300033722
-}
-
-house_w20c_abdulaziz_musaid = {
-	name = "house_w20c_abdulaziz_musaid"
-	dynasty = 1300033723
-}
-
 house_w20c_abdulrahman_saeed = {
 	name = "house_w20c_abdulrahman_saeed"
 	dynasty = 1300033725
@@ -7266,11 +7031,6 @@ house_w20c_sulaiman_suwailim = {
 house_w20c_isa_harthi = {
 	name = "house_w20c_isa_harthi"
 	dynasty = 1300033732
-}
-
-house_w20c_muhsin_habili = {
-	name = "house_w20c_muhsin_habili"
-	dynasty = 1300033733
 }
 
 house_w20c_makhammad_kumati = {
@@ -7381,11 +7141,6 @@ house_w20c_comtesse = {
 house_w20c_ruchet = {
 	name = "house_w20c_ruchet"
 	dynasty = 1300033842
-}
-
-house_w20c_edwin_barclay = {
-	name = "house_w20c_edwin_barclay"
-	dynasty = 1300033847
 }
 
 house_w20c_faulkner = {
@@ -7723,11 +7478,6 @@ house_w20c_chulydum = {
 	dynasty = 1300033963
 }
 
-house_w20c_khemchik_ool = {
-	name = "house_w20c_khemchik_ool"
-	dynasty = 1300033964
-}
-
 house_w20c_toka = {
 	name = "house_w20c_toka"
 	dynasty = 1300033965
@@ -7736,11 +7486,6 @@ house_w20c_toka = {
 house_w20c_donduk = {
 	name = "house_w20c_donduk"
 	dynasty = 1300033966
-}
-
-house_w20c_abdullah_wazir = {
-	name = "house_w20c_abdullah_wazir"
-	dynasty = 1300033968
 }
 
 house_w20c_tj_oconnell = {
@@ -7758,11 +7503,6 @@ house_w20c_costello = {
 	dynasty = 1300033972
 }
 
-house_w20c_masta_gumsumi = {
-	name = "house_w20c_masta_gumsumi"
-	dynasty = 1300033973
-}
-
 house_w20c_stewart_ashanti = {
 	name = "house_w20c_stewart_ashanti"
 	dynasty = 1300033974
@@ -7771,11 +7511,6 @@ house_w20c_stewart_ashanti = {
 house_w20c_yaqubi_arbil = {
 	name = "house_w20c_yaqubi_arbil"
 	dynasty = 1300033975
-}
-
-house_w20c_muhammad_ibrahim_herat = {
-	name = "house_w20c_muhammad_ibrahim_herat"
-	dynasty = 1300033976
 }
 
 house_w20c_abdul_aziz_charkhi = {
@@ -7796,11 +7531,6 @@ house_w20c_hkun_hsang_hsenwi = {
 house_w20c_hkun_kyi_mongnai = {
 	name = "house_w20c_hkun_kyi_mongnai"
 	dynasty = 1300033982
-}
-
-house_w20c_hkun_kyaw_ho = {
-	name = "house_w20c_hkun_kyaw_ho"
-	dynasty = 1300033983
 }
 
 house_w20c_jam_kamal_khan = {
@@ -7888,19 +7618,9 @@ house_w20c_astanakul_hisar = {
 	dynasty = 1300034005
 }
 
-house_w20c_hosam_molk = {
-	name = "house_w20c_hosam_molk"
-	dynasty = 1300034006
-}
-
 house_w20c_ala_dowleh = {
 	name = "house_w20c_ala_dowleh"
 	dynasty = 1300034007
-}
-
-house_w20c_mishari_jiluwi = {
-	name = "house_w20c_mishari_jiluwi"
-	dynasty = 1300034008
 }
 
 house_w20c_bethune_flanders = {
@@ -8063,16 +7783,6 @@ house_w20c_john_early = {
 	dynasty = 1300034041
 }
 
-house_w20c_alangkan = {
-	name = "house_w20c_alangkan"
-	dynasty = 1300034042
-}
-
-house_w20c_watthana = {
-	name = "house_w20c_watthana"
-	dynasty = 1300034043
-}
-
 house_w20c_phon_dechakhup = {
 	name = "house_w20c_phon_dechakhup"
 	dynasty = 1300034044
@@ -8086,11 +7796,6 @@ house_w20c_thongkham_kanchanachot = {
 house_w20c_prayun_isarasak = {
 	name = "house_w20c_prayun_isarasak"
 	dynasty = 1300034046
-}
-
-house_w20c_saritdet = {
-	name = "house_w20c_saritdet"
-	dynasty = 1300034047
 }
 
 house_w20c_dao_chengen = {

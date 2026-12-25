@@ -38,7 +38,8 @@ def _checks(mod: Path, year: int):
                 yield target, perk, f"has_dynasty_perk = {perk}"
             yield target, "family", (
                 "any_dynasty_member = { is_alive = yes } "
-                "NOT = { any_dynasty_member = { is_alive = yes "
+                # A young kinsman made up for a family without an heir starts from nothing.
+                "NOT = { any_dynasty_member = { is_alive = yes NOT = { has_character_flag = w20c_kinsman } "
                 f"prestige < {data['FAMILY_PRESTIGE']} }} }}")
         else:
             yield target, "fame", f"is_alive = yes prestige_level >= {data['FAME']}"

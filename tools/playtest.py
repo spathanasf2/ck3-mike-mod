@@ -97,7 +97,7 @@ def analyze(profile, year, release, succession=False):
     for expected in [f"date {year}", "crown Victoria" if year == 1901 else "crown George",
                      "empire primary_independent", "capital London", "London crown_domain",
                      expected_heir, "player_heir matches", "government feudal" if year == 1901 else "government constitutional",
-                     "c_faereyar Danish_domain", "c_shetland indirect_via_d_northern_isles",
+                     "c_faereyar Danish_vassal", "c_shetland indirect_via_d_northern_isles",
                      "c_suffolk direct" if year == 1901 else "c_suffolk indirect_via_d_norfolk"]:
         if expected not in probes:
             issues.append("Missing " + expected)

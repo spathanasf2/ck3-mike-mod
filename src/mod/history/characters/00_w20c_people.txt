@@ -7526,7 +7526,7 @@
 
 1300000279 = {
 	father = 1300000465
-	name = "Ibrahim of Johor"
+	name = "Ibrahim"
 	dynasty_house = house_w20c_johor
 	diplomacy = 11
 	martial = 9
@@ -9382,7 +9382,7 @@
 1300000356 = {
 	mother = 1300000455
 	father = 1300000415
-	name = "Nicholas of Romania"
+	name = "Nicholas"
 	dynasty_house = house_w20c_hohenzollern_sig
 	diplomacy = 10
 	martial = 9
@@ -10766,7 +10766,7 @@
 
 1300000412 = {
 	father = 1300000007
-	name = "William IV, Grand Duke of Luxembourg"
+	name = "William IV"
 	dynasty_house = house_w20c_nassau_weilburg
 	diplomacy = 11
 	martial = 12
@@ -10788,7 +10788,7 @@
 
 1300000413 = {
 	father = 1300000412
-	name = "Marie-Adélaïde of Luxembourg"
+	name = "Marie-Adélaïde"
 	dynasty_house = house_w20c_nassau_weilburg
 	diplomacy = 7
 	martial = 3
@@ -10989,7 +10989,7 @@
 
 1300000421 = {
 	father = 1300000420
-	name = "Philippe, Count of Flanders"
+	name = "Philippe"
 	dynasty_house = house_w20c_scg_belgian
 	diplomacy = 10
 	martial = 9
@@ -11140,7 +11140,7 @@
 
 1300000427 = {
 	father = 1300000426
-	name = "Zaifeng, Prince Chun"
+	name = "Zaifeng"
 	dynasty_house = house_w20c_aisin_gioro
 	diplomacy = 9
 	martial = 4
@@ -11211,7 +11211,7 @@
 
 1300000430 = {
 	father = 1300000429
-	name = "Hussein Kamel of Egypt"
+	name = "Hussein Kamel"
 	dynasty_house = house_w20c_muhammad_ali
 	diplomacy = 11
 	martial = 5
@@ -11280,7 +11280,7 @@
 
 1300000433 = {
 	father = 1300000434
-	name = "Yusuf of Morocco"
+	name = "Yusuf"
 	dynasty_house = house_w20c_alaouite
 	diplomacy = 10
 	martial = 5
@@ -11398,7 +11398,7 @@
 }
 
 1300000438 = {
-	name = "Sisowath of Cambodia"
+	name = "Sisowath"
 	dynasty_house = house_w20c_sisowath
 	diplomacy = 12
 	martial = 8
@@ -12115,7 +12115,7 @@
 
 1300000467 = {
 	father = 1300000304
-	name = "Abdullah bin Khalifa of Zanzibar"
+	name = "Abdullah bin Khalifa"
 	dynasty_house = house_w20c_al_busaid
 	diplomacy = 9
 	martial = 5
@@ -12769,7 +12769,7 @@
 1300000517 = {
 	mother = 1300000682
 	father = 1300000681
-	name = "Sergei Alexandrovich of Russia"
+	name = "Sergei Alexandrovich"
 	dynasty_house = house_w20c_romanov
 	diplomacy = 6
 	martial = 9
@@ -12823,7 +12823,7 @@
 1300000519 = {
 	father = 1300000513
 	mother = 1300000512
-	name = "Ernest Louis, Grand Duke of Hesse"
+	name = "Ernest Louis"
 	dynasty_house = house_w20c_hesse_darmstadt
 	diplomacy = 16
 	martial = 6
@@ -13414,6 +13414,7 @@
 	1907.12.8 = { name = "Gustaf Adolf" }
 	1907.12.8 = { name = "Gustaf Adolf" }
 	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
 	1882.11.11 = { effect = { add_character_flag = w20c_full_name } }
 }
 
@@ -13558,7 +13559,7 @@
 1300000546 = {
 	father = 1300000543
 	mother = 1300000544
-	name = "Charles Edward, Duke of Saxe-Coburg and Gotha"
+	name = "Charles Edward"
 	dynasty_house = house_w20c_scg_german
 	diplomacy = 9
 	martial = 8
@@ -16243,7 +16244,7 @@
 1300000652 = {
 	father = 1300000419
 	mother = 1300000650
-	name = "Otto Franz, Archduke of Austria"
+	name = "Otto Franz"
 	dynasty_house = house_w20c_habsburg_lorraine
 	diplomacy = 10
 	martial = 6
@@ -16295,7 +16296,7 @@
 1300000654 = {
 	father = 1300000652
 	mother = 1300000653
-	name = "Karl, Archduke of Austria"
+	name = "Karl"
 	dynasty_house = house_w20c_habsburg_lorraine
 	diplomacy = 13
 	martial = 10
@@ -16323,7 +16324,7 @@
 1300000655 = {
 	father = 1300000652
 	mother = 1300000653
-	name = "Maximilian Eugen, Archduke of Austria"
+	name = "Maximilian Eugen"
 	dynasty_house = house_w20c_habsburg_lorraine
 	diplomacy = 9
 	martial = 11
@@ -16727,7 +16728,7 @@
 
 1300000671 = {
 	father = 1300033837
-	name = "Albrecht, Duke of Württemberg"
+	name = "Albrecht"
 	dynasty_house = house_w20c_wurttemberg
 	diplomacy = 9
 	martial = 17
@@ -17117,7 +17118,7 @@
 1300000687 = {
 	father = 1300000441
 	mother = 1300000442
-	name = "Mikhail Alexandrovich, Grand Duke of Russia"
+	name = "Mikhail Alexandrovich"
 	dynasty_house = house_w20c_romanov
 	diplomacy = 10
 	martial = 12
@@ -17731,7 +17732,7 @@
 1300000711 = {
 	father = 1300000681
 	mother = 1300000682
-	name = "Vladimir Alexandrovich, Grand Duke of Russia"
+	name = "Vladimir Alexandrovich"
 	dynasty_house = house_w20c_romanov
 	diplomacy = 10
 	martial = 11
@@ -17803,7 +17804,7 @@
 1300000714 = {
 	father = 1300000711
 	mother = 1300000712
-	name = "Kirill Vladimirovich, Grand Duke of Russia"
+	name = "Kirill Vladimirovich"
 	dynasty_house = house_w20c_romanov
 	diplomacy = 8
 	martial = 9
@@ -17828,7 +17829,7 @@
 1300000715 = {
 	father = 1300000711
 	mother = 1300000712
-	name = "Boris Vladimirovich, Grand Duke of Russia"
+	name = "Boris Vladimirovich"
 	dynasty_house = house_w20c_romanov
 	diplomacy = 12
 	martial = 8

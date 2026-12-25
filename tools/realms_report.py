@@ -43,7 +43,8 @@ def render():
            wrap(f"Every state is divided into its real provinces. {lords[1901]} of them have their real governor or prince in "
                 f"1901 and {lords[1929]} in 1929. Where history left no name we could trust, a nameless local lord stands in.", ""), "\n",
            wrap("Every ruler has held his title since his real accession, so Franz Joseph starts as an old hand and Alfonso "
-                "XIII as a boy with fourteen years on the throne.", ""),
+                "XIII as a boy with fourteen years on the throne. The British Crown is the one exception, because "
+                "everything that touches Parliament is on hold.", ""),
            "\nHOW POWER PASSES\n\n",
            wrap("A president is elected for his real term from the politicians of the day. His family has no claim. "
                 "Crowns follow the rule of their own house. A governor who dies or retires is replaced by a new official. "
