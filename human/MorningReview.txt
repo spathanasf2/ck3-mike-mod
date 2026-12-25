@@ -42,7 +42,12 @@ Economy.txt, Levies.txt and Prosperity.txt give the reasons and the numbers.
 
 What we checked
 
-@@RESULTS@@
+48 of 49 CK3 checks passed in the full run. The last one, a debate on
+confidence, paused with three random seeds and passed with a fourth. Both starts have the planned technology and wealth,
+and wars and risings from 1929 are about as frequent as in 0.1.38. We saw the
+innovations window on the screen for Britain in 1901, nothing else yet. An
+independent review of the last changes was stopped before it finished.
+PlaytestResults.txt has the details.
 
 DECISIONS   •   The ones that matter most, for both of you
 

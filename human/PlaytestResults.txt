@@ -1,5 +1,29 @@
 ﻿THE WARS OF THE 20TH CENTURY  |  0.2.0  |  25 December 2026
-@@RESULTS@@
+48 of the 49 CK3 checks in the project README passed in the full run. The last
+one, the 14-day debate on confidence (debate_probe --case confidence), stopped
+before its last two steps with three random seeds, because the calendar paused.
+With a fourth seed it passed completely. The same check stalled once in 0.1.34.
+We do not know yet what pauses it. All 321 unit tests pass.
+
+On the first day of both starts all 230 cultures have the planned eras and
+innovations, 3,548 of 3,549 counties read back their planned prosperity (the
+last one, Athens, has it in the saved game), and nobody over 100 is alive.
+
+Income of the great powers on the third day, times 0.1.38: in 1901 Germany
+5.8, France 5.6, Britain 5.4, Japan 4.6, Russia 3.5, China 2.1. In 1929
+Germany 9.0, Japan 7.0, Britain 6.5, France 6.4, Russia 4.1, China 2.6.
+
+We let the computer play eight years from 1929 on this build: 30 wars between
+countries (0.1.38 had 28), 12 conquests (12) and 9 popular risings (10). From
+1901 we played eight years on slightly earlier builds, before the last change
+to the war fund. No plague came, and few rulers were in debt.
+
+We played every throne and elected office on both dates and let the ruler
+die. The campaign goes on everywhere except for the Dalai Lama and, in this
+quick test, King Alexander of Servia, as in 0.1.38.
+
+We saw the window with the six eras on the screen for Britain in 1901. The
+rest of this version has not been looked at.
 
 A test script read the incomes of the great powers and of each rank on the
 third day of new games. Economy.txt marks them as measured. County taxes and
