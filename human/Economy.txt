@@ -194,9 +194,12 @@ prices except for buildings. That is CK3's own rule for its later eras.
   already (all estimates).
 - Wars of choice stay rare. Every people now knows three medieval
   innovations that make starting a war a tenth cheaper in prestige each. The
-  new eras take that back with 1.4 times the price. The computer also wants
-  such wars only half as much, because it could now afford more of them.
-  Popular risings and factions do not read these two numbers.
+  new eras take that back with 1.4 times the price. With the new incomes the
+  computer also had its war fund together at once and started nearly twice as
+  many wars (measured). It now saves 36 months of upkeep before a war instead
+  of 18, rests 150 days between two of them instead of 50, and wants them half
+  as much. In eight years from 1929 that gave 30 wars between countries, 0.1.38
+  had 28. Popular risings and factions do not read these numbers.
 - Piety and influence were not touched.
 - Gifts rise as well, so money does not buy more loyalty than before.
 

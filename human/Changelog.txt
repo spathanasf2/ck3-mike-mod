@@ -46,8 +46,9 @@ Money and prices
 - Prosperity also feeds armies. Rich land supplies far more men than poor.
 - Every rank may own two private regiments fewer, because all peoples now
   know the innovations that add some. The total stays about the same.
-- Starting a war of choice costs more prestige than the medieval innovations
-  would allow, and the computer wants such wars only half as much.
+- The computer saves longer before a war of its own choice and rests longer
+  after one. Without this, the new money nearly doubled the wars between
+  countries. Now there are about as many as in 0.1.38.
 
 What is left of the Middle Ages goes
 - The Black Death no longer breaks out in January 1901.

@@ -39,6 +39,8 @@ NArmy = {
 }
 
 NAI = {
-	# How readily the computer starts a war of its own choice. It has the money for more of them now. Risings and factions do not use this.
-	AI_BASE_WAR_CHANCE = 0.4
+	# Months of upkeep that the computer sets aside before a war. With today's incomes the old sum was together at once.
+	MONTHS_OF_MAINTENANCE_IN_WAR_CHEST = 36
+	# Days that the computer rests between two wars of its own choice. Risings and factions do not use this.
+	AI_WAR_BASE_COOLDOWN = 150
 }

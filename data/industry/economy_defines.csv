@@ -9,4 +9,5 @@ NPowerfulVassal,VALUE_INCOME_MULT,50,20,"Weight of money when CK3 looks for the 
 NCharacter,MAA_STARTING_EXPENSE_MIN,0.2,0.08,"Share of income that rulers spend on regiments on the first day. Low, because it is not known whether CK3 counts the new prices here."
 NCharacter,MAA_STARTING_EXPENSE_MAX,0.35,0.14,"The most they spend on the first day."
 NArmy,REGIMENT_MAA_CAP_BY_TIER,{ 0 1 2 3 4 5 6 },{ 0 0 0 1 2 3 4 },"Private regiments by rank, from people without land to hegemons. Two fewer for each, because every culture now knows all four medieval innovations that add one."
-NAI,AI_BASE_WAR_CHANCE,1,0.4,"How readily the computer starts a war of its own choice. It has the money for more of them now. Risings and factions do not use this."
+NAI,MONTHS_OF_MAINTENANCE_IN_WAR_CHEST,18,36,"Months of upkeep that the computer sets aside before a war. With today's incomes the old sum was together at once."
+NAI,AI_WAR_BASE_COOLDOWN,50,150,"Days that the computer rests between two wars of its own choice. Risings and factions do not use this."
