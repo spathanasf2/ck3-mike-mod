@@ -200852,7 +200852,7 @@ d_amman = {
 		holder = 1300000203
 		liege = e_britannia
 		de_jure_liege = 0
-		name = w20c_state_trj_1929
+		name = w20c_state_d_amman_1929
 	}
 }
 
@@ -201507,13 +201507,13 @@ d_bahrain = {
 		holder = 1300031002
 		liege = 0
 		de_jure_liege = k_mesopotamia
-		name = w20c_state_bhr_1901
+		name = w20c_state_d_bahrain_1901
 	}
 	1929.1.1 = {
 		holder = 1300031003
 		liege = 0
 		de_jure_liege = k_persia
-		name = w20c_state_bhr_1929
+		name = w20c_state_d_bahrain_1929
 	}
 }
 
@@ -201760,13 +201760,13 @@ d_bassa = {
 		holder = 1300031021
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_lbr_1901
+		name = w20c_state_d_bassa_1901
 	}
 	1929.1.1 = {
 		holder = 1300031022
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_lbr_1929
+		name = w20c_state_d_bassa_1929
 	}
 }
 
@@ -202391,13 +202391,13 @@ d_bumthang = {
 		holder = 1300031007
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_btn_1901
+		name = w20c_state_d_bumthang_1901
 	}
 	1929.1.1 = {
 		holder = 1300031008
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_btn_1929
+		name = w20c_state_d_bumthang_1929
 	}
 }
 
@@ -204761,7 +204761,7 @@ d_duklja = {
 		holder = 1300031023
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_mne_1901
+		name = w20c_state_d_duklja_1901
 	}
 	1929.1.1 = {
 		holder = 1200003877
@@ -207873,7 +207873,7 @@ d_iceland = {
 		holder = 1300000236
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_isl_1929
+		name = w20c_state_d_iceland_1929
 	}
 }
 
@@ -209036,7 +209036,7 @@ d_khorezm = {
 		holder = 1300031017
 		liege = e_russia
 		de_jure_liege = 0
-		name = w20c_state_khv_1901
+		name = w20c_state_d_khorezm_1901
 	}
 	1929.1.1 = {
 		holder = 1200003658
@@ -210861,7 +210861,7 @@ d_lebanon = {
 		holder = 1300000231
 		liege = e_france
 		de_jure_liege = 0
-		name = w20c_state_lbn_1929
+		name = w20c_state_d_lebanon_1929
 	}
 }
 
@@ -211365,13 +211365,13 @@ d_luxembourg = {
 		holder = 1300000007
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_lux_1901
+		name = w20c_state_d_luxembourg_1901
 	}
 	1929.1.1 = {
 		holder = 1300000233
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_lux_1929
+		name = w20c_state_d_luxembourg_1929
 	}
 }
 
@@ -212807,13 +212807,13 @@ d_oman = {
 		holder = 1300031040
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_omn_1901
+		name = w20c_state_d_oman_1901
 	}
 	1929.1.1 = {
 		holder = 1300031042
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_omn_1929
+		name = w20c_state_d_oman_1929
 	}
 }
 
@@ -213450,7 +213450,7 @@ d_pomerelia = {
 		holder = 1300031012
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_dzg_1929
+		name = w20c_state_d_pomerelia_1929
 	}
 }
 
@@ -215790,7 +215790,7 @@ d_tibesti = {
 		holder = 1300031048
 		liege = 0
 		de_jure_liege = k_sao
-		name = w20c_state_san_1901
+		name = w20c_state_d_tibesti_1901
 	}
 	1929.1.1 = {
 		holder = 1200000105
@@ -217023,7 +217023,7 @@ d_wadai = {
 		holder = 1300031082
 		liege = 0
 		de_jure_liege = k_sao
-		name = w20c_state_wad_1901
+		name = w20c_state_d_wadai_1901
 	}
 	1929.1.1 = {
 		holder = 1200003435
@@ -218013,7 +218013,7 @@ d_zanzibar = {
 		holder = 1300000304
 		liege = k_zanj
 		de_jure_liege = k_zanj
-		name = w20c_region_d_zanzibar_1929
+		name = w20c_state_d_zanzibar_1929
 	}
 }
 
@@ -218220,13 +218220,13 @@ e_abyssinia = {
 		holder = 1300000146
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_eth_1901
+		name = w20c_state_e_abyssinia_1901
 	}
 	1929.1.1 = {
 		holder = 1300000246
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_eth_1929
+		name = w20c_state_e_abyssinia_1929
 	}
 }
 
@@ -218274,7 +218274,7 @@ e_anatolia = {
 		holder = 1300000004
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_ott_1901
+		name = w20c_state_e_anatolia_1901
 	}
 	1929.1.1 = {
 		holder = 0
@@ -218444,7 +218444,7 @@ e_carpathia = {
 		holder = 1300000071
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_auh_1901
+		name = w20c_state_e_carpathia_1901
 	}
 	1929.1.1 = {
 		holder = 0
@@ -218510,13 +218510,13 @@ e_france = {
 		holder = 1300000058
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_fra_1901
+		name = w20c_state_e_france_1901
 	}
 	1929.1.1 = {
 		holder = 1300000257
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_fra_1929
+		name = w20c_state_e_france_1929
 	}
 }
 
@@ -218525,13 +218525,13 @@ e_germany = {
 		holder = 1300000193
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_deu_1901
+		name = w20c_state_e_germany_1901
 	}
 	1929.1.1 = {
 		holder = 1300000347
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_deu_1929
+		name = w20c_state_e_germany_1929
 	}
 }
 
@@ -218553,7 +218553,7 @@ e_goryeo = {
 		holder = 1300000090
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_kor_1901
+		name = w20c_state_e_goryeo_1901
 	}
 	1929.1.1 = {
 		holder = 0
@@ -218658,13 +218658,13 @@ e_italy = {
 		holder = 1300000189
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_ita_1901
+		name = w20c_state_e_italy_1901
 	}
 	1929.1.1 = {
 		holder = 1300000189
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_ita_1929
+		name = w20c_state_e_italy_1929
 	}
 }
 
@@ -218673,13 +218673,13 @@ e_japan = {
 		holder = 1300000145
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_jpn_1901
+		name = w20c_state_e_japan_1901
 	}
 	1929.1.1 = {
 		holder = 1300000274
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_jpn_1929
+		name = w20c_state_e_japan_1929
 	}
 }
 
@@ -218992,7 +218992,7 @@ e_mongolia = {
 		holder = 1300031024
 		liege = 0
 		de_jure_liege = h_china
-		name = w20c_state_mng_1929
+		name = w20c_state_e_mongolia_1929
 	}
 }
 
@@ -219014,13 +219014,13 @@ e_nusantara = {
 		holder = 1300000194
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_nld_1901
+		name = w20c_state_e_nusantara_1901
 	}
 	1929.1.1 = {
 		holder = 1300000194
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_nld_1929
+		name = w20c_state_e_nusantara_1929
 	}
 }
 
@@ -219068,13 +219068,13 @@ e_persia = {
 		holder = 1300000151
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_irn_1901
+		name = w20c_state_e_persia_1901
 	}
 	1929.1.1 = {
 		holder = 1300000360
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_irn_1929
+		name = w20c_state_e_persia_1929
 	}
 }
 
@@ -219109,13 +219109,13 @@ e_russia = {
 		holder = 1300000153
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_rus_1901
+		name = w20c_state_e_russia_1901
 	}
 	1929.1.1 = {
 		holder = 1300000326
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_rus_1929
+		name = w20c_state_e_russia_1929
 	}
 }
 
@@ -219176,13 +219176,13 @@ e_spain = {
 		holder = 1300000014
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_esp_1901
+		name = w20c_state_e_spain_1901
 	}
 	1929.1.1 = {
 		holder = 1300000014
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_esp_1929
+		name = w20c_state_e_spain_1929
 	}
 }
 
@@ -219230,13 +219230,13 @@ e_tibet = {
 		holder = 1300031071
 		liege = h_china
 		de_jure_liege = h_china
-		name = w20c_state_tib_1901
+		name = w20c_state_e_tibet_1901
 	}
 	1929.1.1 = {
 		holder = 1300031071
 		liege = 0
 		de_jure_liege = h_china
-		name = w20c_state_tib_1929
+		name = w20c_state_e_tibet_1929
 	}
 }
 
@@ -219401,13 +219401,13 @@ h_china = {
 		holder = 1300000403
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_chn_1901
+		name = w20c_state_h_china_1901
 	}
 	1929.1.1 = {
 		holder = 1300000235
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_chn_1929
+		name = w20c_state_h_china_1929
 	}
 }
 
@@ -219586,7 +219586,7 @@ k_albania = {
 		holder = 1300000206
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_alb_1929
+		name = w20c_state_k_albania_1929
 	}
 }
 
@@ -219631,7 +219631,7 @@ k_anatolia = {
 		holder = 1300000338
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_tur_1929
+		name = w20c_state_k_anatolia_1929
 	}
 }
 
@@ -219714,13 +219714,13 @@ k_arabia = {
 		holder = 1300031016
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_jsh_1901
+		name = w20c_state_k_arabia_1901
 	}
 	1929.1.1 = {
 		holder = 1300000201
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_hjn_1929
+		name = w20c_state_k_arabia_1929
 	}
 }
 
@@ -219789,7 +219789,7 @@ k_austria = {
 		holder = 1300000402
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_aut_1929
+		name = w20c_state_k_austria_1929
 	}
 }
 
@@ -219913,13 +219913,13 @@ k_bavaria = {
 		holder = 1300000156
 		liege = e_germany
 		de_jure_liege = e_germany
-		name = w20c_region_k_bavaria_1901
+		name = w20c_state_k_bavaria_1901
 	}
 	1929.1.1 = {
 		holder = 1300000506
 		liege = e_germany
 		de_jure_liege = e_germany
-		name = w20c_region_k_bavaria_1929
+		name = w20c_state_k_bavaria_1929
 	}
 }
 
@@ -220007,7 +220007,7 @@ k_bohemia = {
 		holder = 1300000188
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_csk_1929
+		name = w20c_state_k_bohemia_1929
 	}
 }
 
@@ -220072,11 +220072,13 @@ k_brunei = {
 		holder = 1300000502
 		liege = e_britannia
 		de_jure_liege = 0
+		name = w20c_state_k_brunei_1901
 	}
 	1929.1.1 = {
 		holder = 1300000205
 		liege = e_britannia
 		de_jure_liege = 0
+		name = w20c_state_k_brunei_1929
 	}
 }
 
@@ -220085,13 +220087,13 @@ k_bulgaria = {
 		holder = 1300000067
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_bgr_1901
+		name = w20c_state_k_bulgaria_1901
 	}
 	1929.1.1 = {
 		holder = 1300000229
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_bgr_1929
+		name = w20c_state_k_bulgaria_1929
 	}
 }
 
@@ -220255,13 +220257,13 @@ k_chenla = {
 		holder = 1300000505
 		liege = e_france
 		de_jure_liege = e_france
-		name = w20c_region_k_chenla_1901
+		name = w20c_state_k_chenla_1901
 	}
 	1929.1.1 = {
 		holder = 1300000369
 		liege = e_france
 		de_jure_liege = e_france
-		name = w20c_region_k_chenla_1929
+		name = w20c_state_k_chenla_1929
 	}
 }
 
@@ -220366,13 +220368,13 @@ k_dacia = {
 		holder = 1300000404
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_rou_1901
+		name = w20c_state_k_dacia_1901
 	}
 	1929.1.1 = {
 		holder = 1300000324
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_rou_1929
+		name = w20c_state_k_dacia_1929
 	}
 }
 
@@ -220452,7 +220454,7 @@ k_darfur = {
 		holder = 1300031011
 		liege = 0
 		de_jure_liege = e_britannia
-		name = w20c_state_dar_1901
+		name = w20c_state_k_darfur_1901
 	}
 	1929.1.1 = {
 		holder = 1200002592
@@ -220497,13 +220499,13 @@ k_denmark = {
 		holder = 1300000043
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_dnk_1901
+		name = w20c_state_k_denmark_1901
 	}
 	1929.1.1 = {
 		holder = 1300000236
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_dnk_1929
+		name = w20c_state_k_denmark_1929
 	}
 }
 
@@ -220570,13 +220572,13 @@ k_egypt = {
 		holder = 1300000001
 		liege = e_britannia
 		de_jure_liege = 0
-		name = w20c_state_egy_1901
+		name = w20c_state_k_egypt_1901
 	}
 	1929.1.1 = {
 		holder = 1300000256
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_egy_1929
+		name = w20c_state_k_egypt_1929
 	}
 }
 
@@ -220631,7 +220633,7 @@ k_esthonia = {
 		holder = 1300000222
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_est_1929
+		name = w20c_state_k_esthonia_1929
 	}
 }
 
@@ -220659,7 +220661,7 @@ k_finland = {
 		holder = 1300000309
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_fin_1929
+		name = w20c_state_k_finland_1929
 	}
 }
 
@@ -220987,7 +220989,7 @@ k_hausaland = {
 		holder = 1300031050
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_sok_1901
+		name = w20c_state_k_hausaland_1901
 	}
 	1929.1.1 = {
 		holder = 1200004548
@@ -221032,13 +221034,13 @@ k_hellas = {
 		holder = 1300000080
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_grc_1901
+		name = w20c_state_k_hellas_1901
 	}
 	1929.1.1 = {
 		holder = 1300000401
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_grc_1929
+		name = w20c_state_k_hellas_1929
 	}
 }
 
@@ -221077,13 +221079,13 @@ k_himalaya = {
 		holder = 1300031037
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_npl_1901
+		name = w20c_state_k_himalaya_1901
 	}
 	1929.1.1 = {
 		holder = 1300031039
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_npl_1929
+		name = w20c_state_k_himalaya_1929
 	}
 }
 
@@ -221157,7 +221159,7 @@ k_hungary = {
 		holder = 1300000328
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_hun_1929
+		name = w20c_state_k_hungary_1929
 	}
 }
 
@@ -221256,7 +221258,7 @@ k_jerusalem = {
 		holder = 1300031043
 		liege = e_britannia
 		de_jure_liege = 0
-		name = w20c_state_pal_1929
+		name = w20c_state_k_jerusalem_1929
 	}
 }
 
@@ -221321,13 +221323,13 @@ k_kabulistan = {
 		holder = 1300000501
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_afg_1901
+		name = w20c_state_k_kabulistan_1901
 	}
 	1929.1.1 = {
 		holder = 1300000213
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_afg_1929
+		name = w20c_state_k_kabulistan_1929
 	}
 }
 
@@ -221351,7 +221353,7 @@ k_kanem = {
 		holder = 1300031005
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_brn_1901
+		name = w20c_state_k_kanem_1901
 	}
 	1929.1.1 = {
 		holder = 1200004031
@@ -221379,13 +221381,13 @@ k_karnata = {
 		holder = 1300000317
 		liege = e_britannia
 		de_jure_liege = e_britannia
-		name = w20c_region_k_karnata_1901
+		name = w20c_state_k_karnata_1901
 	}
 	1929.1.1 = {
 		holder = 1300000317
 		liege = e_britannia
 		de_jure_liege = e_britannia
-		name = w20c_region_k_karnata_1929
+		name = w20c_state_k_karnata_1929
 	}
 }
 
@@ -221394,13 +221396,13 @@ k_kashmir = {
 		holder = 1300000503
 		liege = e_britannia
 		de_jure_liege = e_britannia
-		name = w20c_region_k_kashmir_1901
+		name = w20c_state_k_kashmir_1901
 	}
 	1929.1.1 = {
 		holder = 1300000316
 		liege = e_britannia
 		de_jure_liege = e_britannia
-		name = w20c_region_k_kashmir_1929
+		name = w20c_state_k_kashmir_1929
 	}
 }
 
@@ -221529,7 +221531,7 @@ k_krete = {
 		holder = 1300031010
 		liege = 0
 		de_jure_liege = e_anatolia
-		name = w20c_state_crt_1901
+		name = w20c_state_k_krete_1901
 	}
 	1929.1.1 = {
 		holder = 0
@@ -221588,11 +221590,13 @@ k_lhomon = {
 		holder = 1300000439
 		liege = e_france
 		de_jure_liege = e_france
+		name = w20c_state_k_lhomon_1901
 	}
 	1929.1.1 = {
 		holder = 1300000368
 		liege = e_france
 		de_jure_liege = e_france
+		name = w20c_state_k_lhomon_1929
 	}
 }
 
@@ -221652,7 +221656,7 @@ k_lithuania = {
 		holder = 1300000216
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_ltu_1929
+		name = w20c_state_k_lithuania_1929
 	}
 }
 
@@ -221681,7 +221685,7 @@ k_livonia = {
 		holder = 1300000267
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_lva_1929
+		name = w20c_state_k_livonia_1929
 	}
 }
 
@@ -221690,13 +221694,13 @@ k_lotharingia = {
 		holder = 1300000130
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_bel_1901
+		name = w20c_state_k_lotharingia_1901
 	}
 	1929.1.1 = {
 		holder = 1300000208
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_bel_1929
+		name = w20c_state_k_lotharingia_1929
 	}
 }
 
@@ -221705,13 +221709,13 @@ k_lusung = {
 		holder = 1300031078
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_usa_1901
+		name = w20c_state_k_lusung_1901
 	}
 	1929.1.1 = {
 		holder = 1300031079
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_usa_1929
+		name = w20c_state_k_lusung_1929
 	}
 }
 
@@ -221735,13 +221739,13 @@ k_maghreb = {
 		holder = 1300000002
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_mar_1901
+		name = w20c_state_k_maghreb_1901
 	}
 	1929.1.1 = {
 		holder = 1300000334
 		liege = e_france
 		de_jure_liege = e_france
-		name = w20c_region_k_maghreb_1929
+		name = w20c_state_k_maghreb_1929
 	}
 }
 
@@ -221926,7 +221930,7 @@ k_mesopotamia = {
 		holder = 1300000252
 		liege = e_britannia
 		de_jure_liege = 0
-		name = w20c_state_irq_1929
+		name = w20c_state_k_mesopotamia_1929
 	}
 }
 
@@ -222046,13 +222050,13 @@ k_norway = {
 		holder = 1300000155
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_nor_1901
+		name = w20c_state_k_norway_1901
 	}
 	1929.1.1 = {
 		holder = 1300000269
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_nor_1929
+		name = w20c_state_k_norway_1929
 	}
 }
 
@@ -222295,7 +222299,7 @@ k_poland = {
 		holder = 1300000280
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_pol_1929
+		name = w20c_state_k_poland_1929
 	}
 }
 
@@ -222348,13 +222352,13 @@ k_portugal = {
 		holder = 1300000040
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_prt_1901
+		name = w20c_state_k_portugal_1901
 	}
 	1929.1.1 = {
 		holder = 1300000342
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_prt_1929
+		name = w20c_state_k_portugal_1929
 	}
 }
 
@@ -222638,13 +222642,13 @@ k_serbia = {
 		holder = 1300000010
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_srb_1901
+		name = w20c_state_k_serbia_1901
 	}
 	1929.1.1 = {
 		holder = 1300000209
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_yug_1929
+		name = w20c_state_k_serbia_1929
 	}
 }
 
@@ -222683,13 +222687,13 @@ k_siam = {
 		holder = 1300000044
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_sia_1901
+		name = w20c_state_k_siam_1901
 	}
 	1929.1.1 = {
 		holder = 1300000355
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_sia_1929
+		name = w20c_state_k_siam_1929
 	}
 }
 
@@ -222818,11 +222822,13 @@ k_swabia = {
 		holder = 1300000196
 		liege = e_germany
 		de_jure_liege = 0
+		name = w20c_state_k_swabia_1901
 	}
 	1929.1.1 = {
 		holder = 1300000507
 		liege = e_germany
 		de_jure_liege = 0
+		name = w20c_state_k_swabia_1929
 	}
 }
 
@@ -222831,13 +222837,13 @@ k_sweden = {
 		holder = 1300000155
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_swe_1901
+		name = w20c_state_k_sweden_1901
 	}
 	1929.1.1 = {
 		holder = 1300000265
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_swe_1929
+		name = w20c_state_k_sweden_1929
 	}
 }
 
@@ -222846,13 +222852,13 @@ k_switzerland = {
 		holder = 1300000066
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_che_1901
+		name = w20c_state_k_switzerland_1901
 	}
 	1929.1.1 = {
 		holder = 1300000500
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_che_1929
+		name = w20c_state_k_switzerland_1929
 	}
 }
 
@@ -222882,7 +222888,7 @@ k_syria = {
 		holder = 1300031067
 		liege = e_france
 		de_jure_liege = 0
-		name = w20c_state_syr_1929
+		name = w20c_state_k_syria_1929
 	}
 }
 
@@ -223019,7 +223025,7 @@ k_transoxiana = {
 		holder = 1300031009
 		liege = e_russia
 		de_jure_liege = 0
-		name = w20c_state_buk_1901
+		name = w20c_state_k_transoxiana_1901
 	}
 	1929.1.1 = {
 		holder = 1200002516
@@ -223109,7 +223115,7 @@ k_tuva = {
 		holder = 1300031077
 		liege = 0
 		de_jure_liege = e_yongliang
-		name = w20c_state_tuv_1929
+		name = w20c_state_k_tuva_1929
 	}
 }
 
@@ -223163,13 +223169,13 @@ k_viet = {
 		holder = 1300000504
 		liege = e_france
 		de_jure_liege = e_france
-		name = w20c_region_k_viet_1901
+		name = w20c_state_k_viet_1901
 	}
 	1929.1.1 = {
 		holder = 1300000225
 		liege = e_france
 		de_jure_liege = e_france
-		name = w20c_region_k_viet_1929
+		name = w20c_state_k_viet_1929
 	}
 }
 
@@ -223328,7 +223334,7 @@ k_yemen = {
 		holder = 1300000396
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_yem_1929
+		name = w20c_state_k_yemen_1929
 	}
 }
 
@@ -223430,7 +223436,7 @@ d_w20c_saar = {
 		holder = 1300031046
 		liege = 0
 		de_jure_liege = k_east_francia
-		name = w20c_state_saa_1929
+		name = w20c_state_d_w20c_saar_1929
 	}
 }
 
@@ -223444,7 +223450,7 @@ d_w20c_asir = {
 		holder = 1300031001
 		liege = 0
 		de_jure_liege = k_yemen
-		name = w20c_state_asr_1929
+		name = w20c_state_d_w20c_asir_1929
 	}
 }
 
@@ -223453,13 +223459,13 @@ d_w20c_kuwait = {
 		holder = 1300031018
 		liege = 0
 		de_jure_liege = k_mesopotamia
-		name = w20c_state_kwt_1901
+		name = w20c_state_d_w20c_kuwait_1901
 	}
 	1929.1.1 = {
 		holder = 1300031019
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_kwt_1929
+		name = w20c_state_d_w20c_kuwait_1929
 	}
 }
 
@@ -223468,13 +223474,13 @@ d_w20c_qatar = {
 		holder = 1300031044
 		liege = 0
 		de_jure_liege = k_mesopotamia
-		name = w20c_state_qat_1901
+		name = w20c_state_d_w20c_qatar_1901
 	}
 	1929.1.1 = {
 		holder = 1300031045
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_qat_1929
+		name = w20c_state_d_w20c_qatar_1929
 	}
 }
 
@@ -223483,12 +223489,12 @@ d_w20c_trucial = {
 		holder = 1300031074
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_tru_1901
+		name = w20c_state_d_w20c_trucial_1901
 	}
 	1929.1.1 = {
 		holder = 1300031075
 		liege = 0
 		de_jure_liege = 0
-		name = w20c_state_tru_1929
+		name = w20c_state_d_w20c_trucial_1929
 	}
 }

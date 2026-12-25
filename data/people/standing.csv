@@ -1,0 +1,159 @@
+dynasty,label,splendor_1901,renown_1901,legacies_1901,splendor_1929,renown_1929,legacies_1929,reason
+803,Welf (Queen Victoria's birth house),8,400,kin_legacy_1 kin_legacy_2 kin_legacy_3 glory_legacy_1,,,,The grandmother of Europe married nine children into its courts
+1054,"Wettin (Britain, Belgium, Bulgaria, Saxony)",8,400,glory_legacy_1 glory_legacy_2 kin_legacy_1,9,450,glory_legacy_1 glory_legacy_2 glory_legacy_3 kin_legacy_1 law_legacy_1,"Crowns from London to Sofia, and Windsor at the head of an empire by 1929"
+224,"Oldenburg (Denmark, Norway, Greece)",7,350,kin_legacy_1 kin_legacy_2 kin_legacy_3,7,350,kin_legacy_1 kin_legacy_2 kin_legacy_3,Christian IX was called the father-in-law of Europe
+1300011004,Bernadotte,5,250,warfare_legacy_1 law_legacy_1,6,300,warfare_legacy_1 law_legacy_1 law_legacy_2,"Founded by a marshal of France, then a century of peace and good government"
+12476,Hohenzollern (Prussia and Romania),8,400,warfare_legacy_1 warfare_legacy_2 warfare_legacy_3 glory_legacy_1,7,140,warfare_legacy_1 warfare_legacy_2 warfare_legacy_3 glory_legacy_1,Soldier kings. The Prussian line fell in 1918 and the Romanian line reigns on
+664,Habsburg,9,450,kin_legacy_1 kin_legacy_2 kin_legacy_3 glory_legacy_1 glory_legacy_2,8,160,kin_legacy_1 kin_legacy_2 kin_legacy_3 glory_legacy_1 glory_legacy_2,"Let others wage war, happy Austria marries. In exile since 1918"
+416,Wittelsbach,7,350,erudition_legacy_1 erudition_legacy_2 erudition_legacy_3,6,120,erudition_legacy_1 erudition_legacy_2 erudition_legacy_3,"Seven centuries in Bavaria and a passion for music, art and castles"
+329,Bourbon,8,400,glory_legacy_1 glory_legacy_2 glory_legacy_3,8,400,glory_legacy_1 glory_legacy_2 glory_legacy_3,"Kings of France, Spain, Naples and Parma"
+1300011009,Braganza,7,350,erudition_legacy_1 law_legacy_1,6,120,erudition_legacy_1 law_legacy_1,Portugal and once Brazil. In exile since 1910
+263,Nassau (Netherlands and Luxembourg),7,350,law_legacy_1 law_legacy_2 law_legacy_3,7,350,law_legacy_1 law_legacy_2 law_legacy_3,Steady rulers and very careful with money
+13016,Grimaldi,5,250,guile_legacy_1 guile_legacy_2 law_legacy_1,5,250,guile_legacy_1 guile_legacy_2 law_legacy_1,Took Monaco disguised as monks and live off a casino
+100397,Romanov,8,400,warfare_legacy_1 warfare_legacy_2 guile_legacy_1 glory_legacy_1,7,140,warfare_legacy_1 warfare_legacy_2 guile_legacy_1 glory_legacy_1,"Three centuries of autocracy, ended in 1917"
+japanese_yamato,Imperial House of Japan,9,450,erudition_legacy_1 erudition_legacy_2 glory_legacy_1 glory_legacy_2,9,450,erudition_legacy_1 erudition_legacy_2 glory_legacy_1 glory_legacy_2 warfare_legacy_1,"An unbroken line in the national faith, now with a modern army"
+korean_i_jeonju,Yi of Jeonju,7,350,erudition_legacy_1 erudition_legacy_2,5,100,erudition_legacy_1 erudition_legacy_2,"Five centuries of Confucian kings, annexed by Japan in 1910"
+1300011016,Aisin-Gioro,8,400,warfare_legacy_1 warfare_legacy_2 glory_legacy_1,6,120,warfare_legacy_1 warfare_legacy_2 glory_legacy_1,"The Qing conquerors, out of the Forbidden City since 1924"
+1300011017,Muhammad Ali,5,250,law_legacy_1 law_legacy_2 warfare_legacy_1,6,300,law_legacy_1 law_legacy_2 warfare_legacy_1,Builders of modern Egypt
+7296,"Hashimid (Mecca, Iraq, Transjordan, Morocco)",6,300,erudition_legacy_1 erudition_legacy_2,7,350,erudition_legacy_1 erudition_legacy_2 glory_legacy_1 warfare_legacy_1,"Descent from the Prophet, then the Arab Revolt and new crowns"
+7,Osman,9,450,warfare_legacy_1 warfare_legacy_2 warfare_legacy_3 erudition_legacy_1 erudition_legacy_2 guile_legacy_1,8,160,warfare_legacy_1 warfare_legacy_2 warfare_legacy_3 erudition_legacy_1 erudition_legacy_2 guile_legacy_1,Six centuries of sultans and caliphs. In exile since 1924
+1300011020,Qajar,5,250,kin_legacy_1 erudition_legacy_1,4,80,kin_legacy_1 erudition_legacy_1,"A very large family, deposed in 1925"
+7246,Solomonic,8,400,erudition_legacy_1 erudition_legacy_2 blood_legacy_1 warfare_legacy_1,8,400,erudition_legacy_1 erudition_legacy_2 blood_legacy_1 warfare_legacy_1,"Descent from Solomon and Sheba, and the victory at Adwa"
+1300011023,Chakri,6,300,law_legacy_1 law_legacy_2 glory_legacy_1,6,300,law_legacy_1 law_legacy_2 glory_legacy_1,Kept Siam free by reform and diplomacy
+1300011024,Obrenović,4,200,guile_legacy_1,,,,A feud with the Karađorđevići that ends in blood
+1300011025,Karađorđević,3,60,warfare_legacy_1,5,250,warfare_legacy_1 warfare_legacy_2 law_legacy_1,From exile to the crown of the South Slavs
+1300011028,Al Saud,3,60,warfare_legacy_1,5,250,warfare_legacy_1 warfare_legacy_2 warfare_legacy_3 erudition_legacy_1,From guests in Kuwait to masters of Arabia
+1300011029,Barakzai,5,250,warfare_legacy_1 guile_legacy_1,5,250,warfare_legacy_1 guile_legacy_1,Survivors of two wars with Britain and many with each other
+12326,Wadiyar,6,300,erudition_legacy_1 law_legacy_1 law_legacy_2,6,300,erudition_legacy_1 law_legacy_1 law_legacy_2 law_legacy_3,"Mysore, the model state"
+1300011031,Asaf Jahi,5,250,law_legacy_1 law_legacy_2,6,300,law_legacy_1 law_legacy_2 law_legacy_3,The Nizams of Hyderabad. In 1929 the richest man in the world
+punjabi_dogra_dynasty,Dogra,4,200,warfare_legacy_1 guile_legacy_1,5,250,warfare_legacy_1 guile_legacy_1,Bought Kashmir after a well-chosen neutrality
+1300011033,Tupou,4,200,erudition_legacy_1 kin_legacy_1,5,250,erudition_legacy_1 kin_legacy_1,The oldest line in the Pacific and never colonised
+1300011034,Bolkiah,5,250,kin_legacy_1,5,250,kin_legacy_1,"Five centuries in Brunei, by now short of land and money"
+1300011035,Oudong,4,200,erudition_legacy_1,5,250,erudition_legacy_1,Kings of Cambodia under French protection
+1300011036,Khun Lo,5,250,erudition_legacy_1,5,250,erudition_legacy_1,A thousand years at Luang Prabang by their own account
+1300011044,Nguyễn,5,250,erudition_legacy_1 erudition_legacy_2,4,200,erudition_legacy_1 erudition_legacy_2,Emperors of Annam in a French cage
+1300011045,Yehe Nara,5,250,guile_legacy_1 guile_legacy_2 guile_legacy_3,,,,The clan of the Empress Dowager
+12446,Württemberg,6,300,law_legacy_1 kin_legacy_1,5,100,law_legacy_1 kin_legacy_1,Well-liked kings who went quietly
+1300011049,Liechtenstein,5,250,erudition_legacy_1 law_legacy_1,5,250,erudition_legacy_1 law_legacy_1,Great collectors with a small country
+240,Savoy,7,350,warfare_legacy_1 warfare_legacy_2 glory_legacy_1 glory_legacy_2,7,350,warfare_legacy_1 warfare_legacy_2 glory_legacy_1 glory_legacy_2,From Alpine counts to kings of a united Italy
+1300011052,Temenggong of Johor,4,200,law_legacy_1 glory_legacy_1,5,250,law_legacy_1 glory_legacy_1,Sultans at home in London society
+576,Rassid,4,200,erudition_legacy_1 erudition_legacy_2 warfare_legacy_1,5,250,erudition_legacy_1 erudition_legacy_2 warfare_legacy_1,Zaydi imams who fought the Ottomans to a draw
+1300011054,Al Bu Said,5,250,law_legacy_1 glory_legacy_1,4,200,law_legacy_1 glory_legacy_1,A seafaring empire split between Muscat and Zanzibar
+7198,Hesse and Battenberg,6,300,kin_legacy_1 kin_legacy_2 erudition_legacy_1,5,250,kin_legacy_1 kin_legacy_2 erudition_legacy_1,"Small thrones, great marriages"
+7138,Hohenlohe,4,200,law_legacy_1 glory_legacy_1,4,200,law_legacy_1 glory_legacy_1,Princes who gave Germany a chancellor
+12462,Lippe,4,200,law_legacy_1,3,60,law_legacy_1,A small principality with a long lawsuit
+7125,Waldeck,4,200,kin_legacy_1,,,,A small house with two royal daughters
+101893,Mecklenburg,5,250,warfare_legacy_1,,,,Slavic princes since the twelfth century
+1300011021,Pahlavi,,,,4,200,warfare_legacy_1 guile_legacy_1,A Cossack officer who took the Peacock Throne
+1300011051,Zogu,,,,3,150,guile_legacy_1 kin_legacy_1,A chieftain who crowned himself
+1300031023,Petrović-Njegoš,5,250,warfare_legacy_1 warfare_legacy_2 kin_legacy_1 kin_legacy_2,4,80,warfare_legacy_1 warfare_legacy_2 kin_legacy_1 kin_legacy_2,Mountain warriors with daughters in Rome and St Petersburg
+japanese_fujiwara,Fujiwara,8,400,guile_legacy_1 guile_legacy_2 kin_legacy_1 kin_legacy_2,7,350,guile_legacy_1 guile_legacy_2 kin_legacy_1 kin_legacy_2,A thousand years of regents and empresses
+japanese_taira_kanmu,Taira,5,250,warfare_legacy_1,5,250,warfare_legacy_1,"An old warrior name, borne by the victor of Tsushima"
+japanese_minamoto_uda,Minamoto,5,250,warfare_legacy_1 warfare_legacy_2,,,,"An old warrior name, claimed by the Nogi"
+1029055,Idrisid,5,250,erudition_legacy_1 erudition_legacy_2,5,250,erudition_legacy_1 erudition_legacy_2 warfare_legacy_1,The Senussi lodges and the emirs of Asir
+1300031002,Al Khalifa,4,200,guile_legacy_1,4,200,guile_legacy_1,Two centuries in Bahrain
+1300031007,Wangchuck,3,150,erudition_legacy_1,4,200,erudition_legacy_1 law_legacy_1,From governors of Trongsa to kings
+1300031018,Al Sabah,3,150,guile_legacy_1 law_legacy_1,4,200,guile_legacy_1 law_legacy_1,Played Turks and British against each other
+1300031036,Rana,5,250,guile_legacy_1 guile_legacy_2 guile_legacy_3,5,250,guile_legacy_1 guile_legacy_2 guile_legacy_3,Hereditary prime ministers after a massacre
+1300031037,Shah of Nepal,5,250,warfare_legacy_1,5,250,warfare_legacy_1,"Unifiers of Nepal, kept in the palace"
+1300031044,Al Thani,3,150,warfare_legacy_1,3,150,warfare_legacy_1,Beat a Turkish column in 1893
+1300031074,Al Nahyan,3,150,guile_legacy_1,3,150,guile_legacy_1,"Zayed the Great, then thirty years of murders"
+1300031073,Al Qasimi,4,200,warfare_legacy_1,4,200,warfare_legacy_1,Once the terror of the Gulf
+1300031050,Dan Fodio,6,300,erudition_legacy_1 erudition_legacy_2 warfare_legacy_1,,,,Scholars who founded an empire in the Sudan
+105802,Khön of Sakya,5,250,erudition_legacy_1 erudition_legacy_2 erudition_legacy_3,5,250,erudition_legacy_1 erudition_legacy_2 erudition_legacy_3,Nine centuries of learned lamas
+589,Fatimid (Aga Khan),6,300,erudition_legacy_1 law_legacy_1,6,300,erudition_legacy_1 law_legacy_1 glory_legacy_1,"Imams of the Ismailis, at home on the turf"
+1300031016,Al Rashid,5,250,warfare_legacy_1 warfare_legacy_2,,,,Masters of the Nejd until Ibn Saud returned
+1300032178,Husainid of Tunis,4,200,law_legacy_1,,,,Beys under a French resident
+1300032197,Gaekwad,5,250,law_legacy_1 law_legacy_2 erudition_legacy_1,5,250,law_legacy_1 law_legacy_2 erudition_legacy_1,Free schools and railways in Baroda
+1044388,Rathore,5,250,warfare_legacy_1 warfare_legacy_2,5,250,warfare_legacy_1 warfare_legacy_2,Bikaner's camel corps and a seat at Versailles
+1300032200,Bhopal,4,200,law_legacy_1 erudition_legacy_1,4,200,law_legacy_1 erudition_legacy_1,Four generations of ruling begums
+1300032206,Konbaung,5,100,warfare_legacy_1,,,,"The last king of Burma, exiled to Ratnagiri"
+1300032216,Mataram,5,250,erudition_legacy_1 kin_legacy_1,5,250,erudition_legacy_1 kin_legacy_1,Courtly splendour under the Dutch
+1300032188,Nyiginya,4,200,guile_legacy_1,4,200,guile_legacy_1,Kings of Rwanda and a deadly court
+1300032270,Dlamini,,,,4,200,kin_legacy_1 erudition_legacy_1,Went to London to plead for his land
+akandyn005,Oyoko,5,100,warfare_legacy_1 warfare_legacy_2,4,80,warfare_legacy_1 warfare_legacy_2,The Golden Stool of Asante
+edodyn002,Benin,4,80,erudition_legacy_1,,,,Bronzes carried off to London in 1897
+1300032016,Bonaparte,7,140,warfare_legacy_1 warfare_legacy_2 warfare_legacy_3 warfare_legacy_4 glory_legacy_1,,,,A name that still wins votes in France
+1300032009,Rothschild,6,300,law_legacy_1 law_legacy_2 law_legacy_3 kin_legacy_1 kin_legacy_2 guile_legacy_1,,,,"Five arrows, one bank, many cousins"
+1300032023,Krupp,5,250,law_legacy_1 law_legacy_2 law_legacy_3 warfare_legacy_1,5,250,law_legacy_1 law_legacy_2 law_legacy_3 warfare_legacy_1,The armoury of the Reich
+1300032204,Tata,4,200,law_legacy_1 law_legacy_2 law_legacy_3,,,,"Mills, steel and a great hotel"
+1300032108,Agnelli,,,,4,200,law_legacy_1 law_legacy_2,Fiat and Juventus
+1300032008,Harmsworth,3,150,guile_legacy_1,,,,The Daily Mail makes and breaks ministers
+1300032081,Aitken,,,,4,200,guile_legacy_1 law_legacy_1,The Express and a taste for intrigue
+1300032080,Zaharoff,3,150,guile_legacy_1 guile_legacy_2,4,200,guile_legacy_1 guile_legacy_2 law_legacy_1,Sold submarines to both sides
+1300000174,Cecil,6,300,guile_legacy_1 guile_legacy_2 law_legacy_1 law_legacy_2,5,250,guile_legacy_1 guile_legacy_2 law_legacy_1 law_legacy_2,Burghley's heirs. Three times prime minister
+1300000394,Churchill,4,200,warfare_legacy_1 glory_legacy_1,5,250,warfare_legacy_1 glory_legacy_1 erudition_legacy_1,"Heirs of Marlborough, with a gift for words"
+4041,FitzGerald (Lansdowne),5,250,law_legacy_1 glory_legacy_1,,,,Viceroys and foreign secretaries
+3134,Stewart (FitzRoy),5,250,glory_legacy_1,5,250,glory_legacy_1 law_legacy_1,A royal line on the wrong side of the blanket
+3128,Campbell,5,250,warfare_legacy_1 law_legacy_1,,,,Clan Campbell and the dukes of Argyll
+1300011067,Cavendish-Bentinck,4,200,law_legacy_1,4,200,law_legacy_1,Dukes of Portland
+1300011066,Bowes-Lyon,,,,4,200,kin_legacy_1,Glamis Castle and a future queen
+1300011065,Lascelles,3,150,law_legacy_1,4,200,law_legacy_1 kin_legacy_1,"Harewood, and a daughter of the King"
+1300011060,Duff,4,200,law_legacy_1,3,150,law_legacy_1,A dukedom by marriage
+1300019236,Stanhope,3,150,glory_legacy_1,4,200,glory_legacy_1,Statesmen and letter writers
+1300000081,Curzon,4,200,glory_legacy_1 erudition_legacy_1,,,,A most superior person
+1300000022,Balfour,4,200,erudition_legacy_1 law_legacy_1,4,200,erudition_legacy_1 law_legacy_1,Philosophy and politics
+1300011039,Chamberlain,4,200,law_legacy_1 law_legacy_2,4,200,law_legacy_1 law_legacy_2,From screws in Birmingham to the Cabinet
+1300000373,Baldwin,,,,3,150,law_legacy_1 kin_legacy_1,Ironmasters with Kipling for a cousin
+1300000240,Lloyd George,3,150,guile_legacy_1 glory_legacy_1,4,200,guile_legacy_1 glory_legacy_1,The Welsh wizard
+1300032005,Kitchener,4,200,warfare_legacy_1 warfare_legacy_2,,,,Khartoum and a stern moustache
+1300032173,Baring,4,200,law_legacy_1 law_legacy_2,,,,Bankers and proconsuls
+1300000041,Rhodes,4,200,law_legacy_1 law_legacy_2,,,,Diamonds and a country with his name
+1300000072,Lugard,3,150,warfare_legacy_1,4,200,law_legacy_1 warfare_legacy_1,Ruled through emirs and wrote the book on it
+1300032213,Brooke,4,200,law_legacy_1 warfare_legacy_1,,,,White Rajahs of Sarawak
+1300032194,Smuts,3,150,warfare_legacy_1 erudition_legacy_1,4,200,warfare_legacy_1 erudition_legacy_1,Boer general and imperial statesman
+1300000161,Kruger,4,80,warfare_legacy_1 erudition_legacy_1,,,,Oom Paul in exile
+1300000033,Bülow,5,250,glory_legacy_1 glory_legacy_2,,,,"Generals, musicians and a chancellor"
+1300032019,Schlieffen,4,200,warfare_legacy_1 warfare_legacy_2,,,,A plan for every railway
+1300032018,Tirpitz,3,150,warfare_legacy_1 law_legacy_1,3,150,warfare_legacy_1,The father of the fleet
+1300000347,Hindenburg,,,,5,250,warfare_legacy_1 warfare_legacy_2 glory_legacy_1,The wooden titan
+1300000248,Ludendorff,,,,3,150,warfare_legacy_1 warfare_legacy_2,A great staff officer and a bad loser
+1300000068,Zeppelin,3,150,erudition_legacy_1 law_legacy_1,,,,The count and his airships
+1300000254,Foch,,,,5,250,warfare_legacy_1 warfare_legacy_2 glory_legacy_1,"Marshal of France, Britain and Poland"
+1300000294,Joffre,,,,4,200,warfare_legacy_1 glory_legacy_1,The victor of the Marne
+1300000350,Pétain,,,,4,200,warfare_legacy_1 glory_legacy_1,The victor of Verdun
+1300000082,Clemenceau,3,150,guile_legacy_1,4,200,guile_legacy_1 glory_legacy_1,The Tiger
+1300000119,Piłsudski,,,,5,250,warfare_legacy_1 warfare_legacy_2 guile_legacy_1,Won a state back and then took it over
+1300032048,Mannerheim,3,150,warfare_legacy_1,4,200,warfare_legacy_1 warfare_legacy_2,A Swedish-Finnish noble house at the head of an army
+1300000338,Kemal,,,,6,300,warfare_legacy_1 warfare_legacy_2 glory_legacy_1 law_legacy_1,Saved a country and remade it
+1300000226,Mussolini,,,,4,200,guile_legacy_1 glory_legacy_1,The Duce
+1300000295,Jughashvili,,,,4,200,guile_legacy_1 guile_legacy_2 guile_legacy_3,Everyone is afraid of him
+1300000311,Bronstein,,,,3,60,warfare_legacy_1 guile_legacy_1,Built the Red Army and lost the party
+1300032087,Hitler,,,,3,150,guile_legacy_1,"Known since the beer hall putsch, twelve seats in the Reichstag"
+1300000325,Primo de Rivera,3,150,warfare_legacy_1,4,200,warfare_legacy_1 law_legacy_1,Generals of Jerez and a dictator
+1300032109,Franco,,,,3,150,warfare_legacy_1,The youngest general in Europe
+1300000122,Tisza,4,200,law_legacy_1 law_legacy_2,,,,Calvinist gentry who run Hungary
+1300000328,Horthy,,,,4,200,warfare_legacy_1,An admiral without a sea
+1300032097,Starhemberg,,,,4,200,warfare_legacy_1 warfare_legacy_2,A defender of Vienna in the family and a private army
+1300032073,Brătianu,4,200,law_legacy_1 kin_legacy_1,,,,Romania's other dynasty
+1300000245,Venizelos,3,150,guile_legacy_1,4,200,guile_legacy_1 glory_legacy_1,Made Greece twice as large
+1300000188,Masaryk,3,150,erudition_legacy_1,4,200,erudition_legacy_1 erudition_legacy_2,The philosopher president
+100393,Tolstoy,6,300,erudition_legacy_1 erudition_legacy_2 erudition_legacy_3,,,,"Two tsars in Russia, people said, and one of them writes"
+705,Rurikid (Kropotkin),5,100,erudition_legacy_1,,,,A prince of the oldest line who wants no princes
+1300000088,Verdi,4,200,erudition_legacy_1 erudition_legacy_2,,,,The voice of Italy
+1300000178,Kipling,4,200,erudition_legacy_1,4,200,erudition_legacy_1,The bard of the empire
+1300000207,Einstein,,,,5,250,erudition_legacy_1 erudition_legacy_2 erudition_legacy_3,Rewrote the laws of nature
+1300000138,Skłodowski,3,150,erudition_legacy_1,5,250,erudition_legacy_1 erudition_legacy_2 erudition_legacy_3,Two Nobel prizes
+1300000183,Freud,3,150,erudition_legacy_1,4,200,erudition_legacy_1 erudition_legacy_2,Looked where nobody wished to look
+1300000142,Planck,3,150,erudition_legacy_1,4,200,erudition_legacy_1 erudition_legacy_2,Started with one constant
+1300032107,Pacelli,,,,4,200,erudition_legacy_1 law_legacy_1,Lawyers to the popes
+1300000354,Ratti,,,,4,200,erudition_legacy_1 law_legacy_1,A librarian on the throne of Peter
+1300000168,Pecci,5,250,erudition_legacy_1 erudition_legacy_2,,,,"Leo XIII, the pope of the workers"
+1300000136,Gandhi,3,150,erudition_legacy_1,5,250,erudition_legacy_1 erudition_legacy_2 glory_legacy_1,The Mahatma
+1300011038,Nehru,3,150,law_legacy_1,4,200,law_legacy_1 erudition_legacy_1,Lawyers of Allahabad who burned their Savile Row suits
+1300000357,Tagore,4,200,erudition_legacy_1 erudition_legacy_2,5,250,erudition_legacy_1 erudition_legacy_2 erudition_legacy_3,"Poets, painters and a Nobel prize"
+1300000336,Jinnah,,,,3,150,law_legacy_1,The best barrister in Bombay
+1300000132,Li of Hefei,5,250,law_legacy_1 law_legacy_2 warfare_legacy_1,,,,Built the Northern Fleet and signed the treaties
+1300000200,Yuan,3,150,warfare_legacy_1 guile_legacy_1,,,,A new army and a long view
+1300011043,Sun,3,150,glory_legacy_1,6,300,glory_legacy_1 glory_legacy_2,The father of the Republic
+1300011040,Soong,3,150,law_legacy_1,5,250,law_legacy_1 law_legacy_2 kin_legacy_1,"Bibles, noodles and revolution, then one daughter who loved money, one who loved power and one who loved China"
+1300000235,Chiang,,,,4,200,warfare_legacy_1 guile_legacy_1,The Northern Expedition
+1300000398,Zhang of Haicheng,3,150,warfare_legacy_1,4,200,warfare_legacy_1 warfare_legacy_2,The Old Marshal and the Young Marshal
+1300000198,Yamagata,4,200,warfare_legacy_1 warfare_legacy_2,,,,Father of the Japanese army
+1300000105,Itō,4,200,law_legacy_1 law_legacy_2,,,,Wrote the Meiji constitution
+1300032234,Ōyama,4,200,warfare_legacy_1,,,,Satsuma guns
+1300032233,Ōkuma,4,200,law_legacy_1 erudition_legacy_1,,,,"A party, a university and one leg"
+1300032240,Shibusawa,4,200,law_legacy_1 law_legacy_2,4,200,law_legacy_1 law_legacy_2,Five hundred companies and a copy of the Analects
+1300031078,MacArthur,3,150,warfare_legacy_1,,,,"Governs the Philippines, with a son at West Point"
+1300031079,Stimson,,,,3,150,law_legacy_1,A New York lawyer in Manila
+1300000390,Wang,,,,3,150,erudition_legacy_1 guile_legacy_1,The other heir of Sun Yat-sen

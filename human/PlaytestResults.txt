@@ -1,4 +1,8 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.35  |  24 December 2026
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.36  |  24 December 2026
+@@RESULTS@@
+
+Previous checkpoint
+THE WARS OF THE 20TH CENTURY  |  0.1.35  |  24 December 2026
 All 49 CK3 checks in the project README passed on this build. Each ran in
 its own disposable campaign without graphics.
 
@@ -12,7 +16,7 @@ Not checked: clicking through windows, closing Westminster with Escape,
 and saving and reloading a campaign played by hand. The fix for fathers'
 names after rulers was checked in the files and not on screen.
 
-Previous checkpoint
+Before that
 THE WARS OF THE 20TH CENTURY  |  0.1.34  |  24 December 2026
 All 49 CK3 checks in the project README passed on this build. Each ran in
 its own disposable campaign without graphics. One of them, a debate check,

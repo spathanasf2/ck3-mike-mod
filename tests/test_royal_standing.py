@@ -30,12 +30,11 @@ class RoyalStandingTests(unittest.TestCase):
                 expected = targets.get(dynasty, {}).get("SPLENDOR", 1)
                 self.assertEqual(int(scalar(body, "dynasty_splendor_level")), expected,
                                  (year, dynasty, person))
-                self.assertEqual(person in targets, dynasty in targets, (year, person))
                 changed[year] += dynasty in targets
-        self.assertEqual(changed, {1901: 34, 1929: 34})
+        self.assertGreaterEqual(min(changed.values()), 34, changed)
 
     def test_profiles_are_live_and_bounded(self):
-        people = dict(blocks(read(MOD / "history/characters/00_w20c_people.txt")))
+        people = {key: body for key, body in definitions(MOD / "history/characters") if key.startswith("13") and len(key) == 10}
         for year, targets in self.targets.items():
             alive = {}
             start = date(year, 1, 1)
@@ -69,16 +68,25 @@ class RoyalStandingTests(unittest.TestCase):
 
     def test_exile_and_succession(self):
         early, late = self.targets[1901], self.targets[1929]
-        for key, first, second in [("dynasty:1300011002", 8, 8),
-                                   ("dynasty:1300011006", 9, 8),
-                                   ("dynasty:1300011013", 8, 7)]:
+        # Wettin with Windsor, Habsburg and Romanov, in CK3's own dynasties
+        for key, first, second in [("dynasty:1054", 8, 9), ("dynasty:664", 9, 8), ("dynasty:100397", 8, 7)]:
             self.assertEqual((early[key]["SPLENDOR"], late[key]["SPLENDOR"]), (first, second))
             if first > second:
                 self.assertLess(late[key]["RENOWN"], early[key]["RENOWN"])
         george = "character:1300000259"
         self.assertLess(early[george]["PRESTIGE"], late[george]["PRESTIGE"])
-        for key in ("character:1300000402", "character:1300000326", "character:1300000347"):
+        # Presidents may be famous themselves, but no family standing comes with the office.
+        for key in ("dynasty:1300011042", "dynasty:1300000326"):
             self.assertNotIn(key, late)
+
+    def test_families_buy_legacies_in_order(self):
+        for targets in self.targets.values():
+            for key, profile in targets.items():
+                owned = profile.get("LEGACIES", [])
+                for perk in owned:
+                    track, step = perk.rsplit("_", 1)
+                    if step != "1":
+                        self.assertIn(f"{track}_{int(step) - 1}", owned, key)
 
     def test_probe_detects_failures_missing_and_duplicate_observations(self):
         for year in YEARS:

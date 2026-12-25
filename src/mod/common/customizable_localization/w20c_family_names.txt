@@ -1,0 +1,23 @@
+﻿# Shows the family name of people whose own name does not include it.
+w20c_family_name = {
+	type = character
+	text = {
+		trigger = { exists = house NOT = { has_character_flag = w20c_full_name } }
+		localization_key = w20c_family_name_text
+	}
+	text = {
+		fallback = yes
+		localization_key = w20c_no_family_name
+	}
+}
+w20c_family_name_first = {
+	type = character
+	text = {
+		trigger = { exists = house NOT = { has_character_flag = w20c_full_name } }
+		localization_key = w20c_family_name_first_text
+	}
+	text = {
+		fallback = yes
+		localization_key = w20c_no_family_name
+	}
+}

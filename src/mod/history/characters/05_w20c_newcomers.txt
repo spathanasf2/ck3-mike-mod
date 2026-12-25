@@ -1,0 +1,7103 @@
+﻿1300032001 = {
+	name = "H. H. Asquith"
+	dynasty_house = house_w20c_asquith
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 17
+	martial = 5
+	stewardship = 15
+	intrigue = 11
+	learning = 16
+	prowess = 4
+	trait = education_diplomacy_4
+	trait = gregarious
+	trait = patient
+	trait = calm
+	trait = drunkard
+	disallow_random_traits = yes
+	1852.9.12 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1852.9.12 = { effect = { add_character_flag = w20c_full_name } }
+	1928.2.15 = { death = yes }
+}
+
+1300032002 = {
+	name = "Henry Campbell-Bannerman"
+	dynasty_house = house_w20c_campbell_bannerman
+	faith = christian_faith
+	culture = "scottish"
+	diplomacy = 15
+	martial = 7
+	stewardship = 13
+	intrigue = 8
+	learning = 12
+	prowess = 3
+	trait = education_diplomacy_3
+	trait = compassionate
+	trait = gluttonous
+	trait = trusting
+	disallow_random_traits = yes
+	1836.9.7 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1836.9.7 = { effect = { add_character_flag = w20c_full_name } }
+	1908.4.22 = { death = yes }
+}
+
+1300032003 = {
+	name = "Henry Petty-Fitzmaurice"
+	dynasty_house = house_w20c_lansdowne
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 17
+	martial = 7
+	stewardship = 12
+	intrigue = 9
+	learning = 12
+	prowess = 5
+	trait = education_diplomacy_3
+	trait = calm
+	trait = humble
+	trait = honest
+	trait = diplomat
+	trait = lifestyle_gardener
+	disallow_random_traits = yes
+	1845.1.14 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1845.1.14 = { effect = { add_character_flag = w20c_full_name } }
+	1927.6.3 = { death = yes }
+}
+
+1300032004 = {
+	name = "Edward Grey"
+	dynasty_house = house_w20c_grey
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 17
+	martial = 4
+	stewardship = 10
+	intrigue = 7
+	learning = 13
+	prowess = 8
+	trait = education_diplomacy_3
+	trait = honest
+	trait = shy
+	trait = content
+	trait = diplomat
+	disallow_random_traits = yes
+	1862.4.25 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1929.1.1 = { employer = 1300000259 }
+	1862.4.25 = { effect = { add_character_flag = w20c_full_name } }
+	1933.9.7 = { death = yes }
+}
+
+1300032005 = {
+	name = "Herbert Kitchener"
+	dynasty_house = house_w20c_kitchener
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 10
+	martial = 18
+	stewardship = 16
+	intrigue = 10
+	learning = 9
+	prowess = 9
+	trait = education_martial_3
+	trait = callous
+	trait = shy
+	trait = diligent
+	trait = logistician
+	disallow_random_traits = yes
+	1850.6.24 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1850.6.24 = { effect = { add_character_flag = w20c_full_name } }
+	1916.6.5 = { death = yes }
+}
+
+1300032006 = {
+	name = "John Fisher"
+	dynasty_house = house_w20c_fisher
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 12
+	martial = 19
+	stewardship = 15
+	intrigue = 13
+	learning = 12
+	prowess = 5
+	trait = education_martial_4
+	trait = wrathful
+	trait = vengeful
+	trait = gregarious
+	trait = military_engineer
+	disallow_random_traits = yes
+	1841.1.25 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1841.1.25 = { effect = { add_character_flag = w20c_full_name } }
+	1920.7.10 = { death = yes }
+}
+
+1300032007 = {
+	name = "Douglas Haig"
+	dynasty_house = house_w20c_haig
+	faith = christian_faith
+	culture = "scottish"
+	diplomacy = 7
+	martial = 14
+	stewardship = 12
+	intrigue = 9
+	learning = 7
+	prowess = 11
+	trait = education_martial_3
+	trait = zealous
+	trait = stubborn
+	trait = aggressive_attacker
+	trait = athletic
+	disallow_random_traits = yes
+	1861.6.19 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1861.6.19 = { effect = { add_character_flag = w20c_full_name } }
+	1928.1.29 = { death = yes }
+}
+
+1300032008 = {
+	name = "Alfred Harmsworth"
+	dynasty_house = house_w20c_harmsworth
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 11
+	martial = 3
+	stewardship = 19
+	intrigue = 14
+	learning = 5
+	prowess = 5
+	trait = education_stewardship_4
+	trait = ambitious
+	trait = impatient
+	trait = arrogant
+	trait = lifestyle_merchant
+	disallow_random_traits = yes
+	1865.7.15 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1865.7.15 = { effect = { add_character_flag = w20c_full_name } }
+	1922.8.14 = { death = yes }
+}
+
+1300032009 = {
+	name = "Nathan Rothschild"
+	dynasty_house = house_w20c_rothschild
+	faith = rabbinic_faith
+	rite = rabbinism
+	culture = "english"
+	diplomacy = 12
+	martial = 3
+	stewardship = 20
+	intrigue = 11
+	learning = 10
+	prowess = 3
+	trait = education_stewardship_4
+	trait = generous
+	trait = just
+	trait = lifestyle_merchant
+	disallow_random_traits = yes
+	1840.11.8 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1840.11.8 = { effect = { add_character_flag = w20c_full_name } }
+	1915.3.31 = { death = yes }
+}
+
+1300032010 = {
+	name = "Millicent Fawcett"
+	dynasty_house = house_w20c_fawcett
+	female = yes
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 15
+	martial = 3
+	stewardship = 12
+	intrigue = 7
+	learning = 13
+	prowess = 2
+	trait = education_diplomacy_3
+	trait = patient
+	trait = calm
+	trait = just
+	disallow_random_traits = yes
+	1847.6.11 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1929.1.1 = { employer = 1300000259 }
+	1847.6.11 = { effect = { add_character_flag = w20c_full_name } }
+	1929.8.5 = { death = yes }
+}
+
+1300032011 = {
+	name = "Edward Carson"
+	dynasty_house = house_w20c_carson
+	faith = christian_faith
+	culture = "irish"
+	diplomacy = 17
+	martial = 8
+	stewardship = 9
+	intrigue = 12
+	learning = 12
+	prowess = 4
+	trait = education_diplomacy_4
+	trait = stubborn
+	trait = wrathful
+	disallow_random_traits = yes
+	1854.2.9 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1929.1.1 = { employer = 1300000259 }
+	1854.2.9 = { effect = { add_character_flag = w20c_full_name } }
+	1935.10.22 = { death = yes }
+}
+
+1300032012 = {
+	name = "Arthur Griffith"
+	dynasty_house = house_w20c_griffith
+	faith = catholic
+	rite = roman_rite
+	culture = "irish"
+	diplomacy = 10
+	martial = 4
+	stewardship = 11
+	intrigue = 12
+	learning = 13
+	prowess = 6
+	trait = education_learning_2
+	trait = humble
+	trait = diligent
+	trait = honest
+	disallow_random_traits = yes
+	1871.3.31 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1871.3.31 = { effect = { add_character_flag = w20c_full_name } }
+	1922.8.12 = { death = yes }
+}
+
+1300032013 = {
+	name = "James Connolly"
+	dynasty_house = house_w20c_connolly
+	faith = catholic
+	rite = roman_rite
+	culture = "irish"
+	diplomacy = 11
+	martial = 11
+	stewardship = 7
+	intrigue = 10
+	learning = 12
+	prowess = 9
+	trait = education_learning_2
+	trait = brave
+	trait = compassionate
+	trait = impatient
+	disallow_random_traits = yes
+	1868.6.5 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1868.6.5 = { effect = { add_character_flag = w20c_full_name } }
+	1916.5.12 = { death = yes }
+}
+
+1300032014 = {
+	name = "Théophile Delcassé"
+	dynasty_house = house_w20c_delcasse
+	faith = catholic
+	rite = roman_rite
+	culture = "french"
+	diplomacy = 19
+	martial = 5
+	stewardship = 9
+	intrigue = 14
+	learning = 11
+	prowess = 3
+	trait = education_diplomacy_4
+	trait = ambitious
+	trait = arrogant
+	trait = diplomat
+	disallow_random_traits = yes
+	1852.3.1 = { birth = yes }
+	1901.1.1 = { employer = 1300000058 }
+	1852.3.1 = { effect = { add_character_flag = w20c_full_name } }
+	1923.2.22 = { death = yes }
+}
+
+1300032015 = {
+	name = "Charles Maurras"
+	dynasty_house = house_w20c_maurras
+	faith = catholic
+	rite = roman_rite
+	culture = "french"
+	diplomacy = 6
+	martial = 5
+	stewardship = 4
+	intrigue = 14
+	learning = 17
+	prowess = 3
+	trait = education_learning_3
+	trait = cynical
+	trait = vengeful
+	trait = lifestyle_poet
+	disallow_random_traits = yes
+	1868.4.20 = { birth = yes }
+	1901.1.1 = { employer = 1300000058 }
+	1929.1.1 = { employer = 1300000257 }
+	1868.4.20 = { effect = { add_character_flag = w20c_full_name } }
+	1952.11.16 = { death = yes }
+}
+
+1300032016 = {
+	name = "Victor Napoléon"
+	dynasty_house = house_w20c_victor_napoleon
+	faith = catholic
+	rite = roman_rite
+	culture = "french"
+	diplomacy = 9
+	martial = 8
+	stewardship = 9
+	intrigue = 7
+	learning = 9
+	prowess = 7
+	trait = education_martial_1
+	trait = shy
+	trait = content
+	disallow_random_traits = yes
+	1862.7.18 = { birth = yes }
+	1901.1.1 = { employer = 1300000130 }
+	1862.7.18 = { effect = { add_character_flag = w20c_full_name } }
+	1926.5.3 = { death = yes }
+}
+
+1300032017 = {
+	name = "Philippe of Orléans"
+	dynasty_house = house_w20c_philippe_orleans
+	faith = catholic
+	rite = roman_rite
+	culture = "french"
+	diplomacy = 8
+	martial = 9
+	stewardship = 6
+	intrigue = 6
+	learning = 9
+	prowess = 13
+	trait = education_martial_2
+	trait = brave
+	trait = impatient
+	trait = lifestyle_hunter
+	trait = lifestyle_wayfarer
+	trait = athletic
+	disallow_random_traits = yes
+	1869.2.6 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1869.2.6 = { effect = { add_character_flag = w20c_full_name } }
+	1926.3.28 = { death = yes }
+}
+
+1300032018 = {
+	name = "Alfred von Tirpitz"
+	dynasty_house = house_w20c_tirpitz
+	faith = christian_faith
+	culture = "german"
+	diplomacy = 14
+	martial = 15
+	stewardship = 17
+	intrigue = 17
+	learning = 10
+	prowess = 6
+	trait = education_martial_3
+	trait = patient
+	trait = deceitful
+	trait = ambitious
+	trait = administrator
+	disallow_random_traits = yes
+	1849.3.19 = { birth = yes }
+	1901.1.1 = { employer = 1300000193 }
+	1929.1.1 = { employer = 1300000347 }
+	1849.3.19 = { effect = { add_character_flag = w20c_full_name } }
+	1930.3.6 = { death = yes }
+}
+
+1300032019 = {
+	name = "Alfred von Schlieffen"
+	dynasty_house = house_w20c_schlieffen
+	faith = christian_faith
+	culture = "german"
+	diplomacy = 6
+	martial = 20
+	stewardship = 12
+	intrigue = 8
+	learning = 14
+	prowess = 5
+	trait = education_martial_4
+	trait = diligent
+	trait = shy
+	trait = strategist
+	trait = logistician
+	disallow_random_traits = yes
+	1833.2.28 = { birth = yes }
+	1901.1.1 = { employer = 1300000193 }
+	1833.2.28 = { effect = { add_character_flag = w20c_full_name } }
+	1913.1.4 = { death = yes }
+}
+
+1300032020 = {
+	name = "Friedrich von Holstein"
+	dynasty_house = house_w20c_holstein
+	faith = christian_faith
+	culture = "german"
+	diplomacy = 12
+	martial = 3
+	stewardship = 8
+	intrigue = 20
+	learning = 12
+	prowess = 3
+	trait = education_intrigue_4
+	trait = shy
+	trait = deceitful
+	trait = schemer
+	trait = reclusive
+	disallow_random_traits = yes
+	1837.4.24 = { birth = yes }
+	1901.1.1 = { employer = 1300000193 }
+	1837.4.24 = { effect = { add_character_flag = w20c_full_name } }
+	1909.5.8 = { death = yes }
+}
+
+1300032021 = {
+	name = "Theobald von Bethmann Hollweg"
+	dynasty_house = house_w20c_bethmann_hollweg
+	faith = christian_faith
+	culture = "german"
+	diplomacy = 13
+	martial = 4
+	stewardship = 17
+	intrigue = 7
+	learning = 13
+	prowess = 5
+	trait = education_stewardship_3
+	trait = just
+	trait = forgiving
+	trait = honest
+	trait = administrator
+	disallow_random_traits = yes
+	1856.11.29 = { birth = yes }
+	1901.1.1 = { employer = 1100004549 }
+	1856.11.29 = { effect = { add_character_flag = w20c_full_name } }
+	1921.1.1 = { death = yes }
+}
+
+1300032022 = {
+	name = "Eduard Bernstein"
+	dynasty_house = house_w20c_bernstein
+	faith = rabbinic_faith
+	rite = rabbinism
+	culture = "german"
+	diplomacy = 11
+	martial = 3
+	stewardship = 8
+	intrigue = 6
+	learning = 16
+	prowess = 3
+	trait = education_learning_3
+	trait = honest
+	trait = brave
+	disallow_random_traits = yes
+	1850.1.6 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1929.1.1 = { employer = 1300000347 }
+	1850.1.6 = { effect = { add_character_flag = w20c_full_name } }
+	1932.12.18 = { death = yes }
+}
+
+1300032023 = {
+	name = "Friedrich Alfred Krupp"
+	dynasty_house = house_w20c_krupp
+	faith = christian_faith
+	culture = "german"
+	diplomacy = 10
+	martial = 5
+	stewardship = 18
+	intrigue = 6
+	learning = 12
+	prowess = 2
+	trait = education_stewardship_3
+	trait = generous
+	trait = trusting
+	trait = wheezing
+	disallow_random_traits = yes
+	1854.2.17 = { birth = yes }
+	1901.1.1 = { employer = 1100003584 }
+	1854.2.17 = { effect = { add_character_flag = w20c_full_name } }
+	1902.11.22 = { death = yes }
+}
+
+1300032024 = {
+	name = "Walther Rathenau"
+	dynasty_house = house_w20c_rathenau
+	faith = rabbinic_faith
+	rite = rabbinism
+	culture = "german"
+	diplomacy = 14
+	martial = 4
+	stewardship = 18
+	intrigue = 10
+	learning = 17
+	prowess = 5
+	trait = education_stewardship_4
+	trait = eccentric
+	trait = compassionate
+	trait = erudite
+	disallow_random_traits = yes
+	1867.9.29 = { birth = yes }
+	1901.1.1 = { employer = 1300000193 }
+	1867.9.29 = { effect = { add_character_flag = w20c_full_name } }
+	1922.6.24 = { death = yes }
+}
+
+1300032025 = {
+	name = "Agenor Gołuchowski"
+	dynasty_house = house_w20c_goluchowski
+	faith = catholic
+	rite = roman_rite
+	culture = "polish"
+	diplomacy = 16
+	martial = 5
+	stewardship = 9
+	intrigue = 10
+	learning = 9
+	prowess = 6
+	trait = education_diplomacy_3
+	trait = calm
+	trait = content
+	trait = diplomat
+	disallow_random_traits = yes
+	1849.3.25 = { birth = yes }
+	1901.1.1 = { employer = 1300000071 }
+	1849.3.25 = { effect = { add_character_flag = w20c_full_name } }
+	1921.3.28 = { death = yes }
+}
+
+1300032026 = {
+	name = "Franz Conrad von Hötzendorf"
+	dynasty_house = house_w20c_conrad
+	faith = catholic
+	rite = roman_rite
+	culture = "german"
+	diplomacy = 5
+	martial = 15
+	stewardship = 9
+	intrigue = 8
+	learning = 13
+	prowess = 7
+	trait = education_martial_3
+	trait = impatient
+	trait = arrogant
+	trait = aggressive_attacker
+	trait = depressed_1
+	disallow_random_traits = yes
+	1852.11.11 = { birth = yes }
+	1901.1.1 = { employer = 1100000870 }
+	1852.11.11 = { effect = { add_character_flag = w20c_full_name } }
+	1925.8.25 = { death = yes }
+}
+
+1300032027 = {
+	name = "István Tisza"
+	dynasty_house = house_w20c_1901_122
+	father = 1300000122
+	faith = christian_faith
+	culture = "hungarian"
+	diplomacy = 12
+	martial = 10
+	stewardship = 15
+	intrigue = 11
+	learning = 12
+	prowess = 15
+	trait = education_stewardship_3
+	trait = stubborn
+	trait = zealous
+	trait = brave
+	trait = lifestyle_blademaster
+	disallow_random_traits = yes
+	1861.4.22 = { birth = yes }
+	1901.1.1 = { employer = 1100001918 }
+	1861.4.22 = { effect = { add_character_flag = w20c_full_name } }
+	1918.10.31 = { death = yes }
+}
+
+1300032028 = {
+	name = "Karel Kramář"
+	dynasty_house = house_w20c_kramar
+	faith = catholic
+	rite = roman_rite
+	culture = "czech"
+	diplomacy = 14
+	martial = 3
+	stewardship = 14
+	intrigue = 8
+	learning = 12
+	prowess = 4
+	trait = education_diplomacy_3
+	trait = arrogant
+	trait = trusting
+	trait = ambitious
+	disallow_random_traits = yes
+	1860.12.27 = { birth = yes }
+	1901.1.1 = { employer = 1100002951 }
+	1929.1.1 = { employer = 1300000188 }
+	1860.12.27 = { effect = { add_character_flag = w20c_full_name } }
+	1937.5.26 = { death = yes }
+}
+
+1300032029 = {
+	name = "Victor Adler"
+	dynasty_house = house_w20c_adler_victor
+	faith = christian_faith
+	culture = "german"
+	diplomacy = 17
+	martial = 3
+	stewardship = 11
+	intrigue = 11
+	learning = 15
+	prowess = 3
+	trait = education_learning_3
+	trait = generous
+	trait = forgiving
+	trait = lifestyle_physician
+	disallow_random_traits = yes
+	1852.6.24 = { birth = yes }
+	1901.1.1 = { employer = 1300000071 }
+	1852.6.24 = { effect = { add_character_flag = w20c_full_name } }
+	1918.11.11 = { death = yes }
+}
+
+1300032030 = {
+	name = "Béni Kállay"
+	dynasty_house = house_w20c_kallay
+	faith = catholic
+	rite = roman_rite
+	culture = "hungarian"
+	diplomacy = 13
+	martial = 5
+	stewardship = 18
+	intrigue = 12
+	learning = 16
+	prowess = 4
+	trait = education_stewardship_3
+	trait = patient
+	trait = ambitious
+	trait = administrator
+	trait = erudite
+	disallow_random_traits = yes
+	1839.12.22 = { birth = yes }
+	1901.1.1 = { employer = 1300000071 }
+	1839.12.22 = { effect = { add_character_flag = w20c_full_name } }
+	1903.7.13 = { death = yes }
+}
+
+1300032031 = {
+	name = "Ante Trumbić"
+	dynasty_house = house_w20c_trumbic
+	faith = catholic
+	rite = roman_rite
+	culture = "croatian"
+	diplomacy = 15
+	martial = 3
+	stewardship = 9
+	intrigue = 9
+	learning = 12
+	prowess = 4
+	trait = education_diplomacy_3
+	trait = calm
+	trait = just
+	disallow_random_traits = yes
+	1864.5.17 = { birth = yes }
+	1901.1.1 = { employer = 1100000870 }
+	1929.1.1 = { employer = 1200002509 }
+	1864.5.17 = { effect = { add_character_flag = w20c_full_name } }
+	1938.11.17 = { death = yes }
+}
+
+1300032032 = {
+	name = "Mykhailo Hrushevsky"
+	dynasty_house = house_w20c_hrushevsky
+	faith = orthodox
+	culture = "volhynian"
+	diplomacy = 10
+	martial = 3
+	stewardship = 10
+	intrigue = 8
+	learning = 20
+	prowess = 3
+	trait = education_learning_4
+	trait = diligent
+	trait = ambitious
+	trait = erudite
+	disallow_random_traits = yes
+	1866.9.29 = { birth = yes }
+	1901.1.1 = { employer = 1100002218 }
+	1929.1.1 = { employer = 1200000749 }
+	1866.9.29 = { effect = { add_character_flag = w20c_full_name } }
+	1934.11.24 = { death = yes }
+}
+
+1300032033 = {
+	name = "Andrey Sheptytsky"
+	dynasty_house = house_w20c_sheptytsky
+	faith = catholic
+	rite = roman_rite
+	culture = "volhynian"
+	diplomacy = 15
+	martial = 5
+	stewardship = 13
+	intrigue = 9
+	learning = 17
+	prowess = 6
+	trait = education_learning_3
+	trait = generous
+	trait = humble
+	trait = compassionate
+	trait = theologian
+	trait = cleric
+	disallow_random_traits = yes
+	1865.7.29 = { birth = yes }
+	1901.1.1 = { employer = 1100002218 }
+	1929.1.1 = { employer = 1200002218 }
+	1865.7.29 = { effect = { add_character_flag = w20c_full_name } }
+	1944.11.1 = { death = yes }
+}
+
+1300032034 = {
+	name = "Bertha von Suttner"
+	dynasty_house = house_w20c_kinsky
+	female = yes
+	faith = catholic
+	rite = roman_rite
+	culture = "german"
+	diplomacy = 14
+	martial = 2
+	stewardship = 6
+	intrigue = 7
+	learning = 14
+	prowess = 2
+	trait = education_learning_3
+	trait = compassionate
+	trait = honest
+	disallow_random_traits = yes
+	1843.6.9 = { birth = yes }
+	1901.1.1 = { employer = 1100004662 }
+	1843.6.9 = { effect = { add_character_flag = w20c_full_name } }
+	1914.6.21 = { death = yes }
+}
+
+1300032035 = {
+	name = "Konstantin Pobedonostsev"
+	dynasty_house = house_w20c_pobedonostsev
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 8
+	martial = 2
+	stewardship = 11
+	intrigue = 13
+	learning = 18
+	prowess = 2
+	trait = education_learning_4
+	trait = zealous
+	trait = stubborn
+	trait = callous
+	trait = theologian
+	disallow_random_traits = yes
+	1827.11.30 = { birth = yes }
+	1901.1.1 = { employer = 1300000153 }
+	1827.11.30 = { effect = { add_character_flag = w20c_full_name } }
+	1907.3.23 = { death = yes }
+}
+
+1300032036 = {
+	name = "Vyacheslav von Plehve"
+	dynasty_house = house_w20c_plehve
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 7
+	martial = 4
+	stewardship = 14
+	intrigue = 18
+	learning = 11
+	prowess = 4
+	trait = education_intrigue_3
+	trait = callous
+	trait = arbitrary
+	trait = administrator
+	disallow_random_traits = yes
+	1846.4.20 = { birth = yes }
+	1901.1.1 = { employer = 1300000153 }
+	1846.4.20 = { effect = { add_character_flag = w20c_full_name } }
+	1904.7.28 = { death = yes }
+}
+
+1300032037 = {
+	name = "Vladimir Lamsdorf"
+	dynasty_house = house_w20c_lamsdorf
+	faith = christian_faith
+	culture = "russian"
+	diplomacy = 15
+	martial = 2
+	stewardship = 9
+	intrigue = 10
+	learning = 11
+	prowess = 2
+	trait = education_diplomacy_3
+	trait = calm
+	trait = humble
+	disallow_random_traits = yes
+	1845.1.6 = { birth = yes }
+	1901.1.1 = { employer = 1300000153 }
+	1845.1.6 = { effect = { add_character_flag = w20c_full_name } }
+	1907.3.19 = { death = yes }
+}
+
+1300032038 = {
+	name = "Pavel Milyukov"
+	dynasty_house = house_w20c_milyukov
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 11
+	martial = 4
+	stewardship = 9
+	intrigue = 11
+	learning = 18
+	prowess = 4
+	trait = education_learning_4
+	trait = ambitious
+	trait = stubborn
+	trait = erudite
+	disallow_random_traits = yes
+	1859.1.27 = { birth = yes }
+	1901.1.1 = { employer = 1300000153 }
+	1929.1.1 = { employer = 1300000257 }
+	1859.1.27 = { effect = { add_character_flag = w20c_full_name } }
+	1943.3.31 = { death = yes }
+}
+
+1300032039 = {
+	name = "Georgi Plekhanov"
+	dynasty_house = house_w20c_plekhanov
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 12
+	martial = 4
+	stewardship = 5
+	intrigue = 9
+	learning = 18
+	prowess = 3
+	trait = education_learning_4
+	trait = arrogant
+	trait = wrathful
+	trait = consumption
+	disallow_random_traits = yes
+	1856.12.11 = { birth = yes }
+	1901.1.1 = { employer = 1100004321 }
+	1856.12.11 = { effect = { add_character_flag = w20c_full_name } }
+	1918.5.30 = { death = yes }
+}
+
+1300032040 = {
+	name = "Peter Kropotkin"
+	dynasty_house = house_w20c_kropotkin
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 14
+	martial = 6
+	stewardship = 4
+	intrigue = 7
+	learning = 19
+	prowess = 4
+	trait = education_learning_4
+	trait = compassionate
+	trait = humble
+	trait = erudite
+	disallow_random_traits = yes
+	1842.12.9 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1842.12.9 = { effect = { add_character_flag = w20c_full_name } }
+	1921.2.8 = { death = yes }
+}
+
+1300032041 = {
+	name = "Maxim Gorky"
+	dynasty_house = house_w20c_gorky
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 14
+	martial = 2
+	stewardship = 4
+	intrigue = 6
+	learning = 17
+	prowess = 7
+	trait = education_learning_2
+	trait = compassionate
+	trait = fickle
+	disallow_random_traits = yes
+	1868.3.28 = { birth = yes }
+	1901.1.1 = { employer = 1100002128 }
+	1929.1.1 = { employer = 1200004667 }
+	1868.3.28 = { effect = { add_character_flag = w20c_full_name } }
+	1919.1.1 = { trait = consumption }
+	1936.6.18 = { death = yes }
+}
+
+1300032042 = {
+	name = "Stepan Makarov"
+	dynasty_house = house_w20c_makarov
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 9
+	martial = 19
+	stewardship = 13
+	intrigue = 6
+	learning = 16
+	prowess = 8
+	trait = education_martial_4
+	trait = brave
+	trait = diligent
+	trait = military_engineer
+	trait = reckless
+	disallow_random_traits = yes
+	1849.1.8 = { birth = yes }
+	1901.1.1 = { employer = 1300000153 }
+	1849.1.8 = { effect = { add_character_flag = w20c_full_name } }
+	1904.4.13 = { death = yes }
+}
+
+1300032043 = {
+	name = "Nicholas Nikolaevich of Russia"
+	dynasty_house = house_w20c_romanov
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 8
+	martial = 13
+	stewardship = 9
+	intrigue = 8
+	learning = 7
+	prowess = 10
+	trait = education_martial_3
+	trait = zealous
+	trait = wrathful
+	trait = lifestyle_hunter
+	disallow_random_traits = yes
+	1856.11.18 = { birth = yes }
+	1901.1.1 = { employer = 1300000153 }
+	1929.1.1 = { employer = 1200002989 }
+	1856.11.18 = { effect = { add_character_flag = w20c_full_name } }
+	1929.1.5 = { death = yes }
+}
+
+1300032044 = {
+	name = "Grigori Rasputin"
+	dynasty_house = house_w20c_rasputin
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 15
+	martial = 3
+	stewardship = 3
+	intrigue = 14
+	learning = 8
+	prowess = 9
+	trait = education_learning_1
+	trait = zealous
+	trait = eccentric
+	trait = lifestyle_mystic
+	trait = pilgrim
+	disallow_random_traits = yes
+	1869.1.21 = { birth = yes }
+	1901.1.1 = { employer = 1100003357 }
+	1869.1.21 = { effect = { add_character_flag = w20c_full_name } }
+	1916.12.30 = { death = yes }
+}
+
+1300032045 = {
+	name = "Catherine Breshkovsky"
+	dynasty_house = house_w20c_breshkovskaya
+	female = yes
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 14
+	martial = 5
+	stewardship = 5
+	intrigue = 13
+	learning = 8
+	prowess = 3
+	trait = education_learning_2
+	trait = brave
+	trait = generous
+	trait = impatient
+	disallow_random_traits = yes
+	1844.1.25 = { birth = yes }
+	1901.1.1 = { employer = 1300000153 }
+	1929.1.1 = { employer = 1300000188 }
+	1844.1.25 = { effect = { add_character_flag = w20c_full_name } }
+	1934.9.12 = { death = yes }
+}
+
+1300032046 = {
+	name = "Nikolay Bobrikov"
+	dynasty_house = house_w20c_bobrikov
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 6
+	martial = 13
+	stewardship = 14
+	intrigue = 10
+	learning = 7
+	prowess = 6
+	trait = education_martial_2
+	trait = diligent
+	trait = arbitrary
+	trait = wrathful
+	trait = administrator
+	disallow_random_traits = yes
+	1839.1.27 = { birth = yes }
+	1901.1.1 = { employer = 1100001126 }
+	1839.1.27 = { effect = { add_character_flag = w20c_full_name } }
+	1904.6.17 = { death = yes }
+}
+
+1300032047 = {
+	name = "Leo Mechelin"
+	dynasty_house = house_w20c_mechelin
+	faith = christian_faith
+	culture = "finnish"
+	diplomacy = 16
+	martial = 3
+	stewardship = 15
+	intrigue = 9
+	learning = 17
+	prowess = 3
+	trait = education_learning_4
+	trait = just
+	trait = patient
+	disallow_random_traits = yes
+	1839.11.24 = { birth = yes }
+	1901.1.1 = { employer = 1100001126 }
+	1839.11.24 = { effect = { add_character_flag = w20c_full_name } }
+	1914.1.26 = { death = yes }
+}
+
+1300032048 = {
+	name = "Carl Gustaf Mannerheim"
+	dynasty_house = house_w20c_mannerheim
+	faith = christian_faith
+	culture = "finnish"
+	diplomacy = 14
+	martial = 17
+	stewardship = 12
+	intrigue = 10
+	learning = 11
+	prowess = 13
+	trait = education_martial_4
+	trait = calm
+	trait = shy
+	trait = gallant
+	trait = unyielding_defender
+	disallow_random_traits = yes
+	1867.6.4 = { birth = yes }
+	1901.1.1 = { employer = 1300000153 }
+	1929.1.1 = { employer = 1300000309 }
+	1867.6.4 = { effect = { add_character_flag = w20c_full_name } }
+	1951.1.27 = { death = yes }
+}
+
+1300032049 = {
+	name = "Roman Dmowski"
+	dynasty_house = house_w20c_dmowski
+	faith = catholic
+	rite = roman_rite
+	culture = "polish"
+	diplomacy = 14
+	martial = 4
+	stewardship = 8
+	intrigue = 15
+	learning = 14
+	prowess = 5
+	trait = education_learning_3
+	trait = vengeful
+	trait = cynical
+	disallow_random_traits = yes
+	1864.8.9 = { birth = yes }
+	1901.1.1 = { employer = 1100000333 }
+	1929.1.1 = { employer = 1200002957 }
+	1864.8.9 = { effect = { add_character_flag = w20c_full_name } }
+	1939.1.2 = { death = yes }
+}
+
+1300032050 = {
+	name = "Ahad Ha'am"
+	dynasty_house = house_w20c_ahad_haam
+	faith = rabbinic_faith
+	rite = rabbinism
+	culture = "ashkenazi"
+	diplomacy = 8
+	martial = 2
+	stewardship = 8
+	intrigue = 5
+	learning = 18
+	prowess = 2
+	trait = education_learning_4
+	trait = shy
+	trait = patient
+	trait = erudite
+	disallow_random_traits = yes
+	1856.8.18 = { birth = yes }
+	1901.1.1 = { employer = 1100000294 }
+	1856.8.18 = { effect = { add_character_flag = w20c_full_name } }
+	1927.1.2 = { death = yes }
+}
+
+1300032051 = {
+	name = "Noe Zhordania"
+	dynasty_house = house_w20c_zhordania
+	faith = orthodox
+	culture = "georgian"
+	diplomacy = 14
+	martial = 4
+	stewardship = 9
+	intrigue = 10
+	learning = 13
+	prowess = 4
+	trait = education_diplomacy_3
+	trait = cynical
+	trait = just
+	disallow_random_traits = yes
+	1868.1.15 = { birth = yes }
+	1901.1.1 = { employer = 1100000631 }
+	1929.1.1 = { employer = 1300000257 }
+	1868.1.15 = { effect = { add_character_flag = w20c_full_name } }
+	1953.1.11 = { death = yes }
+}
+
+1300032052 = {
+	name = "Ilia Chavchavadze"
+	dynasty_house = house_w20c_chavchavadze
+	faith = orthodox
+	culture = "georgian"
+	diplomacy = 14
+	martial = 5
+	stewardship = 14
+	intrigue = 8
+	learning = 17
+	prowess = 4
+	trait = education_learning_3
+	trait = compassionate
+	trait = honest
+	trait = lifestyle_poet
+	disallow_random_traits = yes
+	1837.11.8 = { birth = yes }
+	1901.1.1 = { employer = 1100000631 }
+	1837.11.8 = { effect = { add_character_flag = w20c_full_name } }
+	1907.9.12 = { death = yes }
+}
+
+1300032053 = {
+	name = "Mkrtich Khrimian"
+	dynasty_house = house_w20c_khrimian
+	faith = armenian_apostolic
+	rite = armenian_rite
+	culture = "armenian"
+	diplomacy = 15
+	martial = 4
+	stewardship = 8
+	intrigue = 7
+	learning = 15
+	prowess = 2
+	trait = education_learning_3
+	trait = compassionate
+	trait = brave
+	trait = theologian
+	trait = cleric
+	disallow_random_traits = yes
+	1820.4.4 = { birth = yes }
+	1901.1.1 = { employer = 1100000631 }
+	1820.4.4 = { effect = { add_character_flag = w20c_full_name } }
+	1907.10.29 = { death = yes }
+}
+
+1300032054 = {
+	name = "Andranik Ozanian"
+	dynasty_house = house_w20c_andranik
+	faith = armenian_apostolic
+	rite = armenian_rite
+	culture = "armenian"
+	diplomacy = 7
+	martial = 16
+	stewardship = 5
+	intrigue = 11
+	learning = 5
+	prowess = 15
+	trait = education_martial_3
+	trait = brave
+	trait = stubborn
+	trait = rough_terrain_expert
+	disallow_random_traits = yes
+	1865.2.25 = { birth = yes }
+	1901.1.1 = { employer = 1100002184 }
+	1865.2.25 = { effect = { add_character_flag = w20c_full_name } }
+	1927.8.31 = { death = yes }
+}
+
+1300032055 = {
+	name = "Sidney Sonnino"
+	dynasty_house = house_w20c_sonnino
+	faith = christian_faith
+	culture = "italian"
+	diplomacy = 8
+	martial = 3
+	stewardship = 17
+	intrigue = 8
+	learning = 14
+	prowess = 4
+	trait = education_stewardship_3
+	trait = honest
+	trait = shy
+	trait = stubborn
+	disallow_random_traits = yes
+	1847.3.11 = { birth = yes }
+	1901.1.1 = { employer = 1300000189 }
+	1847.3.11 = { effect = { add_character_flag = w20c_full_name } }
+	1922.11.24 = { death = yes }
+}
+
+1300032056 = {
+	name = "Filippo Turati"
+	dynasty_house = house_w20c_turati
+	faith = catholic
+	rite = roman_rite
+	culture = "italian"
+	diplomacy = 15
+	martial = 2
+	stewardship = 8
+	intrigue = 7
+	learning = 14
+	prowess = 3
+	trait = education_diplomacy_3
+	trait = compassionate
+	trait = humble
+	trait = lifestyle_poet
+	disallow_random_traits = yes
+	1857.11.26 = { birth = yes }
+	1901.1.1 = { employer = 1100003797 }
+	1929.1.1 = { employer = 1300000257 }
+	1857.11.26 = { effect = { add_character_flag = w20c_full_name } }
+	1932.3.29 = { death = yes }
+}
+
+1300032057 = {
+	name = "Errico Malatesta"
+	dynasty_house = house_w20c_malatesta
+	faith = catholic
+	rite = roman_rite
+	culture = "italian"
+	diplomacy = 13
+	martial = 6
+	stewardship = 4
+	intrigue = 14
+	learning = 12
+	prowess = 7
+	trait = education_intrigue_2
+	trait = brave
+	trait = forgiving
+	trait = cynical
+	trait = wheezing
+	disallow_random_traits = yes
+	1853.12.4 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1929.1.1 = { employer = 1300000189 }
+	1853.12.4 = { effect = { add_character_flag = w20c_full_name } }
+	1932.7.22 = { death = yes }
+}
+
+1300032058 = {
+	name = "Giuseppe Sarto"
+	dynasty_house = house_w20c_sarto
+	faith = catholic
+	rite = roman_rite
+	culture = "italian"
+	diplomacy = 12
+	martial = 2
+	stewardship = 13
+	intrigue = 5
+	learning = 14
+	prowess = 3
+	trait = education_learning_3
+	trait = humble
+	trait = generous
+	trait = zealous
+	trait = theologian
+	trait = cleric
+	disallow_random_traits = yes
+	1835.6.2 = { birth = yes }
+	1901.1.1 = { employer = 1100003797 }
+	1835.6.2 = { effect = { add_character_flag = w20c_full_name } }
+	1914.8.20 = { death = yes }
+}
+
+1300032059 = {
+	name = "Mariano Rampolla"
+	dynasty_house = house_w20c_rampolla
+	faith = catholic
+	rite = roman_rite
+	culture = "italian"
+	diplomacy = 18
+	martial = 2
+	stewardship = 12
+	intrigue = 15
+	learning = 15
+	prowess = 4
+	trait = education_diplomacy_4
+	trait = zealous
+	trait = calm
+	trait = diplomat
+	trait = cleric
+	disallow_random_traits = yes
+	1843.8.17 = { birth = yes }
+	1901.1.1 = { employer = 1300000189 }
+	1843.8.17 = { effect = { add_character_flag = w20c_full_name } }
+	1913.12.16 = { death = yes }
+}
+
+1300032060 = {
+	name = "José Canalejas"
+	dynasty_house = house_w20c_canalejas
+	faith = catholic
+	rite = roman_rite
+	culture = "castilian"
+	diplomacy = 16
+	martial = 3
+	stewardship = 12
+	intrigue = 8
+	learning = 14
+	prowess = 4
+	trait = education_diplomacy_3
+	trait = just
+	trait = ambitious
+	disallow_random_traits = yes
+	1854.7.31 = { birth = yes }
+	1901.1.1 = { employer = 1300000014 }
+	1854.7.31 = { effect = { add_character_flag = w20c_full_name } }
+	1912.11.12 = { death = yes }
+}
+
+1300032061 = {
+	name = "Pablo Iglesias"
+	dynasty_house = house_w20c_iglesias
+	faith = catholic
+	rite = roman_rite
+	culture = "galician"
+	diplomacy = 13
+	martial = 4
+	stewardship = 10
+	intrigue = 8
+	learning = 9
+	prowess = 4
+	trait = education_diplomacy_2
+	trait = temperate
+	trait = diligent
+	trait = honest
+	disallow_random_traits = yes
+	1850.10.18 = { birth = yes }
+	1901.1.1 = { employer = 1300000014 }
+	1850.10.18 = { effect = { add_character_flag = w20c_full_name } }
+	1925.12.9 = { death = yes }
+}
+
+1300032062 = {
+	name = "Valeriano Weyler"
+	dynasty_house = house_w20c_weyler
+	faith = catholic
+	rite = roman_rite
+	culture = "castilian"
+	diplomacy = 5
+	martial = 16
+	stewardship = 13
+	intrigue = 8
+	learning = 8
+	prowess = 5
+	trait = education_martial_3
+	trait = callous
+	trait = ambitious
+	trait = jungle_stalker
+	disallow_random_traits = yes
+	1838.9.17 = { birth = yes }
+	1901.1.1 = { employer = 1300000014 }
+	1929.1.1 = { employer = 1300000014 }
+	1838.9.17 = { effect = { add_character_flag = w20c_full_name } }
+	1930.10.20 = { death = yes }
+}
+
+1300032063 = {
+	name = "Don Carlos"
+	dynasty_house = house_w20c_bourbon_spain
+	faith = catholic
+	rite = roman_rite
+	culture = "castilian"
+	diplomacy = 10
+	martial = 12
+	stewardship = 7
+	intrigue = 8
+	learning = 6
+	prowess = 8
+	trait = education_martial_2
+	trait = zealous
+	trait = wrathful
+	disallow_random_traits = yes
+	1848.3.30 = { birth = yes }
+	1901.1.1 = { employer = 1100003797 }
+	1848.3.30 = { effect = { add_character_flag = w20c_full_name } }
+	1909.7.18 = { death = yes }
+}
+
+1300032064 = {
+	name = "José Luciano de Castro"
+	dynasty_house = house_w20c_luciano_castro
+	faith = catholic
+	rite = roman_rite
+	culture = "portuguese"
+	diplomacy = 14
+	martial = 2
+	stewardship = 13
+	intrigue = 17
+	learning = 12
+	prowess = 2
+	trait = education_intrigue_3
+	trait = patient
+	trait = deceitful
+	trait = loyal
+	disallow_random_traits = yes
+	1834.12.14 = { birth = yes }
+	1901.1.1 = { employer = 1300000040 }
+	1834.12.14 = { effect = { add_character_flag = w20c_full_name } }
+	1914.3.9 = { death = yes }
+}
+
+1300032065 = {
+	name = "Afonso Costa"
+	dynasty_house = house_w20c_afonso_costa
+	faith = catholic
+	rite = roman_rite
+	culture = "portuguese"
+	diplomacy = 13
+	martial = 3
+	stewardship = 17
+	intrigue = 12
+	learning = 15
+	prowess = 5
+	trait = education_learning_3
+	trait = cynical
+	trait = diligent
+	disallow_random_traits = yes
+	1871.3.6 = { birth = yes }
+	1901.1.1 = { employer = 1300000040 }
+	1929.1.1 = { employer = 1300000257 }
+	1871.3.6 = { effect = { add_character_flag = w20c_full_name } }
+	1937.5.11 = { death = yes }
+}
+
+1300032066 = {
+	name = "Émile Vandervelde"
+	dynasty_house = house_w20c_vandervelde
+	faith = catholic
+	rite = roman_rite
+	culture = "french"
+	diplomacy = 17
+	martial = 3
+	stewardship = 9
+	intrigue = 10
+	learning = 14
+	prowess = 4
+	trait = education_diplomacy_3
+	trait = ambitious
+	trait = arrogant
+	trait = gregarious
+	disallow_random_traits = yes
+	1866.1.25 = { birth = yes }
+	1901.1.1 = { employer = 1300000130 }
+	1929.1.1 = { employer = 1300000208 }
+	1866.1.25 = { effect = { add_character_flag = w20c_full_name } }
+	1938.12.27 = { death = yes }
+}
+
+1300032067 = {
+	name = "Pieter Jelles Troelstra"
+	dynasty_house = house_w20c_troelstra
+	faith = christian_faith
+	culture = "frisian"
+	diplomacy = 15
+	martial = 3
+	stewardship = 6
+	intrigue = 8
+	learning = 13
+	prowess = 5
+	trait = education_diplomacy_3
+	trait = impatient
+	trait = compassionate
+	trait = lifestyle_poet
+	disallow_random_traits = yes
+	1860.4.20 = { birth = yes }
+	1901.1.1 = { employer = 1300000194 }
+	1929.1.1 = { employer = 1300000194 }
+	1860.4.20 = { effect = { add_character_flag = w20c_full_name } }
+	1930.5.12 = { death = yes }
+}
+
+1300032068 = {
+	name = "Henri Dunant"
+	dynasty_house = house_w20c_dunant
+	faith = christian_faith
+	culture = "french"
+	diplomacy = 13
+	martial = 1
+	stewardship = 2
+	intrigue = 4
+	learning = 10
+	prowess = 1
+	trait = education_learning_2
+	trait = compassionate
+	trait = paranoid
+	trait = reclusive
+	trait = depressed_1
+	trait = improvident
+	disallow_random_traits = yes
+	1828.5.8 = { birth = yes }
+	1901.1.1 = { employer = 1100004321 }
+	1828.5.8 = { effect = { add_character_flag = w20c_full_name } }
+	1910.10.30 = { death = yes }
+}
+
+1300032069 = {
+	name = "J. C. Christensen"
+	dynasty_house = house_w20c_christensen
+	faith = christian_faith
+	culture = "danish"
+	diplomacy = 13
+	martial = 3
+	stewardship = 14
+	intrigue = 14
+	learning = 9
+	prowess = 5
+	trait = education_diplomacy_2
+	trait = patient
+	trait = brave
+	trait = administrator
+	disallow_random_traits = yes
+	1856.11.21 = { birth = yes }
+	1901.1.1 = { employer = 1100000558 }
+	1929.1.1 = { employer = 1200000558 }
+	1856.11.21 = { effect = { add_character_flag = w20c_full_name } }
+	1930.12.19 = { death = yes }
+}
+
+1300032070 = {
+	name = "Hjalmar Branting"
+	dynasty_house = house_w20c_branting
+	faith = christian_faith
+	culture = "swedish"
+	diplomacy = 18
+	martial = 4
+	stewardship = 11
+	intrigue = 8
+	learning = 15
+	prowess = 4
+	trait = education_diplomacy_4
+	trait = honest
+	trait = gregarious
+	disallow_random_traits = yes
+	1860.11.23 = { birth = yes }
+	1901.1.1 = { employer = 1300000155 }
+	1860.11.23 = { effect = { add_character_flag = w20c_full_name } }
+	1925.2.24 = { death = yes }
+}
+
+1300032071 = {
+	name = "Christian Michelsen"
+	dynasty_house = house_w20c_michelsen
+	faith = christian_faith
+	culture = "norwegian"
+	diplomacy = 16
+	martial = 5
+	stewardship = 18
+	intrigue = 11
+	learning = 10
+	prowess = 5
+	trait = education_stewardship_3
+	trait = impatient
+	trait = ambitious
+	trait = lifestyle_merchant
+	disallow_random_traits = yes
+	1857.3.15 = { birth = yes }
+	1901.1.1 = { employer = 1100000480 }
+	1857.3.15 = { effect = { add_character_flag = w20c_full_name } }
+	1925.6.29 = { death = yes }
+}
+
+1300032072 = {
+	name = "Fridtjof Nansen"
+	dynasty_house = house_w20c_nansen
+	faith = christian_faith
+	culture = "norwegian"
+	diplomacy = 15
+	martial = 7
+	stewardship = 11
+	intrigue = 5
+	learning = 19
+	prowess = 16
+	trait = education_learning_4
+	trait = brave
+	trait = compassionate
+	trait = lifestyle_wayfarer
+	trait = athletic
+	disallow_random_traits = yes
+	1861.10.10 = { birth = yes }
+	1901.1.1 = { employer = 1100002223 }
+	1929.1.1 = { employer = 1300000269 }
+	1861.10.10 = { effect = { add_character_flag = w20c_full_name } }
+	1930.5.13 = { death = yes }
+}
+
+1300032073 = {
+	name = "Ion I. C. Brătianu"
+	dynasty_house = house_w20c_bratianu
+	faith = orthodox
+	culture = "vlach"
+	diplomacy = 14
+	martial = 6
+	stewardship = 15
+	intrigue = 16
+	learning = 12
+	prowess = 5
+	trait = education_stewardship_3
+	trait = stubborn
+	trait = shy
+	disallow_random_traits = yes
+	1864.9.1 = { birth = yes }
+	1901.1.1 = { employer = 1300000404 }
+	1864.9.1 = { effect = { add_character_flag = w20c_full_name } }
+	1927.11.24 = { death = yes }
+}
+
+1300032074 = {
+	name = "Nikola Pašić"
+	dynasty_house = house_w20c_pasic
+	faith = orthodox
+	culture = "serbian"
+	diplomacy = 14
+	martial = 5
+	stewardship = 11
+	intrigue = 19
+	learning = 11
+	prowess = 4
+	trait = education_intrigue_4
+	trait = patient
+	trait = deceitful
+	trait = schemer
+	disallow_random_traits = yes
+	1845.12.30 = { birth = yes }
+	1901.1.1 = { employer = 1300000010 }
+	1845.12.30 = { effect = { add_character_flag = w20c_full_name } }
+	1926.12.10 = { death = yes }
+}
+
+1300032075 = {
+	name = "Dragutin Dimitrijević"
+	dynasty_house = house_w20c_apis
+	faith = orthodox
+	culture = "serbian"
+	diplomacy = 10
+	martial = 12
+	stewardship = 7
+	intrigue = 18
+	learning = 8
+	prowess = 16
+	trait = education_intrigue_4
+	trait = brave
+	trait = callous
+	trait = schemer
+	trait = strong
+	disallow_random_traits = yes
+	1876.8.17 = { birth = yes }
+	1901.1.1 = { employer = 1300000010 }
+	1876.8.17 = { effect = { add_character_flag = w20c_full_name } }
+	1917.6.26 = { death = yes }
+}
+
+1300032076 = {
+	name = "Draga of Serbia"
+	dynasty_house = house_w20c_draga
+	female = yes
+	faith = orthodox
+	culture = "serbian"
+	diplomacy = 12
+	martial = 2
+	stewardship = 8
+	intrigue = 11
+	learning = 13
+	prowess = 2
+	trait = education_learning_2
+	trait = diligent
+	trait = compassionate
+	disallow_random_traits = yes
+	1866.9.23 = { birth = yes }
+	1901.1.1 = { employer = 1300000010 }
+	1866.9.23 = { effect = { add_character_flag = w20c_full_name } }
+	1903.6.11 = { death = yes }
+}
+
+1300032077 = {
+	name = "Petko Karavelov"
+	dynasty_house = house_w20c_karavelov
+	faith = orthodox
+	culture = "bulgarian"
+	diplomacy = 9
+	martial = 3
+	stewardship = 16
+	intrigue = 9
+	learning = 15
+	prowess = 3
+	trait = education_stewardship_3
+	trait = arrogant
+	trait = brave
+	disallow_random_traits = yes
+	1843.4.5 = { birth = yes }
+	1901.1.1 = { employer = 1300000067 }
+	1843.4.5 = { effect = { add_character_flag = w20c_full_name } }
+	1903.2.6 = { death = yes }
+}
+
+1300032078 = {
+	name = "Gotse Delchev"
+	dynasty_house = house_w20c_delchev
+	faith = orthodox
+	culture = "bulgarian"
+	diplomacy = 14
+	martial = 11
+	stewardship = 8
+	intrigue = 16
+	learning = 11
+	prowess = 12
+	trait = education_intrigue_3
+	trait = honest
+	trait = patient
+	trait = brave
+	disallow_random_traits = yes
+	1872.2.4 = { birth = yes }
+	1901.1.1 = { employer = 1300000067 }
+	1872.2.4 = { effect = { add_character_flag = w20c_full_name } }
+	1903.5.4 = { death = yes }
+}
+
+1300032079 = {
+	name = "Georgios Theotokis"
+	dynasty_house = house_w20c_theotokis
+	faith = orthodox
+	culture = "greek"
+	diplomacy = 15
+	martial = 6
+	stewardship = 14
+	intrigue = 8
+	learning = 11
+	prowess = 3
+	trait = education_diplomacy_3
+	trait = calm
+	trait = honest
+	trait = administrator
+	disallow_random_traits = yes
+	1844.2.20 = { birth = yes }
+	1901.1.1 = { employer = 1300000080 }
+	1844.2.20 = { effect = { add_character_flag = w20c_full_name } }
+	1916.1.25 = { death = yes }
+}
+
+1300032080 = {
+	name = "Basil Zaharoff"
+	dynasty_house = house_w20c_zaharoff
+	faith = orthodox
+	culture = "greek"
+	diplomacy = 17
+	martial = 4
+	stewardship = 19
+	intrigue = 19
+	learning = 10
+	prowess = 4
+	trait = education_intrigue_4
+	trait = deceitful
+	trait = greedy
+	trait = cynical
+	trait = lifestyle_merchant
+	disallow_random_traits = yes
+	1849.10.6 = { birth = yes }
+	1901.1.1 = { employer = 1300000058 }
+	1929.1.1 = { employer = 1300000257 }
+	1849.10.6 = { effect = { add_character_flag = w20c_full_name } }
+	1936.11.27 = { death = yes }
+}
+
+1300032081 = {
+	name = "Lord Beaverbrook"
+	dynasty_house = house_w20c_beaverbrook
+	faith = christian_faith
+	culture = "scottish"
+	diplomacy = 15
+	martial = 3
+	stewardship = 17
+	intrigue = 16
+	learning = 8
+	prowess = 4
+	trait = education_stewardship_3
+	trait = ambitious
+	trait = gregarious
+	trait = fickle
+	trait = lifestyle_merchant
+	disallow_random_traits = yes
+	1879.5.25 = { birth = yes }
+	1929.1.1 = { employer = 1300000259 }
+	1879.5.25 = { effect = { add_character_flag = w20c_full_name } }
+	1964.6.9 = { death = yes }
+}
+
+1300032082 = {
+	name = "Bernard Montgomery"
+	dynasty_house = house_w20c_montgomery
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 6
+	martial = 19
+	stewardship = 12
+	intrigue = 6
+	learning = 10
+	prowess = 8
+	trait = arrogant
+	trait = stubborn
+	trait = diligent
+	disallow_random_traits = yes
+	1887.11.17 = { birth = yes }
+	1929.1.1 = { employer = 1300000259 }
+	1887.11.17 = { effect = { add_character_flag = w20c_full_name } }
+	1903.11.17 = { trait = education_martial_4 }
+	1912.11.17 = { trait = cautious_leader }
+	1912.11.17 = { trait = organizer }
+	1976.3.24 = { death = yes }
+}
+
+1300032083 = {
+	name = "Montagu Norman"
+	dynasty_house = house_w20c_norman
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 12
+	martial = 2
+	stewardship = 20
+	intrigue = 13
+	learning = 12
+	prowess = 3
+	trait = education_stewardship_4
+	trait = shy
+	trait = eccentric
+	disallow_random_traits = yes
+	1871.9.6 = { birth = yes }
+	1929.1.1 = { employer = 1300000259 }
+	1871.9.6 = { effect = { add_character_flag = w20c_full_name } }
+	1950.2.4 = { death = yes }
+}
+
+1300032084 = {
+	name = "Ernest Rutherford"
+	dynasty_house = house_w20c_rutherford
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 13
+	martial = 4
+	stewardship = 11
+	intrigue = 3
+	learning = 22
+	prowess = 8
+	trait = education_learning_5
+	trait = gregarious
+	trait = honest
+	trait = generous
+	trait = intellect_good_2
+	disallow_random_traits = yes
+	1871.8.30 = { birth = yes }
+	1929.1.1 = { employer = 1300000259 }
+	1871.8.30 = { effect = { add_character_flag = w20c_full_name } }
+	1937.10.19 = { death = yes }
+}
+
+1300032085 = {
+	name = "Alan Turing"
+	dynasty_house = house_w20c_turing
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 4
+	martial = 4
+	stewardship = 5
+	intrigue = 12
+	learning = 23
+	prowess = 9
+	trait = education_learning_5
+	trait = shy
+	trait = eccentric
+	trait = honest
+	trait = intellect_good_3
+	trait = stuttering
+	trait = athletic
+	disallow_random_traits = yes
+	1912.6.23 = { birth = yes }
+	1929.1.1 = { employer = 1300000259 }
+	1912.6.23 = { effect = { add_character_flag = w20c_full_name } }
+	1954.6.7 = { death = yes }
+}
+
+1300032086 = {
+	name = "Éamon de Valera"
+	dynasty_house = house_w20c_devalera
+	faith = catholic
+	rite = roman_rite
+	culture = "irish"
+	diplomacy = 16
+	martial = 8
+	stewardship = 11
+	intrigue = 16
+	learning = 14
+	prowess = 6
+	trait = education_learning_3
+	trait = stubborn
+	trait = zealous
+	trait = deceitful
+	disallow_random_traits = yes
+	1882.10.14 = { birth = yes }
+	1929.1.1 = { employer = 1300000393 }
+	1882.10.14 = { effect = { add_character_flag = w20c_full_name } }
+	1975.8.29 = { death = yes }
+}
+
+1300032087 = {
+	name = "Adolf Hitler"
+	dynasty_house = house_w20c_hitler
+	faith = catholic
+	rite = roman_rite
+	culture = "german"
+	diplomacy = 17
+	martial = 9
+	stewardship = 7
+	intrigue = 17
+	learning = 8
+	prowess = 8
+	trait = arrogant
+	trait = wrathful
+	trait = paranoid
+	trait = zealous
+	disallow_random_traits = yes
+	1889.4.20 = { birth = yes }
+	1929.1.1 = { employer = 1300000506 }
+	1889.4.20 = { effect = { add_character_flag = w20c_full_name } }
+	1905.4.20 = { trait = education_diplomacy_3 }
+	1914.4.20 = { trait = populist_leader }
+	1945.4.30 = { death = yes }
+}
+
+1300032088 = {
+	name = "Heinrich Himmler"
+	dynasty_house = house_w20c_himmler
+	faith = catholic
+	rite = roman_rite
+	culture = "bavarian"
+	diplomacy = 7
+	martial = 6
+	stewardship = 15
+	intrigue = 14
+	learning = 9
+	prowess = 5
+	trait = diligent
+	trait = callous
+	trait = zealous
+	disallow_random_traits = yes
+	1900.10.7 = { birth = yes }
+	1929.1.1 = { employer = 1300000506 }
+	1900.10.7 = { effect = { add_character_flag = w20c_full_name } }
+	1916.10.7 = { trait = education_stewardship_3 }
+	1925.10.7 = { trait = administrator }
+	1945.5.23 = { death = yes }
+}
+
+1300032089 = {
+	name = "Franz von Papen"
+	dynasty_house = house_w20c_papen
+	faith = catholic
+	rite = roman_rite
+	culture = "german"
+	diplomacy = 13
+	martial = 9
+	stewardship = 8
+	intrigue = 12
+	learning = 8
+	prowess = 7
+	trait = education_diplomacy_2
+	trait = arrogant
+	trait = gregarious
+	trait = trusting
+	disallow_random_traits = yes
+	1879.10.29 = { birth = yes }
+	1929.1.1 = { employer = 1200002551 }
+	1879.10.29 = { effect = { add_character_flag = w20c_full_name } }
+	1969.5.2 = { death = yes }
+}
+
+1300032090 = {
+	name = "Kurt von Schleicher"
+	dynasty_house = house_w20c_schleicher
+	faith = christian_faith
+	culture = "german"
+	diplomacy = 14
+	martial = 11
+	stewardship = 10
+	intrigue = 20
+	learning = 9
+	prowess = 6
+	trait = education_intrigue_4
+	trait = deceitful
+	trait = gregarious
+	trait = ambitious
+	trait = schemer
+	disallow_random_traits = yes
+	1882.4.7 = { birth = yes }
+	1929.1.1 = { employer = 1300000347 }
+	1882.4.7 = { effect = { add_character_flag = w20c_full_name } }
+	1934.6.30 = { death = yes }
+}
+
+1300032091 = {
+	name = "Erwin Rommel"
+	dynasty_house = house_w20c_rommel
+	faith = christian_faith
+	culture = "swabian"
+	diplomacy = 10
+	martial = 20
+	stewardship = 8
+	intrigue = 7
+	learning = 8
+	prowess = 14
+	trait = brave
+	trait = ambitious
+	trait = impatient
+	disallow_random_traits = yes
+	1891.11.15 = { birth = yes }
+	1929.1.1 = { employer = 1300000507 }
+	1891.11.15 = { effect = { add_character_flag = w20c_full_name } }
+	1907.11.15 = { trait = education_martial_4 }
+	1916.11.15 = { trait = aggressive_attacker }
+	1916.11.15 = { trait = rough_terrain_expert }
+	1944.10.14 = { death = yes }
+}
+
+1300032092 = {
+	name = "Erich von Manstein"
+	dynasty_house = house_w20c_manstein
+	faith = christian_faith
+	culture = "german"
+	diplomacy = 8
+	martial = 21
+	stewardship = 11
+	intrigue = 8
+	learning = 13
+	prowess = 9
+	trait = arrogant
+	trait = calm
+	trait = ambitious
+	trait = intellect_good_1
+	disallow_random_traits = yes
+	1887.11.24 = { birth = yes }
+	1929.1.1 = { employer = 1200002818 }
+	1887.11.24 = { effect = { add_character_flag = w20c_full_name } }
+	1903.11.24 = { trait = education_martial_4 }
+	1912.11.24 = { trait = strategist }
+	1973.6.10 = { death = yes }
+}
+
+1300032093 = {
+	name = "Heinz Guderian"
+	dynasty_house = house_w20c_guderian
+	faith = christian_faith
+	culture = "german"
+	diplomacy = 7
+	martial = 19
+	stewardship = 10
+	intrigue = 7
+	learning = 12
+	prowess = 10
+	trait = arrogant
+	trait = impatient
+	trait = stubborn
+	disallow_random_traits = yes
+	1888.6.17 = { birth = yes }
+	1929.1.1 = { employer = 1300000347 }
+	1888.6.17 = { effect = { add_character_flag = w20c_full_name } }
+	1904.6.17 = { trait = education_martial_4 }
+	1913.6.17 = { trait = aggressive_attacker }
+	1954.5.14 = { death = yes }
+}
+
+1300032094 = {
+	name = "Gustav Krupp von Bohlen und Halbach"
+	dynasty_house = house_w20c_krupp
+	faith = christian_faith
+	culture = "german"
+	diplomacy = 10
+	martial = 4
+	stewardship = 17
+	intrigue = 7
+	learning = 9
+	prowess = 4
+	trait = education_stewardship_3
+	trait = diligent
+	trait = content
+	trait = loyal
+	trait = lifestyle_merchant
+	disallow_random_traits = yes
+	1870.8.7 = { birth = yes }
+	1929.1.1 = { employer = 1200003584 }
+	1870.8.7 = { effect = { add_character_flag = w20c_full_name } }
+	1950.1.16 = { death = yes }
+}
+
+1300032095 = {
+	name = "Crown Prince Wilhelm"
+	dynasty_house = house_w20c_hohenzollern
+	father = 1300000193
+	mother = 1300000588
+	faith = christian_faith
+	culture = "german"
+	diplomacy = 10
+	martial = 8
+	stewardship = 6
+	intrigue = 7
+	learning = 6
+	prowess = 10
+	trait = education_martial_1
+	trait = gregarious
+	trait = fickle
+	trait = lifestyle_hunter
+	trait = athletic
+	disallow_random_traits = yes
+	1882.5.6 = { birth = yes }
+	1901.1.1 = { employer = 1100004549 }
+	1929.1.1 = { employer = 1200004549 }
+	1882.5.6 = { effect = { add_character_flag = w20c_full_name } }
+	1951.7.20 = { death = yes }
+}
+
+1300032096 = {
+	name = "Engelbert Dollfuss"
+	dynasty_house = house_w20c_dollfuss
+	faith = catholic
+	rite = roman_rite
+	culture = "german"
+	diplomacy = 12
+	martial = 7
+	stewardship = 13
+	intrigue = 10
+	learning = 9
+	prowess = 5
+	trait = zealous
+	trait = arbitrary
+	disallow_random_traits = yes
+	1892.10.4 = { birth = yes }
+	1929.1.1 = { employer = 1300000402 }
+	1892.10.4 = { effect = { add_character_flag = w20c_full_name } }
+	1908.10.4 = { trait = education_stewardship_2 }
+	1934.7.25 = { death = yes }
+}
+
+1300032097 = {
+	name = "Ernst Rüdiger Starhemberg"
+	dynasty_house = house_w20c_starhemberg
+	faith = catholic
+	rite = roman_rite
+	culture = "german"
+	diplomacy = 11
+	martial = 10
+	stewardship = 5
+	intrigue = 8
+	learning = 6
+	prowess = 10
+	trait = wrathful
+	trait = fickle
+	trait = brave
+	disallow_random_traits = yes
+	1899.5.10 = { birth = yes }
+	1929.1.1 = { employer = 1200001665 }
+	1899.5.10 = { effect = { add_character_flag = w20c_full_name } }
+	1915.5.10 = { trait = education_martial_2 }
+	1956.3.15 = { death = yes }
+}
+
+1300032098 = {
+	name = "Karl Renner"
+	dynasty_house = house_w20c_renner
+	faith = catholic
+	rite = roman_rite
+	culture = "german"
+	diplomacy = 16
+	martial = 2
+	stewardship = 14
+	intrigue = 10
+	learning = 15
+	prowess = 3
+	trait = education_learning_3
+	trait = calm
+	trait = fickle
+	trait = administrator
+	disallow_random_traits = yes
+	1870.12.14 = { birth = yes }
+	1929.1.1 = { employer = 1300000402 }
+	1870.12.14 = { effect = { add_character_flag = w20c_full_name } }
+	1950.12.31 = { death = yes }
+}
+
+1300032099 = {
+	name = "Édouard Daladier"
+	dynasty_house = house_w20c_daladier
+	faith = catholic
+	rite = roman_rite
+	culture = "french"
+	diplomacy = 10
+	martial = 10
+	stewardship = 12
+	intrigue = 8
+	learning = 13
+	prowess = 7
+	trait = education_learning_3
+	trait = stubborn
+	trait = brave
+	disallow_random_traits = yes
+	1884.6.18 = { birth = yes }
+	1929.1.1 = { employer = 1200002989 }
+	1884.6.18 = { effect = { add_character_flag = w20c_full_name } }
+	1970.10.10 = { death = yes }
+}
+
+1300032100 = {
+	name = "Pierre Laval"
+	dynasty_house = house_w20c_laval
+	faith = catholic
+	rite = roman_rite
+	culture = "french"
+	diplomacy = 16
+	martial = 4
+	stewardship = 13
+	intrigue = 17
+	learning = 9
+	prowess = 5
+	trait = education_diplomacy_3
+	trait = cynical
+	trait = greedy
+	trait = gregarious
+	trait = schemer
+	disallow_random_traits = yes
+	1883.6.28 = { birth = yes }
+	1929.1.1 = { employer = 1300000257 }
+	1883.6.28 = { effect = { add_character_flag = w20c_full_name } }
+	1945.10.15 = { death = yes }
+}
+
+1300032101 = {
+	name = "Paul Reynaud"
+	dynasty_house = house_w20c_reynaud
+	faith = catholic
+	rite = roman_rite
+	culture = "french"
+	diplomacy = 14
+	martial = 6
+	stewardship = 14
+	intrigue = 8
+	learning = 13
+	prowess = 6
+	trait = education_diplomacy_3
+	trait = stubborn
+	trait = honest
+	trait = ambitious
+	disallow_random_traits = yes
+	1878.10.15 = { birth = yes }
+	1929.1.1 = { employer = 1300000257 }
+	1878.10.15 = { effect = { add_character_flag = w20c_full_name } }
+	1966.9.21 = { death = yes }
+}
+
+1300032102 = {
+	name = "Maurice Thorez"
+	dynasty_house = house_w20c_thorez
+	faith = catholic
+	rite = roman_rite
+	culture = "french"
+	diplomacy = 13
+	martial = 5
+	stewardship = 9
+	intrigue = 10
+	learning = 9
+	prowess = 10
+	trait = diligent
+	trait = zealous
+	disallow_random_traits = yes
+	1900.4.28 = { birth = yes }
+	1929.1.1 = { employer = 1300000257 }
+	1900.4.28 = { effect = { add_character_flag = w20c_full_name } }
+	1916.4.28 = { trait = education_learning_2 }
+	1925.4.28 = { trait = loyal }
+	1964.7.11 = { death = yes }
+}
+
+1300032104 = {
+	name = "Antonio Gramsci"
+	dynasty_house = house_w20c_gramsci
+	faith = catholic
+	rite = roman_rite
+	culture = "sardinian"
+	diplomacy = 9
+	martial = 3
+	stewardship = 6
+	intrigue = 8
+	learning = 20
+	prowess = 1
+	trait = stubborn
+	trait = shy
+	trait = patient
+	trait = hunchbacked
+	trait = physique_bad_2
+	disallow_random_traits = yes
+	1891.1.22 = { birth = yes }
+	1929.1.1 = { employer = 1200004667 }
+	1891.1.22 = { effect = { add_character_flag = w20c_full_name } }
+	1907.1.22 = { trait = education_learning_4 }
+	1916.1.22 = { trait = erudite }
+	1937.4.27 = { death = yes }
+}
+
+1300032105 = {
+	name = "Palmiro Togliatti"
+	dynasty_house = house_w20c_togliatti
+	faith = catholic
+	rite = roman_rite
+	culture = "italian"
+	diplomacy = 15
+	martial = 4
+	stewardship = 10
+	intrigue = 17
+	learning = 15
+	prowess = 4
+	trait = calm
+	trait = cynical
+	trait = shy
+	disallow_random_traits = yes
+	1893.3.26 = { birth = yes }
+	1929.1.1 = { employer = 1300000326 }
+	1893.3.26 = { effect = { add_character_flag = w20c_full_name } }
+	1909.3.26 = { trait = education_intrigue_3 }
+	1918.3.26 = { trait = erudite }
+	1964.8.21 = { death = yes }
+}
+
+1300032106 = {
+	name = "Alcide De Gasperi"
+	dynasty_house = house_w20c_degasperi
+	faith = catholic
+	rite = roman_rite
+	culture = "italian"
+	diplomacy = 17
+	martial = 3
+	stewardship = 14
+	intrigue = 9
+	learning = 12
+	prowess = 4
+	trait = education_diplomacy_3
+	trait = patient
+	trait = calm
+	trait = humble
+	disallow_random_traits = yes
+	1881.4.3 = { birth = yes }
+	1929.1.1 = { employer = 1300000189 }
+	1881.4.3 = { effect = { add_character_flag = w20c_full_name } }
+	1954.8.19 = { death = yes }
+}
+
+1300032107 = {
+	name = "Eugenio Pacelli"
+	dynasty_house = house_w20c_pacelli
+	faith = catholic
+	rite = roman_rite
+	culture = "italian"
+	diplomacy = 19
+	martial = 3
+	stewardship = 12
+	intrigue = 11
+	learning = 16
+	prowess = 3
+	trait = education_diplomacy_4
+	trait = zealous
+	trait = calm
+	trait = diligent
+	trait = diplomat
+	disallow_random_traits = yes
+	1876.3.2 = { birth = yes }
+	1929.1.1 = { employer = 1300000347 }
+	1876.3.2 = { effect = { add_character_flag = w20c_full_name } }
+	1958.10.9 = { death = yes }
+}
+
+1300032108 = {
+	name = "Giovanni Agnelli"
+	dynasty_house = house_w20c_agnelli
+	faith = catholic
+	rite = roman_rite
+	culture = "italian"
+	diplomacy = 11
+	martial = 6
+	stewardship = 20
+	intrigue = 10
+	learning = 9
+	prowess = 6
+	trait = education_stewardship_4
+	trait = ambitious
+	trait = arrogant
+	trait = lifestyle_merchant
+	disallow_random_traits = yes
+	1866.8.13 = { birth = yes }
+	1901.1.1 = { employer = 1100000763 }
+	1929.1.1 = { employer = 1200000763 }
+	1866.8.13 = { effect = { add_character_flag = w20c_full_name } }
+	1945.12.16 = { death = yes }
+}
+
+1300032109 = {
+	name = "Francisco Franco"
+	dynasty_house = house_w20c_franco
+	faith = catholic
+	rite = roman_rite
+	culture = "galician"
+	diplomacy = 8
+	martial = 15
+	stewardship = 14
+	intrigue = 14
+	learning = 7
+	prowess = 10
+	trait = callous
+	trait = temperate
+	trait = patient
+	disallow_random_traits = yes
+	1892.12.4 = { birth = yes }
+	1929.1.1 = { employer = 1200000565 }
+	1892.12.4 = { effect = { add_character_flag = w20c_full_name } }
+	1908.12.4 = { trait = education_martial_3 }
+	1917.12.4 = { trait = cautious_leader }
+	1917.12.4 = { trait = logistician }
+	1975.11.20 = { death = yes }
+}
+
+1300032110 = {
+	name = "Manuel Azaña"
+	dynasty_house = house_w20c_azana
+	faith = catholic
+	rite = roman_rite
+	culture = "castilian"
+	diplomacy = 15
+	martial = 3
+	stewardship = 12
+	intrigue = 7
+	learning = 17
+	prowess = 3
+	trait = education_learning_4
+	trait = arrogant
+	trait = stubborn
+	disallow_random_traits = yes
+	1880.1.10 = { birth = yes }
+	1929.1.1 = { employer = 1300000014 }
+	1880.1.10 = { effect = { add_character_flag = w20c_full_name } }
+	1940.11.3 = { death = yes }
+}
+
+1300032111 = {
+	name = "José Antonio Primo de Rivera"
+	dynasty_house = house_w20c_1929_125
+	father = 1300000325
+	faith = catholic
+	rite = roman_rite
+	culture = "castilian"
+	diplomacy = 15
+	martial = 7
+	stewardship = 5
+	intrigue = 9
+	learning = 10
+	prowess = 10
+	trait = education_diplomacy_2
+	trait = arrogant
+	trait = wrathful
+	trait = gregarious
+	disallow_random_traits = yes
+	1903.4.24 = { birth = yes }
+	1929.1.1 = { employer = 1300000014 }
+	1903.4.24 = { effect = { add_character_flag = w20c_full_name } }
+	1936.11.20 = { death = yes }
+}
+
+1300032112 = {
+	name = "Francisco Largo Caballero"
+	dynasty_house = house_w20c_caballero
+	faith = catholic
+	rite = roman_rite
+	culture = "castilian"
+	diplomacy = 10
+	martial = 4
+	stewardship = 12
+	intrigue = 8
+	learning = 6
+	prowess = 7
+	trait = education_stewardship_2
+	trait = stubborn
+	trait = humble
+	trait = temperate
+	trait = populist_leader
+	disallow_random_traits = yes
+	1869.10.15 = { birth = yes }
+	1929.1.1 = { employer = 1300000014 }
+	1869.10.15 = { effect = { add_character_flag = w20c_full_name } }
+	1946.3.23 = { death = yes }
+}
+
+1300032113 = {
+	name = "Dolores Ibárruri"
+	dynasty_house = house_w20c_ibarruri
+	female = yes
+	faith = catholic
+	rite = roman_rite
+	culture = "basque"
+	diplomacy = 17
+	martial = 5
+	stewardship = 7
+	intrigue = 8
+	learning = 8
+	prowess = 5
+	trait = zealous
+	trait = brave
+	disallow_random_traits = yes
+	1895.12.9 = { birth = yes }
+	1929.1.1 = { employer = 1200002460 }
+	1895.12.9 = { effect = { add_character_flag = w20c_full_name } }
+	1911.12.9 = { trait = education_diplomacy_3 }
+	1920.12.9 = { trait = populist_leader }
+	1989.11.12 = { death = yes }
+}
+
+1300032114 = {
+	name = "António de Oliveira Salazar"
+	dynasty_house = house_w20c_salazar
+	faith = catholic
+	rite = roman_rite
+	culture = "portuguese"
+	diplomacy = 9
+	martial = 3
+	stewardship = 21
+	intrigue = 13
+	learning = 17
+	prowess = 3
+	trait = diligent
+	trait = shy
+	trait = temperate
+	trait = arrogant
+	disallow_random_traits = yes
+	1889.4.28 = { birth = yes }
+	1929.1.1 = { employer = 1300000342 }
+	1889.4.28 = { effect = { add_character_flag = w20c_full_name } }
+	1905.4.28 = { trait = education_stewardship_4 }
+	1970.7.27 = { death = yes }
+}
+
+1300032115 = {
+	name = "Manuel II"
+	dynasty_house = house_w20c_braganza
+	father = 1300000040
+	faith = catholic
+	rite = roman_rite
+	culture = "portuguese"
+	diplomacy = 13
+	martial = 5
+	stewardship = 8
+	intrigue = 4
+	learning = 16
+	prowess = 7
+	trait = honest
+	trait = humble
+	trait = content
+	disallow_random_traits = yes
+	1889.11.15 = { birth = yes }
+	1901.1.1 = { employer = 1300000040 }
+	1929.1.1 = { employer = 1300000259 }
+	1889.11.15 = { effect = { add_character_flag = w20c_full_name } }
+	1905.11.15 = { trait = education_learning_3 }
+	1914.11.15 = { trait = erudite }
+	1932.7.2 = { death = yes }
+}
+
+1300032116 = {
+	name = "Prince Leopold"
+	dynasty_house = house_w20c_scg_belgian
+	father = 1300000208
+	faith = catholic
+	rite = roman_rite
+	culture = "french"
+	diplomacy = 8
+	martial = 8
+	stewardship = 9
+	intrigue = 7
+	learning = 8
+	prowess = 8
+	trait = education_martial_1
+	trait = stubborn
+	trait = brave
+	disallow_random_traits = yes
+	1901.11.3 = { birth = yes }
+	1929.1.1 = { employer = 1300000208 }
+	1901.11.3 = { effect = { add_character_flag = w20c_full_name } }
+	1983.9.25 = { death = yes }
+}
+
+1300032117 = {
+	name = "Princess Juliana"
+	dynasty_house = house_w20c_orange_nassau
+	mother = 1300000194
+	female = yes
+	faith = christian_faith
+	culture = "dutch"
+	diplomacy = 13
+	martial = 2
+	stewardship = 8
+	intrigue = 4
+	learning = 11
+	prowess = 3
+	trait = education_learning_2
+	trait = compassionate
+	trait = humble
+	trait = trusting
+	disallow_random_traits = yes
+	1909.4.30 = { birth = yes }
+	1929.1.1 = { employer = 1300000194 }
+	1909.4.30 = { effect = { add_character_flag = w20c_full_name } }
+	2004.3.20 = { death = yes }
+}
+
+1300032118 = {
+	name = "Niels Bohr"
+	dynasty_house = house_w20c_bohr
+	faith = christian_faith
+	culture = "danish"
+	diplomacy = 13
+	martial = 3
+	stewardship = 8
+	intrigue = 5
+	learning = 23
+	prowess = 8
+	trait = humble
+	trait = gregarious
+	trait = intellect_good_2
+	disallow_random_traits = yes
+	1885.10.7 = { birth = yes }
+	1929.1.1 = { employer = 1300000236 }
+	1885.10.7 = { effect = { add_character_flag = w20c_full_name } }
+	1901.10.7 = { trait = education_learning_5 }
+	1910.10.7 = { trait = athletic }
+	1962.11.18 = { death = yes }
+}
+
+1300032119 = {
+	name = "Thorvald Stauning"
+	dynasty_house = house_w20c_stauning
+	faith = christian_faith
+	culture = "danish"
+	diplomacy = 17
+	martial = 4
+	stewardship = 14
+	intrigue = 10
+	learning = 8
+	prowess = 7
+	trait = education_diplomacy_3
+	trait = gregarious
+	trait = calm
+	trait = populist_leader
+	disallow_random_traits = yes
+	1873.10.26 = { birth = yes }
+	1929.1.1 = { employer = 1300000236 }
+	1873.10.26 = { effect = { add_character_flag = w20c_full_name } }
+	1942.5.3 = { death = yes }
+}
+
+1300032120 = {
+	name = "Per Albin Hansson"
+	dynasty_house = house_w20c_hansson
+	faith = christian_faith
+	culture = "swedish"
+	diplomacy = 17
+	martial = 3
+	stewardship = 15
+	intrigue = 9
+	learning = 8
+	prowess = 6
+	trait = gregarious
+	trait = compassionate
+	disallow_random_traits = yes
+	1885.10.28 = { birth = yes }
+	1929.1.1 = { employer = 1300000265 }
+	1885.10.28 = { effect = { add_character_flag = w20c_full_name } }
+	1901.10.28 = { trait = education_diplomacy_3 }
+	1910.10.28 = { trait = populist_leader }
+	1946.10.6 = { death = yes }
+}
+
+1300032121 = {
+	name = "Vidkun Quisling"
+	dynasty_house = house_w20c_quisling
+	faith = christian_faith
+	culture = "norwegian"
+	diplomacy = 5
+	martial = 9
+	stewardship = 11
+	intrigue = 9
+	learning = 16
+	prowess = 6
+	trait = shy
+	trait = arrogant
+	trait = diligent
+	disallow_random_traits = yes
+	1887.7.18 = { birth = yes }
+	1929.1.1 = { employer = 1300000326 }
+	1887.7.18 = { effect = { add_character_flag = w20c_full_name } }
+	1903.7.18 = { trait = education_learning_3 }
+	1912.7.18 = { trait = disloyal }
+	1945.10.24 = { death = yes }
+}
+
+1300032124 = {
+	name = "Konstantin Päts"
+	dynasty_house = house_w20c_pats
+	faith = orthodox
+	culture = "estonian"
+	diplomacy = 13
+	martial = 5
+	stewardship = 15
+	intrigue = 12
+	learning = 10
+	prowess = 4
+	trait = education_stewardship_3
+	trait = calm
+	trait = ambitious
+	disallow_random_traits = yes
+	1874.2.23 = { birth = yes }
+	1929.1.1 = { employer = 1300000222 }
+	1874.2.23 = { effect = { add_character_flag = w20c_full_name } }
+	1956.1.18 = { death = yes }
+}
+
+1300032125 = {
+	name = "Kārlis Ulmanis"
+	dynasty_house = house_w20c_ulmanis
+	faith = christian_faith
+	culture = "latgalian"
+	diplomacy = 14
+	martial = 5
+	stewardship = 16
+	intrigue = 12
+	learning = 9
+	prowess = 5
+	trait = education_stewardship_3
+	trait = ambitious
+	trait = arrogant
+	trait = populist_leader
+	disallow_random_traits = yes
+	1877.9.4 = { birth = yes }
+	1929.1.1 = { employer = 1300000267 }
+	1877.9.4 = { effect = { add_character_flag = w20c_full_name } }
+	1942.9.20 = { death = yes }
+}
+
+1300032126 = {
+	name = "Edward Rydz-Śmigły"
+	dynasty_house = house_w20c_rydz
+	faith = catholic
+	rite = roman_rite
+	culture = "polish"
+	diplomacy = 9
+	martial = 13
+	stewardship = 8
+	intrigue = 6
+	learning = 9
+	prowess = 9
+	trait = stubborn
+	trait = brave
+	disallow_random_traits = yes
+	1886.3.11 = { birth = yes }
+	1929.1.1 = { employer = 1300000280 }
+	1886.3.11 = { effect = { add_character_flag = w20c_full_name } }
+	1902.3.11 = { trait = education_martial_2 }
+	1911.3.11 = { trait = loyal }
+	1941.12.2 = { death = yes }
+}
+
+1300032127 = {
+	name = "Józef Beck"
+	dynasty_house = house_w20c_jbeck
+	faith = christian_faith
+	culture = "polish"
+	diplomacy = 14
+	martial = 8
+	stewardship = 8
+	intrigue = 15
+	learning = 10
+	prowess = 8
+	trait = arrogant
+	trait = stubborn
+	disallow_random_traits = yes
+	1894.10.4 = { birth = yes }
+	1929.1.1 = { employer = 1300000280 }
+	1894.10.4 = { effect = { add_character_flag = w20c_full_name } }
+	1910.10.4 = { trait = education_diplomacy_3 }
+	1944.6.5 = { death = yes }
+}
+
+1300032129 = {
+	name = "Władysław Sikorski"
+	dynasty_house = house_w20c_sikorski
+	faith = catholic
+	rite = roman_rite
+	culture = "polish"
+	diplomacy = 14
+	martial = 15
+	stewardship = 12
+	intrigue = 10
+	learning = 12
+	prowess = 7
+	trait = education_martial_3
+	trait = ambitious
+	trait = just
+	trait = military_engineer
+	disallow_random_traits = yes
+	1881.5.20 = { birth = yes }
+	1929.1.1 = { employer = 1300000280 }
+	1881.5.20 = { effect = { add_character_flag = w20c_full_name } }
+	1943.7.4 = { death = yes }
+}
+
+1300032130 = {
+	name = "Andrej Hlinka"
+	dynasty_house = house_w20c_hlinka
+	faith = catholic
+	rite = roman_rite
+	culture = "slovien"
+	diplomacy = 13
+	martial = 3
+	stewardship = 7
+	intrigue = 6
+	learning = 9
+	prowess = 5
+	trait = education_learning_2
+	trait = stubborn
+	trait = wrathful
+	trait = trusting
+	trait = zealous
+	trait = populist_leader
+	disallow_random_traits = yes
+	1864.9.27 = { birth = yes }
+	1929.1.1 = { employer = 1200002643 }
+	1864.9.27 = { effect = { add_character_flag = w20c_full_name } }
+	1938.8.16 = { death = yes }
+}
+
+1300032131 = {
+	name = "Klement Gottwald"
+	dynasty_house = house_w20c_gottwald
+	faith = catholic
+	rite = roman_rite
+	culture = "czech"
+	diplomacy = 11
+	martial = 4
+	stewardship = 7
+	intrigue = 13
+	learning = 5
+	prowess = 6
+	trait = callous
+	trait = cynical
+	disallow_random_traits = yes
+	1896.11.23 = { birth = yes }
+	1929.1.1 = { employer = 1300000188 }
+	1896.11.23 = { effect = { add_character_flag = w20c_full_name } }
+	1912.11.23 = { trait = education_intrigue_2 }
+	1921.11.23 = { trait = drunkard }
+	1953.3.14 = { death = yes }
+}
+
+1300032132 = {
+	name = "Gyula Gömbös"
+	dynasty_house = house_w20c_gombos
+	faith = christian_faith
+	culture = "hungarian"
+	diplomacy = 13
+	martial = 11
+	stewardship = 10
+	intrigue = 12
+	learning = 6
+	prowess = 8
+	trait = ambitious
+	trait = gregarious
+	trait = fickle
+	disallow_random_traits = yes
+	1886.12.26 = { birth = yes }
+	1929.1.1 = { employer = 1300000328 }
+	1886.12.26 = { effect = { add_character_flag = w20c_full_name } }
+	1902.12.26 = { trait = education_martial_2 }
+	1936.10.6 = { death = yes }
+}
+
+1300032133 = {
+	name = "Ion Antonescu"
+	dynasty_house = house_w20c_antonescu
+	faith = orthodox
+	culture = "vlach"
+	diplomacy = 6
+	martial = 15
+	stewardship = 12
+	intrigue = 8
+	learning = 9
+	prowess = 9
+	trait = education_martial_3
+	trait = wrathful
+	trait = stubborn
+	trait = ambitious
+	trait = irritable
+	disallow_random_traits = yes
+	1882.6.14 = { birth = yes }
+	1929.1.1 = { employer = 1300000324 }
+	1882.6.14 = { effect = { add_character_flag = w20c_full_name } }
+	1946.6.1 = { death = yes }
+}
+
+1300032134 = {
+	name = "Corneliu Zelea Codreanu"
+	dynasty_house = house_w20c_codreanu
+	faith = orthodox
+	culture = "vlach"
+	diplomacy = 15
+	martial = 8
+	stewardship = 5
+	intrigue = 11
+	learning = 7
+	prowess = 11
+	trait = zealous
+	trait = callous
+	disallow_random_traits = yes
+	1899.9.13 = { birth = yes }
+	1929.1.1 = { employer = 1200002820 }
+	1899.9.13 = { effect = { add_character_flag = w20c_full_name } }
+	1915.9.13 = { trait = education_diplomacy_2 }
+	1924.9.13 = { trait = lifestyle_mystic }
+	1924.9.13 = { trait = populist_leader }
+	1938.11.30 = { death = yes }
+}
+
+1300032135 = {
+	name = "Josip Broz Tito"
+	dynasty_house = house_w20c_tito
+	faith = catholic
+	rite = roman_rite
+	culture = "croatian"
+	diplomacy = 17
+	martial = 15
+	stewardship = 12
+	intrigue = 16
+	learning = 8
+	prowess = 11
+	trait = brave
+	trait = arrogant
+	trait = gregarious
+	disallow_random_traits = yes
+	1892.5.7 = { birth = yes }
+	1929.1.1 = { employer = 1200002509 }
+	1892.5.7 = { effect = { add_character_flag = w20c_full_name } }
+	1908.5.7 = { trait = education_diplomacy_3 }
+	1917.5.7 = { trait = flexible_leader }
+	1917.5.7 = { trait = profligate }
+	1980.5.4 = { death = yes }
+}
+
+1300032136 = {
+	name = "Ante Pavelić"
+	dynasty_house = house_w20c_pavelic
+	faith = catholic
+	rite = roman_rite
+	culture = "croatian"
+	diplomacy = 8
+	martial = 6
+	stewardship = 6
+	intrigue = 16
+	learning = 9
+	prowess = 5
+	trait = callous
+	trait = vengeful
+	trait = zealous
+	disallow_random_traits = yes
+	1889.7.14 = { birth = yes }
+	1929.1.1 = { employer = 1200002509 }
+	1889.7.14 = { effect = { add_character_flag = w20c_full_name } }
+	1905.7.14 = { trait = education_intrigue_3 }
+	1914.7.14 = { trait = schemer }
+	1959.12.28 = { death = yes }
+}
+
+1300032137 = {
+	name = "Vladko Maček"
+	dynasty_house = house_w20c_macek
+	faith = catholic
+	rite = roman_rite
+	culture = "croatian"
+	diplomacy = 14
+	martial = 4
+	stewardship = 10
+	intrigue = 7
+	learning = 10
+	prowess = 5
+	trait = education_diplomacy_3
+	trait = patient
+	trait = compassionate
+	disallow_random_traits = yes
+	1879.6.20 = { birth = yes }
+	1929.1.1 = { employer = 1200002509 }
+	1879.6.20 = { effect = { add_character_flag = w20c_full_name } }
+	1964.5.15 = { death = yes }
+}
+
+1300032138 = {
+	name = "Prince Paul"
+	dynasty_house = house_w20c_karadjordjevic
+	faith = orthodox
+	culture = "serbian"
+	diplomacy = 13
+	martial = 3
+	stewardship = 9
+	intrigue = 7
+	learning = 15
+	prowess = 5
+	trait = shy
+	trait = honest
+	trait = craven
+	disallow_random_traits = yes
+	1893.4.27 = { birth = yes }
+	1929.1.1 = { employer = 1300000209 }
+	1893.4.27 = { effect = { add_character_flag = w20c_full_name } }
+	1909.4.27 = { trait = education_learning_3 }
+	1918.4.27 = { trait = erudite }
+	1918.4.27 = { trait = lifestyle_hunter }
+	1976.9.14 = { death = yes }
+}
+
+1300032139 = {
+	name = "Crown Prince Peter"
+	dynasty_house = house_w20c_karadjordjevic
+	father = 1300000209
+	faith = orthodox
+	culture = "serbian"
+	diplomacy = 6
+	martial = 4
+	stewardship = 4
+	intrigue = 4
+	learning = 6
+	prowess = 7
+	trait = impatient
+	trait = trusting
+	disallow_random_traits = yes
+	1923.9.6 = { birth = yes }
+	1929.1.1 = { employer = 1300000209 }
+	1923.9.6 = { effect = { add_character_flag = w20c_full_name } }
+	1939.9.6 = { trait = education_learning_1 }
+	1948.9.6 = { trait = drunkard }
+	1948.9.6 = { trait = improvident }
+	1970.11.3 = { death = yes }
+}
+
+1300032140 = {
+	name = "Georgi Dimitrov"
+	dynasty_house = house_w20c_dimitrov
+	faith = christian_faith
+	culture = "bulgarian"
+	diplomacy = 16
+	martial = 6
+	stewardship = 11
+	intrigue = 13
+	learning = 8
+	prowess = 9
+	trait = education_diplomacy_3
+	trait = brave
+	trait = gregarious
+	trait = loyal
+	disallow_random_traits = yes
+	1882.6.18 = { birth = yes }
+	1929.1.1 = { employer = 1300000326 }
+	1882.6.18 = { effect = { add_character_flag = w20c_full_name } }
+	1949.7.2 = { death = yes }
+}
+
+1300032141 = {
+	name = "Ioannis Metaxas"
+	dynasty_house = house_w20c_metaxas
+	faith = orthodox
+	culture = "greek"
+	diplomacy = 7
+	martial = 16
+	stewardship = 14
+	intrigue = 13
+	learning = 12
+	prowess = 4
+	trait = education_martial_4
+	trait = paranoid
+	trait = stubborn
+	trait = strategist
+	disallow_random_traits = yes
+	1871.4.12 = { birth = yes }
+	1929.1.1 = { employer = 1300000401 }
+	1871.4.12 = { effect = { add_character_flag = w20c_full_name } }
+	1941.1.29 = { death = yes }
+}
+
+1300032142 = {
+	name = "George II"
+	dynasty_house = house_w20c_glucksburg_greek
+	father = 1300000584
+	mother = 1300000583
+	faith = orthodox
+	culture = "greek"
+	diplomacy = 5
+	martial = 9
+	stewardship = 8
+	intrigue = 9
+	learning = 9
+	prowess = 8
+	trait = shy
+	trait = calm
+	disallow_random_traits = yes
+	1890.7.19 = { birth = yes }
+	1901.1.1 = { employer = 1300000080 }
+	1929.1.1 = { employer = 1300000324 }
+	1890.7.19 = { effect = { add_character_flag = w20c_full_name } }
+	1906.7.19 = { trait = education_martial_2 }
+	1915.7.19 = { trait = reclusive }
+	1947.4.1 = { death = yes }
+}
+
+1300032143 = {
+	name = "Enver Hoxha"
+	dynasty_house = house_w20c_hoxha
+	faith = sunni
+	rite = hanafi
+	culture = "albanian"
+	diplomacy = 12
+	martial = 9
+	stewardship = 8
+	intrigue = 19
+	learning = 12
+	prowess = 8
+	trait = education_intrigue_3
+	trait = paranoid
+	trait = callous
+	trait = zealous
+	disallow_random_traits = yes
+	1908.10.16 = { birth = yes }
+	1929.1.1 = { employer = 1200001758 }
+	1908.10.16 = { effect = { add_character_flag = w20c_full_name } }
+	1985.4.11 = { death = yes }
+}
+
+1300032144 = {
+	name = "İsmet İnönü"
+	dynasty_house = house_w20c_inonu
+	faith = sunni
+	rite = hanafi
+	culture = "turkish"
+	diplomacy = 15
+	martial = 14
+	stewardship = 15
+	intrigue = 12
+	learning = 12
+	prowess = 6
+	trait = education_martial_3
+	trait = stubborn
+	trait = calm
+	trait = diligent
+	trait = diplomat
+	trait = cautious_leader
+	disallow_random_traits = yes
+	1884.9.24 = { birth = yes }
+	1929.1.1 = { employer = 1300000338 }
+	1884.9.24 = { effect = { add_character_flag = w20c_full_name } }
+	1973.12.25 = { death = yes }
+}
+
+1300032145 = {
+	name = "Fevzi Çakmak"
+	dynasty_house = house_w20c_cakmak
+	faith = sunni
+	rite = hanafi
+	culture = "turkish"
+	diplomacy = 10
+	martial = 15
+	stewardship = 10
+	intrigue = 5
+	learning = 9
+	prowess = 5
+	trait = education_martial_3
+	trait = content
+	trait = compassionate
+	trait = humble
+	trait = loyal
+	trait = organizer
+	disallow_random_traits = yes
+	1876.1.12 = { birth = yes }
+	1929.1.1 = { employer = 1300000338 }
+	1876.1.12 = { effect = { add_character_flag = w20c_full_name } }
+	1950.4.10 = { death = yes }
+}
+
+1300032146 = {
+	name = "Abdülmecid II"
+	dynasty_house = house_w20c_osman
+	faith = sunni
+	rite = hanafi
+	culture = "turkish"
+	diplomacy = 10
+	martial = 4
+	stewardship = 6
+	intrigue = 5
+	learning = 15
+	prowess = 4
+	trait = education_learning_3
+	trait = arrogant
+	trait = generous
+	trait = erudite
+	trait = irritable
+	disallow_random_traits = yes
+	1868.5.29 = { birth = yes }
+	1901.1.1 = { employer = 1300000004 }
+	1929.1.1 = { employer = 1200002989 }
+	1868.5.29 = { effect = { add_character_flag = w20c_full_name } }
+	1944.8.23 = { death = yes }
+}
+
+1300032147 = {
+	name = "Vyacheslav Molotov"
+	dynasty_house = house_w20c_molotov
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 9
+	martial = 6
+	stewardship = 17
+	intrigue = 15
+	learning = 9
+	prowess = 5
+	trait = callous
+	trait = diligent
+	trait = stubborn
+	disallow_random_traits = yes
+	1890.3.9 = { birth = yes }
+	1929.1.1 = { employer = 1300000326 }
+	1890.3.9 = { effect = { add_character_flag = w20c_full_name } }
+	1906.3.9 = { trait = education_stewardship_3 }
+	1915.3.9 = { trait = loyal }
+	1986.11.8 = { death = yes }
+}
+
+1300032148 = {
+	name = "Lazar Kaganovich"
+	dynasty_house = house_w20c_kaganovich
+	faith = rabbinic_faith
+	rite = rabbinism
+	culture = "ashkenazi"
+	diplomacy = 7
+	martial = 8
+	stewardship = 16
+	intrigue = 14
+	learning = 5
+	prowess = 10
+	trait = wrathful
+	trait = callous
+	disallow_random_traits = yes
+	1893.11.22 = { birth = yes }
+	1929.1.1 = { employer = 1300000326 }
+	1893.11.22 = { effect = { add_character_flag = w20c_full_name } }
+	1909.11.22 = { trait = education_stewardship_3 }
+	1918.11.22 = { trait = loyal }
+	1918.11.22 = { trait = overseer }
+	1991.7.25 = { death = yes }
+}
+
+1300032149 = {
+	name = "Kliment Voroshilov"
+	dynasty_house = house_w20c_voroshilov
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 12
+	martial = 9
+	stewardship = 7
+	intrigue = 7
+	learning = 5
+	prowess = 13
+	trait = education_martial_1
+	trait = gregarious
+	trait = forgiving
+	trait = loyal
+	disallow_random_traits = yes
+	1881.2.4 = { birth = yes }
+	1929.1.1 = { employer = 1300000326 }
+	1881.2.4 = { effect = { add_character_flag = w20c_full_name } }
+	1969.12.2 = { death = yes }
+}
+
+1300032150 = {
+	name = "Georgy Zhukov"
+	dynasty_house = house_w20c_zhukov
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 5
+	martial = 20
+	stewardship = 11
+	intrigue = 6
+	learning = 8
+	prowess = 14
+	trait = stubborn
+	trait = wrathful
+	trait = brave
+	trait = arrogant
+	disallow_random_traits = yes
+	1896.12.1 = { birth = yes }
+	1929.1.1 = { employer = 1200002366 }
+	1896.12.1 = { effect = { add_character_flag = w20c_full_name } }
+	1912.12.1 = { trait = education_martial_4 }
+	1921.12.1 = { trait = aggressive_attacker }
+	1921.12.1 = { trait = open_terrain_expert }
+	1974.6.18 = { death = yes }
+}
+
+1300032151 = {
+	name = "Alexei Rykov"
+	dynasty_house = house_w20c_rykov
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 12
+	martial = 4
+	stewardship = 17
+	intrigue = 7
+	learning = 10
+	prowess = 6
+	trait = education_stewardship_3
+	trait = humble
+	trait = honest
+	trait = compassionate
+	trait = administrator
+	trait = stuttering
+	disallow_random_traits = yes
+	1881.2.25 = { birth = yes }
+	1929.1.1 = { employer = 1300000326 }
+	1881.2.25 = { effect = { add_character_flag = w20c_full_name } }
+	1938.3.15 = { death = yes }
+}
+
+1300032152 = {
+	name = "Grigory Zinoviev"
+	dynasty_house = house_w20c_zinoviev
+	faith = rabbinic_faith
+	rite = rabbinism
+	culture = "ashkenazi"
+	diplomacy = 15
+	martial = 3
+	stewardship = 8
+	intrigue = 12
+	learning = 11
+	prowess = 3
+	trait = education_diplomacy_3
+	trait = craven
+	trait = arrogant
+	trait = ambitious
+	disallow_random_traits = yes
+	1883.9.23 = { birth = yes }
+	1929.1.1 = { employer = 1300000326 }
+	1883.9.23 = { effect = { add_character_flag = w20c_full_name } }
+	1936.8.25 = { death = yes }
+}
+
+1300032153 = {
+	name = "Lev Kamenev"
+	dynasty_house = house_w20c_kamenev
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 14
+	martial = 3
+	stewardship = 11
+	intrigue = 11
+	learning = 13
+	prowess = 4
+	trait = education_learning_2
+	trait = content
+	trait = fickle
+	disallow_random_traits = yes
+	1883.7.18 = { birth = yes }
+	1929.1.1 = { employer = 1300000326 }
+	1883.7.18 = { effect = { add_character_flag = w20c_full_name } }
+	1936.8.25 = { death = yes }
+}
+
+1300032154 = {
+	name = "Sergei Kirov"
+	dynasty_house = house_w20c_kirov
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 17
+	martial = 8
+	stewardship = 14
+	intrigue = 11
+	learning = 8
+	prowess = 11
+	trait = gregarious
+	trait = brave
+	disallow_random_traits = yes
+	1886.3.27 = { birth = yes }
+	1929.1.1 = { employer = 1200000052 }
+	1886.3.27 = { effect = { add_character_flag = w20c_full_name } }
+	1902.3.27 = { trait = education_diplomacy_3 }
+	1911.3.27 = { trait = populist_leader }
+	1934.12.1 = { death = yes }
+}
+
+1300032155 = {
+	name = "Nikita Khrushchev"
+	dynasty_house = house_w20c_khrushchev
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 12
+	martial = 8
+	stewardship = 13
+	intrigue = 14
+	learning = 4
+	prowess = 10
+	trait = ambitious
+	trait = gregarious
+	trait = impatient
+	disallow_random_traits = yes
+	1894.4.15 = { birth = yes }
+	1929.1.1 = { employer = 1200000749 }
+	1894.4.15 = { effect = { add_character_flag = w20c_full_name } }
+	1910.4.15 = { trait = education_stewardship_2 }
+	1971.9.11 = { death = yes }
+}
+
+1300032156 = {
+	name = "Lavrentiy Beria"
+	dynasty_house = house_w20c_beria
+	faith = orthodox
+	culture = "georgian"
+	diplomacy = 9
+	martial = 7
+	stewardship = 17
+	intrigue = 21
+	learning = 8
+	prowess = 8
+	trait = deceitful
+	trait = callous
+	trait = ambitious
+	disallow_random_traits = yes
+	1899.3.29 = { birth = yes }
+	1929.1.1 = { employer = 1200000631 }
+	1899.3.29 = { effect = { add_character_flag = w20c_full_name } }
+	1915.3.28 = { trait = education_intrigue_4 }
+	1924.3.28 = { trait = schemer }
+	1924.3.28 = { trait = administrator }
+	1953.12.23 = { death = yes }
+}
+
+1300032157 = {
+	name = "Nadezhda Krupskaya"
+	dynasty_house = house_w20c_krupskaya
+	female = yes
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 10
+	martial = 2
+	stewardship = 11
+	intrigue = 8
+	learning = 14
+	prowess = 2
+	trait = education_learning_3
+	trait = humble
+	trait = diligent
+	trait = loyal
+	disallow_random_traits = yes
+	1869.2.26 = { birth = yes }
+	1901.1.1 = { employer = 1100000484 }
+	1929.1.1 = { employer = 1300000326 }
+	1869.2.26 = { effect = { add_character_flag = w20c_full_name } }
+	1939.2.27 = { death = yes }
+}
+
+1300032159 = {
+	name = "Anton Denikin"
+	dynasty_house = house_w20c_denikin
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 8
+	martial = 16
+	stewardship = 7
+	intrigue = 5
+	learning = 10
+	prowess = 7
+	trait = education_martial_3
+	trait = honest
+	trait = brave
+	trait = trusting
+	disallow_random_traits = yes
+	1872.12.16 = { birth = yes }
+	1929.1.1 = { employer = 1300000257 }
+	1872.12.16 = { effect = { add_character_flag = w20c_full_name } }
+	1947.8.7 = { death = yes }
+}
+
+1300032160 = {
+	name = "Alexander Kerensky"
+	dynasty_house = house_w20c_kerensky
+	faith = orthodox
+	culture = "russian"
+	diplomacy = 16
+	martial = 3
+	stewardship = 5
+	intrigue = 5
+	learning = 10
+	prowess = 4
+	trait = education_diplomacy_3
+	trait = gregarious
+	trait = trusting
+	trait = ambitious
+	disallow_random_traits = yes
+	1881.5.4 = { birth = yes }
+	1929.1.1 = { employer = 1300000257 }
+	1881.5.4 = { effect = { add_character_flag = w20c_full_name } }
+	1970.6.11 = { death = yes }
+}
+
+1300032161 = {
+	name = "Mehmed V"
+	dynasty_house = house_w20c_osman
+	faith = sunni
+	rite = hanafi
+	culture = "turkish"
+	diplomacy = 10
+	martial = 3
+	stewardship = 5
+	intrigue = 4
+	learning = 11
+	prowess = 3
+	trait = content
+	trait = craven
+	trait = trusting
+	trait = education_learning_2
+	trait = lifestyle_mystic
+	disallow_random_traits = yes
+	1844.11.2 = { birth = yes }
+	1901.1.1 = { employer = 1300000004 }
+	1844.11.2 = { effect = { add_character_flag = w20c_full_name } }
+	1918.7.3 = { death = yes }
+}
+
+1300032163 = {
+	name = "Kâmil Pasha"
+	dynasty_house = house_w20c_kamil_pasha
+	faith = sunni
+	rite = hanafi
+	culture = "turkish"
+	diplomacy = 15
+	martial = 7
+	stewardship = 15
+	intrigue = 11
+	learning = 13
+	prowess = 3
+	trait = stubborn
+	trait = ambitious
+	trait = education_diplomacy_3
+	trait = administrator
+	disallow_random_traits = yes
+	1833.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1100000533 }
+	1833.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1913.11.14 = { death = yes }
+}
+
+1300032164 = {
+	name = "Ahmed Rıza"
+	dynasty_house = house_w20c_ahmed_riza
+	faith = sunni
+	rite = hanafi
+	culture = "turkish"
+	diplomacy = 9
+	martial = 4
+	stewardship = 8
+	intrigue = 7
+	learning = 15
+	prowess = 4
+	trait = cynical
+	trait = honest
+	trait = stubborn
+	trait = education_learning_3
+	disallow_random_traits = yes
+	1858.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1300000058 }
+	1929.1.1 = { employer = 1200003322 }
+	1858.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1930.2.26 = { death = yes }
+}
+
+1300032165 = {
+	name = "Talaat Pasha"
+	dynasty_house = house_w20c_talaat
+	faith = sunni
+	rite = hanafi
+	culture = "turkish"
+	diplomacy = 13
+	martial = 8
+	stewardship = 14
+	intrigue = 20
+	learning = 9
+	prowess = 10
+	trait = ambitious
+	trait = callous
+	trait = gregarious
+	trait = education_intrigue_4
+	trait = physique_good_1
+	disallow_random_traits = yes
+	1874.9.1 = { birth = yes }
+	1901.1.1 = { employer = 1100003322 }
+	1874.9.1 = { effect = { add_character_flag = w20c_full_name } }
+	1921.3.15 = { death = yes }
+}
+
+1300032166 = {
+	name = "Enver Pasha"
+	dynasty_house = house_w20c_enver
+	faith = sunni
+	rite = hanafi
+	culture = "turkish"
+	diplomacy = 11
+	martial = 12
+	stewardship = 8
+	intrigue = 13
+	learning = 8
+	prowess = 13
+	trait = brave
+	trait = arrogant
+	trait = impatient
+	trait = education_martial_2
+	trait = reckless
+	disallow_random_traits = yes
+	1881.11.23 = { birth = yes }
+	1901.1.1 = { employer = 1300000004 }
+	1881.11.23 = { effect = { add_character_flag = w20c_full_name } }
+	1922.8.4 = { death = yes }
+}
+
+1300032167 = {
+	name = "Cemal Pasha"
+	dynasty_house = house_w20c_cemal
+	faith = sunni
+	rite = hanafi
+	culture = "turkish"
+	diplomacy = 10
+	martial = 12
+	stewardship = 14
+	intrigue = 12
+	learning = 8
+	prowess = 10
+	trait = arbitrary
+	trait = callous
+	trait = diligent
+	trait = education_martial_2
+	trait = administrator
+	disallow_random_traits = yes
+	1872.5.6 = { birth = yes }
+	1901.1.1 = { employer = 1100003322 }
+	1872.5.6 = { effect = { add_character_flag = w20c_full_name } }
+	1922.7.21 = { death = yes }
+}
+
+1300032168 = {
+	name = "Joachim III"
+	dynasty_house = house_w20c_joachim_iii
+	faith = orthodox
+	culture = "greek"
+	diplomacy = 14
+	martial = 3
+	stewardship = 13
+	intrigue = 10
+	learning = 15
+	prowess = 3
+	trait = zealous
+	trait = stubborn
+	trait = education_learning_3
+	trait = administrator
+	trait = devoted
+	disallow_random_traits = yes
+	1834.1.30 = { birth = yes }
+	1901.1.1 = { employer = 1100003322 }
+	1834.1.30 = { effect = { add_character_flag = w20c_full_name } }
+	1912.11.26 = { death = yes }
+}
+
+1300032169 = {
+	name = "Abdul Rahman bin Faisal"
+	dynasty_house = house_w20c_saud
+	faith = sunni
+	rite = hanbali
+	culture = "bedouin"
+	diplomacy = 11
+	martial = 9
+	stewardship = 8
+	intrigue = 8
+	learning = 12
+	prowess = 7
+	trait = zealous
+	trait = humble
+	trait = temperate
+	trait = education_learning_2
+	trait = desert_warrior
+	disallow_random_traits = yes
+	1850.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1300031018 }
+	1850.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1928.6.1 = { death = yes }
+}
+
+1300032170 = {
+	name = "Ali Asghar Khan Atabak"
+	dynasty_house = house_w20c_amin_al_soltan
+	faith = shia
+	rite = imami
+	culture = "persian"
+	diplomacy = 15
+	martial = 6
+	stewardship = 11
+	intrigue = 16
+	learning = 9
+	prowess = 5
+	trait = ambitious
+	trait = fickle
+	trait = education_intrigue_3
+	trait = diplomat
+	disallow_random_traits = yes
+	1858.1.6 = { birth = yes }
+	1901.1.1 = { employer = 1300000151 }
+	1858.1.6 = { effect = { add_character_flag = w20c_full_name } }
+	1907.8.31 = { death = yes }
+}
+
+1300032171 = {
+	name = "Fazlollah Nouri"
+	dynasty_house = house_w20c_fazlollah_nouri
+	faith = shia
+	rite = imami
+	culture = "persian"
+	diplomacy = 11
+	martial = 3
+	stewardship = 8
+	intrigue = 12
+	learning = 18
+	prowess = 3
+	trait = zealous
+	trait = brave
+	trait = education_learning_4
+	trait = theologian
+	trait = populist_leader
+	disallow_random_traits = yes
+	1843.12.24 = { birth = yes }
+	1901.1.1 = { employer = 1300000151 }
+	1843.12.24 = { effect = { add_character_flag = w20c_full_name } }
+	1909.7.31 = { death = yes }
+}
+
+1300032172 = {
+	name = "Khazal ibn Jabir"
+	dynasty_house = house_w20c_khazal
+	faith = shia
+	rite = imami
+	culture = "bedouin"
+	diplomacy = 16
+	martial = 10
+	stewardship = 12
+	intrigue = 14
+	learning = 11
+	prowess = 7
+	trait = generous
+	trait = gregarious
+	trait = education_diplomacy_3
+	trait = lifestyle_poet
+	disallow_random_traits = yes
+	1863.8.18 = { birth = yes }
+	1901.1.1 = { employer = 1100004293 }
+	1929.1.1 = { employer = 1300000360 }
+	1863.8.18 = { effect = { add_character_flag = w20c_full_name } }
+	1936.5.24 = { death = yes }
+}
+
+1300032173 = {
+	name = "Evelyn Baring"
+	dynasty_house = house_w20c_cromer
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 12
+	martial = 8
+	stewardship = 20
+	intrigue = 11
+	learning = 13
+	prowess = 4
+	trait = arrogant
+	trait = diligent
+	trait = education_stewardship_4
+	trait = administrator
+	disallow_random_traits = yes
+	1841.2.26 = { birth = yes }
+	1901.1.1 = { employer = 1300000001 }
+	1841.2.26 = { effect = { add_character_flag = w20c_full_name } }
+	1917.1.29 = { death = yes }
+}
+
+1300032174 = {
+	name = "Saad Zaghloul"
+	dynasty_house = house_w20c_zaghloul
+	faith = sunni
+	rite = hanafi
+	culture = "egyptian"
+	diplomacy = 16
+	martial = 4
+	stewardship = 9
+	intrigue = 12
+	learning = 14
+	prowess = 5
+	trait = gregarious
+	trait = stubborn
+	trait = education_learning_3
+	trait = populist_leader
+	disallow_random_traits = yes
+	1859.7.1 = { birth = yes }
+	1901.1.1 = { employer = 1300000001 }
+	1859.7.1 = { effect = { add_character_flag = w20c_full_name } }
+	1927.8.23 = { death = yes }
+}
+
+1300032175 = {
+	name = "Muhammad Abduh"
+	dynasty_house = house_w20c_abduh
+	faith = sunni
+	rite = hanafi
+	culture = "egyptian"
+	diplomacy = 13
+	martial = 3
+	stewardship = 10
+	intrigue = 6
+	learning = 20
+	prowess = 4
+	trait = just
+	trait = honest
+	trait = education_learning_4
+	trait = theologian
+	trait = lifestyle_scholar
+	disallow_random_traits = yes
+	1849.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1300000001 }
+	1849.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1905.7.11 = { death = yes }
+}
+
+1300032176 = {
+	name = "Mustafa Kamil Pasha"
+	dynasty_house = house_w20c_mustafa_kamil
+	faith = sunni
+	rite = hanafi
+	culture = "egyptian"
+	diplomacy = 17
+	martial = 3
+	stewardship = 6
+	intrigue = 9
+	learning = 12
+	prowess = 5
+	trait = impatient
+	trait = gregarious
+	trait = zealous
+	trait = education_diplomacy_3
+	trait = lifestyle_traveler
+	disallow_random_traits = yes
+	1874.8.14 = { birth = yes }
+	1901.1.1 = { employer = 1300000001 }
+	1874.8.14 = { effect = { add_character_flag = w20c_full_name } }
+	1908.2.10 = { death = yes }
+}
+
+1300032177 = {
+	name = "Abd al-Hafid of Morocco"
+	dynasty_house = house_w20c_alaouite
+	father = 1300000434
+	faith = sunni
+	rite = maliki
+	culture = "maghrebi"
+	diplomacy = 9
+	martial = 8
+	stewardship = 8
+	intrigue = 12
+	learning = 16
+	prowess = 5
+	trait = callous
+	trait = greedy
+	trait = shy
+	trait = education_learning_3
+	trait = lifestyle_poet
+	trait = erudite
+	disallow_random_traits = yes
+	1876.2.24 = { birth = yes }
+	1901.1.1 = { employer = 1100000716 }
+	1929.1.1 = { employer = 1300000257 }
+	1876.2.24 = { effect = { add_character_flag = w20c_full_name } }
+	1937.4.4 = { death = yes }
+}
+
+1300032178 = {
+	name = "Ali III of Tunis"
+	dynasty_house = house_w20c_ali_iii_tunis
+	faith = sunni
+	rite = hanafi
+	culture = "maghrebi"
+	diplomacy = 10
+	martial = 8
+	stewardship = 7
+	intrigue = 5
+	learning = 8
+	prowess = 2
+	trait = compassionate
+	trait = content
+	trait = education_martial_2
+	trait = reclusive
+	disallow_random_traits = yes
+	1817.8.14 = { birth = yes }
+	1901.1.1 = { employer = 1100004082 }
+	1817.8.14 = { effect = { add_character_flag = w20c_full_name } }
+	1902.6.11 = { death = yes }
+}
+
+1300032179 = {
+	name = "Taytu Betul"
+	dynasty_house = house_w20c_taytu
+	female = yes
+	faith = miaphysitism
+	rite = coptic_rite
+	culture = "ethiopian"
+	diplomacy = 10
+	martial = 14
+	stewardship = 14
+	intrigue = 19
+	learning = 12
+	prowess = 5
+	trait = stubborn
+	trait = paranoid
+	trait = arrogant
+	trait = education_intrigue_4
+	trait = strategist
+	disallow_random_traits = yes
+	1851.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1300000146 }
+	1851.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1918.2.11 = { death = yes }
+}
+
+1300032180 = {
+	name = "Habte Giyorgis Dinagde"
+	dynasty_house = house_w20c_habte_giyorgis
+	faith = miaphysitism
+	rite = coptic_rite
+	culture = "ethiopian"
+	diplomacy = 12
+	martial = 19
+	stewardship = 14
+	intrigue = 15
+	learning = 7
+	prowess = 10
+	trait = brave
+	trait = just
+	trait = education_martial_4
+	trait = organizer
+	disallow_random_traits = yes
+	1851.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1300000146 }
+	1851.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1926.12.12 = { death = yes }
+}
+
+1300032181 = {
+	name = "Lij Iyasu"
+	dynasty_house = house_w20c_iyasu
+	faith = miaphysitism
+	rite = coptic_rite
+	culture = "ethiopian"
+	diplomacy = 8
+	martial = 8
+	stewardship = 5
+	intrigue = 9
+	learning = 7
+	prowess = 9
+	trait = impatient
+	trait = arbitrary
+	trait = fickle
+	disallow_random_traits = yes
+	1895.2.4 = { birth = yes }
+	1901.1.1 = { employer = 1100003913 }
+	1929.1.1 = { employer = 1300000246 }
+	1895.2.4 = { effect = { add_character_flag = w20c_full_name } }
+	1911.2.4 = { trait = education_diplomacy_1 }
+	1935.11.25 = { death = yes }
+}
+
+1300032182 = {
+	name = "Apolo Kagwa"
+	dynasty_house = house_w20c_kagwa
+	faith = christian_faith
+	culture = "east_bantu"
+	diplomacy = 14
+	martial = 13
+	stewardship = 17
+	intrigue = 13
+	learning = 13
+	prowess = 10
+	trait = ambitious
+	trait = greedy
+	trait = zealous
+	trait = education_stewardship_3
+	trait = gallant
+	disallow_random_traits = yes
+	1865.7.18 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1865.7.18 = { effect = { add_character_flag = w20c_full_name } }
+	1927.2.21 = { death = yes }
+}
+
+1300032183 = {
+	name = "Hamoud of Zanzibar"
+	dynasty_house = house_w20c_al_busaid
+	faith = kharijite
+	rite = ibadi
+	culture = "bedouin"
+	diplomacy = 10
+	martial = 4
+	stewardship = 8
+	intrigue = 5
+	learning = 9
+	prowess = 4
+	trait = content
+	trait = compassionate
+	trait = education_diplomacy_1
+	disallow_random_traits = yes
+	1853.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1100000827 }
+	1853.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1902.7.18 = { death = yes }
+}
+
+1300032184 = {
+	name = "Prempeh I"
+	dynasty_house = house_w20c_prempeh
+	faith = christian_faith
+	culture = "akan"
+	diplomacy = 13
+	martial = 7
+	stewardship = 10
+	intrigue = 8
+	learning = 11
+	prowess = 6
+	trait = stubborn
+	trait = calm
+	trait = education_diplomacy_2
+	disallow_random_traits = yes
+	1870.12.18 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1929.1.1 = { employer = 1200000136 }
+	1870.12.18 = { effect = { add_character_flag = w20c_full_name } }
+	1931.5.12 = { death = yes }
+}
+
+1300032185 = {
+	name = "Yaa Asantewaa"
+	dynasty_house = house_w20c_yaa_asantewaa
+	female = yes
+	faith = akom_pagan
+	rite = akom_pagan
+	culture = "akan"
+	diplomacy = 13
+	martial = 15
+	stewardship = 10
+	intrigue = 9
+	learning = 8
+	prowess = 7
+	trait = brave
+	trait = stubborn
+	trait = diligent
+	trait = education_martial_3
+	trait = aggressive_attacker
+	disallow_random_traits = yes
+	1840.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1100000136 }
+	1840.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1921.10.17 = { death = yes }
+}
+
+1300032186 = {
+	name = "Ovonramwen"
+	dynasty_house = house_w20c_ovonramwen
+	faith = west_african_orisha_pagan
+	rite = west_african_orisha_pagan
+	culture = "edo"
+	diplomacy = 8
+	martial = 8
+	stewardship = 10
+	intrigue = 11
+	learning = 9
+	prowess = 6
+	trait = zealous
+	trait = paranoid
+	trait = education_intrigue_2
+	disallow_random_traits = yes
+	1857.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1100003060 }
+	1857.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1914.1.13 = { death = yes }
+}
+
+1300032187 = {
+	name = "Amadou Bamba"
+	dynasty_house = house_w20c_bamba
+	faith = sunni
+	rite = maliki
+	culture = "wolof"
+	diplomacy = 14
+	martial = 2
+	stewardship = 9
+	intrigue = 5
+	learning = 20
+	prowess = 3
+	trait = humble
+	trait = temperate
+	trait = forgiving
+	trait = education_learning_4
+	trait = lifestyle_mystic
+	trait = lifestyle_poet
+	disallow_random_traits = yes
+	1853.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1300000058 }
+	1853.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1927.7.19 = { death = yes }
+}
+
+1300032188 = {
+	name = "Yuhi V Musinga"
+	dynasty_house = house_w20c_musinga
+	faith = ngaiism_pagan
+	rite = ngaiism_pagan
+	culture = "east_bantu"
+	diplomacy = 8
+	martial = 7
+	stewardship = 8
+	intrigue = 12
+	learning = 7
+	prowess = 7
+	trait = stubborn
+	trait = paranoid
+	trait = education_intrigue_2
+	disallow_random_traits = yes
+	1883.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1300000193 }
+	1929.1.1 = { employer = 1300000208 }
+	1883.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1944.1.13 = { death = yes }
+}
+
+1300032189 = {
+	name = "Ranavalona III"
+	dynasty_house = house_w20c_ranavalona_iii
+	female = yes
+	faith = christian_faith
+	culture = "dayak"
+	diplomacy = 12
+	martial = 2
+	stewardship = 6
+	intrigue = 4
+	learning = 12
+	prowess = 2
+	trait = shy
+	trait = diligent
+	trait = education_learning_2
+	trait = depressed_1
+	disallow_random_traits = yes
+	1861.11.22 = { birth = yes }
+	1901.1.1 = { employer = 1100000653 }
+	1861.11.22 = { effect = { add_character_flag = w20c_full_name } }
+	1917.5.23 = { death = yes }
+}
+
+1300032190 = {
+	name = "Hubert Lyautey"
+	dynasty_house = house_w20c_lyautey
+	faith = catholic
+	rite = roman_rite
+	culture = "french"
+	diplomacy = 16
+	martial = 16
+	stewardship = 18
+	intrigue = 11
+	learning = 14
+	prowess = 9
+	trait = arrogant
+	trait = gregarious
+	trait = ambitious
+	trait = education_martial_3
+	trait = administrator
+	disallow_random_traits = yes
+	1854.11.17 = { birth = yes }
+	1901.1.1 = { employer = 1300000058 }
+	1929.1.1 = { employer = 1200002989 }
+	1854.11.17 = { effect = { add_character_flag = w20c_full_name } }
+	1934.7.27 = { death = yes }
+}
+
+1300032192 = {
+	name = "Alfred Milner"
+	dynasty_house = house_w20c_milner
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 8
+	martial = 6
+	stewardship = 18
+	intrigue = 12
+	learning = 16
+	prowess = 4
+	trait = stubborn
+	trait = arrogant
+	trait = diligent
+	trait = education_stewardship_4
+	disallow_random_traits = yes
+	1854.3.23 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1854.3.23 = { effect = { add_character_flag = w20c_full_name } }
+	1925.5.13 = { death = yes }
+}
+
+1300032193 = {
+	name = "Louis Botha"
+	dynasty_house = house_w20c_botha
+	faith = christian_faith
+	culture = "dutch"
+	diplomacy = 16
+	martial = 17
+	stewardship = 11
+	intrigue = 8
+	learning = 6
+	prowess = 11
+	trait = brave
+	trait = calm
+	trait = forgiving
+	trait = education_martial_3
+	trait = flexible_leader
+	disallow_random_traits = yes
+	1862.9.27 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1862.9.27 = { effect = { add_character_flag = w20c_full_name } }
+	1919.8.27 = { death = yes }
+}
+
+1300032194 = {
+	name = "Jan Smuts"
+	dynasty_house = house_w20c_smuts
+	faith = christian_faith
+	culture = "dutch"
+	diplomacy = 13
+	martial = 14
+	stewardship = 13
+	intrigue = 13
+	learning = 20
+	prowess = 10
+	trait = ambitious
+	trait = shy
+	trait = arrogant
+	trait = education_learning_4
+	trait = intellect_good_2
+	trait = erudite
+	disallow_random_traits = yes
+	1870.5.24 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1929.1.1 = { employer = 1300000259 }
+	1870.5.24 = { effect = { add_character_flag = w20c_full_name } }
+	1950.9.11 = { death = yes }
+}
+
+1300032195 = {
+	name = "Habibullah Khan"
+	dynasty_house = house_w20c_barakzai
+	father = 1300000501
+	faith = sunni
+	rite = hanafi
+	culture = "afghan"
+	diplomacy = 13
+	martial = 8
+	stewardship = 11
+	intrigue = 9
+	learning = 10
+	prowess = 8
+	trait = arbitrary
+	trait = ambitious
+	trait = education_diplomacy_2
+	trait = lifestyle_hunter
+	disallow_random_traits = yes
+	1872.7.2 = { birth = yes }
+	1901.1.1 = { employer = 1300000501 }
+	1872.7.2 = { effect = { add_character_flag = w20c_full_name } }
+	1919.2.20 = { death = yes }
+}
+
+1300032196 = {
+	name = "Dev Shumsher Jung Bahadur Rana"
+	dynasty_house = house_w20c_map_rana
+	faith = smartism
+	culture = "nepali"
+	diplomacy = 14
+	martial = 6
+	stewardship = 7
+	intrigue = 4
+	learning = 12
+	prowess = 6
+	trait = trusting
+	trait = generous
+	trait = compassionate
+	trait = education_diplomacy_2
+	trait = improvident
+	disallow_random_traits = yes
+	1862.7.17 = { birth = yes }
+	1901.1.1 = { employer = 1300031037 }
+	1862.7.17 = { effect = { add_character_flag = w20c_full_name } }
+	1914.2.20 = { death = yes }
+}
+
+1300032197 = {
+	name = "Sayajirao Gaekwad III"
+	dynasty_house = house_w20c_sayajirao
+	faith = smartism
+	culture = "marathi"
+	diplomacy = 14
+	martial = 6
+	stewardship = 19
+	intrigue = 10
+	learning = 14
+	prowess = 5
+	trait = just
+	trait = stubborn
+	trait = generous
+	trait = education_stewardship_4
+	trait = administrator
+	disallow_random_traits = yes
+	1863.3.11 = { birth = yes }
+	1901.1.1 = { employer = 1100002215 }
+	1929.1.1 = { employer = 1200002215 }
+	1863.3.11 = { effect = { add_character_flag = w20c_full_name } }
+	1939.2.6 = { death = yes }
+}
+
+1300032198 = {
+	name = "Ganga Singh of Bikaner"
+	dynasty_house = house_w20c_ganga_singh
+	faith = smartism
+	culture = "rajput"
+	diplomacy = 15
+	martial = 14
+	stewardship = 17
+	intrigue = 10
+	learning = 11
+	prowess = 12
+	trait = ambitious
+	trait = brave
+	trait = education_stewardship_3
+	trait = desert_warrior
+	trait = architect
+	disallow_random_traits = yes
+	1880.10.13 = { birth = yes }
+	1901.1.1 = { employer = 1100004691 }
+	1929.1.1 = { employer = 1200004691 }
+	1880.10.13 = { effect = { add_character_flag = w20c_full_name } }
+	1943.2.2 = { death = yes }
+}
+
+1300032199 = {
+	name = "Mahbub Ali Khan"
+	dynasty_house = house_w20c_asaf_jahi
+	faith = sunni
+	rite = hanafi
+	culture = "telugu"
+	diplomacy = 13
+	martial = 8
+	stewardship = 6
+	intrigue = 5
+	learning = 10
+	prowess = 12
+	trait = generous
+	trait = compassionate
+	trait = education_diplomacy_2
+	trait = lifestyle_hunter
+	trait = lifestyle_poet
+	trait = improvident
+	disallow_random_traits = yes
+	1866.8.17 = { birth = yes }
+	1901.1.1 = { employer = 1100000042 }
+	1866.8.17 = { effect = { add_character_flag = w20c_full_name } }
+	1911.8.29 = { death = yes }
+}
+
+1300032200 = {
+	name = "Sultan Jahan Begum"
+	dynasty_house = house_w20c_sultan_jahan
+	female = yes
+	faith = sunni
+	rite = hanafi
+	culture = "hindustani"
+	diplomacy = 13
+	martial = 5
+	stewardship = 17
+	intrigue = 8
+	learning = 14
+	prowess = 3
+	trait = just
+	trait = diligent
+	trait = compassionate
+	trait = education_stewardship_3
+	trait = administrator
+	disallow_random_traits = yes
+	1858.7.9 = { birth = yes }
+	1901.1.1 = { employer = 1100004691 }
+	1929.1.1 = { employer = 1200004691 }
+	1858.7.9 = { effect = { add_character_flag = w20c_full_name } }
+	1930.5.12 = { death = yes }
+}
+
+1300032201 = {
+	name = "Gopal Krishna Gokhale"
+	dynasty_house = house_w20c_gokhale
+	faith = smartism
+	culture = "marathi"
+	diplomacy = 17
+	martial = 2
+	stewardship = 14
+	intrigue = 5
+	learning = 16
+	prowess = 4
+	trait = honest
+	trait = calm
+	trait = humble
+	trait = education_learning_3
+	trait = diplomat
+	disallow_random_traits = yes
+	1866.5.9 = { birth = yes }
+	1901.1.1 = { employer = 1100004173 }
+	1866.5.9 = { effect = { add_character_flag = w20c_full_name } }
+	1915.2.19 = { death = yes }
+}
+
+1300032202 = {
+	name = "Lala Lajpat Rai"
+	dynasty_house = house_w20c_lajpat_rai
+	faith = smartism
+	culture = "punjabi"
+	diplomacy = 14
+	martial = 5
+	stewardship = 9
+	intrigue = 8
+	learning = 13
+	prowess = 8
+	trait = brave
+	trait = zealous
+	trait = generous
+	trait = education_learning_2
+	trait = populist_leader
+	disallow_random_traits = yes
+	1865.1.28 = { birth = yes }
+	1901.1.1 = { employer = 1100001508 }
+	1865.1.28 = { effect = { add_character_flag = w20c_full_name } }
+	1928.11.17 = { death = yes }
+}
+
+1300032203 = {
+	name = "Swami Vivekananda"
+	dynasty_house = house_w20c_vivekananda
+	faith = smartism
+	culture = "bengali"
+	diplomacy = 17
+	martial = 4
+	stewardship = 8
+	intrigue = 5
+	learning = 20
+	prowess = 8
+	trait = gregarious
+	trait = zealous
+	trait = compassionate
+	trait = education_learning_4
+	trait = lifestyle_mystic
+	trait = intellect_good_2
+	trait = wheezing
+	disallow_random_traits = yes
+	1863.1.12 = { birth = yes }
+	1901.1.1 = { employer = 1100003423 }
+	1863.1.12 = { effect = { add_character_flag = w20c_full_name } }
+	1902.7.4 = { death = yes }
+}
+
+1300032204 = {
+	name = "Jamsetji Tata"
+	dynasty_house = house_w20c_jamsetji_tata
+	faith = mazdayasna
+	culture = "parsi"
+	diplomacy = 13
+	martial = 3
+	stewardship = 20
+	intrigue = 8
+	learning = 14
+	prowess = 4
+	trait = ambitious
+	trait = generous
+	trait = patient
+	trait = education_stewardship_4
+	trait = lifestyle_merchant
+	disallow_random_traits = yes
+	1839.3.3 = { birth = yes }
+	1901.1.1 = { employer = 1100004173 }
+	1839.3.3 = { effect = { add_character_flag = w20c_full_name } }
+	1904.5.19 = { death = yes }
+}
+
+1300032205 = {
+	name = "Mirza Ghulam Ahmad"
+	dynasty_house = house_w20c_ghulam_ahmad
+	faith = sunni
+	rite = hanafi
+	culture = "punjabi"
+	diplomacy = 9
+	martial = 2
+	stewardship = 6
+	intrigue = 8
+	learning = 17
+	prowess = 3
+	trait = zealous
+	trait = shy
+	trait = stubborn
+	trait = education_learning_3
+	trait = theologian
+	trait = lifestyle_mystic
+	trait = reclusive
+	disallow_random_traits = yes
+	1835.2.13 = { birth = yes }
+	1901.1.1 = { employer = 1100001508 }
+	1835.2.13 = { effect = { add_character_flag = w20c_full_name } }
+	1908.5.26 = { death = yes }
+}
+
+1300032206 = {
+	name = "Thibaw Min"
+	dynasty_house = house_w20c_thibaw
+	faith = theravada_faith
+	rite = theravada
+	culture = "burmese"
+	diplomacy = 6
+	martial = 3
+	stewardship = 5
+	intrigue = 4
+	learning = 11
+	prowess = 4
+	trait = content
+	trait = trusting
+	trait = education_learning_2
+	trait = reclusive
+	disallow_random_traits = yes
+	1859.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1100004173 }
+	1859.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1916.12.16 = { death = yes }
+}
+
+1300032207 = {
+	name = "Damrong Rajanubhab"
+	dynasty_house = house_w20c_chakri
+	faith = theravada_faith
+	rite = theravada
+	culture = "tai"
+	diplomacy = 15
+	martial = 9
+	stewardship = 20
+	intrigue = 10
+	learning = 18
+	prowess = 5
+	trait = diligent
+	trait = patient
+	trait = education_stewardship_4
+	trait = administrator
+	trait = erudite
+	trait = loyal
+	disallow_random_traits = yes
+	1862.6.21 = { birth = yes }
+	1901.1.1 = { employer = 1300000044 }
+	1929.1.1 = { employer = 1300000355 }
+	1862.6.21 = { effect = { add_character_flag = w20c_full_name } }
+	1943.12.1 = { death = yes }
+}
+
+1300032208 = {
+	name = "Saovabha Phongsri"
+	dynasty_house = house_w20c_chakri
+	female = yes
+	faith = theravada_faith
+	rite = theravada
+	culture = "tai"
+	diplomacy = 14
+	martial = 4
+	stewardship = 12
+	intrigue = 13
+	learning = 10
+	prowess = 3
+	trait = generous
+	trait = ambitious
+	trait = education_diplomacy_2
+	trait = august
+	disallow_random_traits = yes
+	1864.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1300000044 }
+	1864.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1919.10.20 = { death = yes }
+}
+
+1300032209 = {
+	name = "Hoàng Hoa Thám"
+	dynasty_house = house_w20c_de_tham
+	faith = confucian_faith
+	rite = daoxue
+	culture = "viet"
+	diplomacy = 10
+	martial = 16
+	stewardship = 8
+	intrigue = 14
+	learning = 5
+	prowess = 14
+	trait = brave
+	trait = patient
+	trait = vengeful
+	trait = education_martial_3
+	trait = forest_fighter
+	trait = peasant_leader
+	disallow_random_traits = yes
+	1858.1.1 = { birth = yes }
+	1901.1.1 = { employer = 1300000504 }
+	1858.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1913.2.10 = { death = yes }
+}
+
+1300032210 = {
+	name = "Paul Doumer"
+	dynasty_house = house_w20c_doumer
+	faith = catholic
+	rite = roman_rite
+	culture = "french"
+	diplomacy = 10
+	martial = 5
+	stewardship = 17
+	intrigue = 9
+	learning = 13
+	prowess = 5
+	trait = ambitious
+	trait = diligent
+	trait = education_stewardship_3
+	trait = avaricious
+	disallow_random_traits = yes
+	1857.3.22 = { birth = yes }
+	1901.1.1 = { employer = 1300000504 }
+	1929.1.1 = { employer = 1300000257 }
+	1857.3.22 = { effect = { add_character_flag = w20c_full_name } }
+	1932.5.7 = { death = yes }
+}
+
+1300032211 = {
+	name = "Emilio Aguinaldo"
+	dynasty_house = house_w20c_aguinaldo
+	faith = catholic
+	rite = roman_rite
+	culture = "tagalog"
+	diplomacy = 13
+	martial = 13
+	stewardship = 9
+	intrigue = 11
+	learning = 6
+	prowess = 12
+	trait = ambitious
+	trait = paranoid
+	trait = brave
+	trait = education_martial_2
+	trait = jungle_stalker
+	disallow_random_traits = yes
+	1869.3.22 = { birth = yes }
+	1901.1.1 = { employer = 1100000328 }
+	1929.1.1 = { employer = 1300031079 }
+	1869.3.22 = { effect = { add_character_flag = w20c_full_name } }
+	1964.2.6 = { death = yes }
+}
+
+1300032212 = {
+	name = "Apolinario Mabini"
+	dynasty_house = house_w20c_mabini
+	faith = catholic
+	rite = roman_rite
+	culture = "tagalog"
+	diplomacy = 10
+	martial = 3
+	stewardship = 12
+	intrigue = 8
+	learning = 18
+	prowess = 1
+	trait = honest
+	trait = stubborn
+	trait = humble
+	trait = education_learning_4
+	trait = infirm
+	disallow_random_traits = yes
+	1864.7.23 = { birth = yes }
+	1901.1.1 = { employer = 1300031078 }
+	1864.7.23 = { effect = { add_character_flag = w20c_full_name } }
+	1903.5.13 = { death = yes }
+}
+
+1300032213 = {
+	name = "Charles Brooke"
+	dynasty_house = house_w20c_charles_brooke
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 9
+	martial = 12
+	stewardship = 17
+	intrigue = 8
+	learning = 9
+	prowess = 6
+	trait = temperate
+	trait = shy
+	trait = education_stewardship_3
+	trait = one_eyed
+	trait = jungle_stalker
+	disallow_random_traits = yes
+	1829.6.3 = { birth = yes }
+	1901.1.1 = { employer = 1100000348 }
+	1829.6.3 = { effect = { add_character_flag = w20c_full_name } }
+	1917.5.17 = { death = yes }
+}
+
+1300032214 = {
+	name = "Joannes Benedictus van Heutsz"
+	dynasty_house = house_w20c_van_heutsz
+	faith = christian_faith
+	culture = "dutch"
+	diplomacy = 9
+	martial = 17
+	stewardship = 12
+	intrigue = 11
+	learning = 7
+	prowess = 9
+	trait = callous
+	trait = ambitious
+	trait = education_martial_3
+	trait = aggressive_attacker
+	trait = jungle_stalker
+	disallow_random_traits = yes
+	1851.2.3 = { birth = yes }
+	1901.1.1 = { employer = 1100002196 }
+	1851.2.3 = { effect = { add_character_flag = w20c_full_name } }
+	1924.7.11 = { death = yes }
+}
+
+1300032215 = {
+	name = "Kartini"
+	dynasty_house = house_w20c_kartini
+	female = yes
+	faith = sunni
+	rite = shafii
+	culture = "javanese"
+	diplomacy = 13
+	martial = 1
+	stewardship = 7
+	intrigue = 4
+	learning = 15
+	prowess = 1
+	trait = compassionate
+	trait = honest
+	trait = education_learning_3
+	trait = journaller
+	disallow_random_traits = yes
+	1879.4.21 = { birth = yes }
+	1901.1.1 = { employer = 1100001240 }
+	1879.4.21 = { effect = { add_character_flag = w20c_full_name } }
+	1904.9.17 = { death = yes }
+}
+
+1300032216 = {
+	name = "Pakubuwono X"
+	dynasty_house = house_w20c_pakubuwono_x
+	faith = sunni
+	rite = shafii
+	culture = "javanese"
+	diplomacy = 14
+	martial = 5
+	stewardship = 9
+	intrigue = 11
+	learning = 8
+	prowess = 3
+	trait = calm
+	trait = generous
+	trait = gregarious
+	trait = education_diplomacy_2
+	trait = august
+	disallow_random_traits = yes
+	1866.11.29 = { birth = yes }
+	1901.1.1 = { employer = 1100001240 }
+	1929.1.1 = { employer = 1200001240 }
+	1866.11.29 = { effect = { add_character_flag = w20c_full_name } }
+	1939.2.22 = { death = yes }
+}
+
+1300032217 = {
+	name = "Yikuang"
+	dynasty_house = house_w20c_aisin_gioro
+	faith = confucian_faith
+	rite = daoxue
+	culture = "jurchen"
+	diplomacy = 13
+	martial = 4
+	stewardship = 7
+	intrigue = 15
+	learning = 8
+	prowess = 3
+	trait = greedy
+	trait = craven
+	trait = education_intrigue_3
+	disallow_random_traits = yes
+	1838.3.24 = { birth = yes }
+	1901.1.1 = { employer = 1300000403 }
+	1838.3.24 = { effect = { add_character_flag = w20c_full_name } }
+	1917.1.28 = { death = yes }
+}
+
+1300032218 = {
+	name = "Ronglu"
+	dynasty_house = house_w20c_ronglu
+	faith = confucian_faith
+	rite = daoxue
+	culture = "jurchen"
+	diplomacy = 13
+	martial = 15
+	stewardship = 13
+	intrigue = 19
+	learning = 10
+	prowess = 5
+	trait = calm
+	trait = deceitful
+	trait = education_intrigue_4
+	trait = loyal
+	trait = cautious_leader
+	disallow_random_traits = yes
+	1836.4.6 = { birth = yes }
+	1901.1.1 = { employer = 1100002773 }
+	1836.4.6 = { effect = { add_character_flag = w20c_full_name } }
+	1903.4.11 = { death = yes }
+}
+
+1300032219 = {
+	name = "Zhang Zhidong"
+	dynasty_house = house_w20c_zhang_zhidong
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 14
+	martial = 8
+	stewardship = 15
+	intrigue = 12
+	learning = 18
+	prowess = 2
+	trait = diligent
+	trait = honest
+	trait = education_learning_4
+	trait = confucian_education
+	trait = architect
+	disallow_random_traits = yes
+	1837.9.2 = { birth = yes }
+	1901.1.1 = { employer = 1100000962 }
+	1837.9.2 = { effect = { add_character_flag = w20c_full_name } }
+	1909.10.4 = { death = yes }
+}
+
+1300032220 = {
+	name = "Kang Youwei"
+	dynasty_house = house_w20c_kang_youwei
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 13
+	martial = 3
+	stewardship = 7
+	intrigue = 10
+	learning = 18
+	prowess = 3
+	trait = arrogant
+	trait = zealous
+	trait = education_learning_4
+	trait = confucian_education
+	trait = erudite
+	disallow_random_traits = yes
+	1858.3.19 = { birth = yes }
+	1901.1.1 = { employer = 1300000190 }
+	1858.3.19 = { effect = { add_character_flag = w20c_full_name } }
+	1927.3.31 = { death = yes }
+}
+
+1300032221 = {
+	name = "Liang Qichao"
+	dynasty_house = house_w20c_liang_qichao
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 16
+	martial = 4
+	stewardship = 9
+	intrigue = 8
+	learning = 19
+	prowess = 4
+	trait = fickle
+	trait = honest
+	trait = education_learning_4
+	trait = lifestyle_scholar
+	trait = journaller
+	disallow_random_traits = yes
+	1873.2.23 = { birth = yes }
+	1901.1.1 = { employer = 1100000115 }
+	1929.1.1 = { employer = 1200000620 }
+	1873.2.23 = { effect = { add_character_flag = w20c_full_name } }
+	1929.1.19 = { death = yes }
+}
+
+1300032222 = {
+	name = "Zaiyi"
+	dynasty_house = house_w20c_aisin_gioro
+	faith = confucian_faith
+	rite = daoxue
+	culture = "jurchen"
+	diplomacy = 5
+	martial = 7
+	stewardship = 5
+	intrigue = 9
+	learning = 4
+	prowess = 10
+	trait = wrathful
+	trait = zealous
+	trait = arrogant
+	trait = education_martial_1
+	disallow_random_traits = yes
+	1856.8.26 = { birth = yes }
+	1901.1.1 = { employer = 1300000403 }
+	1856.8.26 = { effect = { add_character_flag = w20c_full_name } }
+	1923.1.10 = { death = yes }
+}
+
+1300032223 = {
+	name = "Dong Fuxiang"
+	dynasty_house = house_w20c_dong_fuxiang
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 7
+	martial = 16
+	stewardship = 9
+	intrigue = 10
+	learning = 3
+	prowess = 12
+	trait = brave
+	trait = greedy
+	trait = education_martial_3
+	trait = desert_warrior
+	disallow_random_traits = yes
+	1839.1.8 = { birth = yes }
+	1901.1.1 = { employer = 1100000281 }
+	1839.1.8 = { effect = { add_character_flag = w20c_full_name } }
+	1908.2.2 = { death = yes }
+}
+
+1300032224 = {
+	name = "Huang Xing"
+	dynasty_house = house_w20c_huang_xing
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 12
+	martial = 14
+	stewardship = 9
+	intrigue = 9
+	learning = 11
+	prowess = 13
+	trait = brave
+	trait = humble
+	trait = stubborn
+	trait = education_martial_2
+	trait = reckless
+	disallow_random_traits = yes
+	1874.10.25 = { birth = yes }
+	1901.1.1 = { employer = 1100000962 }
+	1874.10.25 = { effect = { add_character_flag = w20c_full_name } }
+	1916.10.31 = { death = yes }
+}
+
+1300032225 = {
+	name = "Qiu Jin"
+	dynasty_house = house_w20c_qiu_jin
+	female = yes
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 13
+	martial = 9
+	stewardship = 6
+	intrigue = 10
+	learning = 14
+	prowess = 12
+	trait = brave
+	trait = impatient
+	trait = eccentric
+	trait = education_learning_3
+	trait = lifestyle_poet
+	trait = lifestyle_blademaster
+	disallow_random_traits = yes
+	1875.11.8 = { birth = yes }
+	1901.1.1 = { employer = 1100001419 }
+	1875.11.8 = { effect = { add_character_flag = w20c_full_name } }
+	1907.7.15 = { death = yes }
+}
+
+1300032226 = {
+	name = "Zhang Zuolin"
+	dynasty_house = house_w20c_1929_198
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 13
+	martial = 15
+	stewardship = 13
+	intrigue = 17
+	learning = 3
+	prowess = 12
+	trait = ambitious
+	trait = deceitful
+	trait = education_intrigue_3
+	trait = gallowsbait
+	disallow_random_traits = yes
+	1875.3.19 = { birth = yes }
+	1901.1.1 = { employer = 1100000620 }
+	1875.3.19 = { effect = { add_character_flag = w20c_full_name } }
+	1928.6.4 = { death = yes }
+}
+
+1300032227 = {
+	name = "Robert Hart"
+	dynasty_house = house_w20c_robert_hart
+	faith = christian_faith
+	culture = "irish"
+	diplomacy = 18
+	martial = 3
+	stewardship = 20
+	intrigue = 12
+	learning = 15
+	prowess = 3
+	trait = calm
+	trait = diligent
+	trait = arbitrary
+	trait = education_stewardship_4
+	trait = administrator
+	trait = diplomat
+	disallow_random_traits = yes
+	1835.2.20 = { birth = yes }
+	1901.1.1 = { employer = 1300000403 }
+	1835.2.20 = { effect = { add_character_flag = w20c_full_name } }
+	1911.9.20 = { death = yes }
+}
+
+1300032228 = {
+	name = "Bogd Gegeen"
+	dynasty_house = house_w20c_bogd_khan
+	faith = vajrayana_faith
+	rite = lamaism
+	culture = "bodpa"
+	diplomacy = 14
+	martial = 4
+	stewardship = 8
+	intrigue = 12
+	learning = 12
+	prowess = 4
+	trait = ambitious
+	trait = eccentric
+	trait = education_learning_2
+	trait = lifestyle_mystic
+	disallow_random_traits = yes
+	1869.10.13 = { birth = yes }
+	1901.1.1 = { employer = 1100000605 }
+	1869.10.13 = { effect = { add_character_flag = w20c_full_name } }
+	1924.5.20 = { death = yes }
+}
+
+1300032229 = {
+	name = "Yi Wan-yong"
+	dynasty_house = house_w20c_yi_wan_yong
+	faith = confucian_faith
+	rite = daoxue
+	culture = "goryeo"
+	diplomacy = 15
+	martial = 3
+	stewardship = 11
+	intrigue = 15
+	learning = 13
+	prowess = 3
+	trait = fickle
+	trait = ambitious
+	trait = education_diplomacy_3
+	trait = confucian_education
+	trait = disloyal
+	disallow_random_traits = yes
+	1858.7.17 = { birth = yes }
+	1901.1.1 = { employer = 1300000090 }
+	1858.7.17 = { effect = { add_character_flag = w20c_full_name } }
+	1926.2.12 = { death = yes }
+}
+
+1300032230 = {
+	name = "An Jung-geun"
+	dynasty_house = house_w20c_an_jung_geun
+	faith = catholic
+	rite = roman_rite
+	culture = "goryeo"
+	diplomacy = 10
+	martial = 11
+	stewardship = 6
+	intrigue = 9
+	learning = 10
+	prowess = 17
+	trait = brave
+	trait = zealous
+	trait = just
+	trait = education_martial_2
+	trait = lifestyle_hunter
+	disallow_random_traits = yes
+	1879.9.2 = { birth = yes }
+	1901.1.1 = { employer = 1100003330 }
+	1879.9.2 = { effect = { add_character_flag = w20c_full_name } }
+	1910.3.26 = { death = yes }
+}
+
+1300032231 = {
+	name = "Syngman Rhee"
+	dynasty_house = house_w20c_syngman_rhee
+	faith = christian_faith
+	culture = "goryeo"
+	diplomacy = 12
+	martial = 5
+	stewardship = 7
+	intrigue = 14
+	learning = 15
+	prowess = 5
+	trait = stubborn
+	trait = arrogant
+	trait = education_learning_3
+	trait = irritable
+	disallow_random_traits = yes
+	1875.3.26 = { birth = yes }
+	1901.1.1 = { employer = 1300000090 }
+	1929.1.1 = { employer = 1300031079 }
+	1875.3.26 = { effect = { add_character_flag = w20c_full_name } }
+	1965.7.19 = { death = yes }
+}
+
+1300032232 = {
+	name = "Yi Un"
+	dynasty_house = house_w20c_yi
+	father = 1300000090
+	faith = confucian_faith
+	rite = daoxue
+	culture = "goryeo"
+	diplomacy = 9
+	martial = 10
+	stewardship = 8
+	intrigue = 4
+	learning = 10
+	prowess = 8
+	trait = content
+	trait = calm
+	disallow_random_traits = yes
+	1897.10.20 = { birth = yes }
+	1901.1.1 = { employer = 1300000090 }
+	1929.1.1 = { employer = 1300000274 }
+	1897.10.20 = { effect = { add_character_flag = w20c_full_name } }
+	1913.10.20 = { trait = education_martial_2 }
+	1970.5.1 = { death = yes }
+}
+
+1300032233 = {
+	name = "Ōkuma Shigenobu"
+	dynasty_house = house_w20c_okuma
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 17
+	martial = 6
+	stewardship = 15
+	intrigue = 12
+	learning = 13
+	prowess = 2
+	trait = gregarious
+	trait = stubborn
+	trait = education_diplomacy_3
+	trait = populist_leader
+	trait = one_legged
+	disallow_random_traits = yes
+	1838.3.11 = { birth = yes }
+	1901.1.1 = { employer = 1300000145 }
+	1838.3.11 = { effect = { add_character_flag = w20c_full_name } }
+	1922.1.10 = { death = yes }
+}
+
+1300032234 = {
+	name = "Ōyama Iwao"
+	dynasty_house = house_w20c_oyama
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 13
+	martial = 18
+	stewardship = 11
+	intrigue = 6
+	learning = 10
+	prowess = 7
+	trait = calm
+	trait = gluttonous
+	trait = content
+	trait = education_martial_4
+	disallow_random_traits = yes
+	1842.11.12 = { birth = yes }
+	1901.1.1 = { employer = 1300000145 }
+	1842.11.12 = { effect = { add_character_flag = w20c_full_name } }
+	1916.12.10 = { death = yes }
+}
+
+1300032235 = {
+	name = "Nogi Maresuke"
+	dynasty_house = house_w20c_nogi
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 8
+	martial = 14
+	stewardship = 7
+	intrigue = 3
+	learning = 11
+	prowess = 10
+	trait = honest
+	trait = impatient
+	trait = education_martial_2
+	trait = loyal
+	trait = contrite
+	trait = lifestyle_poet
+	disallow_random_traits = yes
+	1849.12.25 = { birth = yes }
+	1901.1.1 = { employer = 1100002741 }
+	1849.12.25 = { effect = { add_character_flag = w20c_full_name } }
+	1912.9.13 = { death = yes }
+}
+
+1300032236 = {
+	name = "Kodama Gentarō"
+	dynasty_house = house_w20c_kodama
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 13
+	martial = 20
+	stewardship = 17
+	intrigue = 13
+	learning = 12
+	prowess = 8
+	trait = humble
+	trait = diligent
+	trait = calm
+	trait = education_martial_4
+	trait = administrator
+	trait = strategist
+	disallow_random_traits = yes
+	1852.4.14 = { birth = yes }
+	1901.1.1 = { employer = 1300000145 }
+	1852.4.14 = { effect = { add_character_flag = w20c_full_name } }
+	1906.7.23 = { death = yes }
+}
+
+1300032237 = {
+	name = "Komura Jutarō"
+	dynasty_house = house_w20c_komura
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 19
+	martial = 5
+	stewardship = 8
+	intrigue = 13
+	learning = 14
+	prowess = 3
+	trait = cynical
+	trait = stubborn
+	trait = temperate
+	trait = education_diplomacy_4
+	disallow_random_traits = yes
+	1855.10.26 = { birth = yes }
+	1901.1.1 = { employer = 1300000145 }
+	1855.10.26 = { effect = { add_character_flag = w20c_full_name } }
+	1911.11.26 = { death = yes }
+}
+
+1300032238 = {
+	name = "Yamamoto Gonnohyōe"
+	dynasty_house = house_w20c_yamamoto_gonnohyoe
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 10
+	martial = 16
+	stewardship = 16
+	intrigue = 12
+	learning = 10
+	prowess = 7
+	trait = just
+	trait = stubborn
+	trait = education_martial_3
+	trait = organizer
+	trait = administrator
+	disallow_random_traits = yes
+	1852.11.26 = { birth = yes }
+	1901.1.1 = { employer = 1300000145 }
+	1929.1.1 = { employer = 1300000274 }
+	1852.11.26 = { effect = { add_character_flag = w20c_full_name } }
+	1933.12.8 = { death = yes }
+}
+
+1300032239 = {
+	name = "Gotō Shinpei"
+	dynasty_house = house_w20c_goto_shinpei
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 13
+	martial = 6
+	stewardship = 20
+	intrigue = 10
+	learning = 16
+	prowess = 5
+	trait = ambitious
+	trait = eccentric
+	trait = education_stewardship_4
+	trait = lifestyle_physician
+	disallow_random_traits = yes
+	1857.7.24 = { birth = yes }
+	1901.1.1 = { employer = 1100004355 }
+	1929.1.1 = { employer = 1300000274 }
+	1857.7.24 = { effect = { add_character_flag = w20c_full_name } }
+	1929.4.13 = { death = yes }
+}
+
+1300032240 = {
+	name = "Shibusawa Eiichi"
+	dynasty_house = house_w20c_shibusawa
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 17
+	martial = 4
+	stewardship = 20
+	intrigue = 8
+	learning = 14
+	prowess = 4
+	trait = generous
+	trait = just
+	trait = education_stewardship_4
+	trait = lifestyle_merchant
+	disallow_random_traits = yes
+	1840.3.16 = { birth = yes }
+	1901.1.1 = { employer = 1300000145 }
+	1929.1.1 = { employer = 1300000274 }
+	1840.3.16 = { effect = { add_character_flag = w20c_full_name } }
+	1931.11.11 = { death = yes }
+}
+
+1300032243 = {
+	name = "Kâzım Karabekir"
+	dynasty_house = house_w20c_karabekir
+	faith = sunni
+	rite = hanafi
+	culture = "turkish"
+	diplomacy = 10
+	martial = 17
+	stewardship = 12
+	intrigue = 8
+	learning = 12
+	prowess = 8
+	trait = compassionate
+	trait = honest
+	trait = education_martial_3
+	trait = rough_terrain_expert
+	trait = journaller
+	disallow_random_traits = yes
+	1882.7.23 = { birth = yes }
+	1929.1.1 = { employer = 1200003322 }
+	1882.7.23 = { effect = { add_character_flag = w20c_full_name } }
+	1948.1.26 = { death = yes }
+}
+
+1300032244 = {
+	name = "Halide Edib Adıvar"
+	dynasty_house = house_w20c_halide_edib
+	female = yes
+	faith = sunni
+	rite = hanafi
+	culture = "turkish"
+	diplomacy = 14
+	martial = 6
+	stewardship = 8
+	intrigue = 8
+	learning = 17
+	prowess = 2
+	trait = brave
+	trait = gregarious
+	trait = education_learning_4
+	trait = erudite
+	disallow_random_traits = yes
+	1884.6.11 = { birth = yes }
+	1929.1.1 = { employer = 1300000259 }
+	1884.6.11 = { effect = { add_character_flag = w20c_full_name } }
+	1964.1.9 = { death = yes }
+}
+
+1300032246 = {
+	name = "Mohammad Reza Pahlavi"
+	dynasty_house = house_w20c_pahlavi
+	father = 1300000360
+	faith = shia
+	rite = imami
+	culture = "persian"
+	diplomacy = 12
+	martial = 9
+	stewardship = 12
+	intrigue = 11
+	learning = 11
+	prowess = 7
+	trait = shy
+	trait = craven
+	trait = ambitious
+	disallow_random_traits = yes
+	1919.10.26 = { birth = yes }
+	1929.1.1 = { employer = 1300000360 }
+	1919.10.26 = { effect = { add_character_flag = w20c_full_name } }
+	1935.10.26 = { trait = education_martial_2 }
+	1980.7.27 = { death = yes }
+}
+
+1300032247 = {
+	name = "Hassan Taqizadeh"
+	dynasty_house = house_w20c_taqizadeh
+	faith = shia
+	rite = imami
+	culture = "persian"
+	diplomacy = 14
+	martial = 5
+	stewardship = 11
+	intrigue = 13
+	learning = 18
+	prowess = 4
+	trait = brave
+	trait = fickle
+	trait = education_learning_4
+	trait = erudite
+	trait = sayyid
+	disallow_random_traits = yes
+	1878.9.27 = { birth = yes }
+	1929.1.1 = { employer = 1200004087 }
+	1878.9.27 = { effect = { add_character_flag = w20c_full_name } }
+	1970.1.28 = { death = yes }
+}
+
+1300032248 = {
+	name = "Mohammed Nadir Khan"
+	dynasty_house = house_w20c_barakzai
+	faith = sunni
+	rite = hanafi
+	culture = "afghan"
+	diplomacy = 13
+	martial = 16
+	stewardship = 13
+	intrigue = 15
+	learning = 11
+	prowess = 8
+	trait = ambitious
+	trait = deceitful
+	trait = callous
+	trait = education_martial_3
+	trait = organizer
+	disallow_random_traits = yes
+	1883.4.9 = { birth = yes }
+	1929.1.1 = { employer = 1200002989 }
+	1883.4.9 = { effect = { add_character_flag = w20c_full_name } }
+	1933.11.8 = { death = yes }
+}
+
+1300032249 = {
+	name = "Habibullah Kalakani"
+	dynasty_house = house_w20c_kalakani
+	faith = sunni
+	rite = hanafi
+	culture = "tajik"
+	diplomacy = 9
+	martial = 13
+	stewardship = 4
+	intrigue = 11
+	learning = 3
+	prowess = 14
+	trait = brave
+	trait = zealous
+	trait = impatient
+	disallow_random_traits = yes
+	1891.1.19 = { birth = yes }
+	1929.1.1 = { employer = 1200000013 }
+	1891.1.19 = { effect = { add_character_flag = w20c_full_name } }
+	1907.1.19 = { trait = education_martial_2 }
+	1916.1.19 = { trait = rough_terrain_expert }
+	1916.1.19 = { trait = peasant_leader }
+	1929.11.1 = { death = yes }
+}
+
+1300032250 = {
+	name = "Inayatullah Khan"
+	dynasty_house = house_w20c_barakzai
+	father = 1300032195
+	faith = sunni
+	rite = hanafi
+	culture = "afghan"
+	diplomacy = 9
+	martial = 7
+	stewardship = 9
+	intrigue = 5
+	learning = 11
+	prowess = 6
+	trait = content
+	trait = humble
+	trait = calm
+	disallow_random_traits = yes
+	1888.10.20 = { birth = yes }
+	1929.1.1 = { employer = 1300000213 }
+	1888.10.20 = { effect = { add_character_flag = w20c_full_name } }
+	1904.10.20 = { trait = education_diplomacy_2 }
+	1946.8.12 = { death = yes }
+}
+
+1300032251 = {
+	name = "Saud bin Abdulaziz"
+	dynasty_house = house_w20c_saud
+	father = 1300000201
+	faith = sunni
+	rite = hanbali
+	culture = "bedouin"
+	diplomacy = 12
+	martial = 11
+	stewardship = 4
+	intrigue = 6
+	learning = 5
+	prowess = 13
+	trait = brave
+	trait = generous
+	trait = gregarious
+	trait = education_martial_2
+	trait = desert_warrior
+	trait = improvident
+	disallow_random_traits = yes
+	1902.1.15 = { birth = yes }
+	1929.1.1 = { employer = 1300000201 }
+	1902.1.15 = { effect = { add_character_flag = w20c_full_name } }
+	1969.2.23 = { death = yes }
+}
+
+1300032252 = {
+	name = "Faisal bin Abdulaziz"
+	dynasty_house = house_w20c_saud
+	father = 1300000201
+	faith = sunni
+	rite = hanbali
+	culture = "bedouin"
+	diplomacy = 18
+	martial = 13
+	stewardship = 15
+	intrigue = 14
+	learning = 13
+	prowess = 9
+	trait = temperate
+	trait = patient
+	trait = zealous
+	trait = education_diplomacy_4
+	trait = desert_warrior
+	disallow_random_traits = yes
+	1906.4.14 = { birth = yes }
+	1929.1.1 = { employer = 1200002313 }
+	1906.4.14 = { effect = { add_character_flag = w20c_full_name } }
+	1975.3.25 = { death = yes }
+}
+
+1300032253 = {
+	name = "Ghazi"
+	dynasty_house = house_w20c_hashemite
+	father = 1300000252
+	faith = sunni
+	rite = hanafi
+	culture = "levantine"
+	diplomacy = 7
+	martial = 9
+	stewardship = 5
+	intrigue = 6
+	learning = 6
+	prowess = 10
+	trait = shy
+	trait = impatient
+	trait = education_martial_2
+	trait = blood_of_prophet
+	disallow_random_traits = yes
+	1912.3.21 = { birth = yes }
+	1929.1.1 = { employer = 1300000252 }
+	1912.3.21 = { effect = { add_character_flag = w20c_full_name } }
+	1939.4.4 = { death = yes }
+}
+
+1300032254 = {
+	name = "Nuri al-Said"
+	dynasty_house = house_w20c_nuri_said
+	faith = sunni
+	rite = hanafi
+	culture = "levantine"
+	diplomacy = 18
+	martial = 13
+	stewardship = 12
+	intrigue = 19
+	learning = 11
+	prowess = 8
+	trait = cynical
+	trait = ambitious
+	trait = gregarious
+	disallow_random_traits = yes
+	1888.12.1 = { birth = yes }
+	1929.1.1 = { employer = 1300000252 }
+	1888.12.1 = { effect = { add_character_flag = w20c_full_name } }
+	1904.12.1 = { trait = education_intrigue_4 }
+	1913.12.1 = { trait = schemer }
+	1913.12.1 = { trait = diplomat }
+	1958.7.15 = { death = yes }
+}
+
+1300032255 = {
+	name = "Amin al-Husseini"
+	dynasty_house = house_w20c_husseini
+	faith = sunni
+	rite = hanafi
+	culture = "levantine"
+	diplomacy = 14
+	martial = 8
+	stewardship = 10
+	intrigue = 17
+	learning = 13
+	prowess = 5
+	trait = zealous
+	trait = vengeful
+	trait = deceitful
+	disallow_random_traits = yes
+	1897.1.1 = { birth = yes }
+	1929.1.1 = { employer = 1300031043 }
+	1897.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1913.1.1 = { trait = education_intrigue_3 }
+	1922.1.1 = { trait = cleric }
+	1922.1.1 = { trait = sayyid }
+	1974.7.4 = { death = yes }
+}
+
+1300032256 = {
+	name = "Sultan al-Atrash"
+	dynasty_house = house_w20c_sultan_atrash
+	faith = druze
+	rite = druze
+	culture = "levantine"
+	diplomacy = 11
+	martial = 17
+	stewardship = 8
+	intrigue = 8
+	learning = 6
+	prowess = 15
+	trait = brave
+	trait = humble
+	trait = temperate
+	disallow_random_traits = yes
+	1891.3.5 = { birth = yes }
+	1929.1.1 = { employer = 1200001775 }
+	1891.3.5 = { effect = { add_character_flag = w20c_full_name } }
+	1907.3.5 = { trait = education_martial_3 }
+	1916.3.5 = { trait = rough_terrain_expert }
+	1982.3.26 = { death = yes }
+}
+
+1300032257 = {
+	name = "Hashim al-Atassi"
+	dynasty_house = house_w20c_atassi
+	faith = sunni
+	rite = hanafi
+	culture = "levantine"
+	diplomacy = 15
+	martial = 5
+	stewardship = 15
+	intrigue = 9
+	learning = 12
+	prowess = 3
+	trait = just
+	trait = honest
+	trait = education_stewardship_3
+	trait = administrator
+	disallow_random_traits = yes
+	1875.1.11 = { birth = yes }
+	1929.1.1 = { employer = 1200004207 }
+	1875.1.11 = { effect = { add_character_flag = w20c_full_name } }
+	1960.12.5 = { death = yes }
+}
+
+1300032258 = {
+	name = "Mostafa el-Nahas"
+	dynasty_house = house_w20c_nahas
+	faith = sunni
+	rite = hanafi
+	culture = "egyptian"
+	diplomacy = 15
+	martial = 4
+	stewardship = 8
+	intrigue = 9
+	learning = 12
+	prowess = 5
+	trait = gregarious
+	trait = arrogant
+	trait = education_diplomacy_3
+	trait = populist_leader
+	disallow_random_traits = yes
+	1879.6.15 = { birth = yes }
+	1929.1.1 = { employer = 1300000256 }
+	1879.6.15 = { effect = { add_character_flag = w20c_full_name } }
+	1965.8.23 = { death = yes }
+}
+
+1300032259 = {
+	name = "Hassan al-Banna"
+	dynasty_house = house_w20c_banna
+	faith = sunni
+	rite = hanafi
+	culture = "egyptian"
+	diplomacy = 18
+	martial = 5
+	stewardship = 14
+	intrigue = 14
+	learning = 14
+	prowess = 6
+	trait = zealous
+	trait = gregarious
+	trait = diligent
+	trait = education_learning_3
+	trait = theologian
+	disallow_random_traits = yes
+	1906.10.14 = { birth = yes }
+	1929.1.1 = { employer = 1200003743 }
+	1906.10.14 = { effect = { add_character_flag = w20c_full_name } }
+	1949.2.12 = { death = yes }
+}
+
+1300032260 = {
+	name = "Farouk"
+	dynasty_house = house_w20c_muhammad_ali
+	father = 1300000256
+	faith = sunni
+	rite = hanafi
+	culture = "egyptian"
+	diplomacy = 10
+	martial = 4
+	stewardship = 4
+	intrigue = 9
+	learning = 8
+	prowess = 5
+	trait = gluttonous
+	trait = lazy
+	trait = greedy
+	disallow_random_traits = yes
+	1920.2.11 = { birth = yes }
+	1929.1.1 = { employer = 1300000256 }
+	1920.2.11 = { effect = { add_character_flag = w20c_full_name } }
+	1936.2.11 = { trait = education_stewardship_1 }
+	1945.2.11 = { trait = profligate }
+	1965.3.18 = { death = yes }
+}
+
+1300032261 = {
+	name = "Huda Shaarawi"
+	dynasty_house = house_w20c_shaarawi
+	female = yes
+	faith = sunni
+	rite = hanafi
+	culture = "egyptian"
+	diplomacy = 15
+	martial = 2
+	stewardship = 11
+	intrigue = 8
+	learning = 14
+	prowess = 2
+	trait = brave
+	trait = generous
+	trait = education_learning_3
+	trait = lifestyle_poet
+	disallow_random_traits = yes
+	1879.6.23 = { birth = yes }
+	1929.1.1 = { employer = 1300000256 }
+	1879.6.23 = { effect = { add_character_flag = w20c_full_name } }
+	1947.12.12 = { death = yes }
+}
+
+1300032262 = {
+	name = "Idris al-Senussi"
+	dynasty_house = house_w20c_map_senussi
+	father = 1300031048
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	diplomacy = 14
+	martial = 5
+	stewardship = 8
+	intrigue = 9
+	learning = 16
+	prowess = 3
+	trait = humble
+	trait = zealous
+	trait = content
+	disallow_random_traits = yes
+	1890.3.13 = { birth = yes }
+	1929.1.1 = { employer = 1300000256 }
+	1890.3.13 = { effect = { add_character_flag = w20c_full_name } }
+	1906.3.13 = { trait = education_learning_3 }
+	1915.3.13 = { trait = theologian }
+	1915.3.13 = { trait = sayyid }
+	1983.5.25 = { death = yes }
+}
+
+1300032263 = {
+	name = "Omar al-Mukhtar"
+	dynasty_house = house_w20c_omar_mukhtar
+	faith = sunni
+	rite = maliki
+	culture = "bedouin"
+	diplomacy = 11
+	martial = 18
+	stewardship = 7
+	intrigue = 12
+	learning = 13
+	prowess = 9
+	trait = brave
+	trait = stubborn
+	trait = temperate
+	trait = zealous
+	trait = education_martial_4
+	trait = desert_warrior
+	trait = faith_warrior
+	disallow_random_traits = yes
+	1858.8.20 = { birth = yes }
+	1929.1.1 = { employer = 1200004667 }
+	1858.8.20 = { effect = { add_character_flag = w20c_full_name } }
+	1931.9.16 = { death = yes }
+}
+
+1300032264 = {
+	name = "Abd el-Krim"
+	dynasty_house = house_w20c_abd_el_krim
+	faith = sunni
+	rite = maliki
+	culture = "butr"
+	diplomacy = 14
+	martial = 19
+	stewardship = 13
+	intrigue = 12
+	learning = 14
+	prowess = 7
+	trait = just
+	trait = ambitious
+	trait = calm
+	trait = education_martial_4
+	trait = rough_terrain_expert
+	disallow_random_traits = yes
+	1882.1.12 = { birth = yes }
+	1929.1.1 = { employer = 1300000257 }
+	1882.1.12 = { effect = { add_character_flag = w20c_full_name } }
+	1963.2.6 = { death = yes }
+}
+
+1300032265 = {
+	name = "Habib Bourguiba"
+	dynasty_house = house_w20c_bourguiba
+	faith = sunni
+	rite = maliki
+	culture = "maghrebi"
+	diplomacy = 17
+	martial = 4
+	stewardship = 11
+	intrigue = 14
+	learning = 14
+	prowess = 5
+	trait = ambitious
+	trait = arrogant
+	trait = education_learning_3
+	disallow_random_traits = yes
+	1903.8.3 = { birth = yes }
+	1929.1.1 = { employer = 1200004082 }
+	1903.8.3 = { effect = { add_character_flag = w20c_full_name } }
+	2000.4.6 = { death = yes }
+}
+
+1300032267 = {
+	name = "Gugsa Welle"
+	dynasty_house = house_w20c_taytu
+	faith = miaphysitism
+	rite = coptic_rite
+	culture = "ethiopian"
+	diplomacy = 11
+	martial = 11
+	stewardship = 12
+	intrigue = 8
+	learning = 15
+	prowess = 7
+	trait = just
+	trait = zealous
+	trait = education_learning_3
+	trait = lifestyle_poet
+	trait = erudite
+	disallow_random_traits = yes
+	1875.1.1 = { birth = yes }
+	1929.1.1 = { employer = 1200003913 }
+	1875.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1930.3.31 = { death = yes }
+}
+
+1300032268 = {
+	name = "Menen Asfaw"
+	dynasty_house = house_w20c_menen
+	female = yes
+	faith = miaphysitism
+	rite = coptic_rite
+	culture = "ethiopian"
+	diplomacy = 11
+	martial = 2
+	stewardship = 14
+	intrigue = 7
+	learning = 10
+	prowess = 1
+	trait = zealous
+	trait = compassionate
+	trait = generous
+	disallow_random_traits = yes
+	1889.3.25 = { birth = yes }
+	1929.1.1 = { employer = 1300000246 }
+	1889.3.25 = { effect = { add_character_flag = w20c_full_name } }
+	1905.3.25 = { trait = education_stewardship_2 }
+	1962.2.15 = { death = yes }
+}
+
+1300032269 = {
+	name = "Asfaw Wossen Tafari"
+	dynasty_house = house_w20c_solomonic
+	father = 1300000377
+	mother = 1300032268
+	faith = miaphysitism
+	rite = coptic_rite
+	culture = "ethiopian"
+	diplomacy = 10
+	martial = 8
+	stewardship = 9
+	intrigue = 5
+	learning = 10
+	prowess = 5
+	trait = content
+	trait = trusting
+	trait = shy
+	disallow_random_traits = yes
+	1916.7.27 = { birth = yes }
+	1929.1.1 = { employer = 1300000246 }
+	1916.7.27 = { effect = { add_character_flag = w20c_full_name } }
+	1932.7.27 = { trait = education_diplomacy_2 }
+	1997.1.17 = { death = yes }
+}
+
+1300032270 = {
+	name = "Sobhuza II"
+	dynasty_house = house_w20c_sobhuza
+	faith = christian_faith
+	culture = "east_bantu"
+	diplomacy = 17
+	martial = 6
+	stewardship = 13
+	intrigue = 15
+	learning = 14
+	prowess = 8
+	trait = patient
+	trait = gregarious
+	trait = fecund
+	disallow_random_traits = yes
+	1899.7.22 = { birth = yes }
+	1929.1.1 = { employer = 1300000259 }
+	1899.7.22 = { effect = { add_character_flag = w20c_full_name } }
+	1915.7.22 = { trait = education_diplomacy_4 }
+	1982.8.21 = { death = yes }
+}
+
+1300032272 = {
+	name = "Herbert Macaulay"
+	dynasty_house = house_w20c_macaulay
+	faith = christian_faith
+	culture = "yoruba"
+	diplomacy = 15
+	martial = 4
+	stewardship = 11
+	intrigue = 14
+	learning = 15
+	prowess = 3
+	trait = gregarious
+	trait = vengeful
+	trait = education_learning_3
+	trait = architect
+	disallow_random_traits = yes
+	1864.11.14 = { birth = yes }
+	1929.1.1 = { employer = 1200003060 }
+	1864.11.14 = { effect = { add_character_flag = w20c_full_name } }
+	1946.5.7 = { death = yes }
+}
+
+1300032273 = {
+	name = "Blaise Diagne"
+	dynasty_house = house_w20c_diagne
+	faith = catholic
+	rite = roman_rite
+	culture = "wolof"
+	diplomacy = 17
+	martial = 5
+	stewardship = 13
+	intrigue = 12
+	learning = 13
+	prowess = 5
+	trait = ambitious
+	trait = cynical
+	trait = education_diplomacy_3
+	trait = diplomat
+	disallow_random_traits = yes
+	1872.10.13 = { birth = yes }
+	1929.1.1 = { employer = 1200000653 }
+	1872.10.13 = { effect = { add_character_flag = w20c_full_name } }
+	1934.5.11 = { death = yes }
+}
+
+1300032275 = {
+	name = "Abd al-Rahman al-Mahdi"
+	dynasty_house = house_w20c_abd_rahman_mahdi
+	faith = sunni
+	rite = maliki
+	culture = "nubian"
+	diplomacy = 16
+	martial = 6
+	stewardship = 16
+	intrigue = 15
+	learning = 14
+	prowess = 4
+	trait = ambitious
+	trait = arrogant
+	trait = patient
+	disallow_random_traits = yes
+	1885.7.15 = { birth = yes }
+	1929.1.1 = { employer = 1200000273 }
+	1885.7.15 = { effect = { add_character_flag = w20c_full_name } }
+	1901.7.15 = { trait = education_stewardship_3 }
+	1910.7.15 = { trait = theologian }
+	1959.3.24 = { death = yes }
+}
+
+1300032276 = {
+	name = "George Lloyd"
+	dynasty_house = house_w20c_george_lloyd
+	faith = christian_faith
+	culture = "english"
+	diplomacy = 12
+	martial = 11
+	stewardship = 14
+	intrigue = 11
+	learning = 12
+	prowess = 8
+	trait = stubborn
+	trait = impatient
+	trait = diligent
+	trait = education_diplomacy_2
+	trait = administrator
+	disallow_random_traits = yes
+	1879.9.19 = { birth = yes }
+	1929.1.1 = { employer = 1300000256 }
+	1879.9.19 = { effect = { add_character_flag = w20c_full_name } }
+	1941.2.4 = { death = yes }
+}
+
+1300032277 = {
+	name = "Andries de Graeff"
+	dynasty_house = house_w20c_de_graeff
+	faith = christian_faith
+	culture = "dutch"
+	diplomacy = 14
+	martial = 4
+	stewardship = 12
+	intrigue = 5
+	learning = 13
+	prowess = 3
+	trait = trusting
+	trait = just
+	trait = education_stewardship_2
+	trait = administrator
+	trait = diplomat
+	disallow_random_traits = yes
+	1872.8.7 = { birth = yes }
+	1929.1.1 = { employer = 1200001240 }
+	1872.8.7 = { effect = { add_character_flag = w20c_full_name } }
+	1957.4.24 = { death = yes }
+}
+
+1300032278 = {
+	name = "Pierre Pasquier"
+	dynasty_house = house_w20c_pasquier
+	faith = catholic
+	rite = roman_rite
+	culture = "french"
+	diplomacy = 12
+	martial = 6
+	stewardship = 14
+	intrigue = 11
+	learning = 14
+	prowess = 4
+	trait = diligent
+	trait = callous
+	trait = education_learning_3
+	trait = administrator
+	disallow_random_traits = yes
+	1877.2.6 = { birth = yes }
+	1929.1.1 = { employer = 1300000225 }
+	1877.2.6 = { effect = { add_character_flag = w20c_full_name } }
+	1934.1.15 = { death = yes }
+}
+
+1300032279 = {
+	name = "Rajendra Prasad"
+	dynasty_house = house_w20c_rajendra_prasad
+	faith = smartism
+	culture = "hindustani"
+	diplomacy = 13
+	martial = 3
+	stewardship = 13
+	intrigue = 5
+	learning = 17
+	prowess = 3
+	trait = humble
+	trait = honest
+	trait = diligent
+	trait = education_learning_4
+	disallow_random_traits = yes
+	1884.12.3 = { birth = yes }
+	1929.1.1 = { employer = 1200002170 }
+	1884.12.3 = { effect = { add_character_flag = w20c_full_name } }
+	1963.2.28 = { death = yes }
+}
+
+1300032280 = {
+	name = "C. Rajagopalachari"
+	dynasty_house = house_w20c_rajagopalachari
+	faith = vaishnava_faith
+	culture = "tamil"
+	diplomacy = 14
+	martial = 3
+	stewardship = 14
+	intrigue = 15
+	learning = 18
+	prowess = 2
+	trait = temperate
+	trait = stubborn
+	trait = education_learning_4
+	trait = erudite
+	trait = physique_bad_1
+	disallow_random_traits = yes
+	1878.12.10 = { birth = yes }
+	1929.1.1 = { employer = 1200002936 }
+	1878.12.10 = { effect = { add_character_flag = w20c_full_name } }
+	1972.12.25 = { death = yes }
+}
+
+1300032281 = {
+	name = "Abdul Ghaffar Khan"
+	dynasty_house = house_w20c_ghaffar_khan
+	faith = sunni
+	rite = hanafi
+	culture = "afghan"
+	diplomacy = 16
+	martial = 7
+	stewardship = 9
+	intrigue = 4
+	learning = 9
+	prowess = 12
+	trait = humble
+	trait = brave
+	trait = compassionate
+	disallow_random_traits = yes
+	1890.2.6 = { birth = yes }
+	1929.1.1 = { employer = 1200001508 }
+	1890.2.6 = { effect = { add_character_flag = w20c_full_name } }
+	1906.2.6 = { trait = education_diplomacy_3 }
+	1988.1.20 = { death = yes }
+}
+
+1300032282 = {
+	name = "Mohammad Ali Jauhar"
+	dynasty_house = house_w20c_mohammad_ali_jauhar
+	faith = sunni
+	rite = hanafi
+	culture = "hindustani"
+	diplomacy = 16
+	martial = 4
+	stewardship = 5
+	intrigue = 8
+	learning = 15
+	prowess = 3
+	trait = zealous
+	trait = impatient
+	trait = education_learning_3
+	trait = lifestyle_poet
+	trait = sickly
+	disallow_random_traits = yes
+	1878.12.10 = { birth = yes }
+	1929.1.1 = { employer = 1200000313 }
+	1878.12.10 = { effect = { add_character_flag = w20c_full_name } }
+	1931.1.4 = { death = yes }
+}
+
+1300032283 = {
+	name = "Liaquat Ali Khan"
+	dynasty_house = house_w20c_liaquat
+	faith = sunni
+	rite = hanafi
+	culture = "hindustani"
+	diplomacy = 15
+	martial = 4
+	stewardship = 15
+	intrigue = 9
+	learning = 12
+	prowess = 5
+	trait = gregarious
+	trait = honest
+	trait = generous
+	disallow_random_traits = yes
+	1895.10.1 = { birth = yes }
+	1929.1.1 = { employer = 1200000313 }
+	1895.10.1 = { effect = { add_character_flag = w20c_full_name } }
+	1911.10.1 = { trait = education_diplomacy_3 }
+	1920.10.1 = { trait = loyal }
+	1951.10.16 = { death = yes }
+}
+
+1300032284 = {
+	name = "Vinayak Damodar Savarkar"
+	dynasty_house = house_w20c_savarkar
+	faith = smartism
+	culture = "marathi"
+	diplomacy = 12
+	martial = 8
+	stewardship = 7
+	intrigue = 14
+	learning = 17
+	prowess = 6
+	trait = cynical
+	trait = brave
+	trait = vengeful
+	trait = education_learning_3
+	trait = lifestyle_poet
+	disallow_random_traits = yes
+	1883.5.28 = { birth = yes }
+	1929.1.1 = { employer = 1200004173 }
+	1883.5.28 = { effect = { add_character_flag = w20c_full_name } }
+	1966.2.26 = { death = yes }
+}
+
+1300032285 = {
+	name = "Indira Nehru"
+	dynasty_house = house_w20c_nehrus
+	father = 1300000287
+	female = yes
+	faith = smartism
+	culture = "kashmiri"
+	diplomacy = 15
+	martial = 12
+	stewardship = 9
+	intrigue = 18
+	learning = 10
+	prowess = 4
+	trait = paranoid
+	trait = stubborn
+	disallow_random_traits = yes
+	1917.11.19 = { birth = yes }
+	1929.1.1 = { employer = 1200004691 }
+	1917.11.19 = { effect = { add_character_flag = w20c_full_name } }
+	1933.11.19 = { trait = education_intrigue_3 }
+	1984.10.31 = { death = yes }
+}
+
+1300032287 = {
+	name = "D. S. Senanayake"
+	dynasty_house = house_w20c_senanayake
+	faith = theravada_faith
+	rite = theravada
+	culture = "sinhala"
+	diplomacy = 14
+	martial = 5
+	stewardship = 17
+	intrigue = 8
+	learning = 6
+	prowess = 12
+	trait = humble
+	trait = gregarious
+	trait = education_stewardship_3
+	trait = lifestyle_gardener
+	disallow_random_traits = yes
+	1884.10.20 = { birth = yes }
+	1929.1.1 = { employer = 1200002761 }
+	1884.10.20 = { effect = { add_character_flag = w20c_full_name } }
+	1952.3.22 = { death = yes }
+}
+
+1300032288 = {
+	name = "Saya San"
+	dynasty_house = house_w20c_saya_san
+	faith = theravada_faith
+	rite = theravada
+	culture = "burmese"
+	diplomacy = 13
+	martial = 8
+	stewardship = 6
+	intrigue = 13
+	learning = 10
+	prowess = 6
+	trait = zealous
+	trait = ambitious
+	trait = education_learning_2
+	trait = lifestyle_herbalist
+	trait = lifestyle_mystic
+	disallow_random_traits = yes
+	1876.10.24 = { birth = yes }
+	1929.1.1 = { employer = 1200000348 }
+	1876.10.24 = { effect = { add_character_flag = w20c_full_name } }
+	1931.11.28 = { death = yes }
+}
+
+1300032289 = {
+	name = "Aung San"
+	dynasty_house = house_w20c_aung_san
+	faith = theravada_faith
+	rite = theravada
+	culture = "burmese"
+	diplomacy = 12
+	martial = 15
+	stewardship = 9
+	intrigue = 12
+	learning = 14
+	prowess = 8
+	trait = honest
+	trait = shy
+	trait = temperate
+	disallow_random_traits = yes
+	1915.2.13 = { birth = yes }
+	1929.1.1 = { employer = 1200000348 }
+	1915.2.13 = { effect = { add_character_flag = w20c_full_name } }
+	1931.2.13 = { trait = education_martial_3 }
+	1940.2.13 = { trait = strategist }
+	1947.7.19 = { death = yes }
+}
+
+1300032290 = {
+	name = "Mohammad Hatta"
+	dynasty_house = house_w20c_hatta
+	faith = sunni
+	rite = shafii
+	culture = "malay"
+	diplomacy = 12
+	martial = 3
+	stewardship = 18
+	intrigue = 6
+	learning = 17
+	prowess = 3
+	trait = honest
+	trait = temperate
+	trait = shy
+	trait = education_stewardship_4
+	disallow_random_traits = yes
+	1902.8.12 = { birth = yes }
+	1929.1.1 = { employer = 1300000194 }
+	1902.8.12 = { effect = { add_character_flag = w20c_full_name } }
+	1980.3.14 = { death = yes }
+}
+
+1300032291 = {
+	name = "Tan Malaka"
+	dynasty_house = house_w20c_tan_malaka
+	faith = sunni
+	rite = shafii
+	culture = "malay"
+	diplomacy = 11
+	martial = 7
+	stewardship = 5
+	intrigue = 17
+	learning = 16
+	prowess = 6
+	trait = stubborn
+	trait = brave
+	trait = sickly
+	disallow_random_traits = yes
+	1897.6.2 = { birth = yes }
+	1929.1.1 = { employer = 1200003539 }
+	1897.6.2 = { effect = { add_character_flag = w20c_full_name } }
+	1913.6.2 = { trait = education_learning_3 }
+	1922.6.2 = { trait = schemer }
+	1922.6.2 = { trait = lifestyle_wayfarer }
+	1949.2.21 = { death = yes }
+}
+
+1300032292 = {
+	name = "Nguyễn Thái Học"
+	dynasty_house = house_w20c_nguyen_thai_hoc
+	faith = confucian_faith
+	rite = daoxue
+	culture = "viet"
+	diplomacy = 13
+	martial = 9
+	stewardship = 5
+	intrigue = 11
+	learning = 10
+	prowess = 7
+	trait = impatient
+	trait = brave
+	trait = education_learning_2
+	disallow_random_traits = yes
+	1902.12.1 = { birth = yes }
+	1929.1.1 = { employer = 1300000225 }
+	1902.12.1 = { effect = { add_character_flag = w20c_full_name } }
+	1930.6.17 = { death = yes }
+}
+
+1300032293 = {
+	name = "Duy Tân"
+	dynasty_house = house_w20c_nguyen
+	father = 1300000504
+	faith = confucian_faith
+	rite = daoxue
+	culture = "viet"
+	diplomacy = 12
+	martial = 11
+	stewardship = 7
+	intrigue = 10
+	learning = 13
+	prowess = 11
+	trait = brave
+	trait = impatient
+	disallow_random_traits = yes
+	1900.9.19 = { birth = yes }
+	1901.1.1 = { employer = 1300000504 }
+	1929.1.1 = { employer = 1300000257 }
+	1900.9.19 = { effect = { add_character_flag = w20c_full_name } }
+	1916.9.19 = { trait = education_martial_2 }
+	1945.12.26 = { death = yes }
+}
+
+1300032294 = {
+	name = "Paribatra Sukhumbandhu"
+	dynasty_house = house_w20c_chakri
+	father = 1300000044
+	faith = theravada_faith
+	rite = theravada
+	culture = "tai"
+	diplomacy = 13
+	martial = 16
+	stewardship = 18
+	intrigue = 11
+	learning = 15
+	prowess = 7
+	trait = diligent
+	trait = arrogant
+	trait = just
+	trait = education_martial_3
+	trait = organizer
+	trait = administrator
+	disallow_random_traits = yes
+	1881.6.29 = { birth = yes }
+	1929.1.1 = { employer = 1300000355 }
+	1881.6.29 = { effect = { add_character_flag = w20c_full_name } }
+	1944.1.18 = { death = yes }
+}
+
+1300032295 = {
+	name = "Pridi Banomyong"
+	dynasty_house = house_w20c_pridi
+	faith = theravada_faith
+	rite = theravada
+	culture = "tai"
+	diplomacy = 13
+	martial = 3
+	stewardship = 15
+	intrigue = 16
+	learning = 19
+	prowess = 3
+	trait = ambitious
+	trait = compassionate
+	disallow_random_traits = yes
+	1900.5.11 = { birth = yes }
+	1929.1.1 = { employer = 1300000355 }
+	1900.5.11 = { effect = { add_character_flag = w20c_full_name } }
+	1916.5.11 = { trait = education_learning_4 }
+	1925.5.11 = { trait = schemer }
+	1983.5.2 = { death = yes }
+}
+
+1300032296 = {
+	name = "Plaek Phibunsongkhram"
+	dynasty_house = house_w20c_phibun
+	faith = theravada_faith
+	rite = theravada
+	culture = "tai"
+	diplomacy = 13
+	martial = 14
+	stewardship = 10
+	intrigue = 17
+	learning = 8
+	prowess = 8
+	trait = deceitful
+	trait = ambitious
+	trait = gregarious
+	disallow_random_traits = yes
+	1897.7.14 = { birth = yes }
+	1929.1.1 = { employer = 1300000355 }
+	1897.7.14 = { effect = { add_character_flag = w20c_full_name } }
+	1913.7.14 = { trait = education_martial_3 }
+	1922.7.14 = { trait = schemer }
+	1964.6.11 = { death = yes }
+}
+
+1300032298 = {
+	name = "Zhang Zongchang"
+	dynasty_house = house_w20c_zhang_zongchang
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 9
+	martial = 13
+	stewardship = 3
+	intrigue = 10
+	learning = 2
+	prowess = 18
+	trait = gluttonous
+	trait = generous
+	trait = brave
+	trait = education_martial_2
+	trait = reaver
+	trait = giant
+	trait = strong
+	trait = profligate
+	disallow_random_traits = yes
+	1881.2.13 = { birth = yes }
+	1929.1.1 = { employer = 1200003330 }
+	1881.2.13 = { effect = { add_character_flag = w20c_full_name } }
+	1932.9.3 = { death = yes }
+}
+
+1300032299 = {
+	name = "Wu Peifu"
+	dynasty_house = house_w20c_wu_peifu
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 11
+	martial = 20
+	stewardship = 8
+	intrigue = 8
+	learning = 16
+	prowess = 7
+	trait = honest
+	trait = stubborn
+	trait = arrogant
+	trait = education_martial_4
+	trait = strategist
+	trait = confucian_education
+	disallow_random_traits = yes
+	1874.4.22 = { birth = yes }
+	1929.1.1 = { employer = 1200000066 }
+	1874.4.22 = { effect = { add_character_flag = w20c_full_name } }
+	1939.12.4 = { death = yes }
+}
+
+1300032300 = {
+	name = "Yang Yuting"
+	dynasty_house = house_w20c_yang_yuting
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 10
+	martial = 16
+	stewardship = 15
+	intrigue = 16
+	learning = 12
+	prowess = 5
+	trait = arrogant
+	trait = ambitious
+	disallow_random_traits = yes
+	1885.8.29 = { birth = yes }
+	1929.1.1 = { employer = 1200002929 }
+	1885.8.29 = { effect = { add_character_flag = w20c_full_name } }
+	1901.8.28 = { trait = education_intrigue_3 }
+	1910.8.28 = { trait = organizer }
+	1910.8.28 = { trait = schemer }
+	1929.1.10 = { death = yes }
+}
+
+1300032301 = {
+	name = "Long Yun"
+	dynasty_house = house_w20c_long_yun
+	faith = confucian_faith
+	rite = daoxue
+	culture = "yi"
+	diplomacy = 12
+	martial = 15
+	stewardship = 15
+	intrigue = 16
+	learning = 6
+	prowess = 12
+	trait = ambitious
+	trait = cynical
+	trait = patient
+	trait = education_martial_3
+	trait = rough_terrain_expert
+	disallow_random_traits = yes
+	1884.11.27 = { birth = yes }
+	1929.1.1 = { employer = 1200002262 }
+	1884.11.27 = { effect = { add_character_flag = w20c_full_name } }
+	1962.6.27 = { death = yes }
+}
+
+1300032302 = {
+	name = "Sun Fo"
+	dynasty_house = house_w20c_sun
+	father = 1300000410
+	faith = christian_faith
+	culture = "han"
+	diplomacy = 11
+	martial = 3
+	stewardship = 16
+	intrigue = 9
+	learning = 15
+	prowess = 4
+	trait = stubborn
+	trait = honest
+	disallow_random_traits = yes
+	1891.10.21 = { birth = yes }
+	1929.1.1 = { employer = 1300000235 }
+	1891.10.21 = { effect = { add_character_flag = w20c_full_name } }
+	1907.10.21 = { trait = education_stewardship_3 }
+	1916.10.21 = { trait = administrator }
+	1973.9.13 = { death = yes }
+}
+
+1300032303 = {
+	name = "Chiang Ching-kuo"
+	dynasty_house = house_w20c_1929_035
+	father = 1300000235
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 14
+	martial = 9
+	stewardship = 17
+	intrigue = 17
+	learning = 11
+	prowess = 7
+	trait = temperate
+	trait = callous
+	trait = diligent
+	trait = education_intrigue_3
+	disallow_random_traits = yes
+	1910.4.27 = { birth = yes }
+	1929.1.1 = { employer = 1200000052 }
+	1910.4.27 = { effect = { add_character_flag = w20c_full_name } }
+	1988.1.13 = { death = yes }
+}
+
+1300032304 = {
+	name = "Peng Dehuai"
+	dynasty_house = house_w20c_peng_dehuai
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 5
+	martial = 19
+	stewardship = 9
+	intrigue = 5
+	learning = 8
+	prowess = 14
+	trait = brave
+	trait = honest
+	trait = humble
+	trait = wrathful
+	disallow_random_traits = yes
+	1898.10.24 = { birth = yes }
+	1929.1.1 = { employer = 1200004675 }
+	1898.10.24 = { effect = { add_character_flag = w20c_full_name } }
+	1914.10.24 = { trait = education_martial_4 }
+	1923.10.24 = { trait = unyielding_defender }
+	1974.11.29 = { death = yes }
+}
+
+1300032305 = {
+	name = "Deng Xiaoping"
+	dynasty_house = house_w20c_deng_xiaoping
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 14
+	martial = 13
+	stewardship = 20
+	intrigue = 16
+	learning = 11
+	prowess = 6
+	trait = calm
+	trait = cynical
+	trait = patient
+	trait = education_stewardship_4
+	trait = administrator
+	disallow_random_traits = yes
+	1904.8.22 = { birth = yes }
+	1929.1.1 = { employer = 1200003425 }
+	1904.8.22 = { effect = { add_character_flag = w20c_full_name } }
+	1997.2.19 = { death = yes }
+}
+
+1300032306 = {
+	name = "Chen Duxiu"
+	dynasty_house = house_w20c_chen_duxiu
+	faith = confucian_faith
+	rite = daoxue
+	culture = "han"
+	diplomacy = 12
+	martial = 3
+	stewardship = 6
+	intrigue = 8
+	learning = 20
+	prowess = 3
+	trait = impatient
+	trait = honest
+	trait = arrogant
+	trait = education_learning_4
+	trait = erudite
+	disallow_random_traits = yes
+	1879.10.9 = { birth = yes }
+	1929.1.1 = { employer = 1200003425 }
+	1879.10.9 = { effect = { add_character_flag = w20c_full_name } }
+	1942.5.27 = { death = yes }
+}
+
+1300032307 = {
+	name = "Khorloogiin Choibalsan"
+	dynasty_house = house_w20c_choibalsan
+	faith = vajrayana_faith
+	rite = lamaism
+	culture = "mongol"
+	diplomacy = 8
+	martial = 13
+	stewardship = 7
+	intrigue = 14
+	learning = 5
+	prowess = 12
+	trait = wrathful
+	trait = callous
+	disallow_random_traits = yes
+	1895.2.8 = { birth = yes }
+	1929.1.1 = { employer = 1300031024 }
+	1895.2.8 = { effect = { add_character_flag = w20c_full_name } }
+	1911.2.8 = { trait = education_intrigue_2 }
+	1920.2.8 = { trait = drunkard }
+	1952.1.26 = { death = yes }
+}
+
+1300032308 = {
+	name = "Tōjō Hideki"
+	dynasty_house = house_w20c_tojo
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 7
+	martial = 14
+	stewardship = 16
+	intrigue = 9
+	learning = 8
+	prowess = 7
+	trait = stubborn
+	trait = diligent
+	trait = callous
+	trait = education_martial_3
+	trait = organizer
+	trait = loyal
+	disallow_random_traits = yes
+	1884.12.30 = { birth = yes }
+	1929.1.1 = { employer = 1300000274 }
+	1884.12.30 = { effect = { add_character_flag = w20c_full_name } }
+	1948.12.23 = { death = yes }
+}
+
+1300032309 = {
+	name = "Ishiwara Kanji"
+	dynasty_house = house_w20c_ishiwara
+	faith = mahayana_faith
+	rite = pundarika
+	culture = "japanese"
+	diplomacy = 9
+	martial = 20
+	stewardship = 9
+	intrigue = 16
+	learning = 15
+	prowess = 8
+	trait = eccentric
+	trait = arrogant
+	trait = zealous
+	disallow_random_traits = yes
+	1889.1.18 = { birth = yes }
+	1929.1.1 = { employer = 1200003330 }
+	1889.1.18 = { effect = { add_character_flag = w20c_full_name } }
+	1905.1.18 = { trait = education_martial_4 }
+	1914.1.18 = { trait = strategist }
+	1949.8.15 = { death = yes }
+}
+
+1300032310 = {
+	name = "Takahashi Korekiyo"
+	dynasty_house = house_w20c_takahashi_korekiyo
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 16
+	martial = 4
+	stewardship = 21
+	intrigue = 10
+	learning = 14
+	prowess = 3
+	trait = gregarious
+	trait = calm
+	trait = generous
+	trait = education_stewardship_4
+	trait = lifestyle_traveler
+	disallow_random_traits = yes
+	1854.7.27 = { birth = yes }
+	1901.1.1 = { employer = 1300000145 }
+	1929.1.1 = { employer = 1300000274 }
+	1854.7.27 = { effect = { add_character_flag = w20c_full_name } }
+	1936.2.26 = { death = yes }
+}
+
+1300032311 = {
+	name = "Inukai Tsuyoshi"
+	dynasty_house = house_w20c_inukai
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 17
+	martial = 4
+	stewardship = 10
+	intrigue = 13
+	learning = 15
+	prowess = 3
+	trait = honest
+	trait = gregarious
+	trait = education_diplomacy_3
+	trait = diplomat
+	disallow_random_traits = yes
+	1855.6.4 = { birth = yes }
+	1901.1.1 = { employer = 1300000145 }
+	1929.1.1 = { employer = 1300000274 }
+	1855.6.4 = { effect = { add_character_flag = w20c_full_name } }
+	1932.5.15 = { death = yes }
+}
+
+1300032312 = {
+	name = "Yasuhito Prince Chichibu"
+	dynasty_house = house_w20c_yamato
+	father = 1300000409
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 14
+	martial = 12
+	stewardship = 8
+	intrigue = 10
+	learning = 11
+	prowess = 13
+	trait = gregarious
+	trait = impatient
+	trait = education_martial_2
+	trait = athletic
+	disallow_random_traits = yes
+	1902.6.25 = { birth = yes }
+	1929.1.1 = { employer = 1300000274 }
+	1902.6.25 = { effect = { add_character_flag = w20c_full_name } }
+	1953.1.4 = { death = yes }
+}
+
+1300032313 = {
+	name = "Konoe Fumimaro"
+	dynasty_house = house_w20c_konoe
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 15
+	martial = 5
+	stewardship = 9
+	intrigue = 11
+	learning = 15
+	prowess = 4
+	trait = fickle
+	trait = shy
+	trait = trusting
+	disallow_random_traits = yes
+	1891.10.12 = { birth = yes }
+	1929.1.1 = { employer = 1300000274 }
+	1891.10.12 = { effect = { add_character_flag = w20c_full_name } }
+	1907.10.12 = { trait = education_learning_3 }
+	1945.12.16 = { death = yes }
+}
+
+1300032314 = {
+	name = "Yamamoto Isoroku"
+	dynasty_house = house_w20c_yamamoto_isoroku
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 14
+	martial = 20
+	stewardship = 13
+	intrigue = 11
+	learning = 13
+	prowess = 9
+	trait = brave
+	trait = calm
+	trait = gregarious
+	trait = education_martial_4
+	trait = strategist
+	disallow_random_traits = yes
+	1884.4.4 = { birth = yes }
+	1929.1.1 = { employer = 1200000115 }
+	1884.4.4 = { effect = { add_character_flag = w20c_full_name } }
+	1919.1.1 = { trait = scarred }
+	1943.4.18 = { death = yes }
+}
+
+1300032315 = {
+	name = "Kita Ikki"
+	dynasty_house = house_w20c_kita_ikki
+	faith = mahayana_faith
+	rite = pundarika
+	culture = "japanese"
+	diplomacy = 10
+	martial = 3
+	stewardship = 4
+	intrigue = 17
+	learning = 17
+	prowess = 3
+	trait = zealous
+	trait = eccentric
+	trait = education_learning_3
+	trait = lifestyle_mystic
+	disallow_random_traits = yes
+	1883.4.3 = { birth = yes }
+	1929.1.1 = { employer = 1300000274 }
+	1883.4.3 = { effect = { add_character_flag = w20c_full_name } }
+	1919.1.1 = { trait = one_eyed }
+	1937.8.19 = { death = yes }
+}
+
+1300032316 = {
+	name = "Nagako"
+	dynasty_house = house_w20c_nagako
+	female = yes
+	faith = shinto_faith
+	rite = shinto
+	culture = "japanese"
+	diplomacy = 10
+	martial = 2
+	stewardship = 7
+	intrigue = 4
+	learning = 12
+	prowess = 2
+	trait = content
+	trait = calm
+	trait = education_learning_2
+	trait = lifestyle_poet
+	disallow_random_traits = yes
+	1903.3.6 = { birth = yes }
+	1929.1.1 = { employer = 1300000274 }
+	1903.3.6 = { effect = { add_character_flag = w20c_full_name } }
+	2000.6.16 = { death = yes }
+}
+
+1300032318 = {
+	name = "Kim Il Sung"
+	dynasty_house = house_w20c_kim_il_sung
+	faith = christian_faith
+	culture = "goryeo"
+	diplomacy = 14
+	martial = 14
+	stewardship = 8
+	intrigue = 18
+	learning = 6
+	prowess = 12
+	trait = ambitious
+	trait = callous
+	trait = gregarious
+	trait = education_martial_3
+	trait = rough_terrain_expert
+	disallow_random_traits = yes
+	1912.4.15 = { birth = yes }
+	1929.1.1 = { employer = 1200002929 }
+	1912.4.15 = { effect = { add_character_flag = w20c_full_name } }
+	1994.7.8 = { death = yes }
+}

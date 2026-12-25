@@ -1,28 +1,29 @@
 ﻿1300019204 = {
 	name = "Austen Chamberlain"
-	father = 1300000116
 	dynasty_house = house_w20c_westminster_04
-	faith = christian_faith
-	culture = "english"
-	diplomacy = 22
+	diplomacy = 20
 	martial = 8
 	stewardship = 14
 	intrigue = 13
 	learning = 15
 	prowess = 5
+	trait = honest
+	trait = content
+	trait = just
+	trait = education_diplomacy_4
 	trait = diplomat
-	trait = patient
-	trait = diligent
+	father = 1300000116
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1863.10.16 = { birth = yes }
 	1937.03.16 = { death = yes }
+	1863.10.16 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019205 = {
 	name = "Samuel Hoare"
 	dynasty_house = house_w20c_westminster_05
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 16
 	martial = 12
 	stewardship = 16
@@ -30,37 +31,42 @@
 	learning = 14
 	prowess = 6
 	trait = ambitious
-	trait = administrator
-	trait = patient
+	trait = diligent
+	trait = deceitful
+	trait = education_intrigue_3
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1880.02.24 = { birth = yes }
 	1959.05.07 = { death = yes }
+	1880.02.24 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019206 = {
 	name = "Leo Amery"
 	dynasty_house = house_w20c_westminster_06
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 16
-	martial = 14
+	martial = 10
 	stewardship = 13
 	intrigue = 12
 	learning = 19
 	prowess = 6
 	trait = stubborn
+	trait = brave
+	trait = education_learning_4
 	trait = erudite
-	trait = diligent
+	trait = athletic
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1873.11.22 = { birth = yes }
 	1955.09.16 = { death = yes }
+	1873.11.22 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019207 = {
 	name = "William Joynson-Hicks"
 	dynasty_house = house_w20c_westminster_07
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 12
 	martial = 10
 	stewardship = 16
@@ -69,93 +75,106 @@
 	prowess = 5
 	trait = zealous
 	trait = stubborn
-	trait = administrator
+	trait = temperate
+	trait = education_stewardship_3
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1865.06.23 = { birth = yes }
 	1932.06.08 = { death = yes }
+	1865.06.23 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019208 = {
 	name = "John Gilmour"
 	dynasty_house = house_w20c_westminster_08
-	faith = christian_faith
-	culture = "scottish"
 	diplomacy = 13
-	martial = 17
+	martial = 13
 	stewardship = 16
 	intrigue = 10
 	learning = 11
 	prowess = 9
+	trait = calm
 	trait = brave
-	trait = diligent
-	trait = organizer
+	trait = patient
+	trait = education_stewardship_3
+	trait = lifestyle_hunter
+	faith = christian_faith
+	culture = "scottish"
 	disallow_random_traits = yes
 	1876.05.27 = { birth = yes }
 	1940.03.30 = { death = yes }
+	1876.05.27 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019209 = {
 	name = "Walter Guinness"
 	dynasty_house = house_w20c_westminster_09
-	faith = christian_faith
-	culture = "irish"
 	diplomacy = 15
-	martial = 16
+	martial = 13
 	stewardship = 18
 	intrigue = 11
 	learning = 13
 	prowess = 9
 	trait = brave
-	trait = administrator
+	trait = just
 	trait = gregarious
+	trait = education_stewardship_3
+	trait = lifestyle_voyager
+	faith = christian_faith
+	culture = "irish"
 	disallow_random_traits = yes
 	1880.03.29 = { birth = yes }
 	1944.11.06 = { death = yes }
+	1880.03.29 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019210 = {
 	name = "William Bridgeman"
 	dynasty_house = house_w20c_westminster_10
-	faith = christian_faith
-	culture = "english"
-	diplomacy = 16
-	martial = 14
+	diplomacy = 13
+	martial = 8
 	stewardship = 15
 	intrigue = 12
 	learning = 12
 	prowess = 5
-	trait = patient
-	trait = diligent
-	trait = administrator
+	trait = calm
+	trait = stubborn
+	trait = education_stewardship_3
+	trait = loyal
+	trait = athletic
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1864.12.31 = { birth = yes }
 	1935.08.14 = { death = yes }
+	1864.12.31 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019211 = {
 	name = "William Ormsby-Gore"
 	dynasty_house = house_w20c_westminster_11
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 17
 	martial = 12
 	stewardship = 14
 	intrigue = 14
 	learning = 17
 	prowess = 7
-	trait = diplomat
-	trait = patient
-	trait = diligent
+	trait = honest
+	trait = impatient
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1885.04.11 = { birth = yes }
 	1964.02.14 = { death = yes }
+	1885.04.11 = { effect = { add_character_flag = w20c_full_name } }
+	1901.4.11 = { trait = education_learning_3 }
+	1910.4.11 = { trait = erudite }
 }
 
 1300019212 = {
 	name = "Kingsley Wood"
 	dynasty_house = house_w20c_westminster_12
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 15
 	martial = 8
 	stewardship = 19
@@ -163,20 +182,22 @@
 	learning = 12
 	prowess = 5
 	trait = ambitious
-	trait = organizer
+	trait = gregarious
 	trait = diligent
+	trait = education_stewardship_4
+	trait = administrator
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1881.08.19 = { birth = yes }
 	1943.09.21 = { death = yes }
+	1881.08.19 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019213 = {
 	name = "Nancy Astor"
-	female = yes
 	dynasty_house = house_w20c_westminster_13
-	faith = christian_faith
-	culture = "english"
-	diplomacy = 19
+	diplomacy = 16
 	martial = 7
 	stewardship = 12
 	intrigue = 15
@@ -185,391 +206,446 @@
 	trait = gregarious
 	trait = stubborn
 	trait = zealous
+	trait = temperate
+	trait = education_diplomacy_3
+	female = yes
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1879.05.19 = { birth = yes }
 	1964.05.02 = { death = yes }
+	1879.05.19 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019214 = {
 	name = "Katharine Stewart-Murray"
-	female = yes
 	dynasty_house = house_w20c_westminster_14
-	faith = christian_faith
-	culture = "scottish"
 	diplomacy = 15
 	martial = 9
 	stewardship = 15
 	intrigue = 11
 	learning = 18
 	prowess = 5
-	trait = diligent
+	trait = brave
 	trait = stubborn
 	trait = compassionate
+	trait = education_learning_3
+	female = yes
+	faith = christian_faith
+	culture = "scottish"
 	disallow_random_traits = yes
 	1874.11.06 = { birth = yes }
 	1960.10.21 = { death = yes }
+	1874.11.06 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019215 = {
 	name = "Anthony Eden"
 	dynasty_house = house_w20c_westminster_15
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 19
-	martial = 16
+	martial = 12
 	stewardship = 10
 	intrigue = 12
 	learning = 15
 	prowess = 12
-	trait = diplomat
-	trait = brave
 	trait = ambitious
+	trait = wrathful
+	trait = brave
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1897.06.12 = { birth = yes }
 	1977.01.14 = { death = yes }
+	1897.06.12 = { effect = { add_character_flag = w20c_full_name } }
+	1913.6.12 = { trait = education_diplomacy_4 }
+	1922.6.12 = { trait = diplomat }
 }
 
 1300019216 = {
 	name = "Harold Macmillan"
 	dynasty_house = house_w20c_westminster_16
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 16
-	martial = 14
+	martial = 11
 	stewardship = 15
 	intrigue = 13
 	learning = 16
 	prowess = 9
 	trait = ambitious
 	trait = brave
-	trait = patient
+	trait = eccentric
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1894.02.10 = { birth = yes }
 	1986.12.29 = { death = yes }
+	1894.02.10 = { effect = { add_character_flag = w20c_full_name } }
+	1910.2.10 = { trait = education_learning_3 }
+	1919.2.10 = { trait = scarred }
 }
 
 1300019217 = {
 	name = "Duff Cooper"
 	dynasty_house = house_w20c_westminster_17
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 18
-	martial = 15
+	martial = 11
 	stewardship = 10
 	intrigue = 14
 	learning = 17
 	prowess = 10
-	trait = diplomat
-	trait = gregarious
 	trait = brave
+	trait = gluttonous
+	trait = arrogant
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1890.02.22 = { birth = yes }
 	1954.01.01 = { death = yes }
+	1890.02.22 = { effect = { add_character_flag = w20c_full_name } }
+	1906.2.22 = { trait = education_diplomacy_3 }
+	1915.2.22 = { trait = lifestyle_poet }
+	1915.2.22 = { trait = drunkard }
 }
 
 1300019218 = {
 	name = "Robert Horne"
 	dynasty_house = house_w20c_westminster_18
-	faith = christian_faith
-	culture = "scottish"
 	diplomacy = 16
 	martial = 9
-	stewardship = 20
+	stewardship = 18
 	intrigue = 13
 	learning = 15
 	prowess = 5
-	trait = administrator
-	trait = diligent
 	trait = gregarious
+	trait = greedy
+	trait = education_stewardship_4
+	trait = administrator
+	faith = christian_faith
+	culture = "scottish"
 	disallow_random_traits = yes
 	1871.02.28 = { birth = yes }
 	1940.09.03 = { death = yes }
+	1871.02.28 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019219 = {
-	name = "John Davidson"
+	name = "J. C. C. Davidson"
 	dynasty_house = house_w20c_westminster_19
-	faith = christian_faith
-	culture = "scottish"
 	diplomacy = 16
 	martial = 9
 	stewardship = 15
 	intrigue = 19
 	learning = 12
 	prowess = 6
-	trait = organizer
-	trait = patient
-	trait = diligent
+	trait = gregarious
+	trait = humble
+	faith = christian_faith
+	culture = "scottish"
 	disallow_random_traits = yes
 	1889.02.23 = { birth = yes }
 	1970.12.11 = { death = yes }
+	1889.02.23 = { effect = { add_character_flag = w20c_full_name } }
+	1905.2.23 = { trait = education_intrigue_3 }
+	1914.2.23 = { trait = loyal }
+	1914.2.23 = { trait = schemer }
 }
 
 1300019220 = {
 	name = "Edward Turnour"
 	dynasty_house = house_w20c_westminster_20
-	faith = christian_faith
-	culture = "english"
-	diplomacy = 14
-	martial = 14
+	diplomacy = 11
+	martial = 11
 	stewardship = 12
 	intrigue = 12
 	learning = 14
 	prowess = 8
+	trait = impatient
 	trait = stubborn
-	trait = brave
-	trait = gregarious
+	trait = education_diplomacy_2
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1883.04.04 = { birth = yes }
 	1962.08.26 = { death = yes }
+	1883.04.04 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019221 = {
 	name = "Thomas Inskip"
 	dynasty_house = house_w20c_westminster_21
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 13
 	martial = 9
 	stewardship = 14
 	intrigue = 12
 	learning = 19
 	prowess = 5
+	trait = zealous
+	trait = calm
 	trait = just
-	trait = patient
-	trait = diligent
+	trait = education_learning_3
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1876.03.05 = { birth = yes }
 	1947.10.11 = { death = yes }
+	1876.03.05 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019228 = {
 	name = "Margaret Bondfield"
-	female = yes
 	dynasty_house = house_w20c_westminster_28
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 18
 	martial = 7
 	stewardship = 16
 	intrigue = 12
 	learning = 15
 	prowess = 5
-	trait = organizer
 	trait = diligent
-	trait = compassionate
+	trait = zealous
+	trait = gregarious
+	trait = education_diplomacy_3
+	female = yes
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1873.03.17 = { birth = yes }
 	1953.06.16 = { death = yes }
+	1873.03.17 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019229 = {
 	name = "J. H. Thomas"
 	dynasty_house = house_w20c_westminster_29
-	faith = christian_faith
-	culture = "welsh"
-	diplomacy = 20
+	diplomacy = 18
 	martial = 8
 	stewardship = 14
 	intrigue = 15
 	learning = 11
 	prowess = 6
 	trait = gregarious
-	trait = organizer
 	trait = ambitious
+	trait = trusting
+	trait = education_diplomacy_3
+	trait = lifestyle_reveler
+	faith = christian_faith
+	culture = "welsh"
 	disallow_random_traits = yes
 	1874.10.03 = { birth = yes }
 	1949.01.21 = { death = yes }
+	1874.10.03 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019231 = {
 	name = "John Simon"
 	dynasty_house = house_w20c_westminster_31
-	faith = christian_faith
-	culture = "english"
-	diplomacy = 17
+	diplomacy = 12
 	martial = 9
 	stewardship = 14
 	intrigue = 16
 	learning = 19
 	prowess = 5
-	trait = diplomat
-	trait = patient
+	trait = shy
 	trait = ambitious
+	trait = arrogant
+	trait = education_learning_4
+	trait = intellect_good_1
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1873.02.28 = { birth = yes }
 	1954.01.11 = { death = yes }
+	1873.02.28 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019232 = {
 	name = "Percy Harris"
 	dynasty_house = house_w20c_westminster_32
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 16
 	martial = 8
 	stewardship = 16
 	intrigue = 13
 	learning = 13
 	prowess = 5
-	trait = diligent
-	trait = organizer
 	trait = compassionate
+	trait = patient
+	trait = education_stewardship_3
+	trait = administrator
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1876.03.06 = { birth = yes }
 	1952.06.28 = { death = yes }
+	1876.03.06 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019233 = {
 	name = "Edward FitzRoy"
 	dynasty_house = house_w20c_westminster_33
-	faith = christian_faith
-	culture = "english"
-	diplomacy = 18
+	diplomacy = 13
 	martial = 13
 	stewardship = 14
 	intrigue = 10
 	learning = 14
 	prowess = 6
-	trait = patient
 	trait = just
-	trait = honest
+	trait = impatient
+	trait = brave
+	trait = education_martial_2
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1869.07.24 = { birth = yes }
 	1943.03.03 = { death = yes }
+	1869.07.24 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019234 = {
 	name = "Douglas Hogg"
 	dynasty_house = house_w20c_westminster_34
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 16
 	martial = 10
 	stewardship = 15
 	intrigue = 14
 	learning = 19
 	prowess = 5
-	trait = diligent
-	trait = ambitious
-	trait = just
+	trait = honest
+	trait = brave
+	trait = education_learning_4
+	trait = loyal
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1872.02.28 = { birth = yes }
 	1950.08.16 = { death = yes }
+	1872.02.28 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019235 = {
 	name = "James Gascoyne-Cecil"
-	father = 1300000174
 	dynasty_house = house_w20c_westminster_35
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 17
 	martial = 11
 	stewardship = 14
 	intrigue = 17
 	learning = 15
 	prowess = 4
-	trait = stubborn
-	trait = patient
 	trait = zealous
+	trait = stubborn
+	trait = education_learning_2
+	trait = theologian
+	father = 1300000174
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1861.10.23 = { birth = yes }
 	1947.04.04 = { death = yes }
+	1861.10.23 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019236 = {
 	name = "James Stanhope"
 	dynasty_house = house_w20c_westminster_36
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 14
-	martial = 16
+	martial = 12
 	stewardship = 14
 	intrigue = 12
 	learning = 13
 	prowess = 8
 	trait = brave
-	trait = organizer
-	trait = diligent
+	trait = generous
+	trait = honest
+	trait = education_martial_3
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1880.11.11 = { birth = yes }
 	1967.08.15 = { death = yes }
+	1880.11.11 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019237 = {
 	name = "Rufus Isaacs"
 	dynasty_house = house_w20c_westminster_37
-	faith = rabbinic_faith
-	rite = rabbinism
-	culture = "english"
 	diplomacy = 20
 	martial = 8
 	stewardship = 17
 	intrigue = 14
 	learning = 19
 	prowess = 4
+	trait = calm
+	trait = diligent
+	trait = ambitious
+	trait = education_learning_4
 	trait = diplomat
-	trait = administrator
-	trait = patient
+	faith = rabbinic_faith
+	rite = rabbinism
+	culture = "english"
 	disallow_random_traits = yes
 	1860.10.10 = { birth = yes }
 	1935.12.30 = { death = yes }
+	1860.10.10 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019238 = {
 	name = "William Lygon"
 	dynasty_house = house_w20c_westminster_38
-	faith = christian_faith
-	culture = "english"
-	diplomacy = 17
+	diplomacy = 14
 	martial = 10
 	stewardship = 16
 	intrigue = 11
 	learning = 16
 	prowess = 6
-	trait = administrator
+	trait = generous
+	trait = zealous
 	trait = gregarious
-	trait = compassionate
+	trait = education_diplomacy_2
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1872.02.20 = { birth = yes }
 	1938.11.14 = { death = yes }
+	1872.02.20 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019239 = {
 	name = "Charles Cripps"
 	dynasty_house = house_w20c_westminster_39
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 16
 	martial = 7
 	stewardship = 13
 	intrigue = 11
 	learning = 19
 	prowess = 3
-	trait = just
-	trait = patient
 	trait = zealous
+	trait = compassionate
+	trait = just
+	trait = education_learning_4
+	trait = theologian
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1852.10.03 = { birth = yes }
 	1941.06.30 = { death = yes }
+	1852.10.03 = { effect = { add_character_flag = w20c_full_name } }
 }
 
 1300019240 = {
 	name = "Sydney Olivier"
 	dynasty_house = house_w20c_westminster_40
-	faith = christian_faith
-	culture = "english"
 	diplomacy = 15
 	martial = 7
 	stewardship = 18
 	intrigue = 12
 	learning = 17
 	prowess = 4
-	trait = administrator
 	trait = diligent
 	trait = just
+	trait = cynical
+	trait = education_stewardship_4
+	trait = erudite
+	faith = christian_faith
+	culture = "english"
 	disallow_random_traits = yes
 	1859.04.16 = { birth = yes }
 	1943.02.15 = { death = yes }
+	1859.04.16 = { effect = { add_character_flag = w20c_full_name } }
 }

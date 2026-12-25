@@ -3,8 +3,19 @@
 	dynasty_house = house_w20c_map_al_idrisi
 	faith = sunni
 	culture = "yemeni"
+	diplomacy = 8
+	martial = 7
+	stewardship = 7
+	intrigue = 9
+	learning = 10
+	prowess = 6
+	trait = education_learning_1
+	trait = fickle
+	trait = impatient
+	trait = sayyid
 	disallow_random_traits = yes
 	1883.1.1 = { birth = yes }
+	1883.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1949.1.1 = { death = yes }
 }
 
@@ -14,19 +25,42 @@
 	faith = sunni
 	rite = maliki
 	culture = "bedouin"
+	diplomacy = 10
+	martial = 7
+	stewardship = 5
+	intrigue = 6
+	learning = 6
+	prowess = 5
+	trait = education_diplomacy_1
+	trait = compassionate
+	trait = lazy
+	trait = stubborn
 	disallow_random_traits = yes
 	1848.11.27 = { birth = yes }
+	1848.11.27 = { effect = { add_character_flag = w20c_full_name } }
 	1932.12.9 = { death = yes }
 }
 
 1300031003 = {
 	name = "Hamad bin Isa Al Khalifa"
 	dynasty_house = house_w20c_map_al_khalifa
+	father = 1300031002
 	faith = sunni
 	rite = maliki
 	culture = "bedouin"
+	diplomacy = 10
+	martial = 6
+	stewardship = 12
+	intrigue = 6
+	learning = 8
+	prowess = 7
+	trait = education_stewardship_2
+	trait = trusting
+	trait = patient
+	trait = administrator
 	disallow_random_traits = yes
 	1872.2.6 = { birth = yes }
+	1872.2.6 = { effect = { add_character_flag = w20c_full_name } }
 	1942.2.20 = { death = yes }
 }
 
@@ -36,29 +70,64 @@
 	faith = sunni
 	rite = maliki
 	culture = "kanuri"
+	diplomacy = 12
+	martial = 10
+	stewardship = 10
+	intrigue = 11
+	learning = 8
+	prowess = 9
+	trait = education_diplomacy_2
+	trait = ambitious
+	trait = patient
+	trait = cautious_leader
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1922.1.1 = { death = yes }
 }
 
 1300031005 = {
 	name = "Fadlallah bin Rabih"
+	dynasty_house = house_w20c_p31005
 	faith = sunni
 	rite = maliki
 	culture = "bedouin"
+	diplomacy = 9
+	martial = 15
+	stewardship = 6
+	intrigue = 8
+	learning = 6
+	prowess = 17
+	trait = education_martial_3
+	trait = brave
+	trait = calm
+	trait = stubborn
+	trait = reckless
 	disallow_random_traits = yes
 	1876.1.1 = { birth = yes }
+	1876.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1901.8.23 = { death = yes }
 }
 
 1300031006 = {
 	name = "Umar Adjara"
+	dynasty_house = house_w20c_p31006
 	faith = sunni
 	rite = maliki
 	culture = "sao"
+	diplomacy = 11
+	martial = 9
+	stewardship = 9
+	intrigue = 11
+	learning = 8
+	prowess = 8
+	trait = education_diplomacy_2
+	trait = patient
+	trait = cynical
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
-	1921.1.1 = { death = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1922.1.1 = { death = yes }
 }
 
 1300031007 = {
@@ -67,19 +136,43 @@
 	faith = vajrayana_faith
 	rite = lamaism
 	culture = "lhomon"
+	diplomacy = 15
+	martial = 14
+	stewardship = 13
+	intrigue = 10
+	learning = 10
+	prowess = 12
+	trait = honest
+	trait = forgiving
+	trait = brave
+	trait = education_martial_3
+	trait = rough_terrain_expert
 	disallow_random_traits = yes
 	1862.6.11 = { birth = yes }
+	1862.6.11 = { effect = { add_character_flag = w20c_full_name } }
 	1926.8.26 = { death = yes }
 }
 
 1300031008 = {
 	name = "Jigme Wangchuck"
 	dynasty_house = house_w20c_map_wangchuck
+	father = 1300031007
 	faith = vajrayana_faith
 	rite = lamaism
 	culture = "lhomon"
+	diplomacy = 11
+	martial = 8
+	stewardship = 15
+	intrigue = 9
+	learning = 9
+	prowess = 10
+	trait = just
+	trait = diligent
+	trait = education_stewardship_3
+	trait = athletic
 	disallow_random_traits = yes
 	1905.1.1 = { birth = yes }
+	1905.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1952.3.30 = { death = yes }
 }
 
@@ -89,18 +182,43 @@
 	faith = sunni
 	rite = hanafi
 	culture = "karluk"
+	diplomacy = 12
+	martial = 7
+	stewardship = 14
+	intrigue = 8
+	learning = 13
+	prowess = 7
+	trait = education_diplomacy_2
+	trait = compassionate
+	trait = shy
+	trait = lifestyle_poet
 	disallow_random_traits = yes
 	1859.3.26 = { birth = yes }
+	1859.3.26 = { effect = { add_character_flag = w20c_full_name } }
 	1910.12.23 = { death = yes }
 }
 
 1300031010 = {
-	name = "Prince George of Greece and Denmark"
+	name = "Prince George"
 	dynasty_house = house_w20c_glucksburg_greek
+	father = 1300000080
+	mother = 1300000575
 	faith = orthodox
 	culture = "greek"
+	diplomacy = 8
+	martial = 11
+	stewardship = 9
+	intrigue = 6
+	learning = 8
+	prowess = 17
+	trait = brave
+	trait = arbitrary
+	trait = education_martial_2
+	trait = strong
+	trait = governor
 	disallow_random_traits = yes
 	1869.6.24 = { birth = yes }
+	1869.6.24 = { effect = { add_character_flag = w20c_full_name } }
 	1957.11.25 = { death = yes }
 }
 
@@ -110,8 +228,20 @@
 	faith = sunni
 	rite = maliki
 	culture = "daju"
+	diplomacy = 10
+	martial = 14
+	stewardship = 12
+	intrigue = 15
+	learning = 9
+	prowess = 12
+	trait = education_intrigue_3
+	trait = ambitious
+	trait = arrogant
+	trait = zealous
+	trait = desert_warrior
 	disallow_random_traits = yes
 	1865.1.1 = { birth = yes }
+	1865.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1916.11.6 = { death = yes }
 }
 
@@ -120,40 +250,91 @@
 	dynasty_house = house_w20c_map_sahm
 	faith = christian_faith
 	culture = "german"
+	diplomacy = 15
+	martial = 5
+	stewardship = 17
+	intrigue = 9
+	learning = 13
+	prowess = 7
+	trait = diligent
+	trait = patient
+	trait = calm
+	trait = giant
+	trait = education_stewardship_3
 	disallow_random_traits = yes
 	1877.9.12 = { birth = yes }
+	1877.9.12 = { effect = { add_character_flag = w20c_full_name } }
+	1919.1.1 = { trait = administrator }
+	1920.12.6 = { trait = diplomat }
 	1939.10.3 = { death = yes }
 }
 
 1300031013 = {
-	name = "Osman Ahmed of the Geledi"
+	name = "Osman Ahmed"
 	dynasty_house = house_w20c_map_gobroon
 	faith = sunni
 	rite = shafii
 	culture = "somali"
+	diplomacy = 6
+	martial = 13
+	stewardship = 8
+	intrigue = 6
+	learning = 9
+	prowess = 8
+	trait = education_martial_2
+	trait = content
+	trait = forgiving
+	trait = unyielding_defender
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1921.1.1 = { death = yes }
 }
 
 1300031014 = {
 	name = "Osman Mahamuud"
+	dynasty_house = house_w20c_p31014
 	faith = sunni
 	rite = shafii
 	culture = "somali"
+	diplomacy = 15
+	martial = 12
+	stewardship = 11
+	intrigue = 14
+	learning = 8
+	prowess = 8
+	trait = education_diplomacy_3
+	trait = stubborn
+	trait = brave
+	trait = shrewd
 	disallow_random_traits = yes
-	1855.1.1 = { birth = yes }
-	1921.1.1 = { death = yes }
+	1845.1.1 = { birth = yes }
+	1845.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1927.1.1 = { death = yes }
 }
 
 1300031015 = {
 	name = "Yusuf Ali Kenadid"
+	dynasty_house = house_w20c_p31015
 	faith = sunni
 	rite = shafii
 	culture = "somali"
+	diplomacy = 10
+	martial = 15
+	stewardship = 12
+	intrigue = 12
+	learning = 7
+	prowess = 10
+	trait = education_martial_3
+	trait = ambitious
+	trait = impatient
+	trait = arrogant
+	trait = adventurer
+	trait = aggressive_attacker
 	disallow_random_traits = yes
 	1837.1.1 = { birth = yes }
-	1911.9.28 = { death = yes }
+	1837.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1911.8.14 = { death = yes }
 }
 
 1300031016 = {
@@ -162,19 +343,43 @@
 	faith = sunni
 	rite = hanbali
 	culture = "bedouin"
+	diplomacy = 5
+	martial = 14
+	stewardship = 5
+	intrigue = 6
+	learning = 5
+	prowess = 18
+	trait = education_martial_2
+	trait = brave
+	trait = wrathful
+	trait = impatient
+	trait = reckless
+	trait = desert_warrior
 	disallow_random_traits = yes
 	1870.1.1 = { birth = yes }
+	1870.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1906.4.12 = { death = yes }
 }
 
 1300031017 = {
-	name = "Muhammad Rahim Khan II"
+	name = "Muhammad Rahim II"
 	dynasty_house = house_w20c_map_qungrat
 	faith = sunni
 	rite = hanafi
 	culture = "karluk"
+	diplomacy = 12
+	martial = 6
+	stewardship = 11
+	intrigue = 8
+	learning = 15
+	prowess = 5
+	trait = education_learning_3
+	trait = generous
+	trait = gregarious
+	trait = lifestyle_poet
 	disallow_random_traits = yes
 	1847.1.1 = { birth = yes }
+	1847.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1910.1.1 = { death = yes }
 }
 
@@ -184,8 +389,20 @@
 	faith = sunni
 	rite = maliki
 	culture = "bedouin"
+	diplomacy = 15
+	martial = 13
+	stewardship = 13
+	intrigue = 19
+	learning = 8
+	prowess = 9
+	trait = education_intrigue_4
+	trait = ambitious
+	trait = deceitful
+	trait = brave
+	trait = desert_warrior
 	disallow_random_traits = yes
 	1837.1.1 = { birth = yes }
+	1837.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1915.11.28 = { death = yes }
 }
 
@@ -195,8 +412,19 @@
 	faith = sunni
 	rite = maliki
 	culture = "bedouin"
+	diplomacy = 13
+	martial = 8
+	stewardship = 11
+	intrigue = 8
+	learning = 8
+	prowess = 9
+	trait = education_diplomacy_2
+	trait = calm
+	trait = fickle
+	trait = lifestyle_hunter
 	disallow_random_traits = yes
 	1885.1.1 = { birth = yes }
+	1885.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1950.1.29 = { death = yes }
 }
 
@@ -205,8 +433,19 @@
 	dynasty_house = house_w20c_map_gibson
 	faith = christian_faith
 	culture = "english"
+	diplomacy = 12
+	martial = 3
+	stewardship = 9
+	intrigue = 8
+	learning = 16
+	prowess = 2
+	trait = zealous
+	trait = patient
+	trait = education_learning_3
+	trait = theologian
 	disallow_random_traits = yes
 	1832.5.20 = { birth = yes }
+	1832.5.20 = { effect = { add_character_flag = w20c_full_name } }
 	1910.4.26 = { death = yes }
 }
 
@@ -215,48 +454,107 @@
 	dynasty_house = house_w20c_map_king
 	faith = christian_faith
 	culture = "english"
+	diplomacy = 15
+	martial = 5
+	stewardship = 10
+	intrigue = 16
+	learning = 13
+	prowess = 4
+	trait = ambitious
+	trait = deceitful
+	trait = gregarious
+	trait = education_diplomacy_3
+	trait = schemer
 	disallow_random_traits = yes
 	1875.3.12 = { birth = yes }
+	1875.3.12 = { effect = { add_character_flag = w20c_full_name } }
 	1961.9.4 = { death = yes }
 }
 
 1300031023 = {
-	name = "Nikola I of Montenegro"
+	name = "Nikola I"
 	dynasty_house = house_w20c_map_petrovic_njegos
 	faith = orthodox
 	culture = "serbian"
+	diplomacy = 17
+	martial = 14
+	stewardship = 10
+	intrigue = 17
+	learning = 13
+	prowess = 9
+	trait = ambitious
+	trait = arbitrary
+	trait = brave
+	trait = education_intrigue_3
+	trait = lifestyle_poet
+	trait = rough_terrain_expert
 	disallow_random_traits = yes
 	1841.10.7 = { birth = yes }
+	1841.10.7 = { effect = { add_character_flag = w20c_full_name } }
 	1921.3.1 = { death = yes }
 }
 
 1300031024 = {
 	name = "Jamtsangiin Damdinsüren"
+	dynasty_house = house_w20c_p31024
 	faith = vajrayana_faith
 	rite = lamaism
 	culture = "mongol"
+	diplomacy = 9
+	martial = 7
+	stewardship = 11
+	intrigue = 8
+	learning = 8
+	prowess = 8
+	trait = zealous
+	trait = diligent
 	disallow_random_traits = yes
 	1898.1.1 = { birth = yes }
+	1898.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1914.1.1 = { trait = education_stewardship_2 }
+	1923.1.1 = { trait = administrator }
 	1938.1.1 = { death = yes }
 }
 
 1300031025 = {
 	name = "Abbakr Ismail"
+	dynasty_house = house_w20c_p31025
 	faith = sunni
 	rite = maliki
 	culture = "daju"
+	diplomacy = 6
+	martial = 10
+	stewardship = 7
+	intrigue = 7
+	learning = 9
+	prowess = 10
+	trait = education_martial_2
+	trait = zealous
+	trait = stubborn
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
-	1921.1.1 = { death = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1903.1.1 = { death = yes }
 }
 
 1300031026 = {
 	name = "Ahmed Saloum wuld Ali"
+	dynasty_house = house_w20c_p31026
 	faith = sunni
 	rite = maliki
 	culture = "bedouin"
+	diplomacy = 10
+	martial = 9
+	stewardship = 7
+	intrigue = 9
+	learning = 7
+	prowess = 11
+	trait = education_martial_1
+	trait = cynical
+	trait = calm
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1905.4.18 = { death = yes }
 }
 
@@ -266,19 +564,43 @@
 	faith = sunni
 	rite = maliki
 	culture = "butr"
+	diplomacy = 6
+	martial = 12
+	stewardship = 6
+	intrigue = 9
+	learning = 7
+	prowess = 13
+	trait = education_martial_2
+	trait = stubborn
+	trait = arrogant
+	trait = desert_warrior
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1921.1.1 = { death = yes }
 }
 
 1300031028 = {
 	name = "Bakkar wuld Suwayd Ahmad"
+	dynasty_house = house_w20c_p31028
 	faith = sunni
 	rite = maliki
 	culture = "baranis"
+	diplomacy = 10
+	martial = 14
+	stewardship = 9
+	intrigue = 13
+	learning = 8
+	prowess = 2
+	trait = education_martial_3
+	trait = brave
+	trait = vengeful
+	trait = stubborn
+	trait = desert_warrior
 	disallow_random_traits = yes
-	1855.1.1 = { birth = yes }
-	1905.4.1 = { death = yes }
+	1813.1.1 = { birth = yes }
+	1813.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1905.1.1 = { death = yes }
 }
 
 1300031029 = {
@@ -287,38 +609,84 @@
 	faith = sunni
 	rite = maliki
 	culture = "zaghawa"
+	diplomacy = 11
+	martial = 7
+	stewardship = 7
+	intrigue = 11
+	learning = 8
+	prowess = 7
+	trait = education_diplomacy_2
+	trait = just
+	trait = cynical
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1938.1.1 = { death = yes }
 }
 
 1300031030 = {
 	name = "Ma al-Aynayn"
+	dynasty_house = house_w20c_p31030
 	faith = sunni
 	rite = maliki
 	culture = "bedouin"
+	diplomacy = 16
+	martial = 10
+	stewardship = 12
+	intrigue = 11
+	learning = 19
+	prowess = 4
+	trait = education_learning_4
+	trait = zealous
+	trait = diligent
+	trait = ambitious
+	trait = theologian
+	trait = lifestyle_mystic
 	disallow_random_traits = yes
 	1830.2.10 = { birth = yes }
+	1830.2.10 = { effect = { add_character_flag = w20c_full_name } }
 	1910.10.23 = { death = yes }
 }
 
 1300031031 = {
 	name = "Muhammad al-Baqiri Sufu"
+	dynasty_house = house_w20c_p31031
 	faith = sunni
 	rite = maliki
 	culture = "butr"
+	diplomacy = 10
+	martial = 5
+	stewardship = 5
+	intrigue = 8
+	learning = 9
+	prowess = 5
+	trait = education_diplomacy_1
+	trait = patient
+	trait = calm
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1921.1.1 = { death = yes }
 }
 
 1300031032 = {
 	name = "Mukhtar wuld Aida"
+	dynasty_house = house_w20c_p31032
 	faith = sunni
 	rite = maliki
 	culture = "bedouin"
+	diplomacy = 7
+	martial = 11
+	stewardship = 6
+	intrigue = 8
+	learning = 6
+	prowess = 12
+	trait = education_martial_2
+	trait = brave
+	trait = impatient
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1921.1.1 = { death = yes }
 }
 
@@ -328,8 +696,19 @@
 	faith = sunni
 	rite = maliki
 	culture = "bedouin"
+	diplomacy = 12
+	martial = 14
+	stewardship = 10
+	intrigue = 9
+	learning = 7
+	prowess = 12
+	trait = education_martial_3
+	trait = brave
+	trait = patient
+	trait = desert_warrior
 	disallow_random_traits = yes
 	1876.1.1 = { birth = yes }
+	1876.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1954.1.1 = { death = yes }
 }
 
@@ -339,19 +718,44 @@
 	faith = sunni
 	rite = shafii
 	culture = "yemeni"
+	diplomacy = 11
+	martial = 6
+	stewardship = 9
+	intrigue = 8
+	learning = 10
+	prowess = 7
+	trait = education_diplomacy_2
+	trait = content
+	trait = patient
+	trait = sayyid
 	disallow_random_traits = yes
 	1883.1.1 = { birth = yes }
+	1883.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1949.1.1 = { death = yes }
 }
 
 1300031035 = {
 	name = "Merebbi Rebbo"
+	dynasty_house = house_w20c_p31030
+	father = 1300031030
 	faith = sunni
 	rite = maliki
 	culture = "bedouin"
+	diplomacy = 12
+	martial = 10
+	stewardship = 7
+	intrigue = 8
+	learning = 17
+	prowess = 7
+	trait = education_learning_3
+	trait = zealous
+	trait = stubborn
+	trait = lifestyle_poet
+	trait = holy_warrior
 	disallow_random_traits = yes
-	1883.1.1 = { birth = yes }
-	1949.1.1 = { death = yes }
+	1881.2.13 = { birth = yes }
+	1881.2.13 = { effect = { add_character_flag = w20c_full_name } }
+	1942.5.4 = { death = yes }
 }
 
 1300031036 = {
@@ -359,8 +763,19 @@
 	dynasty_house = house_w20c_map_rana
 	faith = smartism
 	culture = "nepali"
+	diplomacy = 10
+	martial = 8
+	stewardship = 14
+	intrigue = 16
+	learning = 9
+	prowess = 6
+	trait = callous
+	trait = ambitious
+	trait = education_intrigue_3
+	trait = architect
 	disallow_random_traits = yes
 	1852.12.10 = { birth = yes }
+	1852.12.10 = { effect = { add_character_flag = w20c_full_name } }
 	1901.3.5 = { death = yes }
 }
 
@@ -369,8 +784,18 @@
 	dynasty_house = house_w20c_map_shah_of_nepal
 	faith = smartism
 	culture = "nepali"
+	diplomacy = 8
+	martial = 5
+	stewardship = 6
+	intrigue = 5
+	learning = 7
+	prowess = 5
+	trait = trusting
+	trait = content
+	trait = education_diplomacy_1
 	disallow_random_traits = yes
 	1875.8.18 = { birth = yes }
+	1875.8.18 = { effect = { add_character_flag = w20c_full_name } }
 	1911.12.11 = { death = yes }
 }
 
@@ -379,18 +804,42 @@
 	dynasty_house = house_w20c_map_rana
 	faith = smartism
 	culture = "nepali"
+	diplomacy = 13
+	martial = 9
+	stewardship = 17
+	intrigue = 19
+	learning = 12
+	prowess = 4
+	trait = temperate
+	trait = callous
+	trait = greedy
+	trait = ambitious
+	trait = education_intrigue_4
+	trait = schemer
 	disallow_random_traits = yes
 	1863.7.8 = { birth = yes }
+	1863.7.8 = { effect = { add_character_flag = w20c_full_name } }
 	1929.11.26 = { death = yes }
 }
 
 1300031039 = {
 	name = "Tribhuvan Bir Bikram Shah"
 	dynasty_house = house_w20c_map_shah_of_nepal
+	father = 1300031037
 	faith = smartism
 	culture = "nepali"
+	diplomacy = 11
+	martial = 5
+	stewardship = 7
+	intrigue = 12
+	learning = 7
+	prowess = 6
+	trait = patient
+	trait = brave
+	trait = education_intrigue_2
 	disallow_random_traits = yes
 	1906.6.30 = { birth = yes }
+	1906.6.30 = { effect = { add_character_flag = w20c_full_name } }
 	1955.3.13 = { death = yes }
 }
 
@@ -400,8 +849,18 @@
 	faith = kharijite
 	rite = ibadi
 	culture = "bedouin"
+	diplomacy = 9
+	martial = 10
+	stewardship = 6
+	intrigue = 7
+	learning = 8
+	prowess = 9
+	trait = education_martial_2
+	trait = fickle
+	trait = trusting
 	disallow_random_traits = yes
 	1864.6.8 = { birth = yes }
+	1864.6.8 = { effect = { add_character_flag = w20c_full_name } }
 	1913.10.4 = { death = yes }
 }
 
@@ -411,19 +870,43 @@
 	faith = kharijite
 	rite = ibadi
 	culture = "bedouin"
+	diplomacy = 12
+	martial = 9
+	stewardship = 10
+	intrigue = 8
+	learning = 18
+	prowess = 6
+	trait = education_learning_4
+	trait = just
+	trait = temperate
+	trait = zealous
+	trait = theologian
 	disallow_random_traits = yes
 	1882.1.1 = { birth = yes }
+	1882.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1954.5.3 = { death = yes }
 }
 
 1300031042 = {
 	name = "Taimur bin Faisal"
 	dynasty_house = house_w20c_al_busaid
+	father = 1300031040
 	faith = kharijite
 	rite = ibadi
 	culture = "bedouin"
+	diplomacy = 10
+	martial = 6
+	stewardship = 4
+	intrigue = 6
+	learning = 8
+	prowess = 7
+	trait = lazy
+	trait = content
 	disallow_random_traits = yes
 	1886.1.1 = { birth = yes }
+	1886.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1902.1.1 = { trait = education_diplomacy_1 }
+	1911.1.1 = { trait = lifestyle_traveler }
 	1965.1.28 = { death = yes }
 }
 
@@ -432,8 +915,19 @@
 	dynasty_house = house_w20c_map_chancellor
 	faith = christian_faith
 	culture = "scottish"
+	diplomacy = 10
+	martial = 12
+	stewardship = 16
+	intrigue = 8
+	learning = 11
+	prowess = 7
+	trait = arrogant
+	trait = patient
+	trait = education_martial_3
+	trait = administrator
 	disallow_random_traits = yes
 	1870.10.20 = { birth = yes }
+	1870.10.20 = { effect = { add_character_flag = w20c_full_name } }
 	1952.7.31 = { death = yes }
 }
 
@@ -443,19 +937,44 @@
 	faith = sunni
 	rite = hanbali
 	culture = "bedouin"
+	diplomacy = 13
+	martial = 15
+	stewardship = 14
+	intrigue = 11
+	learning = 14
+	prowess = 4
+	trait = education_martial_3
+	trait = brave
+	trait = just
+	trait = zealous
+	trait = lifestyle_poet
+	trait = theologian
+	trait = unyielding_defender
 	disallow_random_traits = yes
 	1825.1.1 = { birth = yes }
+	1825.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1913.7.17 = { death = yes }
 }
 
 1300031045 = {
 	name = "Abdullah bin Jassim Al Thani"
 	dynasty_house = house_w20c_map_al_thani
+	father = 1300031044
 	faith = sunni
 	rite = hanbali
 	culture = "bedouin"
+	diplomacy = 12
+	martial = 6
+	stewardship = 11
+	intrigue = 11
+	learning = 8
+	prowess = 5
+	trait = education_diplomacy_2
+	trait = patient
+	trait = paranoid
 	disallow_random_traits = yes
 	1871.2.11 = { birth = yes }
+	1871.2.11 = { effect = { add_character_flag = w20c_full_name } }
 	1957.4.25 = { death = yes }
 }
 
@@ -464,18 +983,40 @@
 	dynasty_house = house_w20c_map_wilton
 	faith = christian_faith
 	culture = "english"
+	diplomacy = 15
+	martial = 6
+	stewardship = 13
+	intrigue = 9
+	learning = 12
+	prowess = 5
+	trait = calm
+	trait = patient
+	trait = education_diplomacy_3
+	trait = lifestyle_traveler
 	disallow_random_traits = yes
 	1870.2.6 = { birth = yes }
+	1870.2.6 = { effect = { add_character_flag = w20c_full_name } }
 	1952.12.28 = { death = yes }
 }
 
 1300031047 = {
 	name = "Muhammad Djerab"
+	dynasty_house = house_w20c_p31047
 	faith = sunni
 	rite = maliki
 	culture = "kanuri"
+	diplomacy = 7
+	martial = 9
+	stewardship = 6
+	intrigue = 6
+	learning = 7
+	prowess = 9
+	trait = education_martial_1
+	trait = trusting
+	trait = brave
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1901.2.1 = { death = yes }
 }
 
@@ -485,18 +1026,43 @@
 	faith = sunni
 	rite = maliki
 	culture = "bedouin"
+	diplomacy = 16
+	martial = 6
+	stewardship = 17
+	intrigue = 10
+	learning = 18
+	prowess = 5
+	trait = education_learning_4
+	trait = calm
+	trait = humble
+	trait = diligent
+	trait = theologian
+	trait = administrator
+	trait = sayyid
 	disallow_random_traits = yes
 	1844.1.1 = { birth = yes }
+	1844.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1902.6.2 = { death = yes }
 }
 
 1300031049 = {
 	name = "Abd al-Qadir II dan Muhamman Hajji"
+	dynasty_house = house_w20c_p31049
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
+	diplomacy = 8
+	martial = 6
+	stewardship = 9
+	intrigue = 6
+	learning = 10
+	prowess = 5
+	trait = education_learning_1
+	trait = content
+	trait = just
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1905.5.1 = { death = yes }
 }
 
@@ -506,28 +1072,65 @@
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
+	diplomacy = 4
+	martial = 5
+	stewardship = 5
+	intrigue = 6
+	learning = 10
+	prowess = 2
+	trait = education_learning_1
+	trait = wrathful
+	trait = stubborn
+	trait = zealous
+	trait = irritable
+	trait = withering_mind
 	disallow_random_traits = yes
 	1828.1.1 = { birth = yes }
+	1828.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1902.10.10 = { death = yes }
 }
 
 1300031051 = {
 	name = "Abu Bakr dan Ibrahim"
+	dynasty_house = house_w20c_p31051
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
+	diplomacy = 8
+	martial = 12
+	stewardship = 8
+	intrigue = 8
+	learning = 8
+	prowess = 9
+	trait = education_martial_2
+	trait = stubborn
+	trait = trusting
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1921.1.1 = { death = yes }
 }
 
 1300031052 = {
 	name = "Abu Bakr dan Masaba"
+	dynasty_house = house_w20c_p31052
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
+	diplomacy = 8
+	martial = 14
+	stewardship = 8
+	intrigue = 9
+	learning = 7
+	prowess = 9
+	trait = education_martial_3
+	trait = ambitious
+	trait = brave
+	trait = vengeful
+	trait = aggressive_attacker
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1919.1.1 = { death = yes }
 }
 
@@ -537,8 +1140,21 @@
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
+	diplomacy = 9
+	martial = 15
+	stewardship = 9
+	intrigue = 8
+	learning = 14
+	prowess = 17
+	trait = education_martial_3
+	trait = brave
+	trait = zealous
+	trait = impatient
+	trait = lifestyle_blademaster
+	trait = lifestyle_mystic
 	disallow_random_traits = yes
-	1855.1.1 = { birth = yes }
+	1853.1.1 = { birth = yes }
+	1853.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1926.1.1 = { death = yes }
 }
 
@@ -548,18 +1164,41 @@
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
+	diplomacy = 7
+	martial = 3
+	stewardship = 6
+	intrigue = 4
+	learning = 13
+	prowess = 1
+	trait = education_learning_2
+	trait = humble
+	trait = zealous
+	trait = infirm
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1903.5.1 = { death = yes }
 }
 
 1300031055 = {
 	name = "Ibrahim Iyalai dan Jatau"
+	dynasty_house = house_w20c_p31055
 	faith = sunni
 	rite = maliki
 	culture = "hausa"
+	diplomacy = 7
+	martial = 14
+	stewardship = 8
+	intrigue = 7
+	learning = 6
+	prowess = 12
+	trait = education_martial_3
+	trait = brave
+	trait = callous
+	trait = unyielding_defender
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1902.8.1 = { death = yes }
 }
 
@@ -569,78 +1208,175 @@
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
+	diplomacy = 5
+	martial = 16
+	stewardship = 8
+	intrigue = 9
+	learning = 6
+	prowess = 13
+	trait = education_martial_3
+	trait = greedy
+	trait = callous
+	trait = arrogant
+	trait = reaver
 	disallow_random_traits = yes
 	1857.1.1 = { birth = yes }
-	1929.1.1 = { death = yes }
+	1857.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1929.10.26 = { death = yes }
 }
 
 1300031057 = {
 	name = "Ibrahim dan Abdullahi"
+	dynasty_house = house_w20c_p31057
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
+	diplomacy = 8
+	martial = 4
+	stewardship = 7
+	intrigue = 4
+	learning = 8
+	prowess = 5
+	trait = education_stewardship_1
+	trait = shy
+	trait = trusting
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1921.1.1 = { death = yes }
 }
 
 1300031058 = {
 	name = "Muhammad Lawal Kwassau"
+	dynasty_house = house_w20c_p31058
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
+	diplomacy = 7
+	martial = 10
+	stewardship = 8
+	intrigue = 13
+	learning = 7
+	prowess = 10
+	trait = education_intrigue_2
+	trait = ambitious
+	trait = deceitful
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1921.1.1 = { death = yes }
 }
 
 1300031059 = {
 	name = "Umaru dan Muhammadu"
+	dynasty_house = house_w20c_p31059
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
+	diplomacy = 12
+	martial = 9
+	stewardship = 11
+	intrigue = 9
+	learning = 8
+	prowess = 8
+	trait = education_diplomacy_2
+	trait = cynical
+	trait = ambitious
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1922.1.1 = { death = yes }
 }
 
 1300031060 = {
 	name = "Umaru dan Salmanu"
+	dynasty_house = house_w20c_p31060
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
+	diplomacy = 9
+	martial = 8
+	stewardship = 12
+	intrigue = 8
+	learning = 9
+	prowess = 7
+	trait = education_stewardship_2
+	trait = diligent
+	trait = arbitrary
+	trait = wrathful
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1921.1.1 = { death = yes }
 }
 
 1300031061 = {
 	name = "Zubayru bi Adama"
+	dynasty_house = house_w20c_p31061
 	faith = sunni
 	rite = maliki
 	culture = "pulaar"
+	diplomacy = 6
+	martial = 13
+	stewardship = 12
+	intrigue = 8
+	learning = 13
+	prowess = 9
+	trait = education_learning_2
+	trait = brave
+	trait = arrogant
+	trait = paranoid
+	trait = just
+	trait = unyielding_defender
 	disallow_random_traits = yes
 	1836.1.1 = { birth = yes }
+	1836.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1903.1.1 = { death = yes }
 }
 
 1300031062 = {
-	name = "Ahmed Margan"
+	name = "Ahmed Murgan"
+	dynasty_house = house_w20c_p31062
 	faith = sunni
 	rite = shafii
 	culture = "somali"
+	diplomacy = 11
+	martial = 9
+	stewardship = 7
+	intrigue = 9
+	learning = 6
+	prowess = 10
+	trait = education_diplomacy_2
+	trait = calm
+	trait = just
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1921.1.1 = { death = yes }
 }
 
 1300031063 = {
 	name = "Mohammed Abdullah Hassan"
+	dynasty_house = house_w20c_p31063
 	faith = sunni
 	rite = shafii
 	culture = "somali"
+	diplomacy = 14
+	martial = 16
+	stewardship = 8
+	intrigue = 14
+	learning = 17
+	prowess = 11
+	trait = education_learning_3
+	trait = zealous
+	trait = wrathful
+	trait = callous
+	trait = lifestyle_poet
+	trait = desert_warrior
+	trait = faith_warrior
 	disallow_random_traits = yes
 	1856.4.7 = { birth = yes }
+	1856.4.7 = { effect = { add_character_flag = w20c_full_name } }
 	1920.12.21 = { death = yes }
 }
 
@@ -649,9 +1385,20 @@
 	dynasty_house = house_w20c_map_clement_grandcourt
 	faith = catholic
 	culture = "french"
+	diplomacy = 10
+	martial = 14
+	stewardship = 11
+	intrigue = 8
+	learning = 14
+	prowess = 7
+	trait = education_martial_3
+	trait = brave
+	trait = diligent
+	trait = rough_terrain_expert
 	disallow_random_traits = yes
-	1873.1.1 = { birth = yes }
-	1948.1.1 = { death = yes }
+	1873.3.27 = { birth = yes }
+	1873.3.27 = { effect = { add_character_flag = w20c_full_name } }
+	1948.11.8 = { death = yes }
 }
 
 1300031065 = {
@@ -659,8 +1406,20 @@
 	dynasty_house = house_w20c_map_schoeffler
 	faith = catholic
 	culture = "french"
+	diplomacy = 15
+	martial = 7
+	stewardship = 15
+	intrigue = 8
+	learning = 12
+	prowess = 6
+	trait = education_stewardship_3
+	trait = calm
+	trait = honest
+	trait = administrator
 	disallow_random_traits = yes
 	1877.1.1 = { birth = yes }
+	1877.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1919.1.1 = { trait = scarred }
 	1952.1.1 = { death = yes }
 }
 
@@ -669,8 +1428,19 @@
 	dynasty_house = house_w20c_map_durieux
 	faith = catholic
 	culture = "french"
+	diplomacy = 11
+	martial = 6
+	stewardship = 13
+	intrigue = 8
+	learning = 10
+	prowess = 5
+	trait = education_stewardship_2
+	trait = calm
+	trait = just
+	trait = administrator
 	disallow_random_traits = yes
 	1884.1.1 = { birth = yes }
+	1884.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1947.1.1 = { death = yes }
 }
 
@@ -679,8 +1449,20 @@
 	dynasty_house = house_w20c_map_al_hasani
 	faith = sunni
 	culture = "levantine"
+	diplomacy = 14
+	martial = 3
+	stewardship = 9
+	intrigue = 14
+	learning = 13
+	prowess = 4
+	trait = education_learning_2
+	trait = ambitious
+	trait = cynical
+	trait = gregarious
+	trait = schemer
 	disallow_random_traits = yes
 	1885.1.1 = { birth = yes }
+	1885.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1943.1.17 = { death = yes }
 }
 
@@ -690,39 +1472,85 @@
 	faith = vajrayana_faith
 	rite = lamaism
 	culture = "tsangpa"
+	diplomacy = 9
+	martial = 3
+	stewardship = 10
+	intrigue = 8
+	learning = 15
+	prowess = 3
+	trait = zealous
+	trait = content
+	trait = education_learning_3
+	trait = theologian
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1919.1.1 = { death = yes }
 }
 
 1300031069 = {
-	name = "Pema Tsewang of Powo"
+	name = "Pema Tsewang"
 	dynasty_house = house_w20c_map_kanam
 	faith = vajrayana_faith
 	rite = lamaism
 	culture = "bodpa"
+	diplomacy = 6
+	martial = 11
+	stewardship = 7
+	intrigue = 10
+	learning = 4
+	prowess = 10
+	trait = stubborn
+	trait = brave
+	trait = education_martial_2
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1921.1.1 = { death = yes }
 }
 
 1300031070 = {
-	name = "Thubten Choekyi Nyima, 9th Panchen Lama"
+	name = "Thubten Choekyi Nyima"
+	dynasty_house = house_w20c_p31070
 	faith = vajrayana_faith
 	rite = lamaism
 	culture = "bodpa"
+	diplomacy = 13
+	martial = 2
+	stewardship = 11
+	intrigue = 7
+	learning = 16
+	prowess = 2
+	trait = zealous
+	trait = gregarious
+	trait = education_learning_3
+	trait = theologian
 	disallow_random_traits = yes
 	1883.2.19 = { birth = yes }
+	1883.2.19 = { effect = { add_character_flag = w20c_full_name } }
 	1937.12.1 = { death = yes }
 }
 
 1300031071 = {
 	name = "Thubten Gyatso"
+	dynasty_house = house_w20c_p31071
 	faith = vajrayana_faith
 	rite = lamaism
 	culture = "bodpa"
+	diplomacy = 14
+	martial = 6
+	stewardship = 14
+	intrigue = 11
+	learning = 17
+	prowess = 4
+	trait = wrathful
+	trait = diligent
+	trait = compassionate
+	trait = education_learning_4
+	trait = theologian
 	disallow_random_traits = yes
 	1876.2.12 = { birth = yes }
+	1876.2.12 = { effect = { add_character_flag = w20c_full_name } }
 	1933.12.17 = { death = yes }
 }
 
@@ -732,8 +1560,21 @@
 	faith = vajrayana_faith
 	rite = lamaism
 	culture = "tsangpa"
+	diplomacy = 7
+	martial = 2
+	stewardship = 8
+	intrigue = 5
+	learning = 18
+	prowess = 2
+	trait = zealous
+	trait = patient
+	trait = education_learning_4
+	trait = reclusive
+	trait = journaller
+	trait = lifestyle_mystic
 	disallow_random_traits = yes
 	1871.1.1 = { birth = yes }
+	1871.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1936.1.1 = { death = yes }
 }
 
@@ -743,8 +1584,18 @@
 	faith = sunni
 	rite = hanbali
 	culture = "bedouin"
+	diplomacy = 6
+	martial = 9
+	stewardship = 5
+	intrigue = 9
+	learning = 6
+	prowess = 8
+	trait = education_stewardship_1
+	trait = lazy
+	trait = forgiving
 	disallow_random_traits = yes
 	1864.1.1 = { birth = yes }
+	1864.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1914.1.1 = { death = yes }
 }
 
@@ -754,8 +1605,20 @@
 	faith = sunni
 	rite = maliki
 	culture = "bedouin"
+	diplomacy = 17
+	martial = 14
+	stewardship = 13
+	intrigue = 13
+	learning = 8
+	prowess = 8
+	trait = education_diplomacy_3
+	trait = brave
+	trait = ambitious
+	trait = just
+	trait = lifestyle_blademaster
 	disallow_random_traits = yes
 	1835.1.1 = { birth = yes }
+	1835.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1909.5.19 = { death = yes }
 }
 
@@ -765,19 +1628,41 @@
 	faith = sunni
 	rite = maliki
 	culture = "bedouin"
+	diplomacy = 9
+	martial = 7
+	stewardship = 11
+	intrigue = 9
+	learning = 9
+	prowess = 9
+	trait = education_stewardship_2
+	trait = temperate
+	trait = stubborn
+	trait = avaricious
 	disallow_random_traits = yes
 	1905.6.1 = { birth = yes }
+	1905.6.1 = { effect = { add_character_flag = w20c_full_name } }
 	1989.2.11 = { death = yes }
 }
 
 1300031076 = {
 	name = "Sultan bin Saqr Al Qasimi"
 	dynasty_house = house_w20c_map_al_qasimi
+	father = 1300031073
 	faith = sunni
 	rite = hanbali
 	culture = "bedouin"
+	diplomacy = 8
+	martial = 9
+	stewardship = 7
+	intrigue = 12
+	learning = 8
+	prowess = 10
+	trait = education_intrigue_2
+	trait = vengeful
+	trait = stubborn
 	disallow_random_traits = yes
 	1883.1.1 = { birth = yes }
+	1883.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1951.1.1 = { death = yes }
 }
 
@@ -787,8 +1672,18 @@
 	faith = vajrayana_faith
 	rite = lamaism
 	culture = "uriankhai"
+	diplomacy = 11
+	martial = 7
+	stewardship = 10
+	intrigue = 9
+	learning = 8
+	prowess = 7
+	trait = patient
+	trait = content
+	trait = education_diplomacy_2
 	disallow_random_traits = yes
 	1879.1.1 = { birth = yes }
+	1879.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1932.1.1 = { death = yes }
 }
 
@@ -797,8 +1692,20 @@
 	dynasty_house = house_w20c_map_macarthur
 	faith = christian_faith
 	culture = "english"
+	diplomacy = 7
+	martial = 18
+	stewardship = 11
+	intrigue = 7
+	learning = 13
+	prowess = 11
+	trait = brave
+	trait = arrogant
+	trait = vengeful
+	trait = education_martial_4
+	trait = aggressive_attacker
 	disallow_random_traits = yes
 	1845.6.2 = { birth = yes }
+	1845.6.2 = { effect = { add_character_flag = w20c_full_name } }
 	1912.9.5 = { death = yes }
 }
 
@@ -807,38 +1714,84 @@
 	dynasty_house = house_w20c_map_stimson
 	faith = christian_faith
 	culture = "english"
+	diplomacy = 13
+	martial = 13
+	stewardship = 17
+	intrigue = 9
+	learning = 16
+	prowess = 8
+	trait = honest
+	trait = impatient
+	trait = just
+	trait = education_learning_3
+	trait = administrator
 	disallow_random_traits = yes
 	1867.9.21 = { birth = yes }
+	1867.9.21 = { effect = { add_character_flag = w20c_full_name } }
 	1950.10.20 = { death = yes }
 }
 
 1300031080 = {
-	name = "Bakhit of Dar Sila"
+	name = "Bakhit"
+	dynasty_house = house_w20c_p31080
 	faith = sunni
 	rite = maliki
 	culture = "daju"
+	diplomacy = 10
+	martial = 10
+	stewardship = 8
+	intrigue = 10
+	learning = 7
+	prowess = 9
+	trait = education_diplomacy_2
+	trait = calm
+	trait = brave
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1921.1.1 = { death = yes }
 }
 
 1300031081 = {
-	name = "Gadai of Fitri"
+	name = "Gadai"
+	dynasty_house = house_w20c_p31081
 	faith = sunni
 	rite = maliki
 	culture = "zaghawa"
+	diplomacy = 7
+	martial = 11
+	stewardship = 6
+	intrigue = 9
+	learning = 7
+	prowess = 10
+	trait = education_martial_2
+	trait = patient
+	trait = vengeful
+	trait = brave
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
-	1902.1.1 = { death = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
+	1909.1.1 = { death = yes }
 }
 
 1300031082 = {
-	name = "Ibrahim of Wadai"
+	name = "Ibrahim"
+	dynasty_house = house_w20c_p31082
 	faith = sunni
 	rite = maliki
 	culture = "zaghawa"
+	diplomacy = 5
+	martial = 7
+	stewardship = 5
+	intrigue = 7
+	learning = 7
+	prowess = 9
+	trait = education_intrigue_1
+	trait = impatient
+	trait = arrogant
 	disallow_random_traits = yes
 	1855.1.1 = { birth = yes }
+	1855.1.1 = { effect = { add_character_flag = w20c_full_name } }
 	1901.2.1 = { death = yes }
 }
 

@@ -1,0 +1,1059 @@
+﻿THE WARS OF THE 20TH CENTURY
+Rulers, families and key figures of 1901 and 1929
+
+This is the result of the sweep of the world's rulers. It covers the 806 named
+people already in the mod and 302 new ones. Every person has a real family
+name, traits and skills from the historical record, and a source in
+data/people.
+
+329 people belong to dynasties that CK3 already had. Alfonso XIII is House
+Bourbon of the Bourbon dynasty, and Wilhelm II is House Hohenzollern. The
+others head families of their own.
+
+HOW THE RATINGS WORK
+
+Splendor runs from 3 to 9 at the start. It stands for how far a family's name
+carries. Legacies are the family perks CK3 sells for renown, given here for
+what a family had already become known for. A family that lost its throne
+keeps its name but has a small reserve of renown. These are game judgements,
+and they are easy to change in data/people/standing.csv.
+
+THE GREAT FAMILIES
+
+Welf (Queen Victoria's birth house)
+  1901: 8 (Kin 3, Glory 1)
+  The grandmother of Europe married nine children into its courts.
+
+Wettin (Britain, Belgium, Bulgaria, Saxony)
+  1901: 8 (Glory 2, Kin 1)   1929: 9 (Glory 3, Kin 1, Law 1)
+  Crowns from London to Sofia, and Windsor at the head of an empire by 1929.
+
+Oldenburg (Denmark, Norway, Greece)
+  1901: 7 (Kin 3)   1929: 7 (Kin 3)
+  Christian IX was called the father-in-law of Europe.
+
+Bernadotte
+  1901: 5 (Warfare 1, Law 1)   1929: 6 (Warfare 1, Law 2)
+  Founded by a marshal of France, then a century of peace and good government.
+
+Hohenzollern (Prussia and Romania)
+  1901: 8 (Warfare 3, Glory 1)   1929: 7 (Warfare 3, Glory 1)
+  Soldier kings. The Prussian line fell in 1918 and the Romanian line reigns
+  on.
+
+Habsburg
+  1901: 9 (Kin 3, Glory 2)   1929: 8 (Kin 3, Glory 2)
+  Let others wage war, happy Austria marries. In exile since 1918.
+
+Wittelsbach
+  1901: 7 (Erudition 3)   1929: 6 (Erudition 3)
+  Seven centuries in Bavaria and a passion for music, art and castles.
+
+Bourbon
+  1901: 8 (Glory 3)   1929: 8 (Glory 3)
+  Kings of France, Spain, Naples and Parma.
+
+Braganza
+  1901: 7 (Erudition 1, Law 1)   1929: 6 (Erudition 1, Law 1)
+  Portugal and once Brazil. In exile since 1910.
+
+Nassau (Netherlands and Luxembourg)
+  1901: 7 (Law 3)   1929: 7 (Law 3)
+  Steady rulers and very careful with money.
+
+Grimaldi
+  1901: 5 (Guile 2, Law 1)   1929: 5 (Guile 2, Law 1)
+  Took Monaco disguised as monks and live off a casino.
+
+Romanov
+  1901: 8 (Warfare 2, Guile 1, Glory 1)   1929: 7 (Warfare 2, Guile 1, Glory
+  1)
+  Three centuries of autocracy, ended in 1917.
+
+Imperial House of Japan
+  1901: 9 (Erudition 2, Glory 2)   1929: 9 (Erudition 2, Glory 2, Warfare 1)
+  An unbroken line in the national faith, now with a modern army.
+
+Yi of Jeonju
+  1901: 7 (Erudition 2)   1929: 5 (Erudition 2)
+  Five centuries of Confucian kings, annexed by Japan in 1910.
+
+Aisin-Gioro
+  1901: 8 (Warfare 2, Glory 1)   1929: 6 (Warfare 2, Glory 1)
+  The Qing conquerors, out of the Forbidden City since 1924.
+
+Muhammad Ali
+  1901: 5 (Law 2, Warfare 1)   1929: 6 (Law 2, Warfare 1)
+  Builders of modern Egypt.
+
+Hashimid (Mecca, Iraq, Transjordan, Morocco)
+  1901: 6 (Erudition 2)   1929: 7 (Erudition 2, Glory 1, Warfare 1)
+  Descent from the Prophet, then the Arab Revolt and new crowns.
+
+Osman
+  1901: 9 (Warfare 3, Erudition 2, Guile 1)   1929: 8 (Warfare 3, Erudition 2,
+  Guile 1)
+  Six centuries of sultans and caliphs. In exile since 1924.
+
+Qajar
+  1901: 5 (Kin 1, Erudition 1)   1929: 4 (Kin 1, Erudition 1)
+  A very large family, deposed in 1925.
+
+Solomonic
+  1901: 8 (Erudition 2, Blood 1, Warfare 1)   1929: 8 (Erudition 2, Blood 1,
+  Warfare 1)
+  Descent from Solomon and Sheba, and the victory at Adwa.
+
+Chakri
+  1901: 6 (Law 2, Glory 1)   1929: 6 (Law 2, Glory 1)
+  Kept Siam free by reform and diplomacy.
+
+Obrenović
+  1901: 4 (Guile 1)
+  A feud with the Karađorđevići that ends in blood.
+
+Karađorđević
+  1901: 3 (Warfare 1)   1929: 5 (Warfare 2, Law 1)
+  From exile to the crown of the South Slavs.
+
+Al Saud
+  1901: 3 (Warfare 1)   1929: 5 (Warfare 3, Erudition 1)
+  From guests in Kuwait to masters of Arabia.
+
+Barakzai
+  1901: 5 (Warfare 1, Guile 1)   1929: 5 (Warfare 1, Guile 1)
+  Survivors of two wars with Britain and many with each other.
+
+Wadiyar
+  1901: 6 (Erudition 1, Law 2)   1929: 6 (Erudition 1, Law 3)
+  Mysore, the model state.
+
+Asaf Jahi
+  1901: 5 (Law 2)   1929: 6 (Law 3)
+  The Nizams of Hyderabad. In 1929 the richest man in the world.
+
+Dogra
+  1901: 4 (Warfare 1, Guile 1)   1929: 5 (Warfare 1, Guile 1)
+  Bought Kashmir after a well-chosen neutrality.
+
+Tupou
+  1901: 4 (Erudition 1, Kin 1)   1929: 5 (Erudition 1, Kin 1)
+  The oldest line in the Pacific and never colonised.
+
+Bolkiah
+  1901: 5 (Kin 1)   1929: 5 (Kin 1)
+  Five centuries in Brunei, by now short of land and money.
+
+Oudong
+  1901: 4 (Erudition 1)   1929: 5 (Erudition 1)
+  Kings of Cambodia under French protection.
+
+Khun Lo
+  1901: 5 (Erudition 1)   1929: 5 (Erudition 1)
+  A thousand years at Luang Prabang by their own account.
+
+Nguyễn
+  1901: 5 (Erudition 2)   1929: 4 (Erudition 2)
+  Emperors of Annam in a French cage.
+
+Yehe Nara
+  1901: 5 (Guile 3)
+  The clan of the Empress Dowager.
+
+Württemberg
+  1901: 6 (Law 1, Kin 1)   1929: 5 (Law 1, Kin 1)
+  Well-liked kings who went quietly.
+
+Liechtenstein
+  1901: 5 (Erudition 1, Law 1)   1929: 5 (Erudition 1, Law 1)
+  Great collectors with a small country.
+
+Savoy
+  1901: 7 (Warfare 2, Glory 2)   1929: 7 (Warfare 2, Glory 2)
+  From Alpine counts to kings of a united Italy.
+
+Temenggong of Johor
+  1901: 4 (Law 1, Glory 1)   1929: 5 (Law 1, Glory 1)
+  Sultans at home in London society.
+
+Rassid
+  1901: 4 (Erudition 2, Warfare 1)   1929: 5 (Erudition 2, Warfare 1)
+  Zaydi imams who fought the Ottomans to a draw.
+
+Al Bu Said
+  1901: 5 (Law 1, Glory 1)   1929: 4 (Law 1, Glory 1)
+  A seafaring empire split between Muscat and Zanzibar.
+
+Hesse and Battenberg
+  1901: 6 (Kin 2, Erudition 1)   1929: 5 (Kin 2, Erudition 1)
+  Small thrones, great marriages.
+
+Hohenlohe
+  1901: 4 (Law 1, Glory 1)   1929: 4 (Law 1, Glory 1)
+  Princes who gave Germany a chancellor.
+
+Lippe
+  1901: 4 (Law 1)   1929: 3 (Law 1)
+  A small principality with a long lawsuit.
+
+Waldeck
+  1901: 4 (Kin 1)
+  A small house with two royal daughters.
+
+Mecklenburg
+  1901: 5 (Warfare 1)
+  Slavic princes since the twelfth century.
+
+Pahlavi
+  1929: 4 (Warfare 1, Guile 1)
+  A Cossack officer who took the Peacock Throne.
+
+Zogu
+  1929: 3 (Guile 1, Kin 1)
+  A chieftain who crowned himself.
+
+Petrović-Njegoš
+  1901: 5 (Warfare 2, Kin 2)   1929: 4 (Warfare 2, Kin 2)
+  Mountain warriors with daughters in Rome and St Petersburg.
+
+Fujiwara
+  1901: 8 (Guile 2, Kin 2)   1929: 7 (Guile 2, Kin 2)
+  A thousand years of regents and empresses.
+
+Taira
+  1901: 5 (Warfare 1)   1929: 5 (Warfare 1)
+  An old warrior name, borne by the victor of Tsushima.
+
+Minamoto
+  1901: 5 (Warfare 2)
+  An old warrior name, claimed by the Nogi.
+
+Idrisid
+  1901: 5 (Erudition 2)   1929: 5 (Erudition 2, Warfare 1)
+  The Senussi lodges and the emirs of Asir.
+
+Al Khalifa
+  1901: 4 (Guile 1)   1929: 4 (Guile 1)
+  Two centuries in Bahrain.
+
+Wangchuck
+  1901: 3 (Erudition 1)   1929: 4 (Erudition 1, Law 1)
+  From governors of Trongsa to kings.
+
+Al Sabah
+  1901: 3 (Guile 1, Law 1)   1929: 4 (Guile 1, Law 1)
+  Played Turks and British against each other.
+
+Rana
+  1901: 5 (Guile 3)   1929: 5 (Guile 3)
+  Hereditary prime ministers after a massacre.
+
+Shah of Nepal
+  1901: 5 (Warfare 1)   1929: 5 (Warfare 1)
+  Unifiers of Nepal, kept in the palace.
+
+Al Thani
+  1901: 3 (Warfare 1)   1929: 3 (Warfare 1)
+  Beat a Turkish column in 1893.
+
+Al Nahyan
+  1901: 3 (Guile 1)   1929: 3 (Guile 1)
+  Zayed the Great, then thirty years of murders.
+
+Al Qasimi
+  1901: 4 (Warfare 1)   1929: 4 (Warfare 1)
+  Once the terror of the Gulf.
+
+Dan Fodio
+  1901: 6 (Erudition 2, Warfare 1)
+  Scholars who founded an empire in the Sudan.
+
+Khön of Sakya
+  1901: 5 (Erudition 3)   1929: 5 (Erudition 3)
+  Nine centuries of learned lamas.
+
+Fatimid (Aga Khan)
+  1901: 6 (Erudition 1, Law 1)   1929: 6 (Erudition 1, Law 1, Glory 1)
+  Imams of the Ismailis, at home on the turf.
+
+Al Rashid
+  1901: 5 (Warfare 2)
+  Masters of the Nejd until Ibn Saud returned.
+
+Husainid of Tunis
+  1901: 4 (Law 1)
+  Beys under a French resident.
+
+Gaekwad
+  1901: 5 (Law 2, Erudition 1)   1929: 5 (Law 2, Erudition 1)
+  Free schools and railways in Baroda.
+
+Rathore
+  1901: 5 (Warfare 2)   1929: 5 (Warfare 2)
+  Bikaner's camel corps and a seat at Versailles.
+
+Bhopal
+  1901: 4 (Law 1, Erudition 1)   1929: 4 (Law 1, Erudition 1)
+  Four generations of ruling begums.
+
+Konbaung
+  1901: 5 (Warfare 1)
+  The last king of Burma, exiled to Ratnagiri.
+
+Mataram
+  1901: 5 (Erudition 1, Kin 1)   1929: 5 (Erudition 1, Kin 1)
+  Courtly splendour under the Dutch.
+
+Nyiginya
+  1901: 4 (Guile 1)   1929: 4 (Guile 1)
+  Kings of Rwanda and a deadly court.
+
+Dlamini
+  1929: 4 (Kin 1, Erudition 1)
+  Went to London to plead for his land.
+
+Oyoko
+  1901: 5 (Warfare 2)   1929: 4 (Warfare 2)
+  The Golden Stool of Asante.
+
+Benin
+  1901: 4 (Erudition 1)
+  Bronzes carried off to London in 1897.
+
+Bonaparte
+  1901: 7 (Warfare 4, Glory 1)
+  A name that still wins votes in France.
+
+Rothschild
+  1901: 6 (Law 3, Kin 2, Guile 1)
+  Five arrows, one bank, many cousins.
+
+Krupp
+  1901: 5 (Law 3, Warfare 1)   1929: 5 (Law 3, Warfare 1)
+  The armoury of the Reich.
+
+Tata
+  1901: 4 (Law 3)
+  Mills, steel and a great hotel.
+
+Agnelli
+  1929: 4 (Law 2)
+  Fiat and Juventus.
+
+Harmsworth
+  1901: 3 (Guile 1)
+  The Daily Mail makes and breaks ministers.
+
+Aitken
+  1929: 4 (Guile 1, Law 1)
+  The Express and a taste for intrigue.
+
+Zaharoff
+  1901: 3 (Guile 2)   1929: 4 (Guile 2, Law 1)
+  Sold submarines to both sides.
+
+Cecil
+  1901: 6 (Guile 2, Law 2)   1929: 5 (Guile 2, Law 2)
+  Burghley's heirs. Three times prime minister.
+
+Churchill
+  1901: 4 (Warfare 1, Glory 1)   1929: 5 (Warfare 1, Glory 1, Erudition 1)
+  Heirs of Marlborough, with a gift for words.
+
+FitzGerald (Lansdowne)
+  1901: 5 (Law 1, Glory 1)
+  Viceroys and foreign secretaries.
+
+Stewart (FitzRoy)
+  1901: 5 (Glory 1)   1929: 5 (Glory 1, Law 1)
+  A royal line on the wrong side of the blanket.
+
+Campbell
+  1901: 5 (Warfare 1, Law 1)
+  Clan Campbell and the dukes of Argyll.
+
+Cavendish-Bentinck
+  1901: 4 (Law 1)   1929: 4 (Law 1)
+  Dukes of Portland.
+
+Bowes-Lyon
+  1929: 4 (Kin 1)
+  Glamis Castle and a future queen.
+
+Lascelles
+  1901: 3 (Law 1)   1929: 4 (Law 1, Kin 1)
+  Harewood, and a daughter of the King.
+
+Duff
+  1901: 4 (Law 1)   1929: 3 (Law 1)
+  A dukedom by marriage.
+
+Stanhope
+  1901: 3 (Glory 1)   1929: 4 (Glory 1)
+  Statesmen and letter writers.
+
+Curzon
+  1901: 4 (Glory 1, Erudition 1)
+  A most superior person.
+
+Balfour
+  1901: 4 (Erudition 1, Law 1)   1929: 4 (Erudition 1, Law 1)
+  Philosophy and politics.
+
+Chamberlain
+  1901: 4 (Law 2)   1929: 4 (Law 2)
+  From screws in Birmingham to the Cabinet.
+
+Baldwin
+  1929: 3 (Law 1, Kin 1)
+  Ironmasters with Kipling for a cousin.
+
+Lloyd George
+  1901: 3 (Guile 1, Glory 1)   1929: 4 (Guile 1, Glory 1)
+  The Welsh wizard.
+
+Kitchener
+  1901: 4 (Warfare 2)
+  Khartoum and a stern moustache.
+
+Baring
+  1901: 4 (Law 2)
+  Bankers and proconsuls.
+
+Rhodes
+  1901: 4 (Law 2)
+  Diamonds and a country with his name.
+
+Lugard
+  1901: 3 (Warfare 1)   1929: 4 (Law 1, Warfare 1)
+  Ruled through emirs and wrote the book on it.
+
+Brooke
+  1901: 4 (Law 1, Warfare 1)
+  White Rajahs of Sarawak.
+
+Smuts
+  1901: 3 (Warfare 1, Erudition 1)   1929: 4 (Warfare 1, Erudition 1)
+  Boer general and imperial statesman.
+
+Kruger
+  1901: 4 (Warfare 1, Erudition 1)
+  Oom Paul in exile.
+
+Bülow
+  1901: 5 (Glory 2)
+  Generals, musicians and a chancellor.
+
+Schlieffen
+  1901: 4 (Warfare 2)
+  A plan for every railway.
+
+Tirpitz
+  1901: 3 (Warfare 1, Law 1)   1929: 3 (Warfare 1)
+  The father of the fleet.
+
+Hindenburg
+  1929: 5 (Warfare 2, Glory 1)
+  The wooden titan.
+
+Ludendorff
+  1929: 3 (Warfare 2)
+  A great staff officer and a bad loser.
+
+Zeppelin
+  1901: 3 (Erudition 1, Law 1)
+  The count and his airships.
+
+Foch
+  1929: 5 (Warfare 2, Glory 1)
+  Marshal of France, Britain and Poland.
+
+Joffre
+  1929: 4 (Warfare 1, Glory 1)
+  The victor of the Marne.
+
+Pétain
+  1929: 4 (Warfare 1, Glory 1)
+  The victor of Verdun.
+
+Clemenceau
+  1901: 3 (Guile 1)   1929: 4 (Guile 1, Glory 1)
+  The Tiger.
+
+Piłsudski
+  1929: 5 (Warfare 2, Guile 1)
+  Won a state back and then took it over.
+
+Mannerheim
+  1901: 3 (Warfare 1)   1929: 4 (Warfare 2)
+  A Swedish-Finnish noble house at the head of an army.
+
+Kemal
+  1929: 6 (Warfare 2, Glory 1, Law 1)
+  Saved a country and remade it.
+
+Mussolini
+  1929: 4 (Guile 1, Glory 1)
+  The Duce.
+
+Jughashvili
+  1929: 4 (Guile 3)
+  Everyone is afraid of him.
+
+Bronstein
+  1929: 3 (Warfare 1, Guile 1)
+  Built the Red Army and lost the party.
+
+Hitler
+  1929: 3 (Guile 1)
+  Known since the beer hall putsch, twelve seats in the Reichstag.
+
+Primo de Rivera
+  1901: 3 (Warfare 1)   1929: 4 (Warfare 1, Law 1)
+  Generals of Jerez and a dictator.
+
+Franco
+  1929: 3 (Warfare 1)
+  The youngest general in Europe.
+
+Tisza
+  1901: 4 (Law 2)
+  Calvinist gentry who run Hungary.
+
+Horthy
+  1929: 4 (Warfare 1)
+  An admiral without a sea.
+
+Starhemberg
+  1929: 4 (Warfare 2)
+  A defender of Vienna in the family and a private army.
+
+Brătianu
+  1901: 4 (Law 1, Kin 1)
+  Romania's other dynasty.
+
+Venizelos
+  1901: 3 (Guile 1)   1929: 4 (Guile 1, Glory 1)
+  Made Greece twice as large.
+
+Masaryk
+  1901: 3 (Erudition 1)   1929: 4 (Erudition 2)
+  The philosopher president.
+
+Tolstoy
+  1901: 6 (Erudition 3)
+  Two tsars in Russia, people said, and one of them writes.
+
+Rurikid (Kropotkin)
+  1901: 5 (Erudition 1)
+  A prince of the oldest line who wants no princes.
+
+Verdi
+  1901: 4 (Erudition 2)
+  The voice of Italy.
+
+Kipling
+  1901: 4 (Erudition 1)   1929: 4 (Erudition 1)
+  The bard of the empire.
+
+Einstein
+  1929: 5 (Erudition 3)
+  Rewrote the laws of nature.
+
+Skłodowski
+  1901: 3 (Erudition 1)   1929: 5 (Erudition 3)
+  Two Nobel prizes.
+
+Freud
+  1901: 3 (Erudition 1)   1929: 4 (Erudition 2)
+  Looked where nobody wished to look.
+
+Planck
+  1901: 3 (Erudition 1)   1929: 4 (Erudition 2)
+  Started with one constant.
+
+Pacelli
+  1929: 4 (Erudition 1, Law 1)
+  Lawyers to the popes.
+
+Ratti
+  1929: 4 (Erudition 1, Law 1)
+  A librarian on the throne of Peter.
+
+Pecci
+  1901: 5 (Erudition 2)
+  Leo XIII, the pope of the workers.
+
+Gandhi
+  1901: 3 (Erudition 1)   1929: 5 (Erudition 2, Glory 1)
+  The Mahatma.
+
+Nehru
+  1901: 3 (Law 1)   1929: 4 (Law 1, Erudition 1)
+  Lawyers of Allahabad who burned their Savile Row suits.
+
+Tagore
+  1901: 4 (Erudition 2)   1929: 5 (Erudition 3)
+  Poets, painters and a Nobel prize.
+
+Jinnah
+  1929: 3 (Law 1)
+  The best barrister in Bombay.
+
+Li of Hefei
+  1901: 5 (Law 2, Warfare 1)
+  Built the Northern Fleet and signed the treaties.
+
+Yuan
+  1901: 3 (Warfare 1, Guile 1)
+  A new army and a long view.
+
+Sun
+  1901: 3 (Glory 1)   1929: 6 (Glory 2)
+  The father of the Republic.
+
+Soong
+  1901: 3 (Law 1)   1929: 5 (Law 2, Kin 1)
+  Bibles, noodles and revolution, then one daughter who loved money, one who
+  loved power and one who loved China.
+
+Chiang
+  1929: 4 (Warfare 1, Guile 1)
+  The Northern Expedition.
+
+Zhang of Haicheng
+  1901: 3 (Warfare 1)   1929: 4 (Warfare 2)
+  The Old Marshal and the Young Marshal.
+
+Yamagata
+  1901: 4 (Warfare 2)
+  Father of the Japanese army.
+
+Itō
+  1901: 4 (Law 2)
+  Wrote the Meiji constitution.
+
+Ōyama
+  1901: 4 (Warfare 1)
+  Satsuma guns.
+
+Ōkuma
+  1901: 4 (Law 1, Erudition 1)
+  A party, a university and one leg.
+
+Shibusawa
+  1901: 4 (Law 2)   1929: 4 (Law 2)
+  Five hundred companies and a copy of the Analects.
+
+MacArthur
+  1901: 3 (Warfare 1)
+  Governs the Philippines, with a son at West Point.
+
+Stimson
+  1929: 3 (Law 1)
+  A New York lawyer in Manila.
+
+Wang
+  1929: 3 (Erudition 1, Guile 1)
+  The other heir of Sun Yat-sen.
+
+
+NEW FIGURES IN 1901
+
+Each lives at the court of the ruler or governor named.
+
+Afghanistan
+  Habibullah Khan
+
+Austria-Hungary
+  Agenor Gołuchowski, Andrey Sheptytsky, Ante Trumbić, Bertha von Suttner,
+  Béni Kállay, Franz Conrad von Hötzendorf, István Tisza, Karel Kramář,
+  Mykhailo Hrushevsky, Roman Dmowski, Victor Adler
+
+Belgium
+  Victor Napoléon, Émile Vandervelde
+
+British Empire
+  Alfred Harmsworth, Alfred Milner, Apolo Kagwa, Arthur Griffith, Charles
+  Brooke, Douglas Haig, Eduard Bernstein, Edward Carson, Edward Grey, Errico
+  Malatesta, Ganga Singh of Bikaner, Gopal Krishna Gokhale, H. H. Asquith,
+  Hamoud of Zanzibar, Henry Campbell-Bannerman, Henry Petty-Fitzmaurice,
+  Herbert Kitchener, James Connolly, Jamsetji Tata, Jan Smuts, John Fisher,
+  Kang Youwei, Lala Lajpat Rai, Louis Botha, Mahbub Ali Khan, Millicent
+  Fawcett, Mirza Ghulam Ahmad, Nathan Rothschild, Ovonramwen, Peter Kropotkin,
+  Philippe of Orléans, Prempeh I, Sayajirao Gaekwad III, Sultan Jahan Begum,
+  Swami Vivekananda, Thibaw Min, Yaa Asantewaa
+
+Bulgaria
+  Gotse Delchev, Petko Karavelov
+
+Denmark
+  J. C. Christensen
+
+Egypt
+  Evelyn Baring, Muhammad Abduh, Mustafa Kamil Pasha, Saad Zaghloul
+
+Ethiopia
+  Habte Giyorgis Dinagde, Lij Iyasu, Taytu Betul
+
+French Republic and empire
+  Ahmed Rıza, Ali III of Tunis, Amadou Bamba, Basil Zaharoff, Charles Maurras,
+  Duy Tân, Hoàng Hoa Thám, Hubert Lyautey, Paul Doumer, Ranavalona III,
+  Théophile Delcassé
+
+German Empire 1901
+  Alfred von Schlieffen, Alfred von Tirpitz, Crown Prince Wilhelm, Friedrich
+  Alfred Krupp, Friedrich von Holstein, Theobald von Bethmann Hollweg, Walther
+  Rathenau, Yuhi V Musinga
+
+Greece
+  George II, Georgios Theotokis
+
+Japan
+  Gotō Shinpei, Inukai Tsuyoshi, Kodama Gentarō, Komura Jutarō, Liang Qichao,
+  Nogi Maresuke, Shibusawa Eiichi, Takahashi Korekiyo, Yamamoto Gonnohyōe,
+  Ōkuma Shigenobu, Ōyama Iwao
+
+Kingdom of Italy and colonies
+  Don Carlos, Filippo Turati, Giovanni Agnelli, Giuseppe Sarto, Mariano
+  Rampolla, Sidney Sonnino
+
+Korean Empire
+  An Jung-geun, Syngman Rhee, Yi Un, Yi Wan-yong
+
+Kuwait
+  Abdul Rahman bin Faisal
+
+Nepal
+  Dev Shumsher Jung Bahadur Rana
+
+Netherlands and Dutch East Indies
+  Joannes Benedictus van Heutsz, Kartini, Pakubuwono X, Pieter Jelles
+  Troelstra
+
+Norway
+  Christian Michelsen, Fridtjof Nansen
+
+Ottoman Empire
+  Abdülmecid II, Andranik Ozanian, Cemal Pasha, Enver Pasha, Joachim III,
+  Kâmil Pasha, Mehmed V, Talaat Pasha
+
+Persia
+  Ali Asghar Khan Atabak, Fazlollah Nouri, Khazal ibn Jabir
+
+Portugal and colonies
+  Afonso Costa, José Luciano de Castro, Manuel II
+
+Qing Empire 1901
+  Bogd Gegeen, Dong Fuxiang, Huang Xing, Qiu Jin, Robert Hart, Ronglu,
+  Yikuang, Zaiyi, Zhang Zhidong, Zhang Zuolin
+
+Romania
+  Ion I. C. Brătianu
+
+Russian Empire 1901
+  Ahad Ha'am, Carl Gustaf Mannerheim, Catherine Breshkovsky, Grigori Rasputin,
+  Ilia Chavchavadze, Konstantin Pobedonostsev, Leo Mechelin, Maxim Gorky,
+  Mkrtich Khrimian, Nadezhda Krupskaya, Nicholas Nikolaevich of Russia,
+  Nikolay Bobrikov, Noe Zhordania, Pavel Milyukov, Stepan Makarov, Vladimir
+  Lamsdorf, Vyacheslav von Plehve
+
+Serbia
+  Draga of Serbia, Dragutin Dimitrijević, Nikola Pašić
+
+Siam
+  Damrong Rajanubhab, Saovabha Phongsri
+
+Spain and colonies
+  José Canalejas, Pablo Iglesias, Valeriano Weyler
+
+Sultanate of Morocco
+  Abd al-Hafid of Morocco
+
+Sweden
+  Hjalmar Branting
+
+Switzerland
+  Georgi Plekhanov, Henri Dunant
+
+United States
+  Apolinario Mabini, Emilio Aguinaldo
+
+
+NEW FIGURES IN 1929
+
+Each lives at the court of the ruler or governor named.
+
+Afghanistan
+  Habibullah Kalakani, Inayatullah Khan
+
+Albania
+  Enver Hoxha
+
+Belgium
+  Prince Leopold, Yuhi V Musinga, Émile Vandervelde
+
+British Empire
+  Abd al-Rahman al-Mahdi, Abdul Ghaffar Khan, Alan Turing, Aung San, Bernard
+  Montgomery, C. Rajagopalachari, D. S. Senanayake, Edward Carson, Edward
+  Grey, Ernest Rutherford, Ganga Singh of Bikaner, Halide Edib Adıvar, Herbert
+  Macaulay, Indira Nehru, Jan Smuts, Liaquat Ali Khan, Lord Beaverbrook,
+  Manuel II, Millicent Fawcett, Mohammad Ali Jauhar, Montagu Norman, Prempeh
+  I, Rajendra Prasad, Saya San, Sayajirao Gaekwad III, Sobhuza II, Sultan
+  Jahan Begum, Vinayak Damodar Savarkar
+
+Czechoslovakia
+  Andrej Hlinka, Catherine Breshkovsky, Karel Kramář, Klement Gottwald
+
+Denmark
+  J. C. Christensen, Niels Bohr, Thorvald Stauning
+
+Egypt
+  Farouk, George Lloyd, Hassan al-Banna, Huda Shaarawi, Idris al-Senussi,
+  Mostafa el-Nahas
+
+Estonia
+  Konstantin Päts
+
+Ethiopia
+  Asfaw Wossen Tafari, Gugsa Welle, Lij Iyasu, Menen Asfaw
+
+Finland
+  Carl Gustaf Mannerheim
+
+French Republic and empire
+  Abd al-Hafid of Morocco, Abd el-Krim, Abdülmecid II, Afonso Costa, Alexander
+  Kerensky, Anton Denikin, Basil Zaharoff, Blaise Diagne, Charles Maurras, Duy
+  Tân, Filippo Turati, Habib Bourguiba, Hubert Lyautey, Maurice Thorez,
+  Mohammed Nadir Khan, Nguyễn Thái Học, Nicholas Nikolaevich of Russia, Noe
+  Zhordania, Paul Doumer, Paul Reynaud, Pavel Milyukov, Pierre Laval, Pierre
+  Pasquier, Édouard Daladier
+
+French mandate of Syria
+  Hashim al-Atassi
+
+German Empire 1901
+  Adolf Hitler, Alfred von Tirpitz, Crown Prince Wilhelm, Eduard Bernstein,
+  Erich von Manstein, Erwin Rommel, Eugenio Pacelli, Franz von Papen, Gustav
+  Krupp von Bohlen und Halbach, Heinrich Himmler, Heinz Guderian, Kurt von
+  Schleicher
+
+Greece
+  Ioannis Metaxas
+
+Irish Free State
+  Éamon de Valera
+
+Japan
+  Gotō Shinpei, Inukai Tsuyoshi, Ishiwara Kanji, Kita Ikki, Konoe Fumimaro,
+  Nagako, Shibusawa Eiichi, Takahashi Korekiyo, Tōjō Hideki, Yamamoto
+  Gonnohyōe, Yamamoto Isoroku, Yasuhito Prince Chichibu, Yi Un, Zhang
+  Zongchang
+
+Kingdom of Hejaz and Nejd
+  Faisal bin Abdulaziz, Saud bin Abdulaziz, Sultan al-Atrash
+
+Kingdom of Hungary
+  Gyula Gömbös
+
+Kingdom of Iraq
+  Ghazi, Nuri al-Said
+
+Kingdom of Italy and colonies
+  Alcide De Gasperi, Antonio Gramsci, Errico Malatesta, Giovanni Agnelli,
+  Maxim Gorky, Omar al-Mukhtar
+
+Kingdom of Serbs Croats and Slovenes
+  Ante Pavelić, Ante Trumbić, Crown Prince Peter, Josip Broz Tito, Prince
+  Paul, Vladko Maček
+
+Latvia
+  Kārlis Ulmanis
+
+Mongolian People's Republic
+  Khorloogiin Choibalsan
+
+Netherlands and Dutch East Indies
+  Andries de Graeff, Mohammad Hatta, Pakubuwono X, Pieter Jelles Troelstra,
+  Princess Juliana
+
+Norway
+  Fridtjof Nansen
+
+Palestine mandate
+  Amin al-Husseini
+
+Persia
+  Hassan Taqizadeh, Khazal ibn Jabir, Mohammad Reza Pahlavi
+
+Poland
+  Andrey Sheptytsky, Edward Rydz-Śmigły, Józef Beck, Roman Dmowski, Władysław
+  Sikorski
+
+Portugal and colonies
+  António de Oliveira Salazar
+
+Qing Empire 1901
+  Chen Duxiu, Deng Xiaoping, Kim Il Sung, Liang Qichao, Long Yun, Peng Dehuai,
+  Sun Fo, Tan Malaka, Wu Peifu, Yang Yuting
+
+Republic of Austria
+  Engelbert Dollfuss, Ernst Rüdiger Starhemberg, Karl Renner
+
+Romania
+  Corneliu Zelea Codreanu, George II, Ion Antonescu
+
+Russian Empire 1901
+  Alexei Rykov, Chiang Ching-kuo, Georgi Dimitrov, Georgy Zhukov, Grigory
+  Zinoviev, Kliment Voroshilov, Lavrentiy Beria, Lazar Kaganovich, Lev
+  Kamenev, Mykhailo Hrushevsky, Nadezhda Krupskaya, Nikita Khrushchev, Palmiro
+  Togliatti, Sergei Kirov, Vidkun Quisling, Vyacheslav Molotov
+
+Siam
+  Damrong Rajanubhab, Paribatra Sukhumbandhu, Plaek Phibunsongkhram, Pridi
+  Banomyong
+
+Spain and colonies
+  Dolores Ibárruri, Francisco Franco, Francisco Largo Caballero, José Antonio
+  Primo de Rivera, Manuel Azaña, Valeriano Weyler
+
+Sweden
+  Per Albin Hansson
+
+Turkey
+  Ahmed Rıza, Fevzi Çakmak, Kâzım Karabekir, İsmet İnönü
+
+United States
+  Emilio Aguinaldo, Syngman Rhee
+
+
+WHAT THE STATES ARE CALLED
+
+These are the English names of the time, with the ruler's style.
+
+1901
+  Empire of Abyssinia                                 Emperor
+  Emirate of Afghanistan                              Amir
+  Empire of Annam                                     Emperor
+  Dual Monarchy of Austria-Hungary                    Emperor
+  Sheikhdom of Bahrein                                Sheikh
+  Kingdom of Bavaria                                  King
+  Kingdom of Belgium                                  King
+  State of Bhutan                                     Penlop
+  Khanate of Bokhara                                  Emir
+  Sultanate of Bornu                                  Sultan
+  Sultanate of Brunei                                 Sultan
+  Principality of Bulgaria                            Prince
+  Kingdom of Cambodia                                 King
+  Empire of China                                     Emperor
+  Autonomous State of Crete                           High Commissioner
+  Sultanate of Darfur                                 Sultan
+  Kingdom of Denmark                                  King
+  Khedivate of Egypt                                  Khedive
+  Republic of France                                  President
+  The German Empire                                   Kaiser
+  Kingdom of Greece                                   King
+  Kingdom of Italy                                    King
+  Empire of Japan                                     Emperor
+  Emirate of Jebel Shammar                            Emir
+  State of Kashmir                                    Maharaja
+  Sheikhdom of Katar                                  Sheikh
+  Khanate of Khiva                                    Khan
+  Empire of Korea                                     Emperor
+  Sheikhdom of Koweit                                 Sheikh
+  Republic of Liberia                                 President
+  Kingdom of Luang Prabang                            King
+  Grand Duchy of Luxemburg                            Grand Duke
+  Principality of Montenegro                          Prince
+  Empire of Morocco                                   Sultan
+  State of Mysore                                     Maharaja
+  Kingdom of Nepal                                    King
+  Kingdom of the Netherlands                          King
+  Kingdom of Norway                                   King
+  Sultanate of Oman                                   Sultan
+  The Ottoman Empire                                  Sultan
+  Empire of Persia                                    Shah
+  The Philippine Islands                              Military Governor
+  Kingdom of Portugal                                 King
+  Kingdom of Roumania                                 King
+  Empire of Russia                                    Tsar
+  Order of the Senussi                                Sheikh
+  Kingdom of Servia                                   King
+  Kingdom of Siam                                     King
+  Empire of Sokoto                                    Sultan
+  Kingdom of Spain                                    King
+  Kingdom of Sweden                                   King
+  Confederation of Switzerland                        President
+  State of Tibet                                      Dalai Lama
+  The Trucial Coast                                   Sheikh
+  Sultanate of Wadai                                  Sultan
+  Kingdom of Württemberg                              King
+
+1929
+  Empire of Abyssinia                                 Emperor
+  Kingdom of Afghanistan                              King
+  Kingdom of Albania                                  King
+  Empire of Annam                                     Emperor
+  Principate of Asir                                  Emir
+  Republic of Austria                                 President
+  Sheikhdom of Bahrein                                Sheikh
+  Free State of Bavaria                               Prime Minister
+  Kingdom of Belgium                                  King
+  Kingdom of Bhutan                                   Maharaja
+  Sultanate of Brunei                                 Sultan
+  Kingdom of Bulgaria                                 King
+  Kingdom of Cambodia                                 King
+  Republic of China                                   President
+  Republic of Czechoslovakia                          President
+  Free City of Danzig                                 President
+  Kingdom of Denmark                                  King
+  Kingdom of Egypt                                    King
+  Republic of Estonia                                 State Head
+  Republic of Finland                                 President
+  Republic of France                                  President
+  Republic of Germany                                 President
+  Republic of Greece                                  President
+  Kingdom of Hejaz and Nejd                           King
+  Kingdom of Hungary                                  Regent
+  Kingdom of Iceland                                  King
+  Kingdom of Iraq                                     King
+  Kingdom of Italy                                    King
+  Empire of Japan                                     Emperor
+  State of Kashmir                                    Maharaja
+  Sheikhdom of Kuwait                                 Sheikh
+  Republic of Latvia                                  President
+  Republic of Lebanon                                 President
+  Republic of Liberia                                 President
+  Republic of Lithuania                               President
+  Kingdom of Luang Prabang                            King
+  Grand Duchy of Luxemburg                            Grand Duke
+  Empire of Morocco                                   Sultan
+  Sultanate of Muscat and Oman                        Sultan
+  State of Mysore                                     Maharaja
+  Kingdom of Nepal                                    King
+  Kingdom of the Netherlands                          King
+  Kingdom of Norway                                   King
+  People's Republic of Outer Mongolia                 Chairman
+  Mandated Territory of Palestine                     High Commissioner
+  Empire of Persia                                    Shah
+  The Philippine Islands                              Governor-General
+  Republic of Poland                                  President
+  Republic of Portugal                                President
+  Sheikhdom of Qatar                                  Sheikh
+  Kingdom of Roumania                                 King
+  Territory of the Saar Basin                         Chairman
+  Kingdom of the Serbs, Croats and Slovenes           King
+  Kingdom of Siam                                     King
+  The Soviet Union                                    Chairman
+  Kingdom of Spain                                    King
+  Kingdom of Sweden                                   King
+  Confederation of Switzerland                        President
+  State of Syria                                      Prime Minister
+  People's Republic of Tannu Tuva                     Chairman
+  State of Tibet                                      Dalai Lama
+  Emirate of Trans-Jordan                             Amir
+  The Trucial Coast                                   Sheikh
+  Republic of Turkey                                  President
+  Republic of Württemberg                             State President
+  Imamate of Yemen                                    Imam
+  Sultanate of Zanzibar                               Sultan

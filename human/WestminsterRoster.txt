@@ -54,7 +54,7 @@ Seat  Group         Member                     Constituency or title
 16    Conservative  Harold Macmillan           Stockton-on-Tees
 17    Conservative  Duff Cooper                Oldham
 18    Conservative  Robert Horne               Glasgow Hillhead
-19    Conservative  John Davidson              Hemel Hempstead
+19    Conservative  J. C. C. Davidson          Hemel Hempstead
 20    Conservative  Edward Turnour             Horsham and Worthing
 21    Conservative  Thomas Inskip              Bristol Central
 22    Labour        Ramsay MacDonald           Aberavon

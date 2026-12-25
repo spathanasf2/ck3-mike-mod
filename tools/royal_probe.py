@@ -22,6 +22,8 @@ def profiles(mod: Path, year: int) -> dict[str, dict[str, int]]:
             fields = ("FAME", "PRESTIGE") if target.startswith("character:") else (
                 "SPLENDOR", "RENOWN", "FAMILY_PRESTIGE")
             result[target] = {key: int(scalar(data, key)) for key in fields}
+            if perks := re.findall(r"add_dynasty_perk = (\w+)", data):
+                result[target]["LEGACIES"] = perks
     if not result:
         raise ValueError(f"No royal targets for {year}")
     return result
@@ -32,6 +34,8 @@ def _checks(mod: Path, year: int):
         if target.startswith("dynasty:"):
             yield target, "splendor", f"dynasty_prestige_level = {data['SPLENDOR']}"
             yield target, "renown", f"dynasty_prestige >= {data['RENOWN']}"
+            for perk in data.get("LEGACIES", ()):
+                yield target, perk, f"has_dynasty_perk = {perk}"
             yield target, "family", (
                 "any_dynasty_member = { is_alive = yes } "
                 "NOT = { any_dynasty_member = { is_alive = yes "

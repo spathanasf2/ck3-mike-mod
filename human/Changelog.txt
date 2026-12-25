@@ -1,5 +1,32 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.36 — 24 December 2026
+
+The rulers of 1901 and 1929
+- Families have their historical names, without notes or sentences. Houses
+  belong to CK3's own dynasties where that is true: Bourbon, Habsburg,
+  Hohenzollern, Wettin, Oldenburg, Romanov, Ottoman, Savoy and more.
+- All 806 named people have traits and skills from the historical record,
+  with a reason and a source for each in data/people/people.csv.
+- 302 new figures live at the courts of both starts, as heads of their own
+  families or in the family they belonged to. See Rulers.txt.
+- 158 families have a splendor rating, a renown reserve and legacies for each
+  start. 287 people have a personal fame to match.
+- 53 missing parents and marriages were added, such as Zhang Zuolin as father
+  of Zhang Xueliang. 81 wrong birth and death dates and 38 religions
+  were corrected.
+
+Names of states and rulers
+- Each state has the English name of the date: the Ottoman Empire, the
+  German Empire, Servia, Roumania and Bokhara in 1901, the Soviet Union and
+  Trans-Jordan in 1929. Rulers have the matching style, from Kaiser and Shah
+  to Military Governor and State Head.
+- A ruler's country is no longer said twice, as in King Otto of Bavaria of
+  Bavaria.
+- Landless families hold a title named after them, such as the Curzon Family.
+- A child born during play shows the family name. People of the time keep the
+  whole name they were known by.
+
 0.1.35 — 24 December 2026
 
 Fixes from the first look at the new map on screen

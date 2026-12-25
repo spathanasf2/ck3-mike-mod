@@ -1,4 +1,5 @@
 ﻿# Shared CK3 dynasties appear once per bookmark. See Documentation/RoyalStanding.txt.
+# Written by tools/people.py from data/people.
 on_game_start = { on_actions = { w20c_royal_standing } }
 
 w20c_royal_standing = {
@@ -13,63 +14,138 @@ w20c_royal_standing = {
 		set_global_variable = w20c_royal_standing_applied
 		if = {
 			limit = { game_start_date = 1901.1.1 }
-			dynasty:1300011002 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Saxe-Coburg (Britain, Belgium and Bulgaria)
-			dynasty:1300011003 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Glucksburg (Denmark, Greece and Norway)
-			dynasty:1300011004 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # bernadotte
-			dynasty:1300011005 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # hohenzollern
-			dynasty:1300011006 ?= { w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # Habsburg-Lorraine and Tuscany
-			dynasty:1300011007 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # wittelsbach
-			dynasty:1300011008 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # bourbon spain
-			dynasty:1300011009 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # braganza
-			dynasty:1300011010 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # orange nassau
-			dynasty:1300011011 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # nassau weilburg
-			dynasty:1300011012 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # grimaldi
-			dynasty:1300011013 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # romanov
-			dynasty:1300011014 ?= { w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # yamato
-			dynasty:1300011015 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # yi
-			dynasty:1300011016 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # aisin gioro
-			dynasty:1300011017 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # muhammad ali
-			dynasty:1300011018 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # alaouite
-			dynasty:1300011019 ?= { w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # osman
-			dynasty:1300011020 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # qajar
-			dynasty:1300011022 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # solomonic
-			dynasty:1300011023 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # chakri
-			dynasty:1300011024 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # obrenovic
-			dynasty:1300011025 ?= { w20c_royal_family = { SPLENDOR = 3 RENOWN = 60 FAMILY_PRESTIGE = 150 } } # karadjordjevic
-			dynasty:1300011026 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # hohenzollern sig
-			dynasty:1300011027 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # hashemite
-			dynasty:1300011028 ?= { w20c_royal_family = { SPLENDOR = 3 RENOWN = 60 FAMILY_PRESTIGE = 150 } } # saud
-			dynasty:1300011029 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # barakzai
-			dynasty:1300011030 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # wadiyar
-			dynasty:1300011031 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # asaf jahi
-			dynasty:1300011032 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # dogra
-			dynasty:1300011033 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # tupou
-			dynasty:1300011034 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # bolkiah
-			dynasty:1300011035 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # sisowath
-			dynasty:1300011036 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # khun lo
-			dynasty:1300011044 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # nguyen
-			dynasty:1300011045 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # yehe nara
-			dynasty:1300011046 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # teck
-			dynasty:1300011048 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # wurttemberg
-			dynasty:1300011049 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # liechtenstein
-			dynasty:1300011050 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # savoy
-			dynasty:1300011052 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # johor
-			dynasty:1300011053 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # hamidaddin
-			dynasty:1300011054 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # al busaid
-			dynasty:1300011056 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # hesse darmstadt
-			dynasty:1300011057 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # battenberg
-			dynasty:1300011058 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # schleswig holstein
-			dynasty:1300011061 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # hohenlohe langenburg
-			dynasty:1300011062 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # saxe meiningen
-			dynasty:1300011063 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # schaumburg lippe
-			dynasty:1300011064 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # waldeck
-			dynasty:1300011076 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # bourbon parma
-			dynasty:1300011078 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # wettin albertine
-			dynasty:1300011080 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # oldenburg
-			dynasty:1300011087 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # mecklenburg schwerin
-			dynasty:1300000505 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # norodom
+			dynasty:803 ?= { add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 add_dynasty_perk = kin_legacy_3 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Welf (Queen Victoria's birth house)
+			dynasty:1054 ?= { add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Wettin (Britain, Belgium, Bulgaria, Saxony)
+			dynasty:224 ?= { add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 add_dynasty_perk = kin_legacy_3 w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Oldenburg (Denmark, Norway, Greece)
+			dynasty:1300011004 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Bernadotte
+			dynasty:12476 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = warfare_legacy_3 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Hohenzollern (Prussia and Romania)
+			dynasty:664 ?= { add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 add_dynasty_perk = kin_legacy_3 add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # Habsburg
+			dynasty:416 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = erudition_legacy_3 w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Wittelsbach
+			dynasty:329 ?= { add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 add_dynasty_perk = glory_legacy_3 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Bourbon
+			dynasty:1300011009 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Braganza
+			dynasty:263 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = law_legacy_3 w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Nassau (Netherlands and Luxembourg)
+			dynasty:13016 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = guile_legacy_2 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Grimaldi
+			dynasty:100397 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = guile_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Romanov
+			dynasty:japanese_yamato ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # Imperial House of Japan
+			dynasty:korean_i_jeonju ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Yi of Jeonju
+			dynasty:1300011016 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Aisin-Gioro
+			dynasty:1300011017 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Muhammad Ali
+			dynasty:7296 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Hashimid (Mecca, Iraq, Transjordan, Morocco)
+			dynasty:7 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = warfare_legacy_3 add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # Osman
+			dynasty:1300011020 ?= { add_dynasty_perk = kin_legacy_1 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Qajar
+			dynasty:7246 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = blood_legacy_1 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Solomonic
+			dynasty:1300011023 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Chakri
+			dynasty:1300011024 ?= { add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Obrenović
+			dynasty:1300011025 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 60 FAMILY_PRESTIGE = 150 } } # Karađorđević
+			dynasty:1300011028 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 60 FAMILY_PRESTIGE = 150 } } # Al Saud
+			dynasty:1300011029 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Barakzai
+			dynasty:12326 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Wadiyar
+			dynasty:1300011031 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Asaf Jahi
+			dynasty:punjabi_dogra_dynasty ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Dogra
+			dynasty:1300011033 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Tupou
+			dynasty:1300011034 ?= { add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Bolkiah
+			dynasty:1300011035 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Oudong
+			dynasty:1300011036 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Khun Lo
+			dynasty:1300011044 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Nguyễn
+			dynasty:1300011045 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = guile_legacy_2 add_dynasty_perk = guile_legacy_3 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Yehe Nara
+			dynasty:12446 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Württemberg
+			dynasty:1300011049 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Liechtenstein
+			dynasty:240 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Savoy
+			dynasty:1300011052 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Temenggong of Johor
+			dynasty:576 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Rassid
+			dynasty:1300011054 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Al Bu Said
+			dynasty:7198 ?= { add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Hesse and Battenberg
+			dynasty:7138 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Hohenlohe
+			dynasty:12462 ?= { add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Lippe
+			dynasty:7125 ?= { add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Waldeck
+			dynasty:101893 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Mecklenburg
+			dynasty:1300031023 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Petrović-Njegoš
+			dynasty:japanese_fujiwara ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = guile_legacy_2 add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Fujiwara
+			dynasty:japanese_taira_kanmu ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Taira
+			dynasty:japanese_minamoto_uda ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Minamoto
+			dynasty:1029055 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Idrisid
+			dynasty:1300031002 ?= { add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Al Khalifa
+			dynasty:1300031007 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Wangchuck
+			dynasty:1300031018 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Al Sabah
+			dynasty:1300031036 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = guile_legacy_2 add_dynasty_perk = guile_legacy_3 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Rana
+			dynasty:1300031037 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Shah of Nepal
+			dynasty:1300031044 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Al Thani
+			dynasty:1300031074 ?= { add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Al Nahyan
+			dynasty:1300031073 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Al Qasimi
+			dynasty:1300031050 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Dan Fodio
+			dynasty:105802 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = erudition_legacy_3 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Khön of Sakya
+			dynasty:589 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Fatimid (Aga Khan)
+			dynasty:1300031016 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Al Rashid
+			dynasty:1300032178 ?= { add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Husainid of Tunis
+			dynasty:1300032197 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Gaekwad
+			dynasty:1044388 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Rathore
+			dynasty:1300032200 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Bhopal
+			dynasty:1300032206 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 100 FAMILY_PRESTIGE = 250 } } # Konbaung
+			dynasty:1300032216 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Mataram
+			dynasty:1300032188 ?= { add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Nyiginya
+			dynasty:akandyn005 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 100 FAMILY_PRESTIGE = 250 } } # Oyoko
+			dynasty:edodyn002 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 80 FAMILY_PRESTIGE = 200 } } # Benin
+			dynasty:1300032016 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = warfare_legacy_3 add_dynasty_perk = warfare_legacy_4 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 7 RENOWN = 140 FAMILY_PRESTIGE = 350 } } # Bonaparte
+			dynasty:1300032009 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = law_legacy_3 add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Rothschild
+			dynasty:1300032023 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = law_legacy_3 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Krupp
+			dynasty:1300032204 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = law_legacy_3 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Tata
+			dynasty:1300032008 ?= { add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Harmsworth
+			dynasty:1300032080 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = guile_legacy_2 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Zaharoff
+			dynasty:1300000174 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = guile_legacy_2 add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Cecil
+			dynasty:1300000394 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Churchill
+			dynasty:4041 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # FitzGerald (Lansdowne)
+			dynasty:3134 ?= { add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Stewart (FitzRoy)
+			dynasty:3128 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Campbell
+			dynasty:1300011067 ?= { add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Cavendish-Bentinck
+			dynasty:1300011065 ?= { add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Lascelles
+			dynasty:1300011060 ?= { add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Duff
+			dynasty:1300019236 ?= { add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Stanhope
+			dynasty:1300000081 ?= { add_dynasty_perk = glory_legacy_1 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Curzon
+			dynasty:1300000022 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Balfour
+			dynasty:1300011039 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Chamberlain
+			dynasty:1300000240 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Lloyd George
+			dynasty:1300032005 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Kitchener
+			dynasty:1300032173 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Baring
+			dynasty:1300000041 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Rhodes
+			dynasty:1300000072 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Lugard
+			dynasty:1300032213 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Brooke
+			dynasty:1300032194 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Smuts
+			dynasty:1300000161 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 80 FAMILY_PRESTIGE = 200 } } # Kruger
+			dynasty:1300000033 ?= { add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Bülow
+			dynasty:1300032019 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Schlieffen
+			dynasty:1300032018 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Tirpitz
+			dynasty:1300000068 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Zeppelin
+			dynasty:1300000082 ?= { add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Clemenceau
+			dynasty:1300032048 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Mannerheim
+			dynasty:1300000325 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Primo de Rivera
+			dynasty:1300000122 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Tisza
+			dynasty:1300032073 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Brătianu
+			dynasty:1300000245 ?= { add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Venizelos
+			dynasty:1300000188 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Masaryk
+			dynasty:100393 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = erudition_legacy_3 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Tolstoy
+			dynasty:705 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 100 FAMILY_PRESTIGE = 250 } } # Rurikid (Kropotkin)
+			dynasty:1300000088 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Verdi
+			dynasty:1300000178 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Kipling
+			dynasty:1300000138 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Skłodowski
+			dynasty:1300000183 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Freud
+			dynasty:1300000142 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Planck
+			dynasty:1300000168 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Pecci
+			dynasty:1300000136 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Gandhi
+			dynasty:1300011038 ?= { add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Nehru
+			dynasty:1300000357 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Tagore
+			dynasty:1300000132 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Li of Hefei
+			dynasty:1300000200 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Yuan
+			dynasty:1300011043 ?= { add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Sun
+			dynasty:1300011040 ?= { add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Soong
+			dynasty:1300000398 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Zhang of Haicheng
+			dynasty:1300000198 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Yamagata
+			dynasty:1300000105 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Itō
+			dynasty:1300032234 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Ōyama
+			dynasty:1300032233 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Ōkuma
+			dynasty:1300032240 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Shibusawa
+			dynasty:1300031078 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # MacArthur
 
-			# Sovereigns, consorts, senior heirs and other public figures
+			# Sovereigns, statesmen and other public figures
 			character:1300000190 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1600 } } # Victoria
 			character:1300000071 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1600 } } # Franz Joseph I
 			character:1300000145 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1350 } } # Meiji
@@ -78,38 +154,38 @@ w20c_royal_standing = {
 			character:1300000146 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1350 } } # Menelik II
 			character:1300000153 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Nicholas II
 			character:1300000193 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Wilhelm II
-			character:1300000043 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Christian IX of Denmark
-			character:1300000130 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Leopold II of Belgium
+			character:1300000043 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Christian IX
+			character:1300000130 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Leopold II
 			character:1300000155 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Oscar II
 			character:1300000090 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Gojong
 			character:1300000045 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Cixi
-			character:1300000404 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Carol I of Romania
-			character:1300000040 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Carlos I of Portugal
-			character:1300000080 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # George I of Greece
-			character:1300000151 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Mozaffar Ad-Din Shah Qajar
-			character:1300000403 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Guangxu Emperor
+			character:1300000404 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Carol I
+			character:1300000040 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Carlos I
+			character:1300000080 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # George I
+			character:1300000151 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Mozaffar ad-Din Qajar
+			character:1300000403 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Guangxu
 			character:1300000501 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Abdur Rahman Khan
-			character:1300000113 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Johann II of Liechtenstein
+			character:1300000113 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Johann II
 			character:1300000007 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Adolphe
 			character:1300000135 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Luitpold
 			character:1300000054 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Albert Edward, Prince of Wales
-			character:1300000502 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Sultan Hashim of Brunei
+			character:1300000502 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Hashim Jalilul Alam Aqamaddin
 			character:1300000001 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Abbas II
-			character:1300000002 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Abdelaziz of Morocco
-			character:1300000010 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Alexander I of Serbia
-			character:1300000067 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Ferdinand I of Bulgaria
+			character:1300000002 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Abdelaziz
+			character:1300000010 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Alexander I
+			character:1300000067 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Ferdinand I
 			character:1300000084 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # George Tupou II
-			character:1300000156 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Otto of Bavaria
+			character:1300000156 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Otto
 			character:1300000189 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Victor Emmanuel III
 			character:1300000194 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Wilhelmina
-			character:1300000196 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # William II of Württemberg
-			character:1300000503 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Pratap Singh of Jammu and Kashmir
+			character:1300000196 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # William II
+			character:1300000503 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Pratap Singh
 			character:1300000504 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Thành Thái
-			character:1300000505 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Norodom of Cambodia
+			character:1300000505 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Norodom
 			character:1300000009 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Albert I
 			character:1300000279 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Ibrahim of Johor
-			character:1300000317 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Maharaja Krishnaraja Wadiyar IV
-			character:1300000439 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Zakarine of Luang Prabang
+			character:1300000317 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Krishnaraja Wadiyar IV
+			character:1300000439 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Zakarine
 			character:1300000519 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Ernest Louis, Grand Duke of Hesse
 			character:1300000466 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Muhammad bin Yahya Hamid al-Din
 			character:1300000070 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Franz Ferdinand
@@ -128,136 +204,359 @@ w20c_royal_standing = {
 			character:1300000630 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Marie Henriette of Austria
 			character:1300000675 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Charlotte, Empress of Mexico
 			character:1300000687 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Mikhail Alexandrovich, Grand Duke of Russia
-			character:1300000406 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Frederik VIII of Denmark
+			character:1300000406 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Frederik VIII
 			character:1300000409 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Taishō Emperor
-			character:1300000265 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Gustaf V of Sweden
-			character:1300000415 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Ferdinand I of Romania
+			character:1300000265 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Gustaf V
+			character:1300000415 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Ferdinand I
 			character:1300000411 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Sunjong of Korea
 			character:1300000435 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Vajiravudh, Rama VI
-			character:1300000584 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Constantine I, King of the Hellenes
+			character:1300000584 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Constantine I
 			character:1300000432 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Muhammad Ali Shah Qajar
 			character:1300000412 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # William IV, Grand Duke of Luxembourg
 			character:1300000446 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Mary of Teck
 			character:1300000537 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Arthur, Duke of Connaught and Strathearn
 			character:1300000421 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Philippe, Count of Flanders
 			character:1300000014 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 550 } } # Alfonso XIII
+			character:1300000174 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # Robert Gascoyne-Cecil
+			character:1300000022 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Arthur Balfour
+			character:1300000116 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Joseph Chamberlain
+			character:1300000394 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 400 } } # Winston Churchill
+			character:1300000240 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 350 } } # David Lloyd George
+			character:1300032005 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Herbert Kitchener
+			character:1300000081 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # George Nathaniel Curzon
+			character:1300000041 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Cecil Rhodes
+			character:1300032173 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 800 } } # Evelyn Baring
+			character:1300032192 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Alfred Milner
+			character:1300032001 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 500 } } # H. H. Asquith
+			character:1300000069 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Florence Nightingale
+			character:1300000178 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Rudyard Kipling
+			character:1300000023 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Arthur Conan Doyle
+			character:1300000079 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 400 } } # George Bernard Shaw
+			character:1300000101 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 500 } } # H. G. Wells
+			character:1300000029 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 800 } } # Robert Baden-Powell
+			character:1300000161 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Paul Kruger
+			character:1300000058 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Émile Loubet
+			character:1300000082 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Georges Clemenceau
+			character:1300000016 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 500 } } # Alfred Dreyfus
+			character:1300000059 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Émile Zola
+			character:1300000120 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Jules Verne
+			character:1300000047 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Claude Monet
+			character:1300000027 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 800 } } # Auguste Rodin
+			character:1300000138 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 400 } } # Marie Curie
+			character:1300032068 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Henri Dunant
+			character:1300032080 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 300 } } # Basil Zaharoff
+			character:1300032009 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Nathan Rothschild
+			character:1300000033 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 800 } } # Bernhard von Bülow
+			character:1300032019 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Alfred von Schlieffen
+			character:1300000068 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 600 } } # Ferdinand von Zeppelin
+			character:1300032023 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 800 } } # Friedrich Alfred Krupp
+			character:1300000142 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 500 } } # Max Planck
+			character:1300000183 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 350 } } # Sigmund Freud
+			character:1300000186 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 600 } } # Theodor Herzl
+			character:1300000088 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1300 } } # Giuseppe Verdi
+			character:1300000024 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 500 } } # Arturo Toscanini
+			character:1300000062 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 500 } } # Enrico Caruso
+			character:1300000091 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 600 } } # Guglielmo Marconi
+			character:1300000077 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Gabriele D’Annunzio
+			character:1300000168 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1500 } } # Pope Leo XIII
+			character:1300032072 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Fridtjof Nansen
+			character:1300000099 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Henrik Ibsen
+			character:1300000131 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1400 } } # Leo Tolstoy
+			character:1300000019 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Anton Chekhov
+			character:1300032041 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 600 } } # Maxim Gorky
+			character:1300000050 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Dmitri Mendeleev
+			character:1300000182 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Sergei Witte
+			character:1300000191 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 250 } } # Vladimir Lenin
+			character:1300000119 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 300 } } # Józef Piłsudski
+			character:1300000103 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Ignacy Jan Paderewski
+			character:1300000188 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 350 } } # Thomas Masaryk
+			character:1300032048 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 300 } } # Carl Gustaf Mannerheim
+			character:1300000245 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 350 } } # Eleftherios Venizelos
+			character:1300000136 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 300 } } # Mahatma Gandhi
+			character:1300000357 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 500 } } # Rabindranath Tagore
+			character:1300032203 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 800 } } # Swami Vivekananda
+			character:1300032204 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Jamsetji Tata
+			character:1300032198 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 600 } } # Ganga Singh of Bikaner
+			character:1300000132 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1200 } } # Li Hongzhang
+			character:1300000200 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Yuan Shikai
+			character:1300000410 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 400 } } # Sun Yat-sen
+			character:1300032226 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 300 } } # Zhang Zuolin
+			character:1300000105 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # Itō Hirobumi
+			character:1300000198 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Yamagata Aritomo
+			character:1300000006 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 500 } } # Tōgō Heihachirō
+			character:1300032240 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Shibusawa Eiichi
+			character:1300032211 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 800 } } # Emilio Aguinaldo
+			character:1300032228 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 800 } } # Bogd Gegeen
+			character:1300031071 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Thubten Gyatso
+			character:1300032174 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 500 } } # Saad Zaghloul
+			character:1300032172 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 600 } } # Khazal ibn Jabir
+			character:1300032179 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Taytu Betul
+			character:1300032189 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 600 } } # Ranavalona III
+			character:1300032184 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 600 } } # Prempeh I
+			character:1300032194 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 500 } } # Jan Smuts
+			character:1300032193 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 800 } } # Louis Botha
+			character:1300032012 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 300 } } # Arthur Griffith
 		}
 		else_if = {
 			limit = { game_start_date = 1929.1.1 }
-			dynasty:1300011002 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Saxe-Coburg (Britain, Belgium and Bulgaria)
-			dynasty:1300011003 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Glucksburg (Denmark, Greece and Norway)
-			dynasty:1300011004 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # bernadotte
-			dynasty:1300011005 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 140 FAMILY_PRESTIGE = 350 } } # hohenzollern
-			dynasty:1300011006 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 160 FAMILY_PRESTIGE = 400 } } # Habsburg-Lorraine and Tuscany
-			dynasty:1300011007 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 120 FAMILY_PRESTIGE = 300 } } # wittelsbach
-			dynasty:1300011008 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # bourbon spain
-			dynasty:1300011009 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 120 FAMILY_PRESTIGE = 300 } } # braganza
-			dynasty:1300011010 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # orange nassau
-			dynasty:1300011011 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # nassau weilburg
-			dynasty:1300011012 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # grimaldi
-			dynasty:1300011013 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 140 FAMILY_PRESTIGE = 350 } } # romanov
-			dynasty:1300011014 ?= { w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # yamato
-			dynasty:1300011016 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 140 FAMILY_PRESTIGE = 350 } } # aisin gioro
-			dynasty:1300011017 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # muhammad ali
-			dynasty:1300011018 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # alaouite
-			dynasty:1300011020 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 80 FAMILY_PRESTIGE = 200 } } # qajar
-			dynasty:1300011021 ?= { w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # pahlavi
-			dynasty:1300011022 ?= { w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # solomonic
-			dynasty:1300011023 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # chakri
-			dynasty:1300011025 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # karadjordjevic
-			dynasty:1300011026 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # hohenzollern sig
-			dynasty:1300011027 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # hashemite
-			dynasty:1300011028 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # saud
-			dynasty:1300011029 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # barakzai
-			dynasty:1300011030 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # wadiyar
-			dynasty:1300011031 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # asaf jahi
-			dynasty:1300011032 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # dogra
-			dynasty:1300011033 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # tupou
-			dynasty:1300011034 ?= { w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # bolkiah
-			dynasty:1300011035 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # sisowath
-			dynasty:1300011036 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # khun lo
-			dynasty:1300011044 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # nguyen
-			dynasty:1300011046 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # teck
-			dynasty:1300011048 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 100 FAMILY_PRESTIGE = 250 } } # wurttemberg
-			dynasty:1300011049 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # liechtenstein
-			dynasty:1300011050 ?= { w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # savoy
-			dynasty:1300011051 ?= { w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # zogu
-			dynasty:1300011052 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # johor
-			dynasty:1300011053 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # hamidaddin
-			dynasty:1300011054 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # al busaid
-			dynasty:1300011056 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 100 FAMILY_PRESTIGE = 250 } } # hesse darmstadt
-			dynasty:1300011057 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # battenberg
-			dynasty:1300011058 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # schleswig holstein
-			dynasty:1300011061 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # hohenlohe langenburg
-			dynasty:1300011062 ?= { w20c_royal_family = { SPLENDOR = 4 RENOWN = 80 FAMILY_PRESTIGE = 200 } } # saxe meiningen
-			dynasty:1300011076 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # bourbon parma
-			dynasty:1300011078 ?= { w20c_royal_family = { SPLENDOR = 5 RENOWN = 100 FAMILY_PRESTIGE = 250 } } # wettin albertine
+			dynasty:1054 ?= { add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 add_dynasty_perk = glory_legacy_3 add_dynasty_perk = kin_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # Wettin (Britain, Belgium, Bulgaria, Saxony)
+			dynasty:224 ?= { add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 add_dynasty_perk = kin_legacy_3 w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Oldenburg (Denmark, Norway, Greece)
+			dynasty:1300011004 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Bernadotte
+			dynasty:12476 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = warfare_legacy_3 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 7 RENOWN = 140 FAMILY_PRESTIGE = 350 } } # Hohenzollern (Prussia and Romania)
+			dynasty:664 ?= { add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 add_dynasty_perk = kin_legacy_3 add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 w20c_royal_family = { SPLENDOR = 8 RENOWN = 160 FAMILY_PRESTIGE = 400 } } # Habsburg
+			dynasty:416 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = erudition_legacy_3 w20c_royal_family = { SPLENDOR = 6 RENOWN = 120 FAMILY_PRESTIGE = 300 } } # Wittelsbach
+			dynasty:329 ?= { add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 add_dynasty_perk = glory_legacy_3 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Bourbon
+			dynasty:1300011009 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 6 RENOWN = 120 FAMILY_PRESTIGE = 300 } } # Braganza
+			dynasty:263 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = law_legacy_3 w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Nassau (Netherlands and Luxembourg)
+			dynasty:13016 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = guile_legacy_2 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Grimaldi
+			dynasty:100397 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = guile_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 7 RENOWN = 140 FAMILY_PRESTIGE = 350 } } # Romanov
+			dynasty:japanese_yamato ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # Imperial House of Japan
+			dynasty:korean_i_jeonju ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 100 FAMILY_PRESTIGE = 250 } } # Yi of Jeonju
+			dynasty:1300011016 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 6 RENOWN = 120 FAMILY_PRESTIGE = 300 } } # Aisin-Gioro
+			dynasty:1300011017 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Muhammad Ali
+			dynasty:7296 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = glory_legacy_1 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Hashimid (Mecca, Iraq, Transjordan, Morocco)
+			dynasty:7 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = warfare_legacy_3 add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 8 RENOWN = 160 FAMILY_PRESTIGE = 400 } } # Osman
+			dynasty:1300011020 ?= { add_dynasty_perk = kin_legacy_1 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 80 FAMILY_PRESTIGE = 200 } } # Qajar
+			dynasty:7246 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = blood_legacy_1 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Solomonic
+			dynasty:1300011023 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Chakri
+			dynasty:1300011025 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Karađorđević
+			dynasty:1300011028 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = warfare_legacy_3 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Al Saud
+			dynasty:1300011029 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Barakzai
+			dynasty:12326 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = law_legacy_3 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Wadiyar
+			dynasty:1300011031 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = law_legacy_3 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Asaf Jahi
+			dynasty:punjabi_dogra_dynasty ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Dogra
+			dynasty:1300011033 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Tupou
+			dynasty:1300011034 ?= { add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Bolkiah
+			dynasty:1300011035 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Oudong
+			dynasty:1300011036 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Khun Lo
+			dynasty:1300011044 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Nguyễn
+			dynasty:12446 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 100 FAMILY_PRESTIGE = 250 } } # Württemberg
+			dynasty:1300011049 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Liechtenstein
+			dynasty:240 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Savoy
+			dynasty:1300011052 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Temenggong of Johor
+			dynasty:576 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Rassid
+			dynasty:1300011054 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Al Bu Said
+			dynasty:7198 ?= { add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Hesse and Battenberg
+			dynasty:7138 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Hohenlohe
+			dynasty:12462 ?= { add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 60 FAMILY_PRESTIGE = 150 } } # Lippe
+			dynasty:1300011021 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Pahlavi
+			dynasty:1300011051 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Zogu
+			dynasty:1300031023 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 80 FAMILY_PRESTIGE = 200 } } # Petrović-Njegoš
+			dynasty:japanese_fujiwara ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = guile_legacy_2 add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Fujiwara
+			dynasty:japanese_taira_kanmu ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Taira
+			dynasty:1029055 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Idrisid
+			dynasty:1300031002 ?= { add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Al Khalifa
+			dynasty:1300031007 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Wangchuck
+			dynasty:1300031018 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Al Sabah
+			dynasty:1300031036 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = guile_legacy_2 add_dynasty_perk = guile_legacy_3 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Rana
+			dynasty:1300031037 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Shah of Nepal
+			dynasty:1300031044 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Al Thani
+			dynasty:1300031074 ?= { add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Al Nahyan
+			dynasty:1300031073 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Al Qasimi
+			dynasty:105802 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = erudition_legacy_3 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Khön of Sakya
+			dynasty:589 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Fatimid (Aga Khan)
+			dynasty:1300032197 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Gaekwad
+			dynasty:1044388 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Rathore
+			dynasty:1300032200 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Bhopal
+			dynasty:1300032216 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Mataram
+			dynasty:1300032188 ?= { add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Nyiginya
+			dynasty:1300032270 ?= { add_dynasty_perk = kin_legacy_1 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Dlamini
+			dynasty:akandyn005 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 80 FAMILY_PRESTIGE = 200 } } # Oyoko
+			dynasty:1300032023 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = law_legacy_3 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Krupp
+			dynasty:1300032108 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Agnelli
+			dynasty:1300032081 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Aitken
+			dynasty:1300032080 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = guile_legacy_2 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Zaharoff
+			dynasty:1300000174 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = guile_legacy_2 add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Cecil
+			dynasty:1300000394 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = glory_legacy_1 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Churchill
+			dynasty:3134 ?= { add_dynasty_perk = glory_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Stewart (FitzRoy)
+			dynasty:1300011067 ?= { add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Cavendish-Bentinck
+			dynasty:1300011066 ?= { add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Bowes-Lyon
+			dynasty:1300011065 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Lascelles
+			dynasty:1300011060 ?= { add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Duff
+			dynasty:1300019236 ?= { add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Stanhope
+			dynasty:1300000022 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Balfour
+			dynasty:1300011039 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Chamberlain
+			dynasty:1300000373 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Baldwin
+			dynasty:1300000240 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Lloyd George
+			dynasty:1300000072 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Lugard
+			dynasty:1300032194 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Smuts
+			dynasty:1300032018 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Tirpitz
+			dynasty:1300000347 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Hindenburg
+			dynasty:1300000248 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Ludendorff
+			dynasty:1300000254 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Foch
+			dynasty:1300000294 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Joffre
+			dynasty:1300000350 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Pétain
+			dynasty:1300000082 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Clemenceau
+			dynasty:1300000119 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Piłsudski
+			dynasty:1300032048 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Mannerheim
+			dynasty:1300000338 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = glory_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Kemal
+			dynasty:1300000226 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Mussolini
+			dynasty:1300000295 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = guile_legacy_2 add_dynasty_perk = guile_legacy_3 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Jughashvili
+			dynasty:1300000311 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 60 FAMILY_PRESTIGE = 150 } } # Bronstein
+			dynasty:1300032087 ?= { add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Hitler
+			dynasty:1300000325 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Primo de Rivera
+			dynasty:1300032109 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Franco
+			dynasty:1300000328 ?= { add_dynasty_perk = warfare_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Horthy
+			dynasty:1300032097 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Starhemberg
+			dynasty:1300000245 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Venizelos
+			dynasty:1300000188 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Masaryk
+			dynasty:1300000178 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Kipling
+			dynasty:1300000207 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = erudition_legacy_3 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Einstein
+			dynasty:1300000138 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = erudition_legacy_3 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Skłodowski
+			dynasty:1300000183 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Freud
+			dynasty:1300000142 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Planck
+			dynasty:1300032107 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Pacelli
+			dynasty:1300000354 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Ratti
+			dynasty:1300000136 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Gandhi
+			dynasty:1300011038 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Nehru
+			dynasty:1300000357 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 add_dynasty_perk = erudition_legacy_3 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Tagore
+			dynasty:1300000336 ?= { add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Jinnah
+			dynasty:1300011043 ?= { add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Sun
+			dynasty:1300011040 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Soong
+			dynasty:1300000235 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Chiang
+			dynasty:1300000398 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Zhang of Haicheng
+			dynasty:1300032240 ?= { add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Shibusawa
+			dynasty:1300031079 ?= { add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Stimson
+			dynasty:1300000390 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Wang
 
-			# Sovereigns, consorts, senior heirs and other public figures
-			character:1300000259 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1500 } } # George V
+			# Sovereigns, statesmen and other public figures
+			character:1300000259 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1500 } } # Prince George, Duke of York
 			character:1300000014 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Alfonso XIII
 			character:1300000189 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Victor Emmanuel III
 			character:1300000194 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Wilhelmina
-			character:1300000208 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Albert I of Belgium
-			character:1300000236 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Christian X of Denmark
-			character:1300000265 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Gustaf V of Sweden
-			character:1300000269 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Haakon VII of Norway
-			character:1300000246 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Empress Zewditu
+			character:1300000208 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Albert I
+			character:1300000236 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Christian X
+			character:1300000265 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Gustaf V
+			character:1300000269 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Haakon VII
+			character:1300000246 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Zewditu
 			character:1300000201 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Abd al-Aziz ibn Saud
 			character:1300000274 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Hirohito
 			character:1300000377 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Tafari Makonnen
-			character:1300000252 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Faisal I of Iraq
-			character:1300000360 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Reza Shah Pahlavi
-			character:1300000256 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Fuad I of Egypt
+			character:1300000252 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Faisal I
+			character:1300000360 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Reza Pahlavi
+			character:1300000256 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Fuad I
 			character:1300000213 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Amanullah Khan
 			character:1300000330 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Mir Osman Ali Khan
-			character:1300000317 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Maharaja Krishnaraja Wadiyar IV
-			character:1300000396 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Yahya Muhammad Hamid ed-Din
-			character:1300000113 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Johann II of Liechtenstein
-			character:1300000209 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Alexander I of Yugoslavia
+			character:1300000317 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Krishnaraja Wadiyar IV
+			character:1300000396 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Yahya Muhammad Hamid al-Din
+			character:1300000113 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Johann II
+			character:1300000209 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Alexander I
 			character:1300000279 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Ibrahim of Johor
-			character:1300000446 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Mary, Queen of the United Kingdom
-			character:1300000203 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Abdullah I of Jordan
-			character:1300000206 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Ahmet Zogu
-			character:1300000229 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Boris III of Bulgaria
+			character:1300000446 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1050 } } # Mary of Teck
+			character:1300000203 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Abdullah I
+			character:1300000206 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Zog I
+			character:1300000229 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Boris III
 			character:1300000233 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Charlotte
 			character:1300000304 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Khalifa bin Harub
-			character:1300000314 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Louis II of Monaco
-			character:1300000316 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Maharaja Hari Singh
-			character:1300000334 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Mohammed V of Morocco
+			character:1300000314 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Louis II
+			character:1300000316 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Hari Singh
+			character:1300000334 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Mohammed V
 			character:1300000355 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Prajadhipok
 			character:1300000365 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Sālote Tupou III
 			character:1300000368 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Sisavang Vong
 			character:1300000369 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Sisowath Monivong
-			character:1300000560 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Edward, Prince of Wales
+			character:1300000560 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Prince Edward
 			character:1300000193 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Wilhelm II
 			character:1300000455 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Marie of Edinburgh, Queen of Romania
-			character:1300000424 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Queen Maud of Norway
+			character:1300000424 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Maud of Wales
 			character:1300000550 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Victoria Eugenie of Battenberg
 			character:1300000460 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Elena of Montenegro, Queen of Italy
-			character:1300000561 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Albert, Duke of York
+			character:1300000561 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince Albert
 			character:1300000562 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Princess Mary of the United Kingdom
-			character:1300000563 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince Henry, Duke of Gloucester
+			character:1300000563 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince Henry of the United Kingdom
 			character:1300000564 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince George of the United Kingdom
 			character:1300000606 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Alfonso, Prince of Asturias
-			character:1300000461 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Umberto II of Italy
+			character:1300000461 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Umberto II
 			character:1300000540 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Gustaf Adolf, Crown Prince of Sweden
 			character:1300000559 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Crown Prince Olav of Norway
 			character:1300000423 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Maria Cristina of Austria
 			character:1300000656 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Zita of Bourbon-Parma
-			character:1300000067 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Ferdinand I of Bulgaria
+			character:1300000067 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Ferdinand I
 			character:1300000445 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Hussein bin Ali, Sharif of Mecca
 			character:1300000431 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Ahmad Shah Qajar
-			character:1300000425 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Xuantong Emperor Puyi
+			character:1300000425 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Puyi
 			character:1300000714 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Kirill Vladimirovich, Grand Duke of Russia
 			character:1300000686 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Xenia Alexandrovna of Russia
 			character:1300000356 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince Nicholas of Romania
 			character:1300000537 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Arthur, Duke of Connaught and Strathearn
-			character:1300000324 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Michael I of Romania
-			character:1300000205 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Ahmad Tajuddin of Brunei
+			character:1300000324 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Michael I
+			character:1300000205 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Ahmad Tajuddin
 			character:1300000225 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Bảo Đại
 			character:1300000657 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Otto von Habsburg
 			character:1300000568 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Elizabeth Bowes-Lyon
+			character:1300000022 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Arthur Balfour
+			character:1300000394 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Winston Churchill
+			character:1300000240 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # David Lloyd George
+			character:1300000373 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Stanley Baldwin
+			character:1300000358 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Ramsay MacDonald
+			character:1300000339 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 600 } } # Neville Chamberlain
+			character:1300019204 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Austen Chamberlain
+			character:1300000178 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Rudyard Kipling
+			character:1300000023 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 800 } } # Arthur Conan Doyle
+			character:1300000079 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # George Bernard Shaw
+			character:1300000101 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # H. G. Wells
+			character:1300000029 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Robert Baden-Powell
+			character:1300000380 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # T. E. Lawrence
+			character:1300000290 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 800 } } # John Maynard Keynes
+			character:1300000257 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Gaston Doumergue
+			character:1300000082 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1300 } } # Georges Clemenceau
+			character:1300000359 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # Raymond Poincaré
+			character:1300000218 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Aristide Briand
+			character:1300000254 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1400 } } # Ferdinand Foch
+			character:1300000294 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # Joseph Joffre
+			character:1300000350 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # Philippe Pétain
+			character:1300000138 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Marie Curie
+			character:1300032080 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 800 } } # Basil Zaharoff
+			character:1300000347 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1400 } } # Paul von Hindenburg
+			character:1300000248 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 800 } } # Erich Ludendorff
+			character:1300000266 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Gustav Stresemann
+			character:1300032087 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 400 } } # Adolf Hitler
+			character:1300000275 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Hjalmar Schacht
+			character:1300000207 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1500 } } # Albert Einstein
+			character:1300000142 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Max Planck
+			character:1300000183 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # Sigmund Freud
+			character:1300000230 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 800 } } # Chaim Weizmann
+			character:1300000226 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1200 } } # Benito Mussolini
+			character:1300000024 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Arturo Toscanini
+			character:1300000091 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Guglielmo Marconi
+			character:1300000077 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Gabriele D’Annunzio
+			character:1300000354 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1400 } } # Pope Pius XI
+			character:1300032072 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Fridtjof Nansen
+			character:1300032041 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Maxim Gorky
+			character:1300000295 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1200 } } # Joseph Stalin
+			character:1300000311 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # Leon Trotsky
+			character:1300000326 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Mikhail Kalinin
+			character:1300032160 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 500 } } # Alexander Kerensky
+			character:1300000119 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1300 } } # Józef Piłsudski
+			character:1300000103 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # Ignacy Jan Paderewski
+			character:1300000188 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Thomas Masaryk
+			character:1300032048 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Carl Gustaf Mannerheim
+			character:1300000328 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Miklós Horthy
+			character:1300000245 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # Eleftherios Venizelos
+			character:1300000325 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Miguel Primo de Rivera
+			character:1300000157 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 800 } } # Pablo Picasso
+			character:1300000338 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1500 } } # Mustafa Kemal Pasha
+			character:1300032144 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 800 } } # İsmet İnönü
+			character:1300000136 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1500 } } # Mahatma Gandhi
+			character:1300000287 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Jawaharlal Nehru
+			character:1300000336 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Muhammad Ali Jinnah
+			character:1300000357 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1300 } } # Rabindranath Tagore
+			character:1300032198 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Ganga Singh of Bikaner
+			character:1300000235 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # Chiang Kai-shek
+			character:1300000398 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 800 } } # Zhang Xueliang
+			character:1300000370 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Soong Ching-ling
+			character:1300000371 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Soong Mei-ling
+			character:1300000320 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 300 } } # Mao Zedong
+			character:1300000006 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1300 } } # Tōgō Heihachirō
+			character:1300032240 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Shibusawa Eiichi
+			character:1300032211 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 600 } } # Emilio Aguinaldo
+			character:1300031071 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1200 } } # Thubten Gyatso
+			character:1300032263 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Omar al-Mukhtar
+			character:1300032264 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Abd el-Krim
+			character:1300032172 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 500 } } # Khazal ibn Jabir
+			character:1300032184 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prempeh I
+			character:1300032194 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Jan Smuts
+			character:1300032086 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 900 } } # Éamon de Valera
 		}
 	}
 }

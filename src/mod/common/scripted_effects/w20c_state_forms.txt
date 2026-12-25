@@ -2,102 +2,255 @@
 w20c_state_forms_effect = {
 	if = {
 		limit = { game_start_date = 1901.1.1 }
-		title:e_france.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:e_russia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_tsar } } add_realm_law_skip_effects = w20c_form_empire_tsar } }
-		title:e_italy.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:e_spain.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:e_nusantara.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:d_luxembourg.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_grand_duchy_grand_duke } } add_realm_law_skip_effects = w20c_form_grand_duchy_grand_duke } }
-		title:k_switzerland.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:k_hungary.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_regent } } add_realm_law_skip_effects = w20c_form_kingdom_regent } }
-		title:k_hellas.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:e_anatolia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_sultan } } add_realm_law_skip_effects = w20c_form_empire_sultan } }
-		title:e_carpathia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor } } add_realm_law_skip_effects = w20c_form_empire_emperor } }
-		title:k_egypt.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_khedivate_khedive } } add_realm_law_skip_effects = w20c_form_khedivate_khedive } }
-		title:k_bulgaria.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_principality_prince } } add_realm_law_skip_effects = w20c_form_principality_prince } }
-		title:d_duklja.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_principality_prince } } add_realm_law_skip_effects = w20c_form_principality_prince } }
-		title:k_krete.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_autonomous_state_high_commissioner } } add_realm_law_skip_effects = w20c_form_autonomous_state_high_commissioner } }
-		title:d_bassa.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:k_arabia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_emirate_emir } } add_realm_law_skip_effects = w20c_form_emirate_emir } }
-		title:d_w20c_kuwait.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh } }
-		title:d_w20c_qatar.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh } }
-		title:d_w20c_trucial.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdoms_sheikh } } add_realm_law_skip_effects = w20c_form_sheikhdoms_sheikh } }
-		title:d_bahrain.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh } }
-		title:d_oman.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan } } add_realm_law_skip_effects = w20c_form_sultanate_sultan } }
-		title:e_persia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_shah } } add_realm_law_skip_effects = w20c_form_empire_shah } }
-		title:k_kabulistan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_emirate_emir } } add_realm_law_skip_effects = w20c_form_emirate_emir } }
-		title:k_transoxiana.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_emirate_emir } } add_realm_law_skip_effects = w20c_form_emirate_emir } }
-		title:d_khorezm.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_khanate_khan } } add_realm_law_skip_effects = w20c_form_khanate_khan } }
-		title:k_himalaya.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:d_bumthang.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_country_penlop } } add_realm_law_skip_effects = w20c_form_country_penlop } }
-		title:e_tibet.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_country_dalai_lama } } add_realm_law_skip_effects = w20c_form_country_dalai_lama } }
-		title:h_china.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor } } add_realm_law_skip_effects = w20c_form_empire_emperor } }
-		title:e_japan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor } } add_realm_law_skip_effects = w20c_form_empire_emperor } }
-		title:e_goryeo.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor } } add_realm_law_skip_effects = w20c_form_empire_emperor } }
-		title:k_siam.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:k_lusung.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_territory_governor_general } } add_realm_law_skip_effects = w20c_form_territory_governor_general } }
-		title:k_maghreb.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan } } add_realm_law_skip_effects = w20c_form_sultanate_sultan } }
-		title:e_abyssinia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor } } add_realm_law_skip_effects = w20c_form_empire_emperor } }
-		title:k_hausaland.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_caliphate_caliph } } add_realm_law_skip_effects = w20c_form_caliphate_caliph } }
-		title:k_kanem.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_emir } } add_realm_law_skip_effects = w20c_form_sultanate_emir } }
-		title:d_wadai.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan } } add_realm_law_skip_effects = w20c_form_sultanate_sultan } }
-		title:k_darfur.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan } } add_realm_law_skip_effects = w20c_form_sultanate_sultan } }
-		title:d_tibesti.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_order_sheikh } } add_realm_law_skip_effects = w20c_form_order_sheikh } }
+		title:d_bahrain.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh_sheikha } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh_sheikha } }
+		title:d_bassa.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:d_bumthang.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_penlop_penlop } } add_realm_law_skip_effects = w20c_form_state_penlop_penlop } }
+		title:d_duklja.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_principality_prince_princess } } add_realm_law_skip_effects = w20c_form_principality_prince_princess } }
+		title:d_khorezm.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_khanate_khan_khatun } } add_realm_law_skip_effects = w20c_form_khanate_khan_khatun } }
+		title:d_luxembourg.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_grand_duchy_grand_duke_grand_duchess } } add_realm_law_skip_effects = w20c_form_grand_duchy_grand_duke_grand_duchess } }
+		title:d_oman.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
+		title:d_tibesti.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_order_sheikh_sheikha } } add_realm_law_skip_effects = w20c_form_order_sheikh_sheikha } }
+		title:d_w20c_kuwait.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh_sheikha } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh_sheikha } }
+		title:d_w20c_qatar.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh_sheikha } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh_sheikha } }
+		title:d_w20c_trucial.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikh_sheikha } } add_realm_law_skip_effects = w20c_form_sheikh_sheikha } }
+		title:d_wadai.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
+		title:e_abyssinia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor_empress } } add_realm_law_skip_effects = w20c_form_empire_emperor_empress } }
+		title:e_anatolia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultan_sultana } }
+		title:e_carpathia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_dual_monarchy_emperor_empress } } add_realm_law_skip_effects = w20c_form_dual_monarchy_emperor_empress } }
+		title:e_france.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:e_germany.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kaiser_kaiserin } } add_realm_law_skip_effects = w20c_form_kaiser_kaiserin } }
+		title:e_goryeo.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor_empress } } add_realm_law_skip_effects = w20c_form_empire_emperor_empress } }
+		title:e_italy.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:e_japan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor_empress } } add_realm_law_skip_effects = w20c_form_empire_emperor_empress } }
+		title:e_nusantara.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:e_persia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_shah_queen } } add_realm_law_skip_effects = w20c_form_empire_shah_queen } }
+		title:e_russia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_tsar_tsarina } } add_realm_law_skip_effects = w20c_form_empire_tsar_tsarina } }
+		title:e_spain.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:e_tibet.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_dalai_lama_dalai_lama } } add_realm_law_skip_effects = w20c_form_state_dalai_lama_dalai_lama } }
+		title:h_china.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor_empress } } add_realm_law_skip_effects = w20c_form_empire_emperor_empress } }
+		title:k_arabia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_emirate_emir_emira } } add_realm_law_skip_effects = w20c_form_emirate_emir_emira } }
+		title:k_bavaria.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_brunei.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
+		title:k_bulgaria.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_principality_prince_princess } } add_realm_law_skip_effects = w20c_form_principality_prince_princess } }
+		title:k_chenla.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_dacia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_darfur.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
+		title:k_denmark.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_egypt.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_khedivate_khedive_khedivah } } add_realm_law_skip_effects = w20c_form_khedivate_khedive_khedivah } }
+		title:k_hausaland.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_sultan_sultana } } add_realm_law_skip_effects = w20c_form_empire_sultan_sultana } }
+		title:k_hellas.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_himalaya.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_kabulistan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_emirate_amir_amira } } add_realm_law_skip_effects = w20c_form_emirate_amir_amira } }
+		title:k_kanem.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
+		title:k_karnata.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:k_kashmir.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:k_krete.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_autonomous_state_high_commissioner_high_commissioner } } add_realm_law_skip_effects = w20c_form_autonomous_state_high_commissioner_high_commissioner } }
+		title:k_lhomon.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_lotharingia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_lusung.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_military_governor_military_governor } } add_realm_law_skip_effects = w20c_form_military_governor_military_governor } }
+		title:k_maghreb.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_sultan_sultana } } add_realm_law_skip_effects = w20c_form_empire_sultan_sultana } }
+		title:k_norway.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_portugal.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_serbia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_siam.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_swabia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_sweden.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_switzerland.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_confederation_president_president } } add_realm_law_skip_effects = w20c_form_confederation_president_president } }
+		title:k_transoxiana.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_khanate_emir_emira } } add_realm_law_skip_effects = w20c_form_khanate_emir_emira } }
+		title:k_viet.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor_empress } } add_realm_law_skip_effects = w20c_form_empire_emperor_empress } }
+		title:d_bahrain = { set_definitive_form = no }
+		title:d_bassa = { set_definitive_form = no }
+		title:d_bumthang = { set_definitive_form = no }
+		title:d_duklja = { set_definitive_form = no }
+		title:d_khorezm = { set_definitive_form = no }
+		title:d_luxembourg = { set_definitive_form = no }
+		title:d_oman = { set_definitive_form = no }
+		title:d_tibesti = { set_definitive_form = no }
+		title:d_w20c_kuwait = { set_definitive_form = no }
+		title:d_w20c_qatar = { set_definitive_form = no }
+		title:d_w20c_trucial = { set_definitive_form = yes }
+		title:d_wadai = { set_definitive_form = no }
+		title:e_abyssinia = { set_definitive_form = no }
+		title:e_anatolia = { set_definitive_form = yes }
+		title:e_carpathia = { set_definitive_form = no }
+		title:e_france = { set_definitive_form = no }
+		title:e_germany = { set_definitive_form = yes }
+		title:e_goryeo = { set_definitive_form = no }
+		title:e_italy = { set_definitive_form = no }
+		title:e_japan = { set_definitive_form = no }
+		title:e_nusantara = { set_definitive_form = no }
+		title:e_persia = { set_definitive_form = no }
+		title:e_russia = { set_definitive_form = no }
+		title:e_spain = { set_definitive_form = no }
+		title:e_tibet = { set_definitive_form = no }
+		title:h_china = { set_definitive_form = no }
+		title:k_arabia = { set_definitive_form = no }
+		title:k_bavaria = { set_definitive_form = no }
+		title:k_brunei = { set_definitive_form = no }
+		title:k_bulgaria = { set_definitive_form = no }
+		title:k_chenla = { set_definitive_form = no }
+		title:k_dacia = { set_definitive_form = no }
+		title:k_darfur = { set_definitive_form = no }
+		title:k_denmark = { set_definitive_form = no }
+		title:k_egypt = { set_definitive_form = no }
+		title:k_hausaland = { set_definitive_form = no }
+		title:k_hellas = { set_definitive_form = no }
+		title:k_himalaya = { set_definitive_form = no }
+		title:k_kabulistan = { set_definitive_form = no }
+		title:k_kanem = { set_definitive_form = no }
+		title:k_karnata = { set_definitive_form = no }
+		title:k_kashmir = { set_definitive_form = no }
+		title:k_krete = { set_definitive_form = no }
+		title:k_lhomon = { set_definitive_form = no }
+		title:k_lotharingia = { set_definitive_form = no }
+		title:k_lusung = { set_definitive_form = yes }
+		title:k_maghreb = { set_definitive_form = no }
+		title:k_norway = { set_definitive_form = no }
+		title:k_portugal = { set_definitive_form = no }
+		title:k_serbia = { set_definitive_form = no }
+		title:k_siam = { set_definitive_form = no }
+		title:k_swabia = { set_definitive_form = no }
+		title:k_sweden = { set_definitive_form = no }
+		title:k_switzerland = { set_definitive_form = no }
+		title:k_transoxiana = { set_definitive_form = no }
+		title:k_viet = { set_definitive_form = no }
 	}
 	if = {
 		limit = { game_start_date = 1929.1.1 }
-		title:e_france.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:e_germany.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:e_russia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_soviet } } add_realm_law_skip_effects = w20c_form_soviet } }
-		title:e_italy.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:e_spain.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:e_nusantara.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:k_portugal.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:d_luxembourg.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_grand_duchy_grand_duke } } add_realm_law_skip_effects = w20c_form_grand_duchy_grand_duke } }
-		title:k_switzerland.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:d_iceland.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:k_finland.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:k_esthonia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:k_livonia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:k_lithuania.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:k_poland.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:k_bohemia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:k_austria.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:k_hungary.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_regent } } add_realm_law_skip_effects = w20c_form_kingdom_regent } }
-		title:k_hellas.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:k_albania.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:k_anatolia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:k_egypt.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:k_bulgaria.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:d_bassa.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:k_mesopotamia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:k_syria.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_head_of_state } } add_realm_law_skip_effects = w20c_form_state_head_of_state } }
-		title:d_lebanon.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:k_jerusalem.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_mandate_high_commissioner } } add_realm_law_skip_effects = w20c_form_mandate_high_commissioner } }
-		title:d_amman.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_emirate_emir } } add_realm_law_skip_effects = w20c_form_emirate_emir } }
-		title:k_arabia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:k_yemen.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_imam } } add_realm_law_skip_effects = w20c_form_kingdom_imam } }
-		title:d_w20c_asir.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_emirate_emir } } add_realm_law_skip_effects = w20c_form_emirate_emir } }
-		title:d_w20c_kuwait.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh } }
-		title:d_w20c_qatar.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh } }
-		title:d_w20c_trucial.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdoms_sheikh } } add_realm_law_skip_effects = w20c_form_sheikhdoms_sheikh } }
-		title:d_bahrain.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh } }
-		title:d_oman.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan } } add_realm_law_skip_effects = w20c_form_sultanate_sultan } }
-		title:e_persia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_shah } } add_realm_law_skip_effects = w20c_form_empire_shah } }
-		title:k_kabulistan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:k_himalaya.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:d_bumthang.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:e_tibet.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_country_dalai_lama } } add_realm_law_skip_effects = w20c_form_country_dalai_lama } }
-		title:h_china.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic } } add_realm_law_skip_effects = w20c_form_republic } }
-		title:e_mongolia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_people_s_republic_chairman } } add_realm_law_skip_effects = w20c_form_people_s_republic_chairman } }
-		title:k_tuva.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_people_s_republic_chairman } } add_realm_law_skip_effects = w20c_form_people_s_republic_chairman } }
-		title:e_japan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor } } add_realm_law_skip_effects = w20c_form_empire_emperor } }
-		title:k_siam.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom } } add_realm_law_skip_effects = w20c_form_kingdom } }
-		title:k_lusung.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_territory_governor_general } } add_realm_law_skip_effects = w20c_form_territory_governor_general } }
-		title:d_pomerelia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_free_city_president } } add_realm_law_skip_effects = w20c_form_free_city_president } }
-		title:d_w20c_saar.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_territory_chairman } } add_realm_law_skip_effects = w20c_form_territory_chairman } }
-		title:k_maghreb.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan } } add_realm_law_skip_effects = w20c_form_sultanate_sultan } }
-		title:e_abyssinia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor } } add_realm_law_skip_effects = w20c_form_empire_emperor } }
+		title:d_amman.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_emirate_amir_amira } } add_realm_law_skip_effects = w20c_form_emirate_amir_amira } }
+		title:d_bahrain.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh_sheikha } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh_sheikha } }
+		title:d_bassa.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:d_bumthang.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_kingdom_maharaja_maharani } }
+		title:d_iceland.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:d_lebanon.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:d_luxembourg.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_grand_duchy_grand_duke_grand_duchess } } add_realm_law_skip_effects = w20c_form_grand_duchy_grand_duke_grand_duchess } }
+		title:d_oman.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
+		title:d_pomerelia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_free_city_president_president } } add_realm_law_skip_effects = w20c_form_free_city_president_president } }
+		title:d_w20c_asir.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_principate_emir_emira } } add_realm_law_skip_effects = w20c_form_principate_emir_emira } }
+		title:d_w20c_kuwait.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh_sheikha } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh_sheikha } }
+		title:d_w20c_qatar.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh_sheikha } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh_sheikha } }
+		title:d_w20c_saar.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_territory_chairman_chairwoman } } add_realm_law_skip_effects = w20c_form_territory_chairman_chairwoman } }
+		title:d_w20c_trucial.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikh_sheikha } } add_realm_law_skip_effects = w20c_form_sheikh_sheikha } }
+		title:d_zanzibar.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
+		title:e_abyssinia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor_empress } } add_realm_law_skip_effects = w20c_form_empire_emperor_empress } }
+		title:e_france.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:e_germany.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:e_italy.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:e_japan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor_empress } } add_realm_law_skip_effects = w20c_form_empire_emperor_empress } }
+		title:e_mongolia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_people_s_republic_chairman_chairwoman } } add_realm_law_skip_effects = w20c_form_people_s_republic_chairman_chairwoman } }
+		title:e_nusantara.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:e_persia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_shah_queen } } add_realm_law_skip_effects = w20c_form_empire_shah_queen } }
+		title:e_russia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_chairman_chairwoman } } add_realm_law_skip_effects = w20c_form_chairman_chairwoman } }
+		title:e_spain.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:e_tibet.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_dalai_lama_dalai_lama } } add_realm_law_skip_effects = w20c_form_state_dalai_lama_dalai_lama } }
+		title:h_china.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:k_albania.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_anatolia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:k_arabia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_austria.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:k_bavaria.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_free_state_prime_minister_prime_minister } } add_realm_law_skip_effects = w20c_form_free_state_prime_minister_prime_minister } }
+		title:k_bohemia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:k_brunei.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
+		title:k_bulgaria.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_chenla.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_dacia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_denmark.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_egypt.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_esthonia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_state_head_state_head } } add_realm_law_skip_effects = w20c_form_republic_state_head_state_head } }
+		title:k_finland.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:k_hellas.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:k_himalaya.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_hungary.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_regent_regent } } add_realm_law_skip_effects = w20c_form_kingdom_regent_regent } }
+		title:k_jerusalem.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_mandated_territory_high_commissioner_high_commissioner } } add_realm_law_skip_effects = w20c_form_mandated_territory_high_commissioner_high_commissioner } }
+		title:k_kabulistan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_karnata.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:k_kashmir.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:k_lhomon.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_lithuania.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:k_livonia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:k_lotharingia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_lusung.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_governor_general_governor_general } } add_realm_law_skip_effects = w20c_form_governor_general_governor_general } }
+		title:k_maghreb.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_sultan_sultana } } add_realm_law_skip_effects = w20c_form_empire_sultan_sultana } }
+		title:k_mesopotamia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_norway.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_poland.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:k_portugal.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_president_president } } add_realm_law_skip_effects = w20c_form_republic_president_president } }
+		title:k_serbia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_siam.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_swabia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_republic_state_president_state_president } } add_realm_law_skip_effects = w20c_form_republic_state_president_state_president } }
+		title:k_sweden.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_kingdom_king_queen } } add_realm_law_skip_effects = w20c_form_kingdom_king_queen } }
+		title:k_switzerland.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_confederation_president_president } } add_realm_law_skip_effects = w20c_form_confederation_president_president } }
+		title:k_syria.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_prime_minister_prime_minister } } add_realm_law_skip_effects = w20c_form_state_prime_minister_prime_minister } }
+		title:k_tuva.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_people_s_republic_chairman_chairwoman } } add_realm_law_skip_effects = w20c_form_people_s_republic_chairman_chairwoman } }
+		title:k_viet.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_empire_emperor_empress } } add_realm_law_skip_effects = w20c_form_empire_emperor_empress } }
+		title:k_yemen.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_imamate_imam_queen } } add_realm_law_skip_effects = w20c_form_imamate_imam_queen } }
+		title:d_amman = { set_definitive_form = no }
+		title:d_bahrain = { set_definitive_form = no }
+		title:d_bassa = { set_definitive_form = no }
+		title:d_bumthang = { set_definitive_form = no }
+		title:d_iceland = { set_definitive_form = no }
+		title:d_lebanon = { set_definitive_form = no }
+		title:d_luxembourg = { set_definitive_form = no }
+		title:d_oman = { set_definitive_form = no }
+		title:d_pomerelia = { set_definitive_form = no }
+		title:d_w20c_asir = { set_definitive_form = no }
+		title:d_w20c_kuwait = { set_definitive_form = no }
+		title:d_w20c_qatar = { set_definitive_form = no }
+		title:d_w20c_saar = { set_definitive_form = no }
+		title:d_w20c_trucial = { set_definitive_form = yes }
+		title:d_zanzibar = { set_definitive_form = no }
+		title:e_abyssinia = { set_definitive_form = no }
+		title:e_france = { set_definitive_form = no }
+		title:e_germany = { set_definitive_form = no }
+		title:e_italy = { set_definitive_form = no }
+		title:e_japan = { set_definitive_form = no }
+		title:e_mongolia = { set_definitive_form = no }
+		title:e_nusantara = { set_definitive_form = no }
+		title:e_persia = { set_definitive_form = no }
+		title:e_russia = { set_definitive_form = yes }
+		title:e_spain = { set_definitive_form = no }
+		title:e_tibet = { set_definitive_form = no }
+		title:h_china = { set_definitive_form = no }
+		title:k_albania = { set_definitive_form = no }
+		title:k_anatolia = { set_definitive_form = no }
+		title:k_arabia = { set_definitive_form = no }
+		title:k_austria = { set_definitive_form = no }
+		title:k_bavaria = { set_definitive_form = no }
+		title:k_bohemia = { set_definitive_form = no }
+		title:k_brunei = { set_definitive_form = no }
+		title:k_bulgaria = { set_definitive_form = no }
+		title:k_chenla = { set_definitive_form = no }
+		title:k_dacia = { set_definitive_form = no }
+		title:k_denmark = { set_definitive_form = no }
+		title:k_egypt = { set_definitive_form = no }
+		title:k_esthonia = { set_definitive_form = no }
+		title:k_finland = { set_definitive_form = no }
+		title:k_hellas = { set_definitive_form = no }
+		title:k_himalaya = { set_definitive_form = no }
+		title:k_hungary = { set_definitive_form = no }
+		title:k_jerusalem = { set_definitive_form = no }
+		title:k_kabulistan = { set_definitive_form = no }
+		title:k_karnata = { set_definitive_form = no }
+		title:k_kashmir = { set_definitive_form = no }
+		title:k_lhomon = { set_definitive_form = no }
+		title:k_lithuania = { set_definitive_form = no }
+		title:k_livonia = { set_definitive_form = no }
+		title:k_lotharingia = { set_definitive_form = no }
+		title:k_lusung = { set_definitive_form = yes }
+		title:k_maghreb = { set_definitive_form = no }
+		title:k_mesopotamia = { set_definitive_form = no }
+		title:k_norway = { set_definitive_form = no }
+		title:k_poland = { set_definitive_form = no }
+		title:k_portugal = { set_definitive_form = no }
+		title:k_serbia = { set_definitive_form = no }
+		title:k_siam = { set_definitive_form = no }
+		title:k_swabia = { set_definitive_form = no }
+		title:k_sweden = { set_definitive_form = no }
+		title:k_switzerland = { set_definitive_form = no }
+		title:k_syria = { set_definitive_form = no }
+		title:k_tuva = { set_definitive_form = no }
+		title:k_viet = { set_definitive_form = no }
+		title:k_yemen = { set_definitive_form = no }
 	}
 	# States are named after their land, never after the ruling family.
 	every_ruler = {

@@ -28,6 +28,7 @@ PlaytestResults.txt
 Pressure.txt
 RealmSeats.csv
 RoyalStanding.txt
+Rulers.txt
 RulerSwitching.txt
 SupplyDebate.txt
 TitleSuccession.txt

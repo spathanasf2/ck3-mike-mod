@@ -13,11 +13,11 @@ Unmarked edits to the listed guides appear in the next ZIP. This index
 and new files you create here stay out of the ZIP. Comments remain in
 the shared project, including its Git history.
 
-For 0.1.35, open [the local shortcuts](../releases/Compare). Choose
+For 0.1.36, open [the local shortcuts](../releases/Compare). Choose
 **Stanley Baldwin 1929** for a quick start or **Choose a Character** for
 CK3's main menu and the normal New Game picker. Choose **1929 → Westminster**.
 Baldwin moved here from Europe Rulers 9. Both shortcuts use the same profile.
-**0.1.35 - Parliament** has a direct start for each member. The earlier
+**0.1.36 - Parliament** has a direct start for each member. The earlier
 shortcuts remain available. [Morning review](MorningReview.txt) lists
 checks that still need eyes on the screen.
 
@@ -26,13 +26,14 @@ Check [Cabinet reports](CabinetPapers.txt) under Ministry details.
 Read [the Cabinet guide](Ministers.txt) and [the 40 families](ElectorFamilies.txt).
 See commitments on **Families → Supply** or **Families → Confidence**.
 Read [the map report](MapReport.txt) for every border and dispute.
+Read [the rulers](Rulers.txt) for every family, newcomer and state name.
 Read [the government's timetable](GovernmentBusiness.txt) for Westminster.
 Try [supply and confidence](SupplyDebate.txt) as a member. See
 [using a hook](Pressure.txt) for pressure on an undecided family.
 Try [a 14-day debate](Debate.txt) with [the local hiring clause](LocalHiring.txt).
 Read [the election guide](Election.txt), [the incoming families](IncomingFamilies.txt)
 and [the Labour Cabinet](LabourMinistry.txt). The [original election proposal](ElectionResearch.txt)
-records the sources. **0.1.35 - Election** has the seven incoming starts.
+records the sources. **0.1.36 - Election** has the seven incoming starts.
 Try [the road bill](BritishPlaytest.txt), check [the roster](WestminsterRoster.txt)
 and review [the roadmap](WarMaster.txt).
 Check [the results](PlaytestResults.txt) and the [period audit](PeriodAudit.txt).
@@ -45,6 +46,7 @@ Text saved in this project can enter GitHub source backups. Keep private details
 | What to build next | [WarMaster](WarMaster.txt) starts with the roadmap. The detailed research follows. |
 | How to play and what to try | [Player guide](PlayerGuide.txt) and [British playtest](BritishPlaytest.txt) |
 | The 40 seats, grants and confidence votes | [Parliament](Parliament.txt) |
+| Families, legacies, new figures and state names | [Rulers](Rulers.txt) |
 | Family status, royal tours and four proposed perks | [Royal standing](RoyalStanding.txt) |
 | British succession and the royal families | [British royal family](BritishRoyalFamily.txt), [Habsburgs and Romanovs](HabsburgRomanovFamilies.txt) and [Title succession](TitleSuccession.txt) |
 | Borders, capitals and changing rulers | [Map changes](MapChanges.txt) and [Ruler switching](RulerSwitching.txt) |

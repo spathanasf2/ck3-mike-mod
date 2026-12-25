@@ -1,5 +1,5 @@
 ﻿THE WARS OF THE 20TH CENTURY
-Royal standing and the royal train • 0.1.18
+Royal standing and the royal train • 0.1.36
 
 Arrange a Royal Tour
 
@@ -23,80 +23,53 @@ choices. The other four proposed family features remain ideas.
 
 Royal standing at the two starts
 
-In 1901, George, Duke of York, starts with at least 700 prestige and fame
-level 2. In 1929 the same man, now George V, has at least 1,500 and level 4.
-Both starts give his dynasty level 8 splendor. The succession and the Windsor
-name change are already in the history files. Neither triggers another award.
+Every rating is in Rulers.txt, with the reason for it. The tables are in
+data/people: standing.csv for families and figures.csv for persons.
 
 How to read the numbers
 
-Splendor is the family's accumulated reputation. Spendable renown is the
-smaller reserve available to its dynasty head. Prestige belongs to a person,
-and fame represents the public standing that person has already acquired.
-These are gameplay estimates for the two opening dates. A high rating reflects
-prominence and continuity, including for controversial rulers.
+Splendor is the family's accumulated reputation, from 3 to 9 at the start.
+Level 10 remains attainable through play. Spendable renown is the smaller
+reserve available to its dynasty head. Legacies are CK3's family perks.
+Prestige belongs to a person, and fame is the public standing that person
+has already acquired. These are game judgements for the two opening dates.
+A high rating reflects prominence, including for controversial people.
 
-Selected dynasty targets                 1901                 1929
+Which family a person belongs to
+
+Houses have the family's real name. Where CK3 already has the dynasty, the
+house belongs to it: Bourbon in Spain and Parma, Habsburg, Hohenzollern in
+Berlin and Bucharest, Wettin for Saxe-Coburg and Windsor, Oldenburg for the
+crowns of Denmark, Norway and Greece, Romanov, Ottoman and others. Houses of
+one dynasty share splendor, renown and legacies.
+
+Queen Victoria is of the House of Hanover. Her children belong to
+Saxe-Coburg and Gotha, and the family becomes Windsor on 17 July 1917.
+Hohenberg, Brasov, Paley and Mountbatten are branches with their own house.
+
+Legacies at the start
+
+A family starts with the legacies it had already become known for, such as
+Kinship for the Habsburgs and Warfare for the Hohenzollerns. All of them come
+from the base game, so no expansion is needed. The dynasty head can buy more
+in the usual way, and each further one costs more.
+
+Loss of a throne reduces the opening reserve of renown, not the reputation.
+In 1929 Otto von Habsburg and Kirill Vladimirovich keep their standing
+without crowns or claims.
+
+Selected families                        1901                 1929
                                     level / renown       level / renown
-British, Belgian and Bulgarian            8 / 400              8 / 400
-Habsburg-Lorraine and Tuscany             9 / 450              8 / 160
+Wettin: Britain, Belgium, Bulgaria        8 / 400              9 / 450
+Habsburg                                  9 / 450              8 / 160
+Hohenzollern                              8 / 400              7 / 140
 Romanov                                   8 / 400              7 / 140
-Hohenzollern of Prussia                   8 / 400              7 / 140
-Yamato                                    9 / 450              9 / 450
-Solomonic                                 8 / 400              8 / 400
-Hashemite                                 5 / 250              7 / 350
-Qajar                                     5 / 250              4 /  80
-Pahlavi                                    —                   3 / 150
+House of Japan                            9 / 450              9 / 450
+Al Saud                                   3 /  60              5 / 250
+Rothschild                                6 / 300                 -
 
-A dash means no custom family adjustment. Levels 3 and 4 represent newer
-or less prominent lines. Levels 5 and 6 reflect established royal and
-princely families. Long dynastic reach, multiple crowns or an enduring
-imperial tradition can put a line at 7 to 9. Level 10 remains attainable
-through play. The new Albanian and Persian crowns have lower family
-ratings than their rulers' personal prominence might suggest.
-
-Loss of the throne reduces the opening reserve more sharply than historical
-reputation. In 1929, Otto von Habsburg and Kirill Vladimirovich retain
-standing without receiving crowns or new claims. Wilhelm Miklas and Mikhail
-Kalinin receive no imperial family adjustments. Starting in 1901 leaves
-later outcomes to play. There is no automatic reduction in 1929.
-
-Selected personal minimums                  Prestige       Fame
-1901  Victoria and Franz Joseph I               1,600          4
-      Nicholas II                              1,200          3
-      Albert Edward, Prince of Wales           1,000          3
-      Franz Ferdinand                            700          2
-      Alfonso XIII, age 14                        550          1
-1929  George V                                 1,500          4
-      Alfonso XIII                             1,200          3
-      Edward, Prince of Wales                    900          2
-      Kirill Vladimirovich                       700          2
-      Otto von Habsburg                          500          1
-
-Implementation and balance
-
-The 1901 start covers 55 dynasties and 71 individually rated people.
-The 1929 start covers 48 dynasties and 64 individuals. In each start 34
-royal cards show the corresponding dynasty level. Every living member of
-a listed dynasty gets a prestige minimum of 50 per splendor level, half
-the game's birth allowance at that level. The higher of that amount and
-any individual minimum applies. A young relative like Elizabeth of York
-gets the family minimum without an adult fame award.
-
-CK3 pools renown across houses in a dynasty. Victoria's British Hanover
-house, the British Saxe-Coburg and Windsor houses and the Belgian and
-Bulgarian branches share one reserve under the existing family model.
-The Danish, Greek and Norwegian branches likewise share their own pool.
-The model preserves each house name. Marriage alone does not transfer a
-spouse's birth family into a royal dynasty. The Hohenberg, Brasov and
-Paley lines stay distinct from the imperial dynasties.
-
-The game-start action raises low balances to the listed amounts once.
-Higher starting balances stand. Most reserves are 50 renown per splendor
-level, reduced to 20 per level for selected displaced lines. CK3 1.21.2
-sets the first legacy price at 250 and the next at 750 before modifiers.
-The largest reserve of 450 allows a first choice if the dynasty has no
-perks yet. The mod grants no perks, repeated income or refunds. Existing
+The game-start action raises low balances once. Higher ones stand. Every
+living member gets a prestige minimum of 50 per splendor level. Existing
 saves do not get this setup.
 
 Four ideas for future dynasty legacies

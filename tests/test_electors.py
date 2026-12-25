@@ -27,20 +27,21 @@ class ElectorFamilies(unittest.TestCase):
         self.assertEqual(scalar(self.people["1300019235"], "father"), "1300000174")
 
     def test_separate_families(self):
+        # Every seat is a house. The Chamberlain brothers share a dynasty.
         houses = dict(definitions(MOD / "common/dynasty_houses"))
-        dynasties = dict(definitions(MOD / "common/dynasties"))
-        used = set()
+        used, dynasties = set(), defaultdict(list)
         for row in self.members:
             house = scalar(self.people[row["character_id"]], "dynasty_house")
-            dynasty = scalar(houses[house], "dynasty")
-            self.assertIn(dynasty, dynasties)
-            self.assertNotIn(dynasty, used, row["name"])
-            used.add(dynasty)
+            self.assertNotIn(house, used, row["name"])
+            used.add(house)
+            dynasties[scalar(houses[house], "dynasty")].append(row["name"])
+        self.assertEqual([v for v in dynasties.values() if len(v) > 1],
+                         [["Neville Chamberlain", "Austen Chamberlain"]])
 
-    def test_new_dynasties_have_distinct_arms(self):
-        dynasties = dict(blocks(read(MOD / "common/dynasties/02_w20c_electors.txt")))
+    def test_new_families_have_distinct_arms(self):
         arms = list(blocks(read(MOD / "common/coat_of_arms/coat_of_arms/92_w20c_electors.txt")))
-        self.assertCountEqual([key for key, _ in arms], dynasties.keys())
+        self.assertCountEqual([key for key, _ in arms],
+                              [r["character_id"] for r in self.members if r["character_id"].startswith("13000192")])
         symbols = set()
         for key, body in arms:
             with self.subTest(dynasty=key):
@@ -73,12 +74,10 @@ class ElectorFamilies(unittest.TestCase):
                 self.assertIn("noble_family_succession_law", dict(blocks(entry))["succession_laws"])
 
     def test_new_family_labels(self):
-        labels = read(MOD / "localization/english/02_w20c_electors_l_english.yml")
-        entries = re.findall(r'(?m)^\s+(\w+):0 "([^"]+)"$', labels)
-        expected = {}
+        labels = dict(re.findall(r'(?m)^ (\w+):0 "([^"]*)"$', read(MOD / "localization/english/w20c_houses_l_english.yml")))
         for row in self.members:
             if row["character_id"].startswith("13000192"):
                 suffix = "w20c_westminster_" + row["seat"]
-                expected["dynn_" + suffix] = "Dynasty of " + row["name"]
-                expected["house_" + suffix] = expected["c_nf_" + suffix] = "House of " + row["name"]
-        self.assertCountEqual(entries, expected.items())
+                family = labels["house_" + suffix]
+                self.assertEqual(labels["c_nf_" + suffix], family + " Family")
+                self.assertNotRegex(family, r"House of|,|\(")

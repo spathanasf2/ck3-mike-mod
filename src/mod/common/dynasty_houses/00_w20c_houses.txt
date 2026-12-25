@@ -1,21 +1,6 @@
-﻿house_w20c_1901_001 = {
-	name = "house_w20c_1901_001"
-	dynasty = 1300000001
-}
-
-house_w20c_1901_002 = {
-	name = "house_w20c_1901_002"
-	dynasty = 1300000002
-}
-
-house_w20c_1901_003 = {
+﻿house_w20c_1901_003 = {
 	name = "house_w20c_1901_003"
 	dynasty = 1300000003
-}
-
-house_w20c_1901_004 = {
-	name = "house_w20c_1901_004"
-	dynasty = 1300000004
 }
 
 house_w20c_1901_005 = {
@@ -25,27 +10,12 @@ house_w20c_1901_005 = {
 
 house_w20c_1901_006 = {
 	name = "house_w20c_1901_006"
-	dynasty = 1300000006
-}
-
-house_w20c_1901_007 = {
-	name = "house_w20c_1901_007"
-	dynasty = 1300000007
+	dynasty = japanese_taira_kanmu
 }
 
 house_w20c_1901_008 = {
 	name = "house_w20c_1901_008"
-	dynasty = 1300000008
-}
-
-house_w20c_1901_009 = {
-	name = "house_w20c_1901_009"
-	dynasty = 1300000009
-}
-
-house_w20c_1901_010 = {
-	name = "house_w20c_1901_010"
-	dynasty = 1300000010
+	dynasty = 589
 }
 
 house_w20c_1901_011 = {
@@ -61,11 +31,6 @@ house_w20c_1901_012 = {
 house_w20c_1901_013 = {
 	name = "house_w20c_1901_013"
 	dynasty = 1300000013
-}
-
-house_w20c_1901_014 = {
-	name = "house_w20c_1901_014"
-	dynasty = 1300000014
 }
 
 house_w20c_1901_015 = {
@@ -193,11 +158,6 @@ house_w20c_1901_039 = {
 	dynasty = 1300000039
 }
 
-house_w20c_1901_040 = {
-	name = "house_w20c_1901_040"
-	dynasty = 1300000040
-}
-
 house_w20c_1901_041 = {
 	name = "house_w20c_1901_041"
 	dynasty = 1300000041
@@ -206,21 +166,6 @@ house_w20c_1901_041 = {
 house_w20c_1901_042 = {
 	name = "house_w20c_1901_042"
 	dynasty = 1300000042
-}
-
-house_w20c_1901_043 = {
-	name = "house_w20c_1901_043"
-	dynasty = 1300000043
-}
-
-house_w20c_1901_044 = {
-	name = "house_w20c_1901_044"
-	dynasty = 1300000044
-}
-
-house_w20c_1901_045 = {
-	name = "house_w20c_1901_045"
-	dynasty = 1300000045
 }
 
 house_w20c_1901_046 = {
@@ -265,7 +210,7 @@ house_w20c_1901_053 = {
 
 house_w20c_1901_054 = {
 	name = "house_w20c_1901_054"
-	dynasty = 1300000054
+	dynasty = 1054
 }
 
 house_w20c_1901_055 = {
@@ -300,7 +245,7 @@ house_w20c_1901_060 = {
 
 house_w20c_1901_061 = {
 	name = "house_w20c_1901_061"
-	dynasty = 1300000061
+	dynasty = japanese_fujiwara
 }
 
 house_w20c_1901_062 = {
@@ -328,11 +273,6 @@ house_w20c_1901_066 = {
 	dynasty = 1300000066
 }
 
-house_w20c_1901_067 = {
-	name = "house_w20c_1901_067"
-	dynasty = 1300000067
-}
-
 house_w20c_1901_068 = {
 	name = "house_w20c_1901_068"
 	dynasty = 1300000068
@@ -341,16 +281,6 @@ house_w20c_1901_068 = {
 house_w20c_1901_069 = {
 	name = "house_w20c_1901_069"
 	dynasty = 1300000069
-}
-
-house_w20c_1901_070 = {
-	name = "house_w20c_1901_070"
-	dynasty = 1300000070
-}
-
-house_w20c_1901_071 = {
-	name = "house_w20c_1901_071"
-	dynasty = 1300000071
 }
 
 house_w20c_1901_072 = {
@@ -393,11 +323,6 @@ house_w20c_1901_079 = {
 	dynasty = 1300000079
 }
 
-house_w20c_1901_080 = {
-	name = "house_w20c_1901_080"
-	dynasty = 1300000080
-}
-
 house_w20c_1901_081 = {
 	name = "house_w20c_1901_081"
 	dynasty = 1300000081
@@ -411,11 +336,6 @@ house_w20c_1901_082 = {
 house_w20c_1901_083 = {
 	name = "house_w20c_1901_083"
 	dynasty = 1300000083
-}
-
-house_w20c_1901_084 = {
-	name = "house_w20c_1901_084"
-	dynasty = 1300000084
 }
 
 house_w20c_1901_085 = {
@@ -441,11 +361,6 @@ house_w20c_1901_088 = {
 house_w20c_1901_089 = {
 	name = "house_w20c_1901_089"
 	dynasty = 1300000089
-}
-
-house_w20c_1901_090 = {
-	name = "house_w20c_1901_090"
-	dynasty = 1300000090
 }
 
 house_w20c_1901_091 = {
@@ -558,11 +473,6 @@ house_w20c_1901_112 = {
 	dynasty = 1300000112
 }
 
-house_w20c_1901_113 = {
-	name = "house_w20c_1901_113"
-	dynasty = 1300000113
-}
-
 house_w20c_1901_114 = {
 	name = "house_w20c_1901_114"
 	dynasty = 1300000114
@@ -571,11 +481,6 @@ house_w20c_1901_114 = {
 house_w20c_1901_115 = {
 	name = "house_w20c_1901_115"
 	dynasty = 1300000115
-}
-
-house_w20c_1901_116 = {
-	name = "house_w20c_1901_116"
-	dynasty = 1300000116
 }
 
 house_w20c_1901_117 = {
@@ -620,7 +525,7 @@ house_w20c_1901_124 = {
 
 house_w20c_1901_125 = {
 	name = "house_w20c_1901_125"
-	dynasty = 1300000125
+	dynasty = japanese_oe
 }
 
 house_w20c_1901_126 = {
@@ -643,14 +548,9 @@ house_w20c_1901_129 = {
 	dynasty = 1300000129
 }
 
-house_w20c_1901_130 = {
-	name = "house_w20c_1901_130"
-	dynasty = 1300000130
-}
-
 house_w20c_1901_131 = {
 	name = "house_w20c_1901_131"
-	dynasty = 1300000131
+	dynasty = 100393
 }
 
 house_w20c_1901_132 = {
@@ -666,11 +566,6 @@ house_w20c_1901_133 = {
 house_w20c_1901_134 = {
 	name = "house_w20c_1901_134"
 	dynasty = 1300000134
-}
-
-house_w20c_1901_135 = {
-	name = "house_w20c_1901_135"
-	dynasty = 1300000135
 }
 
 house_w20c_1901_136 = {
@@ -718,16 +613,6 @@ house_w20c_1901_144 = {
 	dynasty = 1300000144
 }
 
-house_w20c_1901_145 = {
-	name = "house_w20c_1901_145"
-	dynasty = 1300000145
-}
-
-house_w20c_1901_146 = {
-	name = "house_w20c_1901_146"
-	dynasty = 1300000146
-}
-
 house_w20c_1901_147 = {
 	name = "house_w20c_1901_147"
 	dynasty = 1300000147
@@ -748,34 +633,14 @@ house_w20c_1901_150 = {
 	dynasty = 1300000150
 }
 
-house_w20c_1901_151 = {
-	name = "house_w20c_1901_151"
-	dynasty = 1300000151
-}
-
 house_w20c_1901_152 = {
 	name = "house_w20c_1901_152"
 	dynasty = 1300000152
 }
 
-house_w20c_1901_153 = {
-	name = "house_w20c_1901_153"
-	dynasty = 1300000153
-}
-
 house_w20c_1901_154 = {
 	name = "house_w20c_1901_154"
 	dynasty = 1300000154
-}
-
-house_w20c_1901_155 = {
-	name = "house_w20c_1901_155"
-	dynasty = 1300000155
-}
-
-house_w20c_1901_156 = {
-	name = "house_w20c_1901_156"
-	dynasty = 1300000156
 }
 
 house_w20c_1901_157 = {
@@ -841,11 +706,6 @@ house_w20c_1901_168 = {
 house_w20c_1901_169 = {
 	name = "house_w20c_1901_169"
 	dynasty = 1300000169
-}
-
-house_w20c_1901_170 = {
-	name = "house_w20c_1901_170"
-	dynasty = 1300000170
 }
 
 house_w20c_1901_171 = {
@@ -938,16 +798,6 @@ house_w20c_1901_188 = {
 	dynasty = 1300000188
 }
 
-house_w20c_1901_189 = {
-	name = "house_w20c_1901_189"
-	dynasty = 1300000189
-}
-
-house_w20c_1901_190 = {
-	name = "house_w20c_1901_190"
-	dynasty = 1300000190
-}
-
 house_w20c_1901_191 = {
 	name = "house_w20c_1901_191"
 	dynasty = 1300000191
@@ -958,24 +808,9 @@ house_w20c_1901_192 = {
 	dynasty = 1300000192
 }
 
-house_w20c_1901_193 = {
-	name = "house_w20c_1901_193"
-	dynasty = 1300000193
-}
-
-house_w20c_1901_194 = {
-	name = "house_w20c_1901_194"
-	dynasty = 1300000194
-}
-
 house_w20c_1901_195 = {
 	name = "house_w20c_1901_195"
 	dynasty = 1300000195
-}
-
-house_w20c_1901_196 = {
-	name = "house_w20c_1901_196"
-	dynasty = 1300000196
 }
 
 house_w20c_1901_197 = {
@@ -998,19 +833,9 @@ house_w20c_1901_200 = {
 	dynasty = 1300000200
 }
 
-house_w20c_1929_001 = {
-	name = "house_w20c_1929_001"
-	dynasty = 1300000201
-}
-
 house_w20c_1929_002 = {
 	name = "house_w20c_1929_002"
 	dynasty = 1300000202
-}
-
-house_w20c_1929_003 = {
-	name = "house_w20c_1929_003"
-	dynasty = 1300000203
 }
 
 house_w20c_1929_004 = {
@@ -1018,29 +843,9 @@ house_w20c_1929_004 = {
 	dynasty = 1300000204
 }
 
-house_w20c_1929_005 = {
-	name = "house_w20c_1929_005"
-	dynasty = 1300000205
-}
-
-house_w20c_1929_006 = {
-	name = "house_w20c_1929_006"
-	dynasty = 1300000206
-}
-
 house_w20c_1929_007 = {
 	name = "house_w20c_1929_007"
 	dynasty = 1300000207
-}
-
-house_w20c_1929_008 = {
-	name = "house_w20c_1929_008"
-	dynasty = 1300000208
-}
-
-house_w20c_1929_009 = {
-	name = "house_w20c_1929_009"
-	dynasty = 1300000209
 }
 
 house_w20c_1929_010 = {
@@ -1051,11 +856,6 @@ house_w20c_1929_010 = {
 house_w20c_1929_012 = {
 	name = "house_w20c_1929_012"
 	dynasty = 1300000212
-}
-
-house_w20c_1929_013 = {
-	name = "house_w20c_1929_013"
-	dynasty = 1300000213
 }
 
 house_w20c_1929_014 = {
@@ -1113,11 +913,6 @@ house_w20c_1929_024 = {
 	dynasty = 1300000224
 }
 
-house_w20c_1929_025 = {
-	name = "house_w20c_1929_025"
-	dynasty = 1300000225
-}
-
 house_w20c_1929_026 = {
 	name = "house_w20c_1929_026"
 	dynasty = 1300000226
@@ -1131,11 +926,6 @@ house_w20c_1929_027 = {
 house_w20c_1929_028 = {
 	name = "house_w20c_1929_028"
 	dynasty = 1300000228
-}
-
-house_w20c_1929_029 = {
-	name = "house_w20c_1929_029"
-	dynasty = 1300000229
 }
 
 house_w20c_1929_030 = {
@@ -1153,11 +943,6 @@ house_w20c_1929_032 = {
 	dynasty = 1300000232
 }
 
-house_w20c_1929_033 = {
-	name = "house_w20c_1929_033"
-	dynasty = 1300000233
-}
-
 house_w20c_1929_034 = {
 	name = "house_w20c_1929_034"
 	dynasty = 1300000234
@@ -1166,11 +951,6 @@ house_w20c_1929_034 = {
 house_w20c_1929_035 = {
 	name = "house_w20c_1929_035"
 	dynasty = 1300000235
-}
-
-house_w20c_1929_036 = {
-	name = "house_w20c_1929_036"
-	dynasty = 1300000236
 }
 
 house_w20c_1929_037 = {
@@ -1218,11 +998,6 @@ house_w20c_1929_045 = {
 	dynasty = 1300000245
 }
 
-house_w20c_1929_046 = {
-	name = "house_w20c_1929_046"
-	dynasty = 1300000246
-}
-
 house_w20c_1929_047 = {
 	name = "house_w20c_1929_047"
 	dynasty = 1300000247
@@ -1248,11 +1023,6 @@ house_w20c_1929_051 = {
 	dynasty = 1300000251
 }
 
-house_w20c_1929_052 = {
-	name = "house_w20c_1929_052"
-	dynasty = 1300000252
-}
-
 house_w20c_1929_053 = {
 	name = "house_w20c_1929_053"
 	dynasty = 1300000253
@@ -1268,11 +1038,6 @@ house_w20c_1929_055 = {
 	dynasty = 1300000255
 }
 
-house_w20c_1929_056 = {
-	name = "house_w20c_1929_056"
-	dynasty = 1300000256
-}
-
 house_w20c_1929_057 = {
 	name = "house_w20c_1929_057"
 	dynasty = 1300000257
@@ -1281,11 +1046,6 @@ house_w20c_1929_057 = {
 house_w20c_1929_058 = {
 	name = "house_w20c_1929_058"
 	dynasty = 1300000258
-}
-
-house_w20c_1929_059 = {
-	name = "house_w20c_1929_059"
-	dynasty = 1300000259
 }
 
 house_w20c_1929_060 = {
@@ -1313,11 +1073,6 @@ house_w20c_1929_064 = {
 	dynasty = 1300000264
 }
 
-house_w20c_1929_065 = {
-	name = "house_w20c_1929_065"
-	dynasty = 1300000265
-}
-
 house_w20c_1929_066 = {
 	name = "house_w20c_1929_066"
 	dynasty = 1300000266
@@ -1331,11 +1086,6 @@ house_w20c_1929_067 = {
 house_w20c_1929_068 = {
 	name = "house_w20c_1929_068"
 	dynasty = 1300000268
-}
-
-house_w20c_1929_069 = {
-	name = "house_w20c_1929_069"
-	dynasty = 1300000269
 }
 
 house_w20c_1929_070 = {
@@ -1358,11 +1108,6 @@ house_w20c_1929_073 = {
 	dynasty = 1300000273
 }
 
-house_w20c_1929_074 = {
-	name = "house_w20c_1929_074"
-	dynasty = 1300000274
-}
-
 house_w20c_1929_075 = {
 	name = "house_w20c_1929_075"
 	dynasty = 1300000275
@@ -1381,11 +1126,6 @@ house_w20c_1929_077 = {
 house_w20c_1929_078 = {
 	name = "house_w20c_1929_078"
 	dynasty = 1300000278
-}
-
-house_w20c_1929_079 = {
-	name = "house_w20c_1929_079"
-	dynasty = 1300000279
 }
 
 house_w20c_1929_080 = {
@@ -1416,11 +1156,6 @@ house_w20c_1929_084 = {
 house_w20c_1929_086 = {
 	name = "house_w20c_1929_086"
 	dynasty = 1300000286
-}
-
-house_w20c_1929_087 = {
-	name = "house_w20c_1929_087"
-	dynasty = 1300000287
 }
 
 house_w20c_1929_088 = {
@@ -1493,11 +1228,6 @@ house_w20c_1929_103 = {
 	dynasty = 1300000303
 }
 
-house_w20c_1929_104 = {
-	name = "house_w20c_1929_104"
-	dynasty = 1300000304
-}
-
 house_w20c_1929_105 = {
 	name = "house_w20c_1929_105"
 	dynasty = 1300000305
@@ -1505,7 +1235,7 @@ house_w20c_1929_105 = {
 
 house_w20c_1929_106 = {
 	name = "house_w20c_1929_106"
-	dynasty = 1300000306
+	dynasty = korean_gim_silla
 }
 
 house_w20c_1929_107 = {
@@ -1543,24 +1273,9 @@ house_w20c_1929_113 = {
 	dynasty = 1300000313
 }
 
-house_w20c_1929_114 = {
-	name = "house_w20c_1929_114"
-	dynasty = 1300000314
-}
-
 house_w20c_1929_115 = {
 	name = "house_w20c_1929_115"
 	dynasty = 1300000315
-}
-
-house_w20c_1929_116 = {
-	name = "house_w20c_1929_116"
-	dynasty = 1300000316
-}
-
-house_w20c_1929_117 = {
-	name = "house_w20c_1929_117"
-	dynasty = 1300000317
 }
 
 house_w20c_1929_119 = {
@@ -1576,11 +1291,6 @@ house_w20c_1929_120 = {
 house_w20c_1929_123 = {
 	name = "house_w20c_1929_123"
 	dynasty = 1300000323
-}
-
-house_w20c_1929_124 = {
-	name = "house_w20c_1929_124"
-	dynasty = 1300000324
 }
 
 house_w20c_1929_125 = {
@@ -1608,11 +1318,6 @@ house_w20c_1929_129 = {
 	dynasty = 1300000329
 }
 
-house_w20c_1929_130 = {
-	name = "house_w20c_1929_130"
-	dynasty = 1300000330
-}
-
 house_w20c_1929_131 = {
 	name = "house_w20c_1929_131"
 	dynasty = 1300000331
@@ -1628,16 +1333,6 @@ house_w20c_1929_133 = {
 	dynasty = 1300000333
 }
 
-house_w20c_1929_134 = {
-	name = "house_w20c_1929_134"
-	dynasty = 1300000334
-}
-
-house_w20c_1929_135 = {
-	name = "house_w20c_1929_135"
-	dynasty = 1300000335
-}
-
 house_w20c_1929_136 = {
 	name = "house_w20c_1929_136"
 	dynasty = 1300000336
@@ -1651,11 +1346,6 @@ house_w20c_1929_137 = {
 house_w20c_1929_138 = {
 	name = "house_w20c_1929_138"
 	dynasty = 1300000338
-}
-
-house_w20c_1929_139 = {
-	name = "house_w20c_1929_139"
-	dynasty = 1300000339
 }
 
 house_w20c_1929_140 = {
@@ -1723,16 +1413,6 @@ house_w20c_1929_154 = {
 	dynasty = 1300000354
 }
 
-house_w20c_1929_155 = {
-	name = "house_w20c_1929_155"
-	dynasty = 1300000355
-}
-
-house_w20c_1929_156 = {
-	name = "house_w20c_1929_156"
-	dynasty = 1300000356
-}
-
 house_w20c_1929_157 = {
 	name = "house_w20c_1929_157"
 	dynasty = 1300000357
@@ -1741,16 +1421,6 @@ house_w20c_1929_157 = {
 house_w20c_1929_158 = {
 	name = "house_w20c_1929_158"
 	dynasty = 1300000358
-}
-
-house_w20c_1929_159 = {
-	name = "house_w20c_1929_159"
-	dynasty = 1300000359
-}
-
-house_w20c_1929_160 = {
-	name = "house_w20c_1929_160"
-	dynasty = 1300000360
 }
 
 house_w20c_1929_161 = {
@@ -1765,37 +1435,12 @@ house_w20c_1929_163 = {
 
 house_w20c_1929_164 = {
 	name = "house_w20c_1929_164"
-	dynasty = 1300000364
-}
-
-house_w20c_1929_165 = {
-	name = "house_w20c_1929_165"
-	dynasty = 1300000365
+	dynasty = japanese_fujiwara
 }
 
 house_w20c_1929_166 = {
 	name = "house_w20c_1929_166"
 	dynasty = 1300000366
-}
-
-house_w20c_1929_168 = {
-	name = "house_w20c_1929_168"
-	dynasty = 1300000368
-}
-
-house_w20c_1929_169 = {
-	name = "house_w20c_1929_169"
-	dynasty = 1300000369
-}
-
-house_w20c_1929_170 = {
-	name = "house_w20c_1929_170"
-	dynasty = 1300000370
-}
-
-house_w20c_1929_171 = {
-	name = "house_w20c_1929_171"
-	dynasty = 1300000371
 }
 
 house_w20c_1929_172 = {
@@ -1821,11 +1466,6 @@ house_w20c_1929_175 = {
 house_w20c_1929_176 = {
 	name = "house_w20c_1929_176"
 	dynasty = 1300000376
-}
-
-house_w20c_1929_177 = {
-	name = "house_w20c_1929_177"
-	dynasty = 1300000377
 }
 
 house_w20c_1929_178 = {
@@ -1856,11 +1496,6 @@ house_w20c_1929_182 = {
 house_w20c_1929_184 = {
 	name = "house_w20c_1929_184"
 	dynasty = 1300000384
-}
-
-house_w20c_1929_185 = {
-	name = "house_w20c_1929_185"
-	dynasty = 1300000385
 }
 
 house_w20c_1929_186 = {
@@ -1908,11 +1543,6 @@ house_w20c_1929_195 = {
 	dynasty = 1300000395
 }
 
-house_w20c_1929_196 = {
-	name = "house_w20c_1929_196"
-	dynasty = 1300000396
-}
-
 house_w20c_1929_197 = {
 	name = "house_w20c_1929_197"
 	dynasty = 1300000397
@@ -1925,7 +1555,7 @@ house_w20c_1929_198 = {
 
 house_w20c_1929_199 = {
 	name = "house_w20c_1929_199"
-	dynasty = 1300000399
+	dynasty = 1300000315
 }
 
 house_w20c_1929_200 = {
@@ -1933,39 +1563,34 @@ house_w20c_1929_200 = {
 	dynasty = 1300000400
 }
 
-house_w20c_hanover = {
-	name = "house_w20c_hanover"
-	dynasty = 1300011001
-}
-
 house_w20c_scg_british = {
 	name = "house_w20c_scg_british"
-	dynasty = 1300011002
+	dynasty = 1054
 }
 
 house_w20c_scg_belgian = {
 	name = "house_w20c_scg_belgian"
-	dynasty = 1300011002
+	dynasty = 1054
 }
 
 house_w20c_scg_bulgarian = {
 	name = "house_w20c_scg_bulgarian"
-	dynasty = 1300011002
+	dynasty = 1054
 }
 
 house_w20c_glucksburg_danish = {
 	name = "house_w20c_glucksburg_danish"
-	dynasty = 1300011003
+	dynasty = 224
 }
 
 house_w20c_glucksburg_greek = {
 	name = "house_w20c_glucksburg_greek"
-	dynasty = 1300011003
+	dynasty = 224
 }
 
 house_w20c_glucksburg_norwegian = {
 	name = "house_w20c_glucksburg_norwegian"
-	dynasty = 1300011003
+	dynasty = 224
 }
 
 house_w20c_bernadotte = {
@@ -1975,22 +1600,22 @@ house_w20c_bernadotte = {
 
 house_w20c_hohenzollern = {
 	name = "house_w20c_hohenzollern"
-	dynasty = 1300011005
+	dynasty = 12476
 }
 
 house_w20c_habsburg_lorraine = {
 	name = "house_w20c_habsburg_lorraine"
-	dynasty = 1300011006
+	dynasty = 664
 }
 
 house_w20c_wittelsbach = {
 	name = "house_w20c_wittelsbach"
-	dynasty = 1300011007
+	dynasty = 416
 }
 
 house_w20c_bourbon_spain = {
 	name = "house_w20c_bourbon_spain"
-	dynasty = 1300011008
+	dynasty = 329
 }
 
 house_w20c_braganza = {
@@ -2000,32 +1625,32 @@ house_w20c_braganza = {
 
 house_w20c_orange_nassau = {
 	name = "house_w20c_orange_nassau"
-	dynasty = 1300011010
+	dynasty = 263
 }
 
 house_w20c_nassau_weilburg = {
 	name = "house_w20c_nassau_weilburg"
-	dynasty = 1300011011
+	dynasty = 263
 }
 
 house_w20c_grimaldi = {
 	name = "house_w20c_grimaldi"
-	dynasty = 1300011012
+	dynasty = 13016
 }
 
 house_w20c_romanov = {
 	name = "house_w20c_romanov"
-	dynasty = 1300011013
+	dynasty = 100397
 }
 
 house_w20c_yamato = {
 	name = "house_w20c_yamato"
-	dynasty = 1300011014
+	dynasty = japanese_yamato
 }
 
 house_w20c_yi = {
 	name = "house_w20c_yi"
-	dynasty = 1300011015
+	dynasty = korean_i_jeonju
 }
 
 house_w20c_aisin_gioro = {
@@ -2040,12 +1665,12 @@ house_w20c_muhammad_ali = {
 
 house_w20c_alaouite = {
 	name = "house_w20c_alaouite"
-	dynasty = 1300011018
+	dynasty = 7296
 }
 
 house_w20c_osman = {
 	name = "house_w20c_osman"
-	dynasty = 1300011019
+	dynasty = 7
 }
 
 house_w20c_qajar = {
@@ -2060,7 +1685,7 @@ house_w20c_pahlavi = {
 
 house_w20c_solomonic = {
 	name = "house_w20c_solomonic"
-	dynasty = 1300011022
+	dynasty = 7246
 }
 
 house_w20c_chakri = {
@@ -2080,12 +1705,12 @@ house_w20c_karadjordjevic = {
 
 house_w20c_hohenzollern_sig = {
 	name = "house_w20c_hohenzollern_sig"
-	dynasty = 1300011026
+	dynasty = 12476
 }
 
 house_w20c_hashemite = {
 	name = "house_w20c_hashemite"
-	dynasty = 1300011027
+	dynasty = 7296
 }
 
 house_w20c_saud = {
@@ -2100,7 +1725,7 @@ house_w20c_barakzai = {
 
 house_w20c_wadiyar = {
 	name = "house_w20c_wadiyar"
-	dynasty = 1300011030
+	dynasty = 12326
 }
 
 house_w20c_asaf_jahi = {
@@ -2110,7 +1735,7 @@ house_w20c_asaf_jahi = {
 
 house_w20c_dogra = {
 	name = "house_w20c_dogra"
-	dynasty = 1300011032
+	dynasty = punjabi_dogra_dynasty
 }
 
 house_w20c_tupou = {
@@ -2175,17 +1800,17 @@ house_w20c_yehe_nara = {
 
 house_w20c_teck = {
 	name = "house_w20c_teck"
-	dynasty = 1300011046
+	dynasty = 12446
 }
 
 house_w20c_hesse_kassel = {
 	name = "house_w20c_hesse_kassel"
-	dynasty = 1300011047
+	dynasty = 7198
 }
 
 house_w20c_wurttemberg = {
 	name = "house_w20c_wurttemberg"
-	dynasty = 1300011048
+	dynasty = 12446
 }
 
 house_w20c_liechtenstein = {
@@ -2195,7 +1820,7 @@ house_w20c_liechtenstein = {
 
 house_w20c_savoy = {
 	name = "house_w20c_savoy"
-	dynasty = 1300011050
+	dynasty = 240
 }
 
 house_w20c_zogu = {
@@ -2210,7 +1835,7 @@ house_w20c_johor = {
 
 house_w20c_hamidaddin = {
 	name = "house_w20c_hamidaddin"
-	dynasty = 1300011053
+	dynasty = 576
 }
 
 house_w20c_al_busaid = {
@@ -2230,7 +1855,7 @@ house_w20c_haab = {
 
 house_w20c_norodom = {
 	name = "house_w20c_norodom"
-	dynasty = 1300000505
+	dynasty = 1300011035
 }
 
 house_w20c_held = {
@@ -2245,27 +1870,27 @@ house_w20c_bolz = {
 
 house_w20c_windsor_british = {
 	name = "house_w20c_windsor_british"
-	dynasty = 1300011002
+	dynasty = 1054
 }
 
 house_w20c_hesse_darmstadt = {
 	name = "house_w20c_hesse_darmstadt"
-	dynasty = 1300011056
+	dynasty = 7198
 }
 
 house_w20c_battenberg = {
 	name = "house_w20c_battenberg"
-	dynasty = 1300011057
+	dynasty = 7198
 }
 
 house_w20c_schleswig_holstein = {
 	name = "house_w20c_schleswig_holstein"
-	dynasty = 1300011058
+	dynasty = 224
 }
 
 house_w20c_campbell_argyll = {
 	name = "house_w20c_campbell_argyll"
-	dynasty = 1300011059
+	dynasty = 3128
 }
 
 house_w20c_duff_fife = {
@@ -2275,22 +1900,22 @@ house_w20c_duff_fife = {
 
 house_w20c_hohenlohe_langenburg = {
 	name = "house_w20c_hohenlohe_langenburg"
-	dynasty = 1300011061
+	dynasty = 7138
 }
 
 house_w20c_saxe_meiningen = {
 	name = "house_w20c_saxe_meiningen"
-	dynasty = 1300011062
+	dynasty = 1054
 }
 
 house_w20c_schaumburg_lippe = {
 	name = "house_w20c_schaumburg_lippe"
-	dynasty = 1300011063
+	dynasty = 12462
 }
 
 house_w20c_waldeck = {
 	name = "house_w20c_waldeck"
-	dynasty = 1300011064
+	dynasty = 7125
 }
 
 house_w20c_lascelles = {
@@ -2310,7 +1935,7 @@ house_w20c_cavendish_bentinck = {
 
 house_w20c_saxe_gotha_altenburg = {
 	name = "house_w20c_saxe_gotha_altenburg"
-	dynasty = 1300011068
+	dynasty = 1054
 }
 
 house_w20c_ramsay = {
@@ -2330,17 +1955,17 @@ house_w20c_denison = {
 
 house_w20c_mountbatten = {
 	name = "house_w20c_mountbatten"
-	dynasty = 1300011057
+	dynasty = 7198
 }
 
 house_w20c_scg_german = {
 	name = "house_w20c_scg_german"
-	dynasty = 1300011002
+	dynasty = 1054
 }
 
 house_w20c_scg_saalfeld = {
 	name = "house_w20c_scg_saalfeld"
-	dynasty = 1300011002
+	dynasty = 1054
 }
 
 house_w20c_ashley = {
@@ -2350,12 +1975,12 @@ house_w20c_ashley = {
 
 house_w20c_de_torby = {
 	name = "house_w20c_de_torby"
-	dynasty = 1300011073
+	dynasty = 100397
 }
 
 house_w20c_hohenberg = {
 	name = "house_w20c_hohenberg"
-	dynasty = 1300011074
+	dynasty = 664
 }
 
 house_w20c_chotek = {
@@ -2365,27 +1990,27 @@ house_w20c_chotek = {
 
 house_w20c_bourbon_parma = {
 	name = "house_w20c_bourbon_parma"
-	dynasty = 1300011076
+	dynasty = 329
 }
 
 house_w20c_bourbon_two_sicilies = {
 	name = "house_w20c_bourbon_two_sicilies"
-	dynasty = 1300011077
+	dynasty = 329
 }
 
 house_w20c_wettin_albertine = {
 	name = "house_w20c_wettin_albertine"
-	dynasty = 1300011078
+	dynasty = 1054
 }
 
 house_w20c_burg = {
 	name = "house_w20c_burg"
-	dynasty = 1300011079
+	dynasty = 664
 }
 
 house_w20c_oldenburg = {
 	name = "house_w20c_oldenburg"
-	dynasty = 1300011080
+	dynasty = 224
 }
 
 house_w20c_kulikovsky = {
@@ -2395,7 +2020,7 @@ house_w20c_kulikovsky = {
 
 house_w20c_brasov = {
 	name = "house_w20c_brasov"
-	dynasty = 1300011082
+	dynasty = 100397
 }
 
 house_w20c_zahringen = {
@@ -2405,7 +2030,7 @@ house_w20c_zahringen = {
 
 house_w20c_hohenlohe_waldenburg = {
 	name = "house_w20c_hohenlohe_waldenburg"
-	dynasty = 1300011084
+	dynasty = 7138
 }
 
 house_w20c_czuber = {
@@ -2420,12 +2045,12 @@ house_w20c_cheremetevskaya = {
 
 house_w20c_habsburg_tuscany = {
 	name = "house_w20c_habsburg_tuscany"
-	dynasty = 1300011006
+	dynasty = 664
 }
 
 house_w20c_mecklenburg_schwerin = {
 	name = "house_w20c_mecklenburg_schwerin"
-	dynasty = 1300011087
+	dynasty = 101893
 }
 
 house_w20c_karnovich = {
@@ -2435,10 +2060,1850 @@ house_w20c_karnovich = {
 
 house_w20c_paley = {
 	name = "house_w20c_paley"
-	dynasty = 1300011089
+	dynasty = 100397
 }
 
 house_w20c_hanover_british = {
-	name = "house_w20c_hanover"
-	dynasty = 1300011002
+	name = "house_w20c_hanover_british"
+	dynasty = 803
+}
+
+house_w20c_westminster_04 = {
+	name = "house_w20c_westminster_04"
+	dynasty = 1300011039
+}
+
+house_w20c_westminster_05 = {
+	name = "house_w20c_westminster_05"
+	dynasty = 1300019205
+}
+
+house_w20c_westminster_06 = {
+	name = "house_w20c_westminster_06"
+	dynasty = 1300019206
+}
+
+house_w20c_westminster_07 = {
+	name = "house_w20c_westminster_07"
+	dynasty = 1300019207
+}
+
+house_w20c_westminster_08 = {
+	name = "house_w20c_westminster_08"
+	dynasty = 1300019208
+}
+
+house_w20c_westminster_09 = {
+	name = "house_w20c_westminster_09"
+	dynasty = 1300019209
+}
+
+house_w20c_westminster_10 = {
+	name = "house_w20c_westminster_10"
+	dynasty = 1300019210
+}
+
+house_w20c_westminster_11 = {
+	name = "house_w20c_westminster_11"
+	dynasty = 1300019211
+}
+
+house_w20c_westminster_12 = {
+	name = "house_w20c_westminster_12"
+	dynasty = 1300019212
+}
+
+house_w20c_westminster_13 = {
+	name = "house_w20c_westminster_13"
+	dynasty = 1300019213
+}
+
+house_w20c_westminster_14 = {
+	name = "house_w20c_westminster_14"
+	dynasty = 1300019214
+}
+
+house_w20c_westminster_15 = {
+	name = "house_w20c_westminster_15"
+	dynasty = 1300019215
+}
+
+house_w20c_westminster_16 = {
+	name = "house_w20c_westminster_16"
+	dynasty = 1300019216
+}
+
+house_w20c_westminster_17 = {
+	name = "house_w20c_westminster_17"
+	dynasty = 1300019217
+}
+
+house_w20c_westminster_18 = {
+	name = "house_w20c_westminster_18"
+	dynasty = 1300019218
+}
+
+house_w20c_westminster_19 = {
+	name = "house_w20c_westminster_19"
+	dynasty = 1300019219
+}
+
+house_w20c_westminster_20 = {
+	name = "house_w20c_westminster_20"
+	dynasty = 1300019220
+}
+
+house_w20c_westminster_21 = {
+	name = "house_w20c_westminster_21"
+	dynasty = 1300019221
+}
+
+house_w20c_westminster_28 = {
+	name = "house_w20c_westminster_28"
+	dynasty = 1300019228
+}
+
+house_w20c_westminster_29 = {
+	name = "house_w20c_westminster_29"
+	dynasty = 1300019229
+}
+
+house_w20c_westminster_31 = {
+	name = "house_w20c_westminster_31"
+	dynasty = 1300019231
+}
+
+house_w20c_westminster_32 = {
+	name = "house_w20c_westminster_32"
+	dynasty = 1300019232
+}
+
+house_w20c_westminster_33 = {
+	name = "house_w20c_westminster_33"
+	dynasty = 3134
+}
+
+house_w20c_westminster_34 = {
+	name = "house_w20c_westminster_34"
+	dynasty = 1300019234
+}
+
+house_w20c_westminster_35 = {
+	name = "house_w20c_westminster_35"
+	dynasty = 1300000174
+}
+
+house_w20c_westminster_36 = {
+	name = "house_w20c_westminster_36"
+	dynasty = 1300019236
+}
+
+house_w20c_westminster_37 = {
+	name = "house_w20c_westminster_37"
+	dynasty = 1300019237
+}
+
+house_w20c_westminster_38 = {
+	name = "house_w20c_westminster_38"
+	dynasty = 1300019238
+}
+
+house_w20c_westminster_39 = {
+	name = "house_w20c_westminster_39"
+	dynasty = 1300019239
+}
+
+house_w20c_westminster_40 = {
+	name = "house_w20c_westminster_40"
+	dynasty = 1300019240
+}
+
+house_w20c_return_10 = {
+	name = "house_w20c_return_10"
+	dynasty = 1300029210
+}
+
+house_w20c_return_11 = {
+	name = "house_w20c_return_11"
+	dynasty = 1300029211
+}
+
+house_w20c_return_12 = {
+	name = "house_w20c_return_12"
+	dynasty = 1300029212
+}
+
+house_w20c_return_16 = {
+	name = "house_w20c_return_16"
+	dynasty = 1300029216
+}
+
+house_w20c_return_17 = {
+	name = "house_w20c_return_17"
+	dynasty = 1300029217
+}
+
+house_w20c_return_20 = {
+	name = "house_w20c_return_20"
+	dynasty = 1300029220
+}
+
+house_w20c_return_21 = {
+	name = "house_w20c_return_21"
+	dynasty = 1300029221
+}
+
+house_w20c_map_al_idrisi = {
+	name = "house_w20c_map_al_idrisi"
+	dynasty = 1029055
+}
+
+house_w20c_map_al_khalifa = {
+	name = "house_w20c_map_al_khalifa"
+	dynasty = 1300031002
+}
+
+house_w20c_map_al_kanemi = {
+	name = "house_w20c_map_al_kanemi"
+	dynasty = 1300031004
+}
+
+house_w20c_map_wangchuck = {
+	name = "house_w20c_map_wangchuck"
+	dynasty = 1300031007
+}
+
+house_w20c_map_manghit = {
+	name = "house_w20c_map_manghit"
+	dynasty = 2001095
+}
+
+house_w20c_map_keira = {
+	name = "house_w20c_map_keira"
+	dynasty = 1300031011
+}
+
+house_w20c_map_sahm = {
+	name = "house_w20c_map_sahm"
+	dynasty = 1300031012
+}
+
+house_w20c_map_gobroon = {
+	name = "house_w20c_map_gobroon"
+	dynasty = starting_merchant_dynasty_geledi_mogadishu
+}
+
+house_w20c_map_al_rashid = {
+	name = "house_w20c_map_al_rashid"
+	dynasty = 1300031016
+}
+
+house_w20c_map_qungrat = {
+	name = "house_w20c_map_qungrat"
+	dynasty = 1041000
+}
+
+house_w20c_map_al_sabah = {
+	name = "house_w20c_map_al_sabah"
+	dynasty = 1300031018
+}
+
+house_w20c_map_gibson = {
+	name = "house_w20c_map_gibson"
+	dynasty = 1300031021
+}
+
+house_w20c_map_king = {
+	name = "house_w20c_map_king"
+	dynasty = 1300031022
+}
+
+house_w20c_map_petrovic_njegos = {
+	name = "house_w20c_map_petrovic_njegos"
+	dynasty = 1300031023
+}
+
+house_w20c_map_kel_ghela = {
+	name = "house_w20c_map_kel_ghela"
+	dynasty = 1300031027
+}
+
+house_w20c_map_tomagra = {
+	name = "house_w20c_map_tomagra"
+	dynasty = starting_merchant_dynasty_tomaghra_takkeda
+}
+
+house_w20c_map_sayf_al_nasr = {
+	name = "house_w20c_map_sayf_al_nasr"
+	dynasty = 1300031033
+}
+
+house_w20c_map_al_habili = {
+	name = "house_w20c_map_al_habili"
+	dynasty = 576
+}
+
+house_w20c_map_rana = {
+	name = "house_w20c_map_rana"
+	dynasty = 1300031036
+}
+
+house_w20c_map_shah_of_nepal = {
+	name = "house_w20c_map_shah_of_nepal"
+	dynasty = 1300031037
+}
+
+house_w20c_map_al_khalili = {
+	name = "house_w20c_map_al_khalili"
+	dynasty = bedouindyn012
+}
+
+house_w20c_map_chancellor = {
+	name = "house_w20c_map_chancellor"
+	dynasty = 1300031043
+}
+
+house_w20c_map_al_thani = {
+	name = "house_w20c_map_al_thani"
+	dynasty = 1300031044
+}
+
+house_w20c_map_wilton = {
+	name = "house_w20c_map_wilton"
+	dynasty = 1300031046
+}
+
+house_w20c_map_senussi = {
+	name = "house_w20c_map_senussi"
+	dynasty = 1029055
+}
+
+house_w20c_map_dan_fodio = {
+	name = "house_w20c_map_dan_fodio"
+	dynasty = 1300031050
+}
+
+house_w20c_map_dabo = {
+	name = "house_w20c_map_dabo"
+	dynasty = 1300031053
+}
+
+house_w20c_map_nagwamatse = {
+	name = "house_w20c_map_nagwamatse"
+	dynasty = 1300031050
+}
+
+house_w20c_map_clement_grandcourt = {
+	name = "house_w20c_map_clement_grandcourt"
+	dynasty = 1300031064
+}
+
+house_w20c_map_schoeffler = {
+	name = "house_w20c_map_schoeffler"
+	dynasty = 1300031065
+}
+
+house_w20c_map_durieux = {
+	name = "house_w20c_map_durieux"
+	dynasty = 1300031066
+}
+
+house_w20c_map_al_hasani = {
+	name = "house_w20c_map_al_hasani"
+	dynasty = 1300031067
+}
+
+house_w20c_map_khon = {
+	name = "house_w20c_map_khon"
+	dynasty = 105802
+}
+
+house_w20c_map_kanam = {
+	name = "house_w20c_map_kanam"
+	dynasty = 1300031069
+}
+
+house_w20c_map_al_qasimi = {
+	name = "house_w20c_map_al_qasimi"
+	dynasty = 1300031073
+}
+
+house_w20c_map_al_nahyan = {
+	name = "house_w20c_map_al_nahyan"
+	dynasty = 1300031074
+}
+
+house_w20c_map_mongush = {
+	name = "house_w20c_map_mongush"
+	dynasty = 1300031077
+}
+
+house_w20c_map_macarthur = {
+	name = "house_w20c_map_macarthur"
+	dynasty = 1300031078
+}
+
+house_w20c_map_stimson = {
+	name = "house_w20c_map_stimson"
+	dynasty = 1300031079
+}
+
+house_w20c_kinsky = {
+	name = "house_w20c_kinsky"
+	dynasty = 1300000464
+}
+
+house_w20c_hoang = {
+	name = "house_w20c_hoang"
+	dynasty = 1300000477
+}
+
+house_w20c_glucksburg = {
+	name = "house_w20c_glucksburg"
+	dynasty = 224
+}
+
+house_w20c_hauke = {
+	name = "house_w20c_hauke"
+	dynasty = 1300000613
+}
+
+house_w20c_p31005 = {
+	name = "house_w20c_p31005"
+	dynasty = 1300031005
+}
+
+house_w20c_p31006 = {
+	name = "house_w20c_p31006"
+	dynasty = 1300031006
+}
+
+house_w20c_p31014 = {
+	name = "house_w20c_p31014"
+	dynasty = somalidyn015
+}
+
+house_w20c_p31015 = {
+	name = "house_w20c_p31015"
+	dynasty = somalidyn015
+}
+
+house_w20c_p31024 = {
+	name = "house_w20c_p31024"
+	dynasty = 1300031024
+}
+
+house_w20c_p31025 = {
+	name = "house_w20c_p31025"
+	dynasty = 1300031025
+}
+
+house_w20c_p31026 = {
+	name = "house_w20c_p31026"
+	dynasty = 1300031026
+}
+
+house_w20c_p31028 = {
+	name = "house_w20c_p31028"
+	dynasty = 1069080
+}
+
+house_w20c_p31030 = {
+	name = "house_w20c_p31030"
+	dynasty = 1300031030
+}
+
+house_w20c_p31031 = {
+	name = "house_w20c_p31031"
+	dynasty = 1300031031
+}
+
+house_w20c_p31032 = {
+	name = "house_w20c_p31032"
+	dynasty = 1300031032
+}
+
+house_w20c_p31047 = {
+	name = "house_w20c_p31047"
+	dynasty = 1300031047
+}
+
+house_w20c_p31049 = {
+	name = "house_w20c_p31049"
+	dynasty = 1300031049
+}
+
+house_w20c_p31051 = {
+	name = "house_w20c_p31051"
+	dynasty = 1300031051
+}
+
+house_w20c_p31052 = {
+	name = "house_w20c_p31052"
+	dynasty = 1300031052
+}
+
+house_w20c_p31055 = {
+	name = "house_w20c_p31055"
+	dynasty = 1300031055
+}
+
+house_w20c_p31057 = {
+	name = "house_w20c_p31057"
+	dynasty = 1300031057
+}
+
+house_w20c_p31058 = {
+	name = "house_w20c_p31058"
+	dynasty = 1300031058
+}
+
+house_w20c_p31059 = {
+	name = "house_w20c_p31059"
+	dynasty = 1300031059
+}
+
+house_w20c_p31060 = {
+	name = "house_w20c_p31060"
+	dynasty = 1300031060
+}
+
+house_w20c_p31061 = {
+	name = "house_w20c_p31061"
+	dynasty = 1300031061
+}
+
+house_w20c_p31062 = {
+	name = "house_w20c_p31062"
+	dynasty = somalidyn034
+}
+
+house_w20c_p31063 = {
+	name = "house_w20c_p31063"
+	dynasty = somalidyn034
+}
+
+house_w20c_p31070 = {
+	name = "house_w20c_p31070"
+	dynasty = 1300031070
+}
+
+house_w20c_p31071 = {
+	name = "house_w20c_p31071"
+	dynasty = 1300031071
+}
+
+house_w20c_p31080 = {
+	name = "house_w20c_p31080"
+	dynasty = 1300031080
+}
+
+house_w20c_p31081 = {
+	name = "house_w20c_p31081"
+	dynasty = 1300031081
+}
+
+house_w20c_p31082 = {
+	name = "house_w20c_p31082"
+	dynasty = 1300031082
+}
+
+house_w20c_cambridge = {
+	name = "house_w20c_cambridge"
+	dynasty = 12446
+}
+
+house_w20c_asquith = {
+	name = "house_w20c_asquith"
+	dynasty = 1300032001
+}
+
+house_w20c_campbell_bannerman = {
+	name = "house_w20c_campbell_bannerman"
+	dynasty = 1300032002
+}
+
+house_w20c_lansdowne = {
+	name = "house_w20c_lansdowne"
+	dynasty = 4041
+}
+
+house_w20c_grey = {
+	name = "house_w20c_grey"
+	dynasty = 1300032004
+}
+
+house_w20c_kitchener = {
+	name = "house_w20c_kitchener"
+	dynasty = 1300032005
+}
+
+house_w20c_fisher = {
+	name = "house_w20c_fisher"
+	dynasty = 1300032006
+}
+
+house_w20c_haig = {
+	name = "house_w20c_haig"
+	dynasty = 1300032007
+}
+
+house_w20c_harmsworth = {
+	name = "house_w20c_harmsworth"
+	dynasty = 1300032008
+}
+
+house_w20c_rothschild = {
+	name = "house_w20c_rothschild"
+	dynasty = 1300032009
+}
+
+house_w20c_fawcett = {
+	name = "house_w20c_fawcett"
+	dynasty = 1300032010
+}
+
+house_w20c_carson = {
+	name = "house_w20c_carson"
+	dynasty = 1300032011
+}
+
+house_w20c_griffith = {
+	name = "house_w20c_griffith"
+	dynasty = 1300032012
+}
+
+house_w20c_connolly = {
+	name = "house_w20c_connolly"
+	dynasty = 1300032013
+}
+
+house_w20c_delcasse = {
+	name = "house_w20c_delcasse"
+	dynasty = 1300032014
+}
+
+house_w20c_maurras = {
+	name = "house_w20c_maurras"
+	dynasty = 1300032015
+}
+
+house_w20c_victor_napoleon = {
+	name = "house_w20c_victor_napoleon"
+	dynasty = 1300032016
+}
+
+house_w20c_philippe_orleans = {
+	name = "house_w20c_philippe_orleans"
+	dynasty = 329
+}
+
+house_w20c_tirpitz = {
+	name = "house_w20c_tirpitz"
+	dynasty = 1300032018
+}
+
+house_w20c_schlieffen = {
+	name = "house_w20c_schlieffen"
+	dynasty = 1300032019
+}
+
+house_w20c_holstein = {
+	name = "house_w20c_holstein"
+	dynasty = 1300032020
+}
+
+house_w20c_bethmann_hollweg = {
+	name = "house_w20c_bethmann_hollweg"
+	dynasty = 1300032021
+}
+
+house_w20c_bernstein = {
+	name = "house_w20c_bernstein"
+	dynasty = 1300032022
+}
+
+house_w20c_krupp = {
+	name = "house_w20c_krupp"
+	dynasty = 1300032023
+}
+
+house_w20c_rathenau = {
+	name = "house_w20c_rathenau"
+	dynasty = 1300032024
+}
+
+house_w20c_goluchowski = {
+	name = "house_w20c_goluchowski"
+	dynasty = 1300032025
+}
+
+house_w20c_conrad = {
+	name = "house_w20c_conrad"
+	dynasty = 1300032026
+}
+
+house_w20c_kramar = {
+	name = "house_w20c_kramar"
+	dynasty = 1300032028
+}
+
+house_w20c_adler_victor = {
+	name = "house_w20c_adler_victor"
+	dynasty = 1300032029
+}
+
+house_w20c_kallay = {
+	name = "house_w20c_kallay"
+	dynasty = 1300032030
+}
+
+house_w20c_trumbic = {
+	name = "house_w20c_trumbic"
+	dynasty = 1300032031
+}
+
+house_w20c_hrushevsky = {
+	name = "house_w20c_hrushevsky"
+	dynasty = 1300032032
+}
+
+house_w20c_sheptytsky = {
+	name = "house_w20c_sheptytsky"
+	dynasty = 1300032033
+}
+
+house_w20c_pobedonostsev = {
+	name = "house_w20c_pobedonostsev"
+	dynasty = 1300032035
+}
+
+house_w20c_plehve = {
+	name = "house_w20c_plehve"
+	dynasty = 1300032036
+}
+
+house_w20c_lamsdorf = {
+	name = "house_w20c_lamsdorf"
+	dynasty = 1300032037
+}
+
+house_w20c_milyukov = {
+	name = "house_w20c_milyukov"
+	dynasty = 1300032038
+}
+
+house_w20c_plekhanov = {
+	name = "house_w20c_plekhanov"
+	dynasty = 1300032039
+}
+
+house_w20c_kropotkin = {
+	name = "house_w20c_kropotkin"
+	dynasty = 705
+}
+
+house_w20c_gorky = {
+	name = "house_w20c_gorky"
+	dynasty = 1300032041
+}
+
+house_w20c_makarov = {
+	name = "house_w20c_makarov"
+	dynasty = 1300032042
+}
+
+house_w20c_rasputin = {
+	name = "house_w20c_rasputin"
+	dynasty = 1300032044
+}
+
+house_w20c_breshkovskaya = {
+	name = "house_w20c_breshkovskaya"
+	dynasty = 1300032045
+}
+
+house_w20c_bobrikov = {
+	name = "house_w20c_bobrikov"
+	dynasty = 1300032046
+}
+
+house_w20c_mechelin = {
+	name = "house_w20c_mechelin"
+	dynasty = 1300032047
+}
+
+house_w20c_mannerheim = {
+	name = "house_w20c_mannerheim"
+	dynasty = 1300032048
+}
+
+house_w20c_dmowski = {
+	name = "house_w20c_dmowski"
+	dynasty = 1300032049
+}
+
+house_w20c_ahad_haam = {
+	name = "house_w20c_ahad_haam"
+	dynasty = 1300032050
+}
+
+house_w20c_zhordania = {
+	name = "house_w20c_zhordania"
+	dynasty = 1300032051
+}
+
+house_w20c_chavchavadze = {
+	name = "house_w20c_chavchavadze"
+	dynasty = 1300032052
+}
+
+house_w20c_khrimian = {
+	name = "house_w20c_khrimian"
+	dynasty = 1300032053
+}
+
+house_w20c_andranik = {
+	name = "house_w20c_andranik"
+	dynasty = 1300032054
+}
+
+house_w20c_sonnino = {
+	name = "house_w20c_sonnino"
+	dynasty = 1300032055
+}
+
+house_w20c_turati = {
+	name = "house_w20c_turati"
+	dynasty = 1300032056
+}
+
+house_w20c_malatesta = {
+	name = "house_w20c_malatesta"
+	dynasty = 1300032057
+}
+
+house_w20c_sarto = {
+	name = "house_w20c_sarto"
+	dynasty = 1300032058
+}
+
+house_w20c_rampolla = {
+	name = "house_w20c_rampolla"
+	dynasty = 1300032059
+}
+
+house_w20c_canalejas = {
+	name = "house_w20c_canalejas"
+	dynasty = 1300032060
+}
+
+house_w20c_iglesias = {
+	name = "house_w20c_iglesias"
+	dynasty = 1300032061
+}
+
+house_w20c_weyler = {
+	name = "house_w20c_weyler"
+	dynasty = 1300032062
+}
+
+house_w20c_luciano_castro = {
+	name = "house_w20c_luciano_castro"
+	dynasty = 1300032064
+}
+
+house_w20c_afonso_costa = {
+	name = "house_w20c_afonso_costa"
+	dynasty = 1300032065
+}
+
+house_w20c_vandervelde = {
+	name = "house_w20c_vandervelde"
+	dynasty = 1300032066
+}
+
+house_w20c_troelstra = {
+	name = "house_w20c_troelstra"
+	dynasty = 1300032067
+}
+
+house_w20c_dunant = {
+	name = "house_w20c_dunant"
+	dynasty = 1300032068
+}
+
+house_w20c_christensen = {
+	name = "house_w20c_christensen"
+	dynasty = 1300032069
+}
+
+house_w20c_branting = {
+	name = "house_w20c_branting"
+	dynasty = 1300032070
+}
+
+house_w20c_michelsen = {
+	name = "house_w20c_michelsen"
+	dynasty = 1300032071
+}
+
+house_w20c_nansen = {
+	name = "house_w20c_nansen"
+	dynasty = 1300032072
+}
+
+house_w20c_bratianu = {
+	name = "house_w20c_bratianu"
+	dynasty = 1300032073
+}
+
+house_w20c_pasic = {
+	name = "house_w20c_pasic"
+	dynasty = 1300032074
+}
+
+house_w20c_apis = {
+	name = "house_w20c_apis"
+	dynasty = 1300032075
+}
+
+house_w20c_draga = {
+	name = "house_w20c_draga"
+	dynasty = 1300032076
+}
+
+house_w20c_karavelov = {
+	name = "house_w20c_karavelov"
+	dynasty = 1300032077
+}
+
+house_w20c_delchev = {
+	name = "house_w20c_delchev"
+	dynasty = 1300032078
+}
+
+house_w20c_theotokis = {
+	name = "house_w20c_theotokis"
+	dynasty = 1300032079
+}
+
+house_w20c_zaharoff = {
+	name = "house_w20c_zaharoff"
+	dynasty = 1300032080
+}
+
+house_w20c_beaverbrook = {
+	name = "house_w20c_beaverbrook"
+	dynasty = 1300032081
+}
+
+house_w20c_montgomery = {
+	name = "house_w20c_montgomery"
+	dynasty = 1300032082
+}
+
+house_w20c_norman = {
+	name = "house_w20c_norman"
+	dynasty = 1300032083
+}
+
+house_w20c_rutherford = {
+	name = "house_w20c_rutherford"
+	dynasty = 1300032084
+}
+
+house_w20c_turing = {
+	name = "house_w20c_turing"
+	dynasty = 1300032085
+}
+
+house_w20c_devalera = {
+	name = "house_w20c_devalera"
+	dynasty = 1300032086
+}
+
+house_w20c_hitler = {
+	name = "house_w20c_hitler"
+	dynasty = 1300032087
+}
+
+house_w20c_himmler = {
+	name = "house_w20c_himmler"
+	dynasty = 1300032088
+}
+
+house_w20c_papen = {
+	name = "house_w20c_papen"
+	dynasty = 1300032089
+}
+
+house_w20c_schleicher = {
+	name = "house_w20c_schleicher"
+	dynasty = 1300032090
+}
+
+house_w20c_rommel = {
+	name = "house_w20c_rommel"
+	dynasty = 1300032091
+}
+
+house_w20c_manstein = {
+	name = "house_w20c_manstein"
+	dynasty = 1300032092
+}
+
+house_w20c_guderian = {
+	name = "house_w20c_guderian"
+	dynasty = 1300032093
+}
+
+house_w20c_dollfuss = {
+	name = "house_w20c_dollfuss"
+	dynasty = 1300032096
+}
+
+house_w20c_starhemberg = {
+	name = "house_w20c_starhemberg"
+	dynasty = 1300032097
+}
+
+house_w20c_renner = {
+	name = "house_w20c_renner"
+	dynasty = 1300032098
+}
+
+house_w20c_daladier = {
+	name = "house_w20c_daladier"
+	dynasty = 1300032099
+}
+
+house_w20c_laval = {
+	name = "house_w20c_laval"
+	dynasty = 1300032100
+}
+
+house_w20c_reynaud = {
+	name = "house_w20c_reynaud"
+	dynasty = 1300032101
+}
+
+house_w20c_thorez = {
+	name = "house_w20c_thorez"
+	dynasty = 1300032102
+}
+
+house_w20c_gramsci = {
+	name = "house_w20c_gramsci"
+	dynasty = 1300032104
+}
+
+house_w20c_togliatti = {
+	name = "house_w20c_togliatti"
+	dynasty = 1300032105
+}
+
+house_w20c_degasperi = {
+	name = "house_w20c_degasperi"
+	dynasty = 1300032106
+}
+
+house_w20c_pacelli = {
+	name = "house_w20c_pacelli"
+	dynasty = 1300032107
+}
+
+house_w20c_agnelli = {
+	name = "house_w20c_agnelli"
+	dynasty = 1300032108
+}
+
+house_w20c_franco = {
+	name = "house_w20c_franco"
+	dynasty = 1300032109
+}
+
+house_w20c_azana = {
+	name = "house_w20c_azana"
+	dynasty = 1300032110
+}
+
+house_w20c_caballero = {
+	name = "house_w20c_caballero"
+	dynasty = 1300032112
+}
+
+house_w20c_ibarruri = {
+	name = "house_w20c_ibarruri"
+	dynasty = 1300032113
+}
+
+house_w20c_salazar = {
+	name = "house_w20c_salazar"
+	dynasty = 1300032114
+}
+
+house_w20c_bohr = {
+	name = "house_w20c_bohr"
+	dynasty = 1300032118
+}
+
+house_w20c_stauning = {
+	name = "house_w20c_stauning"
+	dynasty = 1300032119
+}
+
+house_w20c_hansson = {
+	name = "house_w20c_hansson"
+	dynasty = 1300032120
+}
+
+house_w20c_quisling = {
+	name = "house_w20c_quisling"
+	dynasty = 1300032121
+}
+
+house_w20c_pats = {
+	name = "house_w20c_pats"
+	dynasty = 1300032124
+}
+
+house_w20c_ulmanis = {
+	name = "house_w20c_ulmanis"
+	dynasty = 1300032125
+}
+
+house_w20c_rydz = {
+	name = "house_w20c_rydz"
+	dynasty = 1300032126
+}
+
+house_w20c_jbeck = {
+	name = "house_w20c_jbeck"
+	dynasty = 1300032127
+}
+
+house_w20c_sikorski = {
+	name = "house_w20c_sikorski"
+	dynasty = 1300032129
+}
+
+house_w20c_hlinka = {
+	name = "house_w20c_hlinka"
+	dynasty = 1300032130
+}
+
+house_w20c_gottwald = {
+	name = "house_w20c_gottwald"
+	dynasty = 1300032131
+}
+
+house_w20c_gombos = {
+	name = "house_w20c_gombos"
+	dynasty = 1300032132
+}
+
+house_w20c_antonescu = {
+	name = "house_w20c_antonescu"
+	dynasty = 1300032133
+}
+
+house_w20c_codreanu = {
+	name = "house_w20c_codreanu"
+	dynasty = 1300032134
+}
+
+house_w20c_tito = {
+	name = "house_w20c_tito"
+	dynasty = 1300032135
+}
+
+house_w20c_pavelic = {
+	name = "house_w20c_pavelic"
+	dynasty = 1300032136
+}
+
+house_w20c_macek = {
+	name = "house_w20c_macek"
+	dynasty = 1300032137
+}
+
+house_w20c_dimitrov = {
+	name = "house_w20c_dimitrov"
+	dynasty = 1300032140
+}
+
+house_w20c_metaxas = {
+	name = "house_w20c_metaxas"
+	dynasty = 1300032141
+}
+
+house_w20c_hoxha = {
+	name = "house_w20c_hoxha"
+	dynasty = 1300032143
+}
+
+house_w20c_inonu = {
+	name = "house_w20c_inonu"
+	dynasty = 1300032144
+}
+
+house_w20c_cakmak = {
+	name = "house_w20c_cakmak"
+	dynasty = 1300032145
+}
+
+house_w20c_molotov = {
+	name = "house_w20c_molotov"
+	dynasty = 1300032147
+}
+
+house_w20c_kaganovich = {
+	name = "house_w20c_kaganovich"
+	dynasty = 1300032148
+}
+
+house_w20c_voroshilov = {
+	name = "house_w20c_voroshilov"
+	dynasty = 1300032149
+}
+
+house_w20c_zhukov = {
+	name = "house_w20c_zhukov"
+	dynasty = 1300032150
+}
+
+house_w20c_rykov = {
+	name = "house_w20c_rykov"
+	dynasty = 1300032151
+}
+
+house_w20c_zinoviev = {
+	name = "house_w20c_zinoviev"
+	dynasty = 1300032152
+}
+
+house_w20c_kamenev = {
+	name = "house_w20c_kamenev"
+	dynasty = 1300032153
+}
+
+house_w20c_kirov = {
+	name = "house_w20c_kirov"
+	dynasty = 1300032154
+}
+
+house_w20c_khrushchev = {
+	name = "house_w20c_khrushchev"
+	dynasty = 1300032155
+}
+
+house_w20c_beria = {
+	name = "house_w20c_beria"
+	dynasty = 1300032156
+}
+
+house_w20c_krupskaya = {
+	name = "house_w20c_krupskaya"
+	dynasty = 1300032157
+}
+
+house_w20c_denikin = {
+	name = "house_w20c_denikin"
+	dynasty = 1300032159
+}
+
+house_w20c_kerensky = {
+	name = "house_w20c_kerensky"
+	dynasty = 1300032160
+}
+
+house_w20c_kamil_pasha = {
+	name = "house_w20c_kamil_pasha"
+	dynasty = 1300032163
+}
+
+house_w20c_ahmed_riza = {
+	name = "house_w20c_ahmed_riza"
+	dynasty = 1300032164
+}
+
+house_w20c_talaat = {
+	name = "house_w20c_talaat"
+	dynasty = 1300032165
+}
+
+house_w20c_enver = {
+	name = "house_w20c_enver"
+	dynasty = 1300032166
+}
+
+house_w20c_cemal = {
+	name = "house_w20c_cemal"
+	dynasty = 1300032167
+}
+
+house_w20c_joachim_iii = {
+	name = "house_w20c_joachim_iii"
+	dynasty = 1300032168
+}
+
+house_w20c_amin_al_soltan = {
+	name = "house_w20c_amin_al_soltan"
+	dynasty = 1300032170
+}
+
+house_w20c_fazlollah_nouri = {
+	name = "house_w20c_fazlollah_nouri"
+	dynasty = 1300032171
+}
+
+house_w20c_khazal = {
+	name = "house_w20c_khazal"
+	dynasty = 1300032172
+}
+
+house_w20c_cromer = {
+	name = "house_w20c_cromer"
+	dynasty = 1300032173
+}
+
+house_w20c_zaghloul = {
+	name = "house_w20c_zaghloul"
+	dynasty = 1300032174
+}
+
+house_w20c_abduh = {
+	name = "house_w20c_abduh"
+	dynasty = 1300032175
+}
+
+house_w20c_mustafa_kamil = {
+	name = "house_w20c_mustafa_kamil"
+	dynasty = 1300032176
+}
+
+house_w20c_ali_iii_tunis = {
+	name = "house_w20c_ali_iii_tunis"
+	dynasty = 1300032178
+}
+
+house_w20c_taytu = {
+	name = "house_w20c_taytu"
+	dynasty = 1300032179
+}
+
+house_w20c_habte_giyorgis = {
+	name = "house_w20c_habte_giyorgis"
+	dynasty = 1300032180
+}
+
+house_w20c_iyasu = {
+	name = "house_w20c_iyasu"
+	dynasty = 1300032181
+}
+
+house_w20c_kagwa = {
+	name = "house_w20c_kagwa"
+	dynasty = 1300032182
+}
+
+house_w20c_prempeh = {
+	name = "house_w20c_prempeh"
+	dynasty = akandyn005
+}
+
+house_w20c_yaa_asantewaa = {
+	name = "house_w20c_yaa_asantewaa"
+	dynasty = 1300032185
+}
+
+house_w20c_ovonramwen = {
+	name = "house_w20c_ovonramwen"
+	dynasty = edodyn002
+}
+
+house_w20c_bamba = {
+	name = "house_w20c_bamba"
+	dynasty = 1300032187
+}
+
+house_w20c_musinga = {
+	name = "house_w20c_musinga"
+	dynasty = 1300032188
+}
+
+house_w20c_ranavalona_iii = {
+	name = "house_w20c_ranavalona_iii"
+	dynasty = 1300032189
+}
+
+house_w20c_lyautey = {
+	name = "house_w20c_lyautey"
+	dynasty = 1300032190
+}
+
+house_w20c_milner = {
+	name = "house_w20c_milner"
+	dynasty = 1300032192
+}
+
+house_w20c_botha = {
+	name = "house_w20c_botha"
+	dynasty = 1300032193
+}
+
+house_w20c_smuts = {
+	name = "house_w20c_smuts"
+	dynasty = 1300032194
+}
+
+house_w20c_sayajirao = {
+	name = "house_w20c_sayajirao"
+	dynasty = 1300032197
+}
+
+house_w20c_ganga_singh = {
+	name = "house_w20c_ganga_singh"
+	dynasty = 1044388
+}
+
+house_w20c_sultan_jahan = {
+	name = "house_w20c_sultan_jahan"
+	dynasty = 1300032200
+}
+
+house_w20c_gokhale = {
+	name = "house_w20c_gokhale"
+	dynasty = 1300032201
+}
+
+house_w20c_lajpat_rai = {
+	name = "house_w20c_lajpat_rai"
+	dynasty = 1300032202
+}
+
+house_w20c_vivekananda = {
+	name = "house_w20c_vivekananda"
+	dynasty = 1300032203
+}
+
+house_w20c_jamsetji_tata = {
+	name = "house_w20c_jamsetji_tata"
+	dynasty = 1300032204
+}
+
+house_w20c_ghulam_ahmad = {
+	name = "house_w20c_ghulam_ahmad"
+	dynasty = 1300032205
+}
+
+house_w20c_thibaw = {
+	name = "house_w20c_thibaw"
+	dynasty = 1300032206
+}
+
+house_w20c_de_tham = {
+	name = "house_w20c_de_tham"
+	dynasty = 1300032209
+}
+
+house_w20c_doumer = {
+	name = "house_w20c_doumer"
+	dynasty = 1300032210
+}
+
+house_w20c_aguinaldo = {
+	name = "house_w20c_aguinaldo"
+	dynasty = 1300032211
+}
+
+house_w20c_mabini = {
+	name = "house_w20c_mabini"
+	dynasty = 1300032212
+}
+
+house_w20c_charles_brooke = {
+	name = "house_w20c_charles_brooke"
+	dynasty = 1300032213
+}
+
+house_w20c_van_heutsz = {
+	name = "house_w20c_van_heutsz"
+	dynasty = 1300032214
+}
+
+house_w20c_kartini = {
+	name = "house_w20c_kartini"
+	dynasty = 1300032215
+}
+
+house_w20c_pakubuwono_x = {
+	name = "house_w20c_pakubuwono_x"
+	dynasty = 1300032216
+}
+
+house_w20c_ronglu = {
+	name = "house_w20c_ronglu"
+	dynasty = 1300032218
+}
+
+house_w20c_zhang_zhidong = {
+	name = "house_w20c_zhang_zhidong"
+	dynasty = 1300032219
+}
+
+house_w20c_kang_youwei = {
+	name = "house_w20c_kang_youwei"
+	dynasty = 1300032220
+}
+
+house_w20c_liang_qichao = {
+	name = "house_w20c_liang_qichao"
+	dynasty = 1300032221
+}
+
+house_w20c_dong_fuxiang = {
+	name = "house_w20c_dong_fuxiang"
+	dynasty = 1300032223
+}
+
+house_w20c_huang_xing = {
+	name = "house_w20c_huang_xing"
+	dynasty = 1300032224
+}
+
+house_w20c_qiu_jin = {
+	name = "house_w20c_qiu_jin"
+	dynasty = 1300032225
+}
+
+house_w20c_robert_hart = {
+	name = "house_w20c_robert_hart"
+	dynasty = 1300032227
+}
+
+house_w20c_bogd_khan = {
+	name = "house_w20c_bogd_khan"
+	dynasty = 1300032228
+}
+
+house_w20c_yi_wan_yong = {
+	name = "house_w20c_yi_wan_yong"
+	dynasty = 1300032229
+}
+
+house_w20c_an_jung_geun = {
+	name = "house_w20c_an_jung_geun"
+	dynasty = korean_an_sunheung
+}
+
+house_w20c_syngman_rhee = {
+	name = "house_w20c_syngman_rhee"
+	dynasty = korean_i_jeonju
+}
+
+house_w20c_okuma = {
+	name = "house_w20c_okuma"
+	dynasty = 1300032233
+}
+
+house_w20c_oyama = {
+	name = "house_w20c_oyama"
+	dynasty = 1300032234
+}
+
+house_w20c_nogi = {
+	name = "house_w20c_nogi"
+	dynasty = japanese_minamoto_uda
+}
+
+house_w20c_kodama = {
+	name = "house_w20c_kodama"
+	dynasty = 1300032236
+}
+
+house_w20c_komura = {
+	name = "house_w20c_komura"
+	dynasty = 1300032237
+}
+
+house_w20c_yamamoto_gonnohyoe = {
+	name = "house_w20c_yamamoto_gonnohyoe"
+	dynasty = 1300032238
+}
+
+house_w20c_goto_shinpei = {
+	name = "house_w20c_goto_shinpei"
+	dynasty = 1300032239
+}
+
+house_w20c_shibusawa = {
+	name = "house_w20c_shibusawa"
+	dynasty = 1300032240
+}
+
+house_w20c_karabekir = {
+	name = "house_w20c_karabekir"
+	dynasty = 1300032243
+}
+
+house_w20c_halide_edib = {
+	name = "house_w20c_halide_edib"
+	dynasty = 1300032244
+}
+
+house_w20c_taqizadeh = {
+	name = "house_w20c_taqizadeh"
+	dynasty = 1300032247
+}
+
+house_w20c_kalakani = {
+	name = "house_w20c_kalakani"
+	dynasty = 1300032249
+}
+
+house_w20c_nuri_said = {
+	name = "house_w20c_nuri_said"
+	dynasty = 1300032254
+}
+
+house_w20c_husseini = {
+	name = "house_w20c_husseini"
+	dynasty = 1300032255
+}
+
+house_w20c_sultan_atrash = {
+	name = "house_w20c_sultan_atrash"
+	dynasty = 1300032256
+}
+
+house_w20c_atassi = {
+	name = "house_w20c_atassi"
+	dynasty = 1300032257
+}
+
+house_w20c_nahas = {
+	name = "house_w20c_nahas"
+	dynasty = 1300032258
+}
+
+house_w20c_banna = {
+	name = "house_w20c_banna"
+	dynasty = 1300032259
+}
+
+house_w20c_shaarawi = {
+	name = "house_w20c_shaarawi"
+	dynasty = 1300032261
+}
+
+house_w20c_omar_mukhtar = {
+	name = "house_w20c_omar_mukhtar"
+	dynasty = 1300032263
+}
+
+house_w20c_abd_el_krim = {
+	name = "house_w20c_abd_el_krim"
+	dynasty = 1300032264
+}
+
+house_w20c_bourguiba = {
+	name = "house_w20c_bourguiba"
+	dynasty = 1300032265
+}
+
+house_w20c_menen = {
+	name = "house_w20c_menen"
+	dynasty = 1300032268
+}
+
+house_w20c_sobhuza = {
+	name = "house_w20c_sobhuza"
+	dynasty = 1300032270
+}
+
+house_w20c_macaulay = {
+	name = "house_w20c_macaulay"
+	dynasty = 1300032272
+}
+
+house_w20c_diagne = {
+	name = "house_w20c_diagne"
+	dynasty = 1300032273
+}
+
+house_w20c_abd_rahman_mahdi = {
+	name = "house_w20c_abd_rahman_mahdi"
+	dynasty = 1300032275
+}
+
+house_w20c_george_lloyd = {
+	name = "house_w20c_george_lloyd"
+	dynasty = 1300032276
+}
+
+house_w20c_de_graeff = {
+	name = "house_w20c_de_graeff"
+	dynasty = 1300032277
+}
+
+house_w20c_pasquier = {
+	name = "house_w20c_pasquier"
+	dynasty = 1300032278
+}
+
+house_w20c_rajendra_prasad = {
+	name = "house_w20c_rajendra_prasad"
+	dynasty = 1300032279
+}
+
+house_w20c_rajagopalachari = {
+	name = "house_w20c_rajagopalachari"
+	dynasty = 1300032280
+}
+
+house_w20c_ghaffar_khan = {
+	name = "house_w20c_ghaffar_khan"
+	dynasty = 1300032281
+}
+
+house_w20c_mohammad_ali_jauhar = {
+	name = "house_w20c_mohammad_ali_jauhar"
+	dynasty = 1300032282
+}
+
+house_w20c_liaquat = {
+	name = "house_w20c_liaquat"
+	dynasty = 1300032283
+}
+
+house_w20c_savarkar = {
+	name = "house_w20c_savarkar"
+	dynasty = 1300032284
+}
+
+house_w20c_senanayake = {
+	name = "house_w20c_senanayake"
+	dynasty = 1300032287
+}
+
+house_w20c_saya_san = {
+	name = "house_w20c_saya_san"
+	dynasty = 1300032288
+}
+
+house_w20c_aung_san = {
+	name = "house_w20c_aung_san"
+	dynasty = 1300032289
+}
+
+house_w20c_hatta = {
+	name = "house_w20c_hatta"
+	dynasty = 1300032290
+}
+
+house_w20c_tan_malaka = {
+	name = "house_w20c_tan_malaka"
+	dynasty = 1300032291
+}
+
+house_w20c_nguyen_thai_hoc = {
+	name = "house_w20c_nguyen_thai_hoc"
+	dynasty = 1300032292
+}
+
+house_w20c_pridi = {
+	name = "house_w20c_pridi"
+	dynasty = 1300032295
+}
+
+house_w20c_phibun = {
+	name = "house_w20c_phibun"
+	dynasty = 1300032296
+}
+
+house_w20c_zhang_zongchang = {
+	name = "house_w20c_zhang_zongchang"
+	dynasty = 1300032298
+}
+
+house_w20c_wu_peifu = {
+	name = "house_w20c_wu_peifu"
+	dynasty = 1300032299
+}
+
+house_w20c_yang_yuting = {
+	name = "house_w20c_yang_yuting"
+	dynasty = 1300032300
+}
+
+house_w20c_long_yun = {
+	name = "house_w20c_long_yun"
+	dynasty = 1300032301
+}
+
+house_w20c_peng_dehuai = {
+	name = "house_w20c_peng_dehuai"
+	dynasty = 1300032304
+}
+
+house_w20c_deng_xiaoping = {
+	name = "house_w20c_deng_xiaoping"
+	dynasty = 1300032305
+}
+
+house_w20c_chen_duxiu = {
+	name = "house_w20c_chen_duxiu"
+	dynasty = 1300032306
+}
+
+house_w20c_choibalsan = {
+	name = "house_w20c_choibalsan"
+	dynasty = 1300032307
+}
+
+house_w20c_tojo = {
+	name = "house_w20c_tojo"
+	dynasty = 1300032308
+}
+
+house_w20c_ishiwara = {
+	name = "house_w20c_ishiwara"
+	dynasty = 1300032309
+}
+
+house_w20c_takahashi_korekiyo = {
+	name = "house_w20c_takahashi_korekiyo"
+	dynasty = 1300032310
+}
+
+house_w20c_inukai = {
+	name = "house_w20c_inukai"
+	dynasty = 1300032311
+}
+
+house_w20c_konoe = {
+	name = "house_w20c_konoe"
+	dynasty = japanese_fujiwara
+}
+
+house_w20c_yamamoto_isoroku = {
+	name = "house_w20c_yamamoto_isoroku"
+	dynasty = 1300032314
+}
+
+house_w20c_kita_ikki = {
+	name = "house_w20c_kita_ikki"
+	dynasty = 1300032315
+}
+
+house_w20c_nagako = {
+	name = "house_w20c_nagako"
+	dynasty = japanese_yamato
+}
+
+house_w20c_kim_il_sung = {
+	name = "house_w20c_kim_il_sung"
+	dynasty = 1300032318
 }

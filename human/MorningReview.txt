@@ -1,4 +1,49 @@
-﻿0.1.35   •   The real borders of 1901 and 1929.
+﻿0.1.36   •   The rulers, families and key figures of 1901 and 1929.
+
+What changed since 0.1.35
+
+• Every named person has a real family name, and many belong to dynasties
+  that CK3 already had. The King of Spain is House Bourbon of the Bourbons.
+• All 806 of them have traits and skills from the historical record. Before,
+  386 had none and most of the rest shared the same three.
+• 302 people who mattered are new, each at a court: Hitler, Franco, Tito,
+  Molotov, de Valera, Kitchener, Krupp, Enver, Rasputin, Tata and others.
+• 158 families start with the splendor and legacies that suit them.
+• States and their rulers have the English names of the time: the Ottoman
+  Empire, the Soviet Union, Roumania, Servia, the King of the Hellenes.
+• Parliament is unchanged and on hold.
+
+START HERE   •   New games in both years, no earlier saves needed
+
+Choose 0.1.36 - Choose a Character in releases\Compare. Use a new save name.
+Rulers.txt lists every family rating, every newcomer and every state name.
+
+1   Do the families read well?
+    Open Alfonso XIII, Wilhelm II, George V and Hirohito. Look at the house,
+    the dynasty and its legacies. Is any name still wrong or clumsy?
+
+2   Do people have the right character?
+    Open somebody you know a lot about. Do the traits fit? If not, tell us
+    the name and the traits you would give.
+
+3   Is anyone missing?
+    The new people are listed by country and year in Rulers.txt. Name anyone
+    you looked for and did not find.
+
+4   Are the family ratings fair?
+    Splendor and legacies are our judgement. Tell us which family is too
+    strong or too weak.
+
+5   Do names of children look right?
+    People in the mod carry their whole name. A child born in play has a
+    first name and gets the family name after it.
+
+What we checked
+
+@@CHECKED@@
+
+Earlier checkpoint
+0.1.34 and 0.1.35   •   The real borders of 1901 and 1929.
 
 What changed since 0.1.33
 
@@ -10,7 +55,7 @@ What changed since 0.1.33
 
 START HERE   •   New games in both years, no earlier saves needed
 
-Choose 0.1.35 - Choose a Character in releases\Compare. Use a new save name.
+Choose 0.1.36 - Choose a Character in releases\Compare. Use a new save name.
 
 1   Does the map look right?
     Open 1901, then 1929, in the realms map mode. Look first at the part of

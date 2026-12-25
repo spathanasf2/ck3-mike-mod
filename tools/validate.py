@@ -15,8 +15,7 @@ HUMAN = ROOT / "human"
 YEARS = (1901, 1929)
 RANK = "hekdcb"
 EXPECTED = dict(bookmarks=33, cards_1901=56, cards_1929=87, leaders=141,
-                backgrounds=33, named=806, placeholders=9486, legacy=68158,
-                dynasties=559, houses=565, family_titles=429, base_titles=19698,
+                backgrounds=33, placeholders=9486, legacy=68158, family_titles=429, base_titles=19698,
                 province_blocks=12125)
 
 
@@ -153,6 +152,16 @@ def check_seats(titles, errors):
             errors.append(f"{year} {holder}: missing territorial seat")
 
 
+def rows(name):
+    with (ROOT / "data/people" / name).open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def borrowed():
+    """CK3's own dynasties that houses of this mod belong to."""
+    return {r["dynasty"] for r in rows("ck3_dynasties.csv")}
+
+
 def installed_checks(game, base, custom, dynasties, errors):
     """Check data keys against a local game installation without bundling game files."""
     def database(folder, pattern):
@@ -172,6 +181,8 @@ def installed_checks(game, base, custom, dynasties, errors):
         errors.append(f"CK3 changed {rule}; update zz_w20c_succession.txt")
     for key in sorted(base - installed):
         errors.append(f"Unknown installed title {key}")
+    for key in sorted(borrowed() - database("dynasties", r"^([\w.-]+)\s*=\s*\{")):
+        errors.append(f"Unknown installed dynasty {key}")
     text = "\n".join([*custom.values(), *dynasties.values()])
     for field, folder in [("culture", "culture/cultures"), ("faith", "religion/faith_types"),
                           ("rite", "religion/rite_types"), ("trait", "traits")]:
@@ -199,8 +210,9 @@ def validate(mod: Path, game: Path | None = None):
     dynasties = indexed(mod / "common/dynasties", errors)
     houses = indexed(mod / "common/dynasty_houses", errors)
     family = indexed(mod / "common/landed_titles", errors)
+    shared = borrowed()
     for key, body in houses.items():
-        if scalar(body, "dynasty") not in dynasties:
+        if scalar(body, "dynasty") not in dynasties.keys() | shared:
             errors.append(f"{key}: missing dynasty")
     friends = set()
     for key, body in people.items():
@@ -231,7 +243,9 @@ def validate(mod: Path, game: Path | None = None):
                   legacy=len(seen)-len(modern), dynasties=len(dynasties), houses=len(houses),
                   family_titles=len(family), base_titles=len(records)-len(custom),
                   province_blocks=sum(1 for _ in definitions(mod / "history/provinces")))
-    for key, expected in EXPECTED.items():
+    planned = dict(named=len(rows("people.csv")) + len(rows("newcomers.csv")), houses=len(rows("houses.csv")),
+                   dynasties=sum(not r["key"] for r in rows("dynasties.csv")))
+    for key, expected in {**EXPECTED, **planned}.items():
         if counts[key] != expected:
             errors.append(f"{key}: expected {expected}, found {counts[key]}")
     if game:

@@ -1,73 +1,124 @@
-title,year,law,realm,ruler,ruler_f
-e_france,both,republic,,,
-e_germany,1929,republic,,,
-e_russia,1901,,Empire,Tsar,Tsarina
-e_russia,1929,soviet,,,
-e_italy,both,kingdom,,,
-e_spain,both,kingdom,,,
-e_nusantara,both,kingdom,,,
-k_portugal,1929,republic,,,
-d_luxembourg,both,,Grand Duchy,Grand Duke,Grand Duchess
-k_switzerland,both,republic,,,
-d_iceland,1929,kingdom,,,
-k_finland,1929,republic,,,
-k_esthonia,1929,republic,,,
-k_livonia,1929,republic,,,
-k_lithuania,1929,republic,,,
-k_poland,1929,republic,,,
-k_bohemia,1929,republic,,,
-k_austria,1929,republic,,,
-k_hungary,both,,Kingdom,Regent,Regent
-k_hellas,1901,kingdom,,,
-k_hellas,1929,republic,,,
-k_albania,1929,kingdom,,,
-k_anatolia,1929,republic,,,
-e_anatolia,1901,,Empire,Sultan,Sultana
-e_carpathia,1901,,Empire,Emperor,Empress
-k_egypt,1901,,Khedivate,Khedive,Khedive
-k_egypt,1929,kingdom,,,
-k_bulgaria,1901,,Principality,Prince,Princess
-k_bulgaria,1929,kingdom,,,
-d_duklja,1901,,Principality,Prince,Princess
-k_krete,1901,,Autonomous State,High Commissioner,High Commissioner
-d_bassa,both,republic,,,
-k_mesopotamia,1929,kingdom,,,
-k_syria,1929,,State,Head of State,Head of State
-d_lebanon,1929,republic,,,
-k_jerusalem,1929,,Mandate,High Commissioner,High Commissioner
-d_amman,1929,,Emirate,Emir,Emira
-k_arabia,1901,,Emirate,Emir,Emira
-k_arabia,1929,kingdom,,,
-k_yemen,1929,,Kingdom,Imam,Queen
-d_w20c_asir,1929,,Emirate,Emir,Emira
-d_w20c_kuwait,both,,Sheikhdom,Sheikh,Sheikha
-d_w20c_qatar,both,,Sheikhdom,Sheikh,Sheikha
-d_w20c_trucial,both,,Sheikhdoms,Sheikh,Sheikha
-d_bahrain,both,,Sheikhdom,Sheikh,Sheikha
-d_oman,both,,Sultanate,Sultan,Sultana
-e_persia,both,,Empire,Shah,Shahbanu
-k_kabulistan,1901,,Emirate,Emir,Emira
-k_kabulistan,1929,kingdom,,,
-k_transoxiana,1901,,Emirate,Emir,Emira
-d_khorezm,1901,,Khanate,Khan,Khatun
-k_himalaya,both,kingdom,,,
-d_bumthang,1901,,Country,Penlop,Penlop
-d_bumthang,1929,kingdom,,,
-e_tibet,both,,Country,Dalai Lama,Dalai Lama
-h_china,1901,,Empire,Emperor,Empress
-h_china,1929,republic,,,
-e_mongolia,1929,,People's Republic,Chairman,Chairwoman
-k_tuva,1929,,People's Republic,Chairman,Chairwoman
-e_japan,both,,Empire,Emperor,Empress
-e_goryeo,1901,,Empire,Emperor,Empress
-k_siam,both,kingdom,,,
-k_lusung,both,,Territory,Governor-General,Governor-General
-d_pomerelia,1929,,Free City,President,President
-d_w20c_saar,1929,,Territory,Chairman,Chairwoman
-k_maghreb,both,,Sultanate,Sultan,Sultana
-e_abyssinia,both,,Empire,Emperor,Empress
-k_hausaland,1901,,Caliphate,Caliph,Caliph
-k_kanem,1901,,Sultanate,Emir,Emira
-d_wadai,1901,,Sultanate,Sultan,Sultana
-k_darfur,1901,,Sultanate,Sultan,Sultana
-d_tibesti,1901,,Order,Sheikh,Sheikha
+title,year,name,the,realm,ruler,ruler_f
+d_bahrain,1901,Bahrein,,Sheikhdom,Sheikh,Sheikha
+d_bassa,1901,Liberia,,Republic,President,President
+d_bumthang,1901,Bhutan,,State,Penlop,Penlop
+d_duklja,1901,Montenegro,,Principality,Prince,Princess
+d_khorezm,1901,Khiva,,Khanate,Khan,Khatun
+d_luxembourg,1901,Luxemburg,,Grand Duchy,Grand Duke,Grand Duchess
+d_oman,1901,Oman,,Sultanate,Sultan,Sultana
+d_tibesti,1901,Senussi,yes,Order,Sheikh,Sheikha
+d_w20c_kuwait,1901,Koweit,,Sheikhdom,Sheikh,Sheikha
+d_w20c_qatar,1901,Katar,,Sheikhdom,Sheikh,Sheikha
+d_w20c_trucial,1901,Trucial Coast,yes,,Sheikh,Sheikha
+d_wadai,1901,Wadai,,Sultanate,Sultan,Sultana
+e_abyssinia,1901,Abyssinia,,Empire,Emperor,Empress
+e_anatolia,1901,Ottoman Empire,yes,,Sultan,Sultana
+e_carpathia,1901,Austria-Hungary,,Dual Monarchy,Emperor,Empress
+e_france,1901,France,,Republic,President,President
+e_germany,1901,German Empire,yes,,Kaiser,Kaiserin
+e_goryeo,1901,Korea,,Empire,Emperor,Empress
+e_italy,1901,Italy,,Kingdom,King,Queen
+e_japan,1901,Japan,,Empire,Emperor,Empress
+e_nusantara,1901,Netherlands,yes,Kingdom,King,Queen
+e_persia,1901,Persia,,Empire,Shah,Queen
+e_russia,1901,Russia,,Empire,Tsar,Tsarina
+e_spain,1901,Spain,,Kingdom,King,Queen
+e_tibet,1901,Tibet,,State,Dalai Lama,Dalai Lama
+h_china,1901,China,,Empire,Emperor,Empress
+k_arabia,1901,Jebel Shammar,,Emirate,Emir,Emira
+k_bavaria,1901,Bavaria,,Kingdom,King,Queen
+k_brunei,1901,Brunei,,Sultanate,Sultan,Sultana
+k_bulgaria,1901,Bulgaria,,Principality,Prince,Princess
+k_chenla,1901,Cambodia,,Kingdom,King,Queen
+k_dacia,1901,Roumania,,Kingdom,King,Queen
+k_darfur,1901,Darfur,,Sultanate,Sultan,Sultana
+k_denmark,1901,Denmark,,Kingdom,King,Queen
+k_egypt,1901,Egypt,,Khedivate,Khedive,Khedivah
+k_hausaland,1901,Sokoto,,Empire,Sultan,Sultana
+k_hellas,1901,Greece,,Kingdom,King,Queen
+k_himalaya,1901,Nepal,,Kingdom,King,Queen
+k_kabulistan,1901,Afghanistan,,Emirate,Amir,Amira
+k_kanem,1901,Bornu,,Sultanate,Sultan,Sultana
+k_karnata,1901,Mysore,,State,Maharaja,Maharani
+k_kashmir,1901,Kashmir,,State,Maharaja,Maharani
+k_krete,1901,Crete,,Autonomous State,High Commissioner,High Commissioner
+k_lhomon,1901,Luang Prabang,,Kingdom,King,Queen
+k_lotharingia,1901,Belgium,,Kingdom,King,Queen
+k_lusung,1901,Philippine Islands,yes,,Military Governor,Military Governor
+k_maghreb,1901,Morocco,,Empire,Sultan,Sultana
+k_norway,1901,Norway,,Kingdom,King,Queen
+k_portugal,1901,Portugal,,Kingdom,King,Queen
+k_serbia,1901,Servia,,Kingdom,King,Queen
+k_siam,1901,Siam,,Kingdom,King,Queen
+k_swabia,1901,Württemberg,,Kingdom,King,Queen
+k_sweden,1901,Sweden,,Kingdom,King,Queen
+k_switzerland,1901,Switzerland,,Confederation,President,President
+k_transoxiana,1901,Bokhara,,Khanate,Emir,Emira
+k_viet,1901,Annam,,Empire,Emperor,Empress
+d_amman,1929,Trans-Jordan,,Emirate,Amir,Amira
+d_bahrain,1929,Bahrein,,Sheikhdom,Sheikh,Sheikha
+d_bassa,1929,Liberia,,Republic,President,President
+d_bumthang,1929,Bhutan,,Kingdom,Maharaja,Maharani
+d_iceland,1929,Iceland,,Kingdom,King,Queen
+d_lebanon,1929,Lebanon,,Republic,President,President
+d_luxembourg,1929,Luxemburg,,Grand Duchy,Grand Duke,Grand Duchess
+d_oman,1929,Muscat and Oman,,Sultanate,Sultan,Sultana
+d_pomerelia,1929,Danzig,,Free City,President,President
+d_w20c_asir,1929,Asir,,Principate,Emir,Emira
+d_w20c_kuwait,1929,Kuwait,,Sheikhdom,Sheikh,Sheikha
+d_w20c_qatar,1929,Qatar,,Sheikhdom,Sheikh,Sheikha
+d_w20c_saar,1929,Saar Basin,yes,Territory,Chairman,Chairwoman
+d_w20c_trucial,1929,Trucial Coast,yes,,Sheikh,Sheikha
+d_zanzibar,1929,Zanzibar,,Sultanate,Sultan,Sultana
+e_abyssinia,1929,Abyssinia,,Empire,Emperor,Empress
+e_france,1929,France,,Republic,President,President
+e_germany,1929,Germany,,Republic,President,President
+e_italy,1929,Italy,,Kingdom,King,Queen
+e_japan,1929,Japan,,Empire,Emperor,Empress
+e_mongolia,1929,Outer Mongolia,,People's Republic,Chairman,Chairwoman
+e_nusantara,1929,Netherlands,yes,Kingdom,King,Queen
+e_persia,1929,Persia,,Empire,Shah,Queen
+e_russia,1929,Soviet Union,yes,,Chairman,Chairwoman
+e_spain,1929,Spain,,Kingdom,King,Queen
+e_tibet,1929,Tibet,,State,Dalai Lama,Dalai Lama
+h_china,1929,China,,Republic,President,President
+k_albania,1929,Albania,,Kingdom,King,Queen
+k_anatolia,1929,Turkey,,Republic,President,President
+k_arabia,1929,Hejaz and Nejd,,Kingdom,King,Queen
+k_austria,1929,Austria,,Republic,President,President
+k_bavaria,1929,Bavaria,,Free State,Prime Minister,Prime Minister
+k_bohemia,1929,Czechoslovakia,,Republic,President,President
+k_brunei,1929,Brunei,,Sultanate,Sultan,Sultana
+k_bulgaria,1929,Bulgaria,,Kingdom,King,Queen
+k_chenla,1929,Cambodia,,Kingdom,King,Queen
+k_dacia,1929,Roumania,,Kingdom,King,Queen
+k_denmark,1929,Denmark,,Kingdom,King,Queen
+k_egypt,1929,Egypt,,Kingdom,King,Queen
+k_esthonia,1929,Estonia,,Republic,State Head,State Head
+k_finland,1929,Finland,,Republic,President,President
+k_hellas,1929,Greece,,Republic,President,President
+k_himalaya,1929,Nepal,,Kingdom,King,Queen
+k_hungary,1929,Hungary,,Kingdom,Regent,Regent
+k_jerusalem,1929,Palestine,,Mandated Territory,High Commissioner,High Commissioner
+k_kabulistan,1929,Afghanistan,,Kingdom,King,Queen
+k_karnata,1929,Mysore,,State,Maharaja,Maharani
+k_kashmir,1929,Kashmir,,State,Maharaja,Maharani
+k_lhomon,1929,Luang Prabang,,Kingdom,King,Queen
+k_lithuania,1929,Lithuania,,Republic,President,President
+k_livonia,1929,Latvia,,Republic,President,President
+k_lotharingia,1929,Belgium,,Kingdom,King,Queen
+k_lusung,1929,Philippine Islands,yes,,Governor-General,Governor-General
+k_maghreb,1929,Morocco,,Empire,Sultan,Sultana
+k_mesopotamia,1929,Iraq,,Kingdom,King,Queen
+k_norway,1929,Norway,,Kingdom,King,Queen
+k_poland,1929,Poland,,Republic,President,President
+k_portugal,1929,Portugal,,Republic,President,President
+k_serbia,1929,"Serbs, Croats and Slovenes",yes,Kingdom,King,Queen
+k_siam,1929,Siam,,Kingdom,King,Queen
+k_swabia,1929,Württemberg,,Republic,State President,State President
+k_sweden,1929,Sweden,,Kingdom,King,Queen
+k_switzerland,1929,Switzerland,,Confederation,President,President
+k_syria,1929,Syria,,State,Prime Minister,Prime Minister
+k_tuva,1929,Tannu Tuva,,People's Republic,Chairman,Chairwoman
+k_viet,1929,Annam,,Empire,Emperor,Empress
+k_yemen,1929,Yemen,,Imamate,Imam,Queen

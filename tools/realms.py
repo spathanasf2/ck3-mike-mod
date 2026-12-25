@@ -16,7 +16,7 @@ from pathlib import Path
 import re
 import unicodedata
 
-from . import forms
+from . import forms, people as roster
 from .script import blocks, read, scalar
 from .validate import HUMAN, RANK, ROOT, SOURCE
 
@@ -545,20 +545,16 @@ def slug(text):
 
 def rulers(atlas, years):
     """The people who govern the new states, and nameless lords for land that changed hands."""
-    people, houses, words, used = [], {}, {}, {}
+    people, used = [], {}
+    character = {r["id"]: r for r in roster.table("people.csv")}
     for r in table("people.csv"):
-        house = r["house"]
-        if house and not house.startswith("house_"):
-            key = f"house_w20c_map_{slug(house)}"
-            if key not in houses:
-                houses[key] = (r["id"], r["culture"])
-                words[key], words[key.replace("house_", "dynn_", 1)] = house, house
-            house = key
-        body = [f'name = "{r["name"]}"']
-        body += [f"dynasty_house = {house}"] if house else []
+        c = character[r["id"]]
+        body = [f'name = "{c["name"]}"']
+        body += [f'dynasty_house = {c["house"]}'] if c["house"] else []
+        body += [link for link in r["links"].split(";") if link]
         body += [f'faith = {r["faith"]}'] + ([f'rite = {r["rite"]}'] if r["rite"] else [])
-        body += [f'culture = "{r["culture"]}"', "disallow_random_traits = yes",
-                 f'{r["birth"]} = {{ birth = yes }}', f'{r["death"]} = {{ death = yes }}']
+        body += [f'culture = "{r["culture"]}"', *roster.character(c), "disallow_random_traits = yes",
+                 f'{r["birth"]} = {{ birth = yes }}', *roster.gained(c, r["birth"]), f'{r["death"]} = {{ death = yes }}']
         people.append(f'{r["id"]} = {{\n' + "".join(f"\t{line}\n" for line in body) + "}\n")
     crowd = {}
     source = read(MOD / "history/characters/01_w20c_placeholders.txt")
@@ -579,9 +575,7 @@ def rulers(atlas, years):
             body += [f'rite = {old["rite"]}'] if old["rite"] else []
             body += [f"{y - 30 - (i * 5) % 21}.{1 + i % 12}.{1 + (i * 3) % 27} = {{ birth = yes }}"]
             people.append(f"{new} = {{\n" + "".join(f"\t{line}\n" for line in body) + "}\n")
-    dynasties = "\n".join(f'{i} = {{\n\tname = "{k.replace("house_", "dynn_", 1)}"\n\tculture = "{c}"\n}}\n' for k, (i, c) in houses.items())
-    lines = "\n".join(f'{k} = {{\n\tname = "{k}"\n\tdynasty = {i}\n}}\n' for k, (i, _) in houses.items())
-    return "\n".join(people), dynasties, lines, words
+    return "\n".join(people)
 
 
 def names(atlas, years):
@@ -594,12 +588,20 @@ def names(atlas, years):
                 key = use[1901][c]
             use[y][c] = key
             text[key] = r[f"name_{y}"]
+    named = {(r["title"], r["year"]) for r in table("forms.csv")}
     titles = {(r["title"], y): r for r in table("title_names.csv") for y in YEARS} if (DATA / "title_names.csv").is_file() else {}
     for y in YEARS:
         for o, s in years[y].states.items():
-            if s["name"]:
+            if s["name"] and (s["title"], str(y)) not in named:
                 key = f"w20c_state_{o.lower()}_{y}"
                 use[y][s["title"]], text[key] = key, s["name"]
+        for r in table("forms.csv"):
+            if r["year"] == str(y):
+                key = f"w20c_state_{slug(r['title'])}_{y}"
+                # "The Soviet Union" stands alone. "Kingdom of the Netherlands" needs its article inside.
+                use[y][r["title"]], text[key] = key, ("the " if r["the"] and r["realm"] else "") + r["name"]
+                if r["the"] and not r["realm"]:
+                    text[f"{key}_article"] = "the "
         for (t, year), r in titles.items():
             if year == y and t not in use[y] and r[f"name_{y}"]:
                 key = f"w20c_region_{slug(t)}_{y}"
@@ -655,13 +657,9 @@ def render(atlas, years, text):
 def outputs(atlas, years):
     """Every generated file. A test compares these with what is on disk."""
     history, places = render(atlas, years, read(TITLES))
-    people, dynasties, houses, families = rulers(atlas, years)
     yml = lambda words: "l_english:\n" + "".join(f' {k}:0 "{v}"\n' for k, v in sorted(words.items()))
     wording = {MOD / path: text for path, text in forms.generate(table("forms.csv"), slug).items()}
-    return {**wording, TITLES: history, PLACES: yml(places), RULERS: people,
-            MOD / "common/dynasties/04_w20c_map_rulers.txt": dynasties,
-            MOD / "common/dynasty_houses/04_w20c_map_rulers.txt": houses,
-            MOD / "localization/english/w20c_map_rulers_l_english.yml": yml(families)}
+    return {**wording, TITLES: history, PLACES: yml(places), RULERS: rulers(atlas, years)}
 
 
 def barony_exceptions(years):

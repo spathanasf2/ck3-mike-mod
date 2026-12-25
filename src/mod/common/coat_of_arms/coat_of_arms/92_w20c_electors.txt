@@ -194,7 +194,7 @@
 	}
 }
 
-1300019219 = { # John Davidson
+1300019219 = { # J. C. C. Davidson
 	pattern = "pattern_quarter.dds"
 	color1 = "purple"
 	color2 = "black"

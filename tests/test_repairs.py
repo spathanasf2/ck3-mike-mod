@@ -60,9 +60,8 @@ class RepairTests(unittest.TestCase):
         shields = dict(re.findall(r"(?m)^(\w+) = (\w+)$", read(folder / "94_w20c_houses.txt")))
         for name in ("92_w20c_electors.txt", "93_w20c_return.txt"):
             for dynasty, _ in blocks(read(folder / name)):
-                own = [h for h, body in houses.items() if scalar(body, "dynasty") == dynasty]
-                self.assertEqual([shields[h] for h in own], [dynasty] * len(own))
-                self.assertTrue(own)
+                own = [h for h, shield in shields.items() if shield == dynasty and h in houses]
+                self.assertEqual(len(own), 1, dynasty)
         self.assertEqual(shields["house_w20c_windsor_british"], "k_england")
 
     def test_the_crown_passes_whole(self):
