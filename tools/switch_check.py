@@ -24,7 +24,11 @@ def targets(mod: Path, year: int) -> dict[str, str]:
     for title, body in definitions(mod / "history/titles"):
         if title.startswith(("b_", "c_nf_")):
             continue
-        holder = scalar(dict(blocks(body)).get(stamp, ""), "holder", "0")
+        # The package names a ruler once, on the day of his accession.
+        holder, start = "0", tuple(map(int, stamp.split(".")))
+        for date, entry in blocks(body):
+            if tuple(map(int, date.split("."))) <= start:
+                holder = scalar(entry, "holder", holder)
         if holder == "0":
             continue
         if title.startswith(("e_", "h_")) or title in cards:

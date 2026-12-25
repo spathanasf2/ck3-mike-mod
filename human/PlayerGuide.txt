@@ -1,4 +1,4 @@
-﻿THE WARS OF THE 20TH CENTURY  |  0.1.36
+﻿THE WARS OF THE 20TH CENTURY  |  0.1.37
 Playtest build for Crusader Kings III 1.21.2 (Florin) with Roads to Power
 
 Start a fresh 1929 test campaign. Open Westminster at the bottom of
@@ -11,9 +11,9 @@ INSTALL ON WINDOWS
    folder, usually Documents\Paradox Interactive\Crusader Kings III\.
    If Windows redirects Documents to OneDrive, use that Documents folder.
    The ZIP already includes mod\, so extract one level above it.
-2. Check for both mod\20th_Century_Wars_0.1.36.mod and
-   mod\20th_Century_Wars_0.1.36\descriptor.mod. Keep both descriptors.
-3. Enable only The Wars of the 20th Century 0.1.36 in a fresh playset.
+2. Check for both mod\20th_Century_Wars_0.1.37.mod and
+   mod\20th_Century_Wars_0.1.37\descriptor.mod. Keep both descriptors.
+3. Enable only The Wars of the 20th Century 0.1.37 in a fresh playset.
    Use a new game with No End Date. Earlier saves have not been tested.
 
 CHOOSE A CAREER • 1929
@@ -35,6 +35,11 @@ THE GOVERNMENT'S TIMETABLE • 1901 AND 1929
 A computer-run government now calls its own votes and writes to you when
 the House divides. On the throne, the Prime Minister comes to see you.
 See GovernmentBusiness.txt.
+
+PRESIDENTS, HEIRS AND ALLIANCES • 1901 AND 1929
+Presidents are elected for a term and crowns follow their own house. When
+your president dies or leaves office, you go on as the head of his family.
+Real alliances are in force from the first day. Realms.txt lists them all.
 
 ELECTION • 1929
 Westminster → Election → Review transfer lets you schedule MacDonald's

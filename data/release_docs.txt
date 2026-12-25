@@ -27,6 +27,7 @@ PlayerGuide.txt
 PlaytestResults.txt
 Pressure.txt
 RealmSeats.csv
+Realms.txt
 RoyalStanding.txt
 Rulers.txt
 RulerSwitching.txt

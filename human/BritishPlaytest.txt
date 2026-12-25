@@ -1,9 +1,9 @@
-﻿British realm playtest • 0.1.36
+﻿British realm playtest • 0.1.37
 
 START HERE   •   Fresh 1929 game, no earlier saves needed
 
-Choose 0.1.36 - Choose a Character in releases\Compare, then 1929 →
-Westminster. The other 0.1.36 shortcuts open the same version. Use a new
+Choose 0.1.37 - Choose a Character in releases\Compare, then 1929 →
+Westminster. The other 0.1.37 shortcuts open the same version. Use a new
 save name. Your 0.1.32 campaigns stay in their own profile.
 
 1   Does the government feel alive?

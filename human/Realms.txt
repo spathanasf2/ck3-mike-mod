@@ -348,7 +348,8 @@ Empire of China
 
 Autonomous State of Crete
   High Commissioner Prince George, since 21 December 1898. Capital: Canea.
-  Elected every 3 years. Candidates: Alexandros Zaimis.
+  Elected every 3 years. This term ended on 21 December 1901. Candidates:
+  Alexandros Zaimis.
 
 Sultanate of Darfur
   Sultan Ali Dinar, since 1 September 1898. Capital: El Fasher.
@@ -368,8 +369,8 @@ Khedivate of Egypt
 
 Republic of France
   President Émile Loubet, since 18 February 1899. Capital: Paris.
-  Elected every 7 years. Candidates: Armand Fallières, Paul Doumer, Léon
-  Bourgeois, Henri Brisson.
+  Elected every 7 years. This term ended on 18 February 1906. Candidates:
+  Armand Fallières, Paul Doumer, Léon Bourgeois, Henri Brisson.
     Government-General of Algeria: Governor-General Charles Jonnart
     Empire of Annam: Emperor Thành Thái
     Residency-General of Bizerta and Southern Tunisia: Resident-General
@@ -496,8 +497,8 @@ Sheikhdom of Koweit
 
 Republic of Liberia
   President Garretson W. Gibson, since 11 December 1900. Capital: Monrovia.
-  Elected every 2 years. Candidates: Arthur Barclay, William D. Coleman,
-  Joseph D. Summerville.
+  Elected every 2 years. This term ended on 6 January 1902. Candidates: Arthur
+  Barclay, William D. Coleman, Joseph D. Summerville.
 
 Grand Duchy of Luxemburg
   Grand Duke Adolphe, since 23 November 1890. Capital: Luxembourg.
@@ -798,8 +799,8 @@ Kingdom of Sweden
 
 Confederation of Switzerland
   President Ernst Brenner, since 1 January 1901. Capital: Berne.
-  Elected every year. Candidates: Josef Zemp, Adolf Deucher, Robert Comtesse,
-  Marc-Émile Ruchet.
+  Elected every year. This term ended on 31 December 1901. Candidates: Josef
+  Zemp, Adolf Deucher, Robert Comtesse, Marc-Émile Ruchet.
 
 State of Tibet
   Dalai Lama Thubten Gyatso, since 31 July 1879. Capital: Lhasa.
@@ -962,8 +963,8 @@ Emirate of Asir
 
 Republic of Austria
   President Wilhelm Miklas, since 10 December 1928. Capital: Vienna.
-  Elected every 4 years. Candidates: Karl Renner, Johannes Schober, Ignaz
-  Seipel.
+  Elected every 4 years. This term ended on 9 October 1931. Candidates: Karl
+  Renner, Johannes Schober, Ignaz Seipel.
     State of Carinthia: Governor Arthur Lemisch
     State of Lower Austria: Governor Karl Buresch
     State of Salzburg: Governor Franz Rehrl
@@ -1195,8 +1196,8 @@ Republic of China
 
 Republic of Czechoslovakia
   President Thomas Masaryk, since 14 November 1918. Capital: Prague.
-  Elected every 7 years. Candidates: Edvard Beneš, Antonín Švehla, Bohumil
-  Němec, Karel Kramář.
+  Elected every 7 years. This term ended on 27 May 1934. Candidates: Edvard
+  Beneš, Antonín Švehla, Bohumil Němec, Karel Kramář.
     Land of Bohemia: Land President Hugo Kubát
     Land of Moravia-Silesia: Land President Jan Černý
     Land of Slovakia: Land President Ján Drobný
@@ -1204,8 +1205,8 @@ Republic of Czechoslovakia
 
 Free City of Danzig
   President Heinrich Sahm, since 6 December 1920. Capital: Danzig.
-  Elected every 4 years. Candidates: Ernst Ziehm, Hermann Rauschning, Arthur
-  Greiser.
+  Elected every 4 years. This term ended on 10 January 1931. Candidates: Ernst
+  Ziehm, Hermann Rauschning, Arthur Greiser.
 
 Kingdom of Denmark
   King Christian X, since 14 May 1912. Capital: Copenhagen.
@@ -1226,8 +1227,8 @@ Republic of Estonia
 
 Republic of Finland
   President Lauri Kristian Relander, since 1 March 1925. Capital: Helsinki.
-  Elected every 6 years. Candidates: Pehr Evind Svinhufvud, Kaarlo Juho
-  Ståhlberg, Kyösti Kallio, Väinö Tanner.
+  Elected every 6 years. This term ended on 2 March 1931. Candidates: Pehr
+  Evind Svinhufvud, Kaarlo Juho Ståhlberg, Kyösti Kallio, Väinö Tanner.
     Province of Häme: Governor Albert von Hellens
     Province of Kuopio: Governor Gustaf Ignatius
     Province of Mikkeli: Governor Albin Pulkkinen
@@ -1239,8 +1240,8 @@ Republic of Finland
 
 Republic of France
   President Gaston Doumergue, since 13 June 1924. Capital: Paris.
-  Elected every 7 years. Candidates: Paul Doumer, Aristide Briand, Pierre
-  Marraud, Albert Lebrun.
+  Elected every 7 years. This term ended on 13 June 1931. Candidates: Paul
+  Doumer, Aristide Briand, Pierre Marraud, Albert Lebrun.
     Confederation of Ahaggar: Amenokal Akhamuk ag Ihemma
     Government-General of Algeria: Governor-General Pierre Bordes
     Empire of Annam: Emperor Bảo Đại
@@ -1278,8 +1279,8 @@ Republic of France
 
 Republic of Germany
   President Paul von Hindenburg, since 12 May 1925. Capital: Berlin.
-  Elected every 7 years. Candidates: Adolf Hitler, Ernst Thälmann, Wilhelm
-  Marx, Otto Braun.
+  Elected every 7 years. This term ended on 12 May 1932. Candidates: Adolf
+  Hitler, Ernst Thälmann, Wilhelm Marx, Otto Braun.
     Free State of Anhalt: Prime Minister Heinrich Deist
     Republic of Baden: State President Josef Schmitt
     Free State of Bavaria: Prime Minister Heinrich Held
@@ -1314,8 +1315,9 @@ Republic of Germany
 
 Republic of Greece
   President Pavlos Kountouriotis, since 24 August 1926. Capital: Athens.
-  Elected every 5 years. Candidates: Alexandros Zaimis, Eleftherios Venizelos,
-  Georgios Kafantaris, Themistoklis Sofoulis.
+  Elected every 5 years. This term ended on 10 December 1929. Candidates:
+  Alexandros Zaimis, Eleftherios Venizelos, Georgios Kafantaris, Themistoklis
+  Sofoulis.
     Governorate-General of Crete: Governor-General Georgios Katechakis
     Governorate-General of Epirus: Governor-General Achilleas Kalevras
     Governorate-General of Macedonia: Governor-General Periklis Kallidopoulos
@@ -1399,23 +1401,23 @@ Sheikhdom of Kuwait
 
 Republic of Latvia
   President Gustavs Zemgals, since 8 April 1927. Capital: Riga.
-  Elected every 3 years. Candidates: Alberts Kviesis, Pauls Kalniņš, Kārlis
-  Ulmanis.
+  Elected every 3 years. This term ended on 11 April 1930. Candidates: Alberts
+  Kviesis, Pauls Kalniņš, Kārlis Ulmanis.
 
 Republic of Lebanon
   President Charles Debbas, since 26 May 1926. Capital: Beirut.
-  Elected every 3 years. Candidates: Émile Eddé, Bechara El Khoury, Muhammad
-  al-Jisr, Habib Pacha Saad.
+  Elected every 3 years. This term ended on 26 May 1929. Candidates: Émile
+  Eddé, Bechara El Khoury, Muhammad al-Jisr, Habib Pacha Saad.
 
 Republic of Liberia
   President Charles D. B. King, since 5 January 1920. Capital: Monrovia.
-  Elected every 4 years. Candidates: Edwin Barclay, Thomas J. R. Faulkner,
-  Allen Yancy, William Tubman.
+  Elected every 4 years. This term ended on 3 December 1930. Candidates: Edwin
+  Barclay, Thomas J. R. Faulkner, Allen Yancy, William Tubman.
 
 Republic of Lithuania
   President Antanas Smetona, since 19 December 1926. Capital: Kaunas.
-  Elected every 7 years. Candidates: Augustinas Voldemaras, Juozas Tūbelis,
-  Antanas Merkys.
+  Elected every 7 years. This term ended on 11 December 1931. Candidates:
+  Augustinas Voldemaras, Juozas Tūbelis, Antanas Merkys.
     Territory of Memel: Governor Antanas Merkys
 
 Grand Duchy of Luxemburg
@@ -1511,8 +1513,8 @@ Philippine Islands
 
 Republic of Poland
   President Ignacy Mościcki, since 4 June 1926. Capital: Warsaw.
-  Elected every 7 years. Candidates: Józef Piłsudski, Adolf Bniński, Edward
-  Rydz-Śmigły, Władysław Raczkiewicz.
+  Elected every 7 years. This term ended on 4 June 1933. Candidates: Józef
+  Piłsudski, Adolf Bniński, Edward Rydz-Śmigły, Władysław Raczkiewicz.
     Voivodeship of Białystok: Voivode Karol Kirst
     Voivodeship of Cracow: Voivode Mikołaj Kwaśniewski
     Voivodeship of Kielce: Voivode Władysław Korsak
@@ -1532,8 +1534,9 @@ Republic of Poland
 
 Republic of Portugal
   President Óscar Carmona, since 9 July 1926. Capital: Lisbon.
-  Elected every 5 years. Candidates: António de Oliveira Salazar, José Vicente
-  de Freitas, José Norton de Matos, Francisco Craveiro Lopes.
+  Elected every 5 years. This term ended on 15 April 1933. Candidates: António
+  de Oliveira Salazar, José Vicente de Freitas, José Norton de Matos,
+  Francisco Craveiro Lopes.
     Colony of Portuguese Guinea: Governor António Leite de Magalhães
     State of Portuguese India: Governor-General Pedro Massano de Amorim
     Colony of Portuguese Timor: Governor Abel da Costa Tavares
@@ -1553,8 +1556,8 @@ Kingdom of Roumania
 
 Territory of the Saar Basin
   Chairman Ernest Wilton, since 9 June 1927. Capital: Saarbrücken.
-  Elected every year. Candidates: Geoffrey Knox, Jean Morize, Bartholomäus
-  Kossmann, František Vezensky.
+  Elected every year. This term ended on 31 March 1929. Candidates: Geoffrey
+  Knox, Jean Morize, Bartholomäus Kossmann, František Vezensky.
 
 Kingdom of the Serbs, Croats and Slovenes
   King Alexander I, since 16 August 1921. Capital: Belgrade.
@@ -1636,8 +1639,8 @@ Kingdom of Sweden
 
 Confederation of Switzerland
   President Robert Haab, since 1 January 1929. Capital: Berne.
-  Elected every year. Candidates: Jean-Marie Musy, Heinrich Häberlin, Giuseppe
-  Motta, Edmund Schulthess.
+  Elected every year. This term ended on 31 December 1929. Candidates: Jean-
+  Marie Musy, Heinrich Häberlin, Giuseppe Motta, Edmund Schulthess.
 
 State of Syria
   Prime Minister Taj al-Din al-Hasani, since 14 February 1928. Capital:
@@ -1677,8 +1680,8 @@ Trucial Coast
 
 Republic of Turkey
   President Mustafa Kemal Pasha, since 29 October 1923. Capital: Angora.
-  Elected every 4 years. Candidates: İsmet İnönü, Fevzi Çakmak, Celâl Bayar,
-  Fethi Okyar.
+  Elected every 4 years. This term ended on 4 May 1931. Candidates: İsmet
+  İnönü, Fevzi Çakmak, Celâl Bayar, Fethi Okyar.
     Republic of Ararat: Commander Ihsan Nuri Pasha
     Province of Constantinople: Vali Muhittin Üstündağ
     Inspectorate-General of the Eastern Provinces: Inspector-General İbrahim

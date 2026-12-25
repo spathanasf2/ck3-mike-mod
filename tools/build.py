@@ -27,6 +27,24 @@ def exclusions():
     return by_key
 
 
+STARTS = ("1901.1.1", "1929.1.1")
+
+
+def reigning(body: str) -> str:
+    """CK3 counts a reign from the last entry that names a holder. The source names him again
+    at each start, for the tools. Leave that out when he came to the title on an earlier day."""
+    out, last, holder, since = [], 0, "", False
+    for m in re.finditer(r"\n\t(\d+\.\d+\.\d+) = \{\n\t\tholder = (\d+)\n", body):
+        if m[1] not in STARTS:
+            holder, since = m[2], True
+        elif since and m[2] == holder:
+            out += [body[last:m.start()], f"\n\t{m[1]} = {{\n"]
+            last = m.end()
+        else:
+            holder, since = m[2], False
+    return "".join(out) + body[last:]
+
+
 def render_titles(text: str, excluded: dict[str, tuple[str, str]]) -> str:
     """Resolve the higher titles first on each date, preserving order within each rank."""
     by_rank = {rank: [] for rank in RANK}
@@ -42,7 +60,7 @@ def render_titles(text: str, excluded: dict[str, tuple[str, str]]) -> str:
                     raise ValueError(f"{key}: cannot omit new barony history fields")
                 pending.discard(key)
                 continue
-        by_rank[key[0]].append(f"{key} = {{{body}}}\n")
+        by_rank[key[0]].append(f"{key} = {{{reigning(body)}}}\n")
     if pending:
         raise ValueError(f"Stale barony exceptions, including {min(pending)}")
     return "\n".join(record for group in by_rank.values() for record in group)

@@ -1,4 +1,46 @@
-﻿0.1.36   •   The rulers, families and key figures of 1901 and 1929.
+﻿0.1.37   •   Real provinces, successions, alliances and capitals.
+
+What changed since 0.1.36
+
+• Presidents are elected. In France you now see Fallières and Doumer as
+  candidates in 1901, and never the president's children.
+• Crowns pass to the real heir: Franz Ferdinand, the Tsar's brother
+  Mikhail, the oldest Ottoman prince.
+• Vassals are the real provinces with their real governors and princes.
+• 18 real alliances are in force on the first day.
+• Every state has its real capital.
+• Parliament is unchanged and on hold.
+
+START HERE   •   New games in both years, no earlier saves needed
+
+Choose 0.1.37 - Choose a Character in releases\Compare. Use a new save name.
+Realms.txt lists every state with its provinces, heirs and alliances.
+
+1   Do the presidents work?
+    Play Loubet or Doumergue and open the succession page. Are these the
+    right candidates? What happens when the term ends?
+
+2   Do the right people follow?
+    Open the heir of a ruler you know well. If he is wrong, tell us who
+    should follow.
+
+3   Do the realms look right inside?
+    Look at the vassals of Britain, Russia, China or the Ottoman Empire. Is
+    anybody missing, or under the wrong man?
+
+4   Do the alliances feel right?
+    Attack Belgium or Serbia. Who comes to help? Who should have?
+
+5   Do the uprisings bother you?
+    CK3's peasant risings still break up Russia and Britain after about
+    seven years. They did so before this update. See PlaytestResults.txt.
+
+What we checked
+
+@@RESULTS@@
+
+Earlier checkpoint
+0.1.36   •   The rulers, families and key figures of 1901 and 1929.
 
 What changed since 0.1.35
 
@@ -15,7 +57,7 @@ What changed since 0.1.35
 
 START HERE   •   New games in both years, no earlier saves needed
 
-Choose 0.1.36 - Choose a Character in releases\Compare. Use a new save name.
+Choose 0.1.37 - Choose a Character in releases\Compare. Use a new save name.
 Rulers.txt lists every family rating, every newcomer and every state name.
 
 1   Do the families read well?
@@ -45,8 +87,6 @@ legacy, placed every living newcomer at a court and printed all 1,634 names
 of living people, which we read for mistakes. We saw the 1901 start on
 screen. The 1929 start has not been looked at in a window yet.
 
-Heirs, vassals, alliances and capitals are the next update. In this one the
-President of France is still followed by the wrong people.
 
 Earlier checkpoint
 0.1.34 and 0.1.35   •   The real borders of 1901 and 1929.
@@ -61,7 +101,7 @@ What changed since 0.1.33
 
 START HERE   •   New games in both years, no earlier saves needed
 
-Choose 0.1.36 - Choose a Character in releases\Compare. Use a new save name.
+Choose 0.1.37 - Choose a Character in releases\Compare. Use a new save name.
 
 1   Does the map look right?
     Open 1901, then 1929, in the realms map mode. Look first at the part of

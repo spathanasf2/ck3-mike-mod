@@ -36,6 +36,7 @@ def render():
     with (ROOT / "data/realms/accessions.csv").open(encoding="utf-8", newline="") as f:
         since = {(r["place"], int(r["year"])): r["since"] for r in csv.DictReader(f)}
     pacts = table("pacts.csv")
+    ends = {(r["title"], int(r["year"])): date(r["term_end"]) for r in table("succession.csv") if r["term_years"] and r["term_end"]}
     kinds = lambda k: sum(r["kind"] == k for r in pacts)
     lords = {y: sum(n.row["holder"] != "" for n in r.plan.nodes) for y, r in years.items()}
     out = ["THE WARS OF THE 20TH CENTURY\nStates, provinces, succession and alliances on 1 January 1901 and 1929\n\n",
@@ -74,6 +75,8 @@ def render():
             if (t, y) in found and t not in PARKED:
                 kind, term, heirs = found[t, y]
                 line = RULE[kind] + (f" every {term} years" if term and term != "1" else " every year" if term else "") + "."
+                if term and (t, y) in ends:
+                    line += f" This term ended on {ends[t, y]}."
                 names = [who[h] for h in heirs if h in who]
                 if names:
                     line += (" Candidates: " if kind == "office" else " Next: ") + ", ".join(names) + "."

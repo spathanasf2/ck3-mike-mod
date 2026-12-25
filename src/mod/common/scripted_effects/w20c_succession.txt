@@ -35,6 +35,13 @@ w20c_take_office_effect = {
 						}
 					}
 				}
+				every_held_title = {
+					limit = {
+						tier = tier_county
+						title_province = { has_holding_type = tribal_holding }
+					}
+					title_province = { set_holding_type = castle_holding }
+				}
 				if = {
 					limit = {
 						has_dlc_feature = roads_to_power
@@ -49,13 +56,6 @@ w20c_take_office_effect = {
 						liege = this
 						save_scope_as = w20c_family_title
 					}
-				}
-				every_held_title = {
-					limit = {
-						tier = tier_county
-						title_province ?= { has_holding_type = tribal_holding }
-					}
-					title_province = { set_holding_type = castle_holding }
 				}
 				change_government = w20c_civil_government
 			}
@@ -73,9 +73,9 @@ w20c_take_office_effect = {
 				}
 			}
 			if = {
-				limit = { scope:w20c_office = { has_variable = w20c_term } }
+				limit = { scope:w20c_office = { has_variable = w20c_left } }
 				switch = {
-					trigger = scope:w20c_office.var:w20c_term
+					trigger = scope:w20c_office.var:w20c_left
 					1 = { w20c_set_law = { LAW = w20c_term_1 } }
 					2 = { w20c_set_law = { LAW = w20c_term_2 } }
 					3 = { w20c_set_law = { LAW = w20c_term_3 } }
@@ -518,6 +518,39 @@ w20c_player_child = {
 	}
 }
 
+w20c_term = {
+	title:$TITLE$ = {
+		set_variable = { name = w20c_term value = $YEARS$ }
+		set_variable = { name = w20c_left value = $LEFT$ }
+		set_variable = { name = w20c_until value = $UNTIL$ }
+	}
+}
+
+# Title scope. A full term begins this year.
+w20c_new_term_effect = {
+	if = {
+		limit = { has_variable = w20c_term }
+		set_variable = { name = w20c_left value = var:w20c_term }
+		set_variable = { name = w20c_until value = { value = current_year add = var:w20c_term } }
+	}
+}
+
+# Title scope, every January. CK3 forgets the length of a term outside its own republics, so the
+# year is kept here. The election decides who follows, or whether the holder stays.
+w20c_end_term_effect = {
+	if = {
+		limit = {
+			exists = holder
+			has_variable = w20c_until
+			var:w20c_until <= current_year
+			holder = { has_realm_law = w20c_office_succession_law primary_title = prev }
+		}
+		w20c_new_term_effect = yes
+		w20c_take_office_effect = yes
+		holder = { end_elective_term = yes }
+	}
+}
+
 w20c_office = {
 	title:$TITLE$ = {
 		set_variable = { name = w20c_rule value = flag:$RULE$ }
@@ -684,7 +717,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_bashkiria RULE = sent }
 		w20c_office = { TITLE = d_basra RULE = sent }
 		w20c_office = { TITLE = d_bassa RULE = office }
-		title:d_bassa = { set_variable = { name = w20c_term value = 2 } }
+		w20c_term = { TITLE = d_bassa YEARS = 2 LEFT = 1 UNTIL = 1902 }
 		title:d_bassa = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = d_bassa WHO = 1300033740 PLACE = 1 }
 		w20c_candidate = { TITLE = d_bassa WHO = 1300033741 PLACE = 2 }
@@ -1192,7 +1225,7 @@ w20c_succession_start_effect = {
 		w20c_candidate = { TITLE = e_carpathia WHO = 1300000654 PLACE = 3 }
 		w20c_candidate = { TITLE = e_carpathia WHO = 1300000655 PLACE = 4 }
 		w20c_office = { TITLE = e_france RULE = office }
-		title:e_france = { set_variable = { name = w20c_term value = 7 } }
+		w20c_term = { TITLE = e_france YEARS = 7 LEFT = 5 UNTIL = 1906 }
 		w20c_candidate = { TITLE = e_france WHO = 1300033770 PLACE = 1 }
 		w20c_candidate = { TITLE = e_france WHO = 1300032210 PLACE = 2 }
 		w20c_candidate = { TITLE = e_france WHO = 1300000129 PLACE = 3 }
@@ -1288,7 +1321,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = k_khorasan RULE = sent }
 		w20c_office = { TITLE = k_khotan RULE = sent }
 		w20c_office = { TITLE = k_krete RULE = office }
-		title:k_krete = { set_variable = { name = w20c_term value = 3 } }
+		w20c_term = { TITLE = k_krete YEARS = 3 LEFT = 1 UNTIL = 1902 }
 		w20c_candidate = { TITLE = k_krete WHO = 1300000210 PLACE = 1 }
 		w20c_office = { TITLE = k_lanka RULE = sent }
 		w20c_office = { TITLE = k_lhomon RULE = house }
@@ -1331,7 +1364,7 @@ w20c_succession_start_effect = {
 		w20c_candidate = { TITLE = k_swabia WHO = 1300033838 PLACE = 4 }
 		w20c_office = { TITLE = k_sweden RULE = men }
 		w20c_office = { TITLE = k_switzerland RULE = office }
-		title:k_switzerland = { set_variable = { name = w20c_term value = 1 } }
+		w20c_term = { TITLE = k_switzerland YEARS = 1 LEFT = 1 UNTIL = 1902 }
 		w20c_candidate = { TITLE = k_switzerland WHO = 1300033839 PLACE = 1 }
 		w20c_candidate = { TITLE = k_switzerland WHO = 1300033840 PLACE = 2 }
 		w20c_candidate = { TITLE = k_switzerland WHO = 1300033841 PLACE = 3 }
@@ -2219,7 +2252,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_bashkiria RULE = sent }
 		w20c_office = { TITLE = d_basra RULE = sent }
 		w20c_office = { TITLE = d_bassa RULE = office }
-		title:d_bassa = { set_variable = { name = w20c_term value = 4 } }
+		w20c_term = { TITLE = d_bassa YEARS = 4 LEFT = 2 UNTIL = 1931 }
 		title:d_bassa = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = d_bassa WHO = 1300033847 PLACE = 1 }
 		w20c_candidate = { TITLE = d_bassa WHO = 1300033848 PLACE = 2 }
@@ -2390,7 +2423,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_latgalians RULE = sent }
 		w20c_office = { TITLE = d_lausitz RULE = sent }
 		w20c_office = { TITLE = d_lebanon RULE = office }
-		title:d_lebanon = { set_variable = { name = w20c_term value = 3 } }
+		w20c_term = { TITLE = d_lebanon YEARS = 3 LEFT = 1 UNTIL = 1930 }
 		title:d_lebanon = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = d_lebanon WHO = 1300033852 PLACE = 1 }
 		w20c_candidate = { TITLE = d_lebanon WHO = 1300033853 PLACE = 2 }
@@ -2469,7 +2502,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_pohjanmaa RULE = sent }
 		w20c_office = { TITLE = d_polotsk RULE = sent }
 		w20c_office = { TITLE = d_pomerelia RULE = office }
-		title:d_pomerelia = { set_variable = { name = w20c_term value = 4 } }
+		w20c_term = { TITLE = d_pomerelia YEARS = 4 LEFT = 2 UNTIL = 1931 }
 		title:d_pomerelia = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = d_pomerelia WHO = 1300033862 PLACE = 1 }
 		w20c_candidate = { TITLE = d_pomerelia WHO = 1300033863 PLACE = 2 }
@@ -2656,7 +2689,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_qom_kashan RULE = sent }
 		w20c_office = { TITLE = d_w20c_quaiti RULE = men }
 		w20c_office = { TITLE = d_w20c_saar RULE = office }
-		title:d_w20c_saar = { set_variable = { name = w20c_term value = 1 } }
+		w20c_term = { TITLE = d_w20c_saar YEARS = 1 LEFT = 1 UNTIL = 1930 }
 		w20c_candidate = { TITLE = d_w20c_saar WHO = 1300033870 PLACE = 1 }
 		w20c_candidate = { TITLE = d_w20c_saar WHO = 1300033871 PLACE = 2 }
 		w20c_candidate = { TITLE = d_w20c_saar WHO = 1300033872 PLACE = 3 }
@@ -2738,13 +2771,13 @@ w20c_succession_start_effect = {
 		w20c_candidate = { TITLE = e_abyssinia WHO = 1300033877 PLACE = 3 }
 		w20c_candidate = { TITLE = e_abyssinia WHO = 1300032181 PLACE = 4 }
 		w20c_office = { TITLE = e_france RULE = office }
-		title:e_france = { set_variable = { name = w20c_term value = 7 } }
+		w20c_term = { TITLE = e_france YEARS = 7 LEFT = 2 UNTIL = 1931 }
 		w20c_candidate = { TITLE = e_france WHO = 1300032210 PLACE = 1 }
 		w20c_candidate = { TITLE = e_france WHO = 1300000218 PLACE = 2 }
 		w20c_candidate = { TITLE = e_france WHO = 1300033878 PLACE = 3 }
 		w20c_candidate = { TITLE = e_france WHO = 1300033879 PLACE = 4 }
 		w20c_office = { TITLE = e_germany RULE = office }
-		title:e_germany = { set_variable = { name = w20c_term value = 7 } }
+		w20c_term = { TITLE = e_germany YEARS = 7 LEFT = 3 UNTIL = 1932 }
 		title:e_germany = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = e_germany WHO = 1300032087 PLACE = 1 }
 		w20c_candidate = { TITLE = e_germany WHO = 1300000250 PLACE = 2 }
@@ -2780,7 +2813,7 @@ w20c_succession_start_effect = {
 		w20c_candidate = { TITLE = k_albania WHO = 1300033891 PLACE = 1 }
 		w20c_candidate = { TITLE = k_albania WHO = 1300033892 PLACE = 2 }
 		w20c_office = { TITLE = k_anatolia RULE = office }
-		title:k_anatolia = { set_variable = { name = w20c_term value = 4 } }
+		w20c_term = { TITLE = k_anatolia YEARS = 4 LEFT = 2 UNTIL = 1931 }
 		title:k_anatolia = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_anatolia WHO = 1300032144 PLACE = 1 }
 		w20c_candidate = { TITLE = k_anatolia WHO = 1300032145 PLACE = 2 }
@@ -2792,7 +2825,7 @@ w20c_succession_start_effect = {
 		w20c_candidate = { TITLE = k_arabia WHO = 1300033895 PLACE = 3 }
 		w20c_candidate = { TITLE = k_arabia WHO = 1300033896 PLACE = 4 }
 		w20c_office = { TITLE = k_austria RULE = office }
-		title:k_austria = { set_variable = { name = w20c_term value = 4 } }
+		w20c_term = { TITLE = k_austria YEARS = 4 LEFT = 3 UNTIL = 1932 }
 		title:k_austria = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_austria WHO = 1300032098 PLACE = 1 }
 		w20c_candidate = { TITLE = k_austria WHO = 1300033897 PLACE = 2 }
@@ -2805,7 +2838,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = k_bengal RULE = sent }
 		w20c_office = { TITLE = k_bjarmaland RULE = sent }
 		w20c_office = { TITLE = k_bohemia RULE = office }
-		title:k_bohemia = { set_variable = { name = w20c_term value = 7 } }
+		w20c_term = { TITLE = k_bohemia YEARS = 7 LEFT = 5 UNTIL = 1934 }
 		title:k_bohemia = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_bohemia WHO = 1300000243 PLACE = 1 }
 		w20c_candidate = { TITLE = k_bohemia WHO = 1300000217 PLACE = 2 }
@@ -2836,7 +2869,7 @@ w20c_succession_start_effect = {
 		w20c_candidate = { TITLE = k_esthonia WHO = 1300033909 PLACE = 3 }
 		w20c_candidate = { TITLE = k_esthonia WHO = 1300033910 PLACE = 4 }
 		w20c_office = { TITLE = k_finland RULE = office }
-		title:k_finland = { set_variable = { name = w20c_term value = 6 } }
+		w20c_term = { TITLE = k_finland YEARS = 6 LEFT = 2 UNTIL = 1931 }
 		title:k_finland.holder = { add_character_flag = w20c_retires }
 		title:k_finland = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_finland WHO = 1300033911 PLACE = 1 }
@@ -2850,7 +2883,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = k_guannei RULE = sent }
 		w20c_office = { TITLE = k_hedong RULE = sent }
 		w20c_office = { TITLE = k_hellas RULE = office }
-		title:k_hellas = { set_variable = { name = w20c_term value = 5 } }
+		w20c_term = { TITLE = k_hellas YEARS = 5 LEFT = 1 UNTIL = 1930 }
 		title:k_hellas = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_hellas WHO = 1300000210 PLACE = 1 }
 		w20c_candidate = { TITLE = k_hellas WHO = 1300000245 PLACE = 2 }
@@ -2886,13 +2919,13 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = k_lingnan RULE = sent }
 		w20c_office = { TITLE = k_lingxi RULE = sent }
 		w20c_office = { TITLE = k_lithuania RULE = office }
-		title:k_lithuania = { set_variable = { name = w20c_term value = 7 } }
+		w20c_term = { TITLE = k_lithuania YEARS = 7 LEFT = 3 UNTIL = 1932 }
 		title:k_lithuania = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_lithuania WHO = 1300000221 PLACE = 1 }
 		w20c_candidate = { TITLE = k_lithuania WHO = 1300033930 PLACE = 2 }
 		w20c_candidate = { TITLE = k_lithuania WHO = 1300033387 PLACE = 3 }
 		w20c_office = { TITLE = k_livonia RULE = office }
-		title:k_livonia = { set_variable = { name = w20c_term value = 3 } }
+		w20c_term = { TITLE = k_livonia YEARS = 3 LEFT = 1 UNTIL = 1930 }
 		title:k_livonia.holder = { add_character_flag = w20c_retires }
 		title:k_livonia = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_livonia WHO = 1300033931 PLACE = 1 }
@@ -2916,7 +2949,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = k_opolye RULE = sent }
 		w20c_office = { TITLE = k_persia RULE = sent }
 		w20c_office = { TITLE = k_poland RULE = office }
-		title:k_poland = { set_variable = { name = w20c_term value = 7 } }
+		w20c_term = { TITLE = k_poland YEARS = 7 LEFT = 4 UNTIL = 1933 }
 		title:k_poland = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_poland WHO = 1300000119 PLACE = 1 }
 		w20c_candidate = { TITLE = k_poland WHO = 1300033942 PLACE = 2 }
@@ -2925,7 +2958,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = k_pomerania RULE = sent }
 		w20c_office = { TITLE = k_pontic_steppe RULE = sent }
 		w20c_office = { TITLE = k_portugal RULE = office }
-		title:k_portugal = { set_variable = { name = w20c_term value = 5 } }
+		w20c_term = { TITLE = k_portugal YEARS = 5 LEFT = 4 UNTIL = 1933 }
 		title:k_portugal = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_portugal WHO = 1300032114 PLACE = 1 }
 		w20c_candidate = { TITLE = k_portugal WHO = 1300000297 PLACE = 2 }
@@ -2943,7 +2976,7 @@ w20c_succession_start_effect = {
 		w20c_candidate = { TITLE = k_swabia WHO = 1300033952 PLACE = 4 }
 		w20c_office = { TITLE = k_sweden RULE = men }
 		w20c_office = { TITLE = k_switzerland RULE = office }
-		title:k_switzerland = { set_variable = { name = w20c_term value = 1 } }
+		w20c_term = { TITLE = k_switzerland YEARS = 1 LEFT = 1 UNTIL = 1930 }
 		w20c_candidate = { TITLE = k_switzerland WHO = 1300033956 PLACE = 1 }
 		w20c_candidate = { TITLE = k_switzerland WHO = 1300033957 PLACE = 2 }
 		w20c_candidate = { TITLE = k_switzerland WHO = 1300033958 PLACE = 3 }
@@ -4007,6 +4040,21 @@ w20c_guarantees_effect = {
 	}
 }
 
+# A head of state who holds his capital lives there.
+w20c_seat = {
+	if = {
+		limit = {
+			exists = title:$TITLE$.holder
+			title:$TITLE$.holder = {
+				primary_title = title:$TITLE$
+				has_title = title:$COUNTY$
+				NOT = { capital_county ?= title:$COUNTY$ }
+			}
+		}
+		title:$TITLE$.holder = { set_realm_capital = title:$COUNTY$ }
+	}
+}
+
 w20c_capitals_effect = {
 	if = {
 		limit = { game_start_date = 1901.1.1 }
@@ -4746,6 +4794,55 @@ w20c_capitals_effect = {
 		title:k_yemen = { set_capital_county = title:c_mandab }
 		title:k_yorubaland = { set_capital_county = title:c_ijebu }
 		title:k_zanj = { set_capital_county = title:c_mombasa }
+		w20c_seat = { TITLE = d_bahrain COUNTY = c_uwal }
+		w20c_seat = { TITLE = d_bassa COUNTY = c_gola }
+		w20c_seat = { TITLE = d_bumthang COUNTY = c_trongsa }
+		w20c_seat = { TITLE = d_duklja COUNTY = c_pomorje }
+		w20c_seat = { TITLE = d_khorezm COUNTY = c_khiva }
+		w20c_seat = { TITLE = d_luxembourg COUNTY = c_luxembourg }
+		w20c_seat = { TITLE = d_oman COUNTY = c_muscat }
+		w20c_seat = { TITLE = d_tibesti COUNTY = c_ain_galakka }
+		w20c_seat = { TITLE = d_w20c_kuwait COUNTY = c_samman }
+		w20c_seat = { TITLE = d_w20c_qatar COUNTY = c_uqayr }
+		w20c_seat = { TITLE = d_w20c_trucial COUNTY = c_dhafra }
+		w20c_seat = { TITLE = d_wadai COUNTY = c_wadai }
+		w20c_seat = { TITLE = e_abyssinia COUNTY = c_showa }
+		w20c_seat = { TITLE = e_anatolia COUNTY = c_byzantion }
+		w20c_seat = { TITLE = e_britannia COUNTY = c_middlesex }
+		w20c_seat = { TITLE = e_carpathia COUNTY = c_vienna }
+		w20c_seat = { TITLE = e_france COUNTY = c_ile_de_france }
+		w20c_seat = { TITLE = e_germany COUNTY = c_berlin }
+		w20c_seat = { TITLE = e_goryeo COUNTY = c_yangju }
+		w20c_seat = { TITLE = e_italy COUNTY = c_roma_urbs }
+		w20c_seat = { TITLE = e_japan COUNTY = c_musashi }
+		w20c_seat = { TITLE = e_nusantara COUNTY = c_holland }
+		w20c_seat = { TITLE = e_persia COUNTY = c_rayy }
+		w20c_seat = { TITLE = e_russia COUNTY = c_vodi }
+		w20c_seat = { TITLE = e_spain COUNTY = c_madrid }
+		w20c_seat = { TITLE = e_tibet COUNTY = c_lhasa }
+		w20c_seat = { TITLE = h_china COUNTY = c_youzhou }
+		w20c_seat = { TITLE = k_arabia COUNTY = c_hail }
+		w20c_seat = { TITLE = k_bulgaria COUNTY = c_sredets }
+		w20c_seat = { TITLE = k_dacia COUNTY = c_bucuresti }
+		w20c_seat = { TITLE = k_darfur COUNTY = c_el_fasher }
+		w20c_seat = { TITLE = k_denmark COUNTY = c_sjaelland }
+		w20c_seat = { TITLE = k_egypt COUNTY = c_cairo }
+		w20c_seat = { TITLE = k_hausaland COUNTY = c_sokoto }
+		w20c_seat = { TITLE = k_hellas COUNTY = c_attica }
+		w20c_seat = { TITLE = k_himalaya COUNTY = c_kathmandu }
+		w20c_seat = { TITLE = k_kabulistan COUNTY = c_kabul }
+		w20c_seat = { TITLE = k_kanem COUNTY = c_kagha }
+		w20c_seat = { TITLE = k_krete COUNTY = c_chania }
+		w20c_seat = { TITLE = k_lotharingia COUNTY = c_brabant }
+		w20c_seat = { TITLE = k_lusung COUNTY = c_PHI_tondo }
+		w20c_seat = { TITLE = k_maghreb COUNTY = c_marrakesh }
+		w20c_seat = { TITLE = k_norway COUNTY = c_vingulmork }
+		w20c_seat = { TITLE = k_portugal COUNTY = c_lisboa }
+		w20c_seat = { TITLE = k_serbia COUNTY = c_beograd }
+		w20c_seat = { TITLE = k_siam COUNTY = c_nakhon_pathom }
+		w20c_seat = { TITLE = k_sweden COUNTY = c_upland }
+		w20c_seat = { TITLE = k_switzerland COUNTY = c_bern }
+		w20c_seat = { TITLE = k_transoxiana COUNTY = c_bukhara }
 	}
 	if = {
 		limit = { game_start_date = 1929.1.1 }
@@ -5492,5 +5589,64 @@ w20c_capitals_effect = {
 		title:k_xichuan = { set_capital_county = title:c_chengdu }
 		title:k_yemen = { set_capital_county = title:c_sanaa }
 		title:k_zanj = { set_capital_county = title:c_kirinyaga }
+		w20c_seat = { TITLE = d_amman COUNTY = c_balqa }
+		w20c_seat = { TITLE = d_bahrain COUNTY = c_uwal }
+		w20c_seat = { TITLE = d_bassa COUNTY = c_gola }
+		w20c_seat = { TITLE = d_bumthang COUNTY = c_trongsa }
+		w20c_seat = { TITLE = d_iceland COUNTY = c_vestisland }
+		w20c_seat = { TITLE = d_lebanon COUNTY = c_beirut }
+		w20c_seat = { TITLE = d_luxembourg COUNTY = c_luxembourg }
+		w20c_seat = { TITLE = d_oman COUNTY = c_muscat }
+		w20c_seat = { TITLE = d_pomerelia COUNTY = c_danzig }
+		w20c_seat = { TITLE = d_w20c_asir COUNTY = c_tihamat-al-yamani }
+		w20c_seat = { TITLE = d_w20c_kuwait COUNTY = c_samman }
+		w20c_seat = { TITLE = d_w20c_qatar COUNTY = c_uqayr }
+		w20c_seat = { TITLE = d_w20c_saar COUNTY = c_saarbrucken }
+		w20c_seat = { TITLE = d_w20c_trucial COUNTY = c_dhafra }
+		w20c_seat = { TITLE = e_abyssinia COUNTY = c_showa }
+		w20c_seat = { TITLE = e_britannia COUNTY = c_middlesex }
+		w20c_seat = { TITLE = e_france COUNTY = c_ile_de_france }
+		w20c_seat = { TITLE = e_germany COUNTY = c_berlin }
+		w20c_seat = { TITLE = e_italy COUNTY = c_roma_urbs }
+		w20c_seat = { TITLE = e_japan COUNTY = c_musashi }
+		w20c_seat = { TITLE = e_mongolia COUNTY = c_ulaanbaatar }
+		w20c_seat = { TITLE = e_nusantara COUNTY = c_holland }
+		w20c_seat = { TITLE = e_persia COUNTY = c_rayy }
+		w20c_seat = { TITLE = e_russia COUNTY = c_moskva }
+		w20c_seat = { TITLE = e_spain COUNTY = c_madrid }
+		w20c_seat = { TITLE = e_tibet COUNTY = c_lhasa }
+		w20c_seat = { TITLE = h_china COUNTY = c_jiangning }
+		w20c_seat = { TITLE = k_albania COUNTY = c_arbanon }
+		w20c_seat = { TITLE = k_anatolia COUNTY = c_galatia }
+		w20c_seat = { TITLE = k_arabia COUNTY = c_yamama }
+		w20c_seat = { TITLE = k_austria COUNTY = c_vienna }
+		w20c_seat = { TITLE = k_bohemia COUNTY = c_praha }
+		w20c_seat = { TITLE = k_bulgaria COUNTY = c_sredets }
+		w20c_seat = { TITLE = k_dacia COUNTY = c_bucuresti }
+		w20c_seat = { TITLE = k_denmark COUNTY = c_sjaelland }
+		w20c_seat = { TITLE = k_egypt COUNTY = c_cairo }
+		w20c_seat = { TITLE = k_esthonia COUNTY = c_reval }
+		w20c_seat = { TITLE = k_finland COUNTY = c_nyland }
+		w20c_seat = { TITLE = k_hellas COUNTY = c_attica }
+		w20c_seat = { TITLE = k_himalaya COUNTY = c_kathmandu }
+		w20c_seat = { TITLE = k_hungary COUNTY = c_visegrad }
+		w20c_seat = { TITLE = k_ireland COUNTY = c_dublin }
+		w20c_seat = { TITLE = k_jerusalem COUNTY = c_jerusalem }
+		w20c_seat = { TITLE = k_kabulistan COUNTY = c_kabul }
+		w20c_seat = { TITLE = k_lithuania COUNTY = c_trakai }
+		w20c_seat = { TITLE = k_livonia COUNTY = c_riga }
+		w20c_seat = { TITLE = k_lotharingia COUNTY = c_brabant }
+		w20c_seat = { TITLE = k_lusung COUNTY = c_PHI_tondo }
+		w20c_seat = { TITLE = k_mesopotamia COUNTY = c_baghdad }
+		w20c_seat = { TITLE = k_norway COUNTY = c_vingulmork }
+		w20c_seat = { TITLE = k_poland COUNTY = c_czerska }
+		w20c_seat = { TITLE = k_portugal COUNTY = c_lisboa }
+		w20c_seat = { TITLE = k_serbia COUNTY = c_beograd }
+		w20c_seat = { TITLE = k_siam COUNTY = c_nakhon_pathom }
+		w20c_seat = { TITLE = k_sweden COUNTY = c_upland }
+		w20c_seat = { TITLE = k_switzerland COUNTY = c_bern }
+		w20c_seat = { TITLE = k_syria COUNTY = c_damascus }
+		w20c_seat = { TITLE = k_tuva COUNTY = c_arzhan }
+		w20c_seat = { TITLE = k_yemen COUNTY = c_sanaa }
 	}
 }

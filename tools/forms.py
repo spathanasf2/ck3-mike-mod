@@ -24,6 +24,8 @@ def state_key(r):
 
 def generate(rows, slug):
     """Return the runtime files. rows come from forms.csv."""
+    # The governors of Persia and Ethiopia were princes.
+    royal = {r["title"] for r in rows if r.get("owner") in ("IRN", "ETH")}
     forms, titles, start, alone = {}, defaultdict(set), defaultdict(list), defaultdict(list)
     for r in rows:
         words = (r["realm"], r["ruler"], r["ruler_f"])
@@ -57,9 +59,10 @@ def generate(rows, slug):
                 script.append(f"{name}_wife = {{\n\ttype = character\n\tgender = female\n\tspecial = holder\n"
                               + common.replace("priority = 600", "priority = 599"))
                 # nor are his children princes
-                plain = re.search("President|Chairman|Minister|Commissioner|State Head|Regent|General", ruler)
+                plain = [t for t in here if t not in royal]
                 for child, gender, word in (("son", "male", "Mr"), ("daughter", "female", "Miss")) if plain else ():
-                    script.append(f"{name}_{child} = {{\n\ttype = character\n\tgender = {gender}\n\tspecial = ruler_child\n" + common)
+                    script.append(f"{name}_{child} = {{\n\ttype = character\n\tgender = {gender}\n\tspecial = ruler_child\n"
+                                  + common.replace(" ".join(here), " ".join(plain)))
                     words[f"{name}_{child}"] = word
                 words[f"{name}_wife"] = "Lady" if re.search("Governor|Commissioner|Viceroy|Lieutenant|Resident|Agent", ruler) else "Madame"
             if realm:

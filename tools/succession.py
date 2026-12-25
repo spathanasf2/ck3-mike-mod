@@ -310,6 +310,12 @@ w20c_reborn_child = {
 
 def effects(years):
     found, styles = rules(years), wording(years)
+    # How long the holder of 1 January still had to serve, in whole years.
+    left = {}
+    for r in table("succession.csv"):
+        if r["term_years"] in map(str, TERMS) and r["term_end"]:
+            year, month, _ = map(int, r["term_end"].split("."))
+            left[r["title"], int(r["year"])] = min(max(1, round(year - int(r["year"]) + (month - 1) / 12)), int(r["term_years"]))
     daughters = {(r["title"], int(r["year"])) for r in table("succession.csv") if r["women"] == "yes"}
     out = ["# Written by tools/succession.py from data/realms and data/map.\n\n"
            "w20c_set_law = {\n\tif = {\n\t\tlimit = { NOT = { has_realm_law = $LAW$ } }\n\t\tadd_realm_law_skip_effects = $LAW$\n\t}\n}\n\n"
@@ -335,6 +341,13 @@ def effects(years):
            "\t\t\t\t\t\t}\n"
            "\t\t\t\t\t}\n"
            "\t\t\t\t}\n"
+           "\t\t\t\tevery_held_title = {\n"
+           "\t\t\t\t\tlimit = {\n"
+           "\t\t\t\t\t\ttier = tier_county\n"
+           "\t\t\t\t\t\ttitle_province = { has_holding_type = tribal_holding }\n"
+           "\t\t\t\t\t}\n"
+           "\t\t\t\t\ttitle_province = { set_holding_type = castle_holding }\n"
+           "\t\t\t\t}\n"
            "\t\t\t\tif = {\n"
            "\t\t\t\t\tlimit = {\n"
            "\t\t\t\t\t\thas_dlc_feature = roads_to_power\n"
@@ -350,20 +363,13 @@ def effects(years):
            "\t\t\t\t\t\tsave_scope_as = w20c_family_title\n"
            "\t\t\t\t\t}\n"
            "\t\t\t\t}\n"
-           "\t\t\t\tevery_held_title = {\n"
-           "\t\t\t\t\tlimit = {\n"
-           "\t\t\t\t\t\ttier = tier_county\n"
-           "\t\t\t\t\t\ttitle_province ?= { has_holding_type = tribal_holding }\n"
-           "\t\t\t\t\t}\n"
-           "\t\t\t\t\ttitle_province = { set_holding_type = castle_holding }\n"
-           "\t\t\t\t}\n"
            "\t\t\t\tchange_government = w20c_civil_government\n"
            "\t\t\t}\n"
            "\t\t\tif = {\n\t\t\t\tlimit = { scope:w20c_office = { has_variable = w20c_rule } }\n"
            "\t\t\t\tswitch = {\n\t\t\t\t\ttrigger = scope:w20c_office.var:w20c_rule\n"]
     out += [f"\t\t\t\t\tflag:{kind} = {{ w20c_set_law = {{ LAW = {key} }} }}\n" for kind, (key, _, _) in RULES.items()]
-    out.append("\t\t\t\t}\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = { scope:w20c_office = { has_variable = w20c_term } }\n"
-               "\t\t\t\tswitch = {\n\t\t\t\t\ttrigger = scope:w20c_office.var:w20c_term\n")
+    out.append("\t\t\t\t}\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = { scope:w20c_office = { has_variable = w20c_left } }\n"
+               "\t\t\t\tswitch = {\n\t\t\t\t\ttrigger = scope:w20c_office.var:w20c_left\n")
     out += [f"\t\t\t\t\t{n} = {{ w20c_set_law = {{ LAW = w20c_term_{n} }} }}\n" for n in TERMS]
     out.append("\t\t\t\t}\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = {\n\t\t\t\t\tscope:w20c_office = { has_variable = w20c_again }\n\t\t\t\t\tNOT = { has_character_flag = w20c_retires }\n\t\t\t\t}\n"
                "\t\t\t\tadd_character_flag = w20c_may_run_again\n\t\t\t}\n"
@@ -404,6 +410,17 @@ def effects(years):
                "\t\tculture = scope:w20c_head.culture\n\t\tfaith = scope:w20c_head.faith\n\t\tdynasty_house = scope:w20c_head.house\n"
                "\t\t$PARENT$ = scope:w20c_head\n\t\tsave_scope_as = w20c_child\n\t}\n"
                "\tif = {\n\t\tlimit = { NOT = { scope:w20c_child = { is_courtier_of = scope:w20c_head } } }\n\t\tadd_courtier = scope:w20c_child\n\t}\n}\n\n"
+               "w20c_term = {\n\ttitle:$TITLE$ = {\n\t\tset_variable = { name = w20c_term value = $YEARS$ }\n"
+               "\t\tset_variable = { name = w20c_left value = $LEFT$ }\n\t\tset_variable = { name = w20c_until value = $UNTIL$ }\n\t}\n}\n\n"
+               "# Title scope. A full term begins this year.\n"
+               "w20c_new_term_effect = {\n\tif = {\n\t\tlimit = { has_variable = w20c_term }\n"
+               "\t\tset_variable = { name = w20c_left value = var:w20c_term }\n"
+               "\t\tset_variable = { name = w20c_until value = { value = current_year add = var:w20c_term } }\n\t}\n}\n\n"
+               "# Title scope, every January. CK3 forgets the length of a term outside its own republics, so the\n"
+               "# year is kept here. The election decides who follows, or whether the holder stays.\n"
+               "w20c_end_term_effect = {\n\tif = {\n\t\tlimit = {\n\t\t\texists = holder\n\t\t\thas_variable = w20c_until\n\t\t\tvar:w20c_until <= current_year\n"
+               "\t\t\tholder = { has_realm_law = w20c_office_succession_law primary_title = prev }\n\t\t}\n"
+               "\t\tw20c_new_term_effect = yes\n\t\tw20c_take_office_effect = yes\n\t\tholder = { end_elective_term = yes }\n\t}\n}\n\n"
                "w20c_office = {\n\ttitle:$TITLE$ = {\n\t\tset_variable = { name = w20c_rule value = flag:$RULE$ }\n"
                "\t\tadd_to_global_variable_list = { name = w20c_offices target = this }\n\t}\n}\n\n"
                "w20c_candidate = {\n\tcharacter:$WHO$ ?= {\n\t\tif = {\n\t\t\tlimit = { is_alive = yes }\n"
@@ -417,7 +434,8 @@ def effects(years):
                 continue
             out.append(f"\t\tw20c_office = {{ TITLE = {t} RULE = {kind} }}\n")
             if term:
-                out.append(f"\t\ttitle:{t} = {{ set_variable = {{ name = w20c_term value = {term} }} }}\n")
+                first = left.get((t, y), int(term))
+                out.append(f"\t\tw20c_term = {{ TITLE = {t} YEARS = {term} LEFT = {first} UNTIL = {y + first} }}\n")
             if kind == "house" and (t, y) in daughters:
                 out.append(f"\t\ttitle:{t} = {{ set_variable = w20c_daughters }}\n")
             if (t, y) in RETIRING:
@@ -535,6 +553,11 @@ w20c_succession_yearly = {
 			w20c_take_office_effect = yes
 			w20c_refill_candidates_effect = yes
 		}
+		every_in_global_list = {
+			variable = w20c_offices
+			limit = { has_variable = w20c_until }
+			w20c_end_term_effect = yes
+		}
 		w20c_pacts_effect = yes
 		w20c_player_family_effect = yes
 	}
@@ -546,7 +569,15 @@ w20c_player_family = {
 		is_ai = no
 		has_global_variable = w20c_succession_started
 	}
-	effect = { w20c_player_family_effect = yes }
+	effect = {
+		w20c_player_family_effect = yes
+		primary_title ?= {
+			if = {
+				limit = { has_variable = w20c_term }
+				w20c_take_office_effect = yes
+			}
+		}
+	}
 }
 
 # root is about to die. CK3 passes over an heir who already governs something, and would end a
@@ -625,6 +656,7 @@ w20c_office_gained = {
 			}
 		}
 		scope:title = {
+			w20c_new_term_effect = yes
 			w20c_take_office_effect = yes
 			w20c_refill_candidates_effect = yes
 		}
@@ -644,7 +676,11 @@ w20c_guarantees = {
 
 def capitals(years):
     """CK3 gives a title the capital of its medieval namesake. Set the real ones."""
-    out = ["\nw20c_capitals_effect = {\n"]
+    out = ["\n# A head of state who holds his capital lives there.\n"
+           "w20c_seat = {\n\tif = {\n\t\tlimit = {\n\t\t\texists = title:$TITLE$.holder\n\t\t\ttitle:$TITLE$.holder = {\n"
+           "\t\t\t\tprimary_title = title:$TITLE$\n\t\t\t\thas_title = title:$COUNTY$\n\t\t\t\tNOT = { capital_county ?= title:$COUNTY$ }\n\t\t\t}\n\t\t}\n"
+           "\t\ttitle:$TITLE$.holder = { set_realm_capital = title:$COUNTY$ }\n\t}\n}\n",
+           "\nw20c_capitals_effect = {\n"]
     for y in YEARS:
         r, done = years[y], {}
         for o, t in r.top.items():
@@ -662,6 +698,7 @@ def capitals(years):
                 done[row["title"]] = row["county"]
         out.append(f"\tif = {{\n\t\tlimit = {{ game_start_date = {y}.1.1 }}\n")
         out += [f"\t\ttitle:{t} = {{ set_capital_county = title:{c} }}\n" for t, c in sorted(done.items())]
+        out += [f"\t\tw20c_seat = {{ TITLE = {t} COUNTY = {done[t]} }}\n" for t in sorted(r.top.values()) if t in done]
         out.append("\t}\n")
     return "".join(out) + "}\n"
 
@@ -674,7 +711,15 @@ def outputs(years):
         words[f"w20c_term_{n}"] = "Term of One Year" if n == 1 else f"Term of {n} Years"
         words[f"w20c_term_{n}_desc"] = "The office is filled anew when the term ends."
     words |= {"w20c_allied_states": "Allied States", "w20c_friendly_states": "Friendly States", "w20c_rival_states": "Rival States",
-              "w20c_office_election": "Election to Office", "w20c_house_election": "Choice of the House"}
+              "w20c_office_election": "Election to Office", "w20c_house_election": "Choice of the House",
+              "w20c_office_election_candidates": "Politicians of the Day",
+              "w20c_office_election_candidates_tooltip": "Politicians with a claim to the office can stand. A holder may stand again where the law of the land lets him. His family cannot.",
+              "w20c_office_election_electors": "Members and Governors",
+              "w20c_office_election_electors_tooltip": "The holder and his [vassals|E] vote. Governors of foreign peoples have no vote.",
+              "w20c_house_election_candidates": "Men of the House",
+              "w20c_house_election_candidates_tooltip": "Kinsmen of the ruler can follow him. His own sons come first, then the heir of the time.",
+              "w20c_house_election_electors": "The Ruler and His Great Men",
+              "w20c_house_election_electors_tooltip": "The ruler and his [vassals|E] vote."}
     return {LAWS: laws(), ELECTIONS: ELECTION, POOLS: POOL, EFFECTS: effects(years) + capitals(years), OPINIONS: OPINION, ACTIONS: ACTION,
             ENGLISH: "l_english:\n" + "".join(f' {k}:0 "{v}"\n' for k, v in sorted(words.items()))}
 

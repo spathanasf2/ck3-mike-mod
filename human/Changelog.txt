@@ -1,5 +1,49 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.37 — 24 December 2026
+
+Who rules inside each realm
+- Every state is divided into its real provinces on both dates: about 780
+  per start, from Bengal and Bavaria to Kwangtung and the Kazakh republic.
+- 536 of them have their real governor, prince or warlord in 1901 and 542 in
+  1929. About 1,050 people are new. The rest keep a nameless local lord.
+- The chain of command is the real one. The Maharaja of Gwalior answers to
+  the Viceroy, and the Emir of Kano to the Governor of Nigeria.
+- Rulers and governors have held office since the real day. Until now CK3
+  took them all for newcomers, and their vassals liked them less for it.
+
+Who follows
+- Presidents are elected for their real term from the politicians of the
+  day. In France the candidates are Fallières, Doumer, Bourgeois and Brisson
+  in 1901, and Doumer, Briand, Marraud and Lebrun in 1929. The family of the
+  president has no claim.
+- Crowns follow the rule of their own house. The oldest Ottoman prince
+  follows the Sultan, Franz Ferdinand follows Franz Joseph, and Tafari
+  follows Zewditu.
+- Governors who die or retire are replaced by a new official.
+- If you play a president, his family lives on with its own title when he
+  dies or leaves office. If you play a monarch, you go on as the heir who gets
+  the crown, even if he already governs a province.
+
+Alliances
+- 18 real alliances are in force from the first day, 8 in 1901 and 10 in 1929:
+  the Triple Alliance, France with Russia, the Little Entente, France with
+  Poland and others. They outlive the men who signed them.
+- In 30 cases a power comes to help when the state it protects is attacked,
+  such as Britain for Belgium. Other pledges, friendships and quarrels
+  change opinions.
+
+Capitals
+- Every state and province has its real capital: Berlin and not Siegen,
+  Amsterdam and not Manila, Angora in 1929, Saint Petersburg in 1901.
+
+Also fixed
+- The computer's Kaiser dissolved the German Empire on 2 January 1901 to
+  restore the Holy Roman Empire. 50 medieval decisions of this kind are closed.
+- Computer rulers no longer abolish their own states.
+- The wife of a president is Madame and not President. His children are Mr
+  and Miss and not Prince and Princess.
+
 0.1.36 — 24 December 2026
 
 The rulers of 1901 and 1929

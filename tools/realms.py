@@ -729,7 +729,7 @@ def wording(years):
         for n in r.plan.nodes:
             title = n.title if n.rank < 4 else next(iter(sorted(homes.get(id(n), ()), key=lambda c: c != r.plan.seat(n))), None)
             if title and (title, str(y)) not in fixed and r.holder[title] != "0" and n.ruler not in r.heads:
-                rows.append({"title": title, "year": str(y), **{k: n.row[k] for k in ("name", "the", "realm", "ruler", "ruler_f")}})
+                rows.append({"title": title, "year": str(y), "owner": n.owner, **{k: n.row[k] for k in ("name", "the", "realm", "ruler", "ruler_f")}})
     return rows
 
 

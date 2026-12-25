@@ -2,7 +2,7 @@
 import re
 import unittest
 
-from tools import realms, succession
+from tools import build, realms, succession
 from tools.script import blocks, read
 
 
@@ -74,6 +74,13 @@ class SuccessionTests(unittest.TestCase):
             self.assertIn(date, dict(blocks(titles[title])), title)
         since = realms.accessions(self.years)
         self.assertGreater(len(since), 500)
+        # CK3 starts a new reign wherever the history names a holder, so the package names him once.
+        packed = dict(blocks(build.render_titles(read(realms.TITLES), build.exclusions())))
+        france = dict(blocks(packed["e_france"]))
+        self.assertNotIn("holder", france["1901.1.1"])
+        self.assertNotIn("holder", france["1929.1.1"])
+        self.assertIn("liege = 0", france["1929.1.1"])
+        self.assertIn("holder", dict(blocks(packed["e_britannia"]))["1901.1.1"])
 
     def test_a_player_moves_only_when_his_own_ruler_dies(self):
         # Never as the result of politics. The crown must stay in his dynasty, and offices are left out.
@@ -94,6 +101,18 @@ class SuccessionTests(unittest.TestCase):
         self.assertIn('"w20c_civil_government"', read(realms.MOD / "common/defines/zz_w20c_constitution.txt"))
         effect = dict(blocks(succession.effects(self.years)))["w20c_take_office_effect"]
         self.assertLess(effect.index("change_government = w20c_civil_government"), effect.index("w20c_office_succession_law"))
+
+    def test_terms_end_in_their_real_year(self):
+        text = succession.effects(self.years)
+        for title, years, left, until in (("e_france", 7, 5, 1906), ("e_france", 7, 2, 1931), ("e_germany", 7, 3, 1932), ("k_switzerland", 1, 1, 1902)):
+            self.assertIn(f"w20c_term = {{ TITLE = {title} YEARS = {years} LEFT = {left} UNTIL = {until} }}", text)
+        self.assertIn("end_elective_term = yes", text)
+        self.assertIn("w20c_end_term_effect = yes", dict(blocks(succession.ACTION))["w20c_succession_yearly"])
+
+    def test_the_computer_cannot_dissolve_a_state(self):
+        rules = dict(blocks(read(realms.MOD / "common/scripted_rules/w20c_states.txt")))
+        self.assertEqual(["can_destroy_title"], list(rules))
+        self.assertIn("is_ai = yes", rules["can_destroy_title"])
 
     def test_medieval_realms_cannot_be_founded(self):
         closed = dict(blocks(read(realms.MOD / "common/decisions/zz_w20c_medieval_decisions.txt")))

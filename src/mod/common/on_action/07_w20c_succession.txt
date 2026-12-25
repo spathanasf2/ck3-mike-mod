@@ -31,6 +31,11 @@ w20c_succession_yearly = {
 			w20c_take_office_effect = yes
 			w20c_refill_candidates_effect = yes
 		}
+		every_in_global_list = {
+			variable = w20c_offices
+			limit = { has_variable = w20c_until }
+			w20c_end_term_effect = yes
+		}
 		w20c_pacts_effect = yes
 		w20c_player_family_effect = yes
 	}
@@ -42,7 +47,15 @@ w20c_player_family = {
 		is_ai = no
 		has_global_variable = w20c_succession_started
 	}
-	effect = { w20c_player_family_effect = yes }
+	effect = {
+		w20c_player_family_effect = yes
+		primary_title ?= {
+			if = {
+				limit = { has_variable = w20c_term }
+				w20c_take_office_effect = yes
+			}
+		}
+	}
 }
 
 # root is about to die. CK3 passes over an heir who already governs something, and would end a
@@ -121,6 +134,7 @@ w20c_office_gained = {
 			}
 		}
 		scope:title = {
+			w20c_new_term_effect = yes
 			w20c_take_office_effect = yes
 			w20c_refill_candidates_effect = yes
 		}
