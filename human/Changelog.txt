@@ -1,5 +1,24 @@
 ﻿THE WARS OF THE 20TH CENTURY — CHANGELOG
 
+0.1.38 — 25 December 2026
+
+Real politicians win the elections
+- Every elected or appointed office has a long list of real people who held
+  it or could have held it, up to about 1960: about 870 people for 33
+  offices. About 640 of them are new to the mod.
+- A nameless man can win only when none of the real ones is left. Before,
+  a courtier with some prestige could beat Albert Lebrun.
+- Everyone has his time. A man is strongest in the years when he really held
+  the office, and falls behind when he is very old or his time is over.
+  Luck is drawn anew for every term, so history can still turn out differently.
+- A holder may stand again when his term ends, if this is still his time.
+  Between elections the voters keep a successor ready in case he dies.
+- Offices that had no term now have one that fits: Estonia one year, Syria
+  two, the Philippines three or four, Palestine and Bavaria four, China five.
+- A man stands for one office only. Heinrich Held cannot lead Germany and
+  Bavaria at once.
+- Realms.txt lists for every office who can win, with the real years.
+
 0.1.37 — 24 December 2026
 
 Who rules inside each realm

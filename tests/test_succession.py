@@ -110,7 +110,33 @@ class SuccessionTests(unittest.TestCase):
         for title, years, left, until in (("e_france", 7, 5, 1906), ("e_france", 7, 2, 1931), ("e_germany", 7, 3, 1932), ("k_switzerland", 1, 1, 1902)):
             self.assertIn(f"w20c_term = {{ TITLE = {title} YEARS = {years} LEFT = {left} UNTIL = {until} }}", text)
         self.assertIn("end_elective_term = yes", text)
-        self.assertIn("w20c_end_term_effect = yes", dict(blocks(succession.ACTION))["w20c_succession_yearly"])
+        self.assertIn("w20c_elections_effect = yes", dict(blocks(succession.ACTION))["w20c_succession_yearly"])
+        self.assertIn("w20c_end_term_effect = yes", dict(blocks(text))["w20c_elections_effect"])
+
+    def test_every_office_has_a_deep_bench_of_real_people(self):
+        from tools.people import table as persons
+        known = {r["id"] for r in persons("people.csv") + persons("newcomers.csv")}
+        people, offices = succession.bench(), {k for k, v in self.rules.items() if v[0] == "office"}
+        self.assertEqual(offices, set(people))
+        for key, rows in people.items():
+            self.assertGreaterEqual(len(rows), 8 if key == ("d_bumthang", 1901) else 12, key)
+            self.assertLessEqual({p[0] for p in rows}, known)
+            holder = self.years[key[1]].holder[key[0]]
+            self.assertIn(holder, {p[0] for p in rows}, key)
+            for who, first, last, spells, weight in rows:
+                self.assertLessEqual(first, last)
+                self.assertTrue(weight == 3 if spells else weight in (1, 2, 3), (key, who))
+        # Nobody runs for two offices, or he might win both.
+        for year in self.years:
+            everyone = [p[0] for (_, y), rows in people.items() if y == year for p in rows]
+            self.assertEqual(len(everyone), len(set(everyone)))
+
+    def test_nameless_men_win_only_when_nobody_real_is_left(self):
+        self.assertIn("NOT = { scope:title = { any_claimant = { w20c_can_stand_trigger = yes } } }", succession.ELECTION)
+        self.assertIn("has_character_flag = w20c_his_time", succession.ELECTION)
+        # A holder never counts as his own successor between elections.
+        self.assertIn("NOT = { scope:title = { has_variable = w20c_term_ending } }", succession.ELECTION)
+        self.assertNotIn("recalculate_succession_election_vote", dict(blocks(succession.ACTION))["w20c_office_gained"])
 
     def test_the_computer_cannot_dissolve_a_state(self):
         rules = dict(blocks(read(realms.MOD / "common/scripted_rules/w20c_states.txt")))
@@ -125,7 +151,8 @@ class SuccessionTests(unittest.TestCase):
             self.assertNotIn(kept, closed)
 
     def test_only_men_and_named_candidates_stand_for_office(self):
-        self.assertIn("has_claim_on = scope:title", succession.ELECTION)
+        self.assertIn("has_character_flag = w20c_known", succession.ELECTION)
+        self.assertIn("NOT = { scope:title = { any_claimant = { w20c_can_stand_trigger = yes } } }", succession.ELECTION)
         self.assertIn("is_male = yes", succession.POOL)
 
 

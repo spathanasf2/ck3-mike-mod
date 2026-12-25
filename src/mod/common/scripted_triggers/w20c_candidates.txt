@@ -1,0 +1,8 @@
+﻿# Used on the claimants of an elected office.
+w20c_can_stand_trigger = {
+	has_character_flag = w20c_known
+	is_alive = yes
+	is_adult = yes
+	is_imprisoned = no
+	is_incapable = no
+}

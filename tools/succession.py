@@ -19,6 +19,7 @@ LAWS = MOD / "common/laws/05_w20c_succession.txt"
 ELECTIONS = MOD / "common/succession_election/w20c_elections.txt"
 POOLS = MOD / "common/pool_character_selectors/w20c_officials.txt"
 EFFECTS = MOD / "common/scripted_effects/w20c_succession.txt"
+TRIGGERS = MOD / "common/scripted_triggers/w20c_candidates.txt"
 OPINIONS = MOD / "common/opinion_modifiers/w20c_pacts.txt"
 ACTIONS = MOD / "common/on_action/07_w20c_succession.txt"
 ENGLISH = MOD / "localization/english/w20c_succession_l_english.yml"
@@ -29,8 +30,6 @@ AGAIN = {("e_germany", 1929), ("k_austria", 1929), ("k_bohemia", 1929), ("k_finl
          ("e_russia", 1929), ("h_china", 1929), ("e_mongolia", 1929), ("k_tuva", 1929), ("k_bavaria", 1929),
          ("k_swabia", 1929), ("k_syria", 1929), ("k_hungary", 1929)}
 PARKED = {"e_britannia", "k_ireland"}      # their constitutions are written elsewhere
-# The holder at the start who did not stand again when his term ended, though his successors could.
-RETIRING = {("k_finland", 1929), ("k_esthonia", 1929), ("k_livonia", 1929), ("k_hellas", 1929), ("d_pomerelia", 1929), ("d_bassa", 1929)}
 RULING = {"1300000070"}                    # Franz Ferdinand holds the title of his family
 OFFICE = {"presidential", "party", "dictatorship", "council", "regency", "appointed"}
 TERMS = (1, 2, 3, 4, 5, 6, 7)
@@ -62,6 +61,36 @@ def rule(law, women):
     return "any" if women == "yes" else "men"
 
 
+def bench():
+    """(title, year) -> the real people who held or could have held an elected office, with their time."""
+    found = {}
+    for r in table("candidates.csv"):
+        spells = [tuple(map(int, x.split("-"))) for x in r["held"].replace(" ", "").split(";") if x]
+        found.setdefault((r["title"], int(r["start"])), []).append(
+            (r["person"], int(r["from"]), int(r["until"]), spells, int(r["weight"])))
+    return found
+
+
+def terms():
+    """(title, year) -> length of a term, and how many years of it the first holder had left."""
+    found, people = {}, bench()
+    for r in table("succession.csv"):
+        key = r["title"], int(r["year"])
+        if r["term_years"] in map(str, TERMS):
+            left = int(r["term_years"])
+            if r["term_end"]:
+                year, month, _ = map(int, r["term_end"].split("."))
+                left = min(max(1, round(year - key[1] + (month - 1) / 12)), left)
+            found[key] = int(r["term_years"]), left
+    for r in table("terms.csv"):
+        key = r["title"], int(r["start"])
+        if r["term_years"] not in ("", "0") and key not in found:
+            n = int(r["term_years"])
+            ends = [b for _, _, _, spells, _ in people.get(key, ()) for a, b in spells if a <= key[1] - 1 <= b or a == key[1] == b]
+            found[key] = n, min(max(1, max(ends, default=key[1] + n) - key[1]), 7)
+    return found
+
+
 def lineage():
     """Parents of everyone in the mod's own history files."""
     from .build import PEOPLE
@@ -83,7 +112,7 @@ def near(heir, ruler, fathers):
 
 def rules(years):
     """(title, year) -> rule, term in years, heirs."""
-    found, fathers = {}, lineage()
+    found, fathers, lengths = {}, lineage(), terms()
     for r in table("succession.csv"):
         if r["title"] in PARKED:
             continue
@@ -97,7 +126,7 @@ def rules(years):
         # Inheritance passes over cousins, and over an heir who already has a title of his own.
         if kind in ("men", "any") and heirs and (not near(heirs[0], ruler, fathers) or heirs[0] in RULING):
             kind = "house"
-        term = r["term_years"] if kind == "office" and r["term_years"] in map(str, TERMS) else ""
+        term = str(lengths[r["title"], y][0]) if kind == "office" and (r["title"], y) in lengths else ""
         found[r["title"], y] = kind, term, heirs
     words = {"hereditary": "men", "appointed": "sent", "elected": "sent", "religious": "sent", "seniority": "eldest"}
     for y, r in years.items():
@@ -159,7 +188,15 @@ w20c_office_election = {
 				limit = {
 					OR = {
 						culture = { has_same_culture_heritage = scope:holder.culture }
-						NOT = { scope:holder = { any_vassal = { culture = { has_same_culture_heritage = scope:holder.culture } } } }
+						# Only a lord of a county has a vote.
+						NOT = {
+							scope:holder = {
+								any_vassal = {
+									highest_held_title_tier >= tier_county
+									culture = { has_same_culture_heritage = scope:holder.culture }
+								}
+							}
+						}
 					}
 				}
 			}
@@ -167,7 +204,15 @@ w20c_office_election = {
 	}
 	candidates = {
 		character_sets = {
-			w20c_holder = { type = holder limit = { has_character_flag = w20c_may_run_again } }
+			w20c_holder = {
+				type = holder
+				limit = {
+					OR = {
+						has_character_flag = w20c_may_run_again
+						has_character_flag = w20c_his_time
+					}
+				}
+			}
 			w20c_politicians = { type = title_claimants }
 			w20c_ministers = {
 				type = holder_council_members
@@ -182,24 +227,41 @@ w20c_office_election = {
 			trigger_if = {
 				limit = { NOT = { this = scope:holder } }
 				NOT = { is_close_family_of = scope:holder }
+				# A nameless man can win only when nobody of the real men of the time is left.
 				OR = {
-					is_male = yes
-					has_claim_on = scope:title
+					has_character_flag = w20c_known
+					AND = {
+						is_male = yes
+						NOT = { scope:title = { any_claimant = { w20c_can_stand_trigger = yes } } }
+					}
 				}
 			}
 		}
 	}
 	candidate_score = {
 		base = 10
-		modifier = { add = 130 scope:candidate = scope:holder }
-		modifier = { add = 50 scope:candidate = { has_character_flag = w20c_former } }
-		modifier = { add = 90 scope:candidate = { has_character_flag = w20c_candidate_1 } }
-		modifier = { add = 60 scope:candidate = { has_character_flag = w20c_candidate_2 } }
-		modifier = { add = 40 scope:candidate = { has_character_flag = w20c_candidate_3 } }
-		modifier = { add = 25 scope:candidate = { has_character_flag = w20c_candidate_4 } }
-		modifier = { add = 15 scope:candidate = { prestige_level >= 2 } }
-		modifier = { add = 15 scope:candidate = { prestige_level >= 3 } }
-		modifier = { add = 15 scope:candidate = { diplomacy >= 14 } }
+		# How serious a contender he was, and whether this is the time when he really held the office.
+		modifier = { add = 40 scope:candidate = { has_character_flag = w20c_contender_1 } }
+		modifier = { add = 70 scope:candidate = { has_character_flag = w20c_contender_2 } }
+		modifier = { add = 70 scope:candidate = { has_character_flag = w20c_contender_3 } }
+		modifier = { add = 90 scope:candidate = { has_character_flag = w20c_his_time } }
+		modifier = { add = -50 scope:candidate = { has_character_flag = w20c_past } }
+		modifier = { add = 60 scope:candidate = scope:holder }
+		# Between elections the votes only decide who follows if he dies, and he cannot follow himself.
+		# CK3 looks at the list of candidates about once a month but at the score at once.
+		modifier = {
+			add = -1000
+			scope:candidate = scope:holder
+			NOT = { scope:title = { has_variable = w20c_term_ending } }
+		}
+		# Luck is drawn anew for every term.
+		modifier = { add = 10 scope:candidate = { has_variable = w20c_luck var:w20c_luck >= 1 } }
+		modifier = { add = 10 scope:candidate = { has_variable = w20c_luck var:w20c_luck >= 2 } }
+		modifier = { add = 10 scope:candidate = { has_variable = w20c_luck var:w20c_luck >= 3 } }
+		modifier = { add = 10 scope:candidate = { has_variable = w20c_luck var:w20c_luck >= 4 } }
+		modifier = { add = -40 scope:candidate = { age >= 76 } }
+		modifier = { add = -40 scope:candidate = { age >= 82 } }
+		modifier = { add = 10 scope:candidate = { prestige_level >= 3 } }
 		modifier = { add = 15 opinion = { target = scope:candidate value >= 25 } }
 		modifier = { add = -25 opinion = { target = scope:candidate value <= -25 } }
 	}
@@ -311,12 +373,7 @@ w20c_reborn_child = {
 
 def effects(years):
     found, styles = rules(years), wording(years)
-    # How long the holder of 1 January still had to serve, in whole years.
-    left = {}
-    for r in table("succession.csv"):
-        if r["term_years"] in map(str, TERMS) and r["term_end"]:
-            year, month, _ = map(int, r["term_end"].split("."))
-            left[r["title"], int(r["year"])] = min(max(1, round(year - int(r["year"]) + (month - 1) / 12)), int(r["term_years"]))
+    lengths, people = terms(), bench()
     daughters = {(r["title"], int(r["year"])) for r in table("succession.csv") if r["women"] == "yes"}
     out = ["# Written by tools/succession.py from data/realms and data/map.\n\n"
            "w20c_set_law = {\n\tif = {\n\t\tlimit = { NOT = { has_realm_law = $LAW$ } }\n\t\tadd_realm_law_skip_effects = $LAW$\n\t}\n}\n\n"
@@ -372,7 +429,7 @@ def effects(years):
     out.append("\t\t\t\t}\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = { scope:w20c_office = { has_variable = w20c_left } }\n"
                "\t\t\t\tswitch = {\n\t\t\t\t\ttrigger = scope:w20c_office.var:w20c_left\n")
     out += [f"\t\t\t\t\t{n} = {{ w20c_set_law = {{ LAW = w20c_term_{n} }} }}\n" for n in TERMS]
-    out.append("\t\t\t\t}\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = {\n\t\t\t\t\tscope:w20c_office = { has_variable = w20c_again }\n\t\t\t\t\tNOT = { has_character_flag = w20c_retires }\n\t\t\t\t}\n"
+    out.append("\t\t\t\t}\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = { scope:w20c_office = { has_variable = w20c_again } }\n"
                "\t\t\t\tadd_character_flag = w20c_may_run_again\n\t\t\t}\n"
                "\t\t\telse_if = {\n\t\t\t\tlimit = { has_character_flag = w20c_may_run_again }\n\t\t\t\tremove_character_flag = w20c_may_run_again\n\t\t\t}\n"
                "\t\t\tif = {\n\t\t\t\tlimit = { scope:w20c_office = { has_variable = w20c_style } }\n"
@@ -380,9 +437,9 @@ def effects(years):
     keys = sorted({state_key(r) for r in styles})
     out += [f"\t\t\t\t\tflag:{k} = {{ w20c_set_law = {{ LAW = {k} }} }}\n" for k in keys]
     out.append("\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n}\n\n"
-               "# Title scope. Keep at least three politicians in the running for an elected office.\n"
+               "# Title scope. When none of the real politicians is left, two men of the court stand.\n"
                "w20c_refill_candidates_effect = {\n\tif = {\n\t\tlimit = {\n\t\t\texists = holder\n\t\t\tvar:w20c_rule ?= flag:office\n"
-               "\t\t\tNOT = { any_claimant = { count >= 3 is_adult = yes is_incapable = no is_imprisoned = no NOT = { this = prev.holder } } }\n\t\t}\n"
+               "\t\t\tNOT = { any_claimant = { w20c_can_stand_trigger = yes NOT = { this = prev.holder } } }\n\t\t}\n"
                "\t\tsave_scope_as = w20c_office\n\t\tholder = {\n\t\t\tsave_scope_as = w20c_president\n"
                "\t\t\tordered_courtier = {\n\t\t\t\tmax = 2\n\t\t\t\tcheck_range_bounds = no\n"
                "\t\t\t\tlimit = {\n\t\t\t\t\tis_male = yes\n\t\t\t\t\tis_adult = yes\n\t\t\t\t\tage < 72\n\t\t\t\t\tis_incapable = no\n\t\t\t\t\tis_imprisoned = no\n"
@@ -416,12 +473,77 @@ def effects(years):
                "# Title scope. A full term begins this year.\n"
                "w20c_new_term_effect = {\n\tif = {\n\t\tlimit = { has_variable = w20c_term }\n"
                "\t\tset_variable = { name = w20c_left value = var:w20c_term }\n"
-               "\t\tset_variable = { name = w20c_until value = { value = current_year add = var:w20c_term } }\n\t}\n}\n\n"
+               "\t\tset_variable = { name = w20c_until value = { value = current_year add = var:w20c_term } }\n\t}\n"
+               "\tif = {\n\t\tlimit = { var:w20c_rule ?= flag:office }\n\t\tw20c_draw_luck_effect = yes\n\t}\n}\n\n"
                "# Title scope, every January. CK3 forgets the length of a term outside its own republics, so the\n"
                "# year is kept here. The election decides who follows, or whether the holder stays.\n"
                "w20c_end_term_effect = {\n\tif = {\n\t\tlimit = {\n\t\t\texists = holder\n\t\t\thas_variable = w20c_until\n\t\t\tvar:w20c_until <= current_year\n"
                "\t\t\tholder = { has_realm_law = w20c_office_succession_law primary_title = prev }\n\t\t}\n"
-               "\t\tw20c_new_term_effect = yes\n\t\tw20c_take_office_effect = yes\n\t\tholder = { end_elective_term = yes }\n\t}\n}\n\n"
+               "\t\tw20c_new_term_effect = yes\n"
+               "\t\tw20c_take_office_effect = yes\n"
+               "\t\tevery_elector = { recalculate_succession_election_vote = yes }\n"
+               "\t\tholder = { end_elective_term = yes }\n"
+               "\t}\n"
+               "}\n"
+               "\n"
+               "# Every January, once it is clear whose time it is.\n"
+               "w20c_elections_effect = {\n\tevery_in_global_list = {\n\t\tvariable = w20c_offices\n\t\tlimit = {\n\t\t\texists = holder\n"
+               "\t\t\thas_variable = w20c_until\n\t\t\tvar:w20c_until <= current_year\n\t\t}\n\t\tset_variable = w20c_term_ending\n\t\tw20c_end_term_effect = yes\n\t}\n}\n\n"
+               "# One real politician of an elected office. WEIGHT 3 held it, 2 was a serious contender, 1 a minor one.\n"
+               "w20c_politician = {\n"
+               "\tcharacter:$WHO$ ?= {\n"
+               "\t\tif = {\n"
+               "\t\t\tlimit = { is_alive = yes }\n"
+               "\t\t\tadd_character_flag = w20c_known\n"
+               "\t\t\tadd_character_flag = w20c_contender_$WEIGHT$\n"
+               "\t\t\tif = {\n"
+               "\t\t\t\tlimit = {\n"
+               "\t\t\t\t\tis_ruler = no\n"
+               "\t\t\t\t\tNOT = { exists = court_owner }\n"
+               "\t\t\t\t}\n"
+               "\t\t\t\ttitle:$TITLE$.holder = { add_courtier = character:$WHO$ }\n"
+               "\t\t\t}\n"
+               "\t\t}\n"
+               "\t}\n"
+               "}\n"
+               "\n"
+               "# Every January. He stands from the year in which he rose, and falls behind after his time.\n"
+               "w20c_politician_year = {\n"
+               "\tcharacter:$WHO$ ?= {\n"
+               "\t\tif = {\n"
+               "\t\t\tlimit = {\n"
+               "\t\t\t\tis_alive = yes\n"
+               "\t\t\t\tcurrent_year >= $FROM$\n"
+               "\t\t\t\ttitle:$TITLE$ = { var:w20c_rule ?= flag:office }\n"
+               "\t\t\t\tNOT = { has_claim_on = title:$TITLE$ }\n"
+               "\t\t\t\tNOT = { has_title = title:$TITLE$ }\n"
+               "\t\t\t}\n"
+               "\t\t\tadd_unpressed_claim = title:$TITLE$\n"
+               "\t\t}\n"
+               "\t\tif = {\n"
+               "\t\t\tlimit = {\n"
+               "\t\t\t\tis_alive = yes\n"
+               "\t\t\t\tcurrent_year > $LAST$\n"
+               "\t\t\t\tNOT = { has_character_flag = w20c_past }\n"
+               "\t\t\t}\n"
+               "\t\t\tadd_character_flag = w20c_past\n"
+               "\t\t}\n"
+               "\t}\n"
+               "}\n"
+               "\n"
+               "# Title scope. Luck makes sure that history need not repeat itself.\n"
+               "w20c_draw_luck_effect = {\n"
+               "\tevery_claimant = {\n"
+               "\t\tlimit = { has_character_flag = w20c_known }\n"
+               "\t\trandom_list = {\n"
+               "\t\t\t20 = { set_variable = { name = w20c_luck value = 0 } }\n"
+               "\t\t\t20 = { set_variable = { name = w20c_luck value = 1 } }\n"
+               "\t\t\t20 = { set_variable = { name = w20c_luck value = 2 } }\n"
+               "\t\t\t20 = { set_variable = { name = w20c_luck value = 3 } }\n"
+               "\t\t\t20 = { set_variable = { name = w20c_luck value = 4 } }\n"
+               "\t\t}\n"
+               "\t}\n"
+               "}\n"
                "w20c_office = {\n\ttitle:$TITLE$ = {\n\t\tset_variable = { name = w20c_rule value = flag:$RULE$ }\n"
                "\t\tadd_to_global_variable_list = { name = w20c_offices target = this }\n\t}\n}\n\n"
                "w20c_candidate = {\n\tcharacter:$WHO$ ?= {\n\t\tif = {\n\t\t\tlimit = { is_alive = yes }\n"
@@ -435,24 +557,44 @@ def effects(years):
                 continue
             out.append(f"\t\tw20c_office = {{ TITLE = {t} RULE = {kind} }}\n")
             if term:
-                first = left.get((t, y), int(term))
+                first = lengths[t, y][1]
                 out.append(f"\t\tw20c_term = {{ TITLE = {t} YEARS = {term} LEFT = {first} UNTIL = {y + first} }}\n")
             if kind == "house" and (t, y) in daughters:
                 out.append(f"\t\ttitle:{t} = {{ set_variable = w20c_daughters }}\n")
-            if (t, y) in RETIRING:
-                out.append(f"\t\ttitle:{t}.holder = {{ add_character_flag = w20c_retires }}\n")
             if (t, y) in AGAIN:
                 out.append(f"\t\ttitle:{t} = {{ set_variable = w20c_again }}\n")
-            if kind in ("office", "house"):
+            if kind == "office":
+                out += [f"\t\tw20c_politician = {{ TITLE = {t} WHO = {who} WEIGHT = {weight} }}\n" for who, _, _, _, weight in people.get((t, y), ())]
+            if kind == "house":
                 out += [f"\t\tw20c_candidate = {{ TITLE = {t} WHO = {h} PLACE = {i} }}\n" for i, h in enumerate(heirs, 1)]
         for r in styles:
             if r["year"] == str(y):
                 out.append(f"\t\ttitle:{r['title']} = {{ set_variable = {{ name = w20c_style value = flag:{state_key(r)} }} }}\n")
         out.append("\t}\n")
-    out.append("\tevery_in_global_list = {\n\t\tvariable = w20c_offices\n\t\tw20c_take_office_effect = yes\n\t}\n"
+    out.append("\tw20c_politicians_year_effect = yes\n"
+               "\tevery_in_global_list = {\n\t\tvariable = w20c_offices\n\t\tw20c_take_office_effect = yes\n\t}\n"
                "\tevery_in_global_list = {\n\t\tvariable = w20c_offices\n\t\tw20c_ensure_heir_effect = yes\n\t}\n"
                "\tevery_in_global_list = {\n\t\tvariable = w20c_offices\n\t\tlimit = { OR = { var:w20c_rule = flag:office var:w20c_rule = flag:house } }\n"
+               "\t\tif = {\n\t\t\tlimit = { var:w20c_rule = flag:office }\n\t\t\tw20c_draw_luck_effect = yes\n\t\t}\n"
                "\t\tw20c_refill_candidates_effect = yes\n\t\tevery_elector = { recalculate_succession_election_vote = yes }\n\t}\n}\n\n")
+    out.append("# Who may stand this year, and whose year it is. A term of several years goes to the man who really held\n"
+               "# the office a year later, an office that goes round every year to the man of that very year.\n"
+               "w20c_politicians_year_effect = {\n")
+    for y in YEARS:
+        out.append(f"\tif = {{\n\t\tlimit = {{ game_start_date = {y}.1.1 }}\n")
+        for (t, start), rows in sorted(people.items()):
+            if start != y or found.get((t, y), ("",))[0] != "office":
+                continue
+            early = 0 if lengths.get((t, y), (0,))[0] == 1 else 1
+            for who, first, last, spells, _ in rows:
+                out.append(f"\t\tw20c_politician_year = {{ TITLE = {t} WHO = {who} FROM = {first} LAST = {last} }}\n")
+                spans = [(a - early, b - early) for a, b in spells if b - early >= y]
+                if spans:
+                    when = " ".join(f"AND = {{ current_year >= {a} current_year <= {b} }}" for a, b in spans)
+                    out.append(f"\t\tcharacter:{who} ?= {{ if = {{ limit = {{ is_alive = yes OR = {{ {when} }} }} add_character_flag = w20c_his_time }} "
+                               "else_if = { limit = { has_character_flag = w20c_his_time } remove_character_flag = w20c_his_time } }\n")
+        out.append("\t}\n")
+    out.append("}\n\n")
     out.append(pacts())
     return "".join(out)
 
@@ -505,6 +647,16 @@ def pacts():
     return "".join(out) + "}\n"
 
 
+TRIGGER = """# Used on the claimants of an elected office.
+w20c_can_stand_trigger = {
+	has_character_flag = w20c_known
+	is_alive = yes
+	is_adult = yes
+	is_imprisoned = no
+	is_incapable = no
+}
+"""
+
 OPINION = """w20c_allied_states = {
 	opinion = 30
 	years = 10
@@ -548,19 +700,34 @@ w20c_succession_start = {
 w20c_succession_yearly = {
 	trigger = { has_global_variable = w20c_succession_started }
 	effect = {
+		w20c_politicians_year_effect = yes
 		every_in_global_list = {
 			variable = w20c_offices
 			limit = { exists = holder holder = { is_ai = yes } }
 			w20c_take_office_effect = yes
 			w20c_refill_candidates_effect = yes
 		}
-		every_in_global_list = {
-			variable = w20c_offices
-			limit = { has_variable = w20c_until }
-			w20c_end_term_effect = yes
-		}
+		w20c_elections_effect = yes
+		trigger_event = { on_action = w20c_after_elections days = 4 }
 		w20c_pacts_effect = yes
 		w20c_player_family_effect = yes
+	}
+}
+
+# CK3 needs a day to hold an election. Then everybody votes on who would follow the winner, so that
+# there is always a living man of the time to step in. Never do this while a holder dies: in a test
+# the office was left without anybody.
+w20c_after_elections = {
+	effect = {
+		every_in_global_list = {
+			variable = w20c_offices
+			limit = {
+				exists = holder
+				var:w20c_rule ?= flag:office
+			}
+			remove_variable = w20c_term_ending
+			every_elector = { recalculate_succession_election_vote = yes }
+		}
 	}
 }
 
@@ -623,35 +790,13 @@ w20c_office_gained = {
 		scope:title = { OR = { has_variable = w20c_rule has_variable = w20c_style } }
 	}
 	effect = {
-		# An old president has had his turn. Where the office goes round every year, he may come back.
-		if = {
-			limit = {
-				scope:title = { var:w20c_rule ?= flag:office }
-				exists = scope:previous_holder
-				NOT = { scope:previous_holder = root }
-				scope:previous_holder = { is_alive = yes }
-			}
-			if = {
-				limit = { scope:title = { var:w20c_term ?= 1 } }
-				scope:previous_holder = {
-					remove_character_flag = w20c_retires
-					add_character_flag = w20c_former
-					if = {
-						limit = { NOT = { has_claim_on = scope:title } }
-						add_unpressed_claim = scope:title
-					}
-				}
-			}
-			else_if = {
-				limit = { scope:previous_holder = { has_claim_on = scope:title } }
-				scope:previous_holder = { remove_claim = scope:title }
-			}
-		}
 		scope:title = {
 			w20c_new_term_effect = yes
 			w20c_take_office_effect = yes
 			w20c_refill_candidates_effect = yes
 		}
+		# After a death CK3 is still handing out titles. Look again tomorrow.
+		trigger_event = { on_action = w20c_office_settled days = 1 }
 		# CK3 has just taken the family title of the man who left office. Found it again under his
 		# successor, so that he lives on as the head of his family. With another government than the
 		# successor's, CK3 would take it once more as soon as the capital changes hands.
@@ -684,6 +829,11 @@ w20c_office_gained = {
 			w20c_pacts_effect = yes
 		}
 	}
+}
+
+w20c_office_settled = {
+	trigger = { exists = scope:title.holder }
+	effect = { scope:title = { w20c_take_office_effect = yes } }
 }
 
 w20c_guarantees = {
@@ -739,7 +889,7 @@ def outputs(years):
               "w20c_house_election_candidates_tooltip": "Kinsmen of the ruler can follow him. His own sons come first, then the heir of the time.",
               "w20c_house_election_electors": "The Ruler and His Great Men",
               "w20c_house_election_electors_tooltip": "The ruler and his [vassals|E] vote."}
-    return {LAWS: laws(), ELECTIONS: ELECTION, POOLS: POOL, EFFECTS: effects(years) + capitals(years), OPINIONS: OPINION, ACTIONS: ACTION,
+    return {LAWS: laws(), ELECTIONS: ELECTION, POOLS: POOL, EFFECTS: effects(years) + capitals(years), OPINIONS: OPINION, ACTIONS: ACTION, TRIGGERS: TRIGGER,
             ENGLISH: "l_english:\n" + "".join(f' {k}:0 "{v}"\n' for k, v in sorted(words.items()))}
 
 

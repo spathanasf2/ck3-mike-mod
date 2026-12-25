@@ -25,19 +25,34 @@ w20c_succession_start = {
 w20c_succession_yearly = {
 	trigger = { has_global_variable = w20c_succession_started }
 	effect = {
+		w20c_politicians_year_effect = yes
 		every_in_global_list = {
 			variable = w20c_offices
 			limit = { exists = holder holder = { is_ai = yes } }
 			w20c_take_office_effect = yes
 			w20c_refill_candidates_effect = yes
 		}
-		every_in_global_list = {
-			variable = w20c_offices
-			limit = { has_variable = w20c_until }
-			w20c_end_term_effect = yes
-		}
+		w20c_elections_effect = yes
+		trigger_event = { on_action = w20c_after_elections days = 4 }
 		w20c_pacts_effect = yes
 		w20c_player_family_effect = yes
+	}
+}
+
+# CK3 needs a day to hold an election. Then everybody votes on who would follow the winner, so that
+# there is always a living man of the time to step in. Never do this while a holder dies: in a test
+# the office was left without anybody.
+w20c_after_elections = {
+	effect = {
+		every_in_global_list = {
+			variable = w20c_offices
+			limit = {
+				exists = holder
+				var:w20c_rule ?= flag:office
+			}
+			remove_variable = w20c_term_ending
+			every_elector = { recalculate_succession_election_vote = yes }
+		}
 	}
 }
 
@@ -100,35 +115,13 @@ w20c_office_gained = {
 		scope:title = { OR = { has_variable = w20c_rule has_variable = w20c_style } }
 	}
 	effect = {
-		# An old president has had his turn. Where the office goes round every year, he may come back.
-		if = {
-			limit = {
-				scope:title = { var:w20c_rule ?= flag:office }
-				exists = scope:previous_holder
-				NOT = { scope:previous_holder = root }
-				scope:previous_holder = { is_alive = yes }
-			}
-			if = {
-				limit = { scope:title = { var:w20c_term ?= 1 } }
-				scope:previous_holder = {
-					remove_character_flag = w20c_retires
-					add_character_flag = w20c_former
-					if = {
-						limit = { NOT = { has_claim_on = scope:title } }
-						add_unpressed_claim = scope:title
-					}
-				}
-			}
-			else_if = {
-				limit = { scope:previous_holder = { has_claim_on = scope:title } }
-				scope:previous_holder = { remove_claim = scope:title }
-			}
-		}
 		scope:title = {
 			w20c_new_term_effect = yes
 			w20c_take_office_effect = yes
 			w20c_refill_candidates_effect = yes
 		}
+		# After a death CK3 is still handing out titles. Look again tomorrow.
+		trigger_event = { on_action = w20c_office_settled days = 1 }
 		# CK3 has just taken the family title of the man who left office. Found it again under his
 		# successor, so that he lives on as the head of his family. With another government than the
 		# successor's, CK3 would take it once more as soon as the capital changes hands.
@@ -161,6 +154,11 @@ w20c_office_gained = {
 			w20c_pacts_effect = yes
 		}
 	}
+}
+
+w20c_office_settled = {
+	trigger = { exists = scope:title.holder }
+	effect = { scope:title = { w20c_take_office_effect = yes } }
 }
 
 w20c_guarantees = {

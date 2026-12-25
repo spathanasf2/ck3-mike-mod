@@ -1,4 +1,30 @@
-﻿0.1.37   •   Real provinces, successions, alliances and capitals.
+﻿0.1.38   •   Real politicians win the elections.
+
+What changed since 0.1.37
+
+• Presidents, chairmen and high commissioners are followed by real people of
+  the time. Unknown men win only when nobody real is left.
+• A president can win again when his term ends, if it is still his time.
+• The uprisings are unchanged.
+
+START HERE   •   New games in both years, no earlier saves needed
+
+Choose 0.1.38 - Choose a Character in releases\Compare. Use a new save name.
+
+1   Who follows?
+    Play Loubet or Doumergue, open the election page and look at the
+    candidates. Is anybody missing who should be there?
+
+2   Do the results feel right?
+    Watch France, Switzerland or Turkey for ten years. Is it too close to
+    history, or not close enough?
+
+What we checked
+
+@@RESULTS@@
+
+Earlier checkpoint
+0.1.37   •   Real provinces, successions, alliances and capitals.
 
 What changed since 0.1.36
 
@@ -13,7 +39,7 @@ What changed since 0.1.36
 
 START HERE   •   New games in both years, no earlier saves needed
 
-Choose 0.1.37 - Choose a Character in releases\Compare. Use a new save name.
+Choose 0.1.38 - Choose a Character in releases\Compare. Use a new save name.
 Realms.txt lists every state with its provinces, heirs and alliances.
 
 1   Do the presidents work?
@@ -63,7 +89,7 @@ What changed since 0.1.35
 
 START HERE   •   New games in both years, no earlier saves needed
 
-Choose 0.1.37 - Choose a Character in releases\Compare. Use a new save name.
+Choose 0.1.38 - Choose a Character in releases\Compare. Use a new save name.
 Rulers.txt lists every family rating, every newcomer and every state name.
 
 1   Do the families read well?
@@ -107,7 +133,7 @@ What changed since 0.1.33
 
 START HERE   •   New games in both years, no earlier saves needed
 
-Choose 0.1.37 - Choose a Character in releases\Compare. Use a new save name.
+Choose 0.1.38 - Choose a Character in releases\Compare. Use a new save name.
 
 1   Does the map look right?
     Open 1901, then 1929, in the realms map mode. Look first at the part of

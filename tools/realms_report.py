@@ -6,10 +6,10 @@ import argparse
 from collections import defaultdict
 import csv
 
-from .people import table as people
+from .people import table as persons
 from .people_report import wrap
 from .realms import ROOT, YEARS, build, table as map_table
-from .succession import PARKED, rules, table
+from .succession import PARKED, bench, rules, table
 
 OUT = ROOT / "human/Realms.txt"
 RULE = {"men": "Eldest son, then the nearest men of the house", "any": "Sons before daughters", "house": "The house chooses among its men",
@@ -29,12 +29,13 @@ def date(text):
 
 def render():
     atlas, years = build()
-    who = {r["id"]: r["name"] for r in people("people.csv") + people("newcomers.csv")}
+    who = {r["id"]: r["name"] for r in persons("people.csv") + persons("newcomers.csv")}
     found = rules(years)
     forms = {(r["title"], r["year"]): r for r in map_table("forms.csv")}
     place = {r["county"]: r for r in map_table("counties.csv")}
     with (ROOT / "data/realms/accessions.csv").open(encoding="utf-8", newline="") as f:
         since = {(r["place"], int(r["year"])): r["since"] for r in csv.DictReader(f)}
+    people = bench()
     pacts = table("pacts.csv")
     ends = {(r["title"], int(r["year"])): date(r["term_end"]) for r in table("succession.csv") if r["term_years"] and r["term_end"]}
     kinds = lambda k: sum(r["kind"] == k for r in pacts)
@@ -79,8 +80,13 @@ def render():
                 if term and (t, y) in ends:
                     line += f" This term ended on {ends[t, y]}."
                 names = [who[h] for h in heirs if h in who]
+                if kind == "office":
+                    # First those who really held it later, in order, then the other serious contenders.
+                    rows = sorted(people.get((t, y), ()), key=lambda p: (p[3][-1] if p[3] else (9999,), p[1]))
+                    later = [f"{who[p[0]]} ({', '.join(f'{a}-{b}' if a != b else str(a) for a, b in p[3])})" for p in rows if p[3] and p[0] != holder]
+                    names = later + [who[p[0]] for p in rows if not p[3] and p[4] > 1 and p[0] != holder]
                 if names:
-                    line += (" Candidates: " if kind == "office" else " Next: ") + ", ".join(names) + "."
+                    line += (" Who can win, with the years they really held it: " if kind == "office" else " Next: ") + ", ".join(names) + "."
                 out.append(wrap(line))
             nodes = [n for n in r.plan.nodes if n.owner == owner and n.ruler and n.ruler != holder]
             below = defaultdict(list)

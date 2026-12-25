@@ -9,7 +9,15 @@ w20c_office_election = {
 				limit = {
 					OR = {
 						culture = { has_same_culture_heritage = scope:holder.culture }
-						NOT = { scope:holder = { any_vassal = { culture = { has_same_culture_heritage = scope:holder.culture } } } }
+						# Only a lord of a county has a vote.
+						NOT = {
+							scope:holder = {
+								any_vassal = {
+									highest_held_title_tier >= tier_county
+									culture = { has_same_culture_heritage = scope:holder.culture }
+								}
+							}
+						}
 					}
 				}
 			}
@@ -17,7 +25,15 @@ w20c_office_election = {
 	}
 	candidates = {
 		character_sets = {
-			w20c_holder = { type = holder limit = { has_character_flag = w20c_may_run_again } }
+			w20c_holder = {
+				type = holder
+				limit = {
+					OR = {
+						has_character_flag = w20c_may_run_again
+						has_character_flag = w20c_his_time
+					}
+				}
+			}
 			w20c_politicians = { type = title_claimants }
 			w20c_ministers = {
 				type = holder_council_members
@@ -31,24 +47,41 @@ w20c_office_election = {
 			trigger_if = {
 				limit = { NOT = { this = scope:holder } }
 				NOT = { is_close_family_of = scope:holder }
+				# A nameless man can win only when nobody of the real men of the time is left.
 				OR = {
-					is_male = yes
-					has_claim_on = scope:title
+					has_character_flag = w20c_known
+					AND = {
+						is_male = yes
+						NOT = { scope:title = { any_claimant = { w20c_can_stand_trigger = yes } } }
+					}
 				}
 			}
 		}
 	}
 	candidate_score = {
 		base = 10
-		modifier = { add = 130 scope:candidate = scope:holder }
-		modifier = { add = 50 scope:candidate = { has_character_flag = w20c_former } }
-		modifier = { add = 90 scope:candidate = { has_character_flag = w20c_candidate_1 } }
-		modifier = { add = 60 scope:candidate = { has_character_flag = w20c_candidate_2 } }
-		modifier = { add = 40 scope:candidate = { has_character_flag = w20c_candidate_3 } }
-		modifier = { add = 25 scope:candidate = { has_character_flag = w20c_candidate_4 } }
-		modifier = { add = 15 scope:candidate = { prestige_level >= 2 } }
-		modifier = { add = 15 scope:candidate = { prestige_level >= 3 } }
-		modifier = { add = 15 scope:candidate = { diplomacy >= 14 } }
+		# How serious a contender he was, and whether this is the time when he really held the office.
+		modifier = { add = 40 scope:candidate = { has_character_flag = w20c_contender_1 } }
+		modifier = { add = 70 scope:candidate = { has_character_flag = w20c_contender_2 } }
+		modifier = { add = 70 scope:candidate = { has_character_flag = w20c_contender_3 } }
+		modifier = { add = 90 scope:candidate = { has_character_flag = w20c_his_time } }
+		modifier = { add = -50 scope:candidate = { has_character_flag = w20c_past } }
+		modifier = { add = 60 scope:candidate = scope:holder }
+		# Between elections the votes only decide who follows if he dies, and he cannot follow himself.
+		# CK3 looks at the list of candidates about once a month but at the score at once.
+		modifier = {
+			add = -1000
+			scope:candidate = scope:holder
+			NOT = { scope:title = { has_variable = w20c_term_ending } }
+		}
+		# Luck is drawn anew for every term.
+		modifier = { add = 10 scope:candidate = { has_variable = w20c_luck var:w20c_luck >= 1 } }
+		modifier = { add = 10 scope:candidate = { has_variable = w20c_luck var:w20c_luck >= 2 } }
+		modifier = { add = 10 scope:candidate = { has_variable = w20c_luck var:w20c_luck >= 3 } }
+		modifier = { add = 10 scope:candidate = { has_variable = w20c_luck var:w20c_luck >= 4 } }
+		modifier = { add = -40 scope:candidate = { age >= 76 } }
+		modifier = { add = -40 scope:candidate = { age >= 82 } }
+		modifier = { add = 10 scope:candidate = { prestige_level >= 3 } }
 		modifier = { add = 15 opinion = { target = scope:candidate value >= 25 } }
 		modifier = { add = -25 opinion = { target = scope:candidate value <= -25 } }
 	}
