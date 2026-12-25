@@ -458,7 +458,12 @@ def effects(years):
                "\t\t}\n\t}\n}\n\n"
                "# A president's family has no claim to his office. When a player holds one and has no family in the\n"
                "# game, a child keeps the family title, so that the campaign does not end with him.\n"
-               "w20c_player_family_effect = {\n\tevery_player = {\n\t\tif = {\n\t\t\tlimit = {\n\t\t\t\tis_ruler = yes\n\t\t\t\texists = house\n"
+               "w20c_player_family_effect = {\n\tevery_player = {\n"
+               "\t\t# A younger son, such as Prince George in Crete, founds his own branch first.\n"
+               "\t\tif = {\n\t\t\tlimit = {\n\t\t\t\thas_dlc_feature = roads_to_power\n\t\t\t\tis_ruler = yes\n\t\t\t\texists = house\n\t\t\t\tis_house_head = no\n"
+               "\t\t\t\tprimary_title ?= { var:w20c_rule ?= flag:office }\n\t\t\t\tNOT = { any_held_title = { is_noble_family_title = yes } }\n\t\t\t}\n"
+               "\t\t\tcreate_cadet_branch = {}\n\t\t\tprimary_title = { w20c_take_office_effect = yes }\n\t\t}\n"
+               "\t\tif = {\n\t\t\tlimit = {\n\t\t\t\tis_ruler = yes\n\t\t\t\texists = house\n"
                "\t\t\t\tage >= 20\n\t\t\t\tNOT = { exists = player_heir }\n\t\t\t}\n\t\t\tsave_scope_as = w20c_head\n"
                + "".join(f"\t\t\t{word} = {{\n\t\t\t\tlimit = {{ {limit} }}\n\t\t\t\tw20c_player_child = {{ PARENT = {parent} YOUNG = {a} OLD = {b} }}\n\t\t\t}}\n"
                          for word, limit, parent, a, b in (("if", "is_male = yes age >= 42", "father", 17, 22), ("else_if", "is_male = yes", "father", 1, 3),

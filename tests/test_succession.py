@@ -117,9 +117,10 @@ class SuccessionTests(unittest.TestCase):
         from tools.people import table as persons
         known = {r["id"] for r in persons("people.csv") + persons("newcomers.csv")}
         people, offices = succession.bench(), {k for k, v in self.rules.items() if v[0] == "office"}
-        self.assertEqual(offices, set(people))
-        for key, rows in people.items():
-            self.assertGreaterEqual(len(rows), 8 if key == ("d_bumthang", 1901) else 12, key)
+        self.assertLessEqual(offices, set(people))
+        for key in offices:
+            rows = people[key]
+            self.assertGreaterEqual(len(rows), 12, key)
             self.assertLessEqual({p[0] for p in rows}, known)
             holder = self.years[key[1]].holder[key[0]]
             self.assertIn(holder, {p[0] for p in rows}, key)

@@ -471,6 +471,19 @@ w20c_ensure_heir_effect = {
 # game, a child keeps the family title, so that the campaign does not end with him.
 w20c_player_family_effect = {
 	every_player = {
+		# A younger son, such as Prince George in Crete, founds his own branch first.
+		if = {
+			limit = {
+				has_dlc_feature = roads_to_power
+				is_ruler = yes
+				exists = house
+				is_house_head = no
+				primary_title ?= { var:w20c_rule ?= flag:office }
+				NOT = { any_held_title = { is_noble_family_title = yes } }
+			}
+			create_cadet_branch = {}
+			primary_title = { w20c_take_office_effect = yes }
+		}
 		if = {
 			limit = {
 				is_ruler = yes
@@ -832,15 +845,8 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_bukgye RULE = sent }
 		w20c_office = { TITLE = d_bukovina RULE = sent }
 		w20c_office = { TITLE = d_bulgaria RULE = sent }
-		w20c_office = { TITLE = d_bumthang RULE = office }
-		w20c_politician = { TITLE = d_bumthang WHO = 1300031007 WEIGHT = 3 }
-		w20c_politician = { TITLE = d_bumthang WHO = 1300033743 WEIGHT = 2 }
-		w20c_politician = { TITLE = d_bumthang WHO = 1300034697 WEIGHT = 2 }
-		w20c_politician = { TITLE = d_bumthang WHO = 1300033744 WEIGHT = 2 }
-		w20c_politician = { TITLE = d_bumthang WHO = 1300034698 WEIGHT = 2 }
-		w20c_politician = { TITLE = d_bumthang WHO = 1300033167 WEIGHT = 1 }
-		w20c_politician = { TITLE = d_bumthang WHO = 1300034699 WEIGHT = 1 }
-		w20c_politician = { TITLE = d_bumthang WHO = 1300034700 WEIGHT = 1 }
+		w20c_office = { TITLE = d_bumthang RULE = house }
+		w20c_candidate = { TITLE = d_bumthang WHO = 1300033743 PLACE = 1 }
 		w20c_office = { TITLE = d_burgundy RULE = sent }
 		w20c_office = { TITLE = d_calabria RULE = sent }
 		w20c_office = { TITLE = d_canarias RULE = sent }
@@ -4755,15 +4761,6 @@ w20c_politicians_year_effect = {
 		w20c_politician_year = { TITLE = d_bassa WHO = 1300034601 FROM = 1922 LAST = 1948 }
 		w20c_politician_year = { TITLE = d_bassa WHO = 1300034605 FROM = 1930 LAST = 1955 }
 		w20c_politician_year = { TITLE = d_bassa WHO = 1300034603 FROM = 1932 LAST = 1953 }
-		w20c_politician_year = { TITLE = d_bumthang WHO = 1300031007 FROM = 1882 LAST = 1926 }
-		character:1300031007 ?= { if = { limit = { is_alive = yes OR = { AND = { current_year >= 1881 current_year <= 1925 } } } add_character_flag = w20c_his_time } else_if = { limit = { has_character_flag = w20c_his_time } remove_character_flag = w20c_his_time } }
-		w20c_politician_year = { TITLE = d_bumthang WHO = 1300033743 FROM = 1883 LAST = 1910 }
-		w20c_politician_year = { TITLE = d_bumthang WHO = 1300034697 FROM = 1886 LAST = 1916 }
-		w20c_politician_year = { TITLE = d_bumthang WHO = 1300033744 FROM = 1901 LAST = 1906 }
-		w20c_politician_year = { TITLE = d_bumthang WHO = 1300034698 FROM = 1901 LAST = 1956 }
-		w20c_politician_year = { TITLE = d_bumthang WHO = 1300033167 FROM = 1885 LAST = 1903 }
-		w20c_politician_year = { TITLE = d_bumthang WHO = 1300034699 FROM = 1898 LAST = 1916 }
-		w20c_politician_year = { TITLE = d_bumthang WHO = 1300034700 FROM = 1917 LAST = 1952 }
 		w20c_politician_year = { TITLE = e_france WHO = 1300000058 FROM = 1901 LAST = 1906 }
 		character:1300000058 ?= { if = { limit = { is_alive = yes OR = { AND = { current_year >= 1898 current_year <= 1905 } } } add_character_flag = w20c_his_time } else_if = { limit = { has_character_flag = w20c_his_time } remove_character_flag = w20c_his_time } }
 		w20c_politician_year = { TITLE = e_france WHO = 1300033770 FROM = 1901 LAST = 1913 }
