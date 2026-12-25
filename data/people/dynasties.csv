@@ -765,507 +765,684 @@ dynasty,key,name,culture
 1300033088,,Campbell,scottish
 1300033089,,Al Fayez,bedouin
 1300033090,,al-Majali,bedouin
-1300033093,,Zähringen,german
-1300033101,,Schultz,german
-1300033102,,Hachmann,german
-1300033103,,Brehmer,german
-1300033104,,Liebert,german
-1300033105,,Köhler,german
-1300033106,,Bismarck,german
-1300033107,,Goßler,german
-1300033108,,Stolberg,german
-1300033109,,Zedlitz,german
-1300033110,,Maltzahn,german
-1300033111,,Bitter,german
-1300033112,,Nasse,german
-1300033113,,Boetticher,german
-1300033114,,Köller,german
-1300033115,,Hatzfeldt,german
-1300033116,,Recke,german
-1300033117,,Brühl,german
-1300033118,,Kielmansegg,german
-1300033119,,Puthon,german
-1300033120,,Saint-Julien-Wallsee,german
-1300033121,,Clary-Aldringen,german
-1300033122,,Fraydenegg-Monzello,german
-1300033123,,Merveldt,german
-1300033124,,Goëss,german
-1300033125,,Hein,german
-1300033126,,Coudenhove,german
-1300033127,,Zierotin,czech
-1300033128,,Thun,german
-1300033129,,Piniński,polish
-1300033130,,Bourguignon-Baumberg,german
-1300033131,,David-Rhonfeld,german
-1300033132,,Appel,german
-1300033133,,Khuen-Héderváry,hungarian
-1300033134,,Szapáry,hungarian
-1300033135,,Braun,german
-1300033136,,Siehr,german
-1300033137,,Maier,german
-1300033138,,Lippmann,german
-1300033139,,Bülow,german
-1300033140,,Lüdemann,german
-1300033141,,Proske,german
-1300033142,,Waentig,german
-1300033143,,Kürbis,german
-1300033144,,Noske,german
-1300033145,,Gronowski,german
-1300033146,,Fuchs,german
-1300033147,,Schwander,german
-1300033148,,Scherer,german
-1300033149,,Deist,german
-1300033150,,Schmitt,german
-1300033151,,Donandt,german
-1300033152,,Jasper,german
-1300033153,,Petersen,german
-1300033154,,Adelung,german
-1300033155,,Drake,german
-1300033156,,Löwigt,german
-1300033157,,Schröder,german
-1300033158,,Finckh,german
-1300033159,,Heldt,german
-1300033160,,Paulssen,german
-1300033161,,Schmieding,german
-1300033162,,Lemisch,german
-1300033163,,Buresch,german
-1300033164,,Rehrl,german
-1300033165,,Rintelen,german
-1300033166,,Stumpf,german
-1300033167,,Schlegel,german
-1300033168,,Kubát,czech
-1300033169,,Černý,czech
-1300033170,,Drobný,slovien
-1300033171,,Beskid,volhynian
-1300033172,,Kirst,polish
-1300033173,,Korsak,polish
-1300033174,,Kwaśniewski,polish
-1300033175,,Jaszczołt,polish
-1300033176,,Remiszewski,polish
-1300033178,,Beczkowicz,polish
-1300033179,,Krahelski,polish
-1300033180,,Lamot,polish
-1300033181,,Dunin-Borkowski,polish
-1300033182,,Grażyński,polish
-1300033183,,Nakoniecznikow-Klukowski,polish
-1300033184,,Moszyński,polish
-1300033185,,Twardo,polish
-1300033186,,Raczkiewicz,polish
-1300033187,,Józewski,polish
-1300033188,,Podgorodnikov,russian
-1300033189,,Trotsky,russian
-1300033190,,Dragomirov,volhynian
-1300033192,,Maksimovich,russian
-1300033193,,Sannikov,russian
-1300033194,,Dukhovskoy,russian
-1300033195,,Panteleyev,russian
-1300033196,,Grodekov,russian
-1300033197,,Alekseyev,russian
-1300033198,,Sverbeev,russian
-1300033199,,Skalon,russian
-1300033200,,Knyazev,russian
-1300033202,,Stavrovsky,russian
-1300033203,,Lomachevsky,russian
-1300033204,,Malama,russian
-1300033205,,Tolstov,russian
-1300033207,,Gershelman,russian
-1300033208,,Tiesenhausen,german
-1300033209,,Odintsov,russian
-1300033210,,Lutzau,german
-1300033211,,Tikhanov,russian
-1300033212,,Nikiforaki,greek
-1300033213,,Karpov,russian
-1300033214,,Korolkov,russian
-1300033215,,Chaikovsky,russian
-1300033216,,Medinsky,polish
-1300033217,,Ionov,russian
-1300033218,,Bogolyubov,russian
-1300033219,,Plets,russian
-1300033220,,Skripitsyn,russian
-1300033221,,Matsievsky,russian
-1300033222,,Chichagov,russian
-1300033223,,Lyapunov,russian
-1300033224,,Engelhardt,russian
-1300033226,,Stürmer,russian
-1300033228,,Unterberger,german
-1300033229,,Gazenkampf,russian
-1300033230,,Barabash,russian
-1300033231,,Bogdanovich,russian
-1300033234,,von Raaben,german
-1300033236,,Khodja,karluk
-1300033237,,Gylling,finnish
-1300033238,,Bergavinov,russian
-1300033239,,Kolotilov,russian
-1300033240,,Zhdanov,russian
-1300033241,,Petrov,chuvash
-1300033242,,Yegorov,russian
-1300033243,,Kulikov,russian
-1300033244,,Vareikis,lithuanian
-1300033245,,Khatayevich,ashkenazi
-1300033246,,Sheboldayev,russian
-1300033247,,Kurz,german
-1300033248,,Andreyev,russian
-1300033249,,Kalmykov,alan
-1300033250,,Korkmasov,kipchak
-1300033251,,Kubayev,kipchak
-1300033252,,Arkhantsev,ashkenazi
-1300033253,,Yurevich,latgalian
-1300033254,,Shvernik,russian
-1300033255,,Syrtsov,russian
-1300033256,,Alagyzov,uriankhai
-1300033257,,Yerbanov,buryat
-1300033258,,Perepechko,russian
-1300033259,,Goloshchyokin,ashkenazi
-1300033260,,Avezov,kazak
-1300033261,,Abdrakhmanov,kirghiz
-1300033262,,Kosior,polish
-1300033263,,Bogopolsky,ashkenazi
-1300033264,,Gamarnik,ashkenazi
-1300033265,,Orakhelashvili,georgian
-1300033266,,Kakhiani,georgian
-1300033267,,Lakoba,georgian
-1300033268,,Mirzoyan,armenian
-1300033269,,Kostanyan,armenian
-1300033270,,Khodzhayev,karluk
-1300033271,,Lutfullayev,tajik
-1300033272,,Atabayev,turkmen
-1300033273,,Helenius,finnish
-1300033274,,von Hellens,finnish
-1300033275,,Manner,finnish
-1300033276,,Pulkkinen,finnish
-1300033277,,Ignatius,finnish
-1300033278,,Sarlin,finnish
-1300033279,,Pehkonen,finnish
-1300033280,,Fagerlund,swedish
-1300033281,,Merkys,lithuanian
-1300033282,,Mongush,uriankhai
-1300033283,,Jonnart,french
-1300033284,,Benoît,french
-1300033285,,Ballay,french
-1300033286,,Merlaud-Ponty,french
-1300033287,,Cousturier,french
-1300033288,,Roberdeau,french
-1300033289,,Liotard,french
-1300033290,,Péroz,french
-1300033291,,Gentil,french
-1300033292,,Bonhoure,french
-1300033293,,Fourès,french
-1300033294,,Picanon,french
-1300033295,,Tournier,french
-1300033296,,Đèo,tai
-1300033297,,Kenga,sao
-1300033298,,Tall,pulaar
-1300033299,,Diallo,pulaar
-1300033301,,Coulibaly,gur
-1300033302,,Bordes,french
-1300033303,,Kel Ghela,butr
-1300033304,,Husainid,maghrebi
-1300033305,,Saint,french
-1300033306,,Steeg,french
-1300033307,,El Glaoui,baranis
-1300033308,,Carde,french
-1300033309,,Jore,french
-1300033310,,Terrasson de Fougères,french
-1300033311,,Poiret,french
-1300033312,,Lapalud,french
-1300033313,,Geay,french
-1300033314,,Brévié,french
-1300033315,,Fournier,french
-1300033316,,Choteau,french
-1300033317,,Bonnecarrère,french
-1300033318,,Antonetti,french
-1300033319,,Lamblin,french
-1300033320,,de Coppet,french
-1300033321,,Chapon-Baissac,french
-1300033322,,Robin,french
-1300033323,,Blanchard de la Brosse,french
-1300033324,,Bosc,french
-1300033325,,Ponsot,french
-1300033326,,Ouédraogo,mossi
-1300033327,,Cogels,dutch
-1300033328,,de Kerchove d'Exaerde,dutch
-1300033329,,du Sart de Bouland,french
-1300033330,,Pety de Thozée,french
-1300033331,,de Pitteurs-Hiégaerts,dutch
-1300033332,,Orban de Xivry,french
-1300033333,,de Montpellier,french
-1300033334,,Holvoet,dutch
-1300033335,,Janssens de Bisthoven,dutch
-1300033336,,de Kerchove de Denterghem,dutch
-1300033337,,Damoiseaux,french
-1300033338,,Pirard,french
-1300033339,,Verwilghen,dutch
-1300033340,,de Briey,french
-1300033341,,de Gaiffier d'Hestroy,french
-1300033342,,van Harinxma thoe Slooten,frisian
-1300033344,,Geertsema,dutch
-1300033345,,Tjarda van Starkenborgh Stachouwer,dutch
-1300033346,,van Swinderen,dutch
-1300033347,,Linthorst Homan,dutch
-1300033348,,Lycklama à Nijeholt,dutch
-1300033349,,van Voorst tot Voorst,dutch
-1300033350,,Mollerus van Westkerke,dutch
-1300033351,,van Heemstra,dutch
-1300033352,,van Voorst tot Voorst,dutch
-1300033353,,van Rijckevorsel,dutch
-1300033354,,Ruijs de Beerenbrouck,dutch
-1300033355,,van Hövell tot Westerflier,dutch
-1300033356,,Rooseboom,dutch
-1300033357,,van Hoëvell,dutch
-1300033358,,Hardeman,dutch
-1300033359,,Mataram,javanese
-1300033361,,Siak,malay
-1300033363,,Deli,malay
-1300033365,,Asahan,malay
-1300033367,,Riau-Lingga,malay
-1300033368,,Alkadrie,malay
-1300033369,,Bima,malay
-1300033371,,Kutai,malay
-1300033372,,Júdice Biker,portuguese
-1300033373,,Leite de Magalhães,portuguese
-1300033374,,Galhardo,portuguese
-1300033375,,Massano de Amorim,portuguese
-1300033376,,Silva,portuguese
-1300033377,,Costa Tavares,portuguese
-1300033378,,Casañas,catalan
-1300033379,,Guitart,catalan
-1300033380,,Gómez-Jordana,castilian
-1300033381,,Alaouite,maghrebi
-1300033382,,Zayani,baranis
-1300033383,,al-Abdi,maghrebi
-1300033384,,El Glaoui,baranis
-1300033385,,Torres,maghrebi
-1300033386,,Ratib,turkish
-1300033387,,Hilmi,turkish
-1300033388,,Muhsin,turkish
-1300033389,,Namık,turkish
-1300033390,,Tepeyran,turkish
-1300033391,,Enis,turkish
-1300033392,,Nazım,turkish
-1300033393,,Mümtaz,turkish
-1300033394,,Hafız,turkish
-1300033395,,Nakibzade,turkish
-1300033396,,Vlora,albanian
-1300033397,,Tevfik,turkish
-1300033398,,Alaaddin,kurdish
-1300033399,,Mehmed Enis,turkish
-1300033400,,Hasan Hilmi,turkish
-1300033401,,Halid,turkish
-1300033402,,Hüsnü,turkish
-1300033403,,Şerif,turkish
-1300033404,,Rauf,turkish
-1300033405,,Bibezi,albanian
-1300033406,,Kadri,turkish
-1300033407,,Dino,albanian
-1300033408,,Arif,turkish
-1300033409,,Refik,turkish
-1300033410,,Reşad,turkish
-1300033411,,Fevzi,turkish
-1300033412,,Kâzım,turkish
-1300033413,,Kerim,turkish
-1300033414,,Tahir,turkish
-1300033415,,Biren,turkish
-1300033417,,Grigoriadis,greek
-1300033418,,Zeki,turkish
-1300033419,,Martini,italian
-1300033420,,Dulio,italian
-1300033421,,Zoli,italian
-1300033422,,Corni,italian
-1300033423,,Lago,italian
-1300033424,,Mori,italian
-1300033425,,Guaccero Castelli,italian
-1300033426,,Öngören,turkish
-1300033427,,Dirik,turkish
-1300033428,,Üstündağ,turkish
-1300033429,,Nuri,kurdish
-1300033430,,Kallidopoulos,greek
-1300033431,,Theofylaktou,greek
-1300033432,,Kalevras,greek
-1300033433,,Katechakis,greek
-1300033434,,Mihailov,bulgarian
-1300033435,,Halippa,vlach
-1300033436,,Sauciuc-Săveanu,vlach
-1300033437,,Bocu,vlach
-1300033438,,Gjonmarkaj,albanian
-1300033439,,Natlačen,slovien
-1300033440,,Leskovar,slovien
-1300033441,,Stephensen,icelandic
-1300033442,,Bærentsen,danish
-1300033443,,Olrik,danish
-1300033444,,Bergström,swedish
-1300033445,,Dickson,swedish
-1300033446,,Lagerbring,swedish
-1300033447,,Cedercrantz,swedish
-1300033448,,Gärde,swedish
-1300033449,,Ramel,swedish
-1300033450,,von Sydow,swedish
-1300033451,,Rodhe,swedish
-1300033452,,Gram,norwegian
-1300033453,,Stang,norwegian
-1300033454,,Hoffmann,norwegian
-1300033455,,Grundt,norwegian
-1300033456,,Strøm,norwegian
-1300033457,,Theisen,norwegian
-1300033458,,Graff,norwegian
-1300033459,,Gabrielsen,norwegian
-1300033460,,Bassøe,norwegian
-1300033461,,Amundsen,norwegian
-1300033462,,Liu,han
-1300033463,,Tunggiya,jurchen
-1300033464,,Wang,han
-1300033465,,Li,han
-1300033466,,Xu,han
-1300033467,,Yun,han
-1300033468,,Yu,han
-1300033469,,Tao,han
-1300033470,,Huang,han
-1300033471,,Wei,han
-1300033472,,Deng,han
-1300033473,,Guwalgiya,jurchen
-1300033474,,Cen,bouxcuengh
-1300033475,,Rao,han
-1300033476,,Guwalgiya,jurchen
-1300033477,,Yu,han
-1300033478,,Bayut,mongol
-1300033479,,Ilari,jurchen
-1300033480,,Gobele,jurchen
-1300033481,,Sabao,jurchen
-1300033482,,Irgen Gioro,jurchen
-1300033483,,Irgen Gioro,jurchen
-1300033486,,Guobeir,jurchen
-1300033487,,Kuoputongwu,jurchen
-1300033488,,Kumul,uyghur
-1300033490,,Uriankhai,mongol
-1300033491,,Tashi Lhalung,bodpa
-1300033492,,Niu,han
-1300033493,,Zhang,han
-1300033494,,Chen,han
-1300033495,,Yang,han
-1300033496,,Zhu,han
-1300033497,,Lu,han
-1300033498,,Huang,han
-1300033499,,Li,han
-1300033500,,Chen,han
-1300033501,,Zhou,han
-1300033502,,Han,han
-1300033503,,Song,han
-1300033504,,Liu,han
-1300033505,,Men,han
-1300033506,,Ma,han
-1300033507,,Sun,han
-1300033508,,Jing,han
-1300033509,,Shang,han
-1300033510,,Xu,han
-1300033511,,Yang,han
-1300033512,,He,han
-1300033513,,Zhang,han
-1300033514,,Chang,han
-1300033515,,Tang,han
-1300033516,,Zhang,han
-1300033517,,Jin,han
-1300033518,,Liu of Dayi,han
-1300033519,,Liu of Dayi,han
-1300033520,,Deng,han
-1300033521,,Tian,han
-1300033522,,Yang,han
-1300033523,,Liu,han
-1300033524,,Li,han
-1300033525,,Luo,han
-1300033526,,Liu,han
-1300033527,,Chen,han
-1300033528,,Zhang,han
-1300033529,,Choni,bodpa
-1300033530,,Ma,han
-1300033532,,Bar,bodpa
-1300033533,,Trimon,bodpa
-1300033534,,Narahara,japanese
-1300033535,,Sonoda,japanese
-1300033536,,Kawamura,japanese
-1300033537,,Yamanashi,japanese
-1300033538,,Kinoshita,japanese
-1300033539,,Kita,japanese
-1300033540,,Sawada,japanese
-1300033541,,Wheaton,english
-1300033542,,Bates,english
-1300033543,,Hughes,english
-1300033544,,Kobbé,english
-1300033545,,Kiram,malay
-1300033546,,Lukbán,tagalog
-1300033547,,Piang,malay
-1300033548,,Chakri,tai
-1300033549,,Chakri,tai
-1300033550,,Kalyanamit,tai
-1300033551,,Sukhum,tai
-1300033552,,Aphaiwong,khmer
-1300033553,,Khaw,han
-1300033554,,Chet Ton,tai
-1300033555,,Chet Ton,tai
-1300033556,,Nan,tai
-1300033557,,Na Champassak,tai
-1300033558,,Patani,malay
-1300033559,,Kedah,malay
-1300033560,,Kelantan,malay
-1300033561,,Chet Ton,tai
-1300033562,,Nan,tai
-1300033563,,Chakri,tai
-1300033564,,Gojjam,ethiopian
-1300033566,,Atikem,ethiopian
-1300033567,,Mammadoch,ethiopian
-1300033568,,Semien,ethiopian
-1300033569,,Aboye,ethiopian
-1300033570,,Jimma,ethiopian
-1300033571,,Safo,ethiopian
-1300033572,,Bakare,ethiopian
-1300033574,,Watawit,nubian
-1300033575,,Mudaito,afar
-1300033576,,Mudaito,afar
-1300033579,,Tigray,ethiopian
-1300033580,,Tigray,ethiopian
-1300033581,,Abayneh,ethiopian
-1300033582,,Damtew,ethiopian
-1300033583,,Wolde Gabriel,ethiopian
-1300033584,,Merid,ethiopian
-1300033585,,Garen,somali
-1300033586,,Marua,pulaar
-1300033587,,Gwari,hausa
-1300033588,,al-Barrani,bedouin
-1300033589,,Qajar,persian
-1300033593,,Qajar,persian
-1300033594,,Qajar,persian
-1300033596,,Qajar,persian
-1300033597,,Qajar,persian
-1300033598,,Ghaffari,persian
-1300033599,,Qaragozlu,persian
-1300033600,,Khalatbari,persian
-1300033601,,Bakhtiari,persian
-1300033602,,Vali,kurdish
-1300033603,,Qashqai,turkmen
-1300033604,,Qavam,persian
-1300033605,,Alam,persian
-1300033606,,Alam,persian
-1300033607,,Shadlu,kurdish
-1300033608,,Daryabeigi,persian
-1300033609,,Mansur,persian
-1300033610,,Afshar,persian
-1300033611,,Nasir,persian
-1300033612,,Aqevli,persian
-1300033613,,Al Ajlan,bedouin
-1300033614,,Al Subhan,bedouin
-1300033615,,Al Shaalan,bedouin
-1300033616,,Al Saud,bedouin
-1300033617,,Al Saud,bedouin
-1300033619,,Al Saeed,bedouin
-1300033620,,Al Askar,bedouin
-1300033621,,al-Duwaish,bedouin
-1300033622,,Al Humaid,bedouin
-1300033624,,al-Wazir,yemeni
-1300033625,,Al Suwailim,bedouin
-1300033626,,al-Harthi,bedouin
-1300033627,,al-Habili,yemeni
-1300033628,,Kel Nan,butr
-1300033629,,Hkamti,tai
-1300033630,,Ben Hassel,bedouin
-1300033631,,Ngadi,maghrebi
+1300033091,,Russell,english
+1300033092,,Northcote,english
+1300033093,,Woodburn,scottish
+1300033094,,MacDonnell,irish
+1300033095,,Young,english
+1300033096,,Fraser,scottish
+1300033097,,Cotton,english
+1300033098,,Fryer,english
+1300033099,,Yate,english
+1300033100,,Barr,english
+1300033101,,Temple,english
+1300033102,,Giles,english
+1300033103,,Wyllie,english
+1300033104,,Bayley,english
+1300033105,,Ridgeway,english
+1300033106,,Swettenham,english
+1300033107,,Swettenham,english
+1300033109,,Goschen,english
+1300033110,,Sykes,english
+1300033111,,Jackson,english
+1300033112,,Hailey,english
+1300033113,,Stephenson,english
+1300033114,,de Montmorency,irish
+1300033115,,Butler,english
+1300033116,,Hammond,english
+1300033117,,Innes,english
+1300033118,,Bolton,english
+1300033119,,St John,english
+1300033120,,Ferrar,irish
+1300033121,,Reynolds,english
+1300033122,,Glancy,irish
+1300033123,,Strong,english
+1300033124,,Stanley,english
+1300033125,,Peel,english
+1300033126,,Humphreys,english
+1300033128,,Hudson,english
+1300033129,,Scindia,marathi
+1300033130,,Holkar,marathi
+1300033131,,Orakzai,hindustani
+1300033139,,Sinsinwar,hindustani
+1300033143,,Bhonsle,marathi
+1300033145,,Gohil,gujarati
+1300033147,,Babi,gujarati
+1300033149,,Talpur,sindhi
+1300033150,,Abbasi,punjabi
+1300033151,,Phulkian,punjabi
+1300033152,,Ahmadzai,brahui
+1300033153,,Katur,kashmiri
+1300033154,,Narayan,assamese
+1300033155,,Manikya,bengali
+1300033156,,Namgyal,bodpa
+1300033160,,Mangrai,tai
+1300033161,,Yawnghwe,tai
+1300033162,,Huraa,sinhala
+1300033163,,Bendahara,malay
+1300033164,,Ayashkut,kashmiri
+1300033165,,Barakzai,afghan
+1300033166,,Rana,nepali
+1300033167,,Bista,tsangpa
+1300033168,,Sangye,lhomon
+1300033170,,Holkar,marathi
+1300033171,,Orakzai,hindustani
+1300033186,,Talpur,sindhi
+1300033188,,Narayan,assamese
+1300033189,,Manikya,bengali
+1300033193,,Yawnghwe,tai
+1300033194,,Huraa,sinhala
+1300033196,,Kedah,malay
+1300033197,,Kelantan,malay
+1300033200,,Zähringen,german
+1300033208,,Schultz,german
+1300033209,,Hachmann,german
+1300033210,,Brehmer,german
+1300033211,,Liebert,german
+1300033212,,Köhler,german
+1300033213,,Bismarck,german
+1300033214,,Goßler,german
+1300033215,,Stolberg,german
+1300033216,,Zedlitz,german
+1300033217,,Maltzahn,german
+1300033218,,Bitter,german
+1300033219,,Nasse,german
+1300033220,,Boetticher,german
+1300033221,,Köller,german
+1300033222,,Hatzfeldt,german
+1300033223,,Recke,german
+1300033224,,Brühl,german
+1300033225,,Kielmansegg,german
+1300033226,,Puthon,german
+1300033227,,Saint-Julien-Wallsee,german
+1300033228,,Clary-Aldringen,german
+1300033229,,Fraydenegg-Monzello,german
+1300033230,,Merveldt,german
+1300033231,,Goëss,german
+1300033232,,Hein,german
+1300033233,,Coudenhove,german
+1300033234,,Zierotin,czech
+1300033235,,Thun,german
+1300033236,,Piniński,polish
+1300033237,,Bourguignon-Baumberg,german
+1300033238,,David-Rhonfeld,german
+1300033239,,Appel,german
+1300033240,,Khuen-Héderváry,hungarian
+1300033241,,Szapáry,hungarian
+1300033242,,Braun,german
+1300033243,,Siehr,german
+1300033244,,Maier,german
+1300033245,,Lippmann,german
+1300033246,,Bülow,german
+1300033247,,Lüdemann,german
+1300033248,,Proske,german
+1300033249,,Waentig,german
+1300033250,,Kürbis,german
+1300033251,,Noske,german
+1300033252,,Gronowski,german
+1300033253,,Fuchs,german
+1300033254,,Schwander,german
+1300033255,,Scherer,german
+1300033256,,Deist,german
+1300033257,,Schmitt,german
+1300033258,,Donandt,german
+1300033259,,Jasper,german
+1300033260,,Petersen,german
+1300033261,,Adelung,german
+1300033262,,Drake,german
+1300033263,,Löwigt,german
+1300033264,,Schröder,german
+1300033265,,Finckh,german
+1300033266,,Heldt,german
+1300033267,,Paulssen,german
+1300033268,,Schmieding,german
+1300033269,,Lemisch,german
+1300033270,,Buresch,german
+1300033271,,Rehrl,german
+1300033272,,Rintelen,german
+1300033273,,Stumpf,german
+1300033274,,Schlegel,german
+1300033275,,Kubát,czech
+1300033276,,Černý,czech
+1300033277,,Drobný,slovien
+1300033278,,Beskid,volhynian
+1300033279,,Kirst,polish
+1300033280,,Korsak,polish
+1300033281,,Kwaśniewski,polish
+1300033282,,Jaszczołt,polish
+1300033283,,Remiszewski,polish
+1300033285,,Beczkowicz,polish
+1300033286,,Krahelski,polish
+1300033287,,Lamot,polish
+1300033288,,Dunin-Borkowski,polish
+1300033289,,Grażyński,polish
+1300033290,,Nakoniecznikow-Klukowski,polish
+1300033291,,Moszyński,polish
+1300033292,,Twardo,polish
+1300033293,,Raczkiewicz,polish
+1300033294,,Józewski,polish
+1300033295,,Podgorodnikov,russian
+1300033296,,Trotsky,russian
+1300033297,,Dragomirov,volhynian
+1300033299,,Maksimovich,russian
+1300033300,,Sannikov,russian
+1300033301,,Dukhovskoy,russian
+1300033302,,Panteleyev,russian
+1300033303,,Grodekov,russian
+1300033304,,Alekseyev,russian
+1300033305,,Sverbeev,russian
+1300033306,,Skalon,russian
+1300033307,,Knyazev,russian
+1300033309,,Stavrovsky,russian
+1300033310,,Lomachevsky,russian
+1300033311,,Malama,russian
+1300033312,,Tolstov,russian
+1300033314,,Gershelman,russian
+1300033315,,Tiesenhausen,german
+1300033316,,Odintsov,russian
+1300033317,,Lutzau,german
+1300033318,,Tikhanov,russian
+1300033319,,Nikiforaki,greek
+1300033320,,Karpov,russian
+1300033321,,Korolkov,russian
+1300033322,,Chaikovsky,russian
+1300033323,,Medinsky,polish
+1300033324,,Ionov,russian
+1300033325,,Bogolyubov,russian
+1300033326,,Plets,russian
+1300033327,,Skripitsyn,russian
+1300033328,,Matsievsky,russian
+1300033329,,Chichagov,russian
+1300033330,,Lyapunov,russian
+1300033331,,Engelhardt,russian
+1300033333,,Stürmer,russian
+1300033335,,Unterberger,german
+1300033336,,Gazenkampf,russian
+1300033337,,Barabash,russian
+1300033338,,Bogdanovich,russian
+1300033341,,von Raaben,german
+1300033343,,Khodja,karluk
+1300033344,,Gylling,finnish
+1300033345,,Bergavinov,russian
+1300033346,,Kolotilov,russian
+1300033347,,Zhdanov,russian
+1300033348,,Petrov,chuvash
+1300033349,,Yegorov,russian
+1300033350,,Kulikov,russian
+1300033351,,Vareikis,lithuanian
+1300033352,,Khatayevich,ashkenazi
+1300033353,,Sheboldayev,russian
+1300033354,,Kurz,german
+1300033355,,Andreyev,russian
+1300033356,,Kalmykov,alan
+1300033357,,Korkmasov,kipchak
+1300033358,,Kubayev,kipchak
+1300033359,,Arkhantsev,ashkenazi
+1300033360,,Yurevich,latgalian
+1300033361,,Shvernik,russian
+1300033362,,Syrtsov,russian
+1300033363,,Alagyzov,uriankhai
+1300033364,,Yerbanov,buryat
+1300033365,,Perepechko,russian
+1300033366,,Goloshchyokin,ashkenazi
+1300033367,,Avezov,kazak
+1300033368,,Abdrakhmanov,kirghiz
+1300033369,,Kosior,polish
+1300033370,,Bogopolsky,ashkenazi
+1300033371,,Gamarnik,ashkenazi
+1300033372,,Orakhelashvili,georgian
+1300033373,,Kakhiani,georgian
+1300033374,,Lakoba,georgian
+1300033375,,Mirzoyan,armenian
+1300033376,,Kostanyan,armenian
+1300033377,,Khodzhayev,karluk
+1300033378,,Lutfullayev,tajik
+1300033379,,Atabayev,turkmen
+1300033380,,Helenius,finnish
+1300033381,,von Hellens,finnish
+1300033382,,Manner,finnish
+1300033383,,Pulkkinen,finnish
+1300033384,,Ignatius,finnish
+1300033385,,Sarlin,finnish
+1300033386,,Pehkonen,finnish
+1300033387,,Fagerlund,swedish
+1300033388,,Merkys,lithuanian
+1300033389,,Mongush,uriankhai
+1300033390,,Jonnart,french
+1300033391,,Benoît,french
+1300033392,,Ballay,french
+1300033393,,Merlaud-Ponty,french
+1300033394,,Cousturier,french
+1300033395,,Roberdeau,french
+1300033396,,Liotard,french
+1300033397,,Péroz,french
+1300033398,,Gentil,french
+1300033399,,Bonhoure,french
+1300033400,,Fourès,french
+1300033401,,Picanon,french
+1300033402,,Tournier,french
+1300033403,,Đèo,tai
+1300033404,,Kenga,sao
+1300033405,,Tall,pulaar
+1300033406,,Diallo,pulaar
+1300033408,,Coulibaly,gur
+1300033409,,Bordes,french
+1300033410,,Kel Ghela,butr
+1300033411,,Husainid,maghrebi
+1300033412,,Saint,french
+1300033413,,Steeg,french
+1300033414,,El Glaoui,baranis
+1300033415,,Carde,french
+1300033416,,Jore,french
+1300033417,,Terrasson de Fougères,french
+1300033418,,Poiret,french
+1300033419,,Lapalud,french
+1300033420,,Geay,french
+1300033421,,Brévié,french
+1300033422,,Fournier,french
+1300033423,,Choteau,french
+1300033424,,Bonnecarrère,french
+1300033425,,Antonetti,french
+1300033426,,Lamblin,french
+1300033427,,de Coppet,french
+1300033428,,Chapon-Baissac,french
+1300033429,,Robin,french
+1300033430,,Blanchard de la Brosse,french
+1300033431,,Bosc,french
+1300033432,,Ponsot,french
+1300033433,,Ouédraogo,mossi
+1300033434,,Cogels,dutch
+1300033435,,de Kerchove d'Exaerde,dutch
+1300033436,,du Sart de Bouland,french
+1300033437,,Pety de Thozée,french
+1300033438,,de Pitteurs-Hiégaerts,dutch
+1300033439,,Orban de Xivry,french
+1300033440,,de Montpellier,french
+1300033441,,Holvoet,dutch
+1300033442,,Janssens de Bisthoven,dutch
+1300033443,,de Kerchove de Denterghem,dutch
+1300033444,,Damoiseaux,french
+1300033445,,Pirard,french
+1300033446,,Verwilghen,dutch
+1300033447,,de Briey,french
+1300033448,,de Gaiffier d'Hestroy,french
+1300033449,,van Harinxma thoe Slooten,frisian
+1300033451,,Geertsema,dutch
+1300033452,,Tjarda van Starkenborgh Stachouwer,dutch
+1300033453,,van Swinderen,dutch
+1300033454,,Linthorst Homan,dutch
+1300033455,,Lycklama à Nijeholt,dutch
+1300033456,,van Voorst tot Voorst,dutch
+1300033457,,Mollerus van Westkerke,dutch
+1300033458,,van Heemstra,dutch
+1300033459,,van Voorst tot Voorst,dutch
+1300033460,,van Rijckevorsel,dutch
+1300033461,,Ruijs de Beerenbrouck,dutch
+1300033462,,van Hövell tot Westerflier,dutch
+1300033463,,Rooseboom,dutch
+1300033464,,van Hoëvell,dutch
+1300033465,,Hardeman,dutch
+1300033466,,Mataram,javanese
+1300033468,,Siak,malay
+1300033470,,Deli,malay
+1300033472,,Asahan,malay
+1300033474,,Riau-Lingga,malay
+1300033475,,Alkadrie,malay
+1300033476,,Bima,malay
+1300033478,,Kutai,malay
+1300033479,,Júdice Biker,portuguese
+1300033480,,Leite de Magalhães,portuguese
+1300033481,,Galhardo,portuguese
+1300033482,,Massano de Amorim,portuguese
+1300033483,,Silva,portuguese
+1300033484,,Costa Tavares,portuguese
+1300033485,,Casañas,catalan
+1300033486,,Guitart,catalan
+1300033487,,Gómez-Jordana,castilian
+1300033488,,Alaouite,maghrebi
+1300033489,,Zayani,baranis
+1300033490,,al-Abdi,maghrebi
+1300033491,,El Glaoui,baranis
+1300033492,,Torres,maghrebi
+1300033493,,Ratib,turkish
+1300033494,,Hilmi,turkish
+1300033495,,Muhsin,turkish
+1300033496,,Namık,turkish
+1300033497,,Tepeyran,turkish
+1300033498,,Enis,turkish
+1300033499,,Nazım,turkish
+1300033500,,Mümtaz,turkish
+1300033501,,Hafız,turkish
+1300033502,,Nakibzade,turkish
+1300033503,,Vlora,albanian
+1300033504,,Tevfik,turkish
+1300033505,,Alaaddin,kurdish
+1300033506,,Mehmed Enis,turkish
+1300033507,,Hasan Hilmi,turkish
+1300033508,,Halid,turkish
+1300033509,,Hüsnü,turkish
+1300033510,,Şerif,turkish
+1300033511,,Rauf,turkish
+1300033512,,Bibezi,albanian
+1300033513,,Kadri,turkish
+1300033514,,Dino,albanian
+1300033515,,Arif,turkish
+1300033516,,Refik,turkish
+1300033517,,Reşad,turkish
+1300033518,,Fevzi,turkish
+1300033519,,Kâzım,turkish
+1300033520,,Kerim,turkish
+1300033521,,Tahir,turkish
+1300033522,,Biren,turkish
+1300033524,,Grigoriadis,greek
+1300033525,,Zeki,turkish
+1300033526,,Martini,italian
+1300033527,,Dulio,italian
+1300033528,,Zoli,italian
+1300033529,,Corni,italian
+1300033530,,Lago,italian
+1300033531,,Mori,italian
+1300033532,,Guaccero Castelli,italian
+1300033533,,Öngören,turkish
+1300033534,,Dirik,turkish
+1300033535,,Üstündağ,turkish
+1300033536,,Nuri,kurdish
+1300033537,,Kallidopoulos,greek
+1300033538,,Theofylaktou,greek
+1300033539,,Kalevras,greek
+1300033540,,Katechakis,greek
+1300033541,,Mihailov,bulgarian
+1300033542,,Halippa,vlach
+1300033543,,Sauciuc-Săveanu,vlach
+1300033544,,Bocu,vlach
+1300033545,,Gjonmarkaj,albanian
+1300033546,,Natlačen,slovien
+1300033547,,Leskovar,slovien
+1300033548,,Stephensen,icelandic
+1300033549,,Bærentsen,danish
+1300033550,,Olrik,danish
+1300033551,,Bergström,swedish
+1300033552,,Dickson,swedish
+1300033553,,Lagerbring,swedish
+1300033554,,Cedercrantz,swedish
+1300033555,,Gärde,swedish
+1300033556,,Ramel,swedish
+1300033557,,von Sydow,swedish
+1300033558,,Rodhe,swedish
+1300033559,,Gram,norwegian
+1300033560,,Stang,norwegian
+1300033561,,Hoffmann,norwegian
+1300033562,,Grundt,norwegian
+1300033563,,Strøm,norwegian
+1300033564,,Theisen,norwegian
+1300033565,,Graff,norwegian
+1300033566,,Gabrielsen,norwegian
+1300033567,,Bassøe,norwegian
+1300033568,,Amundsen,norwegian
+1300033569,,Liu,han
+1300033570,,Tunggiya,jurchen
+1300033571,,Wang,han
+1300033572,,Li,han
+1300033573,,Xu,han
+1300033574,,Yun,han
+1300033575,,Yu,han
+1300033576,,Tao,han
+1300033577,,Huang,han
+1300033578,,Wei,han
+1300033579,,Deng,han
+1300033580,,Guwalgiya,jurchen
+1300033581,,Cen,bouxcuengh
+1300033582,,Rao,han
+1300033583,,Guwalgiya,jurchen
+1300033584,,Yu,han
+1300033585,,Bayut,mongol
+1300033586,,Ilari,jurchen
+1300033587,,Gobele,jurchen
+1300033588,,Sabao,jurchen
+1300033589,,Irgen Gioro,jurchen
+1300033590,,Irgen Gioro,jurchen
+1300033593,,Guobeir,jurchen
+1300033594,,Kuoputongwu,jurchen
+1300033595,,Kumul,uyghur
+1300033597,,Uriankhai,mongol
+1300033598,,Tashi Lhalung,bodpa
+1300033599,,Niu,han
+1300033600,,Zhang,han
+1300033601,,Chen,han
+1300033602,,Yang,han
+1300033603,,Zhu,han
+1300033604,,Lu,han
+1300033605,,Huang,han
+1300033606,,Li,han
+1300033607,,Chen,han
+1300033608,,Zhou,han
+1300033609,,Han,han
+1300033610,,Song,han
+1300033611,,Liu,han
+1300033612,,Men,han
+1300033613,,Ma,han
+1300033614,,Sun,han
+1300033615,,Jing,han
+1300033616,,Shang,han
+1300033617,,Xu,han
+1300033618,,Yang,han
+1300033619,,He,han
+1300033620,,Zhang,han
+1300033621,,Chang,han
+1300033622,,Tang,han
+1300033623,,Zhang,han
+1300033624,,Jin,han
+1300033625,,Liu of Dayi,han
+1300033626,,Liu of Dayi,han
+1300033627,,Deng,han
+1300033628,,Tian,han
+1300033629,,Yang,han
+1300033630,,Liu,han
+1300033631,,Li,han
+1300033632,,Luo,han
+1300033633,,Liu,han
+1300033634,,Chen,han
+1300033635,,Zhang,han
+1300033636,,Choni,bodpa
+1300033637,,Ma,han
+1300033639,,Bar,bodpa
+1300033640,,Trimon,bodpa
+1300033641,,Narahara,japanese
+1300033642,,Sonoda,japanese
+1300033643,,Kawamura,japanese
+1300033644,,Yamanashi,japanese
+1300033645,,Kinoshita,japanese
+1300033646,,Kita,japanese
+1300033647,,Sawada,japanese
+1300033648,,Wheaton,english
+1300033649,,Bates,english
+1300033650,,Hughes,english
+1300033651,,Kobbé,english
+1300033652,,Kiram,malay
+1300033653,,Lukbán,tagalog
+1300033654,,Piang,malay
+1300033655,,Chakri,tai
+1300033656,,Chakri,tai
+1300033657,,Kalyanamit,tai
+1300033658,,Sukhum,tai
+1300033659,,Aphaiwong,khmer
+1300033660,,Khaw,han
+1300033661,,Chet Ton,tai
+1300033662,,Chet Ton,tai
+1300033663,,Nan,tai
+1300033664,,Na Champassak,tai
+1300033665,,Patani,malay
+1300033667,,Kelantan,malay
+1300033668,,Chet Ton,tai
+1300033669,,Nan,tai
+1300033670,,Chakri,tai
+1300033671,,Gojjam,ethiopian
+1300033673,,Atikem,ethiopian
+1300033674,,Mammadoch,ethiopian
+1300033675,,Semien,ethiopian
+1300033676,,Aboye,ethiopian
+1300033677,,Jimma,ethiopian
+1300033678,,Safo,ethiopian
+1300033679,,Bakare,ethiopian
+1300033681,,Watawit,nubian
+1300033682,,Mudaito,afar
+1300033683,,Mudaito,afar
+1300033686,,Tigray,ethiopian
+1300033687,,Tigray,ethiopian
+1300033688,,Abayneh,ethiopian
+1300033689,,Damtew,ethiopian
+1300033690,,Wolde Gabriel,ethiopian
+1300033691,,Merid,ethiopian
+1300033692,,Garen,somali
+1300033693,,Marua,pulaar
+1300033694,,Gwari,hausa
+1300033695,,al-Barrani,bedouin
+1300033696,,Qajar,persian
+1300033700,,Qajar,persian
+1300033701,,Qajar,persian
+1300033703,,Qajar,persian
+1300033704,,Qajar,persian
+1300033705,,Ghaffari,persian
+1300033706,,Qaragozlu,persian
+1300033707,,Khalatbari,persian
+1300033708,,Bakhtiari,persian
+1300033709,,Vali,kurdish
+1300033710,,Qashqai,turkmen
+1300033711,,Qavam,persian
+1300033712,,Alam,persian
+1300033713,,Alam,persian
+1300033714,,Shadlu,kurdish
+1300033715,,Daryabeigi,persian
+1300033716,,Mansur,persian
+1300033717,,Afshar,persian
+1300033718,,Nasir,persian
+1300033719,,Aqevli,persian
+1300033720,,Al Ajlan,bedouin
+1300033721,,Al Subhan,bedouin
+1300033722,,Al Shaalan,bedouin
+1300033723,,Al Saud,bedouin
+1300033724,,Al Saud,bedouin
+1300033726,,Al Saeed,bedouin
+1300033727,,Al Askar,bedouin
+1300033728,,al-Duwaish,bedouin
+1300033729,,Al Humaid,bedouin
+1300033731,,al-Wazir,yemeni
+1300033732,,Al Suwailim,bedouin
+1300033733,,al-Harthi,bedouin
+1300033734,,al-Habili,yemeni
+1300033735,,Kel Nan,butr
+1300033736,,Hkamti,tai
+1300033737,,Ben Hassel,bedouin
+1300033738,,Ngadi,maghrebi
+1300033740,,Al Khalifa,bedouin
+1300033741,,Barclay,english
+1300033742,,Coleman,english
+1300033743,,Summerville,english
+1300033744,,Wangchuck,lhomon
+1300033745,,Ngodub,lhomon
+1300033758,,Al Thani,bedouin
+1300033765,,Abd al-Karim,zaghawa
+1300033766,,Abd al-Karim,zaghawa
+1300033767,,Abd al-Karim,zaghawa
+1300033771,,Fallières,french
+1300033786,,Reuss,german
+1300033794,,Aisin-Gioro,jurchen
+1300033797,,Al Rashid,bedouin
+1300033798,,Al Rashid,bedouin
+1300033803,,Bolkiah,malay
+1300033804,,Bolkiah,malay
+1300033812,,Dan Fodio,pulaar
+1300033813,,Dan Fodio,pulaar
+1300033818,,Rabih,bedouin
+1300033821,,Khun Lo,tai
+1300033823,,Chaffee,english
+1300033824,,Taft,english
+1300033825,,Wright,english
+1300033826,,Ide,english
+1300033831,,Braganza,portuguese
+1300033832,,Obrenović,serbian
+1300033840,,Zemp,german
+1300033841,,Deucher,german
+1300033842,,Comtesse,french
+1300033843,,Ruchet,french
+1300033844,,Nguyễn,viet
+1300033848,,Barclay,english
+1300033849,,Faulkner,english
+1300033850,,Yancy,english
+1300033851,,Tubman,english
+1300033853,,Eddé,levantine
+1300033854,,El Khoury,levantine
+1300033855,,al-Jisr,levantine
+1300033856,,Saad,levantine
+1300033863,,Ziehm,german
+1300033864,,Rauschning,german
+1300033865,,Greiser,german
+1300033871,,Knox,english
+1300033872,,Morize,french
+1300033873,,Kossmann,german
+1300033874,,Vezensky,czech
+1300033879,,Marraud,french
+1300033880,,Lebrun,french
+1300033881,,Marx,german
+1300033885,,Losolyn,mongol
+1300033886,,Anandyn,mongol
+1300033887,,Peljidiin,mongol
+1300033889,,Reting,bodpa
+1300033890,,Taktra,bodpa
+1300033891,,Lin,han
+1300033892,,Kryeziu,albanian
+1300033894,,Bayar,turkish
+1300033895,,Okyar,turkish
+1300033898,,Schober,german
+1300033899,,Siebert,german
+1300033900,,Epp,bavarian
+1300033901,,Schäffer,bavarian
+1300033902,,Němec,czech
+1300033904,,Bolkiah,malay
+1300033906,,Oudong,khmer
+1300033909,,Strandman,estonian
+1300033910,,Teemant,estonian
+1300033911,,Tõnisson,estonian
+1300033912,,Svinhufvud,finnish
+1300033913,,Ståhlberg,finnish
+1300033914,,Kallio,finnish
+1300033915,,Tanner,finnish
+1300033916,,Kafantaris,greek
+1300033917,,Sofoulis,greek
+1300033922,,Szálasi,hungarian
+1300033923,,Wauchope,scottish
+1300033924,,Luke,english
+1300033925,,Young,english
+1300033926,,MacMichael,english
+1300033931,,Tūbelis,lithuanian
+1300033932,,Kviesis,latgalian
+1300033933,,Kalniņš,latgalian
+1300033935,,Davis,english
+1300033936,,Gilmore,english
+1300033937,,Roosevelt,english
+1300033938,,Murphy,irish
+1300033943,,Bniński,polish
+1300033944,,Norton de Matos,portuguese
+1300033945,,Craveiro Lopes,portuguese
+1300033950,,Murr,swabian
+1300033951,,Bazille,swabian
+1300033952,,Schmid,swabian
+1300033953,,Maier,swabian
+1300033957,,Musy,french
+1300033958,,Häberlin,german
+1300033959,,Motta,italian
+1300033960,,Schulthess,german
+1300033961,,al-Abid,levantine
+1300033962,,Barakat,turkish
+1300033963,,Nami,turkish
+1300033964,,Adyg-Tulush,uriankhai
+1300033965,,Adyg-Tulush,uriankhai
+1300033966,,Salchak,uriankhai
+1300033967,,Kuular,uriankhai
+1300033969,,al-Wazir,yemeni
+1300033971,,O'Connell,irish
+1300033972,,Blythe,irish
+1300033973,,Costello,irish
 664,dynn_Etichonen,Habsburg,
 1054,dynn_Hunfriding,Wettin,
 416,dynn_Luitpolding,Wittelsbach,

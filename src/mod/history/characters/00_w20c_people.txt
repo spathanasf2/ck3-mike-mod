@@ -13398,6 +13398,9 @@
 	1907.12.8 = { name = "Gustaf Adolf" }
 	1907.12.8 = { name = "Gustaf Adolf" }
 	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
 	1882.11.11 = { effect = { add_character_flag = w20c_full_name } }
 }
 

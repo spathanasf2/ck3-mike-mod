@@ -102,6 +102,80 @@ w20c_state_forms_effect = {
 		title:d_al-wahat.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_mudir_mudira } } add_realm_law_skip_effects = w20c_form_province_mudir_mudira } }
 		title:d_eastern_desert.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_mudir_mudira } } add_realm_law_skip_effects = w20c_form_province_mudir_mudira } }
 		title:d_sinai.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_governorate_governor_governor } } add_realm_law_skip_effects = w20c_form_governorate_governor_governor } }
+		title:k_bengal.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_viceroyalty_viceroy_vicereine } } add_realm_law_skip_effects = w20c_form_viceroyalty_viceroy_vicereine } }
+		title:d_chola_nadu.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_presidency_governor_governor } } add_realm_law_skip_effects = w20c_form_presidency_governor_governor } }
+		title:d_sauvira.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_presidency_governor_governor } } add_realm_law_skip_effects = w20c_form_presidency_governor_governor } }
+		title:c_debul.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_division_commissioner_commissioner } } add_realm_law_skip_effects = w20c_form_division_commissioner_commissioner } }
+		title:d_jharkand.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_lieutenant_governor_lieutenant_governor } } add_realm_law_skip_effects = w20c_form_province_lieutenant_governor_lieutenant_governor } }
+		title:d_kanyakubja.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_lieutenant_governor_lieutenant_governor } } add_realm_law_skip_effects = w20c_form_province_lieutenant_governor_lieutenant_governor } }
+		title:d_lahore.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_lieutenant_governor_lieutenant_governor } } add_realm_law_skip_effects = w20c_form_province_lieutenant_governor_lieutenant_governor } }
+		title:d_daksina_kosala.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_chief_commissioner_chief_commissioner } } add_realm_law_skip_effects = w20c_form_province_chief_commissioner_chief_commissioner } }
+		title:d_devagiri.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_assigned_district_resident_resident } } add_realm_law_skip_effects = w20c_form_assigned_district_resident_resident } }
+		title:d_para_lauhitya.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_chief_commissioner_chief_commissioner } } add_realm_law_skip_effects = w20c_form_province_chief_commissioner_chief_commissioner } }
+		title:d_pagan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_lieutenant_governor_lieutenant_governor } } add_realm_law_skip_effects = w20c_form_province_lieutenant_governor_lieutenant_governor } }
+		title:d_makran.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } } add_realm_law_skip_effects = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
+		title:d_handumans.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_penal_settlement_chief_commissioner_chief_commissioner } } add_realm_law_skip_effects = w20c_form_penal_settlement_chief_commissioner_chief_commissioner } }
+		title:c_kolhapur.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:c_aror.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_mir_begum } } add_realm_law_skip_effects = w20c_form_state_mir_begum } }
+		title:c_kutch.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharao_maharani } } add_realm_law_skip_effects = w20c_form_state_maharao_maharani } }
+		title:c_valabhi.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_thakore_sahib_maharani } } add_realm_law_skip_effects = w20c_form_state_thakore_sahib_maharani } }
+		title:c_dvaraka.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_jam_sahib_maharani } } add_realm_law_skip_effects = w20c_form_state_jam_sahib_maharani } }
+		title:c_bhumilka.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_nawab_begum } } add_realm_law_skip_effects = w20c_form_state_nawab_begum } }
+		title:c_dhamalpur.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_thakore_sahib_maharani } } add_realm_law_skip_effects = w20c_form_state_thakore_sahib_maharani } }
+		title:c_kamatapur.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:c_karmanta.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_raja_maharani } } add_realm_law_skip_effects = w20c_form_state_raja_maharani } }
+		title:c_chungthang.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_protectorate_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_protectorate_maharaja_maharani } }
+		title:c_khijjingakota.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_raja_maharani } } add_realm_law_skip_effects = w20c_form_state_raja_maharani } }
+		title:c_barasuru.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_raja_rani } } add_realm_law_skip_effects = w20c_form_state_raja_rani } }
+		title:c_manipur.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_raja_maharani } } add_realm_law_skip_effects = w20c_form_state_raja_maharani } }
+		title:c_tribandapura.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:c_uch.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_nawab_begum } } add_realm_law_skip_effects = w20c_form_state_nawab_begum } }
+		title:d_kabul.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_mehtar_begum } } add_realm_law_skip_effects = w20c_form_state_mehtar_begum } }
+		title:c_turan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_khanate_khan_begum } } add_realm_law_skip_effects = w20c_form_khanate_khan_begum } }
+		title:c_moeng_laem.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_sawbwa_mahadevi } } add_realm_law_skip_effects = w20c_form_state_sawbwa_mahadevi } }
+		title:c_nyaungshwe.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_sawbwa_mahadevi } } add_realm_law_skip_effects = w20c_form_state_sawbwa_mahadevi } }
+		title:d_warangal.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_nizam_begum } } add_realm_law_skip_effects = w20c_form_state_nizam_begum } }
+		title:d_pamir.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_mir_rani } } add_realm_law_skip_effects = w20c_form_state_mir_rani } }
+		title:d_gurjara_mandala.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_w20c_gwalior.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_dadhipadra.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:k_rajputana.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } } add_realm_law_skip_effects = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
+		title:d_ajmer.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_maru.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_medapata.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharana_maharani } } add_realm_law_skip_effects = w20c_form_state_maharana_maharani } }
+		title:d_jangladesh.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_stravani.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharawal_maharani } } add_realm_law_skip_effects = w20c_form_state_maharawal_maharani } }
+		title:d_w20c_kotah.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharao_maharani } } add_realm_law_skip_effects = w20c_form_state_maharao_maharani } }
+		title:d_mathura.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_w20c_sirohi.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharao_maharani } } add_realm_law_skip_effects = w20c_form_state_maharao_maharani } }
+		title:k_malwa.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } } add_realm_law_skip_effects = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
+		title:d_akara_dasarna.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_nawab_begum } } add_realm_law_skip_effects = w20c_form_state_nawab_begum } }
+		title:d_ratanpur.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_jejakabhukti.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_anupa.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_rana_rani } } add_realm_law_skip_effects = w20c_form_state_rana_rani } }
+		title:d_w20c_travancore.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:c_kerala.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_raja_rani } } add_realm_law_skip_effects = w20c_form_state_raja_rani } }
+		title:k_lanka.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_crown_colony_governor_governor } } add_realm_law_skip_effects = w20c_form_crown_colony_governor_governor } }
+		title:d_chera_nadu.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
+		title:d_w20c_straits_settlements.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_crown_colony_governor_governor } } add_realm_law_skip_effects = w20c_form_crown_colony_governor_governor } }
+		title:k_hujung_medini.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_federation_resident_general_resident_general } } add_realm_law_skip_effects = w20c_form_federation_resident_general_resident_general } }
+		title:d_MAL_pahang.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_tengku_ampuan } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_tengku_ampuan } }
+		title:d_w20c_johor.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultanah } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultanah } }
+		title:d_BOR_santubong.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_raj_rajah_ranee } } add_realm_law_skip_effects = w20c_form_raj_rajah_ranee } }
+		title:d_BOR_barune.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_protectorate_governor_governor } } add_realm_law_skip_effects = w20c_form_protectorate_governor_governor } }
+		title:d_zabulistan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_herat.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_balkh.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_badakhshan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_sistan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:c_punakha.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_regency_deb_raja_deb_raja } } add_realm_law_skip_effects = w20c_form_regency_deb_raja_deb_raja } }
+		title:d_w20c_kaski.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_principality_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_principality_maharaja_maharani } }
+		title:d_purang.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_principality_raja_rani } } add_realm_law_skip_effects = w20c_form_principality_raja_rani } }
+		title:d_w20c_palpa.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_governorship_governor_governor } } add_realm_law_skip_effects = w20c_form_governorship_governor_governor } }
+		title:d_limbuwan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_governorship_governor_governor } } add_realm_law_skip_effects = w20c_form_governorship_governor_governor } }
+		title:d_w20c_doti.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_governorship_governor_governor } } add_realm_law_skip_effects = w20c_form_governorship_governor_governor } }
+		title:d_khasa.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_governorship_governor_governor } } add_realm_law_skip_effects = w20c_form_governorship_governor_governor } }
+		title:d_w20c_tarai.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_governorship_governor_governor } } add_realm_law_skip_effects = w20c_form_governorship_governor_governor } }
 		title:d_lausitz.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
 		title:d_prussia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
 		title:d_pomerelia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
@@ -292,7 +366,7 @@ w20c_state_forms_effect = {
 		title:d_w20c_deli.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
 		title:d_w20c_asahan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
 		title:d_SUM_riau.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
-		title:d_MAL_pahang.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
+		title:d_w20c_riau_lingga.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
 		title:d_w20c_indragiri.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
 		title:d_SUM_palembang.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_residencies_resident_resident } } add_realm_law_skip_effects = w20c_form_residencies_resident_resident } }
 		title:d_SuMa_luwu.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_government_governor_governor } } add_realm_law_skip_effects = w20c_form_government_governor_governor } }
@@ -726,6 +800,59 @@ w20c_state_forms_effect = {
 		title:d_al-wahat = { set_definitive_form = no }
 		title:d_eastern_desert = { set_definitive_form = no }
 		title:d_sinai = { set_definitive_form = no }
+		title:k_bengal = { set_definitive_form = no }
+		title:d_chola_nadu = { set_definitive_form = no }
+		title:d_sauvira = { set_definitive_form = no }
+		title:d_jharkand = { set_definitive_form = no }
+		title:d_kanyakubja = { set_definitive_form = no }
+		title:d_lahore = { set_definitive_form = no }
+		title:d_daksina_kosala = { set_definitive_form = no }
+		title:d_devagiri = { set_definitive_form = no }
+		title:d_para_lauhitya = { set_definitive_form = no }
+		title:d_pagan = { set_definitive_form = no }
+		title:d_makran = { set_definitive_form = no }
+		title:d_handumans = { set_definitive_form = no }
+		title:d_kabul = { set_definitive_form = no }
+		title:d_warangal = { set_definitive_form = no }
+		title:d_pamir = { set_definitive_form = no }
+		title:d_gurjara_mandala = { set_definitive_form = no }
+		title:d_w20c_gwalior = { set_definitive_form = no }
+		title:d_dadhipadra = { set_definitive_form = no }
+		title:k_rajputana = { set_definitive_form = no }
+		title:d_ajmer = { set_definitive_form = no }
+		title:d_maru = { set_definitive_form = no }
+		title:d_medapata = { set_definitive_form = no }
+		title:d_jangladesh = { set_definitive_form = no }
+		title:d_stravani = { set_definitive_form = no }
+		title:d_w20c_kotah = { set_definitive_form = no }
+		title:d_mathura = { set_definitive_form = no }
+		title:d_w20c_sirohi = { set_definitive_form = no }
+		title:k_malwa = { set_definitive_form = no }
+		title:d_akara_dasarna = { set_definitive_form = no }
+		title:d_ratanpur = { set_definitive_form = no }
+		title:d_jejakabhukti = { set_definitive_form = no }
+		title:d_anupa = { set_definitive_form = no }
+		title:d_w20c_travancore = { set_definitive_form = no }
+		title:k_lanka = { set_definitive_form = no }
+		title:d_chera_nadu = { set_definitive_form = no }
+		title:d_w20c_straits_settlements = { set_definitive_form = no }
+		title:k_hujung_medini = { set_definitive_form = no }
+		title:d_MAL_pahang = { set_definitive_form = no }
+		title:d_w20c_johor = { set_definitive_form = no }
+		title:d_BOR_santubong = { set_definitive_form = no }
+		title:d_BOR_barune = { set_definitive_form = no }
+		title:d_zabulistan = { set_definitive_form = no }
+		title:d_herat = { set_definitive_form = no }
+		title:d_balkh = { set_definitive_form = no }
+		title:d_badakhshan = { set_definitive_form = no }
+		title:d_sistan = { set_definitive_form = no }
+		title:d_w20c_kaski = { set_definitive_form = no }
+		title:d_purang = { set_definitive_form = no }
+		title:d_w20c_palpa = { set_definitive_form = no }
+		title:d_limbuwan = { set_definitive_form = no }
+		title:d_w20c_doti = { set_definitive_form = no }
+		title:d_khasa = { set_definitive_form = no }
+		title:d_w20c_tarai = { set_definitive_form = no }
 		title:d_lausitz = { set_definitive_form = no }
 		title:d_prussia = { set_definitive_form = no }
 		title:d_pomerelia = { set_definitive_form = no }
@@ -911,7 +1038,7 @@ w20c_state_forms_effect = {
 		title:d_w20c_deli = { set_definitive_form = no }
 		title:d_w20c_asahan = { set_definitive_form = no }
 		title:d_SUM_riau = { set_definitive_form = no }
-		title:d_MAL_pahang = { set_definitive_form = no }
+		title:d_w20c_riau_lingga = { set_definitive_form = no }
 		title:d_w20c_indragiri = { set_definitive_form = no }
 		title:d_SUM_palembang = { set_definitive_form = no }
 		title:d_SuMa_luwu = { set_definitive_form = no }
@@ -1379,6 +1506,87 @@ w20c_state_forms_effect = {
 		title:d_w20c_palestine_south.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_district_district_commissioner_district_commissioner } } add_realm_law_skip_effects = w20c_form_district_district_commissioner_district_commissioner } }
 		title:c_jilat.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_tribal_confederation_shaykh_shaykha } } add_realm_law_skip_effects = w20c_form_tribal_confederation_shaykh_shaykha } }
 		title:c_kerak.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_district_shaykh_shaykha } } add_realm_law_skip_effects = w20c_form_district_shaykh_shaykha } }
+		title:k_bengal.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_viceroyalty_viceroy_vicereine } } add_realm_law_skip_effects = w20c_form_viceroyalty_viceroy_vicereine } }
+		title:d_chola_nadu.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_presidency_governor_governor } } add_realm_law_skip_effects = w20c_form_presidency_governor_governor } }
+		title:d_sauvira.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_presidency_governor_governor } } add_realm_law_skip_effects = w20c_form_presidency_governor_governor } }
+		title:c_debul.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_division_commissioner_commissioner } } add_realm_law_skip_effects = w20c_form_division_commissioner_commissioner } }
+		title:d_gauda.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_presidency_governor_governor } } add_realm_law_skip_effects = w20c_form_presidency_governor_governor } }
+		title:d_tosali.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_kanyakubja.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_lahore.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_w20c_nwfp.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_chief_commissioner_chief_commissioner } } add_realm_law_skip_effects = w20c_form_province_chief_commissioner_chief_commissioner } }
+		title:d_vidharba.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_para_lauhitya.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_pagan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_makran.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } } add_realm_law_skip_effects = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
+		title:d_handumans.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_penal_settlement_chief_commissioner_chief_commissioner } } add_realm_law_skip_effects = w20c_form_penal_settlement_chief_commissioner_chief_commissioner } }
+		title:c_kolhapur.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_bhakkar.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_mir_begum } } add_realm_law_skip_effects = w20c_form_state_mir_begum } }
+		title:d_anartta.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharao_maharani } } add_realm_law_skip_effects = w20c_form_state_maharao_maharani } }
+		title:d_w20c_bhavnagar.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_w20c_nawanagar.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_jam_sahib_maharani } } add_realm_law_skip_effects = w20c_form_state_jam_sahib_maharani } }
+		title:d_saurashtra.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_nawab_begum } } add_realm_law_skip_effects = w20c_form_state_nawab_begum } }
+		title:d_w20c_morvi.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:k_gujarat.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } } add_realm_law_skip_effects = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
+		title:d_gurjara_mandala.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:c_kamatapur.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:c_karmanta.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_paro.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_protectorate_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_protectorate_maharaja_maharani } }
+		title:c_khijjingakota.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:c_barasuru.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_raja_rani } } add_realm_law_skip_effects = w20c_form_state_raja_rani } }
+		title:c_manipur.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_haritanaka.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_multan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_nawab_begum } } add_realm_law_skip_effects = w20c_form_state_nawab_begum } }
+		title:c_chitral.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_mehtar_begum } } add_realm_law_skip_effects = w20c_form_state_mehtar_begum } }
+		title:c_turan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_khanate_khan_begum } } add_realm_law_skip_effects = w20c_form_khanate_khan_begum } }
+		title:c_moeng_laem.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_sawbwa_mahadevi } } add_realm_law_skip_effects = w20c_form_state_sawbwa_mahadevi } }
+		title:c_nyaungshwe.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_sawbwa_mahadevi } } add_realm_law_skip_effects = w20c_form_state_sawbwa_mahadevi } }
+		title:d_warangal.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_nizam_begum } } add_realm_law_skip_effects = w20c_form_state_nizam_begum } }
+		title:d_pamir.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_mir_rani } } add_realm_law_skip_effects = w20c_form_state_mir_rani } }
+		title:d_lata.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_w20c_gwalior.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_dadhipadra.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:k_rajputana.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } } add_realm_law_skip_effects = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
+		title:d_ajmer.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_maru.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_medapata.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharana_maharani } } add_realm_law_skip_effects = w20c_form_state_maharana_maharani } }
+		title:d_jangladesh.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_stravani.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharawal_maharani } } add_realm_law_skip_effects = w20c_form_state_maharawal_maharani } }
+		title:d_w20c_kotah.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharao_maharani } } add_realm_law_skip_effects = w20c_form_state_maharao_maharani } }
+		title:d_mathura.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_w20c_sirohi.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharao_maharani } } add_realm_law_skip_effects = w20c_form_state_maharao_maharani } }
+		title:k_malwa.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } } add_realm_law_skip_effects = w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
+		title:d_akara_dasarna.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_nawab_begum } } add_realm_law_skip_effects = w20c_form_state_nawab_begum } }
+		title:d_ratanpur.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_jejakabhukti.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_anupa.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_rana_rani } } add_realm_law_skip_effects = w20c_form_state_rana_rani } }
+		title:d_w20c_travancore.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_state_maharaja_maharani } }
+		title:d_chera_nadu.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_state_maharaja_rani } } add_realm_law_skip_effects = w20c_form_state_maharaja_rani } }
+		title:k_lanka.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_crown_colony_governor_governor } } add_realm_law_skip_effects = w20c_form_crown_colony_governor_governor } }
+		title:d_w20c_maldives.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
+		title:k_w20c_straits_settlements.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_crown_colony_governor_governor } } add_realm_law_skip_effects = w20c_form_crown_colony_governor_governor } }
+		title:k_hujung_medini.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_federation_chief_secretary_chief_secretary } } add_realm_law_skip_effects = w20c_form_federation_chief_secretary_chief_secretary } }
+		title:d_MAL_pahang.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_tengku_ampuan } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_tengku_ampuan } }
+		title:d_w20c_johor.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultanah } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultanah } }
+		title:d_MAL_langkasuka.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultanah } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultanah } }
+		title:d_w20c_kelantan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_raja_perempuan } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_raja_perempuan } }
+		title:d_BOR_santubong.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_raj_rajah_ranee } } add_realm_law_skip_effects = w20c_form_raj_rajah_ranee } }
+		title:d_BOR_barune.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_protectorate_governor_governor } } add_realm_law_skip_effects = w20c_form_protectorate_governor_governor } }
+		title:d_kabul.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_emirate_emir_queen } } add_realm_law_skip_effects = w20c_form_emirate_emir_queen } }
+		title:d_zabulistan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_herat.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_balkh.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_badakhshan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_merv.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_sistan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_gandhara.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
+		title:d_w20c_kaski.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_principality_maharaja_maharani } } add_realm_law_skip_effects = w20c_form_principality_maharaja_maharani } }
+		title:d_purang.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_principality_raja_rani } } add_realm_law_skip_effects = w20c_form_principality_raja_rani } }
+		title:d_w20c_palpa.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_governorship_governor_governor } } add_realm_law_skip_effects = w20c_form_governorship_governor_governor } }
+		title:d_limbuwan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_governorship_governor_governor } } add_realm_law_skip_effects = w20c_form_governorship_governor_governor } }
+		title:d_w20c_doti.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_governorship_governor_governor } } add_realm_law_skip_effects = w20c_form_governorship_governor_governor } }
+		title:d_khasa.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_governorship_governor_governor } } add_realm_law_skip_effects = w20c_form_governorship_governor_governor } }
+		title:d_w20c_tarai.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_governorship_governor_governor } } add_realm_law_skip_effects = w20c_form_governorship_governor_governor } }
 		title:k_pomerania.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_free_state_prime_minister_prime_minister } } add_realm_law_skip_effects = w20c_form_free_state_prime_minister_prime_minister } }
 		title:d_lausitz.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
 		title:d_prussia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_province_governor_governor } } add_realm_law_skip_effects = w20c_form_province_governor_governor } }
@@ -1742,7 +1950,7 @@ w20c_state_forms_effect = {
 		title:d_lop_buri.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_monthon_commissioner_commissioner } } add_realm_law_skip_effects = w20c_form_monthon_commissioner_commissioner } }
 		title:d_w20c_korat.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_monthon_commissioner_commissioner } } add_realm_law_skip_effects = w20c_form_monthon_commissioner_commissioner } }
 		title:d_w20c_nakhon_sawan.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_monthon_commissioner_commissioner } } add_realm_law_skip_effects = w20c_form_monthon_commissioner_commissioner } }
-		title:d_MAL_langkasuka.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_monthon_commissioner_commissioner } } add_realm_law_skip_effects = w20c_form_monthon_commissioner_commissioner } }
+		title:d_w20c_nakhon_si_thammarat.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_monthon_commissioner_commissioner } } add_realm_law_skip_effects = w20c_form_monthon_commissioner_commissioner } }
 		title:d_w20c_patani.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_monthon_commissioner_commissioner } } add_realm_law_skip_effects = w20c_form_monthon_commissioner_commissioner } }
 		title:d_sukhothai.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_monthon_commissioner_commissioner } } add_realm_law_skip_effects = w20c_form_monthon_commissioner_commissioner } }
 		title:d_w20c_phuket.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_monthon_commissioner_commissioner } } add_realm_law_skip_effects = w20c_form_monthon_commissioner_commissioner } }
@@ -2016,6 +2224,76 @@ w20c_state_forms_effect = {
 		title:d_w20c_sulaimaniya = { set_definitive_form = no }
 		title:d_urdunn = { set_definitive_form = no }
 		title:d_w20c_palestine_south = { set_definitive_form = no }
+		title:k_bengal = { set_definitive_form = no }
+		title:d_chola_nadu = { set_definitive_form = no }
+		title:d_sauvira = { set_definitive_form = no }
+		title:d_gauda = { set_definitive_form = no }
+		title:d_tosali = { set_definitive_form = no }
+		title:d_kanyakubja = { set_definitive_form = no }
+		title:d_lahore = { set_definitive_form = no }
+		title:d_w20c_nwfp = { set_definitive_form = no }
+		title:d_vidharba = { set_definitive_form = no }
+		title:d_para_lauhitya = { set_definitive_form = no }
+		title:d_pagan = { set_definitive_form = no }
+		title:d_makran = { set_definitive_form = no }
+		title:d_handumans = { set_definitive_form = no }
+		title:d_bhakkar = { set_definitive_form = no }
+		title:d_anartta = { set_definitive_form = no }
+		title:d_w20c_bhavnagar = { set_definitive_form = no }
+		title:d_w20c_nawanagar = { set_definitive_form = no }
+		title:d_saurashtra = { set_definitive_form = no }
+		title:d_w20c_morvi = { set_definitive_form = no }
+		title:k_gujarat = { set_definitive_form = no }
+		title:d_gurjara_mandala = { set_definitive_form = no }
+		title:d_paro = { set_definitive_form = no }
+		title:d_haritanaka = { set_definitive_form = no }
+		title:d_multan = { set_definitive_form = no }
+		title:d_warangal = { set_definitive_form = no }
+		title:d_pamir = { set_definitive_form = no }
+		title:d_lata = { set_definitive_form = no }
+		title:d_w20c_gwalior = { set_definitive_form = no }
+		title:d_dadhipadra = { set_definitive_form = no }
+		title:k_rajputana = { set_definitive_form = no }
+		title:d_ajmer = { set_definitive_form = no }
+		title:d_maru = { set_definitive_form = no }
+		title:d_medapata = { set_definitive_form = no }
+		title:d_jangladesh = { set_definitive_form = no }
+		title:d_stravani = { set_definitive_form = no }
+		title:d_w20c_kotah = { set_definitive_form = no }
+		title:d_mathura = { set_definitive_form = no }
+		title:d_w20c_sirohi = { set_definitive_form = no }
+		title:k_malwa = { set_definitive_form = no }
+		title:d_akara_dasarna = { set_definitive_form = no }
+		title:d_ratanpur = { set_definitive_form = no }
+		title:d_jejakabhukti = { set_definitive_form = no }
+		title:d_anupa = { set_definitive_form = no }
+		title:d_w20c_travancore = { set_definitive_form = no }
+		title:d_chera_nadu = { set_definitive_form = no }
+		title:k_lanka = { set_definitive_form = no }
+		title:d_w20c_maldives = { set_definitive_form = no }
+		title:k_w20c_straits_settlements = { set_definitive_form = no }
+		title:k_hujung_medini = { set_definitive_form = no }
+		title:d_MAL_pahang = { set_definitive_form = no }
+		title:d_w20c_johor = { set_definitive_form = no }
+		title:d_MAL_langkasuka = { set_definitive_form = no }
+		title:d_w20c_kelantan = { set_definitive_form = no }
+		title:d_BOR_santubong = { set_definitive_form = no }
+		title:d_BOR_barune = { set_definitive_form = no }
+		title:d_kabul = { set_definitive_form = no }
+		title:d_zabulistan = { set_definitive_form = no }
+		title:d_herat = { set_definitive_form = no }
+		title:d_balkh = { set_definitive_form = no }
+		title:d_badakhshan = { set_definitive_form = no }
+		title:d_merv = { set_definitive_form = no }
+		title:d_sistan = { set_definitive_form = no }
+		title:d_gandhara = { set_definitive_form = no }
+		title:d_w20c_kaski = { set_definitive_form = no }
+		title:d_purang = { set_definitive_form = no }
+		title:d_w20c_palpa = { set_definitive_form = no }
+		title:d_limbuwan = { set_definitive_form = no }
+		title:d_w20c_doti = { set_definitive_form = no }
+		title:d_khasa = { set_definitive_form = no }
+		title:d_w20c_tarai = { set_definitive_form = no }
 		title:k_pomerania = { set_definitive_form = no }
 		title:d_lausitz = { set_definitive_form = no }
 		title:d_prussia = { set_definitive_form = no }
@@ -2371,7 +2649,7 @@ w20c_state_forms_effect = {
 		title:d_lop_buri = { set_definitive_form = no }
 		title:d_w20c_korat = { set_definitive_form = no }
 		title:d_w20c_nakhon_sawan = { set_definitive_form = no }
-		title:d_MAL_langkasuka = { set_definitive_form = no }
+		title:d_w20c_nakhon_si_thammarat = { set_definitive_form = no }
 		title:d_w20c_patani = { set_definitive_form = no }
 		title:d_sukhothai = { set_definitive_form = no }
 		title:d_w20c_phuket = { set_definitive_form = no }

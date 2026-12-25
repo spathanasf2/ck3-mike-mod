@@ -1,0 +1,57 @@
+﻿# Rules of succession and the pacts between states.
+on_game_start = { on_actions = { w20c_succession_start } }
+yearly_global_pulse = { on_actions = { w20c_succession_yearly } }
+on_title_gain = { on_actions = { w20c_office_gained } }
+on_war_started = { on_actions = { w20c_guarantees } }
+
+w20c_succession_start = {
+	trigger = {
+		OR = {
+			game_start_date = 1901.1.1
+			game_start_date = 1929.1.1
+		}
+		NOT = { has_global_variable = w20c_succession_started }
+	}
+	effect = {
+		set_global_variable = w20c_succession_started
+		w20c_succession_start_effect = yes
+		w20c_capitals_effect = yes
+		w20c_pacts_effect = yes
+	}
+}
+
+w20c_succession_yearly = {
+	trigger = { has_global_variable = w20c_succession_started }
+	effect = {
+		every_in_global_list = {
+			variable = w20c_offices
+			limit = { exists = holder holder = { is_ai = yes } }
+			w20c_take_office_effect = yes
+			w20c_refill_candidates_effect = yes
+		}
+		w20c_pacts_effect = yes
+	}
+}
+
+# root is the new holder, scope:title the title.
+w20c_office_gained = {
+	trigger = {
+		has_global_variable = w20c_succession_started
+		scope:title = { OR = { has_variable = w20c_rule has_variable = w20c_style } }
+	}
+	effect = {
+		scope:title = {
+			w20c_take_office_effect = yes
+			w20c_refill_candidates_effect = yes
+		}
+		if = {
+			limit = { root.highest_held_title_tier >= tier_kingdom root = { is_independent_ruler = yes } }
+			w20c_pacts_effect = yes
+		}
+	}
+}
+
+w20c_guarantees = {
+	trigger = { has_global_variable = w20c_succession_started }
+	effect = { w20c_guarantees_effect = yes }
+}

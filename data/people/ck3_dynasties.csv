@@ -8,8 +8,19 @@ dynasty,name,culture,arms
 101793,Zagwe,ethiopian,yes
 101893,Niklotid,saxon,yes
 1029055,Idrisid,maghrebi,
+1029179,Kakatiya,telugu,yes
+1029182,Perumadappu,tamil,
+1029197,Bhanja,oriya,
 1041000,Onggirat,mongol,yes
+1042085,Jadeja,gujarati,
+1042091,Bhatti,rajput,
+1042098,Sisodia,rajput,
+1044349,Baghela,hindustani,
+1044351,Bundela,hindustani,
+1044367,Chauhan,rajput,
+1044383,Kachwaha,rajput,
 1044388,Rathore,rajput,
+1044390,Hada,rajput,
 1054,Hunfriding,swabian,
 105802,Khön,bodpa,
 1069080,Lamtuna,butr,
@@ -19,6 +30,7 @@ dynasty,name,culture,arms
 12462,der Lippe,saxon,yes
 12476,Hohenzollern,swabian,yes
 13016,Grimaldi,italian,yes
+2000010,Ningthouja,burmese,
 2001095,Mangyt,turkish,
 224,Oldenburg,saxon,yes
 226,Askanien,saxon,yes
@@ -27,6 +39,7 @@ dynasty,name,culture,arms
 3128,Caimbeul,scottish,
 3134,Stewart,scottish,yes
 329,Bourbon,french,yes
+4010,Clifford,english,yes
 4041,FitzGerald,norman,
 416,Luitpolding,bavarian,
 576,Rassid,bedouin,yes
@@ -55,5 +68,6 @@ somalidyn015,Majerteen,somali,
 somalidyn034,Ogaadeen,somali,
 starting_merchant_dynasty_geledi_mogadishu,Geledi,somali,
 starting_merchant_dynasty_tomaghra_takkeda,Tomaghra,zaghawa,
+tamil_venad_chera,Venad Chera,tamil,
 wolofdyn002,Jolof,wolof,
 yorubadyn001,Oduduwa,yoruba,

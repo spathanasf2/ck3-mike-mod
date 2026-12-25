@@ -1,0 +1,127 @@
+title,year,capital,county,barony,present_seat,change,reason,source
+d_bahrain,1901,Muharraq,c_uwal,b_uwal,c_uwal Bahrain,no,"One county and one barony for all the islands. The Sheikh lived at Muharraq, the British agent and the reformed administration sat at Manama from about 1923",https://www.worldstatesmen.org/Bahrain.html
+d_bassa,1901,Monrovia,c_gola,b_folgue_karu,c_gola Monrovia,no,Capital of the republic. The barony is the one on the coast at Cape Mesurado. Not the first barony of the county (that is b_kokasu),https://www.worldstatesmen.org/Liberia.htm
+d_bumthang,1901,Trongsa,c_trongsa,b_trongsa,c_trongsa Trongsa,no,"Seat of Ugyen Wangchuck, the Penlop who really ruled. The official winter capital was Punakha (c_punakha), where the powerless Deb Raja sat",https://www.worldstatesmen.org/Bhutan.html
+d_duklja,1901,Cettigne,c_pomorje,b_cattaro,c_pomorje Antivari,yes,"WRONG NAME: the seat bears the name Antivari, a small port. The Prince, the government and the foreign legations were at Cettigne. Cettigne has no barony; its site falls in b_cattaro of the same county, the only one that can stand for the principality. Keep the county, call it Cettigne in 1901 and take b_cattaro as seat (Cattaro town itself was Austrian). Not the first barony of the county (that is b_antivari)",https://www.worldstatesmen.org/Montenegro.html
+d_khorezm,1901,Khiva,c_khiva,b_khiva,c_khiva Khiva,no,Seat of the Khan,https://www.worldstatesmen.org/Uzbekistan.html
+d_luxembourg,1901,Luxemburg,c_luxembourg,b_luxembourg,c_luxembourg Luxembourg,no,Capital and seat of government,https://www.worldstatesmen.org/Luxembourg.htm
+d_oman,1901,Muscat,c_muscat,b_muscat,c_muscat Muscat,no,Seat of the Sultan. The Imam's capital in 1929 was Nizwa,https://www.worldstatesmen.org/Oman.html
+d_tibesti,1901,Gouro,c_ain_galakka,b_faya,c_ain_galakka Ain Galakka,no,"The head of the order left Kufra for Gouro (Qiru), by most accounts in 1899, and died there in 1902. Gouro has no barony; it lies north-east of Faya, whose county is the nearest Senussi land with a seat. Not the first barony of the county (that is b_ain_galakka)",https://en.wikipedia.org/wiki/Muhammad_al-Mahdi_as-Senussi
+d_w20c_kuwait,1901,Koweit,c_samman,b_kazima,c_samman Kuwait,no,The town lies in the Kazima barony,https://www.worldstatesmen.org/Kuwait.htm
+d_w20c_qatar,1901,El Bida,c_uqayr,b_murwab,c_uqayr El Bida,no,"Only the Murwab barony is the Qatar peninsula, the county's first barony lies on the Hasa coast. In 1923 Sheikh Abdullah moved his seat into the old Ottoman fort of Doha. Not the first barony of the county (that is b_al-uqayr)",https://www.worldstatesmen.org/Qatar.htm
+d_w20c_trucial,1901,Abu Dhabi,c_dhafra,b_az-dhafra,c_dhafra Dhafra,no,"The coast had no common capital. The ruler shown is the Sheikh of Abu Dhabi, so his domain is right. The town itself falls in b_tawwam_west of c_julfar on this map, which belongs to Sharjah in the mod",https://www.worldstatesmen.org/United_Arab_Emirates.html
+d_wadai,1901,Abeshr,c_wadai,b_abeche,c_wadai Abeshr,no,"Capital since the 1890s, before that Wara. Not the first barony of the county (that is b_wara)",https://en.wikipedia.org/wiki/Ab%C3%A9ch%C3%A9
+e_abyssinia,1901,Addis Ababa,c_showa,b_warab,c_showa Addis Ababa,no,Menelik's capital since the 1880s. Not the first barony of the county (that is b_katata),https://www.worldstatesmen.org/Ethiopia.html
+e_anatolia,1901,Constantinople,c_byzantion,b_constantinople,c_byzantion Constantinople,no,Seat of the Sultan and the Sublime Porte,https://www.worldstatesmen.org/Turkey.html
+e_carpathia,1901,Vienna,c_vienna,b_vienna,c_vienna Vienna,no,Seat of the Emperor and of the common ministries; Budapest was the Hungarian capital,https://www.worldstatesmen.org/Austria.html
+e_france,1901,Paris,c_ile_de_france,b_paris,c_ile_de_france Paris,no,Capital and seat of government,https://www.worldstatesmen.org/France.html
+e_germany,1901,Berlin,c_berlin,b_berlin,c_berlin Berlin,no,Capital and seat of government,https://www.worldstatesmen.org/Germany.html
+e_goryeo,1901,Seoul,c_yangju,b_Goryeo_Yanggwan_Yangju,c_yangju Seoul,no,"Hanseong, seat of the Emperor. The barony is the old southern capital district",https://www.worldstatesmen.org/Korea_South.htm
+e_italy,1901,Rome,c_roma_urbs,b_roma,c_roma_urbs Rome,no,Capital and seat of government,https://www.worldstatesmen.org/Italy.htm
+e_japan,1901,Tokyo,c_musashi,b_toshima,c_musashi Tokyo,no,Capital since 1868. The palace lies in the Toshima barony. Not the first barony of the county (that is b_tama_musashi),https://www.worldstatesmen.org/Japan.htm
+e_nusantara,1901,The Hague,c_holland,b_delft,c_holland Amsterdam,yes,"WRONG NAME: the seat bears the name Amsterdam, capital in the constitution only. Queen, ministers and States General were at The Hague. The Hague has no barony; its site is beside Delft in the same county. Keep the county, take b_delft and call it The Hague. Not the first barony of the county (that is b_amsterdam)",https://www.worldstatesmen.org/Netherlands.htm
+e_persia,1901,Teheran,c_rayy,b_rayy,c_rayy Teheran,no,Capital and seat of the Shah. The city stands beside old Rayy,https://www.worldstatesmen.org/Iran.htm
+e_russia,1901,Saint Petersburg,c_vodi,b_nyen,c_vodi Saint Petersburg,no,Seat of the Tsar and the government. The city stands on the site of Nyen,https://www.worldstatesmen.org/Russia.htm
+e_spain,1901,Madrid,c_madrid,b_madrid,c_madrid Madrid,no,Capital and seat of government,https://www.worldstatesmen.org/Spain.html
+e_tibet,1901,Lhasa,c_lhasa,b_lhasa,c_lhasa Lhasa,no,Seat of the Dalai Lama's government. Not the first barony of the county (that is b_potala),https://www.worldstatesmen.org/China.html
+h_china,1901,Peking,c_youzhou,b_ji,c_youzhou Peking,no,"Legal capital, held by the allied armies on the date. The court had fled and sat at Sian from 26 October 1900 until late 1901; it was back in Peking on 7 January 1902. A move of the seat to Sian would be true to the day but wrong for the state",https://www.worldstatesmen.org/China.html
+k_arabia,1901,Hail,c_hail,b_hail,c_hail Hail,no,Seat of Ibn Rashid,https://www.worldstatesmen.org/Saudi_Arabia.htm
+k_bavaria,1901,Munich,c_munchen,b_munchen,c_munchen Munich,no,Capital of the kingdom and of the free state,https://en.wikipedia.org/wiki/Munich
+k_brunei,1901,Brunei Town,c_BOR_brunei,b_BOR_Brunei,c_BOR_brunei Brunei,no,Seat of the Sultan; the court left the water village for the shore in 1920,https://www.worldstatesmen.org/Brunei.html
+k_bulgaria,1901,Sofia,c_sredets,b_sredets,c_sredets Sofia,no,Capital since 1879,https://www.worldstatesmen.org/Bulgaria.html
+k_chenla,1901,Pnom-Penh,c_angkor_borey,b_phnom_penh,c_angkor_borey Pnom-Penh,no,Seat of the King and the French resident since 1866. Not the first barony of the county (that is b_angkor_borey),https://www.worldstatesmen.org/Cambodia.html
+k_dacia,1901,Bucharest,c_bucuresti,b_bucuresti,c_bucuresti Bucharest,no,Capital and seat of government,https://www.worldstatesmen.org/Romania.htm
+k_darfur,1901,El Fasher,c_el_fasher,b_el_fasher,c_el_fasher El Fasher,no,Seat of the sultans of Darfur since the 18th century and of Ali Dinar,https://en.wikipedia.org/wiki/Al-Fashir
+k_denmark,1901,Copenhagen,c_sjaelland,b_hafn,c_sjaelland Copenhagen,no,Capital and seat of government. Not the first barony of the county (that is b_roskilde),https://www.worldstatesmen.org/Denmark.html
+k_egypt,1901,Cairo,c_cairo,b_cairo,c_cairo Cairo,no,Capital; the court spent the summer at Alexandria,https://www.worldstatesmen.org/Egypt.html
+k_hausaland,1901,Sokoto,c_sokoto,b_sokoto,c_sokoto Sokoto,no,Capital of the caliphate; Wurno was the second residence,https://www.worldstatesmen.org/Nigeria_native.html
+k_hellas,1901,Athens,c_attica,b_athens,c_attica Athens,no,Capital since 1834,https://www.worldstatesmen.org/Greece.html
+k_himalaya,1901,Khatmandu,c_kathmandu,b_kathmandu,c_kathmandu Khatmandu,no,Seat of the King and of the Rana prime minister,https://www.worldstatesmen.org/Nepal.html
+k_kabulistan,1901,Kabul,c_kabul,b_kabul,c_kabul Kabul,no,Seat of the ruler. In January 1929 Amanullah lost it to Habibullah Kalakani two weeks after the start,https://www.worldstatesmen.org/Afghanistan.htm
+k_kanem,1901,Maiduguri (camp),c_kagha,b_yerwa,c_bornu Geidam,yes,"WRONG: Geidam was never his seat. Fadlallah had left Dikwa just before the French entered it on 31 December 1900 and stood in his fortified camp near Maiduguri. Dikwa (c_yau), Rabih's old capital, was in French hands on the date",https://en.wikipedia.org/wiki/Fadlallah_bin_Rabih
+k_karnata,1901,Bangalore,c_srirangapatna,b_nandagiri,c_srirangapatna Bangalore,no,"Seat of the state's government since 1831. The Maharaja's palace and the old dynastic capital were at Mysore city (c_talakad), so that county is the choice if the ruler's residence should count. Not the first barony of the county (that is b_manyapura)",https://www.worldstatesmen.org/India_princes_K-W.html
+k_kashmir,1901,Srinagar,c_kasmira,b_srinagara,c_kasmira Srinagar,no,"Summer capital. From November to April, so on 1 January, court and offices sat at Jammu, but that town lies in c_sakala, which is Sialkot in British Punjab",https://en.wikipedia.org/wiki/Darbar_Move
+k_krete,1901,Canea,c_chania,b_chania,c_chania Canea,no,Seat of the High Commissioner and of the assembly,https://www.worldstatesmen.org/Greece.html
+k_lhomon,1901,Luang Prabang,c_luang_prabang,b_luang_prabang,c_luang_prabang Luang Prabang,no,Royal capital,https://www.worldstatesmen.org/Laos.htm
+k_lotharingia,1901,Brussels,c_brabant,b_brussels,c_brabant Brussels,no,Capital and seat of government. Not the first barony of the county (that is b_leuven),https://www.worldstatesmen.org/Belgium.html
+k_lusung,1901,Manila,c_PHI_tondo,b_PHI_Maynila,c_PHI_tondo Manila,no,Seat of the American government of the islands. Not the first barony of the county (that is b_PHI_Tondo),https://www.worldstatesmen.org/Philippines.htm
+k_maghreb,1901,Marrakesh,c_marrakesh,b_marrakesh,c_fes Fez,yes,"WRONG: Morocco had four capitals and the seat was where the court lived. The regent Ba Ahmed died at Marrakesh in May 1900 and the young Sultan stayed there; the court moved to Rabat and Fez only around the turn of 1901 to 1902. The project's own county table also puts him in Marrakesh. The month of the move is general knowledge, no page read here gives it",https://en.wikipedia.org/wiki/Ba_Ahmed
+k_norway,1901,Christiania,c_vingulmork,b_oslosyslar,none,yes,"MISSING: Norway was a kingdom of its own with ministers and Storting at Christiania. King Oscar II lived at Stockholm, so his personal seat stays there; the title needs its own capital",https://www.worldstatesmen.org/Norway.htm
+k_portugal,1901,Lisbon,c_lisboa,b_lisboa,c_lisboa Lisbon,no,Capital and seat of government,https://www.worldstatesmen.org/Portugal.htm
+k_serbia,1901,Belgrade,c_beograd,b_beograd,c_beograd Belgrade,no,Capital and seat of government,https://www.worldstatesmen.org/Serbia.html
+k_siam,1901,Bangkok,c_nakhon_pathom,b_bangkok,c_nakhon_pathom Bangkok,no,Capital since 1782. Not the first barony of the county (that is b_nakhon_pathom),https://www.worldstatesmen.org/Thailand.html
+k_swabia,1901,Stuttgart,c_wurttemberg,b_wurttemberg,c_wurttemberg Stuttgart,no,Capital of the kingdom and of the free state,https://en.wikipedia.org/wiki/Stuttgart
+k_sweden,1901,Stockholm,c_upland,b_sigtuna,c_upland Stockholm,no,Capital and seat of government. The city has no barony; the Sigtuna barony covers its site,https://www.worldstatesmen.org/Sweden.html
+k_switzerland,1901,Berne,c_bern,b_bern,c_bern Berne,no,Seat of the federal government since 1848,https://en.wikipedia.org/wiki/Bern
+k_transoxiana,1901,Bokhara,c_bukhara,b_bukhara,c_bukhara Bukhara,no,Capital. Emir Abd al-Ahad himself had lived mostly at Kermine (c_dabusiya) since 1897,https://www.worldstatesmen.org/Uzbekistan.html
+k_viet,1901,Hué,c_simhapura,b_hve,c_simhapura Hué,no,Seat of the Emperor and of the French resident-superior. Not the first barony of the county (that is b_simhapura),https://www.worldstatesmen.org/Vietnam.html
+d_amman,1929,Amman,c_balqa,b_amman,c_balqa Amman,no,Seat of the Amir since 1921,https://www.worldstatesmen.org/Jordan.htm
+d_bahrain,1929,Manama,c_uwal,b_uwal,c_uwal Bahrain,no,"One county and one barony for all the islands. The Sheikh lived at Muharraq, the British agent and the reformed administration sat at Manama from about 1923",https://www.worldstatesmen.org/Bahrain.html
+d_bassa,1929,Monrovia,c_gola,b_folgue_karu,c_gola Monrovia,no,Capital of the republic. The barony is the one on the coast at Cape Mesurado. Not the first barony of the county (that is b_kokasu),https://www.worldstatesmen.org/Liberia.htm
+d_bumthang,1929,Trongsa,c_trongsa,b_trongsa,c_trongsa Trongsa,no,"The King ruled from Trongsa, with winters at Kuenga Rabten below it and summers in Bumthang. Punakha (c_punakha) was still the official winter capital",https://www.worldstatesmen.org/Bhutan.html
+d_iceland,1929,Reykjavik,c_vestisland,b_reykjavik,none,yes,"MISSING: seat of the Icelandic ministers and the Althing. The King lived at Copenhagen, so his personal seat stays there; the title needs its own capital",https://www.worldstatesmen.org/Iceland.htm
+d_lebanon,1929,Beirut,c_beirut,b_beirut,c_beirut Beirut,no,Capital of the republic and seat of the French High Commissioner,https://www.worldstatesmen.org/Lebanon.htm
+d_luxembourg,1929,Luxemburg,c_luxembourg,b_luxembourg,c_luxembourg Luxembourg,no,Capital and seat of government,https://www.worldstatesmen.org/Luxembourg.htm
+d_oman,1929,Muscat,c_muscat,b_muscat,c_muscat Muscat,no,Seat of the Sultan. The Imam's capital in 1929 was Nizwa,https://www.worldstatesmen.org/Oman.html
+d_pomerelia,1929,Danzig,c_danzig,b_gdansk,c_danzig Danzig,no,Seat of the Senate and of the League's High Commissioner,https://www.worldstatesmen.org/Poland.htm
+d_w20c_asir,1929,Sabya,c_tihamat-al-yamani,b_attar,c_tihamat-al-yamani Jizan,no,"Hasan al-Idrisi ruled from Sabya, Jizan was his port. Both lie in the Attar barony, so the county is right although it bears the name Jizan",https://en.wikipedia.org/wiki/Emirate_of_Asir
+d_w20c_kuwait,1929,Kuwait,c_samman,b_kazima,c_samman Kuwait,no,The town lies in the Kazima barony,https://www.worldstatesmen.org/Kuwait.htm
+d_w20c_qatar,1929,Doha,c_uqayr,b_murwab,c_uqayr Doha,no,"Only the Murwab barony is the Qatar peninsula, the county's first barony lies on the Hasa coast. In 1923 Sheikh Abdullah moved his seat into the old Ottoman fort of Doha. Not the first barony of the county (that is b_al-uqayr)",https://www.worldstatesmen.org/Qatar.htm
+d_w20c_saar,1929,Saarbrücken,c_saarbrucken,b_saarbrucken,c_saarbrucken Saarbrücken,no,Seat of the Governing Commission of the League,https://www.worldstatesmen.org/Germany.html
+d_w20c_trucial,1929,Abu Dhabi,c_dhafra,b_az-dhafra,c_dhafra Dhafra,no,"The coast had no common capital. The ruler shown is the Sheikh of Abu Dhabi, so his domain is right. The town itself falls in b_tawwam_west of c_julfar on this map, which belongs to Sharjah in the mod",https://www.worldstatesmen.org/United_Arab_Emirates.html
+d_zanzibar,1929,Zanzibar,c_zanzibar,b_unguja_ukuu,c_zanzibar Zanzibar,no,Seat of the Sultan and of the British Resident,https://www.worldstatesmen.org/Tanzania.html
+e_abyssinia,1929,Addis Ababa,c_showa,b_warab,c_showa Addis Ababa,no,Menelik's capital since the 1880s. Not the first barony of the county (that is b_katata),https://www.worldstatesmen.org/Ethiopia.html
+e_france,1929,Paris,c_ile_de_france,b_paris,c_ile_de_france Paris,no,Capital and seat of government,https://www.worldstatesmen.org/France.html
+e_germany,1929,Berlin,c_berlin,b_berlin,c_berlin Berlin,no,Capital and seat of government,https://www.worldstatesmen.org/Germany.html
+e_italy,1929,Rome,c_roma_urbs,b_roma,c_roma_urbs Rome,no,Capital and seat of government,https://www.worldstatesmen.org/Italy.htm
+e_japan,1929,Tokyo,c_musashi,b_toshima,c_musashi Tokyo,no,Capital since 1868. The palace lies in the Toshima barony. Not the first barony of the county (that is b_tama_musashi),https://www.worldstatesmen.org/Japan.htm
+e_mongolia,1929,Ulan Bator,c_ulaanbaatar,b_ulaanbaatar,c_ulaanbaatar Ulan Bator,no,"Urga, renamed in 1924",https://www.worldstatesmen.org/Mongolia.htm
+e_nusantara,1929,The Hague,c_holland,b_delft,c_holland Amsterdam,yes,"WRONG NAME: the seat bears the name Amsterdam, capital in the constitution only. Queen, ministers and States General were at The Hague. The Hague has no barony; its site is beside Delft in the same county. Keep the county, take b_delft and call it The Hague. Not the first barony of the county (that is b_amsterdam)",https://www.worldstatesmen.org/Netherlands.htm
+e_persia,1929,Teheran,c_rayy,b_rayy,c_rayy Tehran,no,Capital and seat of the Shah. The city stands beside old Rayy,https://www.worldstatesmen.org/Iran.htm
+e_russia,1929,Moscow,c_moskva,b_moskva,c_moskva Moscow,no,Capital since March 1918,https://www.worldstatesmen.org/Russia.htm
+e_spain,1929,Madrid,c_madrid,b_madrid,c_madrid Madrid,no,Capital and seat of government,https://www.worldstatesmen.org/Spain.html
+e_tibet,1929,Lhasa,c_lhasa,b_lhasa,c_lhasa Lhasa,no,Seat of the Dalai Lama's government. Not the first barony of the county (that is b_potala),https://www.worldstatesmen.org/China.html
+h_china,1929,Nanking,c_jiangning,b_jiangning,c_jiangning Nanking,no,Seat of the Nationalist government since 18 April 1927; Peking had been renamed Peiping,https://www.worldstatesmen.org/China.html
+k_albania,1929,Tirana,c_arbanon,b_kruje,c_dyrrachion Durazzo,yes,"WRONG: Durazzo ceased to be capital in February 1920. King Zog and the government were at Tirana. Tirana has no barony; its site falls in b_kruje, and the county already bears the name Tirana in 1929",https://en.wikipedia.org/wiki/Tirana
+k_anatolia,1929,Angora,c_galatia,b_ankyra,c_galatia Angora,no,Capital since 13 October 1923,https://www.worldstatesmen.org/Turkey.html
+k_arabia,1929,Riyadh,c_yamama,b_al-kharj,c_yamama Riyadh,no,"Home and court of Ibn Saud and capital of Nejd. The double kingdom had a second capital at Mecca (c_mecca), where Prince Faisal, the ministries and the foreign office sat. Not the first barony of the county (that is b_yamama)",https://www.worldstatesmen.org/Saudi_Arabia.htm
+k_austria,1929,Vienna,c_vienna,b_vienna,c_vienna Vienna,no,Capital and seat of government,https://www.worldstatesmen.org/Austria.html
+k_bavaria,1929,Munich,c_munchen,b_munchen,c_munchen Munich,no,Capital of the kingdom and of the free state,https://en.wikipedia.org/wiki/Munich
+k_bohemia,1929,Prague,c_praha,b_praha,c_praha Prague,no,Capital and seat of government,https://www.worldstatesmen.org/Czech_Republic.html
+k_brunei,1929,Brunei Town,c_BOR_brunei,b_BOR_Brunei,c_BOR_brunei Brunei,no,Seat of the Sultan; the court left the water village for the shore in 1920,https://www.worldstatesmen.org/Brunei.html
+k_bulgaria,1929,Sofia,c_sredets,b_sredets,c_sredets Sofia,no,Capital since 1879,https://www.worldstatesmen.org/Bulgaria.html
+k_chenla,1929,Pnom-Penh,c_angkor_borey,b_phnom_penh,c_angkor_borey Pnom-Penh,no,Seat of the King and the French resident since 1866. Not the first barony of the county (that is b_angkor_borey),https://www.worldstatesmen.org/Cambodia.html
+k_dacia,1929,Bucharest,c_bucuresti,b_bucuresti,c_bucuresti Bucharest,no,Capital and seat of government,https://www.worldstatesmen.org/Romania.htm
+k_denmark,1929,Copenhagen,c_sjaelland,b_hafn,c_sjaelland Copenhagen,no,Capital and seat of government. Not the first barony of the county (that is b_roskilde),https://www.worldstatesmen.org/Denmark.html
+k_egypt,1929,Cairo,c_cairo,b_cairo,c_cairo Cairo,no,Capital; the court spent the summer at Alexandria,https://www.worldstatesmen.org/Egypt.html
+k_esthonia,1929,Tallinn,c_reval,b_reval,c_reval Tallinn,no,Capital and seat of government,https://www.worldstatesmen.org/Estonia.html
+k_finland,1929,Helsinki,c_nyland,b_espoo,c_nyland Helsinki,no,Capital and seat of government. The city has no barony; the Espoo barony covers its site. Not the first barony of the county (that is b_porvoo),https://www.worldstatesmen.org/Finland.html
+k_hellas,1929,Athens,c_attica,b_athens,c_attica Athens,no,Capital since 1834,https://www.worldstatesmen.org/Greece.html
+k_himalaya,1929,Khatmandu,c_kathmandu,b_kathmandu,c_kathmandu Katmandu,no,Seat of the King and of the Rana prime minister,https://www.worldstatesmen.org/Nepal.html
+k_hungary,1929,Budapest,c_visegrad,b_pest,c_visegrad Budapest,no,Capital and seat of government. Not the first barony of the county (that is b_visegrad_hun),https://www.worldstatesmen.org/Hungary.htm
+k_jerusalem,1929,Jerusalem,c_jerusalem,b_jerusalem,c_jerusalem Jerusalem,no,Seat of the High Commissioner,https://www.worldstatesmen.org/Israel.htm
+k_kabulistan,1929,Kabul,c_kabul,b_kabul,c_kabul Kabul,no,Seat of the ruler. In January 1929 Amanullah lost it to Habibullah Kalakani two weeks after the start,https://www.worldstatesmen.org/Afghanistan.htm
+k_karnata,1929,Bangalore,c_srirangapatna,b_nandagiri,c_srirangapatna Bangalore,no,"Seat of the state's government since 1831. The Maharaja's palace and the old dynastic capital were at Mysore city (c_talakad), so that county is the choice if the ruler's residence should count. Not the first barony of the county (that is b_manyapura)",https://www.worldstatesmen.org/India_princes_K-W.html
+k_kashmir,1929,Srinagar,c_kasmira,b_srinagara,c_kasmira Srinagar,no,"Summer capital. From November to April, so on 1 January, court and offices sat at Jammu, but that town lies in c_sakala, which is Sialkot in British Punjab",https://en.wikipedia.org/wiki/Darbar_Move
+k_lhomon,1929,Luang Prabang,c_luang_prabang,b_luang_prabang,c_luang_prabang Luang Prabang,no,Royal capital,https://www.worldstatesmen.org/Laos.htm
+k_lithuania,1929,Kaunas,c_trakai,b_kaunas,c_trakai Kaunas,no,"Real seat of government since 1920 as temporary capital. The state claimed Vilna, which Poland held. Not the first barony of the county (that is b_trakai)",https://www.worldstatesmen.org/Lithuania.htm
+k_livonia,1929,Riga,c_riga,b_riga,c_riga Riga,no,Capital and seat of government,https://www.worldstatesmen.org/Latvia.htm
+k_lotharingia,1929,Brussels,c_brabant,b_brussels,c_brabant Brussels,no,Capital and seat of government. Not the first barony of the county (that is b_leuven),https://www.worldstatesmen.org/Belgium.html
+k_lusung,1929,Manila,c_PHI_tondo,b_PHI_Maynila,c_PHI_tondo Manila,no,Seat of the American government of the islands. Not the first barony of the county (that is b_PHI_Tondo),https://www.worldstatesmen.org/Philippines.htm
+k_maghreb,1929,Rabat,c_gharb,b_ribat_al-fath,c_gharb Rabat,no,Seat of the Sultan and of the French Resident-General since 1912. Not the first barony of the county (that is b_sala),https://www.worldstatesmen.org/Morocco.htm
+k_mesopotamia,1929,Baghdad,c_baghdad,b_baghdad,c_baghdad Baghdad,no,Seat of the King and of the British High Commissioner,https://www.worldstatesmen.org/Iraq.htm
+k_norway,1929,Oslo,c_vingulmork,b_oslosyslar,c_vingulmork Oslo,no,"Christiania, called Oslo since 1 January 1925",https://www.worldstatesmen.org/Norway.htm
+k_poland,1929,Warsaw,c_czerska,b_warszawa,c_czerska Warsaw,no,Capital and seat of government. Not the first barony of the county (that is b_czersk),https://www.worldstatesmen.org/Poland.htm
+k_portugal,1929,Lisbon,c_lisboa,b_lisboa,c_lisboa Lisbon,no,Capital and seat of government,https://www.worldstatesmen.org/Portugal.htm
+k_serbia,1929,Belgrade,c_beograd,b_beograd,c_beograd Belgrade,no,Capital and seat of government,https://www.worldstatesmen.org/Serbia.html
+k_siam,1929,Bangkok,c_nakhon_pathom,b_bangkok,c_nakhon_pathom Bangkok,no,Capital since 1782. Not the first barony of the county (that is b_nakhon_pathom),https://www.worldstatesmen.org/Thailand.html
+k_swabia,1929,Stuttgart,c_wurttemberg,b_wurttemberg,c_wurttemberg Stuttgart,no,Capital of the kingdom and of the free state,https://en.wikipedia.org/wiki/Stuttgart
+k_sweden,1929,Stockholm,c_upland,b_sigtuna,c_upland Stockholm,no,Capital and seat of government. The city has no barony; the Sigtuna barony covers its site,https://www.worldstatesmen.org/Sweden.html
+k_switzerland,1929,Berne,c_bern,b_bern,c_bern Berne,no,Seat of the federal government since 1848,https://en.wikipedia.org/wiki/Bern
+k_syria,1929,Damascus,c_damascus,b_damascus,c_damascus Damascus,no,Seat of the government of the State of Syria,https://www.worldstatesmen.org/Syria.html
+k_tuva,1929,Kyzyl,c_arzhan,b_arzhan,c_arzhan Kyzyl,no,Named Kyzyl since 1926. It has no barony of its own; the match with Arzhan is approximate,https://www.worldstatesmen.org/Russia.htm
+k_viet,1929,Hué,c_simhapura,b_hve,c_simhapura Hué,no,Seat of the Emperor and of the French resident-superior. Not the first barony of the county (that is b_simhapura),https://www.worldstatesmen.org/Vietnam.html
+k_yemen,1929,Sanaa,c_sanaa,b_sanaa,c_sanaa Sanaa,no,Seat of the Imam since 1918,https://www.worldstatesmen.org/Yemen.html
+e_britannia,1901,London,c_middlesex,b_london,c_middlesex London,no,Capital and seat of government,https://www.worldstatesmen.org/United_Kingdom.html
+e_britannia,1929,London,c_middlesex,b_london,c_middlesex London,no,Capital and seat of government,https://www.worldstatesmen.org/United_Kingdom.html
+k_ireland,1929,Dublin,c_dublin,b_dublin,c_dublin Dublin,no,Seat of the Free State government and of the Governor-General,https://www.worldstatesmen.org/Ireland.htm

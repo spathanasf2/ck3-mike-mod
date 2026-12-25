@@ -28,7 +28,7 @@ e_russia,c_vodi,c_moskva
 e_spain,c_madrid,c_madrid
 e_tibet,c_lhasa,c_lhasa
 h_china,c_youzhou,c_jiangning
-k_albania,,c_dyrrachion
+k_albania,,c_arbanon
 k_anatolia,,c_galatia
 k_arabia,c_hail,c_yamama
 k_austria,,c_vienna
@@ -50,7 +50,7 @@ k_hungary,,c_visegrad
 k_ireland,,c_dublin
 k_jerusalem,,c_jerusalem
 k_kabulistan,c_kabul,c_kabul
-k_kanem,c_bornu,
+k_kanem,c_kagha,
 k_karnata,c_srirangapatna,c_srirangapatna
 k_kashmir,c_kasmira,c_kasmira
 k_krete,c_chania,
@@ -59,7 +59,7 @@ k_lithuania,,c_trakai
 k_livonia,,c_riga
 k_lotharingia,c_brabant,c_brabant
 k_lusung,c_PHI_tondo,c_PHI_tondo
-k_maghreb,c_fes,c_gharb
+k_maghreb,c_marrakesh,c_gharb
 k_mesopotamia,,c_baghdad
 k_norway,,c_vingulmork
 k_poland,,c_czerska

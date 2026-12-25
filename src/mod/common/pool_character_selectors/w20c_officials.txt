@@ -1,0 +1,36 @@
+﻿# A new official comes from the government that sends him.
+w20c_official = {
+	valid_character = {
+		is_ruler = no
+		is_adult = yes
+		is_claimant = no
+		is_betrothed = no
+		is_incapable = no
+		scope:base.liege.culture ?= culture
+		trigger_if = {
+			limit = { exists = scope:base.dynasty }
+			NOT = { dynasty ?= scope:base.dynasty }
+		}
+	}
+	character_score = {
+		base = 1
+		modifier = { add = { value = age max = 50 } }
+		modifier = { add = 40 has_education_stewardship_trigger = yes }
+		modifier = { add = 30 prestige_level >= 1 }
+	}
+	config = { age = { 38 58 } }
+	selection_count = 10
+	pool = faith
+	court = yes
+	gender = male
+}
+
+# The search party finds a child of the country.
+w20c_reborn_child = {
+	valid_character = { always = no }
+	character_score = { base = 1 }
+	config = { age = { 3 5 } }
+	pool = faith
+	court = no
+	gender = male
+}

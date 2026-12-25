@@ -1,0 +1,192 @@
+﻿# Written by tools/succession.py. A ruler gets one of these at the start, and whoever follows keeps it.
+w20c_crown_men_succession_law = {
+	law_group_type = succession_order_laws
+	index = 70
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	potential = { has_realm_law = w20c_crown_men_succession_law }
+	succession = {
+		order_of_succession = inheritance
+		traversal_order = children
+		rank = oldest
+		title_division = single_heir
+		gender_law = male_only
+	}
+	ai_will_do = { value = 0 }
+}
+
+w20c_crown_any_succession_law = {
+	law_group_type = succession_order_laws
+	index = 71
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	potential = { has_realm_law = w20c_crown_any_succession_law }
+	succession = {
+		order_of_succession = inheritance
+		traversal_order = children
+		rank = oldest
+		title_division = single_heir
+		gender_law = male_preference
+	}
+	ai_will_do = { value = 0 }
+}
+
+w20c_house_succession_law = {
+	law_group_type = succession_order_laws
+	index = 72
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	potential = { has_realm_law = w20c_house_succession_law }
+	succession = {
+		order_of_succession = election
+		election_type = w20c_house_election
+		gender_law = male_only
+	}
+	flag = elective_succession_law
+	ai_will_do = { value = 0 }
+}
+
+w20c_eldest_succession_law = {
+	law_group_type = succession_order_laws
+	index = 73
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	potential = { has_realm_law = w20c_eldest_succession_law }
+	succession = {
+		order_of_succession = inheritance
+		traversal_order = dynasty_house
+		rank = oldest
+		title_division = single_heir
+		gender_law = male_only
+	}
+	ai_will_do = { value = 0 }
+}
+
+w20c_office_succession_law = {
+	law_group_type = succession_order_laws
+	index = 74
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	potential = { has_realm_law = w20c_office_succession_law }
+	succession = {
+		order_of_succession = election
+		election_type = w20c_office_election
+		allow_same_successor = yes
+		use_term_length = yes
+		gender_law = equal
+	}
+	flag = elective_succession_law
+	flag = succession_uses_term_length
+	ai_will_do = { value = 0 }
+}
+
+w20c_appointed_succession_law = {
+	law_group_type = succession_order_laws
+	index = 75
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	potential = { has_realm_law = w20c_appointed_succession_law }
+	succession = {
+		order_of_succession = generate
+		pool_character_config = w20c_official
+	}
+	ai_will_do = { value = 0 }
+}
+
+w20c_reborn_succession_law = {
+	law_group_type = succession_order_laws
+	index = 76
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	potential = { has_realm_law = w20c_reborn_succession_law }
+	succession = {
+		order_of_succession = generate
+		pool_character_config = w20c_reborn_child
+	}
+	ai_will_do = { value = 0 }
+}
+
+w20c_term_1 = {
+	law_group_type = republic_assembly_term_length_laws
+	index = 61
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	term_length = { value = 12 }
+}
+
+w20c_term_2 = {
+	law_group_type = republic_assembly_term_length_laws
+	index = 62
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	term_length = { value = 24 }
+}
+
+w20c_term_3 = {
+	law_group_type = republic_assembly_term_length_laws
+	index = 63
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	term_length = { value = 36 }
+}
+
+w20c_term_4 = {
+	law_group_type = republic_assembly_term_length_laws
+	index = 64
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	term_length = { value = 48 }
+}
+
+w20c_term_5 = {
+	law_group_type = republic_assembly_term_length_laws
+	index = 65
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	term_length = { value = 60 }
+}
+
+w20c_term_6 = {
+	law_group_type = republic_assembly_term_length_laws
+	index = 66
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	term_length = { value = 72 }
+}
+
+w20c_term_7 = {
+	law_group_type = republic_assembly_term_length_laws
+	index = 67
+	can_have = { always = yes }
+	can_keep = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+	term_length = { value = 84 }
+}
+

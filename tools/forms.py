@@ -15,6 +15,12 @@ ENGLISH = "localization/english/w20c_state_forms_l_english.yml"
 TIER = {"h": "hegemony", "e": "empire", "k": "kingdom", "d": "duchy", "c": "county"}
 
 
+def state_key(r):
+    """The quiet law that carries one style, such as Kingdom, King, Queen."""
+    from .realms import slug
+    return "w20c_form_" + slug("_".join(filter(None, (r["realm"], r["ruler"], r["ruler_f"]))))
+
+
 def generate(rows, slug):
     """Return the runtime files. rows come from forms.csv."""
     forms, titles, start, alone = {}, defaultdict(set), defaultdict(list), defaultdict(list)

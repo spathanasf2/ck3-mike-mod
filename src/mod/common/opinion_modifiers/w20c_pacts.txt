@@ -1,0 +1,14 @@
+﻿w20c_allied_states = {
+	opinion = 30
+	years = 10
+}
+
+w20c_friendly_states = {
+	opinion = 15
+	years = 10
+}
+
+w20c_rival_states = {
+	opinion = -35
+	years = 10
+}

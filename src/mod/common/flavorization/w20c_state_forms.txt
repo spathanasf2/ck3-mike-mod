@@ -1,4 +1,84 @@
-﻿w20c_form_aimag_chairman_chairwoman_duchy_ruler = {
+﻿w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general_kingdom_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 600
+	realm_laws = { w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general }
+	titles = { k_gujarat k_malwa k_rajputana }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general_kingdom_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 600
+	realm_laws = { w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general }
+	titles = { k_gujarat k_malwa k_rajputana }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general_kingdom_realm = {
+	type = title
+	tier = kingdom
+	priority = 600
+	realm_laws = { w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general }
+	titles = { k_gujarat k_malwa k_rajputana }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general }
+	titles = { d_makran }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general }
+	titles = { d_makran }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general }
+	titles = { d_makran }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_aimag_chairman_chairwoman_duchy_ruler = {
 	type = character
 	gender = male
 	special = holder
@@ -192,6 +272,46 @@ w20c_form_army_group_commander_in_chief_commander_in_chief_kingdom_realm = {
 	priority = 600
 	realm_laws = { w20c_form_army_group_commander_in_chief_commander_in_chief }
 	titles = { k_guannei }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_assigned_district_resident_resident_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_assigned_district_resident_resident }
+	titles = { d_devagiri }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_assigned_district_resident_resident_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_assigned_district_resident_resident }
+	titles = { d_devagiri }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_assigned_district_resident_resident_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_assigned_district_resident_resident }
+	titles = { d_devagiri }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -1913,7 +2033,7 @@ w20c_form_crown_colony_governor_governor_kingdom_ruler = {
 	tier = kingdom
 	priority = 600
 	realm_laws = { w20c_form_crown_colony_governor_governor }
-	titles = { k_akan }
+	titles = { k_akan k_lanka k_w20c_straits_settlements }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -1927,7 +2047,7 @@ w20c_form_crown_colony_governor_governor_kingdom_lady = {
 	tier = kingdom
 	priority = 600
 	realm_laws = { w20c_form_crown_colony_governor_governor }
-	titles = { k_akan }
+	titles = { k_akan k_lanka k_w20c_straits_settlements }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -1939,7 +2059,7 @@ w20c_form_crown_colony_governor_governor_kingdom_realm = {
 	tier = kingdom
 	priority = 600
 	realm_laws = { w20c_form_crown_colony_governor_governor }
-	titles = { k_akan }
+	titles = { k_akan k_lanka k_w20c_straits_settlements }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -1953,7 +2073,7 @@ w20c_form_crown_colony_governor_governor_duchy_ruler = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_crown_colony_governor_governor }
-	titles = { d_cyprus d_w20c_malta }
+	titles = { d_cyprus d_w20c_malta d_w20c_straits_settlements }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -1967,7 +2087,7 @@ w20c_form_crown_colony_governor_governor_duchy_lady = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_crown_colony_governor_governor }
-	titles = { d_cyprus d_w20c_malta }
+	titles = { d_cyprus d_w20c_malta d_w20c_straits_settlements }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -1979,7 +2099,7 @@ w20c_form_crown_colony_governor_governor_duchy_realm = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_crown_colony_governor_governor }
-	titles = { d_cyprus d_w20c_malta }
+	titles = { d_cyprus d_w20c_malta d_w20c_straits_settlements }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -2460,6 +2580,46 @@ w20c_form_district_shaykh_shaykha_county_realm = {
 	priority = 600
 	realm_laws = { w20c_form_district_shaykh_shaykha }
 	titles = { c_kerak }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_division_commissioner_commissioner_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_division_commissioner_commissioner }
+	titles = { c_debul }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_division_commissioner_commissioner_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_division_commissioner_commissioner }
+	titles = { c_debul }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_division_commissioner_commissioner_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_division_commissioner_commissioner }
+	titles = { c_debul }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -2986,6 +3146,46 @@ w20c_form_emirate_emir_emira_county_realm = {
 	}
 }
 
+w20c_form_emirate_emir_queen_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_emirate_emir_queen }
+	titles = { d_kabul }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_emirate_emir_queen_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_emirate_emir_queen }
+	titles = { d_kabul }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_emirate_emir_queen_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_emirate_emir_queen }
+	titles = { d_kabul }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
 w20c_form_emirate_etsu_etsu_duchy_ruler = {
 	type = character
 	gender = male
@@ -3340,6 +3540,86 @@ w20c_form_empire_tsar_tsarina_empire_realm = {
 	priority = 600
 	realm_laws = { w20c_form_empire_tsar_tsarina }
 	titles = { e_russia }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_federation_chief_secretary_chief_secretary_kingdom_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 600
+	realm_laws = { w20c_form_federation_chief_secretary_chief_secretary }
+	titles = { k_hujung_medini }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_federation_chief_secretary_chief_secretary_kingdom_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 600
+	realm_laws = { w20c_form_federation_chief_secretary_chief_secretary }
+	titles = { k_hujung_medini }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_federation_chief_secretary_chief_secretary_kingdom_realm = {
+	type = title
+	tier = kingdom
+	priority = 600
+	realm_laws = { w20c_form_federation_chief_secretary_chief_secretary }
+	titles = { k_hujung_medini }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_federation_resident_general_resident_general_kingdom_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 600
+	realm_laws = { w20c_form_federation_resident_general_resident_general }
+	titles = { k_hujung_medini }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_federation_resident_general_resident_general_kingdom_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 600
+	realm_laws = { w20c_form_federation_resident_general_resident_general }
+	titles = { k_hujung_medini }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_federation_resident_general_resident_general_kingdom_realm = {
+	type = title
+	tier = kingdom
+	priority = 600
+	realm_laws = { w20c_form_federation_resident_general_resident_general }
+	titles = { k_hujung_medini }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -4334,6 +4614,46 @@ w20c_form_governorate_wali_wali_county_realm = {
 	}
 }
 
+w20c_form_governorship_governor_governor_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_governorship_governor_governor }
+	titles = { d_khasa d_limbuwan d_w20c_doti d_w20c_palpa d_w20c_tarai }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_governorship_governor_governor_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_governorship_governor_governor }
+	titles = { d_khasa d_limbuwan d_w20c_doti d_w20c_palpa d_w20c_tarai }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_governorship_governor_governor_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_governorship_governor_governor }
+	titles = { d_khasa d_limbuwan d_w20c_doti d_w20c_palpa d_w20c_tarai }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
 w20c_form_grand_duchy_governor_general_governor_general_duchy_ruler = {
 	type = character
 	gender = male
@@ -4836,6 +5156,46 @@ w20c_form_khanate_ilkhani_ilkhani_duchy_realm = {
 	priority = 600
 	realm_laws = { w20c_form_khanate_ilkhani_ilkhani }
 	titles = { d_nishapur d_w20c_bakhtiari d_w20c_qashqai }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_khanate_khan_begum_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_khanate_khan_begum }
+	titles = { c_turan }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_khanate_khan_begum_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_khanate_khan_begum }
+	titles = { c_turan }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_khanate_khan_begum_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_khanate_khan_begum }
+	titles = { c_turan }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -6797,7 +7157,7 @@ w20c_form_monthon_commissioner_commissioner_duchy_ruler = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_monthon_commissioner_commissioner }
-	titles = { d_MAL_langkasuka d_angkor d_angkor_borey d_haripunjaya d_lop_buri d_mukdahan d_sukhothai d_tun_sun d_w20c_korat d_w20c_nakhon_sawan d_w20c_patani d_w20c_phuket }
+	titles = { d_MAL_langkasuka d_angkor d_angkor_borey d_haripunjaya d_lop_buri d_mukdahan d_sukhothai d_tun_sun d_w20c_korat d_w20c_nakhon_sawan d_w20c_nakhon_si_thammarat d_w20c_patani d_w20c_phuket }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -6811,7 +7171,7 @@ w20c_form_monthon_commissioner_commissioner_duchy_lady = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_monthon_commissioner_commissioner }
-	titles = { d_MAL_langkasuka d_angkor d_angkor_borey d_haripunjaya d_lop_buri d_mukdahan d_sukhothai d_tun_sun d_w20c_korat d_w20c_nakhon_sawan d_w20c_patani d_w20c_phuket }
+	titles = { d_MAL_langkasuka d_angkor d_angkor_borey d_haripunjaya d_lop_buri d_mukdahan d_sukhothai d_tun_sun d_w20c_korat d_w20c_nakhon_sawan d_w20c_nakhon_si_thammarat d_w20c_patani d_w20c_phuket }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -6823,7 +7183,7 @@ w20c_form_monthon_commissioner_commissioner_duchy_realm = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_monthon_commissioner_commissioner }
-	titles = { d_MAL_langkasuka d_angkor d_angkor_borey d_haripunjaya d_lop_buri d_mukdahan d_sukhothai d_tun_sun d_w20c_korat d_w20c_nakhon_sawan d_w20c_patani d_w20c_phuket }
+	titles = { d_MAL_langkasuka d_angkor d_angkor_borey d_haripunjaya d_lop_buri d_mukdahan d_sukhothai d_tun_sun d_w20c_korat d_w20c_nakhon_sawan d_w20c_nakhon_si_thammarat d_w20c_patani d_w20c_phuket }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -7230,6 +7590,46 @@ w20c_form_penal_colony_military_governor_military_governor_duchy_realm = {
 	}
 }
 
+w20c_form_penal_settlement_chief_commissioner_chief_commissioner_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_penal_settlement_chief_commissioner_chief_commissioner }
+	titles = { d_handumans }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_penal_settlement_chief_commissioner_chief_commissioner_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_penal_settlement_chief_commissioner_chief_commissioner }
+	titles = { d_handumans }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_penal_settlement_chief_commissioner_chief_commissioner_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_penal_settlement_chief_commissioner_chief_commissioner }
+	titles = { d_handumans }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
 w20c_form_people_s_republic_chairman_chairwoman_empire_ruler = {
 	type = character
 	gender = male
@@ -7550,6 +7950,46 @@ w20c_form_prefecture_prefect_prefect_duchy_realm = {
 	}
 }
 
+w20c_form_presidency_governor_governor_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_presidency_governor_governor }
+	titles = { d_chola_nadu d_gauda d_sauvira }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_presidency_governor_governor_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_presidency_governor_governor }
+	titles = { d_chola_nadu d_gauda d_sauvira }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_presidency_governor_governor_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_presidency_governor_governor }
+	titles = { d_chola_nadu d_gauda d_sauvira }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
 w20c_form_prince_bishopric_prince_bishop_prince_bishop_duchy_ruler = {
 	type = character
 	gender = male
@@ -7790,6 +8230,46 @@ w20c_form_principality_lord_lord_county_realm = {
 	}
 }
 
+w20c_form_principality_maharaja_maharani_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_principality_maharaja_maharani }
+	titles = { d_w20c_kaski }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_principality_maharaja_maharani_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_principality_maharaja_maharani }
+	titles = { d_w20c_kaski }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_principality_maharaja_maharani_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_principality_maharaja_maharani }
+	titles = { d_w20c_kaski }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
 w20c_form_principality_prince_princess_kingdom_ruler = {
 	type = character
 	gender = male
@@ -7904,6 +8384,46 @@ w20c_form_principality_prince_princess_county_realm = {
 	priority = 600
 	realm_laws = { w20c_form_principality_prince_princess }
 	titles = { c_haripunjaya c_nan_asia c_prea_vihear }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_principality_raja_rani_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_principality_raja_rani }
+	titles = { d_purang }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_principality_raja_rani_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_principality_raja_rani }
+	titles = { d_purang }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_principality_raja_rani_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_principality_raja_rani }
+	titles = { d_purang }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -8277,7 +8797,7 @@ w20c_form_protectorate_governor_governor_duchy_ruler = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_protectorate_governor_governor }
-	titles = { d_eweland d_w20c_german_east_africa }
+	titles = { d_BOR_barune d_eweland d_w20c_german_east_africa }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -8291,7 +8811,7 @@ w20c_form_protectorate_governor_governor_duchy_lady = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_protectorate_governor_governor }
-	titles = { d_eweland d_w20c_german_east_africa }
+	titles = { d_BOR_barune d_eweland d_w20c_german_east_africa }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -8303,7 +8823,7 @@ w20c_form_protectorate_governor_governor_duchy_realm = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_protectorate_governor_governor }
-	titles = { d_eweland d_w20c_german_east_africa }
+	titles = { d_BOR_barune d_eweland d_w20c_german_east_africa }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -8430,6 +8950,86 @@ w20c_form_protectorate_lieutenant_governor_lieutenant_governor_duchy_realm = {
 	}
 }
 
+w20c_form_protectorate_maharaja_maharani_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_protectorate_maharaja_maharani }
+	titles = { d_paro }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_protectorate_maharaja_maharani_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_protectorate_maharaja_maharani }
+	titles = { d_paro }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_protectorate_maharaja_maharani_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_protectorate_maharaja_maharani }
+	titles = { d_paro }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_protectorate_maharaja_maharani_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_protectorate_maharaja_maharani }
+	titles = { c_chungthang }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_protectorate_maharaja_maharani_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_protectorate_maharaja_maharani }
+	titles = { c_chungthang }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_protectorate_maharaja_maharani_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_protectorate_maharaja_maharani }
+	titles = { c_chungthang }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
 w20c_form_protectorate_resident_superior_resident_superior_duchy_ruler = {
 	type = character
 	gender = male
@@ -8544,6 +9144,46 @@ w20c_form_province_chairman_chairwoman_duchy_realm = {
 	priority = 600
 	realm_laws = { w20c_form_province_chairman_chairwoman }
 	titles = { d_BAL_parhae d_LIAO_zhongjing d_SW_dashiweiguo d_chengde d_chenxu d_gansu d_guiguan d_huainan d_hunan d_jiangxi d_luodian d_qiongguan d_shuofang d_tiande d_xuanshe d_yanyun_yuyi d_yongxing d_yuncao d_zhedong }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_province_chief_commissioner_chief_commissioner_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_province_chief_commissioner_chief_commissioner }
+	titles = { d_daksina_kosala d_para_lauhitya d_w20c_nwfp }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_province_chief_commissioner_chief_commissioner_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_province_chief_commissioner_chief_commissioner }
+	titles = { d_daksina_kosala d_para_lauhitya d_w20c_nwfp }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_province_chief_commissioner_chief_commissioner_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_province_chief_commissioner_chief_commissioner }
+	titles = { d_daksina_kosala d_para_lauhitya d_w20c_nwfp }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -8757,7 +9397,7 @@ w20c_form_province_governor_governor_duchy_ruler = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_province_governor_governor }
-	titles = { d_BAL_southern_balhae d_JAV_taruma d_PHI_ilocana d_PHI_sandao d_alwa d_baqlin d_bargujin_tukum d_bazin d_brabant d_bukgye d_chenxu d_chungju d_darfur d_donggye d_finland d_flanders d_fufang d_giemajohka d_guiguan d_gyeongju d_gyoju d_haeju d_hedong d_hesse d_jeonju d_jiangdong d_jiangxi d_jinju d_karelia d_kolobrzeg d_kordofan d_lausitz d_liege d_lower_lorraine d_lower_silesia d_luodian d_makuria d_naju d_nobatia d_pohjanmaa d_pomerelia d_pommerania d_prussia d_savo d_sennar d_shamir d_upper_silesia d_w20c_belgian_limburg d_w20c_belgian_luxembourg d_w20c_darfur_north d_w20c_darfur_south d_w20c_east_flanders d_w20c_east_java d_w20c_hainaut d_w20c_hanover d_w20c_mikkeli d_w20c_mindoro d_w20c_namur d_w20c_prussian_saxony d_w20c_sada d_w20c_schleswig_holstein d_w20c_south_chungchong d_w20c_turku d_w20c_westphalia d_w20c_white_nile d_wielkopolska d_wuxi d_xuanshe d_yukju d_zhedong d_ziqing }
+	titles = { d_BAL_southern_balhae d_JAV_taruma d_PHI_ilocana d_PHI_sandao d_alwa d_badakhshan d_balkh d_baqlin d_bargujin_tukum d_bazin d_brabant d_bukgye d_chenxu d_chungju d_darfur d_donggye d_finland d_flanders d_fufang d_gandhara d_giemajohka d_guiguan d_gyeongju d_gyoju d_haeju d_hedong d_herat d_hesse d_jeonju d_jiangdong d_jiangxi d_jinju d_kanyakubja d_karelia d_kolobrzeg d_kordofan d_lahore d_lausitz d_liege d_lower_lorraine d_lower_silesia d_luodian d_makuria d_merv d_naju d_nobatia d_pagan d_para_lauhitya d_pohjanmaa d_pomerelia d_pommerania d_prussia d_savo d_sennar d_shamir d_sistan d_tosali d_upper_silesia d_vidharba d_w20c_belgian_limburg d_w20c_belgian_luxembourg d_w20c_darfur_north d_w20c_darfur_south d_w20c_east_flanders d_w20c_east_java d_w20c_hainaut d_w20c_hanover d_w20c_mikkeli d_w20c_mindoro d_w20c_namur d_w20c_prussian_saxony d_w20c_sada d_w20c_schleswig_holstein d_w20c_south_chungchong d_w20c_turku d_w20c_westphalia d_w20c_white_nile d_wielkopolska d_wuxi d_xuanshe d_yukju d_zabulistan d_zhedong d_ziqing }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -8771,7 +9411,7 @@ w20c_form_province_governor_governor_duchy_lady = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_province_governor_governor }
-	titles = { d_BAL_southern_balhae d_JAV_taruma d_PHI_ilocana d_PHI_sandao d_alwa d_baqlin d_bargujin_tukum d_bazin d_brabant d_bukgye d_chenxu d_chungju d_darfur d_donggye d_finland d_flanders d_fufang d_giemajohka d_guiguan d_gyeongju d_gyoju d_haeju d_hedong d_hesse d_jeonju d_jiangdong d_jiangxi d_jinju d_karelia d_kolobrzeg d_kordofan d_lausitz d_liege d_lower_lorraine d_lower_silesia d_luodian d_makuria d_naju d_nobatia d_pohjanmaa d_pomerelia d_pommerania d_prussia d_savo d_sennar d_shamir d_upper_silesia d_w20c_belgian_limburg d_w20c_belgian_luxembourg d_w20c_darfur_north d_w20c_darfur_south d_w20c_east_flanders d_w20c_east_java d_w20c_hainaut d_w20c_hanover d_w20c_mikkeli d_w20c_mindoro d_w20c_namur d_w20c_prussian_saxony d_w20c_sada d_w20c_schleswig_holstein d_w20c_south_chungchong d_w20c_turku d_w20c_westphalia d_w20c_white_nile d_wielkopolska d_wuxi d_xuanshe d_yukju d_zhedong d_ziqing }
+	titles = { d_BAL_southern_balhae d_JAV_taruma d_PHI_ilocana d_PHI_sandao d_alwa d_badakhshan d_balkh d_baqlin d_bargujin_tukum d_bazin d_brabant d_bukgye d_chenxu d_chungju d_darfur d_donggye d_finland d_flanders d_fufang d_gandhara d_giemajohka d_guiguan d_gyeongju d_gyoju d_haeju d_hedong d_herat d_hesse d_jeonju d_jiangdong d_jiangxi d_jinju d_kanyakubja d_karelia d_kolobrzeg d_kordofan d_lahore d_lausitz d_liege d_lower_lorraine d_lower_silesia d_luodian d_makuria d_merv d_naju d_nobatia d_pagan d_para_lauhitya d_pohjanmaa d_pomerelia d_pommerania d_prussia d_savo d_sennar d_shamir d_sistan d_tosali d_upper_silesia d_vidharba d_w20c_belgian_limburg d_w20c_belgian_luxembourg d_w20c_darfur_north d_w20c_darfur_south d_w20c_east_flanders d_w20c_east_java d_w20c_hainaut d_w20c_hanover d_w20c_mikkeli d_w20c_mindoro d_w20c_namur d_w20c_prussian_saxony d_w20c_sada d_w20c_schleswig_holstein d_w20c_south_chungchong d_w20c_turku d_w20c_westphalia d_w20c_white_nile d_wielkopolska d_wuxi d_xuanshe d_yukju d_zabulistan d_zhedong d_ziqing }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -8783,7 +9423,7 @@ w20c_form_province_governor_governor_duchy_realm = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_province_governor_governor }
-	titles = { d_BAL_southern_balhae d_JAV_taruma d_PHI_ilocana d_PHI_sandao d_alwa d_baqlin d_bargujin_tukum d_bazin d_brabant d_bukgye d_chenxu d_chungju d_darfur d_donggye d_finland d_flanders d_fufang d_giemajohka d_guiguan d_gyeongju d_gyoju d_haeju d_hedong d_hesse d_jeonju d_jiangdong d_jiangxi d_jinju d_karelia d_kolobrzeg d_kordofan d_lausitz d_liege d_lower_lorraine d_lower_silesia d_luodian d_makuria d_naju d_nobatia d_pohjanmaa d_pomerelia d_pommerania d_prussia d_savo d_sennar d_shamir d_upper_silesia d_w20c_belgian_limburg d_w20c_belgian_luxembourg d_w20c_darfur_north d_w20c_darfur_south d_w20c_east_flanders d_w20c_east_java d_w20c_hainaut d_w20c_hanover d_w20c_mikkeli d_w20c_mindoro d_w20c_namur d_w20c_prussian_saxony d_w20c_sada d_w20c_schleswig_holstein d_w20c_south_chungchong d_w20c_turku d_w20c_westphalia d_w20c_white_nile d_wielkopolska d_wuxi d_xuanshe d_yukju d_zhedong d_ziqing }
+	titles = { d_BAL_southern_balhae d_JAV_taruma d_PHI_ilocana d_PHI_sandao d_alwa d_badakhshan d_balkh d_baqlin d_bargujin_tukum d_bazin d_brabant d_bukgye d_chenxu d_chungju d_darfur d_donggye d_finland d_flanders d_fufang d_gandhara d_giemajohka d_guiguan d_gyeongju d_gyoju d_haeju d_hedong d_herat d_hesse d_jeonju d_jiangdong d_jiangxi d_jinju d_kanyakubja d_karelia d_kolobrzeg d_kordofan d_lahore d_lausitz d_liege d_lower_lorraine d_lower_silesia d_luodian d_makuria d_merv d_naju d_nobatia d_pagan d_para_lauhitya d_pohjanmaa d_pomerelia d_pommerania d_prussia d_savo d_sennar d_shamir d_sistan d_tosali d_upper_silesia d_vidharba d_w20c_belgian_limburg d_w20c_belgian_luxembourg d_w20c_darfur_north d_w20c_darfur_south d_w20c_east_flanders d_w20c_east_java d_w20c_hainaut d_w20c_hanover d_w20c_mikkeli d_w20c_mindoro d_w20c_namur d_w20c_prussian_saxony d_w20c_sada d_w20c_schleswig_holstein d_w20c_south_chungchong d_w20c_turku d_w20c_westphalia d_w20c_white_nile d_wielkopolska d_wuxi d_xuanshe d_yukju d_zabulistan d_zhedong d_ziqing }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -8864,6 +9504,46 @@ w20c_form_province_head_of_province_head_of_province_duchy_realm = {
 	priority = 600
 	realm_laws = { w20c_form_province_head_of_province_head_of_province }
 	titles = { d_transcaspiana }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_province_lieutenant_governor_lieutenant_governor_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_province_lieutenant_governor_lieutenant_governor }
+	titles = { d_jharkand d_kanyakubja d_lahore d_pagan }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_province_lieutenant_governor_lieutenant_governor_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_province_lieutenant_governor_lieutenant_governor }
+	titles = { d_jharkand d_kanyakubja d_lahore d_pagan }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_province_lieutenant_governor_lieutenant_governor_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_province_lieutenant_governor_lieutenant_governor }
+	titles = { d_jharkand d_kanyakubja d_lahore d_pagan }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -9230,6 +9910,46 @@ w20c_form_province_wali_wali_duchy_realm = {
 	}
 }
 
+w20c_form_raj_rajah_ranee_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_raj_rajah_ranee }
+	titles = { d_BOR_santubong }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_raj_rajah_ranee_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_raj_rajah_ranee }
+	titles = { d_BOR_santubong }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_raj_rajah_ranee_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_raj_rajah_ranee }
+	titles = { d_BOR_santubong }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
 w20c_form_red_base_party_secretary_party_secretary_duchy_ruler = {
 	type = character
 	gender = male
@@ -9304,6 +10024,46 @@ w20c_form_regency_bey_bey_duchy_realm = {
 	priority = 600
 	realm_laws = { w20c_form_regency_bey_bey }
 	titles = { d_gabes }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_regency_deb_raja_deb_raja_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_regency_deb_raja_deb_raja }
+	titles = { c_punakha }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_regency_deb_raja_deb_raja_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_regency_deb_raja_deb_raja }
+	titles = { c_punakha }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_regency_deb_raja_deb_raja_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_regency_deb_raja_deb_raja }
+	titles = { c_punakha }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -10818,6 +11578,86 @@ w20c_form_state_governor_governor_duchy_realm = {
 	}
 }
 
+w20c_form_state_jam_sahib_maharani_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_jam_sahib_maharani }
+	titles = { d_w20c_nawanagar }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_jam_sahib_maharani_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_jam_sahib_maharani }
+	titles = { d_w20c_nawanagar }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_jam_sahib_maharani_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_jam_sahib_maharani }
+	titles = { d_w20c_nawanagar }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_jam_sahib_maharani_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_jam_sahib_maharani }
+	titles = { c_dvaraka }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_jam_sahib_maharani_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_jam_sahib_maharani }
+	titles = { c_dvaraka }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_jam_sahib_maharani_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_jam_sahib_maharani }
+	titles = { c_dvaraka }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
 w20c_form_state_maharaja_maharani_kingdom_ruler = {
 	type = character
 	gender = male
@@ -10852,6 +11692,606 @@ w20c_form_state_maharaja_maharani_kingdom_realm = {
 	priority = 600
 	realm_laws = { w20c_form_state_maharaja_maharani }
 	titles = { k_karnata k_kashmir }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharaja_maharani_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharaja_maharani }
+	titles = { d_ajmer d_dadhipadra d_gurjara_mandala d_haritanaka d_jangladesh d_jejakabhukti d_lata d_maru d_mathura d_ratanpur d_w20c_bhavnagar d_w20c_gwalior d_w20c_morvi d_w20c_travancore }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharaja_maharani_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharaja_maharani }
+	titles = { d_ajmer d_dadhipadra d_gurjara_mandala d_haritanaka d_jangladesh d_jejakabhukti d_lata d_maru d_mathura d_ratanpur d_w20c_bhavnagar d_w20c_gwalior d_w20c_morvi d_w20c_travancore }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharaja_maharani_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharaja_maharani }
+	titles = { d_ajmer d_dadhipadra d_gurjara_mandala d_haritanaka d_jangladesh d_jejakabhukti d_lata d_maru d_mathura d_ratanpur d_w20c_bhavnagar d_w20c_gwalior d_w20c_morvi d_w20c_travancore }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharaja_maharani_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_maharaja_maharani }
+	titles = { c_kamatapur c_karmanta c_khijjingakota c_kolhapur c_manipur c_tribandapura }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharaja_maharani_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_maharaja_maharani }
+	titles = { c_kamatapur c_karmanta c_khijjingakota c_kolhapur c_manipur c_tribandapura }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharaja_maharani_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_maharaja_maharani }
+	titles = { c_kamatapur c_karmanta c_khijjingakota c_kolhapur c_manipur c_tribandapura }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharaja_rani_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharaja_rani }
+	titles = { d_chera_nadu }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharaja_rani_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharaja_rani }
+	titles = { d_chera_nadu }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharaja_rani_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharaja_rani }
+	titles = { d_chera_nadu }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharana_maharani_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharana_maharani }
+	titles = { d_medapata }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharana_maharani_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharana_maharani }
+	titles = { d_medapata }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharana_maharani_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharana_maharani }
+	titles = { d_medapata }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharao_maharani_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharao_maharani }
+	titles = { d_anartta d_w20c_kotah d_w20c_sirohi }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharao_maharani_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharao_maharani }
+	titles = { d_anartta d_w20c_kotah d_w20c_sirohi }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharao_maharani_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharao_maharani }
+	titles = { d_anartta d_w20c_kotah d_w20c_sirohi }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharao_maharani_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_maharao_maharani }
+	titles = { c_kutch }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharao_maharani_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_maharao_maharani }
+	titles = { c_kutch }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharao_maharani_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_maharao_maharani }
+	titles = { c_kutch }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharawal_maharani_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharawal_maharani }
+	titles = { d_stravani }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharawal_maharani_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharawal_maharani }
+	titles = { d_stravani }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_maharawal_maharani_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_maharawal_maharani }
+	titles = { d_stravani }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mehtar_begum_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_mehtar_begum }
+	titles = { d_kabul }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mehtar_begum_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_mehtar_begum }
+	titles = { d_kabul }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mehtar_begum_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_mehtar_begum }
+	titles = { d_kabul }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mehtar_begum_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_mehtar_begum }
+	titles = { c_chitral }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mehtar_begum_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_mehtar_begum }
+	titles = { c_chitral }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mehtar_begum_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_mehtar_begum }
+	titles = { c_chitral }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mir_begum_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_mir_begum }
+	titles = { d_bhakkar }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mir_begum_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_mir_begum }
+	titles = { d_bhakkar }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mir_begum_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_mir_begum }
+	titles = { d_bhakkar }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mir_begum_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_mir_begum }
+	titles = { c_aror }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mir_begum_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_mir_begum }
+	titles = { c_aror }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mir_begum_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_mir_begum }
+	titles = { c_aror }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mir_rani_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_mir_rani }
+	titles = { d_pamir }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mir_rani_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_mir_rani }
+	titles = { d_pamir }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_mir_rani_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_mir_rani }
+	titles = { d_pamir }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_nawab_begum_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_nawab_begum }
+	titles = { d_akara_dasarna d_multan d_saurashtra }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_nawab_begum_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_nawab_begum }
+	titles = { d_akara_dasarna d_multan d_saurashtra }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_nawab_begum_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_nawab_begum }
+	titles = { d_akara_dasarna d_multan d_saurashtra }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_nawab_begum_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_nawab_begum }
+	titles = { c_bhumilka c_uch }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_nawab_begum_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_nawab_begum }
+	titles = { c_bhumilka c_uch }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_nawab_begum_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_nawab_begum }
+	titles = { c_bhumilka c_uch }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_nizam_begum_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_nizam_begum }
+	titles = { d_warangal }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_nizam_begum_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_nizam_begum }
+	titles = { d_warangal }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_nizam_begum_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_nizam_begum }
+	titles = { d_warangal }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -10972,6 +12412,206 @@ w20c_form_state_prime_minister_prime_minister_duchy_realm = {
 	priority = 600
 	realm_laws = { w20c_form_state_prime_minister_prime_minister }
 	titles = { d_thuringia }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_raja_maharani_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_raja_maharani }
+	titles = { c_karmanta c_khijjingakota c_manipur }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_raja_maharani_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_raja_maharani }
+	titles = { c_karmanta c_khijjingakota c_manipur }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_raja_maharani_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_raja_maharani }
+	titles = { c_karmanta c_khijjingakota c_manipur }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_raja_rani_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_raja_rani }
+	titles = { c_barasuru c_kerala }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_raja_rani_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_raja_rani }
+	titles = { c_barasuru c_kerala }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_raja_rani_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_raja_rani }
+	titles = { c_barasuru c_kerala }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_rana_rani_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_rana_rani }
+	titles = { d_anupa }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_rana_rani_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_rana_rani }
+	titles = { d_anupa }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_rana_rani_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_state_rana_rani }
+	titles = { d_anupa }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_sawbwa_mahadevi_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_sawbwa_mahadevi }
+	titles = { c_moeng_laem c_nyaungshwe }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_sawbwa_mahadevi_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_sawbwa_mahadevi }
+	titles = { c_moeng_laem c_nyaungshwe }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_sawbwa_mahadevi_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_sawbwa_mahadevi }
+	titles = { c_moeng_laem c_nyaungshwe }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_thakore_sahib_maharani_county_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_thakore_sahib_maharani }
+	titles = { c_dhamalpur c_valabhi }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_thakore_sahib_maharani_county_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_thakore_sahib_maharani }
+	titles = { c_dhamalpur c_valabhi }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_state_thakore_sahib_maharani_county_realm = {
+	type = title
+	tier = county
+	priority = 600
+	realm_laws = { w20c_form_state_thakore_sahib_maharani }
+	titles = { c_dhamalpur c_valabhi }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -11206,6 +12846,46 @@ w20c_form_sultanate_raja_rani_county_realm = {
 	}
 }
 
+w20c_form_sultanate_sultan_raja_perempuan_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_sultanate_sultan_raja_perempuan }
+	titles = { d_w20c_kelantan }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_sultanate_sultan_raja_perempuan_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_sultanate_sultan_raja_perempuan }
+	titles = { d_w20c_kelantan }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_sultanate_sultan_raja_perempuan_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_sultanate_sultan_raja_perempuan }
+	titles = { d_w20c_kelantan }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
 w20c_form_sultanate_sultan_sultana_kingdom_ruler = {
 	type = character
 	gender = male
@@ -11253,7 +12933,7 @@ w20c_form_sultanate_sultan_sultana_duchy_ruler = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_sultanate_sultan_sultana }
-	titles = { d_MAL_pahang d_PHI_maguindanao d_SUM_riau d_mora d_oman d_sanaag d_socotra d_w20c_asahan d_w20c_deli d_w20c_indragiri d_w20c_kedah d_w20c_lower_aulaqi d_w20c_mandara d_w20c_obbia d_w20c_quaiti d_w20c_sokoto d_w20c_yogyakarta d_wadai d_west_ajuraan d_west_darfur d_zanzibar }
+	titles = { d_PHI_maguindanao d_SUM_riau d_chera_nadu d_mora d_oman d_sanaag d_socotra d_w20c_asahan d_w20c_deli d_w20c_indragiri d_w20c_kedah d_w20c_lower_aulaqi d_w20c_maldives d_w20c_mandara d_w20c_obbia d_w20c_quaiti d_w20c_riau_lingga d_w20c_sokoto d_w20c_yogyakarta d_wadai d_west_ajuraan d_west_darfur d_zanzibar }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -11267,7 +12947,7 @@ w20c_form_sultanate_sultan_sultana_duchy_lady = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_sultanate_sultan_sultana }
-	titles = { d_MAL_pahang d_PHI_maguindanao d_SUM_riau d_mora d_oman d_sanaag d_socotra d_w20c_asahan d_w20c_deli d_w20c_indragiri d_w20c_kedah d_w20c_lower_aulaqi d_w20c_mandara d_w20c_obbia d_w20c_quaiti d_w20c_sokoto d_w20c_yogyakarta d_wadai d_west_ajuraan d_west_darfur d_zanzibar }
+	titles = { d_PHI_maguindanao d_SUM_riau d_chera_nadu d_mora d_oman d_sanaag d_socotra d_w20c_asahan d_w20c_deli d_w20c_indragiri d_w20c_kedah d_w20c_lower_aulaqi d_w20c_maldives d_w20c_mandara d_w20c_obbia d_w20c_quaiti d_w20c_riau_lingga d_w20c_sokoto d_w20c_yogyakarta d_wadai d_west_ajuraan d_west_darfur d_zanzibar }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -11279,7 +12959,7 @@ w20c_form_sultanate_sultan_sultana_duchy_realm = {
 	tier = duchy
 	priority = 600
 	realm_laws = { w20c_form_sultanate_sultan_sultana }
-	titles = { d_MAL_pahang d_PHI_maguindanao d_SUM_riau d_mora d_oman d_sanaag d_socotra d_w20c_asahan d_w20c_deli d_w20c_indragiri d_w20c_kedah d_w20c_lower_aulaqi d_w20c_mandara d_w20c_obbia d_w20c_quaiti d_w20c_sokoto d_w20c_yogyakarta d_wadai d_west_ajuraan d_west_darfur d_zanzibar }
+	titles = { d_PHI_maguindanao d_SUM_riau d_chera_nadu d_mora d_oman d_sanaag d_socotra d_w20c_asahan d_w20c_deli d_w20c_indragiri d_w20c_kedah d_w20c_lower_aulaqi d_w20c_maldives d_w20c_mandara d_w20c_obbia d_w20c_quaiti d_w20c_riau_lingga d_w20c_sokoto d_w20c_yogyakarta d_wadai d_west_ajuraan d_west_darfur d_zanzibar }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -11320,6 +13000,86 @@ w20c_form_sultanate_sultan_sultana_county_realm = {
 	priority = 600
 	realm_laws = { w20c_form_sultanate_sultan_sultana }
 	titles = { c_BOR_martapura c_BOR_sambas c_IDO_lombok_and_sumbawa c_PHI_sulu c_dar_sila c_fitri }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_sultanate_sultan_sultanah_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_sultanate_sultan_sultanah }
+	titles = { d_MAL_langkasuka d_w20c_johor }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_sultanate_sultan_sultanah_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_sultanate_sultan_sultanah }
+	titles = { d_MAL_langkasuka d_w20c_johor }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_sultanate_sultan_sultanah_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_sultanate_sultan_sultanah }
+	titles = { d_MAL_langkasuka d_w20c_johor }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_sultanate_sultan_tengku_ampuan_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_sultanate_sultan_tengku_ampuan }
+	titles = { d_MAL_pahang }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_sultanate_sultan_tengku_ampuan_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_sultanate_sultan_tengku_ampuan }
+	titles = { d_MAL_pahang }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_sultanate_sultan_tengku_ampuan_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_sultanate_sultan_tengku_ampuan }
+	titles = { d_MAL_pahang }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -11973,7 +13733,7 @@ w20c_form_viceroyalty_viceroy_vicereine_kingdom_ruler = {
 	tier = kingdom
 	priority = 600
 	realm_laws = { w20c_form_viceroyalty_viceroy_vicereine }
-	titles = { k_dali k_dongchuan k_fujian k_guannei k_jiangxi k_lingnan k_shannan }
+	titles = { k_bengal k_dali k_dongchuan k_fujian k_guannei k_jiangxi k_lingnan k_shannan }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -11987,7 +13747,7 @@ w20c_form_viceroyalty_viceroy_vicereine_kingdom_lady = {
 	tier = kingdom
 	priority = 600
 	realm_laws = { w20c_form_viceroyalty_viceroy_vicereine }
-	titles = { k_dali k_dongchuan k_fujian k_guannei k_jiangxi k_lingnan k_shannan }
+	titles = { k_bengal k_dali k_dongchuan k_fujian k_guannei k_jiangxi k_lingnan k_shannan }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
@@ -11999,7 +13759,7 @@ w20c_form_viceroyalty_viceroy_vicereine_kingdom_realm = {
 	tier = kingdom
 	priority = 600
 	realm_laws = { w20c_form_viceroyalty_viceroy_vicereine }
-	titles = { k_dali k_dongchuan k_fujian k_guannei k_jiangxi k_lingnan k_shannan }
+	titles = { k_bengal k_dali k_dongchuan k_fujian k_guannei k_jiangxi k_lingnan k_shannan }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes
