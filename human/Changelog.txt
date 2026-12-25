@@ -4,7 +4,7 @@
 
 Real politicians win the elections
 - Every elected or appointed office has a long list of real people who held
-  it or could have held it, up to about 1960: about 870 people for 33
+  it or could have held it, up to about 1960: about 870 people for 32
   offices. About 640 of them are new to the mod.
 - A nameless man can win only when none of the real ones is left. Before,
   a courtier with some prestige could beat Albert Lebrun.
@@ -17,7 +17,16 @@ Real politicians win the elections
   two, the Philippines three or four, Palestine and Bavaria four, China five.
 - A man stands for one office only. Heinrich Held cannot lead Germany and
   Bavaria at once.
+- Bhutan in 1901 is no elected office any more. The rule stays in the house
+  of the Penlops.
+- Prince George of Crete founds his own branch of the family. If you play
+  him and he loses the office, you go on with that branch.
 - Realms.txt lists for every office who can win, with the real years.
+
+One build, one shortcut
+- 20th Century Wars in the releases folder opens CK3 at its main menu. Pick
+  the year and the character there. It always holds the newest version and
+  keeps settings and saved games. The direct starts are gone.
 
 0.1.37 — 24 December 2026
 

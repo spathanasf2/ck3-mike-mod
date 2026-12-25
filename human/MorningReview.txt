@@ -9,7 +9,7 @@ What changed since 0.1.37
 
 START HERE   •   New games in both years, no earlier saves needed
 
-Choose 0.1.38 - Choose a Character in releases\Compare. Use a new save name.
+Open 20th Century Wars in the releases folder and choose New Game. Use a new save name.
 
 1   Who follows?
     Play Loubet or Doumergue, open the election page and look at the
@@ -21,7 +21,10 @@ Choose 0.1.38 - Choose a Character in releases\Compare. Use a new save name.
 
 What we checked
 
-@@RESULTS@@
+All 49 CK3 checks passed. In 45 quick years from 1901 and 26 from 1929 a real
+person held every office. In eight years played by the computer from each
+start, all 57 changes of office went to real people. Nobody has looked at
+this version on the screen yet. PlaytestResults.txt has the details.
 
 Earlier checkpoint
 0.1.37   •   Real provinces, successions, alliances and capitals.
@@ -39,7 +42,7 @@ What changed since 0.1.36
 
 START HERE   •   New games in both years, no earlier saves needed
 
-Choose 0.1.38 - Choose a Character in releases\Compare. Use a new save name.
+Open 20th Century Wars in the releases folder and choose New Game. Use a new save name.
 Realms.txt lists every state with its provinces, heirs and alliances.
 
 1   Do the presidents work?
@@ -89,7 +92,7 @@ What changed since 0.1.35
 
 START HERE   •   New games in both years, no earlier saves needed
 
-Choose 0.1.38 - Choose a Character in releases\Compare. Use a new save name.
+Open 20th Century Wars in the releases folder and choose New Game. Use a new save name.
 Rulers.txt lists every family rating, every newcomer and every state name.
 
 1   Do the families read well?
@@ -133,7 +136,7 @@ What changed since 0.1.33
 
 START HERE   •   New games in both years, no earlier saves needed
 
-Choose 0.1.38 - Choose a Character in releases\Compare. Use a new save name.
+Open 20th Century Wars in the releases folder and choose New Game. Use a new save name.
 
 1   Does the map look right?
     Open 1901, then 1929, in the realms map mode. Look first at the part of

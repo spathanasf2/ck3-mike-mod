@@ -5,7 +5,7 @@ import re
 import shutil
 import unittest
 
-from tools import bookmarks, government, premier, westminster
+from tools import bookmarks, government, play, premier, westminster
 from tools.build import MOD, PEOPLE
 from tools import westminster_portraits as portraits
 from tools.script import blocks, read, scalar
@@ -27,9 +27,10 @@ class WestminsterStartTests(unittest.TestCase):
         self.assertNotRegex(self.page, r"character_design_type|target_title")
         self.assertEqual(len(bookmarks._cards(self.pages["bm_w20c_1929_europe_09"])), 4)
         self.assertFalse((MOD / "gui/frontend_bookmarks.gui").exists())
-        launch = read(MOD.parents[1] / "tools/New-PlaytestShortcuts.ps1")
-        self.assertEqual(launch.count("-bookmark=" + bookmarks.WESTMINSTER + " "), 3)
-        self.assertRegex(launch, r'(?m)Choose a Character\.lnk" = \$common$')
+        # One shortcut, straight to the main menu. The player picks the year and the character.
+        words = play.arguments(play.PROFILE)
+        self.assertNotRegex(words, r"-(bookmark|play|skip|continuelastsave)")
+        self.assertIn(str(play.PROFILE), words)
 
     def test_each_career_has_a_history_family_and_first_move(self):
         names = {person: scalar(body, "name") for path in PEOPLE

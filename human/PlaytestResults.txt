@@ -1,5 +1,28 @@
 ﻿THE WARS OF THE 20TH CENTURY  |  0.1.38  |  25 December 2026
-@@RESULTS@@
+All 49 CK3 checks in the project README passed on this build. Each ran in
+its own disposable campaign without graphics. All 250 unit tests pass.
+
+A quick test held every election for 45 years from 1901 and for 26 years
+from 1929. A real person held every office in every year: 225 of 225 and
+702 of 702 yearly readings.
+
+We let the computer play eight years from each start. All 57 changes of
+office went to real people. Fallières won France in 1906 and Lebrun in 1931,
+Taft and later Leonard Wood ran the Philippines, Barclay led Liberia, and
+Beneš followed Masaryk in 1934. It is not a script: Germany elected Otto
+Braun and then Hugo Eckener.
+
+We played every throne and elected office on both dates and let the ruler
+die. The campaign goes on everywhere except for the Dalai Lama, because
+nobody inherits from him, and for King Alexander of Servia in this quick
+test. It changes players faster than the electors can vote. Played from the
+start in 0.1.37, the Servian campaign went on.
+
+Bhutan in 1901 has no election any more. The crown stays in the house of the
+Penlops. Prince George of Crete founds his own branch of the family, so his
+player goes on when he loses the office.
+
+Nobody has looked at this version on the screen yet.
 
 Previous checkpoint
 THE WARS OF THE 20TH CENTURY  |  0.1.37  |  24 December 2026
