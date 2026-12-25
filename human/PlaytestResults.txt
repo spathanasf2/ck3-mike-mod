@@ -1,5 +1,16 @@
 ﻿THE WARS OF THE 20TH CENTURY  |  0.1.35  |  24 December 2026
-@@RESULTS@@
+All 49 CK3 checks in the project README passed on this build. Each ran in
+its own disposable campaign without graphics.
+
+We also looked at the game itself in a window, on both starts. The British
+regions now read The Midlands, Southern England, The Home Counties and so
+on. Nepal no longer looks like Tibet, Romania no longer looks like
+Austria-Hungary and Turkey stands apart from British Iraq. Screenshots are
+in human/maps.
+
+Not checked: clicking through windows, closing Westminster with Escape,
+and saving and reloading a campaign played by hand. The fix for fathers'
+names after rulers was checked in the files and not on screen.
 
 Previous checkpoint
 THE WARS OF THE 20TH CENTURY  |  0.1.34  |  24 December 2026
