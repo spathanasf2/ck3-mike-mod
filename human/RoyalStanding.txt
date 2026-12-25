@@ -44,7 +44,9 @@ crowns of Denmark, Norway and Greece, Romanov, Ottoman and others. Houses of
 one dynasty share splendor, renown and legacies.
 
 Queen Victoria is of the House of Hanover. Her children belong to
-Saxe-Coburg and Gotha, and the family becomes Windsor on 17 July 1917.
+Saxe-Coburg and Gotha, and the family becomes Windsor on 17 July 1917. All
+three sit in the Wettin dynasty. By blood Hanover is a Welf house, but CK3
+ends a player's game when the heir is of another dynasty.
 Hohenberg, Brasov, Paley and Mountbatten are branches with their own house.
 
 Legacies at the start

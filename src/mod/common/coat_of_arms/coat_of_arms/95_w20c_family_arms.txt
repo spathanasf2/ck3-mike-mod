@@ -28,7 +28,6 @@ house_w20c_oldenburg = 224
 house_w20c_hohenlohe_waldenburg = 7138
 house_w20c_habsburg_tuscany = 664
 house_w20c_mecklenburg_schwerin = 101893
-house_w20c_hanover_british = 803
 house_w20c_map_qungrat = 1041000
 house_w20c_map_al_habili = 576
 house_w20c_glucksburg = 224

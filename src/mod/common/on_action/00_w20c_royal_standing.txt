@@ -14,8 +14,7 @@ w20c_royal_standing = {
 		set_global_variable = w20c_royal_standing_applied
 		if = {
 			limit = { game_start_date = 1901.1.1 }
-			dynasty:803 ?= { add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 add_dynasty_perk = kin_legacy_3 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Welf (Queen Victoria's birth house)
-			dynasty:1054 ?= { add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Wettin (Britain, Belgium, Bulgaria, Saxony)
+			dynasty:1054 ?= { add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 add_dynasty_perk = kin_legacy_3 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Wettin (Britain, Belgium, Bulgaria, Saxony)
 			dynasty:224 ?= { add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 add_dynasty_perk = kin_legacy_3 w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Oldenburg (Denmark, Norway, Greece)
 			dynasty:1300011004 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Bernadotte
 			dynasty:12476 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = warfare_legacy_3 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 8 RENOWN = 400 FAMILY_PRESTIGE = 400 } } # Hohenzollern (Prussia and Romania)
@@ -299,7 +298,7 @@ w20c_royal_standing = {
 		}
 		else_if = {
 			limit = { game_start_date = 1929.1.1 }
-			dynasty:1054 ?= { add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 add_dynasty_perk = glory_legacy_3 add_dynasty_perk = kin_legacy_1 add_dynasty_perk = law_legacy_1 w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # Wettin (Britain, Belgium, Bulgaria, Saxony)
+			dynasty:1054 ?= { add_dynasty_perk = glory_legacy_1 add_dynasty_perk = glory_legacy_2 add_dynasty_perk = glory_legacy_3 add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 add_dynasty_perk = kin_legacy_3 w20c_royal_family = { SPLENDOR = 9 RENOWN = 450 FAMILY_PRESTIGE = 450 } } # Wettin (Britain, Belgium, Bulgaria, Saxony)
 			dynasty:224 ?= { add_dynasty_perk = kin_legacy_1 add_dynasty_perk = kin_legacy_2 add_dynasty_perk = kin_legacy_3 w20c_royal_family = { SPLENDOR = 7 RENOWN = 350 FAMILY_PRESTIGE = 350 } } # Oldenburg (Denmark, Norway, Greece)
 			dynasty:1300011004 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = law_legacy_1 add_dynasty_perk = law_legacy_2 w20c_royal_family = { SPLENDOR = 6 RENOWN = 300 FAMILY_PRESTIGE = 300 } } # Bernadotte
 			dynasty:12476 ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = warfare_legacy_2 add_dynasty_perk = warfare_legacy_3 add_dynasty_perk = glory_legacy_1 w20c_royal_family = { SPLENDOR = 7 RENOWN = 140 FAMILY_PRESTIGE = 350 } } # Hohenzollern (Prussia and Romania)

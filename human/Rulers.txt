@@ -20,12 +20,9 @@ and they are easy to change in data/people/standing.csv.
 
 THE GREAT FAMILIES
 
-Welf (Queen Victoria's birth house)
-  1901: 8 (Kin 3, Glory 1)
-  The grandmother of Europe married nine children into its courts.
-
 Wettin (Britain, Belgium, Bulgaria, Saxony)
-  1901: 8 (Glory 2, Kin 1)   1929: 9 (Glory 3, Kin 1, Law 1)
+  1901: 8 (Glory 2, Kin 3)   1929: 9 (Glory 3, Kin 3)
+  Victoria, the grandmother of Europe, married nine children into its courts.
   Crowns from London to Sofia, and Windsor at the head of an empire by 1929.
 
 Oldenburg (Denmark, Norway, Greece)

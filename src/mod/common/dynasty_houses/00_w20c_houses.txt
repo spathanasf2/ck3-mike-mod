@@ -2065,7 +2065,7 @@ house_w20c_paley = {
 
 house_w20c_hanover_british = {
 	name = "house_w20c_hanover_british"
-	dynasty = 803
+	dynasty = 1054
 }
 
 house_w20c_westminster_04 = {

@@ -1,6 +1,5 @@
 dynasty,label,splendor_1901,renown_1901,legacies_1901,splendor_1929,renown_1929,legacies_1929,reason
-803,Welf (Queen Victoria's birth house),8,400,kin_legacy_1 kin_legacy_2 kin_legacy_3 glory_legacy_1,,,,The grandmother of Europe married nine children into its courts
-1054,"Wettin (Britain, Belgium, Bulgaria, Saxony)",8,400,glory_legacy_1 glory_legacy_2 kin_legacy_1,9,450,glory_legacy_1 glory_legacy_2 glory_legacy_3 kin_legacy_1 law_legacy_1,"Crowns from London to Sofia, and Windsor at the head of an empire by 1929"
+1054,"Wettin (Britain, Belgium, Bulgaria, Saxony)",8,400,glory_legacy_1 glory_legacy_2 kin_legacy_1 kin_legacy_2 kin_legacy_3,9,450,glory_legacy_1 glory_legacy_2 glory_legacy_3 kin_legacy_1 kin_legacy_2 kin_legacy_3,"Victoria, the grandmother of Europe, married nine children into its courts. Crowns from London to Sofia, and Windsor at the head of an empire by 1929"
 224,"Oldenburg (Denmark, Norway, Greece)",7,350,kin_legacy_1 kin_legacy_2 kin_legacy_3,7,350,kin_legacy_1 kin_legacy_2 kin_legacy_3,Christian IX was called the father-in-law of Europe
 1300011004,Bernadotte,5,250,warfare_legacy_1 law_legacy_1,6,300,warfare_legacy_1 law_legacy_1 law_legacy_2,"Founded by a marshal of France, then a century of peace and good government"
 12476,Hohenzollern (Prussia and Romania),8,400,warfare_legacy_1 warfare_legacy_2 warfare_legacy_3 glory_legacy_1,7,140,warfare_legacy_1 warfare_legacy_2 warfare_legacy_3 glory_legacy_1,Soldier kings. The Prussian line fell in 1918 and the Romanian line reigns on
