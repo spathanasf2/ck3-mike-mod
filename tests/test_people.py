@@ -51,8 +51,9 @@ class PeopleTests(unittest.TestCase):
             self.assertEqual((name, dynasty), (house[person]["name"], house[person]["dynasty"]))
 
     def test_newcomers_have_a_court_while_they_live(self):
+        office = {r["holder"] for r in realms.table("provinces.csv")}
         for r in self.fresh:
-            self.assertTrue(r["court_1901"] or r["court_1929"], r["key"])
+            self.assertTrue(r["court_1901"] or r["court_1929"] or r["id"] in office, r["key"])
             for y in people.YEARS:
                 if r[f"court_{y}"]:
                     self.assertTrue(people.day(r["birth"]) < (y, 1, 1) <= people.day(r["death"]), (r["key"], y))

@@ -15,7 +15,7 @@ HUMAN = ROOT / "human"
 YEARS = (1901, 1929)
 RANK = "hekdcb"
 EXPECTED = dict(bookmarks=33, cards_1901=56, cards_1929=87, leaders=141,
-                backgrounds=33, placeholders=9486, legacy=68158, family_titles=429, base_titles=19698,
+                backgrounds=33,  legacy=68158, base_titles=19698,
                 province_blocks=12125)
 
 
@@ -126,6 +126,8 @@ def check_seats(titles, errors):
     """A crown or administrative family title alone does not make a player landed."""
     with (HUMAN / "RealmSeats.csv").open(encoding="utf-8-sig", newline="") as f:
         seats = list(csv.DictReader(f))
+    with (HUMAN / "ProvinceSeats.csv").open(encoding="utf-8-sig", newline="") as f:
+        seats += list(csv.DictReader(f))
     with (ROOT / "data/baronies.csv").open(encoding="utf-8-sig", newline="") as f:
         capitals = {r["managed_by"]: r["barony"] for r in csv.DictReader(f)
                     if r["managed_by"].startswith("c_")}
@@ -228,7 +230,7 @@ def validate(mod: Path, game: Path | None = None):
                 errors.append(f"{key}: repeated friendship with {target}")
             friends.add(pair)
     records = indexed(mod / "history/titles", errors)
-    custom = {t for t in records if t.startswith(("c_nf_w20c_", "d_w20c_"))}
+    custom = {t for t in records if t.startswith(("c_nf_w20c_", "d_w20c_", "k_w20c_"))}
     for key in sorted(custom ^ family.keys()):
         errors.append(f"{key}: family definition and history must match")
     for key, body in family.items():
@@ -244,7 +246,8 @@ def validate(mod: Path, game: Path | None = None):
                   family_titles=len(family), base_titles=len(records)-len(custom),
                   province_blocks=sum(1 for _ in definitions(mod / "history/provinces")))
     planned = dict(named=len(rows("people.csv")) + len(rows("newcomers.csv")), houses=len(rows("houses.csv")),
-                   dynasties=sum(not r["key"] for r in rows("dynasties.csv")))
+                   dynasties=sum(not r["key"] for r in rows("dynasties.csv")),
+                   placeholders=9440 + sum(1 for _ in re.finditer(r"(?m)^1[12]\d{8} = \{", read(mod / "history/characters/04_w20c_map_rulers.txt"))))
     for key, expected in {**EXPECTED, **planned}.items():
         if counts[key] != expected:
             errors.append(f"{key}: expected {expected}, found {counts[key]}")

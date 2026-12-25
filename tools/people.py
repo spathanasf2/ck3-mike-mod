@@ -149,6 +149,17 @@ def standing(people):
     return "".join(out) + "\t}\n}\n"
 
 
+def offices(person, year, cache={}):
+    """What someone holds on a date, highest first."""
+    if not cache:
+        from .map_check import history
+        for t, d in history().items():
+            for y in YEARS:
+                if d[y]["holder"].startswith("13"):
+                    cache.setdefault((d[y]["holder"], y), []).append(t)
+    return sorted(cache.get((person, year), ()), key=lambda t: ("hekdcb".index(t[0]), t))
+
+
 def cards(text, people):
     """Keep the bookmark cards on the same house and splendor as history."""
     home, year = dynasty_of(), None
@@ -170,7 +181,11 @@ def cards(text, people):
             for when, later in sorted(dated.get(person, [])):
                 house = later if when <= (year, 1, 1) else house
             start = max(i for i, x in enumerate(out) if re.search(r"\bcharacter = \{", x))
+            office = offices(person, year)
             for i in range(start, len(out)):
+                title = re.search(r"\btitle = (\S+)", out[i])
+                if title and office and title[1] not in office:
+                    out[i] = out[i].replace(title[0], f"title = {office[0]}")
                 out[i] = re.sub(r"(dynasty_house = )\S+", rf"\g<1>{house}", out[i])
                 out[i] = re.sub(r"(dynasty_splendor_level = )\S+", rf"\g<1>{level.get((home[house], year), '1')}", out[i])
     return "".join(out)
@@ -219,6 +234,9 @@ def family_titles(people, names):
         for key, _ in blocks(read(path)):
             if key.startswith("c_nf_w20c_"):
                 person = people.get(held.get(key))
+                if not person and (number := re.fullmatch(r"c_nf_w20c_(1901|1929)_(\d+)", key)):
+                    # The head of this family has a province now. The title waits for his heirs.
+                    person = people.get(f"13{int(number[2]) + (200 if number[1] == '1929' else 0):08d}")
                 words[key] = names[person["house"] if person else key.replace("c_nf_", "house_", 1)] + " Family"
                 words[f"{key}_article"] = "$DEFAULT_TITLE_NAME_ARTICLE$"
     return words

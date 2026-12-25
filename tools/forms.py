@@ -12,7 +12,7 @@ GROUP = "common/law_groups/04_w20c_state_forms.txt"
 WORDS = "common/flavorization/w20c_state_forms.txt"
 EFFECT = "common/scripted_effects/w20c_state_forms.txt"
 ENGLISH = "localization/english/w20c_state_forms_l_english.yml"
-TIER = {"h": "hegemony", "e": "empire", "k": "kingdom", "d": "duchy"}
+TIER = {"h": "hegemony", "e": "empire", "k": "kingdom", "d": "duchy", "c": "county"}
 
 
 def generate(rows, slug):
@@ -53,7 +53,8 @@ def generate(rows, slug):
         effect.append(f"\tif = {{\n\t\tlimit = {{ game_start_date = {year}.1.1 }}\n")
         effect += [f"\t\ttitle:{t}.holder ?= {{ if = {{ limit = {{ NOT = {{ has_realm_law = {k} }} }} "
                    f"add_realm_law_skip_effects = {k} }} }}\n" for t, k in entries]
-        effect += [f"\t\ttitle:{t} = {{ set_definitive_form = {'yes' if t in alone[year] else 'no'} }}\n" for t, _ in entries]
+        effect += [f"\t\ttitle:{t} = {{ set_definitive_form = {'yes' if t in alone[year] else 'no'} }}\n" for t, _ in entries
+                   if t in alone[year] or t[0] != "c"]
         effect.append("\t}\n")
     effect.append("\t# States are named after their land, never after the ruling family.\n"
                   "\tevery_ruler = {\n\t\tevery_held_title = {\n\t\t\tlimit = { tier >= tier_duchy }\n"

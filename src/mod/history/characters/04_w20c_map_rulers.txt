@@ -1797,16 +1797,16 @@
 }
 
 1100009500 = {
-	name = "Eshi"
-	culture = "buryat"
-	faith = vajrayana_faith
+	name = "Baoxin"
+	culture = "shiwei"
+	faith = tengri_pagan
 	1871.1.1 = { birth = yes }
 }
 
 1100009501 = {
-	name = "Kumaran"
-	culture = "tamil"
-	faith = smartism
+	name = "Wan"
+	culture = "balhae"
+	faith = confucian_faith
 	1871.1.1 = { birth = yes }
 }
 
@@ -1814,306 +1814,1636 @@
 	name = "Wan"
 	culture = "balhae"
 	faith = confucian_faith
-	1871.1.1 = { birth = yes }
+	1866.2.4 = { birth = yes }
 }
 
 1100009503 = {
-	name = "Aryeswara"
-	culture = "javanese"
-	faith = sunni
-	1871.1.1 = { birth = yes }
+	name = "Wan"
+	culture = "balhae"
+	faith = confucian_faith
+	1861.3.7 = { birth = yes }
 }
 
 1100009504 = {
-	name = "Aarif"
-	culture = "yemeni"
+	name = "Awan"
+	culture = "malay"
 	faith = sunni
 	1871.1.1 = { birth = yes }
 }
 
 1100009505 = {
-	name = "Arjan"
-	culture = "butr"
-	faith = sunni
+	name = "Eshi"
+	culture = "buryat"
+	faith = vajrayana_faith
 	1871.1.1 = { birth = yes }
 }
 
 1100009506 = {
-	name = "Sitobo"
-	culture = "marka"
-	faith = sunni
+	name = "Kumaran"
+	culture = "tamil"
+	faith = smartism
 	1871.1.1 = { birth = yes }
 }
 
 1100009507 = {
-	name = "Eusebios"
-	culture = "greek"
-	faith = orthodox
-	1871.1.1 = { birth = yes }
-}
-
-1100009508 = {
-	name = "Bonyak"
-	culture = "kirghiz"
-	faith = sunni
-	1871.1.1 = { birth = yes }
-}
-
-1100009509 = {
-	name = "Baram"
-	culture = "kanuri"
-	faith = sunni
-	1871.1.1 = { birth = yes }
-}
-
-1100009510 = {
-	name = "Agor"
-	culture = "welayta"
-	faith = miaphysitism
-	1871.1.1 = { birth = yes }
-}
-
-1100009511 = {
-	name = "Mwinyihija"
-	culture = "swahili"
-	faith = sunni
-	1871.1.1 = { birth = yes }
-}
-
-1100009512 = {
-	name = "Euprepius"
-	culture = "ethiopian"
-	faith = miaphysitism
-	1871.1.1 = { birth = yes }
-}
-
-1100009513 = {
-	name = "Oddur"
-	culture = "norwegian"
-	faith = christian_faith
-	1871.1.1 = { birth = yes }
-}
-
-1100009514 = {
-	name = "Alayemore"
-	culture = "yoruba"
-	faith = west_african_orisha_pagan
-	1871.1.1 = { birth = yes }
-}
-
-1100009515 = {
-	name = "Mawuli"
-	culture = "welayta"
-	faith = miaphysitism
-	1866.2.4 = { birth = yes }
-}
-
-1100009516 = {
-	name = "Chado"
-	culture = "nupe"
-	faith = sunni
-	1871.1.1 = { birth = yes }
-}
-
-1100009517 = {
-	name = "Abd-al-Aziz"
-	culture = "yemeni"
-	faith = sunni
-	1866.2.4 = { birth = yes }
-}
-
-1100009518 = {
-	name = "al-Mustansir"
-	culture = "egyptian"
-	faith = sunni
-	1871.1.1 = { birth = yes }
-}
-
-1100009519 = {
-	name = "Zdamir"
-	culture = "polish"
-	faith = catholic
-	1871.1.1 = { birth = yes }
-}
-
-1100009520 = {
-	name = "As-Samh"
-	culture = "butr"
-	faith = sunni
-	1866.2.4 = { birth = yes }
-}
-
-1100009521 = {
-	name = "Gil"
-	culture = "castilian"
-	faith = catholic
-	1871.1.1 = { birth = yes }
-}
-
-1100009522 = {
-	name = "Faro"
-	culture = "welayta"
-	faith = miaphysitism
-	1861.3.7 = { birth = yes }
-}
-
-1100009523 = {
-	name = "Baktmar"
-	culture = "egyptian"
-	faith = sunni
-	1866.2.4 = { birth = yes }
-}
-
-1100009524 = {
-	name = "Aialbert"
-	culture = "occitan"
-	faith = catholic
-	1871.1.1 = { birth = yes }
-}
-
-1100009525 = {
-	name = "Shujah"
-	culture = "yemeni"
-	faith = sunni
-	1861.3.7 = { birth = yes }
-}
-
-1100009526 = {
-	name = "Gil"
-	culture = "castilian"
-	faith = catholic
-	1866.2.4 = { birth = yes }
-}
-
-1100009527 = {
 	name = "Daguan"
 	culture = "han"
 	faith = confucian_faith
 	1871.1.1 = { birth = yes }
 }
 
-1100009528 = {
-	name = "Kuwk"
-	culture = "beja"
+1100009508 = {
+	name = "Xianshun"
+	culture = "han"
+	faith = confucian_faith
+	1866.2.4 = { birth = yes }
+}
+
+1100009509 = {
+	name = "Aryeswara"
+	culture = "javanese"
 	faith = sunni
 	1871.1.1 = { birth = yes }
 }
 
-1100009529 = {
-	name = "Nicolesa"
-	culture = "catalan"
+1100009510 = {
+	name = "Nyat"
+	culture = "toraja"
+	faith = aluk
+	1871.1.1 = { birth = yes }
+}
+
+1100009511 = {
+	name = "Lugo"
+	culture = "toraja"
+	faith = aluk
+	1866.2.4 = { birth = yes }
+}
+
+1100009512 = {
+	name = "Irmengard"
+	culture = "swabian"
+	faith = christian_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009513 = {
+	name = "Sextus"
+	culture = "roman"
 	faith = catholic
 	1871.1.1 = { birth = yes }
 }
 
-1100009530 = {
+1100009514 = {
+	name = "Eusebios"
+	culture = "greek"
+	faith = orthodox
+	1871.1.1 = { birth = yes }
+}
+
+1100009515 = {
+	name = "Aarif"
+	culture = "yemeni"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009516 = {
+	name = "Abd-al-Wahhad"
+	culture = "levantine"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009517 = {
+	name = "Geraldo"
+	culture = "portuguese"
+	faith = catholic
+	1871.1.1 = { birth = yes }
+}
+
+1100009518 = {
+	name = "Bu"
+	culture = "amis"
+	faith = hantuism
+	1871.1.1 = { birth = yes }
+}
+
+1100009519 = {
+	name = "Sinhavira"
+	culture = "khmer"
+	faith = theravada_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009520 = {
+	name = "Ilgazi"
+	culture = "turkish"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009521 = {
+	name = "Svorad"
+	culture = "slovien"
+	faith = catholic
+	1871.1.1 = { birth = yes }
+}
+
+1100009522 = {
+	name = "Arjan"
+	culture = "butr"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009523 = {
+	name = "Ardashir"
+	culture = "daylamite"
+	faith = shia
+	1871.1.1 = { birth = yes }
+}
+
+1100009524 = {
+	name = "Khuraym"
+	culture = "bedouin"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009525 = {
+	name = "Vechkas"
+	culture = "mordvin"
+	faith = orthodox
+	1871.1.1 = { birth = yes }
+}
+
+1100009526 = {
+	name = "Langar"
+	culture = "persian"
+	faith = shia
+	1871.1.1 = { birth = yes }
+}
+
+1100009527 = {
 	name = "Ngyung"
 	culture = "qiang"
 	faith = vajrayana_faith
 	1871.1.1 = { birth = yes }
 }
 
+1100009528 = {
+	name = "Tostig"
+	culture = "english"
+	faith = christian_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009529 = {
+	name = "Sviatopolk"
+	culture = "russian"
+	faith = orthodox
+	1871.1.1 = { birth = yes }
+}
+
+1100009530 = {
+	name = "Leontios"
+	culture = "greek"
+	faith = orthodox
+	1866.2.4 = { birth = yes }
+}
+
 1100009531 = {
+	name = "Sitobo"
+	culture = "marka"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009532 = {
+	name = "John"
+	culture = "french"
+	faith = catholic
+	1871.1.1 = { birth = yes }
+}
+
+1100009533 = {
+	name = "As-Samh"
+	culture = "butr"
+	faith = sunni
+	1866.2.4 = { birth = yes }
+}
+
+1100009534 = {
+	name = "Agor"
+	culture = "welayta"
+	faith = miaphysitism
+	1871.1.1 = { birth = yes }
+}
+
+1100009535 = {
+	name = "Gongpa"
+	culture = "sumpa"
+	faith = vajrayana_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009536 = {
+	name = "Irter"
+	culture = "khanty"
+	faith = orthodox
+	1871.1.1 = { birth = yes }
+}
+
+1100009537 = {
+	name = "Bonyak"
+	culture = "kirghiz"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009538 = {
+	name = "Aialbert"
+	culture = "occitan"
+	faith = catholic
+	1871.1.1 = { birth = yes }
+}
+
+1100009539 = {
+	name = "Narain"
+	culture = "zhangzhung"
+	faith = vajrayana_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009540 = {
+	name = "al-Mustansir"
+	culture = "egyptian"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009541 = {
+	name = "Euprepius"
+	culture = "ethiopian"
+	faith = miaphysitism
+	1871.1.1 = { birth = yes }
+}
+
+1100009542 = {
+	name = "Wan"
+	culture = "balhae"
+	faith = confucian_faith
+	1856.4.10 = { birth = yes }
+}
+
+1100009543 = {
+	name = "Malika"
+	culture = "zaghawa"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009544 = {
+	name = "Ya"
+	culture = "zaghawa"
+	faith = sunni
+	1866.2.4 = { birth = yes }
+}
+
+1100009545 = {
+	name = "Baram"
+	culture = "kanuri"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009546 = {
+	name = "Kuwk"
+	culture = "beja"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009547 = {
+	name = "Mawuli"
+	culture = "welayta"
+	faith = miaphysitism
+	1866.2.4 = { birth = yes }
+}
+
+1100009548 = {
+	name = "Pertinax"
+	culture = "greek"
+	faith = orthodox
+	1861.3.7 = { birth = yes }
+}
+
+1100009549 = {
+	name = "Erich"
+	culture = "bavarian"
+	faith = catholic
+	1871.1.1 = { birth = yes }
+}
+
+1100009550 = {
+	name = "Bartalomewos"
+	culture = "ethiopian"
+	faith = miaphysitism
+	1866.2.4 = { birth = yes }
+}
+
+1100009551 = {
+	name = "Senhorinha"
+	culture = "portuguese"
+	faith = catholic
+	1866.2.4 = { birth = yes }
+}
+
+1100009552 = {
+	name = "William"
+	culture = "french"
+	faith = catholic
+	1866.2.4 = { birth = yes }
+}
+
+1100009553 = {
 	name = "Kenwa"
 	culture = "butr"
 	faith = sunni
 	1861.3.7 = { birth = yes }
 }
 
-1100009532 = {
+1100009554 = {
+	name = "Xu"
+	culture = "han"
+	faith = confucian_faith
+	1861.3.7 = { birth = yes }
+}
+
+1100009555 = {
+	name = "Vladimir"
+	culture = "russian"
+	faith = orthodox
+	1866.2.4 = { birth = yes }
+}
+
+1100009556 = {
+	name = "Faro"
+	culture = "welayta"
+	faith = miaphysitism
+	1861.3.7 = { birth = yes }
+}
+
+1100009557 = {
+	name = "Wan"
+	culture = "balhae"
+	faith = confucian_faith
+	1851.5.13 = { birth = yes }
+}
+
+1100009558 = {
+	name = "Qadir"
+	culture = "karluk"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009559 = {
+	name = "Adil"
+	culture = "levantine"
+	faith = sunni
+	1866.2.4 = { birth = yes }
+}
+
+1100009560 = {
+	name = "Nils"
+	culture = "swedish"
+	faith = christian_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009561 = {
+	name = "Chado"
+	culture = "nupe"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009562 = {
+	name = "Emma"
+	culture = "bavarian"
+	faith = catholic
+	1866.2.4 = { birth = yes }
+}
+
+1100009563 = {
+	name = "Bindan"
+	culture = "gur"
+	faith = west_african_pagan
+	1871.1.1 = { birth = yes }
+}
+
+1100009564 = {
+	name = "Dagnokho"
+	culture = "bozo"
+	faith = west_african_pagan
+	1871.1.1 = { birth = yes }
+}
+
+1100009565 = {
+	name = "Baktmar"
+	culture = "egyptian"
+	faith = sunni
+	1866.2.4 = { birth = yes }
+}
+
+1100009566 = {
+	name = "Taimur"
+	culture = "levantine"
+	faith = sunni
+	1861.3.7 = { birth = yes }
+}
+
+1100009567 = {
+	name = "Tushtya"
+	culture = "mordvin"
+	faith = orthodox
+	1866.2.4 = { birth = yes }
+}
+
+1100009568 = {
+	name = "Briachislav"
+	culture = "russian"
+	faith = orthodox
+	1861.3.7 = { birth = yes }
+}
+
+1100009569 = {
+	name = "Ranakesari"
+	culture = "khmer"
+	faith = theravada_faith
+	1866.2.4 = { birth = yes }
+}
+
+1100009570 = {
+	name = "Zdamir"
+	culture = "polish"
+	faith = catholic
+	1871.1.1 = { birth = yes }
+}
+
+1100009571 = {
+	name = "Sabri"
+	culture = "khwarezmian"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009572 = {
+	name = "Matilde"
+	culture = "saxon"
+	faith = christian_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009573 = {
+	name = "Faina"
+	culture = "vepsian"
+	faith = orthodox
+	1871.1.1 = { birth = yes }
+}
+
+1100009574 = {
+	name = "al-Khayr"
+	culture = "butr"
+	faith = sunni
+	1856.4.10 = { birth = yes }
+}
+
+1100009575 = {
+	name = "Gil"
+	culture = "castilian"
+	faith = catholic
+	1871.1.1 = { birth = yes }
+}
+
+1100009576 = {
+	name = "Haditha"
+	culture = "bedouin"
+	faith = sunni
+	1866.2.4 = { birth = yes }
+}
+
+1100009577 = {
+	name = "Hainyaho"
+	culture = "welayta"
+	faith = miaphysitism
+	1856.4.10 = { birth = yes }
+}
+
+1100009578 = {
+	name = "Karima"
+	culture = "egyptian"
+	faith = sunni
+	1861.3.7 = { birth = yes }
+}
+
+1100009579 = {
 	name = "Arnaut-Raimond"
 	culture = "occitan"
 	faith = catholic
 	1866.2.4 = { birth = yes }
 }
 
-1100009533 = {
+1100009580 = {
+	name = "Theodoric"
+	culture = "saxon"
+	faith = christian_faith
+	1866.2.4 = { birth = yes }
+}
+
+1100009581 = {
+	name = "Hakima"
+	culture = "levantine"
+	faith = sunni
+	1856.4.10 = { birth = yes }
+}
+
+1100009582 = {
+	name = "Adam"
+	culture = "kanuri"
+	faith = sunni
+	1866.2.4 = { birth = yes }
+}
+
+1100009583 = {
+	name = "Leopold"
+	culture = "swabian"
+	faith = christian_faith
+	1866.2.4 = { birth = yes }
+}
+
+1100009584 = {
+	name = "Blush"
+	culture = "kirghiz"
+	faith = sunni
+	1866.2.4 = { birth = yes }
+}
+
+1100009585 = {
+	name = "Ursula"
+	culture = "franconian"
+	faith = christian_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009586 = {
+	name = "Oddur"
+	culture = "norwegian"
+	faith = christian_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009587 = {
+	name = "Gil"
+	culture = "castilian"
+	faith = catholic
+	1866.2.4 = { birth = yes }
+}
+
+1100009588 = {
+	name = "Kobyak"
+	culture = "laktan"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009589 = {
+	name = "Walburgis"
+	culture = "saxon"
+	faith = christian_faith
+	1861.3.7 = { birth = yes }
+}
+
+1100009590 = {
+	name = "Otho"
+	culture = "english"
+	faith = christian_faith
+	1866.2.4 = { birth = yes }
+}
+
+1100009591 = {
+	name = "Kparsi"
+	culture = "mel"
+	faith = west_african_pagan
+	1871.1.1 = { birth = yes }
+}
+
+1100009592 = {
+	name = "Przedabog"
+	culture = "polish"
+	faith = catholic
+	1866.2.4 = { birth = yes }
+}
+
+1100009593 = {
+	name = "Huinan"
+	culture = "han"
+	faith = confucian_faith
+	1856.4.10 = { birth = yes }
+}
+
+1100009594 = {
+	name = "Hermanfred"
+	culture = "franconian"
+	faith = christian_faith
+	1866.2.4 = { birth = yes }
+}
+
+1100009595 = {
+	name = "Henrik"
+	culture = "norwegian"
+	faith = christian_faith
+	1866.2.4 = { birth = yes }
+}
+
+1100009596 = {
+	name = "Zvenislava"
+	culture = "russian"
+	faith = orthodox
+	1856.4.10 = { birth = yes }
+}
+
+1100009597 = {
+	name = "Nicolesa"
+	culture = "catalan"
+	faith = catholic
+	1871.1.1 = { birth = yes }
+}
+
+1100009598 = {
+	name = "Regelindis"
+	culture = "franconian"
+	faith = christian_faith
+	1861.3.7 = { birth = yes }
+}
+
+1100009599 = {
+	name = "Amin"
+	culture = "kanuri"
+	faith = sunni
+	1861.3.7 = { birth = yes }
+}
+
+1100009600 = {
+	name = "Junxmyon"
+	culture = "qiang"
+	faith = vajrayana_faith
+	1866.2.4 = { birth = yes }
+}
+
+1100009601 = {
+	name = "Chinanch"
+	culture = "sogdian"
+	faith = sunni
+	1871.1.1 = { birth = yes }
+}
+
+1100009602 = {
+	name = "Kaijaah"
+	culture = "mel"
+	faith = west_african_pagan
+	1866.2.4 = { birth = yes }
+}
+
+1100009603 = {
+	name = "Tvorimir"
+	culture = "russian"
+	faith = orthodox
+	1851.5.13 = { birth = yes }
+}
+
+1100009604 = {
+	name = "Phunthula"
+	culture = "mon"
+	faith = theravada_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009605 = {
+	name = "Tamrust"
+	culture = "butr"
+	faith = sunni
+	1851.5.13 = { birth = yes }
+}
+
+1100009606 = {
+	name = "Tilankan"
+	culture = "butr"
+	faith = sunni
+	1867.6.16 = { birth = yes }
+}
+
+1100009607 = {
+	name = "Theophylaktos"
+	culture = "greek"
+	faith = orthodox
+	1856.4.10 = { birth = yes }
+}
+
+1100009608 = {
+	name = "Stephanus"
+	culture = "roman"
+	faith = catholic
+	1866.2.4 = { birth = yes }
+}
+
+1100009609 = {
+	name = "Robert"
+	culture = "occitan"
+	faith = catholic
+	1861.3.7 = { birth = yes }
+}
+
+1100009610 = {
+	name = "Setriakor"
+	culture = "welayta"
+	faith = miaphysitism
+	1851.5.13 = { birth = yes }
+}
+
+1100009611 = {
 	name = "Manhtee"
 	culture = "kru"
 	faith = west_african_pagan
 	1871.1.1 = { birth = yes }
 }
 
+1100009612 = {
+	name = "Griete"
+	culture = "dutch"
+	faith = christian_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009613 = {
+	name = "Dragpa"
+	culture = "bodpa"
+	faith = vajrayana_faith
+	1871.1.1 = { birth = yes }
+}
+
+1100009614 = {
+	name = "Padumaraja"
+	culture = "mon"
+	faith = theravada_faith
+	1866.2.4 = { birth = yes }
+}
+
+1100009615 = {
+	name = "Bin"
+	culture = "han"
+	faith = confucian_faith
+	1851.5.13 = { birth = yes }
+}
+
+1100009616 = {
+	name = "Warmond"
+	culture = "swabian"
+	faith = christian_faith
+	1861.3.7 = { birth = yes }
+}
+
 1200009500 = {
+	name = "Gughlug"
+	culture = "shiwei"
+	faith = tengri_pagan
+	1899.1.1 = { birth = yes }
+}
+
+1200009501 = {
+	name = "Wan"
+	culture = "balhae"
+	faith = confucian_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009502 = {
+	name = "Wan"
+	culture = "balhae"
+	faith = confucian_faith
+	1894.2.4 = { birth = yes }
+}
+
+1200009503 = {
+	name = "Wan"
+	culture = "balhae"
+	faith = confucian_faith
+	1889.3.7 = { birth = yes }
+}
+
+1200009504 = {
 	name = "Qoshila"
 	culture = "buryat"
 	faith = vajrayana_faith
 	1899.1.1 = { birth = yes }
 }
 
-1200009501 = {
+1200009505 = {
+	name = "Sayn"
+	culture = "buryat"
+	faith = vajrayana_faith
+	1894.2.4 = { birth = yes }
+}
+
+1200009506 = {
 	name = "Arulmolinangai"
 	culture = "tamil"
 	faith = smartism
 	1899.1.1 = { birth = yes }
 }
 
-1200009502 = {
+1200009507 = {
+	name = "Kesari"
+	culture = "javanese"
+	faith = sunni
+	1899.1.1 = { birth = yes }
+}
+
+1200009508 = {
+	name = "Majin"
+	culture = "toraja"
+	faith = aluk
+	1899.1.1 = { birth = yes }
+}
+
+1200009509 = {
+	name = "Moluadu"
+	culture = "toraja"
+	faith = aluk
+	1894.2.4 = { birth = yes }
+}
+
+1200009510 = {
+	name = "Areindama"
+	culture = "mon"
+	faith = theravada_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009511 = {
+	name = "Jamadevi"
+	culture = "mon"
+	faith = theravada_faith
+	1894.2.4 = { birth = yes }
+}
+
+1200009512 = {
+	name = "Ernst"
+	culture = "swabian"
+	faith = christian_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009513 = {
+	name = "Beka"
+	culture = "georgian"
+	faith = orthodox
+	1899.1.1 = { birth = yes }
+}
+
+1200009514 = {
+	name = "Abdul-Salaam"
+	culture = "levantine"
+	faith = sunni
+	1899.1.1 = { birth = yes }
+}
+
+1200009515 = {
 	name = "Al-Muqtadir"
 	culture = "yemeni"
 	faith = sunni
 	1899.1.1 = { birth = yes }
 }
 
-1200009503 = {
-	name = "Uzluk"
-	culture = "kirghiz"
+1200009516 = {
+	name = "Cemelesai"
+	culture = "amis"
+	faith = hantuism
+	1899.1.1 = { birth = yes }
+}
+
+1200009517 = {
+	name = "Alauddin"
+	culture = "turkish"
 	faith = sunni
 	1899.1.1 = { birth = yes }
 }
 
-1200009504 = {
+1200009518 = {
+	name = "Miloboj"
+	culture = "slovien"
+	faith = catholic
+	1899.1.1 = { birth = yes }
+}
+
+1200009519 = {
+	name = "Olena"
+	culture = "russian"
+	faith = orthodox
+	1899.1.1 = { birth = yes }
+}
+
+1200009520 = {
 	name = "Munan"
 	culture = "norwegian"
 	faith = christian_faith
 	1899.1.1 = { birth = yes }
 }
 
-1200009505 = {
-	name = "Mszczuj"
-	culture = "polish"
+1200009521 = {
+	name = "Moshe"
+	culture = "egyptian"
+	faith = sunni
+	1899.1.1 = { birth = yes }
+}
+
+1200009522 = {
+	name = "Uzluk"
+	culture = "kirghiz"
+	faith = sunni
+	1899.1.1 = { birth = yes }
+}
+
+1200009523 = {
+	name = "Sapur"
+	culture = "persian"
+	faith = shia
+	1899.1.1 = { birth = yes }
+}
+
+1200009524 = {
+	name = "Lasukas"
+	culture = "lithuanian"
 	faith = catholic
 	1899.1.1 = { birth = yes }
 }
 
-1200009506 = {
+1200009525 = {
+	name = "Egilona"
+	culture = "castilian"
+	faith = catholic
+	1899.1.1 = { birth = yes }
+}
+
+1200009526 = {
+	name = "Radoslav"
+	culture = "slovien"
+	faith = catholic
+	1894.2.4 = { birth = yes }
+}
+
+1200009527 = {
+	name = "Indravarman"
+	culture = "khmer"
+	faith = theravada_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009528 = {
+	name = "Conon"
+	culture = "french"
+	faith = catholic
+	1899.1.1 = { birth = yes }
+}
+
+1200009529 = {
+	name = "Liutswind"
+	culture = "bavarian"
+	faith = catholic
+	1899.1.1 = { birth = yes }
+}
+
+1200009530 = {
+	name = "Venantius"
+	culture = "roman"
+	faith = catholic
+	1899.1.1 = { birth = yes }
+}
+
+1200009531 = {
+	name = "Vonos"
+	culture = "greek"
+	faith = orthodox
+	1899.1.1 = { birth = yes }
+}
+
+1200009532 = {
+	name = "Vseslava"
+	culture = "russian"
+	faith = orthodox
+	1894.2.4 = { birth = yes }
+}
+
+1200009533 = {
+	name = "Kuntuvdi"
+	culture = "kirghiz"
+	faith = sunni
+	1894.2.4 = { birth = yes }
+}
+
+1200009534 = {
+	name = "Arnaut-Lop"
+	culture = "occitan"
+	faith = catholic
+	1899.1.1 = { birth = yes }
+}
+
+1200009535 = {
+	name = "Trimen"
+	culture = "zhangzhung"
+	faith = vajrayana_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009536 = {
+	name = "Abdul-Wahid"
+	culture = "ethiopian"
+	faith = miaphysitism
+	1899.1.1 = { birth = yes }
+}
+
+1200009537 = {
+	name = "Wan"
+	culture = "balhae"
+	faith = confucian_faith
+	1884.4.10 = { birth = yes }
+}
+
+1200009538 = {
+	name = "Bir"
+	culture = "kanuri"
+	faith = sunni
+	1899.1.1 = { birth = yes }
+}
+
+1200009539 = {
+	name = "Philipp"
+	culture = "bavarian"
+	faith = catholic
+	1894.2.4 = { birth = yes }
+}
+
+1200009540 = {
+	name = "Anakw"
+	culture = "beja"
+	faith = sunni
+	1899.1.1 = { birth = yes }
+}
+
+1200009541 = {
+	name = "Yu"
+	culture = "han"
+	faith = confucian_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009542 = {
+	name = "Zan"
+	culture = "han"
+	faith = confucian_faith
+	1894.2.4 = { birth = yes }
+}
+
+1200009543 = {
+	name = "Eshi"
+	culture = "buryat"
+	faith = vajrayana_faith
+	1889.3.7 = { birth = yes }
+}
+
+1200009544 = {
+	name = "Abdallah"
+	culture = "egyptian"
+	faith = sunni
+	1894.2.4 = { birth = yes }
+}
+
+1200009545 = {
+	name = "Mechislav"
+	culture = "russian"
+	faith = orthodox
+	1889.3.7 = { birth = yes }
+}
+
+1200009546 = {
+	name = "Bardanios"
+	culture = "greek"
+	faith = orthodox
+	1894.2.4 = { birth = yes }
+}
+
+1200009547 = {
+	name = "Fumomadi"
+	culture = "swahili"
+	faith = sunni
+	1899.1.1 = { birth = yes }
+}
+
+1200009548 = {
+	name = "Xiang"
+	culture = "han"
+	faith = confucian_faith
+	1889.3.7 = { birth = yes }
+}
+
+1200009549 = {
+	name = "Lopo"
+	culture = "portuguese"
+	faith = catholic
+	1899.1.1 = { birth = yes }
+}
+
+1200009550 = {
+	name = "Bin"
+	culture = "han"
+	faith = confucian_faith
+	1884.4.10 = { birth = yes }
+}
+
+1200009551 = {
+	name = "Walter"
+	culture = "yi"
+	faith = mahayana_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009552 = {
+	name = "Margaretha"
+	culture = "french"
+	faith = catholic
+	1894.2.4 = { birth = yes }
+}
+
+1200009553 = {
 	name = "Isa"
 	culture = "butr"
 	faith = sunni
 	1899.1.1 = { birth = yes }
 }
 
-1200009507 = {
+1200009554 = {
+	name = "Omurtag"
+	culture = "komi"
+	faith = orthodox
+	1899.1.1 = { birth = yes }
+}
+
+1200009555 = {
+	name = "Li"
+	culture = "han"
+	faith = confucian_faith
+	1879.5.13 = { birth = yes }
+}
+
+1200009556 = {
+	name = "Wan"
+	culture = "balhae"
+	faith = confucian_faith
+	1879.5.13 = { birth = yes }
+}
+
+1200009557 = {
+	name = "Kpakelah"
+	culture = "kru"
+	faith = west_african_pagan
+	1899.1.1 = { birth = yes }
+}
+
+1200009558 = {
+	name = "Ghudayya"
+	culture = "bedouin"
+	faith = sunni
+	1899.1.1 = { birth = yes }
+}
+
+1200009559 = {
+	name = "Rurik"
+	culture = "swedish"
+	faith = christian_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009560 = {
+	name = "Herold"
+	culture = "bavarian"
+	faith = catholic
+	1889.3.7 = { birth = yes }
+}
+
+1200009561 = {
+	name = "Yempaabu"
+	culture = "gur"
+	faith = west_african_pagan
+	1899.1.1 = { birth = yes }
+}
+
+1200009562 = {
+	name = "Viryas"
+	culture = "estonian"
+	faith = christian_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009563 = {
+	name = "Bela"
+	culture = "russian"
+	faith = orthodox
+	1884.4.10 = { birth = yes }
+}
+
+1200009564 = {
+	name = "Nasir"
+	culture = "egyptian"
+	faith = sunni
+	1889.3.7 = { birth = yes }
+}
+
+1200009565 = {
+	name = "Bardoyas"
+	culture = "lithuanian"
+	faith = catholic
+	1894.2.4 = { birth = yes }
+}
+
+1200009566 = {
+	name = "Ignoi"
+	culture = "vepsian"
+	faith = orthodox
+	1899.1.1 = { birth = yes }
+}
+
+1200009567 = {
+	name = "Arkadiy"
+	culture = "russian"
+	faith = orthodox
+	1879.5.13 = { birth = yes }
+}
+
+1200009568 = {
+	name = "Tuhan"
+	culture = "komi"
+	faith = orthodox
+	1894.2.4 = { birth = yes }
+}
+
+1200009569 = {
+	name = "Mszczuj"
+	culture = "polish"
+	faith = catholic
+	1899.1.1 = { birth = yes }
+}
+
+1200009570 = {
+	name = "Kocel"
+	culture = "slovien"
+	faith = catholic
+	1889.3.7 = { birth = yes }
+}
+
+1200009571 = {
+	name = "Yaozhi"
+	culture = "han"
+	faith = confucian_faith
+	1895.6.16 = { birth = yes }
+}
+
+1200009572 = {
+	name = "Bo"
+	culture = "han"
+	faith = confucian_faith
+	1890.7.19 = { birth = yes }
+}
+
+1200009573 = {
+	name = "Sarunas"
+	culture = "lithuanian"
+	faith = catholic
+	1889.3.7 = { birth = yes }
+}
+
+1200009574 = {
+	name = "Takayutpi"
+	culture = "mon"
+	faith = theravada_faith
+	1889.3.7 = { birth = yes }
+}
+
+1200009575 = {
+	name = "Al-Hakim"
+	culture = "levantine"
+	faith = sunni
+	1894.2.4 = { birth = yes }
+}
+
+1200009576 = {
+	name = "Tifawt"
+	culture = "butr"
+	faith = sunni
+	1894.2.4 = { birth = yes }
+}
+
+1200009577 = {
+	name = "Camadevi"
+	culture = "mon"
+	faith = theravada_faith
+	1884.4.10 = { birth = yes }
+}
+
+1200009578 = {
+	name = "Sirma"
+	culture = "bolghar"
+	faith = sunni
+	1899.1.1 = { birth = yes }
+}
+
+1200009579 = {
+	name = "Agatha"
+	culture = "russian"
+	faith = orthodox
+	1895.6.16 = { birth = yes }
+}
+
+1200009580 = {
+	name = "Yasar"
+	culture = "khazar"
+	faith = sunni
+	1899.1.1 = { birth = yes }
+}
+
+1200009581 = {
+	name = "Kuno"
+	culture = "saxon"
+	faith = christian_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009582 = {
+	name = "Krtajnavira"
+	culture = "khmer"
+	faith = theravada_faith
+	1894.2.4 = { birth = yes }
+}
+
+1200009583 = {
+	name = "Agnes"
+	culture = "saxon"
+	faith = christian_faith
+	1894.2.4 = { birth = yes }
+}
+
+1200009584 = {
 	name = "Fadl"
 	culture = "yemeni"
 	faith = sunni
 	1894.2.4 = { birth = yes }
 }
 
-1200009508 = {
-	name = "Ihala"
-	culture = "karelian"
-	faith = orthodox
+1200009585 = {
+	name = "Saebjorn"
+	culture = "norwegian"
+	faith = christian_faith
+	1894.2.4 = { birth = yes }
+}
+
+1200009586 = {
+	name = "Reginlind"
+	culture = "swabian"
+	faith = christian_faith
+	1894.2.4 = { birth = yes }
+}
+
+1200009587 = {
+	name = "Asep"
+	culture = "kirghiz"
+	faith = sunni
+	1889.3.7 = { birth = yes }
+}
+
+1200009588 = {
+	name = "Sigurd"
+	culture = "norwegian"
+	faith = christian_faith
+	1889.3.7 = { birth = yes }
+}
+
+1200009589 = {
+	name = "Bjarne"
+	culture = "norwegian"
+	faith = christian_faith
+	1884.4.10 = { birth = yes }
+}
+
+1200009590 = {
+	name = "Egilona"
+	culture = "castilian"
+	faith = catholic
+	1894.2.4 = { birth = yes }
+}
+
+1200009591 = {
+	name = "Arigaba"
+	culture = "buryat"
+	faith = vajrayana_faith
+	1884.4.10 = { birth = yes }
+}
+
+1200009592 = {
+	name = "Volkwin"
+	culture = "saxon"
+	faith = christian_faith
+	1889.3.7 = { birth = yes }
+}
+
+1200009593 = {
+	name = "Bula"
+	culture = "pecheneg"
+	faith = sunni
 	1899.1.1 = { birth = yes }
 }
 
-1200009509 = {
+1200009594 = {
+	name = "Ihala"
+	culture = "finnish"
+	faith = christian_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009595 = {
+	name = "Pese"
+	culture = "mel"
+	faith = west_african_pagan
+	1899.1.1 = { birth = yes }
+}
+
+1200009596 = {
+	name = "Etrek"
+	culture = "kirghiz"
+	faith = sunni
+	1884.4.10 = { birth = yes }
+}
+
+1200009597 = {
+	name = "Ibrahim"
+	culture = "levantine"
+	faith = sunni
+	1889.3.7 = { birth = yes }
+}
+
+1200009598 = {
 	name = "Saneyori"
 	culture = "japanese"
 	faith = shinto_faith
 	1899.1.1 = { birth = yes }
 }
 
-1200009510 = {
+1200009599 = {
+	name = "Ke"
+	culture = "han"
+	faith = confucian_faith
+	1885.8.22 = { birth = yes }
+}
+
+1200009600 = {
+	name = "Meginher"
+	culture = "franconian"
+	faith = christian_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009601 = {
+	name = "Udinna"
+	culture = "mon"
+	faith = theravada_faith
+	1879.5.13 = { birth = yes }
+}
+
+1200009602 = {
 	name = "Udalard"
 	culture = "catalan"
 	faith = catholic
 	1899.1.1 = { birth = yes }
 }
 
-1200009511 = {
+1200009603 = {
+	name = "Liutbert"
+	culture = "franconian"
+	faith = christian_faith
+	1894.2.4 = { birth = yes }
+}
+
+1200009604 = {
+	name = "Yuandui"
+	culture = "han"
+	faith = confucian_faith
+	1880.9.25 = { birth = yes }
+}
+
+1200009605 = {
 	name = "Pyox"
 	culture = "qiang"
 	faith = vajrayana_faith
 	1899.1.1 = { birth = yes }
+}
+
+1200009606 = {
+	name = "Yeanue"
+	culture = "mel"
+	faith = west_african_pagan
+	1894.2.4 = { birth = yes }
+}
+
+1200009607 = {
+	name = "Boryslav"
+	culture = "russian"
+	faith = orthodox
+	1890.7.19 = { birth = yes }
+}
+
+1200009608 = {
+	name = "Nezhata"
+	culture = "russian"
+	faith = orthodox
+	1885.8.22 = { birth = yes }
+}
+
+1200009609 = {
+	name = "Nizar"
+	culture = "butr"
+	faith = sunni
+	1889.3.7 = { birth = yes }
+}
+
+1200009610 = {
+	name = "Ivanko"
+	culture = "russian"
+	faith = orthodox
+	1880.9.25 = { birth = yes }
+}
+
+1200009611 = {
+	name = "Yuande"
+	culture = "han"
+	faith = confucian_faith
+	1896.10.1 = { birth = yes }
+}
+
+1200009612 = {
+	name = "Yefrosinia"
+	culture = "russian"
+	faith = orthodox
+	1896.10.1 = { birth = yes }
+}
+
+1200009613 = {
+	name = "Koblek"
+	culture = "mongol"
+	faith = vajrayana_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009614 = {
+	name = "Azrur"
+	culture = "butr"
+	faith = sunni
+	1884.4.10 = { birth = yes }
+}
+
+1200009615 = {
+	name = "Yolanda"
+	culture = "dutch"
+	faith = christian_faith
+	1899.1.1 = { birth = yes }
+}
+
+1200009616 = {
+	name = "Areindama"
+	culture = "mon"
+	faith = theravada_faith
+	1895.6.16 = { birth = yes }
+}
+
+1200009617 = {
+	name = "Chuanxian"
+	culture = "han"
+	faith = confucian_faith
+	1891.11.4 = { birth = yes }
+}
+
+1200009618 = {
+	name = "Emich"
+	culture = "swabian"
+	faith = christian_faith
+	1889.3.7 = { birth = yes }
 }

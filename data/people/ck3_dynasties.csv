@@ -1,6 +1,11 @@
 dynasty,name,culture,arms
 100393,Tolstoy,russian,
 100397,Romanov,russian,
+100410,Galitsyn,russian,
+100571,Obolensky,russian,
+100586,Shuvalov,russian,
+100598,Trubetskoy,russian,
+101793,Zagwe,ethiopian,yes
 101893,Niklotid,saxon,yes
 1029055,Idrisid,maghrebi,
 1041000,Onggirat,mongol,yes
@@ -8,6 +13,7 @@ dynasty,name,culture,arms
 1054,Hunfriding,swabian,
 105802,Khön,bodpa,
 1069080,Lamtuna,butr,
+11100,Borjigin,mongol,yes
 12326,Wodeyar,kannada,
 12446,Württemberg,swabian,yes
 12462,der Lippe,saxon,yes
@@ -15,6 +21,7 @@ dynasty,name,culture,arms
 13016,Grimaldi,italian,yes
 2001095,Mangyt,turkish,
 224,Oldenburg,saxon,yes
+226,Askanien,saxon,yes
 240,Savoie,arpitan,yes
 263,Nassau,franconian,yes
 3128,Caimbeul,scottish,
@@ -48,3 +55,5 @@ somalidyn015,Majerteen,somali,
 somalidyn034,Ogaadeen,somali,
 starting_merchant_dynasty_geledi_mogadishu,Geledi,somali,
 starting_merchant_dynasty_tomaghra_takkeda,Tomaghra,zaghawa,
+wolofdyn002,Jolof,wolof,
+yorubadyn001,Oduduwa,yoruba,

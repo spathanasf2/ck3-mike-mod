@@ -6,7 +6,7 @@
 	should_start_with = { always = yes }
 }
 
-w20c_form_autonomous_state_high_commissioner_high_commissioner = {
+w20c_form_aimag_chairman_chairwoman = {
 	law_group_type = w20c_state_form
 	index = 1
 	can_have = { always = yes }
@@ -14,7 +14,7 @@ w20c_form_autonomous_state_high_commissioner_high_commissioner = {
 	should_start_with = { always = no }
 }
 
-w20c_form_chairman_chairwoman = {
+w20c_form_aimag_khan_khatun = {
 	law_group_type = w20c_state_form
 	index = 2
 	can_have = { always = yes }
@@ -22,7 +22,7 @@ w20c_form_chairman_chairwoman = {
 	should_start_with = { always = no }
 }
 
-w20c_form_confederation_president_president = {
+w20c_form_amirate_amir_amira = {
 	law_group_type = w20c_state_form
 	index = 3
 	can_have = { always = yes }
@@ -30,7 +30,7 @@ w20c_form_confederation_president_president = {
 	should_start_with = { always = no }
 }
 
-w20c_form_dual_monarchy_emperor_empress = {
+w20c_form_archduchy_governor_governor = {
 	law_group_type = w20c_state_form
 	index = 4
 	can_have = { always = yes }
@@ -38,7 +38,7 @@ w20c_form_dual_monarchy_emperor_empress = {
 	should_start_with = { always = no }
 }
 
-w20c_form_emirate_amir_amira = {
+w20c_form_army_group_commander_in_chief_commander_in_chief = {
 	law_group_type = w20c_state_form
 	index = 5
 	can_have = { always = yes }
@@ -46,7 +46,7 @@ w20c_form_emirate_amir_amira = {
 	should_start_with = { always = no }
 }
 
-w20c_form_emirate_emir_emira = {
+w20c_form_autonomous_district_civil_governor_civil_governor = {
 	law_group_type = w20c_state_form
 	index = 6
 	can_have = { always = yes }
@@ -54,7 +54,7 @@ w20c_form_emirate_emir_emira = {
 	should_start_with = { always = no }
 }
 
-w20c_form_empire_emperor_empress = {
+w20c_form_autonomous_province_governor_governor = {
 	law_group_type = w20c_state_form
 	index = 7
 	can_have = { always = yes }
@@ -62,7 +62,7 @@ w20c_form_empire_emperor_empress = {
 	should_start_with = { always = no }
 }
 
-w20c_form_empire_shah_queen = {
+w20c_form_autonomous_region_chairman_chairwoman = {
 	law_group_type = w20c_state_form
 	index = 8
 	can_have = { always = yes }
@@ -70,7 +70,7 @@ w20c_form_empire_shah_queen = {
 	should_start_with = { always = no }
 }
 
-w20c_form_empire_sultan_sultana = {
+w20c_form_autonomous_region_first_secretary_first_secretary = {
 	law_group_type = w20c_state_form
 	index = 9
 	can_have = { always = yes }
@@ -78,7 +78,7 @@ w20c_form_empire_sultan_sultana = {
 	should_start_with = { always = no }
 }
 
-w20c_form_empire_tsar_tsarina = {
+w20c_form_autonomous_republic_chairman_chairwoman = {
 	law_group_type = w20c_state_form
 	index = 10
 	can_have = { always = yes }
@@ -86,7 +86,7 @@ w20c_form_empire_tsar_tsarina = {
 	should_start_with = { always = no }
 }
 
-w20c_form_free_city_president_president = {
+w20c_form_autonomous_republic_first_secretary_first_secretary = {
 	law_group_type = w20c_state_form
 	index = 11
 	can_have = { always = yes }
@@ -94,7 +94,7 @@ w20c_form_free_city_president_president = {
 	should_start_with = { always = no }
 }
 
-w20c_form_free_state_prime_minister_prime_minister = {
+w20c_form_autonomous_state_high_commissioner_high_commissioner = {
 	law_group_type = w20c_state_form
 	index = 12
 	can_have = { always = yes }
@@ -102,7 +102,7 @@ w20c_form_free_state_prime_minister_prime_minister = {
 	should_start_with = { always = no }
 }
 
-w20c_form_governor_general_governor_general = {
+w20c_form_banner_command_lieutenant_governor_lieutenant_governor = {
 	law_group_type = w20c_state_form
 	index = 13
 	can_have = { always = yes }
@@ -110,7 +110,7 @@ w20c_form_governor_general_governor_general = {
 	should_start_with = { always = no }
 }
 
-w20c_form_grand_duchy_grand_duke_grand_duchess = {
+w20c_form_banner_prince_princess = {
 	law_group_type = w20c_state_form
 	index = 14
 	can_have = { always = yes }
@@ -118,7 +118,7 @@ w20c_form_grand_duchy_grand_duke_grand_duchess = {
 	should_start_with = { always = no }
 }
 
-w20c_form_imamate_imam_queen = {
+w20c_form_banners_ambyn_noyan_ambyn_noyan = {
 	law_group_type = w20c_state_form
 	index = 15
 	can_have = { always = yes }
@@ -126,7 +126,7 @@ w20c_form_imamate_imam_queen = {
 	should_start_with = { always = no }
 }
 
-w20c_form_kaiser_kaiserin = {
+w20c_form_beylik_bek_bek = {
 	law_group_type = w20c_state_form
 	index = 16
 	can_have = { always = yes }
@@ -134,7 +134,7 @@ w20c_form_kaiser_kaiserin = {
 	should_start_with = { always = no }
 }
 
-w20c_form_khanate_emir_emira = {
+w20c_form_caidat_caid_caid = {
 	law_group_type = w20c_state_form
 	index = 17
 	can_have = { always = yes }
@@ -142,7 +142,7 @@ w20c_form_khanate_emir_emira = {
 	should_start_with = { always = no }
 }
 
-w20c_form_khanate_khan_khatun = {
+w20c_form_canton_president_president = {
 	law_group_type = w20c_state_form
 	index = 18
 	can_have = { always = yes }
@@ -150,7 +150,7 @@ w20c_form_khanate_khan_khatun = {
 	should_start_with = { always = no }
 }
 
-w20c_form_khedivate_khedive_khedivah = {
+w20c_form_chairman_chairwoman = {
 	law_group_type = w20c_state_form
 	index = 19
 	can_have = { always = yes }
@@ -158,7 +158,7 @@ w20c_form_khedivate_khedive_khedivah = {
 	should_start_with = { always = no }
 }
 
-w20c_form_kingdom_king_queen = {
+w20c_form_chiefdom_chief_chief = {
 	law_group_type = w20c_state_form
 	index = 20
 	can_have = { always = yes }
@@ -166,7 +166,7 @@ w20c_form_kingdom_king_queen = {
 	should_start_with = { always = no }
 }
 
-w20c_form_kingdom_maharaja_maharani = {
+w20c_form_chiefdom_chief_chieftess = {
 	law_group_type = w20c_state_form
 	index = 21
 	can_have = { always = yes }
@@ -174,7 +174,7 @@ w20c_form_kingdom_maharaja_maharani = {
 	should_start_with = { always = no }
 }
 
-w20c_form_kingdom_regent_regent = {
+w20c_form_chiefdom_paramount_chief_paramount_chief = {
 	law_group_type = w20c_state_form
 	index = 22
 	can_have = { always = yes }
@@ -182,7 +182,7 @@ w20c_form_kingdom_regent_regent = {
 	should_start_with = { always = no }
 }
 
-w20c_form_mandated_territory_high_commissioner_high_commissioner = {
+w20c_form_chiefdoms_chief_chieftess = {
 	law_group_type = w20c_state_form
 	index = 23
 	can_have = { always = yes }
@@ -190,7 +190,7 @@ w20c_form_mandated_territory_high_commissioner_high_commissioner = {
 	should_start_with = { always = no }
 }
 
-w20c_form_military_governor_military_governor = {
+w20c_form_chieftaincy_chief_chieftess = {
 	law_group_type = w20c_state_form
 	index = 24
 	can_have = { always = yes }
@@ -198,7 +198,7 @@ w20c_form_military_governor_military_governor = {
 	should_start_with = { always = no }
 }
 
-w20c_form_order_sheikh_sheikha = {
+w20c_form_circle_district_president_district_president = {
 	law_group_type = w20c_state_form
 	index = 25
 	can_have = { always = yes }
@@ -206,7 +206,7 @@ w20c_form_order_sheikh_sheikha = {
 	should_start_with = { always = no }
 }
 
-w20c_form_people_s_republic_chairman_chairwoman = {
+w20c_form_circles_district_president_district_president = {
 	law_group_type = w20c_state_form
 	index = 26
 	can_have = { always = yes }
@@ -214,7 +214,7 @@ w20c_form_people_s_republic_chairman_chairwoman = {
 	should_start_with = { always = no }
 }
 
-w20c_form_principality_prince_princess = {
+w20c_form_circuit_tao_yin_tao_yin = {
 	law_group_type = w20c_state_form
 	index = 27
 	can_have = { always = yes }
@@ -222,7 +222,7 @@ w20c_form_principality_prince_princess = {
 	should_start_with = { always = no }
 }
 
-w20c_form_republic_president_president = {
+w20c_form_city_governorate_city_governor_city_governor = {
 	law_group_type = w20c_state_form
 	index = 28
 	can_have = { always = yes }
@@ -230,7 +230,7 @@ w20c_form_republic_president_president = {
 	should_start_with = { always = no }
 }
 
-w20c_form_republic_state_head_state_head = {
+w20c_form_city_state_bale_bale = {
 	law_group_type = w20c_state_form
 	index = 29
 	can_have = { always = yes }
@@ -238,7 +238,7 @@ w20c_form_republic_state_head_state_head = {
 	should_start_with = { always = no }
 }
 
-w20c_form_republic_state_president_state_president = {
+w20c_form_colony_administrator_administrator = {
 	law_group_type = w20c_state_form
 	index = 30
 	can_have = { always = yes }
@@ -246,7 +246,7 @@ w20c_form_republic_state_president_state_president = {
 	should_start_with = { always = no }
 }
 
-w20c_form_sheikh_sheikha = {
+w20c_form_colony_delegate_delegate = {
 	law_group_type = w20c_state_form
 	index = 31
 	can_have = { always = yes }
@@ -254,7 +254,7 @@ w20c_form_sheikh_sheikha = {
 	should_start_with = { always = no }
 }
 
-w20c_form_sheikhdom_sheikh_sheikha = {
+w20c_form_colony_governor_governor = {
 	law_group_type = w20c_state_form
 	index = 32
 	can_have = { always = yes }
@@ -262,7 +262,7 @@ w20c_form_sheikhdom_sheikh_sheikha = {
 	should_start_with = { always = no }
 }
 
-w20c_form_state_dalai_lama_dalai_lama = {
+w20c_form_colony_lieutenant_governor_lieutenant_governor = {
 	law_group_type = w20c_state_form
 	index = 33
 	can_have = { always = yes }
@@ -270,7 +270,7 @@ w20c_form_state_dalai_lama_dalai_lama = {
 	should_start_with = { always = no }
 }
 
-w20c_form_state_maharaja_maharani = {
+w20c_form_colony_prime_minister_prime_minister = {
 	law_group_type = w20c_state_form
 	index = 34
 	can_have = { always = yes }
@@ -278,7 +278,7 @@ w20c_form_state_maharaja_maharani = {
 	should_start_with = { always = no }
 }
 
-w20c_form_state_penlop_penlop = {
+w20c_form_colony_royal_commissioner_royal_commissioner = {
 	law_group_type = w20c_state_form
 	index = 35
 	can_have = { always = yes }
@@ -286,7 +286,7 @@ w20c_form_state_penlop_penlop = {
 	should_start_with = { always = no }
 }
 
-w20c_form_state_prime_minister_prime_minister = {
+w20c_form_command_mushir_mushir = {
 	law_group_type = w20c_state_form
 	index = 36
 	can_have = { always = yes }
@@ -294,7 +294,7 @@ w20c_form_state_prime_minister_prime_minister = {
 	should_start_with = { always = no }
 }
 
-w20c_form_sultan_sultana = {
+w20c_form_condominium_governor_general_governor_general = {
 	law_group_type = w20c_state_form
 	index = 37
 	can_have = { always = yes }
@@ -302,7 +302,7 @@ w20c_form_sultan_sultana = {
 	should_start_with = { always = no }
 }
 
-w20c_form_sultanate_sultan_sultana = {
+w20c_form_condominium_governor_governor = {
 	law_group_type = w20c_state_form
 	index = 38
 	can_have = { always = yes }
@@ -310,9 +310,1817 @@ w20c_form_sultanate_sultan_sultana = {
 	should_start_with = { always = no }
 }
 
-w20c_form_territory_chairman_chairwoman = {
+w20c_form_confederation_amenokal_amenokal = {
 	law_group_type = w20c_state_form
 	index = 39
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_confederation_president_president = {
+	law_group_type = w20c_state_form
+	index = 40
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_cossack_host_ataman_ataman = {
+	law_group_type = w20c_state_form
+	index = 41
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_county_amtmand_amtmand = {
+	law_group_type = w20c_state_form
+	index = 42
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_county_amtmann_amtmann = {
+	law_group_type = w20c_state_form
+	index = 43
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_county_county_governor_county_governor = {
+	law_group_type = w20c_state_form
+	index = 44
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_county_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 45
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_crown_colony_chief_commissioner_chief_commissioner = {
+	law_group_type = w20c_state_form
+	index = 46
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_crown_colony_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 47
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_crown_land_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 48
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_datuship_datu_datu = {
+	law_group_type = w20c_state_form
+	index = 49
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_department_prefect_prefect = {
+	law_group_type = w20c_state_form
+	index = 50
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_dependency_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 51
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_diocese_diocesan_governor_diocesan_governor = {
+	law_group_type = w20c_state_form
+	index = 52
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_district_civil_governor_civil_governor = {
+	law_group_type = w20c_state_form
+	index = 53
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_district_commissioner_commissioner = {
+	law_group_type = w20c_state_form
+	index = 54
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_district_district_commissioner_district_commissioner = {
+	law_group_type = w20c_state_form
+	index = 55
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_district_district_president_district_president = {
+	law_group_type = w20c_state_form
+	index = 56
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_district_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 57
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_district_high_commissioner_high_commissioner = {
+	law_group_type = w20c_state_form
+	index = 58
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_district_shaykh_shaykha = {
+	law_group_type = w20c_state_form
+	index = 59
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_division_kumasihene_kumasihene = {
+	law_group_type = w20c_state_form
+	index = 60
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_dual_monarchy_emperor_empress = {
+	law_group_type = w20c_state_form
+	index = 61
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_duchy_duke_duchess = {
+	law_group_type = w20c_state_form
+	index = 62
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_duchy_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 63
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_duchy_regent_regent = {
+	law_group_type = w20c_state_form
+	index = 64
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_ecclesiastical_estate_jebtsundamba_jebtsundamba = {
+	law_group_type = w20c_state_form
+	index = 65
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_ecclesiastical_estate_lama_ruler_lama_ruler = {
+	law_group_type = w20c_state_form
+	index = 66
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_ecclesiastical_estate_panchen_lama_panchen_lama = {
+	law_group_type = w20c_state_form
+	index = 67
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_emirate_amir_amira = {
+	law_group_type = w20c_state_form
+	index = 68
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_emirate_emir_emira = {
+	law_group_type = w20c_state_form
+	index = 69
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_emirate_etsu_etsu = {
+	law_group_type = w20c_state_form
+	index = 70
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_emirate_etsu_queen = {
+	law_group_type = w20c_state_form
+	index = 71
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_emirate_shehu_shehu = {
+	law_group_type = w20c_state_form
+	index = 72
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_empire_emperor_empress = {
+	law_group_type = w20c_state_form
+	index = 73
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_empire_shah_queen = {
+	law_group_type = w20c_state_form
+	index = 74
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_empire_sultan_sultana = {
+	law_group_type = w20c_state_form
+	index = 75
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_empire_tsar_tsarina = {
+	law_group_type = w20c_state_form
+	index = 76
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_fief_galadima_galadima = {
+	law_group_type = w20c_state_form
+	index = 77
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_free_city_first_mayor_first_mayor = {
+	law_group_type = w20c_state_form
+	index = 78
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_free_city_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 79
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_free_city_mayor_mayor = {
+	law_group_type = w20c_state_form
+	index = 80
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_free_city_president_president = {
+	law_group_type = w20c_state_form
+	index = 81
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_free_state_chairman_chairwoman = {
+	law_group_type = w20c_state_form
+	index = 82
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_free_state_prime_minister_prime_minister = {
+	law_group_type = w20c_state_form
+	index = 83
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_free_state_state_director_state_director = {
+	law_group_type = w20c_state_form
+	index = 84
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_frontier_command_commander_in_chief_commander_in_chief = {
+	law_group_type = w20c_state_form
+	index = 85
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_garrison_area_army_commander_army_commander = {
+	law_group_type = w20c_state_form
+	index = 86
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_government_general_governor_general_governor_general = {
+	law_group_type = w20c_state_form
+	index = 87
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_government_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 88
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_governor_general_governor_general = {
+	law_group_type = w20c_state_form
+	index = 89
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_governorate_amil_amil = {
+	law_group_type = w20c_state_form
+	index = 90
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_governorate_first_secretary_first_secretary = {
+	law_group_type = w20c_state_form
+	index = 91
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_governorate_general_governor_general_governor_general = {
+	law_group_type = w20c_state_form
+	index = 92
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_governorate_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 93
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_governorate_military_governor_military_governor = {
+	law_group_type = w20c_state_form
+	index = 94
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_governorate_naib_naib = {
+	law_group_type = w20c_state_form
+	index = 95
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_governorate_wali_wali = {
+	law_group_type = w20c_state_form
+	index = 96
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_grand_duchy_governor_general_governor_general = {
+	law_group_type = w20c_state_form
+	index = 97
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_grand_duchy_grand_duke_grand_duchess = {
+	law_group_type = w20c_state_form
+	index = 98
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_high_commission_high_commissioner_high_commissioner = {
+	law_group_type = w20c_state_form
+	index = 99
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_highlands_captain_captain = {
+	law_group_type = w20c_state_form
+	index = 100
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_imamate_imam_imam = {
+	law_group_type = w20c_state_form
+	index = 101
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_imamate_imam_queen = {
+	law_group_type = w20c_state_form
+	index = 102
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_imperial_territory_imperial_governor_imperial_governor = {
+	law_group_type = w20c_state_form
+	index = 103
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_inspectorate_general_inspector_general_inspector_general = {
+	law_group_type = w20c_state_form
+	index = 104
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kaiser_kaiserin = {
+	law_group_type = w20c_state_form
+	index = 105
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_khalifate_khalifa_khalifa = {
+	law_group_type = w20c_state_form
+	index = 106
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_khanate_emir_emira = {
+	law_group_type = w20c_state_form
+	index = 107
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_khanate_ilkhani_ilkhani = {
+	law_group_type = w20c_state_form
+	index = 108
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_khanate_khan_khatun = {
+	law_group_type = w20c_state_form
+	index = 109
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_khedivate_khedive_khedivah = {
+	law_group_type = w20c_state_form
+	index = 110
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_khoshun_noyon_noyon = {
+	law_group_type = w20c_state_form
+	index = 111
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_aku_queen = {
+	law_group_type = w20c_state_form
+	index = 112
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_alaafin_queen = {
+	law_group_type = w20c_state_form
+	index = 113
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_alfa_alfa = {
+	law_group_type = w20c_state_form
+	index = 114
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_ata_queen = {
+	law_group_type = w20c_state_form
+	index = 115
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_ban_ban = {
+	law_group_type = w20c_state_form
+	index = 116
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_burba_burba = {
+	law_group_type = w20c_state_form
+	index = 117
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_faama_faama = {
+	law_group_type = w20c_state_form
+	index = 118
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 119
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_king_queen = {
+	law_group_type = w20c_state_form
+	index = 120
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_lama_king_lama_king = {
+	law_group_type = w20c_state_form
+	index = 121
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_maharaja_maharani = {
+	law_group_type = w20c_state_form
+	index = 122
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_makk_queen = {
+	law_group_type = w20c_state_form
+	index = 123
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_mogho_naba_mogho_naba = {
+	law_group_type = w20c_state_form
+	index = 124
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_nayiri_queen = {
+	law_group_type = w20c_state_form
+	index = 125
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_oba_queen = {
+	law_group_type = w20c_state_form
+	index = 126
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_ooni_queen = {
+	law_group_type = w20c_state_form
+	index = 127
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_prime_minister_prime_minister = {
+	law_group_type = w20c_state_form
+	index = 128
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_regent_regent = {
+	law_group_type = w20c_state_form
+	index = 129
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_kingdom_yagbonwura_queen = {
+	law_group_type = w20c_state_form
+	index = 130
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_krai_first_secretary_first_secretary = {
+	law_group_type = w20c_state_form
+	index = 131
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_lamidate_lamido_lamido = {
+	law_group_type = w20c_state_form
+	index = 132
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_land_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 133
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_land_land_president_land_president = {
+	law_group_type = w20c_state_form
+	index = 134
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_league_league_head_league_head = {
+	law_group_type = w20c_state_form
+	index = 135
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_leased_territory_chief_commander_chief_commander = {
+	law_group_type = w20c_state_form
+	index = 136
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_leased_territory_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 137
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_liwa_mutasarrif_mutasarrifa = {
+	law_group_type = w20c_state_form
+	index = 138
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_mandate_commissioner_commissioner = {
+	law_group_type = w20c_state_form
+	index = 139
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_mandate_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 140
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_mandated_territory_high_commissioner_high_commissioner = {
+	law_group_type = w20c_state_form
+	index = 141
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_margraviate_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 142
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_military_department_commanding_general_commanding_general = {
+	law_group_type = w20c_state_form
+	index = 143
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_military_district_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 144
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_military_district_military_governor_military_governor = {
+	law_group_type = w20c_state_form
+	index = 145
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_military_governor_military_governor = {
+	law_group_type = w20c_state_form
+	index = 146
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_military_governorship_general_general = {
+	law_group_type = w20c_state_form
+	index = 147
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_military_governorship_military_governor_military_governor = {
+	law_group_type = w20c_state_form
+	index = 148
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_military_region_commandant_commandant = {
+	law_group_type = w20c_state_form
+	index = 149
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_military_territory_commandant_commandant = {
+	law_group_type = w20c_state_form
+	index = 150
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_military_territory_commissioner_commissioner = {
+	law_group_type = w20c_state_form
+	index = 151
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_monastic_estate_jamyang_zhepa_jamyang_zhepa = {
+	law_group_type = w20c_state_form
+	index = 152
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_monthon_commissioner_commissioner = {
+	law_group_type = w20c_state_form
+	index = 153
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_monthon_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 154
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_mutasarrifate_mutasarrif_mutasarrif = {
+	law_group_type = w20c_state_form
+	index = 155
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_oblast_first_secretary_first_secretary = {
+	law_group_type = w20c_state_form
+	index = 156
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_oblast_president_president = {
+	law_group_type = w20c_state_form
+	index = 157
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_occupied_territory_resident_resident = {
+	law_group_type = w20c_state_form
+	index = 158
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_okrug_voivode_voivode = {
+	law_group_type = w20c_state_form
+	index = 159
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_order_land_muqaddam_muqaddama = {
+	law_group_type = w20c_state_form
+	index = 160
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_order_sheikh_sheikha = {
+	law_group_type = w20c_state_form
+	index = 161
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_pashalik_pasha_pasha = {
+	law_group_type = w20c_state_form
+	index = 162
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_penal_colony_military_governor_military_governor = {
+	law_group_type = w20c_state_form
+	index = 163
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_people_s_republic_chairman_chairwoman = {
+	law_group_type = w20c_state_form
+	index = 164
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_people_s_state_state_president_state_president = {
+	law_group_type = w20c_state_form
+	index = 165
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_political_council_council_chairman_council_chairwoman = {
+	law_group_type = w20c_state_form
+	index = 166
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_possession_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 167
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_prefecture_director_director = {
+	law_group_type = w20c_state_form
+	index = 168
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_prefecture_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 169
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_prefecture_prefect_prefect = {
+	law_group_type = w20c_state_form
+	index = 170
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_prince_bishopric_prince_bishop_prince_bishop = {
+	law_group_type = w20c_state_form
+	index = 171
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_princely_county_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 172
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_principalities_chief_chieftess = {
+	law_group_type = w20c_state_form
+	index = 173
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_principalities_rajah_rani = {
+	law_group_type = w20c_state_form
+	index = 174
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_principality_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 175
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_principality_lord_lord = {
+	law_group_type = w20c_state_form
+	index = 176
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_principality_prince_princess = {
+	law_group_type = w20c_state_form
+	index = 177
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_principality_regent_regent = {
+	law_group_type = w20c_state_form
+	index = 178
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_principality_trizin_trizin = {
+	law_group_type = w20c_state_form
+	index = 179
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_principality_vali_vali = {
+	law_group_type = w20c_state_form
+	index = 180
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_principality_wagshum_wagshum = {
+	law_group_type = w20c_state_form
+	index = 181
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_protectorate_chief_commissioner_chief_commissioner = {
+	law_group_type = w20c_state_form
+	index = 182
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_protectorate_commissioner_commissioner = {
+	law_group_type = w20c_state_form
+	index = 183
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_protectorate_consul_general_consul_general = {
+	law_group_type = w20c_state_form
+	index = 184
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_protectorate_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 185
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_protectorate_high_commissioner_high_commissioner = {
+	law_group_type = w20c_state_form
+	index = 186
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_protectorate_lieutenant_governor_lieutenant_governor = {
+	law_group_type = w20c_state_form
+	index = 187
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_protectorate_resident_superior_resident_superior = {
+	law_group_type = w20c_state_form
+	index = 188
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_chairman_chairwoman = {
+	law_group_type = w20c_state_form
+	index = 189
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_commissioner_commissioner = {
+	law_group_type = w20c_state_form
+	index = 190
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_emir_emira = {
+	law_group_type = w20c_state_form
+	index = 191
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_garpon_garpon = {
+	law_group_type = w20c_state_form
+	index = 192
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_garrison_commander_garrison_commander = {
+	law_group_type = w20c_state_form
+	index = 193
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 194
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_hakim_hakim = {
+	law_group_type = w20c_state_form
+	index = 195
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_head_of_province_head_of_province = {
+	law_group_type = w20c_state_form
+	index = 196
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_military_governor_military_governor = {
+	law_group_type = w20c_state_form
+	index = 197
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_minister_of_state_minister_of_state = {
+	law_group_type = w20c_state_form
+	index = 198
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_mudir_mudira = {
+	law_group_type = w20c_state_form
+	index = 199
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_officer_in_charge_officer_in_charge = {
+	law_group_type = w20c_state_form
+	index = 200
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_prime_minister_prime_minister = {
+	law_group_type = w20c_state_form
+	index = 201
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_queen_s_commissioner_queen_s_commissioner = {
+	law_group_type = w20c_state_form
+	index = 202
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_sub_commissioner_sub_commissioner = {
+	law_group_type = w20c_state_form
+	index = 203
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_teji_teji = {
+	law_group_type = w20c_state_form
+	index = 204
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_province_wali_wali = {
+	law_group_type = w20c_state_form
+	index = 205
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_red_base_party_secretary_party_secretary = {
+	law_group_type = w20c_state_form
+	index = 206
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_regency_bey_bey = {
+	law_group_type = w20c_state_form
+	index = 207
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_region_civil_governor_civil_governor = {
+	law_group_type = w20c_state_form
+	index = 208
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_region_district_chief_district_chief = {
+	law_group_type = w20c_state_form
+	index = 209
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_region_elder_elder = {
+	law_group_type = w20c_state_form
+	index = 210
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_region_first_secretary_first_secretary = {
+	law_group_type = w20c_state_form
+	index = 211
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_region_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 212
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_region_lord_lieutenant_lord_lieutenant = {
+	law_group_type = w20c_state_form
+	index = 213
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_region_prefect_prefect = {
+	law_group_type = w20c_state_form
+	index = 214
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_republic_commander_commander = {
+	law_group_type = w20c_state_form
+	index = 215
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_republic_president_president = {
+	law_group_type = w20c_state_form
+	index = 216
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_republic_state_head_state_head = {
+	law_group_type = w20c_state_form
+	index = 217
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_republic_state_president_state_president = {
+	law_group_type = w20c_state_form
+	index = 218
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_residencies_resident_resident = {
+	law_group_type = w20c_state_form
+	index = 219
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_residency_amban_amban = {
+	law_group_type = w20c_state_form
+	index = 220
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_residency_councillor_councillor = {
+	law_group_type = w20c_state_form
+	index = 221
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_residency_general_resident_general_resident_general = {
+	law_group_type = w20c_state_form
+	index = 222
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_residency_resident_resident = {
+	law_group_type = w20c_state_form
+	index = 223
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sanjak_delegate_delegate = {
+	law_group_type = w20c_state_form
+	index = 224
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sanjak_mutasarrif_mutasarrif = {
+	law_group_type = w20c_state_form
+	index = 225
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_settlement_resident_resident = {
+	law_group_type = w20c_state_form
+	index = 226
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_shehudom_shehu_shehu = {
+	law_group_type = w20c_state_form
+	index = 227
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sheikh_sheikha = {
+	law_group_type = w20c_state_form
+	index = 228
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sheikhdom_sheikh_sheikha = {
+	law_group_type = w20c_state_form
+	index = 229
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_soviet_federation_first_secretary_first_secretary = {
+	law_group_type = w20c_state_form
+	index = 230
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_soviet_republic_chairman_chairwoman = {
+	law_group_type = w20c_state_form
+	index = 231
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_soviet_republic_first_secretary_first_secretary = {
+	law_group_type = w20c_state_form
+	index = 232
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_soviet_republic_general_secretary_general_secretary = {
+	law_group_type = w20c_state_form
+	index = 233
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_special_district_chief_executive_chief_executive = {
+	law_group_type = w20c_state_form
+	index = 234
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_special_municipality_mayor_mayoress = {
+	law_group_type = w20c_state_form
+	index = 235
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_state_dalai_lama_dalai_lama = {
+	law_group_type = w20c_state_form
+	index = 236
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_state_governor_general_governor_general = {
+	law_group_type = w20c_state_form
+	index = 237
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_state_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 238
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_state_maharaja_maharani = {
+	law_group_type = w20c_state_form
+	index = 239
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_state_penlop_penlop = {
+	law_group_type = w20c_state_form
+	index = 240
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_state_prime_minister_prime_minister = {
+	law_group_type = w20c_state_form
+	index = 241
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sultan_sultana = {
+	law_group_type = w20c_state_form
+	index = 242
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sultanate_alifa_alifa = {
+	law_group_type = w20c_state_form
+	index = 243
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sultanate_boqor_boqorad = {
+	law_group_type = w20c_state_form
+	index = 244
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sultanate_mbang_mbang = {
+	law_group_type = w20c_state_form
+	index = 245
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sultanate_raja_rani = {
+	law_group_type = w20c_state_form
+	index = 246
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_sultanate_sultan_sultana = {
+	law_group_type = w20c_state_form
+	index = 247
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_territory_chairman_chairwoman = {
+	law_group_type = w20c_state_form
+	index = 248
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_territory_chief_administrator_chief_administrator = {
+	law_group_type = w20c_state_form
+	index = 249
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_territory_governor_governor = {
+	law_group_type = w20c_state_form
+	index = 250
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_tribal_confederation_caid_caid = {
+	law_group_type = w20c_state_form
+	index = 251
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_tribal_confederation_ilkhani_ilkhani = {
+	law_group_type = w20c_state_form
+	index = 252
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_tribal_confederation_military_governor_military_governor = {
+	law_group_type = w20c_state_form
+	index = 253
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_tribal_confederation_nazir_nazira = {
+	law_group_type = w20c_state_form
+	index = 254
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_tribal_confederation_shaykh_shaykha = {
+	law_group_type = w20c_state_form
+	index = 255
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_tribal_land_chief_chieftess = {
+	law_group_type = w20c_state_form
+	index = 256
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_tribal_land_emir_emira = {
+	law_group_type = w20c_state_form
+	index = 257
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_tribal_land_paramount_sheikh_sheikha = {
+	law_group_type = w20c_state_form
+	index = 258
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_tribal_land_sardar_sardar = {
+	law_group_type = w20c_state_form
+	index = 259
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_tribal_land_sultan_sultana = {
+	law_group_type = w20c_state_form
+	index = 260
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_tribal_land_ugas_ugas = {
+	law_group_type = w20c_state_form
+	index = 261
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_tribes_amban_amban = {
+	law_group_type = w20c_state_form
+	index = 262
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_viceroyalty_viceroy_vicereine = {
+	law_group_type = w20c_state_form
+	index = 263
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_vilayet_wali_wali = {
+	law_group_type = w20c_state_form
+	index = 264
+	can_have = { always = yes }
+	can_pass = { always = no }
+	should_start_with = { always = no }
+}
+
+w20c_form_voivodeship_voivode_voivode = {
+	law_group_type = w20c_state_form
+	index = 265
 	can_have = { always = yes }
 	can_pass = { always = no }
 	should_start_with = { always = no }

@@ -1,0 +1,1381 @@
+﻿# Provinces that CK3 has no title for. Their counties join them in title history.
+d_w20c_abda = {
+	color = { 120 177 206 }
+	capital = c_asfi
+	definite_form = no
+}
+
+d_w20c_adamawa = {
+	color = { 186 61 129 }
+	capital = c_garoua
+	definite_form = no
+}
+
+d_w20c_aegean_islands = {
+	color = { 71 121 161 }
+	capital = c_rhodos
+	definite_form = no
+}
+
+d_w20c_alentejo = {
+	color = { 159 125 169 }
+	capital = c_beja
+	definite_form = no
+}
+
+d_w20c_ankara = {
+	color = { 80 99 114 }
+	capital = c_galatia
+	definite_form = no
+}
+
+d_w20c_arabistan_home = {
+	color = { 108 76 134 }
+	capital = c_tustar
+	definite_form = no
+}
+
+d_w20c_ardabil = {
+	color = { 76 194 204 }
+	capital = c_ardabil
+	definite_form = no
+}
+
+d_w20c_armenia = {
+	color = { 86 135 116 }
+	capital = c_hayk
+	definite_form = no
+}
+
+d_w20c_asahan = {
+	color = { 68 128 99 }
+	capital = c_SUM_panai
+	definite_form = no
+}
+
+d_w20c_atlas_marches = {
+	color = { 93 62 67 }
+	capital = c_taza
+	definite_form = no
+}
+
+d_w20c_baden = {
+	color = { 125 79 145 }
+	capital = c_baden
+	definite_form = no
+}
+
+d_w20c_baghdad = {
+	color = { 74 124 99 }
+	capital = c_baghdad
+	definite_form = no
+}
+
+d_w20c_bagirmi = {
+	color = { 205 178 61 }
+	capital = c_barma
+	definite_form = no
+}
+
+d_w20c_bakhtiari = {
+	color = { 83 164 162 }
+	capital = c_luristan
+	definite_form = no
+}
+
+d_w20c_bale = {
+	color = { 64 156 146 }
+	capital = c_bali
+	definite_form = no
+}
+
+d_w20c_bangkok = {
+	color = { 76 158 72 }
+	capital = c_nakhon_pathom
+	definite_form = no
+}
+
+d_w20c_battambang = {
+	color = { 62 208 87 }
+	capital = c_pursat
+	definite_form = no
+}
+
+d_w20c_bauchi = {
+	color = { 163 152 65 }
+	capital = c_bauchi
+	definite_form = no
+}
+
+d_w20c_bav_palatinate = {
+	color = { 128 171 153 }
+	capital = c_speyer
+	definite_form = no
+}
+
+d_w20c_belgian_limburg = {
+	color = { 154 143 96 }
+	capital = c_loon
+	definite_form = no
+}
+
+d_w20c_belgian_luxembourg = {
+	color = { 136 156 117 }
+	capital = c_bouillon
+	definite_form = no
+}
+
+d_w20c_bornu = {
+	color = { 192 135 102 }
+	capital = c_bornu
+	definite_form = no
+}
+
+d_w20c_brabant = {
+	color = { 137 86 161 }
+	capital = c_brabant
+	definite_form = no
+}
+
+d_w20c_campania = {
+	color = { 168 147 101 }
+	capital = c_salerno
+	definite_form = no
+}
+
+d_w20c_canea = {
+	color = { 165 69 109 }
+	capital = c_chania
+	definite_form = no
+}
+
+d_w20c_central_greece = {
+	color = { 142 96 128 }
+	capital = c_aetolia
+	definite_form = no
+}
+
+d_w20c_chad_home = {
+	color = { 81 173 104 }
+	capital = c_baguirmi
+	definite_form = no
+}
+
+d_w20c_chala = {
+	color = { 143 101 131 }
+	capital = c_chakla
+	definite_form = no
+}
+
+d_w20c_chamdo = {
+	color = { 172 104 142 }
+	capital = c_qamdo
+	definite_form = no
+}
+
+d_w20c_chinkangshan = {
+	color = { 75 101 67 }
+	capital = c_jizhou_3
+	definite_form = no
+}
+
+d_w20c_coburg_gotha = {
+	color = { 174 199 85 }
+	capital = c_coburg
+	definite_form = no
+}
+
+d_w20c_cyclades = {
+	color = { 130 163 158 }
+	capital = c_naxos
+	definite_form = no
+}
+
+d_w20c_dahomey = {
+	color = { 161 96 73 }
+	capital = c_abomey
+	definite_form = no
+}
+
+d_w20c_darfur_centre = {
+	color = { 103 130 79 }
+	capital = c_el_fasher
+	definite_form = no
+}
+
+d_w20c_darfur_north = {
+	color = { 72 85 206 }
+	capital = c_dar-al-rih
+	definite_form = no
+}
+
+d_w20c_darfur_south = {
+	color = { 195 93 98 }
+	capital = c_dar_al-said
+	definite_form = no
+}
+
+d_w20c_deli = {
+	color = { 125 132 80 }
+	capital = c_SUM_perlak
+	definite_form = no
+}
+
+d_w20c_dibra = {
+	color = { 160 105 81 }
+	capital = c_debar
+	definite_form = no
+}
+
+d_w20c_dutch_east_indies_home = {
+	color = { 131 107 151 }
+	capital = c_JAV_sunda
+	definite_form = no
+}
+
+d_w20c_east_flanders = {
+	color = { 64 96 163 }
+	capital = c_gent
+	definite_form = no
+}
+
+d_w20c_east_java = {
+	color = { 88 149 94 }
+	capital = c_JAV_janggala
+	definite_form = no
+}
+
+d_w20c_elizavetpol = {
+	color = { 96 209 65 }
+	capital = c_aran
+	definite_form = no
+}
+
+d_w20c_erzerum = {
+	color = { 105 95 76 }
+	capital = c_theodosiopolis
+	definite_form = no
+}
+
+d_w20c_estremadura = {
+	color = { 93 166 104 }
+	capital = c_lisboa
+	definite_form = no
+}
+
+d_w20c_faroes = {
+	color = { 64 162 191 }
+	capital = c_faereyar
+	definite_form = no
+}
+
+d_w20c_fourth_army_home = {
+	color = { 130 151 150 }
+	capital = c_turuberan
+	definite_form = no
+}
+
+d_w20c_fowling = {
+	color = { 102 128 83 }
+	capital = c_fuzhou_4
+	definite_form = no
+}
+
+d_w20c_georgia = {
+	color = { 101 120 97 }
+	capital = c_odishi
+	definite_form = no
+}
+
+d_w20c_german_east_africa = {
+	color = { 117 161 130 }
+	capital = c_tanga
+	definite_form = no
+}
+
+d_w20c_gojjam = {
+	color = { 114 88 107 }
+	capital = c_gojjam
+	definite_form = no
+}
+
+d_w20c_gothenburg = {
+	color = { 201 131 120 }
+	capital = c_vastergotland
+	definite_form = no
+}
+
+d_w20c_goundafa = {
+	color = { 89 161 177 }
+	capital = c_tinmallal
+	definite_form = no
+}
+
+d_w20c_great_plain = {
+	color = { 76 129 104 }
+	capital = c_csanad
+	definite_form = no
+}
+
+d_w20c_groningen = {
+	color = { 62 145 97 }
+	capital = c_groningen
+	definite_form = no
+}
+
+d_w20c_gwandu = {
+	color = { 136 86 84 }
+	capital = c_kebbi
+	definite_form = no
+}
+
+d_w20c_gwari = {
+	color = { 169 156 127 }
+	capital = c_guwari
+	definite_form = no
+}
+
+d_w20c_hail = {
+	color = { 186 164 60 }
+	capital = c_hail
+	definite_form = no
+}
+
+d_w20c_hainaut = {
+	color = { 61 201 209 }
+	capital = c_hainaut
+	definite_form = no
+}
+
+d_w20c_hamburg = {
+	color = { 206 200 141 }
+	capital = c_hamburg
+	definite_form = no
+}
+
+d_w20c_hanover = {
+	color = { 198 139 64 }
+	capital = c_hannover
+	definite_form = no
+}
+
+d_w20c_harar = {
+	color = { 112 138 184 }
+	capital = c_harar
+	definite_form = no
+}
+
+d_w20c_harju = {
+	color = { 146 147 119 }
+	capital = c_reval
+	definite_form = no
+}
+
+d_w20c_igala = {
+	color = { 102 177 114 }
+	capital = c_igala
+	definite_form = no
+}
+
+d_w20c_indochina_home = {
+	color = { 136 96 181 }
+	capital = c_baigaur
+	definite_form = no
+}
+
+d_w20c_indragiri = {
+	color = { 152 62 196 }
+	capital = c_SUM_indragiri
+	definite_form = no
+}
+
+d_w20c_jibat_mecha = {
+	color = { 129 125 79 }
+	capital = c_damot
+	definite_form = no
+}
+
+d_w20c_jimma = {
+	color = { 121 144 127 }
+	capital = c_innarya
+	definite_form = no
+}
+
+d_w20c_jubaland = {
+	color = { 108 83 73 }
+	capital = c_pate
+	definite_form = no
+}
+
+d_w20c_kababish = {
+	color = { 75 102 135 }
+	capital = c_wadi_el-milk
+	definite_form = no
+}
+
+d_w20c_kaffa = {
+	color = { 60 107 150 }
+	capital = c_kaffa
+	definite_form = no
+}
+
+d_w20c_karbala = {
+	color = { 107 159 157 }
+	capital = c_karbala
+	definite_form = no
+}
+
+d_w20c_karelia = {
+	color = { 117 209 107 }
+	capital = c_onega
+	definite_form = no
+}
+
+d_w20c_karshi = {
+	color = { 154 88 84 }
+	capital = c_nakhshab
+	definite_form = no
+}
+
+d_w20c_katagum = {
+	color = { 88 77 120 }
+	capital = c_katagum
+	definite_form = no
+}
+
+d_w20c_katsina = {
+	color = { 161 174 148 }
+	capital = c_katsina
+	definite_form = no
+}
+
+d_w20c_kaunas = {
+	color = { 92 165 79 }
+	capital = c_trakai
+	definite_form = no
+}
+
+d_w20c_kedah = {
+	color = { 68 74 162 }
+	capital = c_MAL_kedah
+	definite_form = no
+}
+
+d_w20c_kelantan = {
+	color = { 81 85 69 }
+	capital = c_MAL_kelantan
+	definite_form = no
+}
+
+d_w20c_kham = {
+	color = { 99 142 160 }
+	capital = c_markam
+	definite_form = no
+}
+
+d_w20c_khamseh = {
+	color = { 80 182 108 }
+	capital = c_zanjan
+	definite_form = no
+}
+
+d_w20c_khamseh_tribes = {
+	color = { 76 140 164 }
+	capital = c_darabjerd
+	definite_form = no
+}
+
+d_w20c_khorasan_home = {
+	color = { 162 85 141 }
+	capital = c_tus
+	definite_form = no
+}
+
+d_w20c_kielce = {
+	color = { 109 151 193 }
+	capital = c_sandomierska
+	definite_form = no
+}
+
+d_w20c_kirkuk = {
+	color = { 105 76 93 }
+	capital = c_kirkuk
+	definite_form = no
+}
+
+d_w20c_kontagora = {
+	color = { 126 185 95 }
+	capital = c_yauri
+	definite_form = no
+}
+
+d_w20c_korat = {
+	color = { 183 91 132 }
+	capital = c_dong_si_mahosot
+	definite_form = no
+}
+
+d_w20c_kuhgiluyeh = {
+	color = { 196 86 99 }
+	capital = c_arrajan
+	definite_form = no
+}
+
+d_w20c_kumasi = {
+	color = { 136 183 84 }
+	capital = c_kumasi
+	definite_form = no
+}
+
+d_w20c_labrang = {
+	color = { 129 66 151 }
+	capital = c_sangqu
+	definite_form = no
+}
+
+d_w20c_lagos_home = {
+	color = { 188 183 114 }
+	capital = c_ijebu
+	definite_form = no
+}
+
+d_w20c_lampang = {
+	color = { 90 89 89 }
+	capital = c_lampang
+	definite_form = no
+}
+
+d_w20c_latgale = {
+	color = { 179 115 113 }
+	capital = c_jersika
+	definite_form = no
+}
+
+d_w20c_lippe = {
+	color = { 179 135 123 }
+	capital = c_lippe
+	definite_form = no
+}
+
+d_w20c_lower_aulaqi = {
+	color = { 155 207 73 }
+	capital = c_dathina
+	definite_form = no
+}
+
+d_w20c_lublin = {
+	color = { 116 200 100 }
+	capital = c_lubelska
+	definite_form = no
+}
+
+d_w20c_lucerne = {
+	color = { 67 135 63 }
+	capital = c_aargau
+	definite_form = no
+}
+
+d_w20c_madeira = {
+	color = { 168 159 148 }
+	capital = c_madeira
+	definite_form = no
+}
+
+d_w20c_madrid = {
+	color = { 106 156 74 }
+	capital = c_madrid
+	definite_form = no
+}
+
+d_w20c_majeerteen = {
+	color = { 157 110 209 }
+	capital = c_busaso
+	definite_form = no
+}
+
+d_w20c_malta = {
+	color = { 86 159 125 }
+	capital = c_malta
+	definite_form = no
+}
+
+d_w20c_mandara = {
+	color = { 167 82 90 }
+	capital = c_wandala
+	definite_form = no
+}
+
+d_w20c_manga = {
+	color = { 108 142 154 }
+	capital = c_garumele
+	definite_form = no
+}
+
+d_w20c_manila = {
+	color = { 161 130 114 }
+	capital = c_PHI_tondo
+	definite_form = no
+}
+
+d_w20c_maribor = {
+	color = { 130 86 100 }
+	capital = c_liebnitz
+	definite_form = no
+}
+
+d_w20c_marrakesh = {
+	color = { 110 109 126 }
+	capital = c_marrakesh
+	definite_form = no
+}
+
+d_w20c_mecca = {
+	color = { 175 133 194 }
+	capital = c_mecca
+	definite_form = no
+}
+
+d_w20c_memel = {
+	color = { 148 103 201 }
+	capital = c_memel
+	definite_form = no
+}
+
+d_w20c_mikkeli = {
+	color = { 103 136 142 }
+	capital = c_olavinlinna
+	definite_form = no
+}
+
+d_w20c_mindoro = {
+	color = { 198 162 176 }
+	capital = c_PHI_ma-i
+	definite_form = no
+}
+
+d_w20c_monastir = {
+	color = { 193 126 96 }
+	capital = c_ohrid
+	definite_form = no
+}
+
+d_w20c_mukri = {
+	color = { 76 209 116 }
+	capital = c_bailaqan
+	definite_form = no
+}
+
+d_w20c_muntafiq = {
+	color = { 139 130 130 }
+	capital = c_akhadid
+	definite_form = no
+}
+
+d_w20c_muri = {
+	color = { 111 207 147 }
+	capital = c_kwararafa
+	definite_form = no
+}
+
+d_w20c_nakhon_sawan = {
+	color = { 157 145 149 }
+	capital = c_chakangrao
+	definite_form = no
+}
+
+d_w20c_namur = {
+	color = { 157 108 187 }
+	capital = c_namur
+	definite_form = no
+}
+
+d_w20c_nan = {
+	color = { 102 104 67 }
+	capital = c_nan_asia
+	definite_form = no
+}
+
+d_w20c_nejd = {
+	color = { 184 106 122 }
+	capital = c_yamama
+	definite_form = no
+}
+
+d_w20c_neuchatel = {
+	color = { 60 123 91 }
+	capital = c_neuchatel
+	definite_form = no
+}
+
+d_w20c_nguru = {
+	color = { 137 143 74 }
+	capital = c_munio
+	definite_form = no
+}
+
+d_w20c_nigeria_home = {
+	color = { 191 95 89 }
+	capital = c_ijebu
+	definite_form = no
+}
+
+d_w20c_nishapur = {
+	color = { 76 112 103 }
+	capital = c_nishapur
+	definite_form = no
+}
+
+d_w20c_north_brabant = {
+	color = { 166 182 86 }
+	capital = c_taxandria
+	definite_form = no
+}
+
+d_w20c_northern_ireland = {
+	color = { 167 164 83 }
+	capital = c_oriel
+	definite_form = no
+}
+
+d_w20c_northern_nigeria = {
+	color = { 91 61 65 }
+	capital = c_kaduna
+	definite_form = no
+}
+
+d_w20c_northern_nigeria_home = {
+	color = { 182 155 119 }
+	capital = c_kyadya
+	definite_form = no
+}
+
+d_w20c_northern_territories = {
+	color = { 113 64 75 }
+	capital = c_dagomba
+	definite_form = no
+}
+
+d_w20c_nupe = {
+	color = { 117 124 148 }
+	capital = c_nupe
+	definite_form = no
+}
+
+d_w20c_nyarong = {
+	color = { 90 153 67 }
+	capital = c_nyagrong
+	definite_form = no
+}
+
+d_w20c_obbia = {
+	color = { 152 160 203 }
+	capital = c_hobyo
+	definite_form = no
+}
+
+d_w20c_odessa = {
+	color = { 90 101 122 }
+	capital = c_odessa
+	definite_form = no
+}
+
+d_w20c_oldenburg = {
+	color = { 102 135 68 }
+	capital = c_oldenburg
+	definite_form = no
+}
+
+d_w20c_overijssel = {
+	color = { 161 165 136 }
+	capital = c_oversticht
+	definite_form = no
+}
+
+d_w20c_oyo = {
+	color = { 108 144 140 }
+	capital = c_oyo
+	definite_form = no
+}
+
+d_w20c_palestine_south = {
+	color = { 130 81 209 }
+	capital = c_jaffa
+	definite_form = no
+}
+
+d_w20c_patani = {
+	color = { 152 136 140 }
+	capital = c_MAL_patani
+	definite_form = no
+}
+
+d_w20c_peking = {
+	color = { 159 145 139 }
+	capital = c_youzhou
+	definite_form = no
+}
+
+d_w20c_persian_kurdistan = {
+	color = { 155 116 184 }
+	capital = c_dinawar
+	definite_form = no
+}
+
+d_w20c_persian_luristan = {
+	color = { 99 197 154 }
+	capital = c_saimara
+	definite_form = no
+}
+
+d_w20c_phuket = {
+	color = { 124 143 187 }
+	capital = c_THAI_takua_pa
+	definite_form = no
+}
+
+d_w20c_pirin = {
+	color = { 88 80 155 }
+	capital = c_pirin
+	definite_form = no
+}
+
+d_w20c_polish_silesia = {
+	color = { 78 192 76 }
+	capital = c_bethen
+	definite_form = no
+}
+
+d_w20c_pomorze = {
+	color = { 68 140 209 }
+	capital = c_torun
+	definite_form = no
+}
+
+d_w20c_powo = {
+	color = { 92 122 125 }
+	capital = c_bome
+	definite_form = no
+}
+
+d_w20c_prague = {
+	color = { 196 189 153 }
+	capital = c_praha
+	definite_form = no
+}
+
+d_w20c_prussia_home = {
+	color = { 68 123 147 }
+	capital = c_brandenburg
+	definite_form = no
+}
+
+d_w20c_prussian_saxony = {
+	color = { 69 92 92 }
+	capital = c_magdeburg
+	definite_form = no
+}
+
+d_w20c_pusht_i_kuh = {
+	color = { 147 85 159 }
+	capital = c_masabadhan
+	definite_form = no
+}
+
+d_w20c_qain = {
+	color = { 93 206 146 }
+	capital = c_qain
+	definite_form = no
+}
+
+d_w20c_qashqai = {
+	color = { 94 145 191 }
+	capital = c_istakhr
+	definite_form = no
+}
+
+d_w20c_qasim = {
+	color = { 103 119 185 }
+	capital = c_qasim
+	definite_form = no
+}
+
+d_w20c_qazvin = {
+	color = { 146 123 123 }
+	capital = c_qazwin
+	definite_form = no
+}
+
+d_w20c_qom_kashan = {
+	color = { 63 72 87 }
+	capital = c_qom
+	definite_form = no
+}
+
+d_w20c_quaiti = {
+	color = { 137 61 76 }
+	capital = c_mahra
+	definite_form = no
+}
+
+d_w20c_rif = {
+	color = { 120 155 121 }
+	capital = c_melilla
+	definite_form = no
+}
+
+d_w20c_riga = {
+	color = { 89 134 193 }
+	capital = c_riga
+	definite_form = no
+}
+
+d_w20c_sada = {
+	color = { 88 143 126 }
+	capital = c_najran
+	definite_form = no
+}
+
+d_w20c_salzburg = {
+	color = { 62 177 151 }
+	capital = c_salzburg
+	definite_form = no
+}
+
+d_w20c_samar = {
+	color = { 176 60 168 }
+	capital = c_PHI_samar
+	definite_form = no
+}
+
+d_w20c_samos = {
+	color = { 142 135 155 }
+	capital = c_chios
+	definite_form = no
+}
+
+d_w20c_sanaa = {
+	color = { 143 148 171 }
+	capital = c_sanaa
+	definite_form = no
+}
+
+d_w20c_schleswig_holstein = {
+	color = { 104 83 196 }
+	capital = c_kiel
+	definite_form = no
+}
+
+d_w20c_scutari = {
+	color = { 99 123 78 }
+	capital = c_duklja
+	definite_form = no
+}
+
+d_w20c_semnan = {
+	color = { 132 143 153 }
+	capital = c_khuwar
+	definite_form = no
+}
+
+d_w20c_shantung_railway = {
+	color = { 178 124 114 }
+	capital = c_weizhou_4
+	definite_form = no
+}
+
+d_w20c_sidamo = {
+	color = { 156 182 132 }
+	capital = c_dara
+	definite_form = no
+}
+
+d_w20c_silingol = {
+	color = { 65 173 134 }
+	capital = c_LIAO_ulagaian
+	definite_form = no
+}
+
+d_w20c_sirhan = {
+	color = { 97 165 67 }
+	capital = c_sirhan
+	definite_form = no
+}
+
+d_w20c_sofia = {
+	color = { 114 66 96 }
+	capital = c_sredets
+	definite_form = no
+}
+
+d_w20c_sokoto = {
+	color = { 146 183 139 }
+	capital = c_sokoto
+	definite_form = no
+}
+
+d_w20c_somaliland = {
+	color = { 155 102 82 }
+	capital = c_mogadishu
+	definite_form = no
+}
+
+d_w20c_somaliland_home = {
+	color = { 203 140 62 }
+	capital = c_berbera
+	definite_form = no
+}
+
+d_w20c_south_chungchong = {
+	color = { 124 142 105 }
+	capital = c_gongju
+	definite_form = no
+}
+
+d_w20c_southern_nejd = {
+	color = { 94 109 160 }
+	capital = c_falaj
+	definite_form = no
+}
+
+d_w20c_st_gallen = {
+	color = { 130 62 105 }
+	capital = c_konstanz
+	definite_form = no
+}
+
+d_w20c_stavropol = {
+	color = { 130 196 136 }
+	capital = c_besinada
+	definite_form = no
+}
+
+d_w20c_sudan_home = {
+	color = { 120 84 114 }
+	capital = c_alodia
+	definite_form = no
+}
+
+d_w20c_suining = {
+	color = { 125 76 98 }
+	capital = c_suining
+	definite_form = no
+}
+
+d_w20c_sulaimaniya = {
+	color = { 192 137 148 }
+	capital = c_shahrazur
+	definite_form = no
+}
+
+d_w20c_sumadija = {
+	color = { 87 126 147 }
+	capital = c_sumadija
+	definite_form = no
+}
+
+d_w20c_sus = {
+	color = { 64 134 70 }
+	capital = c_agadir
+	definite_form = no
+}
+
+d_w20c_suvalkija = {
+	color = { 116 111 136 }
+	capital = c_kimenava
+	definite_form = no
+}
+
+d_w20c_svealand = {
+	color = { 109 94 199 }
+	capital = c_upland
+	definite_form = no
+}
+
+d_w20c_tafilalt = {
+	color = { 99 135 166 }
+	capital = c_sijilmasa
+	definite_form = no
+}
+
+d_w20c_taiz = {
+	color = { 97 135 148 }
+	capital = c_taizz
+	definite_form = no
+}
+
+d_w20c_tanaland = {
+	color = { 124 159 190 }
+	capital = c_lamu
+	definite_form = no
+}
+
+d_w20c_tanganyika = {
+	color = { 153 64 85 }
+	capital = c_tanga
+	definite_form = no
+}
+
+d_w20c_tarnopol = {
+	color = { 94 151 193 }
+	capital = c_terebovl
+	definite_form = no
+}
+
+d_w20c_taza_ujda = {
+	color = { 126 183 67 }
+	capital = c_wajda
+	definite_form = no
+}
+
+d_w20c_tegali = {
+	color = { 121 94 126 }
+	capital = c_tagali
+	definite_form = no
+}
+
+d_w20c_terek = {
+	color = { 102 99 101 }
+	capital = c_cabardinia
+	definite_form = no
+}
+
+d_w20c_tetuan = {
+	color = { 147 119 128 }
+	capital = c_ceuta
+	definite_form = no
+}
+
+d_w20c_tingchow = {
+	color = { 163 118 170 }
+	capital = c_tingzhou
+	definite_form = no
+}
+
+d_w20c_tirana = {
+	color = { 76 79 62 }
+	capital = c_arbanon
+	definite_form = no
+}
+
+d_w20c_tromso = {
+	color = { 95 83 119 }
+	capital = c_rounala
+	definite_form = no
+}
+
+d_w20c_turkish_thrace = {
+	color = { 125 168 135 }
+	capital = c_adrianopolis
+	definite_form = no
+}
+
+d_w20c_turku = {
+	color = { 103 86 195 }
+	capital = c_finland
+	definite_form = no
+}
+
+d_w20c_ubangi_shari = {
+	color = { 89 192 86 }
+	capital = c_tumak
+	definite_form = no
+}
+
+d_w20c_upper_egypt = {
+	color = { 72 143 159 }
+	capital = c_asyut
+	definite_form = no
+}
+
+d_w20c_urgell = {
+	color = { 148 152 139 }
+	capital = c_urgell
+	definite_form = no
+}
+
+d_w20c_urmia = {
+	color = { 70 129 162 }
+	capital = c_urmiya
+	definite_form = no
+}
+
+d_w20c_uusimaa = {
+	color = { 61 135 85 }
+	capital = c_nyland
+	definite_form = no
+}
+
+d_w20c_van = {
+	color = { 164 84 124 }
+	capital = c_vaspurakan
+	definite_form = no
+}
+
+d_w20c_varna = {
+	color = { 208 160 63 }
+	capital = c_mesembria
+	definite_form = no
+}
+
+d_w20c_vienna = {
+	color = { 65 97 111 }
+	capital = c_vienna
+	definite_form = no
+}
+
+d_w20c_viru = {
+	color = { 61 151 108 }
+	capital = c_narva
+	definite_form = no
+}
+
+d_w20c_votyak = {
+	color = { 155 62 148 }
+	capital = c_elabuga
+	definite_form = no
+}
+
+d_w20c_wag_lasta = {
+	color = { 90 161 154 }
+	capital = c_lasta
+	definite_form = no
+}
+
+d_w20c_warsaw_city = {
+	color = { 127 85 100 }
+	capital = c_czerska
+	definite_form = no
+}
+
+d_w20c_wellega = {
+	color = { 174 87 159 }
+	capital = c_wellega
+	definite_form = no
+}
+
+d_w20c_western_desert = {
+	color = { 187 68 156 }
+	capital = c_sullum
+	definite_form = no
+}
+
+d_w20c_western_serbia = {
+	color = { 91 93 91 }
+	capital = c_macva
+	definite_form = no
+}
+
+d_w20c_westphalia = {
+	color = { 128 78 77 }
+	capital = c_munster
+	definite_form = no
+}
+
+d_w20c_white_nile = {
+	color = { 76 140 196 }
+	capital = c_tagali
+	definite_form = no
+}
+
+d_w20c_wurttemberg_home = {
+	color = { 123 199 162 }
+	capital = c_wurttemberg
+	definite_form = no
+}
+
+d_w20c_yemen_home = {
+	color = { 96 107 196 }
+	capital = c_sanaa
+	definite_form = no
+}
+
+d_w20c_yogyakarta = {
+	color = { 142 92 147 }
+	capital = c_JAV_mataram
+	definite_form = no
+}
+
+d_w20c_zaian = {
+	color = { 77 100 201 }
+	capital = c_fazaz
+	definite_form = no
+}
+
+d_w20c_zaria = {
+	color = { 105 99 72 }
+	capital = c_zaria
+	definite_form = no
+}
+
+d_w20c_zealand = {
+	color = { 196 136 92 }
+	capital = c_sjaelland
+	definite_form = no
+}
+
+d_w20c_zor = {
+	color = { 98 104 152 }
+	capital = c_sukhna
+	definite_form = no
+}
+
+d_w20c_zurich = {
+	color = { 63 147 182 }
+	capital = c_zurich
+	definite_form = no
+}
+
+k_w20c_aden = {
+	color = { 115 190 162 }
+	capital = c_mandab
+	definite_form = no
+}
+
+k_w20c_chahar = {
+	color = { 95 86 122 }
+	capital = c_yongxing
+	definite_form = no
+}
+
+k_w20c_fars = {
+	color = { 112 188 127 }
+	capital = c_shiraz
+	definite_form = no
+}
+
+k_w20c_harar = {
+	color = { 87 74 100 }
+	capital = c_harar
+	definite_form = no
+}
+
+k_w20c_indochina = {
+	color = { 82 122 88 }
+	capital = c_thang_long
+	definite_form = no
+}
+
+k_w20c_kerman = {
+	color = { 148 107 102 }
+	capital = c_kirman
+	definite_form = no
+}
+
+k_w20c_spanish_morocco = {
+	color = { 201 137 95 }
+	capital = c_melilla
+	definite_form = no
+}
+
+k_w20c_tigray = {
+	color = { 114 118 99 }
+	capital = c_tigre
+	definite_form = no
+}
+
+k_w20c_yemen = {
+	color = { 157 158 145 }
+	capital = c_sanaa
+	definite_form = no
+}
+

@@ -2,11 +2,11 @@
 Rulers, families and key figures of 1901 and 1929
 
 This is the result of the sweep of the world's rulers. It covers the 806 named
-people already in the mod and 302 new ones. Every person has a real family
+people already in the mod and 930 new ones. Every person has a real family
 name, traits and skills from the historical record, and a source in
 data/people.
 
-329 people belong to dynasties that CK3 already had. Alfonso XIII is House
+359 people belong to dynasties that CK3 already had. Alfonso XIII is House
 Bourbon of the Bourbon dynasty, and Wilhelm II is House Hohenzollern. The
 others head families of their own.
 
@@ -663,57 +663,92 @@ Afghanistan
   Habibullah Khan
 
 Austria-Hungary
-  Agenor Gołuchowski, Andrey Sheptytsky, Ante Trumbić, Bertha von Suttner,
-  Béni Kállay, Franz Conrad von Hötzendorf, István Tisza, Karel Kramář,
-  Mykhailo Hrushevsky, Roman Dmowski, Victor Adler
+  Agenor Gołuchowski, Andrey Sheptytsky, Ante Trumbić, Anton Rintelen, Antonín
+  Beskid, Arthur Lemisch, Bertha von Suttner, Béni Kállay, Franz Conrad von
+  Hötzendorf, Franz Rehrl, Franz Stumpf, Hugo Kubát, István Tisza, Jan Černý,
+  Josef Schlegel, Ján Drobný, Karel Kramář, Karl Buresch, Mykhailo Hrushevsky,
+  Roman Dmowski, Victor Adler
 
 Belgium
-  Victor Napoléon, Émile Vandervelde
+  André de Kerchove de Denterghem, Emmanuel de Briey, Georges Holvoet, Henri
+  Pirard, Hubert Verwilghen, Léon Janssens de Bisthoven, Maurice Damoiseaux,
+  Pierre de Gaiffier d'Hestroy, Victor Napoléon, Émile Vandervelde
 
 British Empire
-  Alfred Harmsworth, Alfred Milner, Apolo Kagwa, Arthur Griffith, Charles
-  Brooke, Douglas Haig, Eduard Bernstein, Edward Carson, Edward Grey, Errico
-  Malatesta, Ganga Singh of Bikaner, Gopal Krishna Gokhale, H. H. Asquith,
-  Hamoud of Zanzibar, Henry Campbell-Bannerman, Henry Petty-Fitzmaurice,
-  Herbert Kitchener, James Connolly, Jamsetji Tata, Jan Smuts, John Fisher,
-  Kang Youwei, Lala Lajpat Rai, Louis Botha, Mahbub Ali Khan, Millicent
-  Fawcett, Mirza Ghulam Ahmad, Nathan Rothschild, Ovonramwen, Peter Kropotkin,
-  Philippe of Orléans, Prempeh I, Sayajirao Gaekwad III, Sultan Jahan Begum,
-  Swami Vivekananda, Thibaw Min, Yaa Asantewaa
+  Abd al-Qadir dan Muhammadu, Abdulkadir dan Shuaibu, Abdullah bin Isa,
+  Abdullahi Bayero, Ademiluyi Ajagun, Alexander Ransford Slater, Alfred
+  Harmsworth, Alfred Milner, Ali al-Tom, Apolo Kagwa, Arthur Griffith, Arthur
+  Walker-Leigh, Bahr al-Din Andoka, Charles Brooke, Charles George Dupuis,
+  Claude Hill, Donald Cameron, Douglas Haig, Eduard Bernstein, Edward Brandis
+  Denham, Edward Carson, Edward Grey, Edward Grigg, Errico Malatesta, Eweka
+  II, Ganga Singh of Bikaner, Gerald Strickland, Gopal Krishna Gokhale, Graeme
+  Thomson, Guy Pawson, H. H. Asquith, Harold Kittermaster, Haruna dan Umaru,
+  Henry Campbell-Bannerman, Henry Petty-Fitzmaurice, Herbert Kitchener,
+  Ibrahim dan Kwassau, James Angus Gillan, James Connolly, James Craig,
+  Jamsetji Tata, Jan Smuts, John Fisher, John Maffey, John Maxwell, Joseph
+  Byrne, Kang Youwei, Lala Lajpat Rai, Leonard Fielding Nalder, Louis Botha,
+  Mahama Dangbonga, Mahama Waafu, Mahbub Ali Khan, Millicent Fawcett, Mirza
+  Ghulam Ahmad, Muhammadu Dikko, Muhammadu Kitoro Gani, Muhammadu Mafindi,
+  Muhammadu Tambari, Munassar bin Ali, Musa Angulu, Nathan Rothschild, Obaje,
+  Ovonramwen, Oyewole Foko, Peter Kropotkin, Philippe of Orléans, Prempeh I,
+  Richmond Palmer, Robert Baily, Robert Bardsley, Ronald Storrs, Saidu dan
+  Mamudu, Sayajirao Gaekwad III, Siyanbola Ladigbolu, Stewart Symes, Sultan
+  Jahan Begum, Swami Vivekananda, Thibaw Min, Umar Sanda Kura, Umar bin Awadh,
+  Upton FitzHerbert Ruxton, Usman dan Khaliru, Yaa Asantewaa, Yakubu dan Usman
 
 Bulgaria
-  Gotse Delchev, Petko Karavelov
+  Gotse Delchev, Ivan Mihailov, Petko Karavelov
 
 Denmark
-  J. C. Christensen
+  Elias Olrik, J. C. Christensen
 
 Egypt
-  Evelyn Baring, Muhammad Abduh, Mustafa Kamil Pasha, Saad Zaghloul
+  Claude Scudamore Jarvis, Evelyn Baring, Hussein Sabri Pasha, Muhammad Abduh,
+  Mustafa Kamil Pasha, Saad Zaghloul
 
 Ethiopia
-  Habte Giyorgis Dinagde, Lij Iyasu, Taytu Betul
+  Beyene Merid, Birru Wolde Gabriel, Desta Damtew, Gugsa Araya Selassie, Habte
+  Mariam, Hailu Kebede, Hailu Tekle Haymanot, Imru Haile Selassie, Lij Iyasu,
+  Mahammad Yayyo, Olol Dinle, Seyoum Mengesha, Taytu Betul
 
 French Republic and empire
-  Ahmed Rıza, Ali III of Tunis, Amadou Bamba, Basil Zaharoff, Charles Maurras,
-  Duy Tân, Hoàng Hoa Thám, Hubert Lyautey, Paul Doumer, Ranavalona III,
-  Théophile Delcassé
+  Ahmed Rıza, Akhamuk ag Ihemma, Albéric Fournier, Alphonse Choteau, Amadou
+  Bamba, Auguste Lamblin, Basil Zaharoff, Charles Maurras, Duy Tân, Georges
+  Poiret, Henri Ponsot, Henri Terrasson de Fougères, Hoàng Hoa Thám, Hubert
+  Lyautey, Jules Bosc, Jules Brévié, Jules Carde, Koom II, Lucien Geay, Lucien
+  Saint, Léonce Jore, Marcel de Coppet, Maurice Lapalud, Muhammad al-Habib,
+  Paul Blanchard de la Brosse, Paul Bonnecarrère, Pierre Bordes, Pierre-Amable
+  Chapon-Baissac, Ranavalona III, Raphaël Antonetti, René Robin, Thami El
+  Glaoui, Théodore Steeg, Théophile Delcassé
 
 German Empire 1901
-  Alfred von Schlieffen, Alfred von Tirpitz, Friedrich Alfred Krupp, Friedrich
-  von Holstein, Theobald von Bethmann Hollweg, Walther Rathenau, Wilhelm, Yuhi
-  V Musinga
+  Adolf Maier, Alfons Proske, Alfons Scherer, Alfred von Schlieffen, Alfred
+  von Tirpitz, Arnold Paulssen, Bernhard Adelung, Carl Wilhelm Petersen, Ernst
+  Siehr, Eugen von Finckh, Friedrich Alfred Krupp, Friedrich von Bülow,
+  Friedrich von Holstein, Gustav Noske, Heinrich Deist, Heinrich Drake,
+  Heinrich Jasper, Heinrich Kürbis, Heinrich Waentig, Hermann Lüdemann,
+  Johannes Fuchs, Johannes Gronowski, Josef Schmitt, Julius Lippmann, Martin
+  Donandt, Max Heldt, Otto Braun, Paul Löwigt, Paul Schröder, Rudolf
+  Schwander, Walther Rathenau, Wilhelm, Wilhelm Schmieding, Yuhi V Musinga
 
 Greece
-  George II, Georgios Theotokis
+  Achilleas Kalevras, George II, Georgios Katechakis, Georgios Theotokis,
+  Periklis Kallidopoulos, Theofylaktos Theofylaktou
+
+Jabal Shammar
+  Abdulaziz bin Musaid, Abdullah bin Ibrahim Al Askar, Abdullah bin Jiluwi,
+  Abdulrahman bin Saeed, Faisal al-Duwaish, Sultan bin Bijad
 
 Japan
-  Gotō Shinpei, Inukai Tsuyoshi, Kodama Gentarō, Komura Jutarō, Liang Qichao,
-  Nogi Maresuke, Shibusawa Eiichi, Takahashi Korekiyo, Yamamoto Gonnohyōe,
-  Ōkuma Shigenobu, Ōyama Iwao
+  Gotō Shinpei, Inukai Tsuyoshi, Kawamura Takeji, Kinoshita Kenjirō, Kita
+  Kōji, Komura Jutarō, Liang Qichao, Nogi Maresuke, Sawada Ushimaro, Shibusawa
+  Eiichi, Takahashi Korekiyo, Yamamoto Gonnohyōe, Yamanashi Hanzō, Ōkuma
+  Shigenobu, Ōyama Iwao
 
 Kingdom of Italy and colonies
-  Don Carlos, Filippo Turati, Giovanni Agnelli, Giuseppe Sarto, Mariano
-  Rampolla, Sidney Sonnino
+  Cesare Mori, Corrado Zoli, Don Carlos, Filippo Turati, Giovanni Agnelli,
+  Giuseppe Sarto, Guido Corni, Mariano Rampolla, Mario Lago, Michele Castelli,
+  Sidney Sonnino
 
 Korean Empire
   An Jung-geun, Syngman Rhee, Yi Un, Yi Wan-yong
@@ -725,56 +760,91 @@ Nepal
   Dev Shumsher Jung Bahadur Rana
 
 Netherlands and Dutch East Indies
-  Joannes Benedictus van Heutsz, Kartini, Pakubuwono X, Pieter Jelles
-  Troelstra
+  Aji Muhammad Parikesit, Alidius Tjarda van Starkenborgh Stachouwer,
+  Amaluddin al-Sani, August van Rijckevorsel, Eduard van Hövell tot
+  Westerflier, Eppo van Voorst tot Voorst, Hamengkubuwono VIII, Jan Tijmen
+  Linthorst Homan, Kartini, Muhammad Salahuddin, Pakubuwono X, Pieter Albert
+  van Harinxma thoe Slooten, Pieter Jelles Troelstra, Schelto van Heemstra,
+  Syarif Kasim II, Willem Hardeman
 
 Norway
-  Christian Michelsen, Fridtjof Nansen
+  Christian Michelsen, Fridtjof Nansen, Hans Gabrielsen, Johannes Gerckens
+  Bassøe, Olaf Amundsen
 
 Ottoman Empire
-  Abdülmecid II, Andranik Ozanian, Cemal Pasha, Enver Pasha, Joachim III,
-  Kâmil Pasha, Mehmed V, Talaat Pasha
+  Abdülmecid II, Ahmed Uthman, Ali bin Abdullah al-Wazir, Andranik Ozanian,
+  Cemal Pasha, Enver Pasha, Ernest Frederic Colvile, Gjon Markagjoni, Hemoye
+  Shero, Ihsan Nuri Pasha, James Campbell, Joachim III, Kâzım Dirik, Mehmed V,
+  Mithqal al-Fayez, Muhammad al-Badr, Muhittin Üstündağ, Rufayfan al-Majali,
+  Talaat Pasha, İbrahim Tali Öngören
 
 Persia
-  Ali Asghar Khan Atabak, Fazlollah Nouri, Khazal ibn Jabir
+  Akbar Masoud, Ali Asghar Khan Atabak, Ali Mansur, Asadollah Mirza,
+  Farajollah Aqevli, Fazlollah Nouri, Mehdi Nasir, Mohammad Ebrahim Alam, Reza
+  Afshar
 
 Portugal and colonies
-  Afonso Costa, José Luciano de Castro, Manuel II
+  Abel da Costa Tavares, Afonso Costa, António Leite de Magalhães, José
+  Luciano de Castro, Manuel II, Pedro Massano de Amorim
 
 Qing Empire 1901
-  Bogd Gegeen, Dong Fuxiang, Huang Xing, Qiu Jin, Robert Hart, Ronglu,
-  Yikuang, Zaiyi, Zhang Zhidong, Zhang Zuolin
+  Chang Yinhuai, Chen Diaoyuan, Chen Mingshu, Chen Quzhen, Chote Chaba, Deng
+  Xihou, Dong Fuxiang, Han Fuju, He Qigong, Huang Shaohong, Huang Xing, Jin
+  Shuren, Jing Yuexiu, Li Jiayu, Li Jishen, Liu Cunhou, Liu Wenhui, Liu Xiang,
+  Liu Yufen, Liu Zhennian, Lu Diping, Luo Zezhou, Ma Qi, Ma Shaowu, Men
+  Zhizhong, Mongush Buyan-Badyrgy, Niu Yongjian, Qiu Jin, Robert Hart, Ronglu,
+  Shang Zhen, Song Zheyuan, Sun Liangcheng, Tang Yulin, Tian Songyao, Xu
+  Yongchang, Yang Aiyuan, Yang Jiqing, Yang Sen, Yang Shuzhuang, Yikuang,
+  Zaiyi, Zhang Dingfan, Zhang Jinghui, Zhang Renjie, Zhang Zuolin, Zhang
+  Zuoxiang, Zhou Xicheng, Zhu Peide
 
 Romania
-  Ion I. C. Brătianu
+  Ion I. C. Brătianu, Pan Halippa, Sever Bocu, Teofil Sauciuc-Săveanu
 
 Russian Empire 1901
-  Ahad Ha'am, Carl Gustaf Mannerheim, Catherine Breshkovsky, Grigori Rasputin,
-  Ilia Chavchavadze, Konstantin Pobedonostsev, Leo Mechelin, Maxim Gorky,
-  Mkrtich Khrimian, Nadezhda Krupskaya, Nicholas Nikolaevich of Russia,
-  Nikolay Bobrikov, Noe Zhordania, Pavel Milyukov, Stepan Makarov, Vladimir
-  Lamsdorf, Vyacheslav von Plehve
+  Ahad Ha'am, Albert von Hellens, Albin Pulkkinen, Andrei Zhdanov, Andrey
+  Andreyev, Antanas Merkys, Antoni Remiszewski, Arvo Manner, Betal Kalmykov,
+  Boris Sheboldayev, Bronisław Nakoniecznikow-Klukowski, Bruno Sarlin, Carl
+  Gustaf Mannerheim, Catherine Breshkovsky, Chaim Bogopolsky, Eduard Yurevich,
+  Edvard Gylling, Eero Pehkonen, Fayzulla Khodzhayev, Filipp Goloshchyokin,
+  Gaygysyz Atabayev, Grigori Rasputin, Gustaf Ignatius, Haykaz Kostanyan,
+  Henryk Józewski, Ilia Chavchavadze, Ilmari Helenius, Iosif Vareikis, Ivan
+  Alagyzov, Ivan Perepechko, Jan Krahelski, Jelal ed-Din Korkmasov, Karol
+  Kirst, Kasym Avezov, Kazimierz Moszyński, Konstantin Pobedonostsev, Lars
+  Wilhelm Fagerlund, Leo Mechelin, Levon Mirzoyan, Mamia Orakhelashvili, Maxim
+  Gorky, Memet Kubayev, Mendel Khatayevich, Michał Grażyński, Mikhail
+  Kakhiani, Mikhail Razumov, Mikhey Yerbanov, Mikołaj Kwaśniewski, Mkrtich
+  Khrimian, Nadezhda Krupskaya, Nestor Lakoba, Nicholas Nikolaevich of Russia,
+  Nikolai Kolotilov, Nikolai Shvernik, Noe Zhordania, Nusratullo Maksum, Pavel
+  Milyukov, Piotr Dunin-Borkowski, Sergei Bergavinov, Sergei Petrov, Sergei
+  Syrtsov, Stanislav Kosior, Stanisław Twardo, Stepan Makarov, Vasily Kulikov,
+  Vasily Yegorov, Vladimir Lamsdorf, Vyacheslav von Plehve, Wiktor Lamot,
+  Wilhelm Kurz, Wojciech Gołuchowski, Władysław Jaszczołt, Władysław Korsak,
+  Władysław Raczkiewicz, Yan Gamarnik, Zygmunt Beczkowicz
 
 Serbia
-  Draga, Dragutin Dimitrijević, Nikola Pašić
+  Draga, Dragutin Dimitrijević, Josip Leskovar, Marko Natlačen, Nikola Pašić
 
 Siam
-  Damrong Rajanubhab, Saovabha Phongsri
+  Damrong Rajanubhab, Kaeo Nawarat, Maha Phrom Surathada, Saovabha Phongsri,
+  Thotsasiriwong
 
 Spain and colonies
-  José Canalejas, Pablo Iglesias, Valeriano Weyler
-
-Sultanate of Morocco
-  Abd al-Hafid of Morocco
+  Francisco Gómez-Jordana, José Canalejas, Justí Guitart, Pablo Iglesias,
+  Valeriano Weyler
 
 Sweden
-  Hjalmar Branting
+  Allan Rodhe, Bernhard Gärde, Fredrik Ramel, Hjalmar Branting, Oscar von
+  Sydow
 
 Switzerland
   Georgi Plekhanov, Henri Dunant
 
+Tibet
+  Trimon Norbu Wangyal
+
 United States
-  Apolinario Mabini, Emilio Aguinaldo
+  Apolinario Mabini
 
 
 NEW FIGURES IN 1929
@@ -788,22 +858,26 @@ Albania
   Enver Hoxha
 
 Belgium
-  Leopold, Yuhi V Musinga, Émile Vandervelde
+  Frédégand Cogels, Leopold, Raymond de Kerchove d'Exaerde, Yuhi V Musinga,
+  Émile Vandervelde
 
 British Empire
-  Abd al-Rahman al-Mahdi, Abdul Ghaffar Khan, Alan Turing, Aung San, Bernard
-  Montgomery, C. Rajagopalachari, D. S. Senanayake, Edward Carson, Edward
-  Grey, Ernest Rutherford, Ganga Singh of Bikaner, Halide Edib, Herbert
-  Macaulay, Indira Nehru, Jan Smuts, Liaquat Ali Khan, Lord Beaverbrook,
-  Manuel II, Millicent Fawcett, Mohammad Ali Jauhar, Montagu Norman, Prempeh
-  I, Rajendra Prasad, Saya San, Sayajirao Gaekwad III, Sobhuza II, Sultan
-  Jahan Begum, Vinayak Damodar Savarkar
+  Abd al-Rahman al-Mahdi, Abdul Ghaffar Khan, Abu Bakr, Alan Turing, Alexander
+  Stuart Rogers, Arthur Henry Morris, Aung San, Bernard Montgomery, C.
+  Rajagopalachari, Cecil Hamilton Armitage, Charles Eliot, Charles King-
+  Harman, D. S. Senanayake, Edward Carson, Edward Grey, Ernest Rutherford,
+  Ganga Singh of Bikaner, Halide Edib, Herbert Macaulay, Indira Nehru, Jan
+  Smuts, John Ainsworth, Liaquat Ali Khan, Lord Beaverbrook, Manuel II,
+  Matthew Nathan, Millicent Fawcett, Mohammad Ali Jauhar, Montagu Norman,
+  Rajendra Prasad, Reginald Wingate, Saya San, Sayajirao Gaekwad III, Sobhuza
+  II, Sultan Jahan Begum, Vinayak Damodar Savarkar
 
 Czechoslovakia
-  Andrej Hlinka, Catherine Breshkovsky, Karel Kramář, Klement Gottwald
+  Andrej Hlinka, Catherine Breshkovsky, Karel Kramář, Karl Emanuel of
+  Zierotin, Klement Gottwald
 
 Denmark
-  J. C. Christensen, Niels Bohr, Thorvald Stauning
+  Christian Bærentsen, J. C. Christensen, Niels Bohr, Thorvald Stauning
 
 Egypt
   Farouk, George Lloyd, Hassan al-Banna, Huda Shaarawi, Idris al-Senussi,
@@ -813,26 +887,28 @@ Estonia
   Konstantin Päts
 
 Ethiopia
-  Asfaw Wossen Tafari, Gugsa Welle, Lij Iyasu, Menen Asfaw
+  Asfaw Wossen Tafari, Balcha Safo, Lij Iyasu, Menen Asfaw
 
 Finland
   Carl Gustaf Mannerheim
 
 French Republic and empire
   Abd al-Hafid of Morocco, Abd el-Krim, Abdülmecid II, Afonso Costa, Alexander
-  Kerensky, Anton Denikin, Basil Zaharoff, Blaise Diagne, Charles Maurras, Duy
-  Tân, Filippo Turati, Habib Bourguiba, Hubert Lyautey, Maurice Thorez,
-  Mohammed Nadir Khan, Nguyễn Thái Học, Nicholas Nikolaevich of Russia, Noe
-  Zhordania, Paul Doumer, Paul Reynaud, Pavel Milyukov, Pierre Laval, Pierre
-  Pasquier, Édouard Daladier
+  Kerensky, Anton Denikin, Auguste Tournier, Basil Zaharoff, Blaise Diagne,
+  Charles Maurras, Duy Tân, Filippo Turati, Habib Bourguiba, Hubert Lyautey,
+  Maurice Thorez, Mohammed Nadir Khan, Nguyễn Thái Học, Nicholas Nikolaevich
+  of Russia, Noe Zhordania, Paul Doumer, Paul Reynaud, Pavel Milyukov, Pierre
+  Laval, Édouard Daladier, Édouard Picanon
 
 French mandate of Syria
   Hashim al-Atassi
 
 German Empire 1901
-  Adolf Hitler, Alfred von Tirpitz, Eduard Bernstein, Erich von Manstein,
-  Erwin Rommel, Eugenio Pacelli, Franz von Papen, Gustav Krupp von Bohlen und
-  Halbach, Heinrich Himmler, Heinz Guderian, Kurt von Schleicher, Wilhelm
+  Adolf Hitler, Alfred von Tirpitz, Eduard Bernstein, Eduard von Liebert,
+  Erich von Manstein, Erwin Rommel, Eugenio Pacelli, Franz von Papen,
+  Frederick, Frederick Augustus II, Frederick Francis IV, Gustav Krupp von
+  Bohlen und Halbach, Heinrich Himmler, Heinz Guderian, Hermann von Hatzfeldt,
+  Kurt von Schleicher, Wilhelm
 
 Greece
   Ioannis Metaxas
@@ -846,17 +922,17 @@ Japan
   Yamamoto Gonnohyōe, Yamamoto Isoroku, Yi Un, Zhang Zongchang
 
 Kingdom of Hejaz and Nejd
-  Faisal bin Abdulaziz, Saud bin Abdulaziz, Sultan al-Atrash
+  Sultan al-Atrash
 
 Kingdom of Hungary
-  Gyula Gömbös
+  Gyula Gömbös, László Szapáry
 
 Kingdom of Iraq
   Ghazi, Nuri al-Said
 
 Kingdom of Italy and colonies
-  Alcide De Gasperi, Antonio Gramsci, Errico Malatesta, Giovanni Agnelli,
-  Maxim Gorky, Omar al-Mukhtar
+  Alcide De Gasperi, Antonio Gramsci, Emilio Dulio, Errico Malatesta, Giovanni
+  Agnelli, Maxim Gorky, Omar al-Mukhtar
 
 Kingdom of Serbs Croats and Slovenes
   Ante Pavelić, Ante Trumbić, Josip Broz Tito, Paul, Peter, Vladko Maček
@@ -867,32 +943,37 @@ Latvia
 Mongolian People's Republic
   Khorloogiin Choibalsan
 
+Muscat and Oman
+  Isa bin Salih al-Harthi
+
 Netherlands and Dutch East Indies
-  Andries de Graeff, Juliana, Mohammad Hatta, Pakubuwono X, Pieter Jelles
-  Troelstra
+  Abdul Rahman of Riau-Lingga, Juliana, Mohammad Hatta, Pakubuwono X, Pieter
+  Jelles Troelstra
 
 Norway
-  Fridtjof Nansen
+  Boye Strøm, Fridtjof Nansen, Gregers Gram
 
 Palestine mandate
   Amin al-Husseini
 
 Persia
-  Hassan Taqizadeh, Khazal ibn Jabir, Mohammad Reza Pahlavi
+  Abolfath Mirza Salar, Gholamreza Khan, Khazal ibn Jabir, Mohammad Reza
+  Pahlavi
 
 Poland
-  Andrey Sheptytsky, Edward Rydz-Śmigły, Józef Beck, Roman Dmowski, Władysław
-  Sikorski
+  Andrey Sheptytsky, Edward Rydz-Śmigły, Józef Beck, Leon Piniński, Roman
+  Dmowski, Władysław Sikorski
 
 Portugal and colonies
   António de Oliveira Salazar
 
 Qing Empire 1901
-  Chen Duxiu, Deng Xiaoping, Kim Il Sung, Liang Qichao, Long Yun, Peng Dehuai,
-  Sun Fo, Tan Malaka, Wu Peifu, Yang Yuting
+  Cen Chunxuan, Chen Duxiu, Deng Xiaoping, Gungsangnorbu, Kim Il Sung, Liang
+  Qichao, Peng Dehuai, Ruixun, Sun Fo, Tan Malaka, Wu Peifu, Yang Yuting
 
 Republic of Austria
-  Engelbert Dollfuss, Ernst Rüdiger Starhemberg, Karl Renner
+  Engelbert Dollfuss, Ernst Rüdiger Starhemberg, Josef of Thun-Hohenstein,
+  Karl Renner, Otto von Fraydenegg-Monzello
 
 Romania
   Corneliu Zelea Codreanu, George II, Ion Antonescu
@@ -901,24 +982,26 @@ Russian Empire 1901
   Alexei Rykov, Chiang Ching-kuo, Georgi Dimitrov, Georgy Zhukov, Grigory
   Zinoviev, Kliment Voroshilov, Lavrentiy Beria, Lazar Kaganovich, Lev
   Kamenev, Mykhailo Hrushevsky, Nadezhda Krupskaya, Nikita Khrushchev, Palmiro
-  Togliatti, Sergei Kirov, Vidkun Quisling, Vyacheslav Molotov
+  Togliatti, Vidkun Quisling, Vladimir Skripitsyn
 
 Siam
-  Damrong Rajanubhab, Paribatra Sukhumbandhu, Plaek Phibunsongkhram, Pridi
-  Banomyong
+  Abdul Hamid Halim, Abdul Kadir Kamaruddin, Choei Kalyanamit, Damrong
+  Rajanubhab, Pan Sukhum, Paribatra Sukhumbandhu, Plaek Phibunsongkhram, Pridi
+  Banomyong, Ratsadanai
 
 Spain and colonies
   Dolores Ibárruri, Francisco Franco, Francisco Largo Caballero, José Antonio
   Primo de Rivera, Manuel Azaña, Valeriano Weyler
 
 Sweden
-  Per Albin Hansson
+  Conrad Cedercrantz, Karl Johan Bergström, Per Albin Hansson
 
 Turkey
-  Ahmed Rıza, Fevzi Çakmak, Kâzım Karabekir, İsmet İnönü
+  Ahmed Rıza, Ebubekir Hazım Tepeyran, Fevzi Çakmak, Kâzım Karabekir, Kâzım
+  Pasha, Mehmed Tevfik Biren, Mehmed Zeki Pasha, İsmet İnönü
 
 United States
-  Emilio Aguinaldo, Syngman Rhee
+  Emilio Aguinaldo, Piang, Syngman Rhee, William August Kobbé
 
 
 WHAT THE STATES ARE CALLED

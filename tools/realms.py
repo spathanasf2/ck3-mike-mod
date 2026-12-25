@@ -16,7 +16,7 @@ from pathlib import Path
 import re
 import unicodedata
 
-from . import forms, people as roster
+from . import forms, people as roster, provinces
 from .script import blocks, read, scalar
 from .validate import HUMAN, RANK, ROOT, SOURCE
 
@@ -25,6 +25,8 @@ MOD = SOURCE / "mod"
 TITLES = MOD / "history/titles/00_w20c_consolidated_title_history.txt"
 RULERS = MOD / "history/characters/04_w20c_map_rulers.txt"
 CUSTOM = MOD / "common/landed_titles/04_w20c_states.txt"
+PROVINCES = MOD / "common/landed_titles/05_w20c_provinces.txt"
+SEATS = HUMAN / "ProvinceSeats.csv"
 PLACES = MOD / "localization/english/w20c_places_l_english.yml"
 YEARS = (1901, 1929)
 # Parliament reads the shape of these realms. Only Oriel moves, in 1929.
@@ -93,11 +95,34 @@ class Atlas:
         return a
 
 
+def frozen_land(atlas, year):
+    """The titles that Parliament reads."""
+    frozen = {c for c, up in atlas.chain.items() if up and up[-1] in ISLES and (year, c) not in UNFROZEN}
+    frozen |= {t for c in list(frozen) for t in atlas.chain[c]} | NORTHERN
+    # Parliament's own duchies differ from CK3's. Keep whatever those counties use.
+    for t in list(frozen):
+        while t in atlas.base:
+            frozen.add(t)
+            t = next((up for up in (atlas.base[t][year]["dejure"], atlas.base[t][year]["liege"]) if up and up != "0"), None)
+    return frozen - {t for t in frozen if t[0] == "c" and (year, t) in UNFROZEN}
+
+
+def planned(atlas, year):
+    """The real provinces of one date, with a title for each."""
+    states = [r for r in table("states.csv") if r["year"] in ("both", str(year))]
+    tops = {r["owner"]: r["title"] for r in states}
+    worn = {r["title"] for r in table("forms.csv") if r["year"] == str(year)} - set(tops.values())
+    crowns = {atlas.base[t][year]["holder"]: t for t in sorted(worn) if atlas.base[t][year]["holder"].startswith("13")}
+    thrones = {r["title"]: r[f"county_{year}"] for r in seats()}
+    return provinces.Plan(atlas, year, table("provinces.csv"), tops, crowns, thrones, frozen_land(atlas, year), STATELESS,
+                          {t for t in atlas.base if t.startswith("d_w20c_")} | set(JOINED))
+
+
 class Realms:
     """One start date."""
 
-    def __init__(self, atlas, year):
-        self.a, self.year = atlas, year
+    def __init__(self, atlas, year, plan):
+        self.a, self.year, self.plan = atlas, year, plan
         self.owner = {c: r[f"owner_{year}"] for c, r in atlas.counties.items()}
         self.group = {c: (o, atlas.counties[c][f"local_{year}"]) if o in STATELESS else (o, "")
                       for c, o in self.owner.items()}
@@ -105,18 +130,14 @@ class Realms:
         self.states = {r["owner"]: r for r in table("states.csv") if r["year"] in ("both", str(year))}
         self.top = {o: s["title"] for o, s in self.states.items()}
         self.reserved = {t: o for o, t in self.top.items()}
-        self.frozen = {c for c, up in atlas.chain.items() if up and up[-1] in ISLES and (year, c) not in UNFROZEN}
-        self.frozen |= {t for c in list(self.frozen) for t in atlas.chain[c]} | NORTHERN
-        # Parliament's own duchies differ from CK3's. Keep whatever those counties use.
-        for t in list(self.frozen):
-            while t in atlas.base:
-                self.frozen.add(t)
-                t = next((up for up in (atlas.base[t][year]["dejure"], atlas.base[t][year]["liege"]) if up and up != "0"), None)
-        self.frozen -= {t for t in self.frozen if t[0] == "c" and (year, t) in UNFROZEN}
+        self.frozen = frozen_land(atlas, year)
+        self.titled = {t for n in plan.nodes for t in (n.title, n.core) if t}
+        self.group.update({c: (n.owner, n.slug) for c, n in plan.of.items()})
         # Religious offices, noble houses and other titles without land stay as they are.
         self.land = set(atlas.chain) | {t for up in atlas.chain.values() for t in up} | set(self.reserved)
         self.seats = {r["title"]: r[f"county_{year}"] for r in seats() if r[f"county_{year}"]}
-        self.offices = {t for t in atlas.base if t[0] in "hekd" and t not in self.land and t not in self.seats}
+        self.offices = {t for t in atlas.base if t[0] in "hekd" and t not in self.land and t not in self.seats
+                        and not re.match(r"[kd]_w20c_", t)}
         self.fresh = []
         self.regroup()
         self.assign()
@@ -137,14 +158,32 @@ class Realms:
         by_duchy = defaultdict(list)
         for c, up in a.chain.items():
             by_duchy[up[0] if up else None].append(c)
+        self.parent = dict(a.parent)
+        kings = {n.title for n in self.plan.nodes if n.rank == 2}
         self.lead = {d: self.leading(cs, own.get) for d, cs in by_duchy.items() if d}
         for t, o in self.reserved.items():
             if t[0] == "d":
                 self.lead[t] = o
         self.duchy = {}
+        for n in self.plan.nodes:
+            d = n.title if n.rank == 3 else n.core
+            if d:
+                self.lead[d] = n.owner
+                self.duchy.update(dict.fromkeys(sorted(n.land), d))
+                up = Counter(a.chain[c][1] for c in sorted(n.land) if len(a.chain[c]) > 1).most_common(1)
+                natural = JOINED.get(a.parent.get(d) or (up[0][0] if up else ""), a.parent.get(d) or (up[0][0] if up else ""))
+                lord = n.title if n.rank == 2 else n.parent.title if n.parent and n.parent.rank == 2 else natural
+                if lord in kings and (n.rank == 2 or n.parent and n.parent.title == lord) or lord and lord not in kings:
+                    self.parent[d] = lord
+                else:
+                    self.parent.pop(d, None)
+            if n.rank == 2 and n.title not in self.parent:
+                up = Counter(a.chain[c][2] for c in sorted(n.whole()) if len(a.chain[c]) > 2).most_common(1)
+                if up:
+                    self.parent[n.title] = up[0][0]
         for d, cs in by_duchy.items():
             for c in cs:
-                if d and own[c] == self.lead[d]:
+                if d and own[c] == self.lead[d] and c not in self.plan.of and d not in self.titled:
                     self.duchy[c] = d
         # A county on the wrong side of a border joins a duchy of its own state.
         for _ in range(12):
@@ -186,19 +225,20 @@ class Realms:
         # Kingdoms, then empires, by the same rule. A reserved title is the state itself.
         kingdoms = defaultdict(list)
         for d in members:
-            k = a.parent.get(d)
+            k = self.parent.get(d)
             if k and k[0] == "k":
                 kingdoms[k].append(d)
         self.kinglead = {k: self.reserved.get(k) or self.leading([c for d in ds for c in members[d]], own.get)
                          for k, ds in kingdoms.items()}
+        self.kinglead.update({n.title: n.owner for n in self.plan.nodes if n.rank == 2 and n.title in kingdoms})
         # A crown with a real wearer belongs to the state around his seat.
         for k, c in self.seats.items():
-            if k in self.kinglead and k not in self.reserved and self.holder.get(k, "0")[:2] == "13":
+            if k in self.kinglead and k not in self.reserved and k not in self.titled and self.holder.get(k, "0")[:2] == "13":
                 self.kinglead[k] = own[c]
         self.kingland = {k: [c for d in ds if self.lead[d] == self.kinglead[k] for c in members[d]] for k, ds in kingdoms.items()}
         empires = defaultdict(list)
         for k, o in self.kinglead.items():
-            e = a.parent.get(k)
+            e = self.parent.get(k)
             if e and e[0] == "e":
                 empires[e].append(k)
         self.emplead = {e: self.reserved.get(e) or Counter(self.kinglead[k] for k in ks).most_common(1)[0][0]
@@ -207,13 +247,13 @@ class Realms:
         # CK3 rejects a de jure link that skips a rank. Every step goes up by one.
         self.dejure = dict(self.duchy)
         for d, cs in members.items():
-            k = a.parent.get(d)
+            k = self.parent.get(d)
             o = self.lead[d]
             natural = k and k[0] == "k" and self.kinglead.get(k) == o and (k not in self.reserved or self.top[o] == k)
             top = self.top.get(o, "")
             self.dejure[d] = k if natural and top[:1] in ("e", "h") and k not in self.reserved else self.lift(d, o, cs)
         for k, cs in self.kingland.items():
-            e = a.parent.get(k)
+            e = self.parent.get(k)
             o = self.kinglead[k]
             natural = self.top.get(o, "")[:1] == "h" and e and self.emplead.get(e) == o and e not in self.reserved
             self.dejure[k] = e if natural else self.lift(k, o, cs)
@@ -242,8 +282,11 @@ class Realms:
         pool = {"d": self.members, "k": self.kingland, "e": self.empland}[want]
         lead = {"d": self.lead, "k": self.kinglead, "e": self.emplead}[want]
         choices = [t for t in pool if lead.get(t) == owner and t not in self.reserved and t not in self.frozen and pool[t]]
+        # A governor's own title is no roof for his neighbour.
+        if want == "k":
+            choices = [t for t in choices if t not in self.titled]
         if not choices:
-            raise ValueError(f"{self.year} {owner}: no {want}_ title above {title}")
+            return None
         inside = {c for c in lands}
         touching = Counter(t for t in choices for c in pool[t] if inside & set(self.a.near[c]))
         if touching:
@@ -259,6 +302,15 @@ class Realms:
         return seen
 
     # --- who holds what ------------------------------------------------------------
+
+    def land_of(self, title):
+        """The counties CK3 itself puts under a title."""
+        if not hasattr(self, "_land"):
+            self._land = defaultdict(list)
+            for c, up in self.a.chain.items():
+                for t in up:
+                    self._land[t].append(c)
+        return self._land.get(title, ())
 
     def person(self, name):
         return name if name.isdigit() else self.a.people[name]
@@ -286,14 +338,37 @@ class Realms:
                 for other in [x for x, h in hold.items() if h == r and s["ruler"] and not s["ruler"].startswith("=")]:
                     hold[other] = "0"
                 hold[t] = r
+        heads = set(self.rulers.values())
+        plan = self.plan
         for r in table("local_rulers.csv"):
             if int(r["year"]) == year:
                 for c in r["counties"].split():
-                    claimed[c] = self.person(r["person"])
-        heads = set(self.rulers.values())
+                    if c not in plan.of:
+                        claimed[c] = self.person(r["person"])
+        claimed.update(plan.chiefs)
+        governors = {n.ruler for n in plan.nodes if n.ruler} - heads | set(plan.chiefs.values())
+        self.governors = governors
+        for t, h in list(hold.items()):
+            if h in governors and t not in self.titled:
+                hold[t] = "0"
+        homes = plan.seats(heads)
+        for n in plan.nodes:
+            if n.ruler:
+                for t in filter(None, (n.title, n.core)):
+                    hold[t] = n.ruler
+                claimed.update(dict.fromkeys(homes.get(id(n), ()), n.ruler))
+            else:
+                for t in filter(None, (n.title, n.core)):
+                    hold[t] = "0"
         # Medieval crowns under a state of the same rank, or across a border, fall vacant.
         for t, h in list(hold.items()):
             if t[0] not in "hekd" or t in self.offices or h == "0" or t in self.frozen or self.reserved.get(t) and hold[t] in heads:
+                continue
+            if t in self.titled or h in heads:
+                continue
+            under = [c for c in self.land_of(t) if c not in self.frozen]
+            if under and all(c in plan.of for c in under):
+                hold[t] = "0"          # a medieval title over provinces that now have governors
                 continue
             o = self.kinglead.get(t) if t[0] == "k" else self.lead.get(t) if t[0] == "d" else None
             named = h.startswith("13")
@@ -368,7 +443,7 @@ class Realms:
             lands[new].append(c)
         # Duchies follow their own state. Vacant ones go to the lord with most land there.
         for d, cs in self.members.items():
-            if d in self.frozen or d in self.reserved:
+            if d in self.frozen or d in self.reserved or d in self.titled or all(c in plan.of for c in cs):
                 continue
             h, o = hold.get(d, "0"), self.lead[d]
             top = self.top.get(o)
@@ -387,22 +462,36 @@ class Realms:
                 hold[d] = min(votes, key=lambda h: (-votes[h], h))
         for k, o in self.kinglead.items():
             h = hold.get(k, "0")
-            if k in self.frozen or k in self.reserved or h == "0":
+            if k in self.frozen or k in self.reserved or h == "0" or k in self.titled:
                 continue
             if home.get(h, ("",))[0] != o and h not in heads:
                 hold[k] = "0"
         # Large empires need governors between the capital and dozens of dukes.
         for o, top in self.top.items():
-            if rank(top) > rank("e_") or sum(self.lead[d] == o for d in self.members) < 45:
+            if rank(top) > rank("e_") or sum(self.lead[d] == o and any(c not in plan.of for c in cs)
+                                             for d, cs in self.members.items()) < 45:
                 continue
             for k in sorted(k for k, x in self.kinglead.items() if x == o and hold.get(k, "0") == "0"
-                            and k not in self.frozen and k not in self.reserved and k in a.base):
+                            and k not in self.frozen and k not in self.reserved and k in a.base and k not in self.titled
+                            and any(c not in plan.of for c in self.land_of(k))):
                 dukes = {d: hold.get(d, "0") for d, up in self.real.items() if up == k and d[0] == "d"}
                 votes = Counter(hold[c] for d in dukes for c in self.members[d])
                 votes = {h: votes[h] for h in dukes.values() if h[:2] in ("11", "12") and h not in
                          {x for t, x in hold.items() if t[0] == "k"} and home.get(h, ("",))[0] == o}
                 if len(dukes) >= 2 and votes:
                     hold[k] = min(votes, key=lambda h: (-votes[h], h))
+        # A province without a known governor is led by the local lord with most land in it.
+        busy = {h for t, h in hold.items() if t[0] in "hekd" and h != "0"}
+        for n in sorted(plan.nodes, key=lambda n: (n.rank, n.owner, n.slug)):
+            if n.ruler or n.rank == 4:
+                continue
+            votes = Counter(hold[c] for c in sorted(n.land or n.whole()) if hold[c] not in heads and hold[c][:2] in ("11", "12")
+                            and hold[c] not in busy)
+            if votes:
+                h = min(votes, key=lambda x: (-votes[x], x))
+                busy.add(h)
+                for t in filter(None, (n.title, n.core)):
+                    hold[t] = h
         # A stand-in king keeps his crown only with land beneath it.
         landed = {hold[c] for c in a.chain}
         for t, h in list(hold.items()):
@@ -468,6 +557,54 @@ class Realms:
             for t in titles:
                 own = next((x for x in self.above(t) if hold.get(x) == h), None)
                 self.liege[t] = own or (lord if lord and rank(lord) < rank(t) else None)
+        # Provinces answer to the state or to their viceroy, and local lords to their province.
+        seat_of = {n.ruler: n for n in reversed(self.plan.nodes) if n.ruler}
+        for n in self.plan.nodes:
+            above = n.parent.title if n.parent and n.parent.rank < 4 and hold[n.parent.title] != "0" else self.top[n.owner]
+            head = self.rulers[n.owner]
+            if n.rank < 4 and hold[n.title] != "0":
+                self.liege[n.title] = above
+                if n.core:
+                    self.liege[n.core] = n.title
+            for c in n.land:
+                h = hold[c]
+                own = seat_of.get(h)
+                if h == head:
+                    self.liege[c] = self.top[n.owner]
+                elif n.rank < 4 and hold[n.title] not in ("0", head):
+                    self.liege[c] = n.title if not own or own is n or own.rank >= n.rank else own.title
+                elif own and own is not n and own.rank < 4:
+                    self.liege[c] = own.title
+                else:
+                    self.liege[c] = above
+        # Someone with two provinces answers to one lord, and so do his church and guild.
+        first = {}
+        for n in sorted(self.plan.nodes, key=lambda n: (n.rank, n.owner, n.slug)):
+            if not n.ruler or n.ruler == self.rulers[n.owner] or n.rank == 4:
+                continue
+            main = first.setdefault(n.ruler, n)
+            if main is not n:
+                self.liege[n.title] = main.title if main.rank < n.rank else self.liege[main.title]
+        lords = {}
+        for c in sorted(self.plan.of):
+            h = hold[c]
+            if h not in self.heads and h not in lords:
+                lords[h] = self.liege[first[h].title] if h in first else self.liege.get(c)
+        mine = defaultdict(list)
+        for t, h in hold.items():
+            if h in lords and t[0] in "hekdc":
+                mine[h].append(t)
+        for h, titles in mine.items():
+            top = min(titles, key=lambda t: (t in self.offices, rank(t), t))
+            for t in titles:
+                if t in self.offices or t not in self.a.chain and t not in self.titled:
+                    if lords[h] and rank(lords[h]) < rank(t):
+                        self.liege[t] = lords[h]
+                    else:
+                        hold[t] = "0"
+                        self.liege.pop(t, None)
+                elif t in self.a.chain and h in first and hold.get(self.liege.get(t), "0") != h:
+                    self.liege[t] = top
         for crown, seat in self.seats.items():
             if seat not in self.frozen and hold.get(crown) == hold[seat] and crown in self.liege:
                 self.liege[seat] = crown
@@ -534,7 +671,10 @@ def record(old, fields):
 
 def build():
     atlas = Atlas.load()
-    years = {y: Realms(atlas, y) for y in YEARS}
+    plans = {y: planned(atlas, y) for y in YEARS}
+    for t in sorted(set().union(*(p.custom for p in plans.values()))):
+        atlas.base.setdefault(t, {y: dict.fromkeys(("holder", "liege", "dejure"), "0") for y in YEARS})
+    years = {y: Realms(atlas, y, plans[y]) for y in YEARS}
     return atlas, years
 
 
@@ -580,6 +720,35 @@ def rulers(atlas, years):
     return "\n".join(people)
 
 
+def wording(years):
+    """What every state and province is called, and what its ruler is called."""
+    rows = table("forms.csv")
+    fixed = {(r["title"], r["year"]) for r in rows}
+    for y, r in years.items():
+        homes = r.plan.seats(r.heads)
+        for n in r.plan.nodes:
+            title = n.title if n.rank < 4 else next(iter(sorted(homes.get(id(n), ()), key=lambda c: c != r.plan.seat(n))), None)
+            if title and (title, str(y)) not in fixed and r.holder[title] != "0" and n.ruler not in r.heads:
+                rows.append({"title": title, "year": str(y), **{k: n.row[k] for k in ("name", "the", "realm", "ruler", "ruler_f")}})
+    return rows
+
+
+def province_seats(years):
+    """The county each real governor sits in, for the validator."""
+    rows = defaultdict(lambda: dict.fromkeys(YEARS, ""))
+    known = {(r["title"], y) for r in seats() for y in YEARS if r[f"county_{y}"]}
+    for y, r in years.items():
+        homes = r.plan.seats(r.heads)
+        first = set()
+        for n in r.plan.nodes:
+            if n.rank < 4 and id(n) in homes and n.ruler not in first:
+                first.add(n.ruler)
+                if (n.title, y) in known:
+                    continue
+                rows[n.title][y] = min(homes[id(n)], key=lambda c: c != r.plan.seat(n))
+    return "title,county_1901,county_1929\n" + "".join(f"{t},{v[1901]},{v[1929]}\n" for t, v in sorted(rows.items()))
+
+
 def names(atlas, years):
     """One key per county and name. A name that never changed is set once."""
     text, use = {}, {y: {} for y in YEARS}
@@ -590,15 +759,15 @@ def names(atlas, years):
                 key = use[1901][c]
             use[y][c] = key
             text[key] = r[f"name_{y}"]
-    named = {(r["title"], r["year"]) for r in table("forms.csv")}
+    named = {(r["title"], r["year"]) for r in wording(years)}
     titles = {(r["title"], y): r for r in table("title_names.csv") for y in YEARS} if (DATA / "title_names.csv").is_file() else {}
     for y in YEARS:
         for o, s in years[y].states.items():
             if s["name"] and (s["title"], str(y)) not in named:
                 key = f"w20c_state_{o.lower()}_{y}"
                 use[y][s["title"]], text[key] = key, s["name"]
-        for r in table("forms.csv"):
-            if r["year"] == str(y):
+        for r in wording(years):
+            if r["year"] == str(y) and r["title"][0] != "c":
                 key = f"w20c_state_{slug(r['title'])}_{y}"
                 # "The Soviet Union" stands alone. "Kingdom of the Netherlands" needs its article inside.
                 use[y][r["title"]], text[key] = key, ("the " if r["the"] and r["realm"] else "") + r["name"]
@@ -624,6 +793,16 @@ def render(atlas, years, text):
                 entry = re.search(rf"^\t{y}\.1\.1 = \{{\n(.*?)^\t\}}", family, re.M | re.S)
                 held = entry and re.search(r"holder = (\d+)", entry[1])
                 liege = entry and re.search(r"liege = (\S+)", entry[1])
+                if held and held[1] in r.governors:       # he has a province now, not only a family
+                    family = family.replace(entry[0], f"\t{y}.1.1 = {{\n\t\tholder = 0\n\t}}\n")
+                    continue
+                if held and held[1] != "0" and liege and liege[1] != "0" and r.holder.get(liege[1], "0") == "0":
+                    # The lord lost this title to a province. The family stays with him.
+                    before = atlas.base[liege[1]][y]["holder"]
+                    states = r.unions.get(before) or {Counter(r.owner[c] for c in r.land_of(liege[1])).most_common(1)[0][0]}
+                    top = min((r.top[o] for o in states), key=rank)
+                    family = family.replace(entry[0], entry[0].replace(liege[0], f"liege = {top}"))
+                    continue
                 states = [r.top[o] for o in r.unions.get(held[1], ())] if held else []
                 if liege and states and r.holder.get(liege[1]) != held[1]:
                     fixed = entry[0].replace(liege[0], f"liege = {min(states, key=rank)}")
@@ -656,12 +835,26 @@ def render(atlas, years, text):
     return "".join(out) + text[last:], words
 
 
+def add_titles(atlas):
+    """Give every new province title an entry in the title history, and drop those no longer used."""
+    text = read(TITLES)
+    known = dict.fromkeys(re.findall(r"(?m)^([hekdcb]_\S+) = \{", text))
+    own = {t for t in atlas.base if re.match(r"[kd]_w20c_", t)}
+    for t in [t for t in known if re.match(r"[kd]_w20c_", t) and t not in own]:
+        text = re.sub(rf"(?ms)^{re.escape(t)} = \{{\n.*?^\}}\n\n?", "", text)
+    text = text.rstrip("\n") + "\n" + "".join(f"\n{t} = {{\n" + "".join(f"\t{y}.1.1 = {{\n\t\tholder = 0\n\t}}\n" for y in YEARS) + "}\n"
+                                            for t in sorted(own) if t not in known)
+    TITLES.write_bytes(("\ufeff" + text).encode())
+
+
 def outputs(atlas, years):
     """Every generated file. A test compares these with what is on disk."""
     history, places = render(atlas, years, read(TITLES))
     yml = lambda words: "l_english:\n" + "".join(f' {k}:0 "{v}"\n' for k, v in sorted(words.items()))
-    wording = {MOD / path: text for path, text in forms.generate(table("forms.csv"), slug).items()}
-    return {**wording, TITLES: history, PLACES: yml(places), RULERS: rulers(atlas, years)}
+    styles = {MOD / path: text for path, text in forms.generate(wording(years), slug).items()}
+    custom = {k: v for r in years.values() for k, v in r.plan.custom.items()}
+    return {**styles, TITLES: history, PLACES: yml(places), RULERS: rulers(atlas, years),
+            PROVINCES: provinces.definitions(custom), SEATS: province_seats(years)}
 
 
 def barony_exceptions(years):
@@ -702,6 +895,7 @@ if __name__ == "__main__":
     atlas, years = build()
     report(atlas, years)
     if options.write:
+        add_titles(atlas)
         for path, text in outputs(atlas, years).items():
             path.write_bytes(("\ufeff" + text).encode())
         barony_exceptions(years)

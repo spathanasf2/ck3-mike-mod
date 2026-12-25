@@ -17,8 +17,12 @@ from .validate import HUMAN, ROOT, SOURCE, version
 
 
 def realm_seats(year):
-    with (HUMAN / "RealmSeats.csv").open(encoding="utf-8-sig", newline="") as f:
-        return {r["title"]: r[f"county_{year}"] for r in csv.DictReader(f) if r[f"county_{year}"]}
+    """Where every ruler above a count sits: heads of state, then governors of provinces."""
+    seats = {}
+    for name in ("RealmSeats.csv", "ProvinceSeats.csv"):
+        with (HUMAN / name).open(encoding="utf-8-sig", newline="") as f:
+            seats.update({r["title"]: r[f"county_{year}"] for r in csv.DictReader(f) if r[f"county_{year}"]})
+    return seats
 
 
 def stage_bookmark(profile, name, data):
