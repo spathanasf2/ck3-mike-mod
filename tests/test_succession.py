@@ -99,6 +99,9 @@ class SuccessionTests(unittest.TestCase):
         for part in ("noble_families = yes", "landless_playable = yes", "domicile_type = estate", "government_is_feudal"):
             self.assertIn(part, rule)
         self.assertIn('"w20c_civil_government"', read(realms.MOD / "common/defines/zz_w20c_constitution.txt"))
+        gained = dict(blocks(succession.ACTION))["w20c_office_gained"]
+        self.assertIn("government = w20c_civil_government", gained)
+        self.assertLess(gained.index("w20c_take_office_effect"), gained.index("give_noble_family_title"))
         effect = dict(blocks(succession.effects(self.years)))["w20c_take_office_effect"]
         self.assertLess(effect.index("change_government = w20c_civil_government"), effect.index("w20c_office_succession_law"))
 

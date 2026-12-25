@@ -30,7 +30,7 @@ AGAIN = {("e_germany", 1929), ("k_austria", 1929), ("k_bohemia", 1929), ("k_finl
          ("k_swabia", 1929), ("k_syria", 1929), ("k_hungary", 1929)}
 PARKED = {"e_britannia", "k_ireland"}      # their constitutions are written elsewhere
 # The holder at the start who did not stand again when his term ended, though his successors could.
-RETIRING = {("k_finland", 1929), ("k_esthonia", 1929), ("k_livonia", 1929)}
+RETIRING = {("k_finland", 1929), ("k_esthonia", 1929), ("k_livonia", 1929), ("k_hellas", 1929), ("d_pomerelia", 1929), ("d_bassa", 1929)}
 RULING = {"1300000070"}                    # Franz Ferdinand holds the title of his family
 OFFICE = {"presidential", "party", "dictatorship", "council", "regency", "appointed"}
 TERMS = (1, 2, 3, 4, 5, 6, 7)
@@ -191,7 +191,8 @@ w20c_office_election = {
 	}
 	candidate_score = {
 		base = 10
-		modifier = { add = 60 scope:candidate = scope:holder }
+		modifier = { add = 130 scope:candidate = scope:holder }
+		modifier = { add = 50 scope:candidate = { has_character_flag = w20c_former } }
 		modifier = { add = 90 scope:candidate = { has_character_flag = w20c_candidate_1 } }
 		modifier = { add = 60 scope:candidate = { has_character_flag = w20c_candidate_2 } }
 		modifier = { add = 40 scope:candidate = { has_character_flag = w20c_candidate_3 } }
@@ -630,20 +631,11 @@ w20c_office_gained = {
 				NOT = { scope:previous_holder = root }
 				scope:previous_holder = { is_alive = yes }
 			}
-			# He lives on as the head of a family.
-			scope:previous_holder = {
-				if = {
-					limit = {
-						has_government = w20c_civil_government
-						is_landed = no
-					}
-					change_government = administrative_government
-				}
-			}
 			if = {
 				limit = { scope:title = { var:w20c_term ?= 1 } }
 				scope:previous_holder = {
 					remove_character_flag = w20c_retires
+					add_character_flag = w20c_former
 					if = {
 						limit = { NOT = { has_claim_on = scope:title } }
 						add_unpressed_claim = scope:title
@@ -659,6 +651,33 @@ w20c_office_gained = {
 			w20c_new_term_effect = yes
 			w20c_take_office_effect = yes
 			w20c_refill_candidates_effect = yes
+		}
+		# CK3 has just taken the family title of the man who left office. Found it again under his
+		# successor, so that he lives on as the head of his family. With another government than the
+		# successor's, CK3 would take it once more as soon as the capital changes hands.
+		if = {
+			limit = {
+				has_dlc_feature = roads_to_power
+				exists = scope:previous_holder
+				scope:title = { var:w20c_rule ?= flag:office }
+				scope:previous_holder = {
+					is_alive = yes
+					is_ruler = no
+					is_house_head = yes
+				}
+			}
+			save_scope_as = w20c_successor
+			scope:previous_holder = {
+				give_noble_family_title = {
+					name = noble_family_name
+					tier = county
+					article = DEFAULT_TITLE_NAME_ARTICLE
+					government = w20c_civil_government
+					liege = scope:w20c_successor
+					save_scope_as = w20c_family_title
+				}
+				domicile ?= { set_up_domicile_estate_effect = yes }
+			}
 		}
 		if = {
 			limit = { root.highest_held_title_tier >= tier_kingdom root = { is_independent_ruler = yes } }

@@ -2253,6 +2253,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_basra RULE = sent }
 		w20c_office = { TITLE = d_bassa RULE = office }
 		w20c_term = { TITLE = d_bassa YEARS = 4 LEFT = 2 UNTIL = 1931 }
+		title:d_bassa.holder = { add_character_flag = w20c_retires }
 		title:d_bassa = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = d_bassa WHO = 1300033847 PLACE = 1 }
 		w20c_candidate = { TITLE = d_bassa WHO = 1300033848 PLACE = 2 }
@@ -2503,6 +2504,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_polotsk RULE = sent }
 		w20c_office = { TITLE = d_pomerelia RULE = office }
 		w20c_term = { TITLE = d_pomerelia YEARS = 4 LEFT = 2 UNTIL = 1931 }
+		title:d_pomerelia.holder = { add_character_flag = w20c_retires }
 		title:d_pomerelia = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = d_pomerelia WHO = 1300033862 PLACE = 1 }
 		w20c_candidate = { TITLE = d_pomerelia WHO = 1300033863 PLACE = 2 }
@@ -2884,6 +2886,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = k_hedong RULE = sent }
 		w20c_office = { TITLE = k_hellas RULE = office }
 		w20c_term = { TITLE = k_hellas YEARS = 5 LEFT = 1 UNTIL = 1930 }
+		title:k_hellas.holder = { add_character_flag = w20c_retires }
 		title:k_hellas = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_hellas WHO = 1300000210 PLACE = 1 }
 		w20c_candidate = { TITLE = k_hellas WHO = 1300000245 PLACE = 2 }

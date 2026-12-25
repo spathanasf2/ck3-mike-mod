@@ -40,7 +40,8 @@ w20c_office_election = {
 	}
 	candidate_score = {
 		base = 10
-		modifier = { add = 60 scope:candidate = scope:holder }
+		modifier = { add = 130 scope:candidate = scope:holder }
+		modifier = { add = 50 scope:candidate = { has_character_flag = w20c_former } }
 		modifier = { add = 90 scope:candidate = { has_character_flag = w20c_candidate_1 } }
 		modifier = { add = 60 scope:candidate = { has_character_flag = w20c_candidate_2 } }
 		modifier = { add = 40 scope:candidate = { has_character_flag = w20c_candidate_3 } }

@@ -20,6 +20,9 @@ Who follows
 - Crowns follow the rule of their own house. The oldest Ottoman prince
   follows the Sultan, Franz Ferdinand follows Franz Joseph, and Tafari
   follows Zewditu.
+- Terms end in their real year. Loubet serves until 1906, Doumergue until
+  1931 and Hindenburg until 1932. Where the law allowed it, a president may
+  stand again.
 - Governors who die or retire are replaced by a new official.
 - If you play a president, his family lives on with its own title when he
   dies or leaves office. If you play a monarch, you go on as the heir who gets
@@ -41,6 +44,8 @@ Also fixed
 - The computer's Kaiser dissolved the German Empire on 2 January 1901 to
   restore the Holy Roman Empire. 50 medieval decisions of this kind are closed.
 - Computer rulers no longer abolish their own states.
+- The faith of Protestants is called Protestantism and not Carolingian
+  Christianity.
 - The wife of a president is Madame and not President. His children are Mr
   and Miss and not Prince and Princess.
 
