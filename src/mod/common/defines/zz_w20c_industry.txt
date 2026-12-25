@@ -1,0 +1,39 @@
+﻿# Written by tools/industry_prices.py from data/industry/economy_defines.csv. Change the table, not this file.
+
+NDomain = {
+	# How much more a county pays at prosperity 100. This one number carries most of the growth. At prosperity 0 nothing changes.
+	TAX_AT_MAX_COUNTY_PROSPERITY = 5
+}
+
+NCulture = {
+	# Step of an innovation, in points of 100. With this a poor culture finds about five innovations between 1901 and 1929.
+	INNOVATION_PROGRESS_GAIN_BASE = 2
+	# Extra step for each point of average prosperity. With this a leading culture finds about ten between 1901 and 1929.
+	INNOVATION_PROGRESS_GAIN_PER_AVERAGE_PROSPERITY_LEVEL = 0.03
+	# Monthly step towards the next era once ten innovations are known. 100 opens it.
+	ERA_PROGRESS_GAIN_BASE_MONTHLY = 0.4
+	# Extra step for each point of average prosperity. Lower than before, because prosperity is no longer 0.
+	ERA_PROGRESS_GAIN_MONTHLY_PER_AVERAGE_PROSPERITY_LEVEL = 0.015
+}
+
+NFaction = {
+	# Strength of a county in a faction for each gold of income. Lowered as much as the average county grows.
+	COUNTY_INCOME_POWER_FACTOR = 35
+}
+
+NPowerfulVassal = {
+	# Weight of money when CK3 looks for the powerful vassals. Lowered so that rank and soldiers still count.
+	VALUE_INCOME_MULT = 20
+}
+
+NCharacter = {
+	# Share of income that rulers spend on regiments on the first day. Low, because it is not known whether CK3 counts the new prices here.
+	MAA_STARTING_EXPENSE_MIN = 0.08
+	# The most they spend on the first day.
+	MAA_STARTING_EXPENSE_MAX = 0.14
+}
+
+NArmy = {
+	# Private regiments by rank, from people without land to hegemons. Two fewer for each, because every culture now knows all four medieval innovations that add one.
+	REGIMENT_MAA_CAP_BY_TIER = { 0 0 0 1 2 3 4 }
+}

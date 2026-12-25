@@ -1,0 +1,21 @@
+﻿# CK3's own history file of the Han lists Tea Culture, but the innovation needs All Under Heaven
+# or Silk and Silver. Our file leaves it out, so that no error is logged without them. This
+# hands it over in the way in which CK3 gives the Han their other Silk Road innovations.
+on_game_start = { on_actions = { w20c_tea_culture } }
+
+w20c_tea_culture = {
+	effect = {
+		if = {
+			limit = {
+				OR = {
+					has_tgp_dlc_trigger = yes
+					has_gdp_dlc_trigger = yes
+				}
+				culture:han = { NOT = { has_innovation = innovation_tea_culture } }
+			}
+			culture:han = {
+				tgp_silk_road_innovation_setup_add_effect = { INNOVATION = tea_culture }
+			}
+		}
+	}
+}

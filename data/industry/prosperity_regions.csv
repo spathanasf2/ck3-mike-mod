@@ -1,0 +1,376 @@
+region,name,income_1901,income_1929,relative_1901,relative_1929,land,basis
+gb_london,London,GBR,GBR,1.55,1.45,middlesex,"Crafts 2004, table 4 (1901: 155). 1929 estimated: London grew with light industry."
+gb_home,Home counties,GBR,GBR,0.87,1.00,surrey | kent | sussex | essex | hertfordshire | bedford | buckinghamshire | berkshire | oxfordshire | hampton | isle_of_wight,Crafts 2004 (1901: 87). 1929 estimated.
+gb_east_anglia,East Anglia,GBR,GBR,0.77,0.80,norfolk | suffolk | cambridgeshire | huntingdonshire,Crafts 2004 (1901: 77). 1929 estimated.
+gb_south_west,West Country,GBR,GBR,0.80,0.86,cornwall | devon | somerset | dorset | wiltshire | gloucestershire,Crafts 2004 (1901: 82). 1929 estimated.
+gb_west_midlands,West Midlands,GBR,GBR,0.82,0.97,warwickshire | worcestershire | hereford | shropshire | staffordshire,Crafts 2004 (1901: 82). 1929 estimated: motor and electrical trades.
+gb_east_midlands,East Midlands,GBR,GBR,0.88,0.93,derby | nottinghamshire | leicestershire | lincolnshire | northamptonshire,Crafts 2004 (1901: 90). 1929 estimated.
+gb_north_west,North West,GBR,GBR,0.98,0.93,cheshire | lancashire,Crafts 2004 (1901: 98). 1929 estimated: cotton in decline.
+gb_yorkshire,Yorkshire,GBR,GBR,0.92,0.92,west_riding | east_riding,Crafts 2004 (1901: 92). 1929 estimated.
+gb_north,North,GBR,GBR,0.80,0.76,cumberland | westmorland | durham | northumberland | north_riding,Crafts 2004 (1901: 83). 1929 estimated: coal and shipyards slack.
+gb_wales_south,South Wales,GBR,GBR,0.95,0.84,glamorgan | monmouthshire | carmarthenshire | brecknockshire | pembrokeshire,Crafts 2004 for all Wales (1901: 91). Split and 1929 estimated.
+gb_wales_north,North and mid Wales,GBR,GBR,0.68,0.66,anglesey | caernarfonshire | cardiganshire | denbighshire | maldwyn | merioneth | sir_faesyfed,"Split of the figure for Wales, estimated."
+gb_scotland_low,Scottish Lowlands,GBR,GBR,1.00,0.92,lennox | lanarkshire | lothian | linlithgowshire | fife | ayrshire | strathearn | angus | gowrie | mearns,Crafts 2004 for all Scotland (1901: 105). Split and 1929 estimated.
+gb_scotland_border,Scottish Borders and Galloway,GBR,GBR,0.75,0.72,annandale | dunbar | galloway | carrick | teviotdale,"Split, estimated."
+gb_scotland_high,Highlands and Islands,GBR,GBR,0.48,0.47,argyll | atholl | buchan | caithness | inner_hebrides | inverness | moray | orkney | outer_hebrides | ross | shetland | sutherland,"Split, estimated."
+gb_man,Isle of Man,GBR,GBR,0.75,0.75,isle_of_man,Estimated.
+ie_leinster,Leinster,IRL,IRL,1.05,1.05,dublin | leinster | ossory | athlone,Estimated.
+ie_munster,Munster,IRL,IRL,0.90,0.90,desmond | ormond | thomond | ennis,Estimated.
+ie_connacht,Connacht and the north-west,IRL,IRL,0.58,0.58,connacht | mayo | ailech | breifne,Estimated: the congested districts.
+ie_ulster,Ulster,IRL,IRL,1.30,1.30,ulster | oriel,Estimated: linen and shipyards.
+fr_paris,Paris,FRA,FRA,1.98,1.60,FRA:Seine Department,"Roses and Wolf 2018, table 6a: Ile-de-France 1900 and 1938 against France."
+fr_paris_basin,Paris basin,FRA,FRA,0.95,0.92,FRA:Seine-et-Marne Department | FRA:Oise Department | FRA:Eure Department | FRA:Eure-et-Loir Department | FRA:Loiret Department | FRA:Loir-et-Cher Department | FRA:Yonne Department | FRA:Aube Department,Estimated.
+fr_north,Northern France,FRA,FRA,1.12,1.00,FRA:Nord Department | FRA:Pas-de-Calais Department | FRA:Somme Department | FRA:Aisne Department,Estimated. 1929 lower: the front line crossed it.
+fr_seine_mouth,Lower Seine,FRA,FRA,1.25,1.12,FRA:Seine-Inférieure Department,"Estimated: high in 1900 after Roses and Wolf, table 7."
+fr_normandy,Lower Normandy,FRA,FRA,0.90,0.82,FRA:Calvados Department | FRA:Manche Department | FRA:Orne Department,Estimated.
+fr_champagne,Champagne and French Lorraine,FRA,FRA,1.08,1.05,FRA:Marne Department | FRA:Ardennes Department | FRA:Meuse Department | FRA:Meurthe-et-Moselle Department | FRA:Vosges Department | FRA:Haute-Marne Department,Estimated.
+fr_burgundy,Burgundy and Franche-Comté,FRA,FRA,0.92,0.92,FRA:Côte-d'Or Department | FRA:Saône-et-Loire Department | FRA:Nièvre Department | FRA:Doubs Department | FRA:Jura Department | FRA:Haute-Saône Department,Estimated.
+fr_lyons,Lyons and Dauphiné,FRA,FRA,1.05,1.08,FRA:Rhône Department | FRA:Loire Department | FRA:Isère Department | FRA:Ain Department | FRA:Drôme Department,Estimated.
+fr_alps,French Alps,FRA,FRA,0.62,0.72,FRA:Savoie Department | FRA:Haute-Savoie Department | FRA:Hautes-Alpes Department | FRA:Basses-Alpes Department,Estimated.
+fr_midi,Mediterranean France,FRA,FRA,0.95,0.95,FRA:Bouches-du-Rhône Department | FRA:Gard Department | FRA:Hérault Department | FRA:Aude Department | FRA:Pyrénées-Orientales Department | FRA:Vaucluse Department | FRA:Alpes-Maritimes Department,Estimated.
+fr_centre,Berry and Bourbonnais,FRA,FRA,0.80,0.80,FRA:Allier Department | FRA:Cher Department | FRA:Indre Department,Estimated.
+fr_massif,Massif Central,FRA,FRA,0.65,0.66,FRA:Puy-de-Dôme Department | FRA:Haute-Loire Department | FRA:Cantal Department | FRA:Lozère Department | FRA:Ardèche Department | FRA:Aveyron Department | FRA:Creuse Department | FRA:Haute-Vienne Department,Estimated.
+fr_south_west,South-western France,FRA,FRA,0.77,0.74,FRA:Gironde Department | FRA:Dordogne Department | FRA:Lot Department | FRA:Lot-et-Garonne Department | FRA:Landes Department | FRA:Gers Department | FRA:Haute-Garonne Department | FRA:Tarn Department | FRA:Ariège Department | FRA:Hautes-Pyrénées Department | FRA:Basses-Pyrénées Department,Estimated.
+fr_west,Western France,FRA,FRA,0.77,0.74,FRA:Charente Department | FRA:Charente-Inférieure Department | FRA:Deux-Sèvres Department | FRA:Vienne Department | FRA:Vendée Department | FRA:Maine-et-Loire Department | FRA:Sarthe Department | FRA:Mayenne Department | FRA:Indre-et-Loire Department | FRA:Loire-Inférieure Department,Estimated.
+fr_brittany,Brittany,FRA,FRA,0.58,0.60,FRA:Finistère Department | FRA:Côtes-du-Nord Department | FRA:Morbihan Department | FRA:Ille-et-Vilaine Department,Estimated.
+fr_corsica,Corsica,FRA,FRA,0.41,0.42,FRA:Corsica (department),"Roses and Wolf 2018, table 6b: among the ten poorest regions in 1900."
+fr_alsace,Alsace and annexed Lorraine,DEU,FRA,0.93,1.08,DEU:Alsace-Lorraine,1901: as Baden in the Statistisches Jahrbuch 1934. 1929 estimated.
+be_hainaut,Hainaut and Namur,BEL,BEL,1.18,1.02,BEL:Hainaut Province | BEL:Namur Province,"Roses and Wolf 2018: Hainaut 7th in Europe in 1900, 70th in 1938."
+be_liege,Liège,BEL,BEL,1.10,1.08,liege,"Estimated, after Roses and Wolf 2018, table 7."
+be_ardennes,Ardennes,BEL,BEL,0.75,0.72,stavelot | BEL:Luxembourg Province,Estimated.
+be_brabant,Brabant and Antwerp,BEL,BEL,1.12,1.20,BEL:Brabant Province | BEL:Antwerp Province,Estimated.
+be_flanders,Flanders and Limburg,BEL,BEL,0.72,0.82,BEL:East Flanders Province | BEL:West Flanders Province | BEL:Limburg Province,Estimated.
+lu_luxembourg,Luxembourg,LUX,LUX,1.00,1.00,LUX:Luxembourg District,"Roses and Wolf 2018, table 6a."
+lu_oesling,Northern Luxembourg,LUX,LUX,0.60,0.62,LUX:Diekirch District,Estimated.
+nl_holland,Holland and Utrecht,NLD,NLD,1.25,1.20,NLD:North Holland | NLD:Utrecht,Estimated.
+nl_rest,Eastern and northern Netherlands,NLD,NLD,0.85,0.87,NLD:Gelderland | NLD:Groningen | NLD:Overijssel | NLD:Friesland | NLD:Zeeland,Estimated.
+nl_sand,"Drenthe, Brabant and Limburg",NLD,NLD,0.75,0.82,NLD:Drenthe | NLD:North Brabant | NLD:Limburg,Estimated.
+ch_towns,Swiss lowland cantons,CHE,CHE,1.05,1.05,CHE:Canton of Berne | CHE:Canton of Geneva | CHE:Canton of St. Gallen | CHE:Canton of Neuchâtel | CHE:Canton of Zürich,Roses and Wolf 2018 for Zürich; rest estimated.
+ch_alps,Swiss Alps,CHE,CHE,0.75,0.78,CHE:Canton of Lucerne | CHE:Canton of Grisons,Estimated.
+de_berlin,Berlin,DEU,DEU,1.45,1.54,DEU:Prussia - Berlin,"Statistisches Jahrbuch 1934: Berlin 1254 of 766 marks in 1913 (within old limits), 1822 of 1185 in 1928."
+de_brandenburg,Brandenburg,DEU,DEU,0.92,0.92,DEU:Prussia - Brandenburg,Statistisches Jahrbuch 1934: 1140 of 1185 marks in 1928; lowered because the suburbs of Berlin are counted.
+de_pomerania,Pomerania,DEU,DEU,0.75,0.78,DEU:Prussia - Pomerania,"Statistisches Jahrbuch 1934: 576 of 766 in 1913, 921 of 1185 in 1928."
+de_east_prussia,East Prussia,DEU,DEU,0.63,0.69,DEU:Prussia - East Prussia | malbork | pogesania,"Statistisches Jahrbuch 1934: 486 of 766 in 1913, 814 of 1185 in 1928."
+de_west_prussia,West Prussia,DEU,POL,0.63,1.22,berent | miastko | tczew | torun,Statistisches Jahrbuch 1934: 480 of 766 in 1913. Bukowski and others 2025: Pomorze 1147 zlotys in 1929.
+de_danzig,Danzig,DEU,DEU,0.75,0.80,danzig,Estimated.
+de_border_march,Border march,DEU,DEU,0.62,0.71,pila,Statistisches Jahrbuch 1934: 837 of 1185 in 1928.
+de_posen,Posen,DEU,POL,0.61,1.30,DEU:Prussia - Posen,Statistisches Jahrbuch 1934: 465 of 766 in 1913. Bukowski and others 2025: 1285 zlotys in 1929.
+de_silesia,Lower Silesia,DEU,DEU,0.80,0.89,breslau | brzeg | gorlitz | grunberg | legnica | miliez | przemkow | sprottau,"Statistisches Jahrbuch 1934: Silesia 603 of 766 in 1913, Lower Silesia 1057 of 1185 in 1928."
+de_upper_silesia,German Upper Silesia,DEU,DEU,0.75,0.72,nysa | opole | ratibor,Statistisches Jahrbuch 1934: 850 of 1185 in 1928.
+de_kattowitz,Kattowitz district,DEU,POL,0.85,1.75,bethen,"As Silesia in 1901. Bukowski and others 2025: 1801 zlotys in 1929, the highest in Poland."
+de_prussian_saxony,Prussian Saxony and Anhalt,DEU,DEU,0.91,0.97,DEU:Prussia - Saxony | DEU:Anhalt | DEU:Brunswick,"Statistisches Jahrbuch 1934: 700 of 766 in 1913, 1155 of 1185 in 1928."
+de_thuringia,Thuringian states,DEU,DEU,0.90,0.92,DEU:Saxe-Weimar-Eisenach | DEU:Saxe-Coburg and Gotha,Statistisches Jahrbuch 1934: 1095 of 1185 in 1928.
+de_saxony,Kingdom of Saxony,DEU,DEU,1.17,1.20,DEU:Saxony,"Statistisches Jahrbuch 1934: 897 of 766 in 1913, 1423 of 1185 in 1928."
+de_schleswig,Schleswig-Holstein,DEU,DEU,0.97,0.96,DEU:Prussia - Schleswig-Holstein | DEU:Lübeck,"Statistisches Jahrbuch 1934: 763 of 766 in 1913, 1164 of 1185 in 1928."
+de_hanse,Hamburg and Bremen,DEU,DEU,1.45,1.40,DEU:Hamburg | DEU:Bremen,"Statistisches Jahrbuch 1934: Hamburg 1313 of 766 in 1913, 1754 of 1185 in 1928; lowered because the map county is wider than the city."
+de_hanover,Hanover and Oldenburg,DEU,DEU,0.88,0.89,DEU:Prussia - Hanover | DEU:Oldenburg | DEU:Lippe | DEU:Waldeck and Pyrmont,"Statistisches Jahrbuch 1934: 697 of 766 in 1913, 1069 of 1185 in 1928."
+de_mecklenburg,Mecklenburg,DEU,DEU,0.78,0.80,DEU:Mecklenburg-Schwerin,Estimated from its neighbours.
+de_westphalia,Westphalia,DEU,DEU,0.96,0.91,DEU:Prussia - Westphalia,"Statistisches Jahrbuch 1934: 735 of 766 in 1913, 1080 of 1185 in 1928."
+de_rhine,Rhine Province,DEU,DEU,1.07,1.03,aachen | bergh | cleves | cologne | koblenz | sayn,"Statistisches Jahrbuch 1934: 832 of 766 in 1913, 1218 of 1185 in 1928."
+de_eifel,Eifel and Moselle,DEU,DEU,0.72,0.70,echternach | trier,"Split of the Rhine Province, estimated."
+de_saar,Saar,DEU,LUX,1.05,0.80,saarbrucken,1901 with the Rhine Province. 1929 estimated from its coal and steel.
+de_hesse,Hesse and Hesse-Nassau,DEU,DEU,1.00,1.00,DEU:Prussia - Hesse-Nassau | DEU:Hesse,"Statistisches Jahrbuch 1934: 899 and 642 of 766 in 1913, 1226 and 1158 of 1185 in 1928."
+de_wuerttemberg,Württemberg,DEU,DEU,0.88,1.00,DEU:Württemberg | DEU:Prussia - Hohenzollern,"Statistisches Jahrbuch 1934: 672 of 766 in 1913, 1183 of 1185 in 1928."
+de_baden,Baden,DEU,DEU,0.93,0.96,DEU:Baden,"Statistisches Jahrbuch 1934: 710 of 766 in 1913, 1135 of 1185 in 1928."
+de_palatinate,Palatinate and Franconia,DEU,DEU,0.86,0.92,bamberg | kaiserslautern | klingenberg | leuchtenburg | nurnberg | speyer | wiltberg | wurzburg | ansbach,"Statistisches Jahrbuch 1934: Bavaria 629 of 766 in 1913, 1041 of 1185 in 1928. Split estimated."
+de_upper_bavaria,Upper Bavaria and Swabia,DEU,DEU,0.86,0.90,alpsee | andechs | augsburg | burgau | eschenlohe | falkenstein | kempten | munchen | ingolstadt | nordlingen | rothenburg | eichstadt,As above.
+de_lower_bavaria,Lower Bavaria and Upper Palatinate,DEU,DEU,0.62,0.66,bogen | burghausen | frontenhausen | geisenhausen | hohenburg | parsberg | passau | regensburg,As above.
+dk_copenhagen,Copenhagen and Zealand,DNK,DNK,1.40,1.35,DNK:Copenhagen Amt,Estimated.
+dk_jutland,Danish provinces,DNK,DNK,0.85,0.88,DNK:Aalborg Amt | DNK:Aarhus Amt | DNK:Odense Amt | DNK:Maribo Amt | DNK:Ribe Amt | DNK:Ringkøbing Amt | DNK:Vejle Amt | DNK:Viborg Amt | DNK:Bornholm Amt,Estimated: dairying and bacon for export.
+dk_faroes,Faroes,ISL,ISL,0.80,0.80,DNK:Faroe Amt,Estimated.
+is_iceland,Iceland,ISL,ISL,0.90,0.90,DNK:Iceland,"Estimated: the figure for the country, lowered for the empty interior."
+se_stockholm,Stockholm,SWE,SWE,1.60,1.65,SWE:Stockholms län,Roses and Wolf 2018: Stockholm second in Europe in 1938.
+se_south,Scania and the west coast,SWE,SWE,1.02,1.05,SWE:Malmöhus län | SWE:Göteborgs och Bohus län | SWE:Hallands län | SWE:Blekinge län,Estimated.
+se_central,Swedish mining and mill districts,SWE,SWE,1.00,1.00,SWE:Örebro län | SWE:Västmanlands län | SWE:Södermanlands län | SWE:Östergötlands län | SWE:Kopparbergs län | SWE:Gävleborgs län | SWE:Värmlands län,Estimated.
+se_smaland,Småland and the islands,SWE,SWE,0.72,0.75,SWE:Jönköpings län | SWE:Kalmar län | SWE:Kronobergs län | SWE:Älvsborgs län | SWE:Skaraborgs län | SWE:Gotlands län,Estimated.
+se_norrland,Norrland coast,SWE,SWE,0.95,0.85,SWE:Västernorrlands län | biton | julevadno,Estimated: saw mills and ore.
+se_lapland,Lapland and Jämtland,SWE,SWE,0.50,0.48,jahkamakke | pite | siggevara | torne | sjeltie | ubmejeiednuo | SWE:Jämtlands län,Estimated.
+no_oslo,Christiania and the fjord,NOR,NOR,1.70,1.65,NOR:Akershus Amt,Roses and Wolf 2018: Oslo and Akershus 6th in Europe in 1938.
+no_south,Southern Norway,NOR,NOR,0.95,0.95,NOR:Bratsberg Amt | NOR:Jarlsberg og Larviks Amt | NOR:Lister og Mandals Amt | NOR:Nedenes Amt | NOR:Stavanger Amt | NOR:Søndre Bergenhus Amt,Estimated.
+no_inland,Inland and northern fjords of Norway,NOR,NOR,0.70,0.70,NOR:Hedemarkens Amt | NOR:Kristians Amt | NOR:Nordre Bergenhus Amt | NOR:Romsdals Amt | NOR:Søndre Trondhjems Amt | NOR:Nordre Trondhjems Amt,Estimated.
+no_north,Northern Norway,NOR,NOR,0.55,0.55,NOR:Nordlands Amt | NOR:Tromsø Amt | NOR:Finmarkens Amt,"Roses and Wolf 2018, table 6b: among the ten poorest regions in 1900."
+fi_helsinki,Helsingfors,FIN,FIN,1.90,1.80,nyland,Roses and Wolf 2018: Helsinki-Uusimaa 5th in Europe in 1900; lowered because the map county is wider.
+fi_south,Southern Finland,FIN,FIN,1.05,1.05,finland | messukyla | satakunta | tavasts | viipuri | aland,Estimated.
+fi_inner,Eastern and western Finland,FIN,FIN,0.72,0.75,kakisalmi | mustasaari | olavinlinna | pedersore | pielinen | salinis | sortavala | sysma,Estimated.
+fi_north,Northern Finland,FIN,FIN,0.42,0.45,inari | kainuu | kitka | kittila | oulu | peaccam | sombio | suondavara,Estimated.
+at_vienna,Vienna,AUS,AUS,1.75,1.45,vienna,Schulze 2007: Lower Austria 3071 of 1839 in 1900. 1929 estimated.
+at_lower,Lower Austria outside Vienna,AUS,AUS,1.00,0.92,amstetten | freistadt | hohenau | krems | pitten | sankt_polten,"Split of Schulze's figure, estimated."
+at_upper,Upper Austria and Salzburg,AUS,AUS,1.15,0.95,AUH:Upper Austria | AUH:Salzburg,Schulze 2007: 2270 and 2308 of 1839 in 1900. 1929 estimated.
+at_styria,Styria and Carinthia,AUS,AUS,1.05,0.85,AUH:Styria | AUH:Carinthia,Schulze 2007: 2086 and 1822 of 1839 in 1900. 1929 estimated.
+at_tyrol,Tyrol,AUS,AUS,1.00,0.95,berchtesgaden | innsbruck | lienz,Schulze 2007: 1933 of 1839 in 1900.
+it_trentino,Trentino and South Tyrol,AUS,ITA,0.90,0.90,brixen | trent,Schulze 2007 for Tyrol. Felice 2017: 0.92 of Italy in 1931.
+si_slovenia,Carniola and Lower Styria,AUS,YUG,0.80,1.70,ljubljana | kranj | liebnitz,Schulze 2007: Carniola 1369 of 1839 in 1900. 1929 estimated: the richest part of Yugoslavia.
+it_littoral,Trieste and Istria,AUS,ITA,0.90,1.10,AUH:Austrian Littoral,Schulze 2007: 1618 of 1839 in 1900. Felice 2017: 1.17 of Italy in 1931.
+cz_bohemia,Bohemia,AUS,CSK,1.20,1.20,AUH:Bohemia,Schulze 2007: 2213 of 1839 in 1900. 1929 estimated.
+cz_moravia,Moravia and Austrian Silesia,AUS,CSK,1.10,1.05,AUH:Moravia | opava,Schulze 2007: 2059 and 1939 of 1839 in 1900. 1929 estimated.
+pl_teschen,Teschen,AUS,POL,1.05,1.75,cieszyn,Schulze 2007: Silesia 1939 of 1839 in 1900. 1929: Śląsk voivodeship.
+pl_galicia_west,Western Galicia,AUS,POL,0.62,0.86,krakowska | sacz | tarnowska,Schulze 2007: Galicia 1010 of 1839 in 1900. Bukowski and others 2025: Kraków 795 zlotys in 1929.
+pl_galicia_east,Eastern Galicia,AUS,POL,0.53,0.60,belz | halych | lviv | peremyshl | terebovl,"Schulze 2007: as above. Bukowski and others 2025: Lwów 604, Stanisławów 491, Tarnopol 432."
+ro_bukovina,Bukovina,AUS,ROU,0.55,1.00,AUH:Bukovina,Schulze 2007: 1008 of 1839 in 1900. 1929 estimated.
+hr_dalmatia,Dalmatia,AUS,YUG,0.47,0.80,AUH:Dalmatia,Schulze 2007: 867 of 1839 in 1900. 1929 estimated.
+sk_west,Western Slovakia,HUN,CSK,1.03,0.70,bars | hont | lipto | nyitra | orava | poszony | trenscen | zolyom | komarom,Schulze 2007: left bank of the Danube 1440 of 1400 in 1900. 1929 estimated.
+sk_east,Eastern Slovakia,HUN,CSK,0.88,0.55,abauj | gemer | saris | spis | zemplen,"Schulze 2007: right bank of the Tisza 1449 of 1400, lowered for the uplands. 1929 estimated."
+sk_ruthenia,Subcarpathian Ruthenia,HUN,CSK,0.70,0.40,bereg | ungvar,Estimated: the poorest corner on both dates.
+hu_budapest,Budapest and the middle Danube,HUN,HUN,1.33,1.45,visegrad,Schulze 2007: Danube-Tisza basin 1868 of 1400 in 1900. 1929 estimated.
+hu_transdanubia,Transdanubia,HUN,HUN,1.01,0.92,baranya | esztergom | gyor | kolon | somogy | sopron | szekesfehervar | tolna | vas | veszprem,Schulze 2007: 1414 of 1400 in 1900. 1929 estimated.
+hu_plain,Hungarian plain,HUN,HUN,0.95,0.80,bekes | borsod | csanad | csongrad | hewes | szabolcs,Schulze 2007: 1258 to 1449 of 1400 in 1900. 1929 estimated.
+yu_vojvodina,Vojvodina,HUN,YUG,1.05,1.25,bacs | bodrog | keve | krasso | szerem,Schulze 2007: between 1313 and 1868 of 1400 in 1900. 1929 estimated.
+ro_banat,Banat and Crisana,HUN,ROU,0.94,1.25,arad | bihar | severin | szatmar | temes | zarand,Schulze 2007: 1258 to 1313 of 1400 in 1900. 1929 estimated.
+ro_transylvania,Transylvania,HUN,ROU,0.85,1.10,barcasag | beszterce | feher | fogaras | hunyad | marmaros | szekelyfold | torda,Schulze 2007: 1190 of 1400 in 1900. 1929 estimated.
+hr_croatia,Croatia-Slavonia,HUN,YUG,0.79,1.15,gacka | lika | modrus | pozega | vukovar | zagorje | zagreb,Schulze 2007: 1109 of 1400 in 1900. 1929 estimated.
+ba_bosnia,Bosnia-Herzegovina,BOS,YUG,1.00,0.75,AUH:Bosnia-Herzegovina (condominium),Estimated.
+it_piedmont,Piedmont,ITA,ITA,1.19,1.23,ITA:Province of Turin | ITA:Province of Alessandria | ITA:Province of Novara | ITA:Province of Cuneo,"Felice 2017, table 1: 119 in 1901, 123 in 1931."
+it_liguria,Liguria,ITA,ITA,1.48,1.64,ITA:Province of Genoa,Felice 2017: 148 and 164.
+it_lombardy,Lombardy,ITA,ITA,1.23,1.23,ITA:Province of Milan | ITA:Province of Como | ITA:Province of Brescia | ITA:Province of Cremona | ITA:Province of Mantua | ITA:Province of Pavia | ITA:Province of Sondrio,Felice 2017: 123 and 123.
+it_veneto,Venetia,ITA,ITA,0.86,0.76,ITA:Province of Venice | ITA:Province of Padua | ITA:Province of Rovigo | ITA:Province of Treviso | ITA:Province of Verona | ITA:Province of Udine,Felice 2017: 84 and 73.
+it_emilia,Emilia-Romagna,ITA,ITA,1.02,1.09,ITA:Province of Bologna | ITA:Province of Ferrara | ITA:Province of Modena | ITA:Province of Parma | ITA:Province of Piacenza | ITA:Province of Ravenna | ITA:Province of Reggio nell'Emilia | ITA:Province of Forlì,Felice 2017: 102 and 109.
+it_tuscany,Tuscany,ITA,ITA,0.93,1.06,ITA:Province of Florence | ITA:Province of Arezzo | ITA:Province of Siena | ITA:Province of Lucca | ITA:Province of Pisa | ITA:Province of Grosseto,Felice 2017: 93 and 106.
+it_marche,"Marches, Umbria and Abruzzi",ITA,ITA,0.84,0.77,ITA:Province of Ancona | ITA:Province of Ascoli Piceno | ITA:Province of Pesaro and Urbino | ITA:Province of Perugia | ITA:Province of Teramo | ITA:Province of Chieti | ITA:Province of Campobasso,"Felice 2017: Marches 83 and 71, Umbria 100 and 100, Abruzzi 67 and 62, Molise 65 and 64."
+it_latium,Latium,ITA,ITA,1.10,1.15,ITA:Province of Rome,"Felice 2017: 135 and 140 with Rome; lowered for the country around it, Rome is named below."
+it_campania,Campania,ITA,ITA,0.96,0.81,ITA:Province of Naples | ITA:Province of Caserta | ITA:Province of Avellino | ITA:Province of Benevento | ITA:Province of Salerno,Felice 2017: 96 and 81.
+it_apulia,Apulia,ITA,ITA,0.94,0.85,ITA:Province of Bari | ITA:Province of Foggia | ITA:Province of Lecce,Felice 2017: 94 and 85.
+it_basilicata,Basilicata and Calabria,ITA,ITA,0.68,0.60,ITA:Province of Potenza | ITA:Province of Cosenza | ITA:Province of Catanzaro | ITA:Province of Reggio di Calabria,"Felice 2017: 73 and 70, 66 and 55."
+it_sicily,Sicily,ITA,ITA,0.89,0.82,ITA:Province of Palermo | ITA:Province of Messina | ITA:Province of Catania | ITA:Province of Syracuse | ITA:Province of Trapani | ITA:Province of Girgenti,Felice 2017: 89 and 82.
+it_sardinia,Sardinia,ITA,ITA,0.88,0.82,ITA:Province of Cagliari | ITA:Province of Sassari,Felice 2017: 91 and 85.
+mt_malta,Malta,MLT,MLT,1.00,1.00,GBR:Malta,Estimated.
+es_catalonia,Barcelona province,ESP,ESP,2.00,2.00,ESP:Barcelona Province,"Tirado, Díez-Minguela and Martínez-Galarraga: Catalonia about twice Spain in 1930. 1901 estimated."
+es_catalonia_rest,Rest of Catalonia,ESP,ESP,1.15,1.20,ESP:Gerona Province | ESP:Tarragona Province | lleida,Estimated.
+es_basque,Basque provinces,ESP,ESP,1.65,1.70,ESP:Vizcaya Province | ESP:Guipúzcoa Province,Estimated.
+es_madrid,Madrid,ESP,ESP,1.75,1.65,ESP:Madrid Province,Estimated.
+es_north,Cantabrian coast and Navarre,ESP,ESP,1.05,1.10,ESP:Santander Province | ESP:Oviedo Province | ESP:Navarre Province | ESP:Logroño Province,Estimated.
+es_levante,Valencia and the Balearics,ESP,ESP,1.00,1.08,ESP:Valencia Province | ESP:Alicante Province | ESP:Castellón Province | ESP:Balearic Islands Province,Estimated.
+es_aragon,Aragon,ESP,ESP,0.88,0.90,ESP:Saragossa Province | ESP:Huesca Province | ESP:Teruel Province | pallas | urgell,Estimated.
+es_castile,Old Castile and Leon,ESP,ESP,0.78,0.72,ESP:Burgos Province | ESP:León Province | ESP:Valladolid Province | ESP:Zamora Province | ESP:Salamanca Province | ESP:Segovia Province | ESP:Soria Province | ESP:Ávila Province,"Roses and Wolf 2018, table 6b (1938). 1901 estimated."
+es_mancha,"New Castile, Estremadura and Murcia",ESP,ESP,0.65,0.65,ESP:Toledo Province | ESP:Cuenca Province | ESP:Guadalajara Province | ESP:Ciudad Real Province | ESP:Albacete Province | ESP:Badajoz Province | ESP:Cáceres Province | ESP:Murcia Province,"Roses and Wolf 2018, table 6b: Estremadura and Murcia among the ten poorest in 1900."
+es_andalusia,Andalusia,ESP,ESP,0.80,0.70,ESP:Almería Province | ESP:Cádiz Province | ESP:Córdoba Province | ESP:Granada Province | ESP:Huelva Province | ESP:Jaén Province | ESP:Málaga Province | ESP:Seville Province,As for Catalonia: about 30 per cent under Spain in 1930. 1901 estimated.
+es_galicia,Galicia,ESP,ESP,0.54,0.58,ESP:Corunna Province | ESP:Lugo Province | ESP:Orense Province | ESP:Pontevedra Province,"Roses and Wolf 2018, table 6b: 959 of 1786 in 1900."
+es_canaries,Canary Islands,ESP,ESP,0.60,0.62,ESP:Canary Islands Province,"Roses and Wolf 2018, table 6b: 1075 of 1786 in 1900."
+pt_lisbon,Lisbon and Oporto,PRT,PRT,1.45,1.50,lisboa | porto,Estimated.
+pt_rest,Portuguese provinces,PRT,PRT,0.80,0.80,alcacer_do_sal | PRT:Faro District | PRT:Aveiro District | PRT:Évora District | PRT:Bragança District | PRT:Castelo Branco District | PRT:Coimbra District | PRT:Portalegre District | PRT:Beja District | PRT:Viseu District | PRT:Funchal District,"Roses and Wolf 2018, table 6b: Algarve, Alentejo and Centro among the ten poorest."
+ro_muntenia,Muntenia,ROU,ROU,1.10,1.08,braila | bucuresti | buzau | calarasi | campulung | giurgiu | tabla_butii | polovragi | constanta,Estimated.
+ro_oltenia,Oltenia,ROU,ROU,0.85,0.80,calafat | craiova | targu_jiu,Estimated.
+ro_moldavia,Moldavia,ROU,ROU,0.90,0.82,barlad | stoenesti | dorohoi | galati | iasi | neamnt,Estimated.
+ro_dobruja,Southern Dobruja,BGR,ROU,0.95,0.85,mesembria,Estimated.
+bg_bulgaria,Bulgaria,BGR,BGR,0.95,0.97,aytos | burgas | nikopolis | philippopolis | dorostorum | kran | sredets | beroe | turnovo | vratsa,Estimated.
+bg_rhodopes,Rhodopes and Pirin,OTT,BGR,0.80,0.65,pirin | rhodopes | zherkovo,Estimated.
+rs_kustendil,Kustendil and Bosilegrad,BGR,YUG,0.75,0.55,velbazhd,Estimated.
+rs_serbia,Northern Serbia,SRB,YUG,1.00,0.95,beograd | branicevo | macva | sumadija | vidin,Estimated.
+rs_south,Southern Serbia,SRB,YUG,0.80,0.70,naissus | pomoravlje | zlatibor,Estimated.
+me_montenegro,Montenegro,MNE,YUG,1.00,0.50,MNE:Principality of Montenegro,Estimated.
+mk_macedonia,Kossovo and Macedonia,OTT,YUG,0.80,0.55,hvosno | podrinje | rashka | skopje | ohrid | strumica,Estimated.
+al_albania,Albania,ALB,ALB,0.95,0.95,antipatreia | avlonas | debar | arbanon | duklja | dyrrachion,Maddison Project for the country.
+gr_athens,Athens,GRC,GRC,1.45,1.45,attica,Estimated.
+gr_old,Old Greece,GRC,GRC,0.90,0.85,GRC:Achaea Prefecture | GRC:Aetolia and Acarnania Prefecture | GRC:Arta Prefecture | GRC:Boeotia Prefecture | GRC:Cephalonia Prefecture | GRC:Corfu Prefecture | GRC:Corinthia Prefecture | GRC:Cyclades Prefecture | GRC:Euboea Prefecture | GRC:Evrytania Prefecture | GRC:Lacedaemon Prefecture | GRC:Magnesia Prefecture | GRC:Messenia Prefecture | GRC:Phthiotis Prefecture | GRC:Trikala Prefecture,Estimated.
+gr_north,"Greek Macedonia, Epirus and Thrace",OTT,GRC,0.95,0.78,mosynopolis | epeiros | thessalia | chalkidike | serres | thessalonika | veria,Estimated.
+gr_islands,Eastern Aegean islands,OTT,GRC,1.25,0.85,chios | lesbos,"Estimated: olives, mastic and shipping."
+it_rhodes,Rhodes,OTT,GRC,1.05,0.80,rhodos,Estimated.
+gr_crete,Crete,CRT,CRT,1.00,1.00,CRT:Chania Prefecture | CRT:Heraklion Prefecture,Estimated.
+cy_cyprus,Cyprus,CYP,CYP,1.00,1.00,GBR:Cyprus,Estimated.
+pl_lodz,Lodz and Piotrkow,RUS,POL,1.90,1.25,RUS:Piotrków Governorate,1901 estimated after Markevich 2019 (Poland one of the centres). Bukowski and others 2025: Łódź 1147 zlotys in 1929.
+pl_warsaw,Warsaw district,RUS,POL,1.45,1.35,czerska | gostyninska | zakroczymska,1901 as above. Bukowski and others 2025: Warsaw 1483 zlotys in 1929; lowered because the city is named below.
+pl_congress,Rest of Congress Poland,RUS,POL,0.95,0.85,RUS:Kalisz Governorate | RUS:Kielce Governorate | RUS:Radom Governorate | RUS:Płock Governorate | RUS:Lublin Governorate | RUS:Siedlce Governorate | RUS:Łomża Governorate | yatvyagi,1901 as above. Bukowski and others 2025: Kielce 755 and Lublin 684 zlotys in 1929.
+pl_northeast,"Bialystok, Grodno and Vilna",RUS,POL,0.85,0.76,grodno | volkovysk | kernave | kreva | braslau | novogrudok | kletsk,"1901 estimated. Bukowski and others 2025: Białystok 732, Wilno 678, Nowogródek 576 zlotys in 1929."
+pl_polesie,Polesia and Volhynia,RUS,POL,0.65,0.62,berestye | dorohychyn | pinsk | dubrovytsia | peresopnytsia | turov | volodymyr | zaslavl,1901 estimated. Bukowski and others 2025: Volhynia 494 zlotys in 1929.
+lt_lithuania,Lithuania,RUS,LTU,0.85,1.00,medininkai | palanga | raseiniai | siauliai | trakai | dainava | kimenava,Estimated.
+lt_memel,Memel,DEU,LTU,0.68,1.45,memel,1901: Statistisches Jahrbuch 1934 for East Prussia. 1929 estimated.
+lv_riga,Riga,RUS,LVA,2.00,1.45,riga,Estimated after Markevich 2019 (Baltic provinces one of the centres).
+lv_latvia,Courland and southern Livonia,RUS,LVA,1.30,0.88,RUS:Courland Governorate | aluksne | kokenois | talava | vidzeme,As above.
+lv_latgale,Latgale,RUS,LVA,0.85,0.62,jersika,Estimated.
+ee_estonia,Estonia,RUS,EST,1.40,0.95,RUS:Estonia Governorate | dorpat | livs | osel,Estimated after Markevich 2019.
+ru_petersburg,Saint Petersburg,RUS,RUS,2.60,2.30,RUS:Saint Petersburg Governorate,Markevich 2019: the North-West one of the centres; 304 roubles against a mean of 83 is the highest of 97 provinces. Rest estimated.
+ru_moscow,Moscow,RUS,RUS,2.30,2.30,moskva,Markevich 2019 names the Central Industrial Region; figure estimated.
+ru_central,Central Industrial Region,RUS,RUS,1.25,1.25,mozhaysk | RUS:Vladimir Governorate | RUS:Yaroslavl Governorate | manturovo | tver | RUS:Nizhny Novgorod Governorate | kozelsk | tula,As above.
+ru_upper_volga,Upper Volga forests,RUS,RUS,0.75,0.75,martyuba | onsthia | bezichi | valdai | RUS:Novgorod Governorate | RUS:Pskov Governorate | RUS:Smolensk Governorate,Estimated.
+ru_black_earth,Black Earth provinces,RUS,RUS,0.62,0.65,odoyev | RUS:Ryazan Governorate | RUS:Oryol Governorate | RUS:Kursk Governorate | RUS:Voronezh Governorate | RUS:Tambov Governorate | RUS:Penza Governorate,Markevich 2019: among the least developed.
+ru_white,White Russia,RUS,RUS,0.72,0.72,babruysk | korosten | minsk | slutsk | RUS:Mogilev Governorate | lukoml | polotsk | sebezh | vitebsk,Estimated.
+ua_little,Little Russia,RUS,RUS,0.85,0.95,RUS:Chernigov Governorate | RUS:Poltava Governorate | samar | RUS:Kiev Governorate | RUS:Podolia Governorate | zhytomyr | zvyahel,Estimated.
+ua_south,New Russia,RUS,RUS,1.30,1.25,RUS:Kherson Governorate | RUS:Ekaterinoslav Governorate | RUS:Taurida Governorate,Markevich 2019: the south around the Black Sea one of the centres. Figure estimated.
+ru_don,Don and Kuban,RUS,RUS,1.10,1.05,RUS:Don Host Oblast | RUS:Kuban Oblast | RUS:Stavropol Governorate | RUS:Black Sea Governorate,Markevich 2019: grain country with high yields. Figure estimated.
+ro_bessarabia,Bessarabia,RUS,ROU,0.85,0.72,RUS:Bessarabia Governorate,Estimated.
+ru_volga,Middle Volga,RUS,RUS,0.75,0.68,RUS:Kazan Governorate | RUS:Simbirsk Governorate | RUS:Samara Governorate,Estimated. 1929: famine of 1921 behind it.
+ru_low_volga,Lower Volga,RUS,RUS,0.95,0.85,RUS:Saratov Governorate | astrakhan | beksima | itil,Markevich 2019: a second route to prosperity by farming. Figure estimated.
+ru_caspian_steppe,Inner Horde and Kizlyar steppe,RUS,RUS,0.45,0.45,saqsin | samiran,Estimated.
+ru_urals,Mining Urals,RUS,RUS,1.10,1.15,kumych | laia | lysva | neramkary | perm | ural | uraltau | yekaterinburg | karabash | uiska | yanokul,Estimated.
+ru_kama,"Kama, Vyatka and Bashkiria",RUS,RUS,0.68,0.68,chadrinsk | sebur | belebey | birsk | duvan | kumertau | prigoro_tabynsk | salavat | siun | ufa | yar-calli | elabuga | glazov | kolyn | mari-turek | votkinsk | RUS:Orenburg Governorate,Estimated.
+ru_north,Russian North,RUS,RUS,0.70,0.72,kholmogory | onega_BJA | shenkursk | kontupohja | onega | vyangi | kargopol | RUS:Vologda Governorate | kirillov,Estimated.
+ru_far_north,White Sea and Lapland,RUS,RUS,0.40,0.42,akkel | east_kiilt | jovvkuj | kevrola | kintus | koutajoki | skolt | ter | viena | povenets | pudozh | kargadan | kerken | palniki,Estimated.
+ge_georgia,Georgia,RUS,RUS,0.90,0.90,RUS:Tiflis Governorate | abkhazia | guria | odishi,Estimated.
+ru_caucasus,Mountain Caucasus and Armenia,RUS,RUS,0.60,0.62,svaneti | RUS:Erivan Governorate | RUS:Dagestan Oblast | khachen | suenik,Estimated.
+ru_terek,Terek,RUS,RUS,0.90,0.95,anket | cabardinia,Estimated.
+az_baku,Baku,RUS,RUS,2.10,2.00,shirvan,Markevich 2019: the oil province one of the centres. Figure estimated.
+az_rest,Eastern Transcaucasia,RUS,RUS,0.68,0.68,mugan | shaki | talish | aran,Estimated.
+tr_kars,Kars,RUS,TUR,0.55,0.60,RUS:Kars Oblast,Estimated.
+sb_tomsk,Railway belt of western Siberia,RUS,RUS,0.85,0.85,omsk | petropavl | kurgan | chelabinsk | tyumen | ishim | dolgujar | kainsk | ob | barnaul | aley | biia | kojuk | kolyvan | konda_ob | kulunda | kuchuk | sartlan | tomsk | torema | ubins | kiia | vargashi | petropavolsk | kazanskoye | korgon,Estimated: butter and grain by rail.
+sb_kuznetsk,Kuznetsk basin,RUS,RUS,0.65,0.90,kuzbas | sorok | kyin | kondoma | shor | taskyl,Estimated.
+sb_taiga,West Siberian forest,RUS,RUS,0.32,0.33,bardak | belogorje | kartauzh | kazym | kharam-vosh | koda | koshuki | pelym | sibir | sosva | tabary | tara | tobol | tselym_dalyn | chich | igaran | narim | tartas_SIB | umiai | vasyugan | katu_yaryk | koksemey | terektai,Estimated.
+sb_yenisei,Railway belt of eastern Siberia,RUS,RUS,0.90,0.85,chulym | kansk | krasnoyarsk | kyzylkul | mana | julym | baigaluuls | chuna | irkutsk | kada | karauda | kitoi | kymyl_tey | tulun | okangara | ulan_ude | selenga | EM_doodonon | EM_khiltsaiz | EM_shilka | EM_khoyorgol | chikoy,Markevich 2019: eastern Siberia richer than thought. Figure estimated.
+sb_wild,East Siberian forest,RUS,RUS,0.35,0.34,abakan | anja | chagdy_aallar | jerjul | kantegir | kizir | shishina | sochur | songuu_aallar | tagul | uul_chors | yenisei | bratsk | burugu_aallar | chuya | gatsuurgazar | ilga | karabaigal | kropot | lena | monkh_saridag | olkhon | ryty | shityy | tunka | uulynkhol | EM_kizilkhentii | EM_tsetsen | EM_yujuelu | SW_talbai | bargajan | kotera | kotokel | muya | yera,Estimated.
+sb_lena,Lena goldfield,RUS,RUS,1.10,1.00,vitim,Estimated: a third of Russian gold.
+fe_vladivostok,South Ussuri and Khabarovsk,RUS,RUS,1.20,1.00,BAL_jeongni | BAL_ningzhou | BAL_solbin | BAL_supin | eman_boli | BAL_anbyeon,Markevich 2019: high nominal figures in the Far East. Figure estimated.
+fe_amur,Amur and Ussuri forest,RUS,RUS,0.45,0.42,BAL_heuksu_anwon | BAL_north_anbyeon | BAL_north_anwon | eman_amgun | eman_beihean | eman_heishuiyang | eman_kerin | eman_khadul | eman_mohean | eman_molihewen | eman_nurgan | eman_tudali | eman_tugur | eman_wuguihai | eman_yam_alin | eman_yerenhe | RUS:Amur Oblast,Estimated.
+fe_sakhalin,Sakhalin,RUS,JPN,0.45,0.45,kusunkotan | tarayka,"1901: penal colony. 1929: Karafuto, timber and paper."
+fe_sakhalin_north,Northern Sakhalin,RUS,RUS,0.45,0.55,pogibi,Estimated.
+kz_north,Northern steppe towns,RUS,RUS,0.55,0.55,astana | atbasar | kafa | shchuchinsk | astrakhanka | kostanay | kosh_kurbay | aqtobe | semey | pavlodar | yaitsk | almaty | balashagun | suyab | aksuyek | kaskelen | qayaliq,Estimated: settlers' grain.
+kz_steppe,Kazakh steppe,RUS,RUS,0.33,0.33,RUS:Akmolinsk Oblast | RUS:Semipalatinsk Oblast | RUS:Turgai Oblast | RUS:Ural Oblast | RUS:Semirechye Oblast,Markevich 2019: the steppe region among the least developed.
+tk_fergana,Fergana and Tashkent,RUS,RUS,0.90,0.90,ferghana | isfara | nasaiya | uzgend | chah | khojand | samarkand,Markevich 2019: Fergana richer than thought. Figure estimated: cotton.
+tk_oases,Oases of Turkestan,RUS,RUS,0.55,0.58,oshrusana | zarafshan | merv | abivard | farava | garabogazkol | shavgar | sighnaq | taraz | otrar | sutkend | kath | ghardaman | kurdar | yangikent | bukhara | dabusiya | firabr | amol | kishsh | nakhshab | khiva | gurganj | zamakhshar,Estimated.
+tk_desert,Deserts and mountains of Turkestan,RUS,RUS,0.30,0.32,RUS:Syr-Darya Oblast | RUS:Transcaspian Oblast | RUS:Fergana Oblast | BUK:Emirate of Bukhara | KHV:Khanate of Khiva,Estimated.
+tr_constantinople,Constantinople,OTT,TUR,2.20,2.10,byzantion,Estimated.
+tr_straits,"Thrace, the Straits and Marmara",OTT,TUR,1.10,1.10,adrianopolis | brysis | kalliopolis | abydos | bithynia | tarsos | prusa | mysia | nikaea,Estimated.
+tr_smyrna,Smyrna and the Aegean coast,OTT,TUR,1.30,1.15,ionia | aeolis | lydia | thyatira | chonae | caria | halikarnassos,Estimated. 1929 lower after the war and the exchange of peoples.
+tr_cilicia,Adana plain,OTT,TUR,1.05,1.10,cilicia | seleucia | tall_hamid,Estimated.
+tr_black_sea,Black Sea coast,OTT,TUR,0.85,0.85,OTT:Trebizond vilayet | paphlagonia | sinope,Estimated.
+tr_anatolia,Inner Anatolia,OTT,TUR,0.75,0.80,galatia | OTT:Angora vilayet | OTT:Konia vilayet | OTT:Hüdavendigâr (Brusa) vilayet | OTT:Kastamuni vilayet | OTT:Sivas vilayet | melitene | aintab,Estimated.
+tr_east,Eastern Anatolia,OTT,TUR,0.52,0.45,OTT:Erzerum vilayet | OTT:Van vilayet | OTT:Bitlis vilayet | OTT:Diyarbekir vilayet | OTT:Mamuret-ul-Aziz vilayet | ablastha | edessa | harran | lycandus | marash,"Estimated. 1929 lower: war, massacre and flight."
+sy_coast,Lebanon and the Syrian coast,SYR,SYR,1.40,1.40,beirut | tripoli | alexandretta | antiocheia,"Estimated: silk, schools and money from abroad."
+sy_inland,Inner Syria,SYR,SYR,0.95,0.90,aleppo | damascus | hama | homs | qinnasrin | shayzar | baalbek | hauran | juwair,Estimated.
+sy_steppe,Syrian desert and Jezirah,SYR,SYR,0.45,0.48,OTT:Aleppo vilayet | OTT:Zor sanjak | palmyra | qaryatan,Estimated.
+ps_palestine,Palestine,PAL,PAL,1.00,1.00,OTT:Jerusalem mutasarrifate | acre | tiberias,Estimated.
+ps_negev,Negeb,PAL,PAL,0.45,0.35,negev,Estimated.
+jo_transjordan,Transjordan,SYR,SYR,0.52,0.55,balqa | irbid | kerak | maab,Estimated.
+jo_desert,Edge of the Transjordan desert,SYR,SYR,0.35,0.36,jilat | maan,Estimated.
+iq_towns,"Bagdad, Basra and Mosul",IRQ,IRQ,1.25,1.30,baghdad | basra | ubulla | mosul | irbil | kirkuk,Estimated.
+iq_rivers,Rivers of Iraq,IRQ,IRQ,0.80,0.82,OTT:Baghdad vilayet | OTT:Basra vilayet | OTT:Mosul vilayet,Estimated.
+iq_desert,Desert of Iraq,IRQ,IRQ,0.60,0.55,hadithat-ana | al-haditha | safata | waqisa | sinjar,Estimated.
+ar_holy,Holy cities and the Hejaz coast,ARB,ARB,1.30,1.25,mecca | medina | yanbu | taif,Estimated: pilgrims.
+ar_yemen,Yemen,ARB,ARB,1.05,1.00,sanaa | taizz | zabid,Estimated.
+ar_gulf,Persian Gulf coast,ARB,ARB,1.20,1.20,samman | uwal | uqayr | julfar | qatif | al-hasa | muscat | batina,Estimated: pearls and dates.
+ar_nejd,Oases of Nejd,ARB,ARB,0.90,0.92,yamama | qasim | hail | al-arid,Estimated.
+ar_desert,Arabian desert,ARB,ARB,0.75,0.75,OTT:Hejaz vilayet | OTT:Yemen vilayet | JSH:Jebel Shammar | JSH:Nejd | JSH:Qasim | NONE:Al Murra tribal area | NONE:Dawasir tribal area | NONE:Qahtan tribal area | NONE:Yam tribal area | NONE:Eastern Yemen tribal area | NONE:Tribal desert | TRU:Abu Dhabi | OMN:Dhofar | OMN:Muscat coast | OMN:Oman interior | GBR:Aden Protectorate,Estimated.
+ar_aden,Aden,ARB,ARB,2.00,2.10,mandab,Estimated: coaling station.
+eg_delta,Nile delta,EGY,EGY,1.10,1.10,al-buhaira | al-gharbiya | damietta | sharkiya | giza,Estimated: cotton.
+eg_cities,Cairo and Alexandria,EGY,EGY,1.80,1.90,cairo | alexandria,Estimated.
+eg_upper,Upper Egypt,EGY,EGY,0.80,0.80,asyut | bahnasa | fayyum | ushmun | qus | aswan,Estimated.
+eg_desert,Egyptian deserts and Sinai,EGY,EGY,0.48,0.48,jabal_quzlum | dakhla | kharga | siwa | sullum | farama | bahriya | farafra | firaun | sinai | qusayr | allaqi | aydhab | kalabsha | qasr_ibrim | qurta,Estimated.
+sd_khartoum,Khartoum,SDN,SDN,1.50,2.00,alodia | ushara,Estimated.
+sd_nile,Nile valley of the Sudan,SDN,SDN,1.05,1.15,atbara | abwab | dongola | meroe | faras | sennar | kassala | suakin | eleila | gezira | showak,Estimated.
+sd_rest,Rest of the Sudan,SDN,SDN,0.85,0.82,GBR:Anglo-Egyptian Sudan: Berber Province | GBR:Anglo-Egyptian Sudan: Halfa Province | GBR:Anglo-Egyptian Sudan: Kordofan Province | GBR:Anglo-Egyptian Sudan: Sennar Province | GBR:Anglo-Egyptian Sudan: Suakin Province | DAR:Sultanate of Darfur | NONE:Dar Masalit (independent sultanate) | NONE:Dar Qimr and Dar Tama (independent),Estimated.
+ly_tripoli,Coast of Tripoli and Cyrenaica,LBY,LBY,1.05,1.15,jafara | labda | tripolitana | barqa | derna,"Estimated. 1929: Italian settlement, but war in Cyrenaica."
+ly_desert,Libyan desert,LBY,LBY,0.75,0.68,OTT:Vilayet of Tripoli | OTT:Benghazi sanjak,Estimated.
+tn_north,Northern Tunisia and the Sahel,TUN,TUN,1.15,1.15,tunis | satfura | medjerda | mahdiya | sfax | kairwan,Estimated.
+tn_south,Southern Tunisia,TUN,TUN,0.70,0.70,bir_amir | djerba | gabes | qashtiliya | west_qamuda,Estimated.
+dz_coast,Coastal Algeria,DZA,DZA,1.20,1.20,algier | annaba | bejaia | orania | constantine | tlemcen | hunyan | satif | tanas | yalala,Estimated: settler farms and wine.
+dz_plateau,Algerian high plains,DZA,DZA,0.65,0.65,ashir | bilizma | hodna | tabassa | tahert | biskra,Estimated.
+dz_sahara,Algerian Sahara,DZA,DZA,0.38,0.35,FRA:Algeria: Military Territories | saoura | touat | NONE:Kel Ahaggar and Kel Ajjer Tuareg,Estimated.
+ma_plain,Atlantic plain and royal cities of Morocco,MAR,MAR,1.05,1.20,fes | gharb | meknes | marrakesh | asfi | fazaz | tamasna | tangiers | wajda,Estimated.
+ma_rif,Rif and Atlas,MAR,MAR,0.80,0.75,ceuta | melilla | muluya | taza | tadla | tinmallal | agadir | sous,Estimated.
+ma_south,Far south of Morocco,MAR,MAR,0.65,0.58,ifni | draa | sijilmasa | tudgha | ziz | tindouf | zammour,Estimated.
+sn_senegal,Senegal,AOF,AOF,1.25,1.40,baol | kayor | saalum | jolof | podor,Estimated: groundnuts.
+wa_guinea,Guinea coast and Ivory Coast,AOF,AOF,0.98,1.12,attie | boubo | dabou | dibri | kru | ndenye | nzi | temne | tamiso | nalu | futa_jalon | timbi | abomey | ketu | savalu | shabe | PRT:Portuguese Guinea,Estimated.
+wa_sudan,French Sudan and the Volta,AOF,AOF,0.88,0.88,FRA:French West Africa: Upper Senegal and Middle Niger | FRA:French West Africa: Second Military Territory | FRA:French West Africa: French Guinea | FRA:French West Africa: Ivory Coast | FRA:French West Africa: Dahomey | FRA:French West Africa: Senegal | NONE:Guro country | NONE:Bete country | NONE:Dan country | NONE:We and Guere country | NONE:Toma country,Estimated.
+wa_niger,Niger bend and Niger,AOF,AOF,0.82,0.78,FRA:French West Africa: First Military Territory | FRA:French West Africa: Third Military Territory | NONE:Ader | NONE:Gobir and Konni | garumele,Estimated.
+wa_sahara,Western Sahara and Mauritania,AOF,AOF,0.70,0.62,"NONE:Hodh Moors | NONE:Emirate of Adrar | NONE:Emirate of Tagant | NONE:Emirate of Trarza | NONE:Inchiri, Emirate of Trarza | NONE:Barabish country | NONE:Iforas Tuareg | NONE:Sultanate of Agadez | NONE:Kawar oases | NONE:Djado and Tummo | NONE:Taoudeni salt mines | NONE:Tiris and northern Adrar nomads",Estimated.
+wa_chad,Chad and Borku,AEF,AEF,0.95,0.92,FRA:Military Territory of Chad | FRA:Military Territory of Chad (occupied) | SAN:Borku | SAN:Borku and Bahr el Ghazal | SAN:Kanem | SAN:Kanem and north shore of Lake Chad | WAD:Wadai | WAD:Wadai marches | WAD:Wadai tributaries | NONE:Tibesti | NONE:Hadjerai hills and eastern Baguirmi | NONE:Lake Iro and middle Chari | NONE:Logone plains | NONE:Upper Logone | wandala | diamare | garoua,Estimated.
+wa_sierra,"Sierra Leone, Gambia and Togo",SLE,SLE,1.00,1.05,GBR:Gambia | GBR:Sierra Leone | DEU:Togoland,Estimated.
+wa_liberia,Liberia,SLE,SLE,0.95,0.95,"LBR:Liberia: Grand Bassa County | LBR:Liberia: Maryland County | LBR:Liberia: Montserrado County | NONE:Mano, Gio and Guerze country",Estimated.
+gh_south,Gold Coast and Ashanti,GHA,GHA,1.12,1.20,GBR:Gold Coast Colony | GBR:Ashanti (occupied),Estimated: gold and cocoa.
+gh_north,Northern Territories,GHA,GHA,0.72,0.50,GBR:Northern Territories of the Gold Coast,Estimated.
+ng_south,Southern Nigeria,NGA,NGA,1.12,1.30,GBR:Lagos Colony and Protectorate | GBR:Southern Nigeria Protectorate,Estimated: palm oil and cocoa.
+ng_middle,Middle belt of Nigeria,NGA,NGA,0.85,0.85,GBR:Northern Nigeria Protectorate | SOK:Benue emirates | SOK:Gwari country | SOK:Nupe emirate | SOK:Kontagora emirate | NONE:Idoma and Cross River borderland,Estimated.
+ng_north,Hausaland and Bornu,NGA,NGA,0.95,0.92,SOK:Zaria emirate | SOK:Kano emirate | SOK:Bauchi emirate | SOK:Gombe emirate | SOK:Katagum emirate | SOK:Katsina emirate | SOK:Gwandu emirate | SOK:Sokoto | BRN:Bornu,Estimated.
+et_shoa,Shoa and Harar,ETH,ETH,1.10,1.20,showa | fetegar | damot | ifat | harar | gabal | sitti | innarya | wellega,Estimated.
+et_rest,Rest of Ethiopia,ETH,ETH,0.90,0.90,ETH:Arsi | ETH:Aussa | ETH:Bale | ETH:Begemder | ETH:Beni Shangul | ETH:Borana | ETH:Gamo | ETH:Gojjam | ETH:Harar | ETH:Kaffa | ETH:Shewa | ETH:Sidamo | ETH:Tigray | ETH:Wag and Lasta | ETH:Wollo,Estimated.
+er_eritrea,Eritrea,SOM,SOM,1.12,1.35,ITA:Eritrea,Estimated.
+so_coast,Somali ports,SOM,SOM,1.10,1.15,GBR:British Somaliland | FRA:French Somaliland | ITA:Benadir | pate,Estimated.
+so_inland,Somali inland,SOM,SOM,0.90,0.88,ITA:Majeerteen Protectorate | ITA:Obbia Protectorate | SOM:Ogaden (unadministered) | SOM:Jubaland interior (in revolt) | SOM:Rahanweyn country (unadministered) | SOM:Ganale Doria (unadministered) | SOM:Hiraan (unadministered) | SOM:Middle Juba (unadministered) | SOM:Upper Juba (unadministered) | SOM:Hawiye country (unadministered) | SOM:Nugal (unadministered) | SOM:Upper Shabelle (unadministered),Estimated.
+ke_coast,Swahili coast,EAF,EAF,1.35,1.45,GBR:East Africa Protectorate: Seyidie | lamu | GBR:Zanzibar Protectorate | DEU:German East Africa,"Estimated: cloves, sisal and the port."
+ke_inland,Kenya inland,EAF,EAF,0.95,1.00,GBR:East Africa Protectorate: Ukamba | mto_tana,Estimated.
+ke_north,Northern Kenya,EAF,EAF,0.75,0.60,"NONE:East Africa Protectorate, north (not occupied)",Estimated.
+ir_tehran,Teheran,IRN,IRN,1.60,1.70,rayy,Estimated.
+ir_north,"Azerbaijan, Gilan and Mazandaran",IRN,IRN,1.15,1.15,tabriz | ardabil | maragha | urmiya | gilan | IRN:Mazandaran | IRN:Astarabad | IRN:Qazvin | IRN:Khamseh,"Estimated: silk, rice and trade with Russia."
+ir_centre,Central and western Persia,IRN,IRN,0.95,0.95,IRN:Isfahan | IRN:Fars | IRN:Hamadan | IRN:Kermanshahan | IRN:Kashan | IRN:Qom | IRN:Yazd | IRN:Persian Kurdistan | IRN:Khorasan | kirman | mandestan | bailaqan,Estimated.
+ir_oil,Khuzistan,IRN,IRN,0.78,1.10,IRN:Arabistan,Estimated. 1929: oil since 1908.
+ir_poor,"Luristan, Baluchistan and the deserts",IRN,IRN,0.65,0.62,IRN:Luristan | IRN:Kerman and Baluchistan | IRN:Persian Gulf Ports | IRN:Semnan and Damghan,Estimated.
+af_towns,"Kabul, Kandahar, Herat and Mazar",AFG,AFG,1.15,1.18,kabul | rukhaj | herat | balkh | east-tokharestan,Estimated.
+af_rest,Rest of Afghanistan,AFG,AFG,0.88,0.86,AFG:Afghan Turkestan | AFG:Badakhshan | AFG:Farah | AFG:Herat | AFG:Kabul | AFG:Kandahar,Estimated.
+in_bombay_city,Bombay city,IND,IND,2.60,2.70,surparaka,Estimated: cotton mills and port.
+in_bombay,Bombay presidency,IND,IND,1.20,1.25,GBR:Bombay | GBR:Kolhapur State | GBR:Baroda State,Estimated.
+in_kathiawar,Kathiawar and Cutch,IND,IND,1.10,1.12,GBR:Junagadh State | GBR:Morvi State | GBR:Nawanagar State | GBR:Cutch State | GBR:Bhavnagar State | GBR:Wadhwan State | GBR:Idar State,Estimated.
+in_sind,Sind and the lower Indus,IND,IND,1.02,1.08,bhakkar | debul | mansura | ranikot | siwistan | sonda | vijnot | GBR:Khairpur State | GBR:Bahawalpur State,Estimated: canal wheat.
+in_calcutta,Calcutta and the Hooghly,IND,IND,2.50,2.40,saptagrama,Estimated: jute mills and port.
+in_bengal,Bengal,IND,IND,1.05,1.02,GBR:Bengal,Estimated.
+in_bihar,"Bihar, Orissa and Chota Nagpur",IND,IND,0.75,0.75,bangaon | damin_i_koh | gaya | kataka | magadha | mithila | mudgagiri | munda | puri | rajrappa | rothas | sasaram | simaramapura | viraja | sambalpur | GBR:Sonpur State | GBR:Mayurbhanj State | GBR:Nayagarh State | GBR:Dhenkanal State | GBR:Surguja State,Estimated.
+in_assam,Assam and Cooch Behar,IND,IND,0.95,1.00,charaideo | goalpara | haruppeswara | kamarupanagara | kundina | srihatta | daramdin | GBR:Cooch Behar State,Estimated: tea.
+in_hills,North-east hills,IND,IND,0.60,0.58,dimapur | harikela | thabeik_taung | GBR:Hill Tippera State | GBR:Manipur State | NONE:Tribal hills beyond Assam,Estimated.
+in_up,United Provinces,IND,IND,0.85,0.82,GBR:North-Western Provinces and Oudh,Estimated.
+in_up_hills,Kumaon and Garhwal,IND,IND,0.68,0.68,garwhal | kumaon,Estimated.
+in_punjab,Punjab,IND,IND,1.12,1.28,bhera | delhi | dipalpur | gurjaratra | hisar | karur | lahur | multan | nandana | sakala | sarasvati | shorkot | sthanisvara | trigarta | udabhanda | GBR:Patiala State,Estimated: canal colonies.
+in_frontier,"North-West Frontier, Derajat and hill states",IND,IND,0.80,0.80,allai | bannu | kafirkot | karor | purushapura | rajanpur | kangra | GBR:Bashahr State,Estimated.
+in_high,"Chitral, Gilgit and Ladakh",NPL,NPL,0.75,0.75,dhankar | GBR:Chitral state | GBR:Jammu and Kashmir State | NONE:Aksai Chin (uninhabited),Estimated.
+in_kashmir,Vale of Kashmir,IND,IND,0.90,0.92,kasmira,Estimated.
+in_baluchistan,Baluchistan,IND,IND,0.62,0.62,GBR:Baluchistan | GBR:Kalat state | GBR:Las Bela state,Estimated.
+in_central,Central Provinces and Berar,IND,IND,0.90,0.90,GBR:Central Provinces | GBR:Berar (Hyderabad Assigned Districts),Estimated: cotton of Berar and Nagpur.
+in_rajputana,Rajputana and Central India,IND,IND,0.82,0.80,GBR:Ajmer-Merwara | GBR:Barwani State | GBR:Bharatpur State | GBR:Bhopal State | GBR:Dewas State | GBR:Gwalior State | GBR:Indore State | GBR:Jaipur State | GBR:Kotah State | GBR:Panna State | GBR:Rewa State | GBR:Udaipur State | GBR:Sirohi State,Estimated.
+in_desert,Marwar and Bikaner,IND,IND,0.65,0.64,GBR:Jodhpur State | GBR:Bikaner State | GBR:Jaisalmer State,Estimated.
+in_jungle,Bastar and Kanker,IND,IND,0.55,0.55,GBR:Bastar State | GBR:Kanker State,Estimated.
+in_hyderabad,Hyderabad,IND,IND,0.85,0.85,GBR:Hyderabad State,Estimated.
+in_madras,Madras presidency,IND,IND,0.98,1.02,GBR:Madras,Estimated.
+in_mysore,Mysore,IND,IND,1.02,1.08,GBR:Mysore State,Estimated.
+in_malabar,"Malabar, Cochin, Travancore and Goa",IND,IND,1.12,1.18,eranad | alupa | GBR:Cochin State | GBR:Travancore State | PRT:Portuguese India,"Estimated: spices, coir, rubber and schools."
+in_islands,"Andamans, Nicobars and Maldives",IND,IND,0.75,0.78,GBR:Andaman and Nicobar Islands | GBR:Maldive Islands,Estimated.
+lk_ceylon,Western Ceylon,CEY,CEY,1.20,1.20,dakhina_desa | kandy,Estimated: tea and rubber.
+lk_rest,Dry zone of Ceylon,CEY,CEY,0.68,0.68,batticaloa | jaffna | kotte | phiti | rohana | trincomalee,Estimated.
+mm_delta,Lower Burma,BRM,BRM,1.20,1.22,dagon | hinthada | kusumi | pegu | sriksetra | thaton | toungoo | sittaung | vaisali | sandoway | thanbyuzayat | THAI_tenasserim,Estimated: rice for export.
+mm_upper,Upper Burma,BRM,BRM,0.85,0.85,GBR:Burma,Estimated.
+mm_hills,Burma hills,BRM,BRM,0.58,0.55,GBR:Shan States | kale | momauk | monyin | myitkyina | putao,Estimated.
+hm_nepal,Nepal valley and Terai,NPL,NPL,1.12,1.15,bhaktapur | kathmandu | janakpur | lumbini,Estimated.
+hm_hills,"Hills of Nepal, Sikkim and Bhutan",NPL,NPL,0.88,0.88,NPL:Dhankuta | NPL:Doti | NPL:Jumla | NPL:Salyan | NPL:Western Hills | GBR:Sikkim State | BTN:Paro | BTN:Punakha | BTN:Trongsa,Estimated.
+my_west,Western Malaya,MYS,MYS,1.40,1.35,MAL_gangganegara | MAL_gelanggi,"Estimated: tin, then rubber."
+my_east,Eastern and northern Malaya,MYS,MYS,0.78,0.55,MAL_pahang | MAL_semantan | MAL_kelantan | MAL_kedah,Estimated.
+my_singapore,Singapore,SGP,SGP,1.00,1.00,MAL_johor,Maddison Project for the city.
+bo_british,"Sarawak, Brunei and North Borneo",BOR,BOR,1.00,1.00,GBR:Brunei | GBR:North Borneo | GBR:Sarawak,Estimated.
+th_bangkok,Menam delta,SIA,SIA,1.35,1.40,nakhon_pathom | lop_buri | khu_bua | THAI_phetchaburi,Estimated: rice for export.
+th_south,Southern Siam,SIA,SIA,0.90,0.95,MAL_patani | THAI_tambralinga | THAI_takua_pa,Estimated.
+th_rest,North and north-east of Siam,SIA,SIA,0.78,0.78,SIA:Monthon Phayap | SIA:Monthon Nakhon Sawan | SIA:Monthon Phitsanulok | SIA:Monthon Udon | SIA:Monthon Nakhon Ratchasima | ubon_ratchathani | mueang_phra_rot,Estimated.
+vn_south,Cochinchina,ICH,ICH,1.45,1.60,FRA:Cochinchina,Estimated: rice for export.
+vn_north,Tonkin delta and Annam,ICH,ICH,0.95,0.95,long_hung | thang_long | nam_dinh | nghe_an | indrapura | kauthara | panduranga | simhapura | vijaya | ma_linh,Estimated.
+vn_hills,"Tonkin hills, Laos and highlands",ICH,ICH,0.65,0.60,binh_nguyen | hai_dong | lam_tay | quoc_oai | FRA:Laos,Estimated.
+kh_cambodia,Cambodia,ICH,ICH,0.90,0.92,FRA:Cambodia | angkor | pursat | koh_ker | prea_vihear | botum_sakor,Estimated.
+id_java,Java and Madura,IDN,IDN,1.05,1.02,NLD:Batavia | NLD:Preanger | NLD:Cheribon | NLD:Semarang | NLD:Djokjakarta | NLD:Soerabaja | NLD:Pasoeroean | NLD:Madoera,Estimated.
+id_sumatra_east,East coast of Sumatra,IDN,IDN,1.15,1.45,SUM_perlak | SUM_panai | SUM_palembang | SUM_bangka-belitung,"Estimated: tobacco, rubber, oil and tin."
+id_sumatra,Rest of Sumatra,IDN,IDN,0.80,0.80,NLD:East Coast of Sumatra | NLD:Sumatra's West Coast | NLD:Palembang | NLD:Benkoelen | NLD:Atjeh | NLD:Lampong Districts | NLD:Riouw | NLD:Banka | NONE:Unadministered territory,Estimated.
+id_borneo,Dutch Borneo,IDN,IDN,0.70,0.70,NLD:South and East Borneo | NLD:West Borneo,Estimated.
+id_east,"Celebes, Bali and the eastern islands",IDN,IDN,0.75,0.70,NLD:Bali and Lombok | NLD:Celebes | NLD:Menado | NLD:Timor | SuMa_ternate | SuMa_seram,Estimated.
+id_far,Outer Moluccas and New Guinea,PAP,PAP,1.00,1.00,NLD:Amboina | NLD:Ternate | papua_selatan | PRT:Portuguese Timor,Estimated.
+ph_luzon,Central Luzon,PHL,PHL,1.15,1.20,PHI_tondo | PHI_pangasinan | PHI_kalilayan,Estimated.
+ph_visayas,Visayas and Bicol,PHL,PHL,1.00,1.00,PHI_bool_and_cebu | PHI_buglas | PHI_panay | PHI_samtoy | PHI_ibalong | PHI_tandaya | PHI_cagayan_valley,Estimated: sugar and hemp.
+ph_rest,Mountain and southern Philippines,PHL,PHL,0.65,0.60,USA:Philippine Islands,Estimated.
+cn_yangtze,Lower Yangtze,CHN,CHN,1.40,1.50,changzhou | jiangning | runzhou | suzhou_2 | taizhou_1 | yangzhou | xiuzhou | hangzhou | huzhou | mingzhou_1 | yuezhou,Ma 2008: Kiangsu and Chekiang 55 per cent above China in 1933. 1901 estimated.
+cn_yangtze_rest,Rest of Kiangsu and Chekiang,CHN,CHN,1.02,1.05,CHN:Kiangsu | CHN:Chekiang,Estimated.
+cn_canton,Pearl River delta,CHN,CHN,1.40,1.45,guangzhou_1 | xinzhou_1 | dongguan | chaozhou,Estimated.
+cn_south,South China,CHN,CHN,0.88,0.90,CHN:Kwangtung,Estimated.
+cn_fukien,Fukien,CHN,CHN,0.98,0.98,CHN:Fukien,Estimated.
+cn_kwangsi,Kwangsi,CHN,CHN,0.72,0.72,CHN:Kwangsi,Estimated.
+cn_south_west,Yunnan and Kweichow,CHN,CHN,0.62,0.60,CHN:Yunnan | CHN:Kweichow,Estimated.
+cn_szechwan,Szechwan basin,CHN,CHN,0.90,0.88,CHN:Szechwan,Estimated.
+cn_szechwan_hills,Edge of Szechwan,CHN,CHN,0.58,0.56,huichuan | jianchang_1 | maozhou | longzhou | xiangcheng | hanyuan | qianzhou_1 | qiongbu | yazhou_2,Estimated.
+cn_yangtze_mid,Middle Yangtze,CHN,CHN,1.00,1.00,CHN:Hupeh | CHN:Hunan | CHN:Kiangsi | CHN:Anhwei,Estimated.
+cn_yangtze_hills,Hills of the middle Yangtze,CHN,CHN,0.72,0.70,fangzhou_1 | shizhou_1 | junzhou | guizhou | lingxi | luyang | shangxi | tanyang | luxi | chenzhou_1 | daozhou | guiyang | nanan | ningduzhou | qianzhou,Estimated.
+cn_north,Hopei and Shantung,CHN,CHN,0.98,1.05,CHN:Chihli | CHN:Shantung,Estimated.
+cn_north_edge,Jehol and the Wall,CHN,CHN,0.65,0.65,LIAO_chaoyang | LIAO_dading | lnj_liaoxibei | lxj_huanzhou | lxj_yangchengzhou | lxj_yuyidong | lzj_chengde | lzj_chengdexi | hongzhou_2,Estimated.
+cn_honan,Honan,CHN,CHN,0.85,0.78,CHN:Honan,Estimated. 1929: warlords and drought.
+cn_loess,"Shansi, Shensi and eastern Kansu",CHN,CHN,0.72,0.65,CHN:Shansi | CHN:Shensi | chengzhou | huizhou | jingzhou | jinzhou | lanzhou_1 | qinzhou_1 | weizhou_2 | yuanzhou_2 | huaiyuan,Estimated. 1929: famine in the north-west.
+cn_kansu,Kansu corridor and hills,CHN,CHN,0.52,0.48,CHN:Kansu | xining | datong,Estimated.
+cn_frontier,Inner Mongolian settlements,CHN,CHN,0.55,0.62,LIAO_changchun | LIAO_horqinan | LIAO_linhuang | LIAO_longhuazhou | LIAO_ningzhou | LIAO_raozhou | LIAO_taizhou | SW_ruzhejiang | jiushijiuquan | lxj_fengzhou | liao_fengzhou | rouyuan | shengzhou | woye,Estimated: new farmland.
+cn_mongol,Inner Mongolian steppe,MNG,MNG,0.90,0.90,CHN:Inner Mongolia,Estimated.
+mn_south,Southern Manchuria,MAN,MAN,1.15,1.25,CHN:Fengtian | BAL_changchun | BAL_sokju | lnj_liaoxi,Ma 2008 for Manchuria. Split estimated.
+mn_north,Northern Manchuria,MAN,MAN,0.75,0.88,CHN:Jilin | SW_gonghejiang | SW_jiqin_hari | SW_fancao | SW_dongruzhe | SW_shanbeiguo,Estimated: soya beans.
+mn_wild,Forests of Manchuria,MAN,MAN,0.48,0.45,CHN:Heilongjiang | BAL_central_hoewon | BAL_dongpyeong_yizhou | BAL_east_hoewon | BAL_east_amnok,Estimated.
+mn_port_arthur,Port Arthur and Dairen,MAN,MAN,1.80,2.60,LIAO_zhenzhou,Estimated.
+mo_mongolia,Outer Mongolia and Tannu Tuva,MNG,MNG,0.95,0.95,CHN:Outer Mongolia | CHN:Tannu Uriankhai | CHN:Kobdo,Estimated.
+xj_oases,Oases of Chinese Turkestan,XIN,XIN,1.10,1.12,aksu | beshbalik | chamil | emil | ghulja | iliq | jimsar | kara_khoja | karashar | karghalik | kashgar | keriya | khotan | kucha | yarkand | bugur | yangjibaliq | luntai,Estimated.
+xj_desert,Deserts of Chinese Turkestan,XIN,XIN,0.75,0.72,CHN:Xinjiang,Estimated.
+tb_lhasa,Lhasa and Tsang,TIB,TIB,1.20,1.20,lhasa | gyama | xigaze | gyangze | zetang | sagya,Estimated.
+tb_rest,"Rest of Tibet, Kham and Kokonor",TIB,TIB,0.90,0.90,TIB:Changtang | TIB:Kham | TIB:Kongpo | TIB:Lhokha | TIB:Ngari | TIB:Nyarong | TIB:Powo | TIB:Tsang | TIB:Ü | CHN:Thirty-nine Tribes (Lhasa Amban) | CHN:Kokonor Territory | CHN:Sichuan | CHN:Gansu | NONE:Golok tribal lands,Estimated.
+jp_tokyo,Tokyo and Yokohama,JPN,JPN,1.75,1.85,musashi | sagami,Estimated.
+jp_kansai,Osaka and Kobe,JPN,JPN,1.65,1.90,settsu | harima | kawachi,Estimated.
+jp_kyoto,"Kyoto, Nagoya and Gifu",JPN,JPN,1.20,1.25,yamashiro | owari | mikawa | omi,Estimated.
+jp_kyushu_north,Northern Kyushu,JPN,JPN,1.10,1.25,JPN:Fukuoka Prefecture | hizen,Estimated: coal and steel.
+jp_silk,Silk districts,JPN,JPN,0.95,0.95,shinano | kozuke | kai | mino | echizen | shimotsuke | JPN:Shizuoka Prefecture,Estimated.
+jp_inland_sea,Inland Sea,JPN,JPN,1.00,1.02,aki | bingo | bitchu | bizen | sanuki | iyo | nagato | suo | kii | yamato | ise | awa | awaji,Estimated.
+jp_rest,Rural Japan,JPN,JPN,0.80,0.74,tsushima | JPN:Akita Prefecture | JPN:Aomori Prefecture | JPN:Chiba Prefecture | JPN:Fukushima Prefecture | JPN:Ibaraki Prefecture | JPN:Ishikawa Prefecture | JPN:Iwate Prefecture | JPN:Kochi Prefecture | JPN:Kumamoto Prefecture | JPN:Miyagi Prefecture | JPN:Miyazaki Prefecture | JPN:Niigata Prefecture | JPN:Oita Prefecture | JPN:Shimane Prefecture | JPN:Tottori Prefecture | JPN:Toyama Prefecture | JPN:Yamagata Prefecture | JPN:Kagoshima Prefecture | JPN:Okinawa Prefecture | mimasaka | tajima | tanba | tango | hida,"Estimated. The gap between prefectures was small (Bassino, Fukao and others)."
+jp_hokkaido,Hokkaido,JPN,JPN,0.85,0.95,JPN:Hokkaido,Estimated.
+tw_formosa,Formosa,TWN,TWN,1.05,1.08,hoanya | siraya,Estimated.
+tw_east,Eastern Formosa,TWN,TWN,0.65,0.62,amis,Estimated.
+kr_north,Northern Korea,KOR,KOR,0.98,1.03,KOR:Hwanghae | KOR:North Hamgyong | KOR:North Pyongan | KOR:South Hamgyong | KOR:South Pyongan,Maddison Project: 1596 against 1496 in the south in 1929.
+kr_south,Southern Korea,KOR,KOR,1.02,0.98,KOR:Kangwon | KOR:Kyonggi | KOR:North Cholla | KOR:North Chungchong | KOR:North Kyongsang | KOR:South Cholla | KOR:South Chungchong | KOR:South Kyongsang,As above.

@@ -1,0 +1,231 @@
+culture,people,heritage,has,medieval
+english,Great Britain,heritage_west_germanic,land,western_europe
+welsh,Great Britain,heritage_brythonic,land,western_europe
+cornish,Great Britain,heritage_brythonic,land,western_europe
+scottish,Great Britain,heritage_west_germanic,land,western_europe
+gaelic,Great Britain,heritage_goidelic,land,western_europe
+norse_gael,Great Britain,heritage_north_germanic,land,western_europe
+anglo_saxon,Great Britain,heritage_west_germanic,rulers,western_europe
+irish,Ireland,heritage_goidelic,land,western_europe
+french,France,heritage_frankish,land,western_europe
+norman,France,heritage_frankish,land,western_europe
+occitan,France,heritage_frankish,land,western_europe
+breton,France,heritage_brythonic,land,western_europe
+arpitan,France,heritage_frankish,land,western_europe
+dutch,Netherlands,heritage_central_germanic,land,western_europe
+frisian,Netherlands,heritage_central_germanic,land,western_europe
+franconian,Germany,heritage_central_germanic,land,western_europe
+saxon,Germany,heritage_central_germanic,land,western_europe
+swabian,Germany,heritage_central_germanic,land,western_europe
+polabian,Germany,heritage_west_slavic,land,western_europe
+pommeranian,Germany,heritage_west_slavic,land,western_europe
+prussian,Germany,heritage_baltic,land,northern_europe
+bavarian,Germany,heritage_central_germanic,land,western_europe
+german,Germany,heritage_central_germanic,rulers,western_europe
+czech,Czechs,heritage_west_slavic,land,western_europe
+slovien,Slovaks,heritage_west_slavic,land,western_europe
+hungarian,Hungary,heritage_magyar,land,western_europe
+polish,Poland,heritage_west_slavic,land,western_europe
+croatian,Croats and Slovenes,heritage_south_slavic,land,western_europe
+carantanian,Croats and Slovenes,heritage_west_slavic,land,western_europe
+bosnian,Bosnia,heritage_south_slavic,land,balkans
+serbian,Serbia,heritage_south_slavic,land,balkans
+bulgarian,Bulgaria,heritage_south_slavic,land,balkans
+vlach,Romania,heritage_vlach,land,balkans
+greek,Greece,heritage_byzantine,land,balkans
+albanian,Albania,heritage_albanian,land,balkans
+turkish,Ottoman Turks,heritage_turkic,land,near_east
+turkmen,Ottoman Turks,heritage_turkic,land,near_east
+sephardi,Ottoman Turks,heritage_israelite,people only,near_east
+armenian,Armenians,heritage_caucasian,land,balkans
+georgian,Georgians,heritage_caucasian,land,balkans
+avar,Georgians,heritage_turkic,rulers,balkans
+levantine,"Syria, Lebanon and Palestine",heritage_arabic,land,near_east
+mustaarabi,"Syria, Lebanon and Palestine",heritage_israelite,people only,near_east
+radhanite,"Syria, Lebanon and Palestine",heritage_israelite,people only,near_east
+assyrian,Iraq,heritage_syriac,land,near_east
+mandaean,Iraq,heritage_syriac,land,near_east
+bavlim,Iraq,heritage_israelite,people only,near_east
+kurdish,Kurds,heritage_iranian,land,near_east
+egyptian,Egypt,heritage_arabic,land,near_east
+remenkimi,Egypt,heritage_egyptian,land,near_east
+bedouin,Arabia,heritage_arabic,land,near_east
+yemeni,Yemen,heritage_arabic,land,near_east
+persian,Persia,heritage_iranian,land,near_east
+daylamite,Persia,heritage_iranian,land,near_east
+afghan,Afghanistan,heritage_iranian,land,near_east
+baloch,Afghanistan,heritage_iranian,land,near_east
+brahui,Afghanistan,heritage_indo_aryan,rulers,near_east
+karluk,Turkestan,heritage_turkic,land,steppe
+khwarezmian,Turkestan,heritage_iranian,land,near_east
+sogdian,Turkestan,heritage_iranian,rulers,near_east
+tajik,Tajiks,heritage_iranian,land,near_east
+kimek,Kazakhs and Kirghiz,heritage_turkic,land,steppe
+kipchak,Kazakhs and Kirghiz,heritage_turkic,land,steppe
+kirghiz,Kazakhs and Kirghiz,heritage_turkic,land,steppe
+kazak,Kazakhs and Kirghiz,heritage_turkic,rulers,steppe
+cuman,South Russia and Ukraine,heritage_turkic,land,volga
+pecheneg,South Russia and Ukraine,heritage_turkic,land,volga
+khazar,South Russia and Ukraine,heritage_turkic,land,volga
+alan,South Russia and Ukraine,heritage_iranian,land,volga
+volhynian,South Russia and Ukraine,heritage_east_slavic,rulers,russia
+russian,Russians,heritage_east_slavic,land,russia
+novgorodian,Russians,heritage_east_slavic,land,russia
+merya,Russians,heritage_volga_finnic,land,volga
+meshchera,Russians,heritage_volga_finnic,land,volga
+vepsian,Russians,heritage_balto_finnic,land,northern_europe
+mordvin,Russians,heritage_volga_finnic,land,volga
+mari,Russians,heritage_volga_finnic,land,volga
+ashkenazi,Russians,heritage_israelite,rulers,russia
+bolghar,"Volga Tatars, Bashkirs and Chuvash",heritage_turkic,land,volga
+bashkir,"Volga Tatars, Bashkirs and Chuvash",heritage_turkic,land,volga
+chuvash,"Volga Tatars, Bashkirs and Chuvash",heritage_turkic,land,volga
+khanty,Siberia and the Far North,heritage_ugro_permian,land,siberia
+buryat,Siberia and the Far North,heritage_mongolic,land,siberia
+samoyed,Siberia and the Far North,heritage_ugro_permian,land,siberia
+komi,Siberia and the Far North,heritage_ugro_permian,land,volga
+nivkh,Siberia and the Far North,heritage_nivkh,land,siberia
+mohe,Siberia and the Far North,heritage_tungusic,land,siberia
+laktan,Siberia and the Far North,heritage_turkic,land,siberia
+sami,Sami,heritage_balto_finnic,land,northern_europe
+finnish,Finland,heritage_balto_finnic,land,northern_europe
+karelian,Finland,heritage_balto_finnic,land,northern_europe
+estonian,Estonia,heritage_balto_finnic,land,northern_europe
+latgalian,Latvia,heritage_baltic,land,northern_europe
+lithuanian,Lithuania,heritage_baltic,land,northern_europe
+swedish,Sweden,heritage_north_germanic,land,western_europe
+norwegian,Norway,heritage_north_germanic,land,western_europe
+danish,Denmark,heritage_north_germanic,land,western_europe
+icelandic,Iceland,heritage_north_germanic,land,western_europe
+cisalpine,Northern Italy,heritage_latin,land,western_europe
+lombard,Northern Italy,heritage_latin,land,western_europe
+italian,Central and southern Italy,heritage_latin,land,western_europe
+sicilian,Central and southern Italy,heritage_latin,land,western_europe
+italo_norman,Central and southern Italy,heritage_frankish,land,western_europe
+sardinian,Central and southern Italy,heritage_latin,land,western_europe
+roman,Central and southern Italy,heritage_latin,rulers,western_europe
+castilian,Spain,heritage_iberian,land,western_europe
+andalusian,Spain,heritage_iberian,land,western_europe
+asturleonese,Spain,heritage_iberian,land,western_europe
+galician,Spain,heritage_iberian,land,western_europe
+aragonese,Spain,heritage_iberian,land,western_europe
+guanches,Spain,heritage_berber,land,northern_europe
+visigothic,Spain,heritage_iberian,people only,western_europe
+catalan,Catalans and Basques,heritage_iberian,land,western_europe
+basque,Catalans and Basques,heritage_iberian,land,western_europe
+portuguese,Portugal,heritage_iberian,land,western_europe
+japanese,Japan,heritage_japonic,land,east_asia
+ryukyuan,Japan,heritage_japonic,land,east_asia
+emishi,Japan,heritage_ainuic,land,forest
+ainu,Japan,heritage_ainuic,land,forest
+goryeo,Korea,heritage_korean,land,east_asia
+balhae,Korea,heritage_buyeo,rulers,east_asia
+goguryeo,Korea,heritage_buyeo,people only,east_asia
+han,China,heritage_chinese,land,china
+bai,China,heritage_chinese,land,china
+jurchen,Manchuria and Inner Mongolia,heritage_tungusic,land,china
+khitan,Manchuria and Inner Mongolia,heritage_mongolic,land,china
+shiwei,Manchuria and Inner Mongolia,heritage_mongolic,land,inner_china
+ongud,Manchuria and Inner Mongolia,heritage_mongolic,land,china
+tangut,Peoples of west and south-west China,heritage_qiangic,land,inner_china
+yughur,Peoples of west and south-west China,heritage_turkic,land,inner_china
+tuyuhun,Peoples of west and south-west China,heritage_mongolic,land,inner_china
+shatuo,Peoples of west and south-west China,heritage_turkic,land,inner_china
+qiang,Peoples of west and south-west China,heritage_qiangic,land,inner_china
+yi,Peoples of west and south-west China,heritage_chinese,land,inner_china
+hmong,Peoples of west and south-west China,heritage_hmongic,land,inner_china
+yao,Peoples of west and south-west China,heritage_hmongic,land,inner_china
+bouxcuengh,Peoples of west and south-west China,heritage_tai,land,inner_china
+hlai,Peoples of west and south-west China,heritage_tai,land,inner_china
+uyghur,Uyghurs,heritage_turkic,land,steppe
+saka,Uyghurs,heritage_iranian,rulers,steppe
+tocharian,Uyghurs,heritage_tocharian,people only,steppe
+mongol,Mongols and Tuvans,heritage_mongolic,land,steppe
+kerait,Mongols and Tuvans,heritage_mongolic,land,steppe
+naiman,Mongols and Tuvans,heritage_mongolic,land,steppe
+oirat,Mongols and Tuvans,heritage_mongolic,land,steppe
+uriankhai,Mongols and Tuvans,heritage_turkic,land,steppe
+bodpa,Tibet and Bhutan,heritage_tibetan,land,tibet
+tsangpa,Tibet and Bhutan,heritage_tibetan,land,tibet
+zhangzhung,Tibet and Bhutan,heritage_tibetan,land,tibet
+sumpa,Tibet and Bhutan,heritage_tibetan,land,tibet
+lhomon,Tibet and Bhutan,heritage_tibetan,land,tibet
+nepali,Nepal,heritage_indo_aryan,land,tibet
+kirati,Nepal,heritage_tibetan,land,tibet
+tai,Siam,heritage_tai,land,south_east_asia
+mon,Siam,heritage_mon_khmer,land,south_east_asia
+burmese,Burma,heritage_burman,land,south_east_asia
+kachin,Burma,heritage_burman,land,forest
+karen,Burma,heritage_burman,land,south_east_asia
+khmer,Cambodia and Laos,heritage_mon_khmer,land,south_east_asia
+khmu,Cambodia and Laos,heritage_mon_khmer,land,south_east_asia
+viet,Vietnam and the Chams,heritage_viet,land,south_east_asia
+cham,Vietnam and the Chams,heritage_austronesian,land,south_east_asia
+malay,Malays,heritage_austronesian,land,south_east_asia
+senoi,Malays,heritage_austronesian,land,forest
+javanese,Java,heritage_austronesian,land,south_east_asia
+acehnese,Outer Islands,heritage_austronesian,land,south_east_asia
+bugis,Outer Islands,heritage_austronesian,land,islands
+toraja,Outer Islands,heritage_austronesian,land,forest
+maluku,Outer Islands,heritage_austronesian,land,islands
+dayak,Outer Islands,heritage_austronesian,land,forest
+papuan,Outer Islands,heritage_austronesian,land,forest
+nakkavaram,Outer Islands,heritage_austronesian,land,forest
+amis,Outer Islands,heritage_austronesian,land,forest
+tagalog,Philippines,heritage_austronesian,land,islands
+bisayan,Philippines,heritage_austronesian,land,islands
+iloko,Philippines,heritage_austronesian,land,islands
+bengali,"Bengal, Assam and Orissa",heritage_indo_aryan,land,india
+assamese,"Bengal, Assam and Orissa",heritage_indo_aryan,land,india
+oriya,"Bengal, Assam and Orissa",heritage_indo_aryan,land,india
+gujarati,Bombay and Gujarat,heritage_indo_aryan,land,india
+marathi,Bombay and Gujarat,heritage_indo_aryan,land,india
+parsi,Bombay and Gujarat,heritage_iranian,land,india
+tamil,"Madras, Mysore and Hyderabad",heritage_dravidian,land,india
+telugu,"Madras, Mysore and Hyderabad",heritage_dravidian,land,india
+kannada,"Madras, Mysore and Hyderabad",heritage_dravidian,land,india
+gond,"Madras, Mysore and Hyderabad",heritage_dravidian,land,india
+kochinim,"Madras, Mysore and Hyderabad",heritage_israelite,people only,india
+hindustani,Hindustan and Bihar,heritage_indo_aryan,land,india
+rajput,Princely States,heritage_indo_aryan,land,india
+malvi,Princely States,heritage_indo_aryan,land,india
+kashmiri,Princely States,heritage_indo_aryan,land,india
+punjabi,Punjab and Sind,heritage_indo_aryan,land,india
+sindhi,Punjab and Sind,heritage_indo_aryan,land,india
+sinhala,Ceylon,heritage_indo_aryan,land,india
+baranis,Morocco,heritage_berber,land,near_east
+maghrebi,"Algeria, Tunisia and Libya",heritage_arabic,land,near_east
+butr,"Algeria, Tunisia and Libya",heritage_berber,land,near_east
+ethiopian,Ethiopia,heritage_east_african,land,ethiopia
+welayta,Ethiopia,heritage_east_african,land,ethiopia
+somali,Somalis and Afar,heritage_somalian,land,horn_and_nile
+afar,Somalis and Afar,heritage_somalian,land,horn_and_nile
+nubian,Anglo-Egyptian Sudan,heritage_east_african,land,horn_and_nile
+beja,Anglo-Egyptian Sudan,heritage_east_african,land,horn_and_nile
+daju,Anglo-Egyptian Sudan,heritage_east_african,land,horn_and_nile
+hausa,"Sokoto, Bornu and the central Sudan",heritage_central_african,land,sudan_belt
+kanuri,"Sokoto, Bornu and the central Sudan",heritage_central_african,land,sudan_belt
+nupe,"Sokoto, Bornu and the central Sudan",heritage_central_african,land,sudan_belt
+sao,"Sokoto, Bornu and the central Sudan",heritage_central_african,land,sudan_belt
+zaghawa,"Sokoto, Bornu and the central Sudan",heritage_berber,land,sudan_belt
+yoruba,"Yoruba, Benin and Igbo country",heritage_yoruba,land,guinea_coast
+edo,"Yoruba, Benin and Igbo country",heritage_yoruba,land,guinea_coast
+igbo,"Yoruba, Benin and Igbo country",heritage_yoruba,land,guinea_coast
+akan,Gold Coast and Togo,heritage_akan,land,guinea_coast
+ewe,Gold Coast and Togo,heritage_yoruba,land,guinea_coast
+guan,Gold Coast and Togo,heritage_akan,land,guinea_coast
+wolof,Senegal and French Sudan,heritage_senegambian,land,sudan_belt
+pulaar,Senegal and French Sudan,heritage_senegambian,land,sudan_belt
+soninke,Senegal and French Sudan,heritage_sahelian,land,sudan_belt
+malinke,Senegal and French Sudan,heritage_west_african,land,sudan_belt
+marka,Senegal and French Sudan,heritage_west_african,land,sudan_belt
+sorko,Senegal and French Sudan,heritage_sahelian,land,sudan_belt
+bozo,Senegal and French Sudan,heritage_sahelian,land,sudan_belt
+songhai,Senegal and French Sudan,heritage_sahelian,land,sudan_belt
+bobo,Senegal and French Sudan,heritage_west_african,land,sudan_belt
+gur,Senegal and French Sudan,heritage_west_african,land,sudan_belt
+mossi,Senegal and French Sudan,heritage_sahelian,land,sudan_belt
+kru,Liberia and the Guinea coast,heritage_akan,land,guinea_coast
+mel,Liberia and the Guinea coast,heritage_west_african,land,guinea_coast
+swahili,East Africa,heritage_bantu,land,east_africa
+east_bantu,East Africa,heritage_bantu,land,east_africa

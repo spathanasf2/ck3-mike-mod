@@ -1,0 +1,1193 @@
+county,kind,points_1901,points_1929,note
+c_middlesex,great city,14,11,"London: 4.5 million people in 1901, the money market of the world"
+c_surrey,great city,12,12,Southern half of London and its suburbs
+c_essex,great city,8,11,London docks and West Ham; Ford at Dagenham building in 1929
+c_kent,industry,5,5,"Thames-side works, Chatham dockyard, paper"
+c_hertfordshire,industry,2,6,Outer London trades
+c_bedford,industry,2,5,"Luton: hats, then motor cars"
+c_berkshire,industry,0,3,Reading
+c_oxfordshire,industry,-2,5,Morris motor cars at Cowley from 1913
+c_buckinghamshire,industry,-1,3,Slough estate from 1920
+c_hampton,port,7,8,Southampton and Portsmouth
+c_isle_of_wight,remote,-4,-3,Resorts and farms
+c_norfolk,city,3,2,Norwich
+c_suffolk,port,1,1,Ipswich and Lowestoft
+c_devon,port,5,4,Plymouth and Exeter
+c_cornwall,mine,0,-7,Tin and china clay; most tin mines shut by 1921
+c_gloucestershire,port,13,12,Bristol and Avonmouth
+c_somerset,farming,-2,-2,
+c_dorset,farming,-4,-4,
+c_wiltshire,industry,0,3,Swindon railway works
+c_warwickshire,great industry,24,25,Birmingham and Coventry
+c_staffordshire,industry,16,10,Black Country iron and the Potteries
+c_worcestershire,industry,8,8,Dudley and Redditch
+c_shropshire,farming,-2,-3,
+c_hereford,farming,-6,-6,
+c_derby,industry,9,7,"Coal, railway works, Rolls-Royce"
+c_nottinghamshire,industry,11,10,"Lace, hosiery, coal, Boots"
+c_leicestershire,industry,9,11,Hosiery and boots
+c_northamptonshire,industry,5,5,Boots and ironstone
+c_lincolnshire,port,1,2,"Grimsby, Scunthorpe iron"
+c_lancashire,great industry,27,20,"Manchester, Liverpool and the cotton towns; cotton half idle by 1929"
+c_cheshire,industry,13,12,"Birkenhead, Stockport, salt and chemicals"
+c_west_riding,great industry,20,15,"Leeds, Bradford, Sheffield: wool, steel, coal"
+c_east_riding,port,9,9,Hull
+c_north_riding,industry,11,9,Middlesbrough iron and steel
+c_durham,industry,18,9,"Coal, ships and the Tees; heavy unemployment in 1929"
+c_northumberland,industry,18,11,Newcastle and the Tyne
+c_cumberland,industry,5,0,Iron ore and west coast pits
+c_westmorland,farming,-3,-2,
+c_glamorgan,great industry,18,11,"Cardiff, the Rhondda and Swansea tinplate; pits closing by 1929"
+c_monmouthshire,industry,11,5,"Newport, Ebbw Vale steel"
+c_carmarthenshire,industry,1,0,Llanelly tinplate
+c_brecknockshire,farming,-12,-12,Hill farms
+c_pembrokeshire,farming,-12,-12,Farms and Milford Haven
+c_denbighshire,industry,6,5,Wrexham coal
+c_caernarfonshire,mine,2,0,Slate
+c_sir_faesyfed,remote,-5,-5,
+c_lennox,great industry,27,18,Glasgow and the Clyde yards
+c_lanarkshire,great industry,18,11,"Coal, iron and steel"
+c_lothian,city,15,15,Edinburgh and Leith
+c_fife,industry,7,5,Coal and linoleum
+c_angus,city,6,4,Dundee jute
+c_mearns,port,5,5,Aberdeen: fish and granite
+c_ayrshire,industry,3,1,Coal and Kilmarnock works
+c_linlithgowshire,industry,5,3,Shale oil and coal
+c_strathearn,industry,4,4,Falkirk ironworks
+c_gowrie,farming,-8,-8,Perth
+c_buchan,port,3,2,Herring
+c_argyll,industry,2,2,Distilleries and the Clyde coast
+c_outer_hebrides,remote,-8,-8,Crofts
+c_shetland,port,-1,-3,Herring
+c_dublin,city,14,13,Dublin
+c_desmond,port,7,7,Cork and Queenstown; Ford tractors in 1919
+c_thomond,city,4,4,Limerick
+c_ormond,city,3,3,Waterford
+c_leinster,farming,-3,-3,
+c_athlone,farming,-5,-5,
+c_ossory,farming,-3,-3,
+c_ulster,great industry,18,11,"Belfast linen, Harland and Wolff"
+c_oriel,industry,0,-2,Linen towns
+c_ile_de_france,great city,25,16,"Paris and its suburbs: 3.7 million in 1901, 4.9 million in 1931"
+c_valois,industry,3,6,Creil works
+c_brie_francaise,city,2,5,Suburbs of Paris
+c_meaux,city,2,4,
+c_lille,great industry,27,20,"Lille, Roubaix, Tourcoing: wool, cotton, engines; rebuilt after the war"
+c_avesnes,industry,14,10,Maubeuge steel
+c_cambray,industry,5,-1,Cambrai linen; battlefield of 1917-18
+c_artois,mine,15,13,Lens coalfield; pits flooded in the war and reopened
+c_boulogne,port,5,5,
+c_guines,port,8,7,Calais lace
+c_amiens,city,6,0,Textiles; front line of 1916-18
+c_clermont,industry,5,-8,Saint-Quentin; destroyed in the war
+c_vermandois,farming,0,-9,Laon; front line
+c_eu,port,11,10,Le Havre
+c_rouen,industry,13,11,Rouen cotton and the lower Seine
+c_bayeux,industry,3,5,Caen iron from 1912
+c_avranches,port,1,1,Cherbourg
+c_evreux,farming,-1,-1,
+c_reims,city,11,4,Reims champagne and wool; ruined in the war
+c_chalons,farming,-3,-5,
+c_rethel,industry,6,1,Ardennes forges; occupied 1914-18
+c_verdun,war,-3,-18,"Battlefield, the red zone"
+c_bar,farming,-3,-4,
+c_nancy,industry,14,14,Nancy: iron and soda
+c_briey,mine,10,14,Longwy and Briey ore
+c_vaucouleurs,farming,-2,-2,
+c_neufchateau,industry,6,6,Vosges cotton
+c_joinville,industry,1,0,Small ironworks
+c_dijon,city,6,6,
+c_chalon,industry,12,12,Le Creusot works and Montceau coal
+c_macon,farming,-1,-1,
+c_nevers,farming,-3,-3,
+c_besancon,industry,8,11,Watches; Peugeot at Montbéliard
+c_luxeuil,industry,1,1,
+c_dole,farming,-2,-2,
+c_lyon,great industry,25,23,"Lyons silk, chemicals, motors"
+c_forez,great industry,20,14,"Saint-Étienne coal, arms, ribbons"
+c_graisivaudan,industry,8,13,Grenoble gloves and water power
+c_viennois,industry,5,7,
+c_bresse,farming,-4,-3,
+c_diois,farming,-9,-10,
+c_valentinois,city,2,3,
+c_provence,great city,24,23,"Marseilles, first port of the Mediterranean"
+c_nimes,city,5,3,
+c_uses,mine,7,5,Alais coal
+c_montpellier,city,6,5,Wine
+c_beziers,farming,5,4,Wine
+c_nice,city,9,13,Riviera
+c_venaissin,city,3,3,Avignon
+c_rossello,farming,1,1,Wine
+c_bourbon,industry,7,6,Montluçon and Commentry
+c_issoudun,industry,3,3,Bourges arsenal
+c_berry,farming,-2,-2,
+c_clermont_sur_allier,industry,9,16,Clermont-Ferrand: Michelin
+c_limousin,industry,7,6,Limoges porcelain
+c_velay,farming,-2,-2,Lace
+c_gevaudan,remote,-7,-8,
+c_rouergue,mine,4,3,Decazeville coal
+c_auvergne,farming,-3,-3,
+c_bordeaux,great city,17,15,Bordeaux: wine and port
+c_toulouse,city,10,11,Toulouse; aircraft from 1917
+c_albi,mine,6,5,"Carmaux coal, Mazamet wool"
+c_labourd,port,4,5,Bayonne and Biarritz
+c_bearn,city,2,2,Pau
+c_armagnac,farming,-3,-4,
+c_foix,farming,-3,-1,
+c_nantes,port,13,12,Nantes and Saint-Nazaire
+c_angouleme,industry,3,3,Paper and brandy
+c_maine,industry,3,4,Le Mans
+c_anjou,industry,3,3,"Angers, Trélazé slate"
+c_tourraine,city,3,3,Tours
+c_aunis,port,4,4,La Rochelle
+c_montaigu,farming,-4,-4,
+c_french_leon,port,6,5,Brest dockyard
+c_rennes,city,5,5,
+c_vannes,port,2,2,Lorient
+c_strassburg,city,14,13,Strasbourg
+c_sundgau,great industry,17,15,Mulhouse cotton and potash
+c_colmar,industry,5,5,
+c_metz,industry,13,16,"Lorraine ore and steel, Forbach coal"
+c_puttlingen,industry,3,3,Saargemünd potteries
+c_brabant,great city,21,18,Brussels
+c_antwerpen,port,18,16,Antwerp
+c_gent,industry,15,13,Ghent cotton
+c_hainaut,great industry,16,11,"Mons, the Borinage and Valenciennes: coal and steel"
+c_liege,great industry,21,18,Liège and Seraing steel
+c_namur,great industry,16,13,"Charleroi: coal, steel, glass"
+c_brugge,port,5,4,"Bruges, Ostend, Zeebrugge"
+c_yperen,war,3,-13,Flax; destroyed 1914-18
+c_loon,mine,-3,3,Campine coal from 1917
+c_chiny,industry,3,4,Athus steel
+c_luxembourg,great industry,12,14,Esch and Differdange steel
+c_holland,great city,22,20,Amsterdam and the Zaan
+c_westfriesland,industry,12,12,Haarlem and Velsen steel (1924)
+c_nedersticht,city,13,13,Utrecht
+c_arnhem,city,7,8,
+c_guelders,city,5,6,
+c_oversticht,industry,8,9,Twente cotton
+c_groningen,industry,7,7,Strawboard and potato flour
+c_zeeland,farming,-1,-1,
+c_taxandria,industry,5,10,"Tilburg wool, Philips at Eindhoven"
+c_maastricht,mine,4,10,Limburg coal
+c_drenthe,remote,-6,-6,
+c_zurich,industry,13,13,"Zürich: engines, silk, banks"
+c_geneva,city,10,8,Geneva watches; League of Nations
+c_neuchatel,industry,7,6,Watches of the Jura
+c_bern,city,6,6,Berne
+c_konstanz,industry,6,0,"Saint-Gall embroidery, ruined after 1920"
+c_grisons,remote,-10,-9,
+c_aargau,industry,5,6,
+c_berlin,great city,24,11,"Berlin: 1.9 million in 1900, 4.2 million in 1925; Siemens, AEG"
+c_brandenburg,city,11,12,"Potsdam, Spandau, Hennigsdorf"
+c_cottbus,industry,6,7,Lusatian cloth and lignite
+c_naumberg,industry,5,4,Forst cloth
+c_spreewald,industry,3,3,Guben hats
+c_landsberg,farming,-3,-4,
+c_schweibus,farming,-5,-6,
+c_prenzlau,farming,-4,-4,
+c_havelberg,farming,-4,-4,
+c_stettin,port,17,14,Stettin: Vulcan yards
+c_stralsund,port,2,1,
+c_rugen,remote,-5,-4,
+c_szczecinek,farming,-5,-6,
+c_konigsberg,city,14,11,Königsberg
+c_memel,port,3,3,Timber
+c_allenstein,farming,-4,-5,
+c_angerburg,farming,-6,-8,Battlefields of 1914-15
+c_pogesania,industry,7,5,Elbing: Schichau works
+c_danzig,port,18,14,Danzig
+c_torun,city,4,4,
+c_kujawy,city,6,7,Bromberg
+c_poznanska,city,11,12,Posen
+c_czarnkow,farming,-3,-3,
+c_breslau,great city,21,16,Breslau
+c_brzeg,farming,-2,-3,
+c_gorlitz,industry,10,9,Görlitz waggons
+c_przemkow,mine,10,7,Waldenburg coal and linen
+c_legnica,industry,5,4,
+c_miliez,farming,-5,-6,
+c_bethen,great industry,32,26,"Upper Silesian coal, zinc and iron"
+c_opole,industry,4,5,Cement; Hindenburg and Gleiwitz in 1929
+c_ratibor,industry,10,12,Gleiwitz and Rybnik coal
+c_nysa,farming,-1,-2,
+c_magdeburg,industry,17,15,"Magdeburg: Krupp-Gruson, sugar, potash"
+c_mansfeld,mine,9,14,"Mansfeld copper, Leuna in 1916"
+c_halberstadt,industry,6,6,
+c_schmalkalden,city,10,10,Erfurt
+c_naumburg,industry,5,8,
+c_wittenberg,industry,4,10,Bitterfeld chemicals
+c_stendal,farming,-4,-4,
+c_brunswick,industry,11,11,Brunswick
+c_dessau,industry,9,13,"Dessau: Junkers, chemicals"
+c_lobdaburg,industry,7,10,Jena: Zeiss
+c_coburg,industry,3,3,Toys
+c_mersenburg,great city,25,16,"Leipzig: trade fair, books, machines"
+c_dresden,great city,22,14,Dresden
+c_wolkenstein,great industry,26,16,Chemnitz: machines and hosiery
+c_vogtland,industry,14,4,Plauen lace; Zwickau coal
+c_osterland,industry,6,6,
+c_meissen,industry,7,6,
+c_kiel,port,14,11,Kiel: navy yards
+c_ditmarschen,port,7,6,Altona and Itzehoe
+c_slesvig,farming,-2,-2,
+c_lubeck,port,9,9,
+c_hamburg,great city,26,15,Hamburg: second port of Europe
+c_bremen,port,17,10,"Bremen: Lloyd, wool, cotton"
+c_hannover,great city,18,17,"Hanover: rubber, machines"
+c_hildesheim,industry,7,7,Potash and Peine steel
+c_osnabruck,industry,8,8,
+c_gottingen,city,3,3,
+c_ostfriesland,port,1,2,
+c_luneburg,farming,-4,-3,
+c_tecklenburg,remote,-9,-9,Emsland moor
+c_dortmund,great industry,36,33,"Essen (Krupp), Dortmund, Recklinghausen: the heart of the Ruhr"
+c_mark,great industry,29,25,Hagen: iron and steel goods
+c_bergh,great industry,34,28,"Düsseldorf, Elberfeld, Remscheid: steel and the Rhine trade"
+c_cleves,great industry,26,24,"Duisburg, Crefeld and München-Gladbach"
+c_arnsberg,industry,12,11,Sauerland metal trades
+c_soest,industry,10,11,Lippe edge of the Ruhr
+c_munster,city,8,11,Münster; new pits at Recklinghausen
+c_nassau,industry,11,9,Siegen iron
+c_minden,industry,9,9,Bielefeld linen and sewing machines
+c_paderborn,farming,-3,-4,
+c_cologne,great city,27,24,"Cologne: Deutz, lignite, Leverkusen"
+c_aachen,industry,18,14,Aix-la-Chapelle: coal and cloth
+c_koblenz,city,5,5,
+c_sayn,industry,3,3,
+c_saarbrucken,great industry,21,18,Saar coal and steel
+c_trier,city,2,1,
+c_echternach,remote,-6,-7,Eifel
+c_frankfurt,great city,24,22,"Frankfort: banks, chemicals at Höchst"
+c_mainz,industry,14,14,Mainz and Wiesbaden
+c_worms,industry,9,9,Leather
+c_erbach,industry,9,10,Darmstadt and Offenbach
+c_kassel,industry,9,10,Cassel: Henschel engines
+c_marburg,farming,-1,0,
+c_fulda,farming,-3,-3,
+c_wurttemberg,great city,20,21,"Stuttgart: Daimler, Bosch"
+c_vaihingen,industry,7,9,Heilbronn
+c_zollern,industry,7,9,Reutlingen textiles
+c_ulm,industry,5,7,
+c_hohenlohe,farming,-5,-6,
+c_hohenberg,industry,3,6,Schwarzwald clocks
+c_baden,industry,12,13,Karlsruhe and Pforzheim
+c_breisgau,city,7,7,Freiburg
+c_durne,farming,-4,-4,Odenwald
+c_speyer,great industry,19,21,"Ludwigshafen (BASF), Mannheim, Heidelberg"
+c_kaiserslautern,industry,6,6,
+c_nurnberg,great industry,22,20,"Nuremberg and Fürth: Siemens-Schuckert, MAN"
+c_wiltberg,industry,5,9,Schweinfurt ball bearings
+c_wurzburg,city,5,5,
+c_klingenberg,industry,3,3,
+c_munchen,great city,20,18,Munich
+c_augsburg,industry,13,13,"Augsburg: MAN, cotton"
+c_kempten,industry,3,3,
+c_regensburg,city,5,4,
+c_bogen,remote,-5,-5,Bavarian Forest
+c_sjaelland,great city,20,18,"Copenhagen: Burmeister and Wain, free port"
+c_aarhus,city,8,9,
+c_aalborg,industry,6,7,Cement
+c_fyn,city,6,7,Odense
+c_ribe,port,2,4,Esbjerg
+c_vorbasse,city,4,4,
+c_ringkobing,farming,-3,-3,
+c_vestisland,port,3,8,Reykjavik
+c_nordrland,port,0,2,Herring
+c_sudurland,remote,-6,-9,
+c_austisland,remote,-5,-8,
+c_upland,great city,17,9,Stockholm
+c_vastergotland,great city,18,17,"Gothenburg: SKF, Volvo in 1927"
+c_skane,city,15,14,Malmö and Helsingborg
+c_ostergotland,industry,13,10,Norrköping
+c_kinda,industry,3,4,
+c_vastmanland,industry,9,13,Västerås: ASEA
+c_narke,industry,8,9,"Örebro shoes, Bofors"
+c_dalabergslagen,mine,9,8,"Falun, Domnarvet steel"
+c_dalarna,remote,-10,-10,
+c_gastrikland,industry,12,11,"Gefle, Sandviken steel"
+c_halsingland,industry,3,2,
+c_sodermannaland,industry,6,8,Eskilstuna
+c_varmland,industry,5,6,Uddeholm
+c_medelpad,industry,10,7,Sundsvall saw mills
+c_angermanland,industry,5,4,
+c_biton,port,-4,-4,
+c_julevadno,mine,3,3,Luleå ore port
+c_siggevara,mine,14,17,Kiruna and Gällivare ore
+c_njudung,industry,8,8,"Jönköping matches, Husqvarna"
+c_oland,remote,-5,-6,
+c_blekinge,port,2,2,Karlskrona
+c_halland,farming,-2,-1,
+c_vingulmork,great city,14,11,Christiania
+c_hordalandi,port,10,9,Bergen
+c_rogalandi,port,7,7,Stavanger canneries
+c_telemark,industry,5,14,Norsk Hydro at Rjukan and Notodden
+c_vestfold,port,8,11,Whaling
+c_trandheim,city,9,9,Trondhjem
+c_gudbrandsdalir,farming,-2,-2,
+c_eystridalir,remote,-7,-8,
+c_gauldala,remote,-2,-2,
+c_bothin,mine,2,2,"Sulitjelma copper, Narvik ore in 1929"
+c_karasjohka,mine,1,3,Kirkenes ore
+c_nyland,city,10,9,Helsingfors
+c_finland,port,9,9,Åbo
+c_messukyla,industry,14,14,Tammerfors
+c_satakunta,port,4,4,
+c_viipuri,port,7,8,Viborg timber
+c_sysma,industry,1,4,Jyväskylä plywood
+c_aland,port,-3,-4,
+c_sortavala,industry,1,1,
+c_vienna,great city,25,18,Vienna: 1.7 million in 1900; half its trade gone after 1918
+c_pitten,industry,12,10,Wiener Neustadt and Ternitz
+c_sankt_polten,industry,4,5,
+c_linz,city,8,8,
+c_hallstatt,mine,1,1,Salt
+c_schaumberg,farming,-3,-3,
+c_salzburg,city,4,5,
+c_graz,city,12,10,Graz
+c_murzzuschlag,industry,12,11,"Styrian iron: Donawitz, Mürz valley"
+c_kammersberg,remote,-6,-7,
+c_lienz,remote,-8,-8,
+c_innsbruck,city,4,6,
+c_trent,farming,-3,-2,
+c_brixen,farming,-2,1,
+c_ljubljana,city,7,9,Laibach
+c_kranj,mine,3,5,Trifail coal
+c_aquileia,port,25,16,Trieste
+c_gorz,farming,3,-2,Front line of 1915-17
+c_pula,port,8,3,Pola: Austrian navy base
+c_cherso,remote,-6,-7,
+c_praha,great city,22,22,"Prague: Kolben, ČKD"
+c_plzen,great industry,17,18,"Pilsen: Škoda, beer"
+c_boleslav,great industry,18,15,Reichenberg textiles
+c_litomerice,industry,17,15,Aussig chemicals and Brüx lignite
+c_zatec,industry,8,7,"Falkenau lignite, spas"
+c_hradec,industry,9,9,Königgrätz cotton
+c_doudleby,industry,1,1,Budweis pencils
+c_caslav,industry,4,5,
+c_brno,great industry,18,18,Brünn: wool and arms
+c_olomouc,industry,8,8,
+c_prerov,industry,5,9,Zlín: Bat'a shoes
+c_opava,great industry,20,21,Witkowitz and Mährisch-Ostrau
+c_znojmo,farming,-2,-3,
+c_cieszyn,industry,13,9,"Bielitz cloth, Karwin coal"
+c_krakowska,city,10,10,Cracow
+c_sacz,remote,-5,-6,
+c_tarnowska,industry,1,4,Mościce nitrogen building in 1929
+c_lviv,city,13,13,Lemberg; Boryslaw oil near by
+c_peremyshl,oil,10,7,Boryslaw and Drohobycz oil: 5 per cent of the world in 1909
+c_belz,farming,-3,-3,
+c_halych,farming,-1,-2,
+c_terebovl,farming,-3,-3,
+c_hotin,city,7,7,Czernowitz
+c_suceava,farming,-1,-2,
+c_cetina,port,5,8,Spalato cement
+c_knin,remote,1,2,
+c_pagania,remote,-4,-5,
+c_zadar,port,2,-1,
+c_ragusa,port,3,3,
+c_poszony,city,13,13,Pressburg: Dynamit Nobel
+c_zolyom,industry,4,4,Zólyom iron
+c_hont,mine,-1,-3,
+c_orava,remote,-8,-9,
+c_abauj,city,7,7,Kassa
+c_spis,industry,1,0,
+c_gemer,mine,5,1,Rimamurány iron; works closed after 1920
+c_zemplen,farming,-4,-5,
+c_visegrad,great city,24,21,"Budapest: mills, Ganz, Csepel"
+c_borsod,industry,9,11,"Diósgyőr steel, Salgótarján coal"
+c_gyor,industry,7,9,Győr
+c_komarom,industry,4,10,Tatabánya coal
+c_esztergom,industry,2,3,
+c_baranya,mine,6,7,Pécs coal
+c_csanad,city,7,6,Szeged
+c_sopron,city,3,3,
+c_szabolcs,farming,-3,-3,
+c_somogy,farming,-2,-2,
+c_kolon,farming,-2,-2,
+c_bacs,city,6,7,Újvidék
+c_bodrog,city,6,6,Szabadka
+c_keve,farming,4,4,
+c_arad,industry,7,8,
+c_bihar,city,6,6,Nagyvárad
+c_temes,city,10,12,Temesvár
+c_severin,industry,8,10,Resicza steel
+c_szatmar,city,2,2,
+c_barcasag,industry,8,13,Brassó
+c_hunyad,mine,9,11,"Petrozsény coal, Vajdahunyad iron"
+c_torda,city,7,9,Kolozsvár
+c_feher,city,3,5,"Nagyszeben, natural gas"
+c_beszterce,remote,-3,-4,
+c_marmaros,remote,-4,-5,
+c_szekelyfold,farming,-1,-2,
+c_zagreb,city,12,18,Agram
+c_vukovar,city,5,5,Esseg
+c_zagorje,farming,1,2,
+c_gacka,port,12,3,Fiume: Hungarian port; cut off in 1924
+c_lika,remote,-6,-9,
+c_pozega,farming,1,0,
+c_vhrbosna,city,9,10,Serajevo
+c_rama,industry,2,3,Zenica
+c_soli,mine,5,6,"Tuzla coal, salt and soda"
+c_zelengora,remote,-5,-6,
+c_zavrsje,remote,-4,-5,
+c_lombardia,great city,24,22,"Milan: Pirelli, Breda, banks"
+c_como,industry,12,12,"Como silk, Lecco iron"
+c_brescia,industry,7,9,Arms and steel
+c_cremona,farming,1,1,
+c_pavia,industry,3,3,
+c_bormio,remote,-12,-13,
+c_valtellina,farming,-7,-7,Water power
+c_turin,great city,19,21,Turin: Fiat from 1899
+c_canavese,industry,6,9,Ivrea: Olivetti; Biella wool
+c_novara,industry,8,9,Biella and Novara cotton
+c_aosta,mine,-6,-3,Cogne iron
+c_saluzzo,farming,-4,-6,
+c_monferrato,farming,1,0,
+c_tortona,industry,1,1,Alessandria
+c_genoa,great city,20,16,"Genoa: first port of Italy, Ansaldo"
+c_savona,industry,7,7,
+c_luni,industry,6,7,"Spezia dockyard, Carrara marble"
+c_venezia,port,16,19,Venice; Porto Marghera from 1917
+c_padua,city,7,7,
+c_verona,city,7,7,
+c_friuli,industry,1,-1,Occupied 1917-18
+c_treviso,farming,1,0,
+c_polesine,farming,-4,-4,
+c_bologna,city,11,11,Bologna
+c_modena,city,3,4,
+c_parma,city,4,4,
+c_ferrara,farming,-1,0,
+c_rimini,farming,-3,-3,
+c_firenze,city,13,12,Florence
+c_casentino,remote,-7,-8,
+c_pisa,port,7,8,Pisa and Leghorn
+c_piombino,mine,6,8,Elba ore and Piombino steel
+c_lucca,industry,3,3,
+c_arezzo,farming,-2,-2,
+c_grosseto,remote,-6,-7,Maremma
+c_soana,remote,-7,-8,
+c_siena,farming,-2,-3,
+c_ancona,port,4,4,
+c_orvieto,industry,1,3,Perugia
+c_spoleto,industry,5,7,Terni steel and nitrogen
+c_abruzzi,farming,-5,-6,
+c_loritello,remote,-6,-7,
+c_alife,remote,-6,-7,
+c_teate,farming,-3,-3,
+c_roma_urbs,great city,16,18,Rome
+c_roma,great city,16,18,Vatican and Rome
+c_segni,farming,-6,-7,
+c_viterbo,farming,-6,-7,
+c_napoli,great city,19,18,"Naples: 0.6 million in 1901, Bagnoli steel"
+c_salerno,industry,3,2,
+c_capua,farming,1,1,
+c_amalfi,farming,-7,-8,
+c_benevento,farming,-7,-8,
+c_bari,port,8,9,Bari
+c_taranto,port,3,5,Naval yard
+c_capitanate,farming,-4,-3,
+c_acerenza,remote,-6,-6,
+c_policastro,remote,-5,-6,
+c_reggio_calabria,port,2,-1,Earthquake of 1908
+c_palermo,port,12,10,Palermo
+c_catania,port,10,10,Catania
+c_messina,port,7,-3,Messina; destroyed in 1908
+c_agrigento,mine,0,-1,Sulphur
+c_trapani,farming,1,1,Marsala
+c_caltagirone,farming,-4,-4,
+c_cagliari,mine,4,5,Iglesias zinc and lead
+c_tortoli,remote,-8,-9,
+c_gallura,remote,-7,-8,
+c_malta,port,15,12,Valletta and the Mediterranean Fleet
+c_barcelona,great industry,13,16,"Barcelona: 0.5 million in 1900, 1.0 million in 1930"
+c_girona,industry,5,5,Cork
+c_tarragona,port,2,2,Reus
+c_lleida,farming,-5,-5,
+c_viscaya,great industry,18,17,"Bilbao: ore, steel, ships"
+c_ipuskoa,industry,8,9,"Eibar arms, San Sebastián"
+c_madrid,great city,15,19,Madrid
+c_asturias_de_oviedo,mine,11,11,"Asturian coal, Gijón"
+c_asturias_de_santillana,port,8,9,Santander
+c_pravia,remote,-5,-6,
+c_navarra,city,1,2,
+c_valencia,city,13,13,Valencia oranges
+c_alicante,port,6,6,Alcoy textiles
+c_mallorca,port,4,6,
+c_iviza,remote,-7,-7,
+c_castellon,farming,0,1,
+c_zaragoza,city,9,10,Saragossa
+c_sobrarbe,remote,-8,-9,
+c_albarracin,remote,-8,-9,
+c_teruel,remote,-6,-6,
+c_pallas,remote,-6,-4,
+c_valladolid,city,7,7,
+c_burgos,city,2,2,
+c_leon,mine,1,3,Coal
+c_almader,mine,5,4,"Almadén mercury, Puertollano"
+c_murcia,mine,11,6,Cartagena and La Unión lead
+c_caceres,remote,-3,-3,
+c_sevilla,city,12,14,Seville: exhibition year 1929
+c_niebla,mine,15,12,Rio Tinto copper and pyrites
+c_malaga,port,9,7,Málaga
+c_cadiz,port,9,8,Cadiz and Jerez sherry
+c_algeciras,port,3,3,
+c_cordoba,mine,4,5,Peñarroya coal
+c_andujar,mine,5,4,Linares lead
+c_almeria,mine,4,2,Iron ore and grapes
+c_granada,city,3,4,Sugar beet
+c_coruna,port,7,8,Ferrol
+c_tui,port,7,9,Vigo canneries
+c_canarias,port,7,9,"Coaling station, bananas"
+c_lisboa,great city,18,18,Lisbon
+c_porto,city,15,15,Oporto
+c_aveiro,industry,2,2,
+c_faro,industry,2,3,Sardine canneries
+c_moura,mine,1,0,São Domingos copper
+c_braganza,remote,-4,-4,
+c_castelo_branco,industry,1,1,Covilhã wool
+c_madeira,port,3,3,
+c_alcacer_do_sal,industry,0,7,"Setúbal canneries, Barreiro"
+c_bucuresti,great city,17,21,Bucharest
+c_tabla_butii,oil,10,20,Ploesti oil
+c_constanta,port,6,9,Constantza
+c_braila,port,9,8,Grain port
+c_galati,port,9,8,Grain port
+c_iasi,city,6,6,Jassy
+c_craiova,city,3,3,
+c_stoenesti,industry,2,4,Bacau
+c_sredets,city,11,15,Sofia
+c_philippopolis,industry,6,9,Philippopolis tobacco
+c_turnovo,industry,3,3,Gabrovo cloth
+c_burgas,port,3,4,
+c_mesembria,port,7,2,Varna in 1901
+c_kran,industry,3,3,
+c_beograd,city,11,16,Belgrade
+c_naissus,city,3,4,
+c_vidin,mine,3,7,Bor copper from 1903
+c_sumadija,industry,2,3,
+c_zlatibor,remote,-5,-6,
+c_skopje,city,4,7,
+c_ohrid,city,4,2,Monastir
+c_hvosno,farming,0,0,
+c_strumica,farming,1,0,
+c_thessalonika,port,20,16,Salonica
+c_mosynopolis,farming,3,5,Kavalla tobacco
+c_serres,farming,3,3,Tobacco
+c_epeiros,remote,-1,-3,
+c_duklja,port,3,2,
+c_dyrrachion,port,1,3,
+c_arbanon,city,-1,4,Tirana
+c_debar,remote,-3,-5,
+c_avlonas,oil,0,2,
+c_attica,great city,14,16,Athens and Piraeus
+c_achaia,port,8,7,Patras currants
+c_naxos,port,6,3,Syra and Laurium
+c_demetrias,port,6,6,Volo
+c_corfu,port,4,3,
+c_metzovo,remote,-7,-8,
+c_boeotia,farming,0,1,Copais drained
+c_lesbos,industry,3,2,Olive oil and soap
+c_nicosia,farming,1,1,
+c_famagusta,mine,0,3,Copper
+c_leczycka,great industry,24,20,Lodz: cotton for the whole empire; Russian market lost in 1914
+c_sieradzka,industry,14,9,"Piotrkow, Tomaszow, Czenstochau"
+c_czerska,great city,22,23,Warsaw
+c_gostyninska,industry,4,3,Żyrardów linen
+c_zakroczymska,farming,-6,-6,
+c_sandomierska,industry,7,7,Kielce and Starachowice; Dombrowa coal
+c_radomska,industry,3,5,Radom
+c_lubelska,city,5,6,Lublin
+c_kaliska,industry,7,4,Kalisz; burnt in 1914
+c_wielunska,farming,-1,-2,
+c_plocka,farming,-1,-1,
+c_volkovysk,industry,12,11,Bialystok cloth
+c_kernave,city,10,7,Vilna
+c_grodno,city,3,3,
+c_pinsk,remote,-3,-3,Marshes
+c_trakai,city,6,11,Kovno
+c_medininkai,farming,-2,-2,
+c_riga,great city,22,17,"Riga: rubber, waggons, port; plants moved to Russia in 1915"
+c_grobin,port,11,9,Libau
+c_vanemane,port,4,3,Windau
+c_aluksne,farming,-3,-2,
+c_reval,city,14,15,Reval
+c_narva,industry,14,10,"Narva: Kreenholm mill, oil shale"
+c_dorpat,city,2,3,Dorpat
+c_hiiumaa,remote,-7,-8,
+c_osel,remote,-7,-8,
+c_jersika,city,5,2,Dvinsk
+c_vodi,great city,19,16,"Saint Petersburg: Putilov, Obukhov, Nevsky"
+c_moskva,great city,20,22,Moscow
+c_plyos,great industry,17,19,Shuya and Ivanovo-Voznesensk cotton
+c_vladimir,industry,8,8,Orekhovo-Zuyevo
+c_suzdal,farming,-5,-5,
+c_yaroslavl,industry,10,11,
+c_lyubim,farming,-10,-11,
+c_manturovo,industry,6,6,Kostroma linen
+c_tver,industry,8,8,
+c_nizhny_novgorod,industry,13,15,Sormovo works; the fair
+c_tula,industry,13,13,Tula arms and samovars
+c_kozelsk,farming,-6,-6,
+c_murom,industry,1,1,
+c_mozhaysk,farming,-7,-7,
+c_starodub,industry,7,10,Bryansk rail mill
+c_ryazan,industry,3,3,
+c_voronezh,city,4,6,
+c_penza,city,2,3,
+c_matya,industry,3,4,Lipetsk iron
+c_kursk,city,2,2,
+c_oskol,farming,1,1,
+c_novgorod,farming,-1,0,
+c_beloozero,farming,-2,-2,
+c_smolensk,city,3,3,
+c_minsk,city,5,7,
+c_vitebsk,city,5,5,
+c_kiev,great city,18,17,Kiev: sugar and trade
+c_odessa,port,24,15,Odessa: 0.4 million in 1897; grain trade gone after 1917
+c_samar,industry,16,22,"Kharkov: locomotives, capital of Ukraine"
+c_bakhmut,great industry,18,23,"Donets coal, Gorlovka, Kramatorsk"
+c_lozova,mine,9,13,Western Donets coal
+c_dnipro,great industry,19,23,Ekaterinoslav steel
+c_lower_dniepr,mine,15,18,"Krivoi Rog ore, Nikopol manganese"
+c_khortytsia,great industry,17,22,Yuzovka and Mariupol steel; Dnieprostroi building in 1929
+c_kuzeytorg,great industry,14,22,Lugansk works and pits
+c_azov,farming,3,3,
+c_tana,city,14,17,Rostov-on-Don and Taganrog
+c_kherson,port,11,11,Nikolayev yards
+c_kerch,port,10,8,Sevastopol and Kerch
+c_kalos_limen,remote,-7,-7,
+c_oleshye,farming,-1,0,
+c_chornobyl,remote,-4,-5,
+c_uman,farming,2,2,Sugar beet
+c_cherkassy,farming,3,3,Sugar beet
+c_tmutarakan,city,6,8,Ekaterinodar
+c_zichia,port,5,9,Novorossiysk
+c_maghas,oil,-3,6,Maikop oil from 1909
+c_khopyor,farming,-6,-8,
+c_golden_hills,farming,-6,-8,
+c_sarkel,farming,-6,-8,
+c_besinada,farming,0,-1,
+c_saratov,city,9,9,
+c_sarysyn,industry,13,17,"Tsaritsyn: steel, tractor works building in 1929"
+c_serdosk,farming,-4,-5,
+c_petrovsk,farming,-4,-5,
+c_astrakhan,port,12,9,Astrakhan: fish and oil barges
+c_beksima,remote,-10,-11,
+c_itil,remote,-10,-11,
+c_samar_VB,city,9,8,Samara
+c_kazan,city,10,10,Kazan
+c_ashli,city,4,4,
+c_uzen,remote,-4,-7,Famine of 1921
+c_jambalar,farming,-2,-6,Famine of 1921
+c_yekaterinburg,industry,13,18,Ekaterinburg: Verkh-Isetsk; Uralmash building in 1929
+c_laia,industry,9,12,Nizhny Tagil
+c_karabash,industry,7,11,"Zlatoust steel, Karabash copper"
+c_perm,industry,8,10,Motovilikha guns
+c_lysva,industry,5,7,
+c_ural,mine,2,9,Solikamsk salt and potash
+c_uraltau,farming,-5,-6,
+c_neramkary,mine,-2,0,
+c_elabuga,industry,7,9,Izhevsk arms
+c_votkinsk,industry,3,3,
+c_ufa,city,5,6,
+c_yanokul,industry,1,3,Beloretsk; Magnitogorsk site chosen in 1929
+c_orenburg,city,7,6,
+c_mari-turek,farming,-4,-4,
+c_yar-calli,farming,-3,-6,Famine of 1921
+c_kholmogory,port,10,11,Archangel: timber
+c_vologda,city,3,3,
+c_onega,industry,5,7,Petrozavodsk
+c_kontupohja,industry,-2,5,Kondopoga paper mill
+c_skolt,port,0,9,Murmansk from 1916
+c_tbilisi,city,15,16,Tiflis
+c_guria,port,15,12,Batum: oil port
+c_odishi,mine,8,8,Kutais; Chiatura manganese
+c_kartli,farming,1,1,
+c_hayk,city,4,8,Erivan
+c_lori,mine,1,2,Alaverdi copper
+c_anket,oil,15,24,Grozny oil
+c_cabardinia,mine,3,4,"Vladikavkaz, Sadon"
+c_samander,port,3,6,
+c_derbent,remote,-1,-1,
+c_shirvan,oil,22,21,Baku: half the world's oil in 1901
+c_talish,remote,-2,-2,
+c_suenik,mine,2,0,Zangezur copper
+c_aran,city,2,4,
+c_omsk,city,8,12,Omsk
+c_ob,city,7,15,"Novonikolaevsk, later Novosibirsk"
+c_tomsk,city,7,6,Tomsk
+c_barnaul,city,3,4,
+c_chelabinsk,city,6,10,Chelyabinsk
+c_kurgan,farming,3,3,Butter
+c_petropavl,farming,3,3,
+c_sorok,mine,3,11,Kolchugino coal
+c_torema,mine,-1,11,Kemerovo coal and coke
+c_kuzbas,mine,0,7,Kuznetsk; steel works being built
+c_krasnoyarsk,city,5,6,
+c_irkutsk,city,10,9,Irkutsk: gold and tea
+c_kada,mine,1,8,Cheremkhovo coal
+c_baigaluuls,port,-6,-8,Baikal
+c_ulan_ude,city,1,4,
+c_kotokel,remote,1,1,Trans-Siberian
+c_yenisei,port,2,2,
+c_BAL_jeongni,port,18,18,Vladivostok
+c_eman_boli,city,5,8,Khabarovsk
+c_BAL_solbin,city,2,3,
+c_BAL_anbyeon,mine,-10,-10,
+c_BAL_ningzhou,farming,-6,-6,
+c_BAL_supin,farming,-3,-3,
+c_eman_amgun,port,4,4,Nikolayevsk
+c_eman_murkonno,farming,3,3,
+c_kusunkotan,industry,0,9,Paper mills of Karafuto
+c_pogibi,oil,0,5,Okha oil
+c_karabas,mine,3,4,"Spassky copper, Karaganda coal"
+c_ulytau,mine,0,3,Karsakpay copper
+c_almaty,city,4,8,Verny
+c_semey,city,5,6,
+c_pavlodar,mine,1,2,Ekibastuz
+c_kainar,oil,0,4,Emba oil
+c_atyrau,port,4,5,Guryev
+c_chah,city,14,17,Tashkent
+c_nasaiya,farming,5,5,Kokand cotton
+c_ferghana,farming,4,4,Cotton
+c_samarkand,city,6,6,
+c_isfara,farming,-6,-7,
+c_bukhara,city,6,2,Bokhara; sacked in 1920
+c_merv,farming,4,3,Merv
+c_abivard,city,4,6,
+c_garabogazkol,port,4,5,Krasnovodsk
+c_nebit_dag,oil,5,6,Cheleken oil
+c_sighnaq,city,1,2,
+c_byzantion,great city,16,9,Constantinople: 1.0 million in 1901; no longer capital in 1929
+c_ionia,port,17,11,Smyrna; burnt in 1922
+c_prusa,industry,4,4,Brusa silk
+c_bithynia,industry,2,3,"Hereke, Anatolian railway"
+c_adrianopolis,city,3,0,
+c_brysis,farming,0,-2,
+c_abydos,farming,-1,-3,
+c_cilicia,farming,3,6,Adana cotton
+c_seleucia,port,2,3,
+c_lydia,farming,2,1,Manisa raisins
+c_trebizond,port,5,2,
+c_honorias,mine,3,5,Zonguldak coal
+c_galatia,city,1,9,"Angora, capital from 1923"
+c_phrygia,city,2,3,Eskişehir railway works
+c_lycaonia,city,1,2,
+c_kaisereia,city,1,2,
+c_theodosiopolis,city,2,0,
+c_vaspurakan,city,1,-1,
+c_hakkari,remote,-2,-2,
+c_mesopotamia,remote,-1,-1,
+c_beirut,port,13,14,Beirut
+c_tripoli,port,4,5,
+c_damascus,city,11,9,Damascus
+c_aleppo,city,11,10,Aleppo
+c_alexandretta,port,2,4,
+c_homs,city,1,2,
+c_hama,city,1,1,
+c_jaffa,port,6,12,Jaffa oranges and Tel Aviv
+c_jerusalem,city,6,6,Jerusalem
+c_acre,port,2,8,Haifa
+c_ghazza,farming,-3,-8,Front line of 1917
+c_baghdad,city,8,10,Bagdad
+c_basra,port,6,9,Basra dates
+c_kirkuk,oil,0,6,"Baba Gurgur, October 1927"
+c_mosul,city,3,2,
+c_karbala,city,4,3,Pilgrims
+c_kufa,city,4,3,Pilgrims
+c_hulwan,oil,0,3,Khanikin oil
+c_mecca,city,3,3,Mecca and Jeddah
+c_uwal,port,4,4,Bahrein pearls
+c_samman,port,3,3,Kuwait
+c_muscat,port,2,1,
+c_mandab,port,10,13,Aden coaling station
+c_sanaa,city,1,1,
+c_zabid,port,2,2,Hodeida
+c_hadramawt,city,1,2,Money from Java
+c_cairo,great city,13,16,Cairo
+c_alexandria,great city,14,15,Alexandria: cotton exchange
+c_al-gharbiya,farming,3,4,Cotton
+c_sharkiya,farming,1,1,
+c_damietta,port,3,5,"Port Said, Suez Canal"
+c_giza,city,3,5,Edge of Cairo
+c_aswan,farming,0,4,"Aswan dam 1902, sugar"
+c_qus,farming,0,2,Sugar
+c_fayyum,farming,1,1,
+c_qusayr,mine,0,2,Phosphate
+c_sinai,mine,0,1,
+c_alodia,city,5,7,Khartoum
+c_ushara,city,4,4,Omdurman
+c_gezira,farming,0,7,Gezira cotton from 1925
+c_suakin,port,2,7,Port Sudan from 1909
+c_atbara,city,0,3,Railway works
+c_tripolitana,port,5,7,Tripoli
+c_barqa,port,2,2,
+c_tunis,city,13,13,Tunis
+c_satfura,port,3,4,Bizerta
+c_sfax,mine,3,5,Phosphate and olives
+c_medjerda,mine,2,3,Iron ore
+c_west_qamuda,mine,2,7,Gafsa phosphate
+c_algier,port,16,18,Algiers
+c_orania,port,13,15,Oran
+c_annaba,port,7,10,Bona: ore and phosphate
+c_constantine,city,4,4,
+c_tabassa,mine,2,7,Ouenza iron
+c_bejaia,farming,-4,-5,Kabylia
+c_figuig,remote,0,1,
+c_tamasna,port,3,17,Casablanca
+c_gharb,city,2,6,Rabat
+c_fes,city,4,3,Fez
+c_marrakesh,city,3,3,
+c_tangiers,port,4,3,
+c_fazaz,mine,0,8,Khouribga phosphate from 1921
+c_asfi,port,2,3,
+c_wajda,farming,-1,3,
+c_melilla,war,0,2,Melilla iron ore
+c_taza,war,-1,-3,Rif war 1921-26
+c_kayor,port,5,11,Saint-Louis and Dakar
+c_saalum,farming,2,5,Groundnuts
+c_baol,farming,1,3,Groundnuts
+c_temne,port,1,4,Konakry
+c_dabou,port,2,4,
+c_sibi_mali,city,0,3,Bamako
+c_sanda,port,5,5,Freetown
+c_jame,port,2,3,Bathurst
+c_gola,port,3,3,Monrovia; Firestone 1926
+c_ewe,port,2,3,Lome
+c_wassa,mine,4,6,Tarkwa gold
+c_adanse,mine,4,6,Obuasi gold
+c_kwahu-akyem,farming,4,11,Accra; cocoa
+c_fante,port,3,5,Cape Coast; Takoradi 1928
+c_kumasi,farming,-2,7,Kumasi: cocoa
+c_begho,remote,-2,0,
+c_bonoso,remote,-2,2,
+c_ijebu,port,7,12,Lagos
+c_ibadan,farming,3,7,Cocoa
+c_igbo,mine,1,4,Enugu coal
+c_ijaw,port,2,6,Port Harcourt
+c_edo,port,2,3,
+c_ibibo,port,3,3,Calabar
+c_bauchi,mine,0,4,Jos tin
+c_kano,city,5,7,Kano groundnuts
+c_kaduna,city,0,3,
+c_showa,city,3,7,Addis Ababa
+c_harar,city,2,2,Coffee
+c_sitti,city,1,3,Dire Dawa railway
+c_innarya,farming,1,2,Coffee
+c_massawa,port,2,3,
+c_serae,city,2,5,Asmara
+c_tadjoura,port,2,4,Djibouti
+c_mogadishu,port,1,4,Banana estates
+c_berbera,port,1,1,
+c_zanzibar,farming,8,9,Cloves and trade
+c_pemba,farming,3,3,Cloves
+c_mombasa,port,4,10,Mombasa
+c_tanga,farming,2,6,Sisal
+c_kilimanjaro,farming,0,3,Coffee
+c_kirinyaga,city,1,9,Nairobi and the settler farms
+c_rayy,city,8,10,Teheran
+c_tabriz,city,7,4,Tabriz; Russian trade gone
+c_isfahan,city,5,4,Isfahan
+c_tus,city,6,6,Meshed
+c_gilan,port,3,4,Resht and Enzeli
+c_shiraz,city,2,2,
+c_mandestan,port,3,2,Bushire
+c_kirman,industry,3,3,Carpets
+c_hamadan,city,3,3,
+c_kermanshah,city,2,3,
+c_abbadan,oil,0,24,Abadan refinery
+c_tustar,oil,0,13,Masjid-i-Suleiman oilfield
+c_ahvaz,port,0,7,
+c_ramhurmuz,oil,0,3,
+c_yazd,city,2,1,
+c_kabul,city,3,5,
+c_rukhaj,city,2,2,
+c_herat,city,2,2,
+c_surparaka,great city,14,20,"Bombay: 0.8 million in 1901, 1.2 million in 1931; mills"
+c_khetaka,industry,10,15,Ahmedabad mills
+c_kondana,city,3,5,Poona
+c_debul,port,7,13,Karachi: wheat port
+c_navasarika,industry,4,4,Surat
+c_thalner,farming,2,2,Cotton
+c_burhanpur,farming,2,2,Cotton
+c_panaji,farming,-3,-4,
+c_daman,farming,0,1,
+c_vadodara,city,3,5,Baroda
+c_dvaraka,port,1,3,
+c_saptagrama,great city,17,20,"Calcutta: 1.1 million in 1901, capital until 1911; jute"
+c_vijayapura,mine,5,10,"Raniganj coal, Asansol"
+c_tamralipti,farming,2,3,
+c_suvarnagram,city,3,4,"Dacca, jute"
+c_bikrampur,farming,1,2,Jute
+c_samatata,port,3,5,Chittagong
+c_mithila,farming,0,0,
+c_magadha,city,2,2,Patna
+c_munda,industry,0,6,Jamshedpur: Tata steel from 1911
+c_rajrappa,mine,3,7,Jharia coal
+c_khijjingakota,mine,0,4,Iron ore for Tata
+c_kundina,farming,6,10,Digboi oil and tea
+c_charaideo,farming,4,5,Tea
+c_daramdin,farming,5,6,Darjeeling tea
+c_srihatta,farming,2,3,Tea
+c_kataka,farming,1,1,
+c_kanyakubja,industry,9,12,Cawnpore mills and leather
+c_lakhnau,city,5,5,Lucknow
+c_prayaga,city,3,3,
+c_varanasi,city,3,3,
+c_mathura,city,3,3,Agra
+c_hastinapura,farming,3,4,Meerut canals
+c_delhi,city,8,15,Delhi; capital from 1911
+c_lahur,city,8,10,Lahore
+c_trigarta,city,3,4,Amritsar and Jullundur
+c_shorkot,farming,3,6,Lyallpur canal colony
+c_dipalpur,farming,-2,5,Canal colony of 1914
+c_bhera,farming,0,4,Canal colony
+c_multan,farming,1,3,
+c_udabhanda,city,2,4,"Rawalpindi, Attock oil"
+c_sakala,industry,1,2,Sialkot
+c_purushapura,city,3,4,Peshawar
+c_sibi,city,1,3,Quetta
+c_canda,industry,6,8,Nagpur: Empress mill
+c_acalapura,farming,4,3,Berar cotton
+c_vatsagulma,farming,3,3,Berar cotton
+c_tripuri,city,2,3,Jubbulpore
+c_kiranapura,mine,0,3,Manganese
+c_gwalior,city,2,3,
+c_dhara,industry,3,6,Indore mills
+c_vairata,city,2,3,Jaipur
+c_ajayameru,city,2,3,
+c_racakonda,city,6,8,Hyderabad: 0.45 million
+c_kambampet,mine,1,2,Singareni coal
+c_kanchipuram,great city,12,13,Madras
+c_kongu,industry,2,6,Coimbatore
+c_madurai,industry,4,6,
+c_uraiyur,city,3,4,
+c_cholamandalam,farming,3,3,Rice
+c_eranad,port,2,2,Calicut
+c_srirangapatna,city,5,8,Bangalore
+c_muluvagil,mine,9,7,Kolar gold
+c_talakad,city,2,4,
+c_kerala,port,3,5,Cochin
+c_venadu,farming,1,2,
+c_vizagipatam,port,1,3,
+c_mosala,farming,1,2,Godavari delta
+c_vengipura,farming,1,2,Kistna delta
+c_dakhina_desa,port,11,13,Colombo
+c_kandy,farming,7,9,Tea
+c_trincomalee,port,2,1,
+c_dagon,port,12,17,Rangoon
+c_magwe,oil,5,12,Yenangyaung oil
+c_pagan,oil,1,4,Chauk oil
+c_madaya,mine,2,2,Rubies
+c_thaton,port,4,3,Moulmein teak
+c_ava,city,5,4,Mandalay
+c_vaisali,port,2,2,Akyab rice
+c_THAI_tenasserim,mine,-3,-2,
+c_thanbyuzayat,mine,-2,1,Tavoy tungsten
+c_hsenwi,mine,0,4,Bawdwin lead and silver
+c_kathmandu,city,3,3,
+c_MAL_gangganegara,mine,13,21,Kinta and Klang tin and rubber
+c_MAL_gelanggi,farming,-1,7,Johore rubber
+c_MAL_johor,port,18,26,Singapore
+c_MAL_kedah,farming,2,4,
+c_BOR_brunei,oil,0,2,Seria oil struck in April 1929
+c_BOR_santubong,farming,2,3,
+c_BOR_kudat,farming,1,2,Tobacco
+c_nakhon_pathom,great city,10,12,Bangkok: rice mills
+c_THAI_takua_pa,mine,6,7,Phuket tin
+c_baigaur,port,12,16,Saigon and Cholon
+c_ca_mau,farming,2,5,Rice
+c_binh_long,farming,-3,5,Rubber
+c_thang_long,city,7,8,Hanoi
+c_long_hung,port,7,12,Haiphong; Hongay coal
+c_nam_dinh,farming,1,0,
+c_simhapura,city,2,2,Hue
+c_angkor_borey,city,3,6,Pnom-Penh
+c_JAV_sunda,port,11,13,Batavia
+c_JAV_janggala,port,10,14,Soerabaja: sugar and dockyard
+c_JAV_kalingga,port,7,8,Semarang
+c_JAV_cimanuk,farming,3,8,Bandoeng: tea and quinine
+c_JAV_galuh,farming,2,2,Sugar
+c_JAV_mataram,farming,2,3,Sugar
+c_JAV_lumajang,farming,3,5,Sugar and coffee
+c_JAV_madura,farming,-3,-4,
+c_SUM_perlak,farming,8,16,"Deli tobacco, rubber, Pangkalan Brandan oil"
+c_SUM_palembang,oil,3,12,Pladjoe refinery
+c_SUM_bangka-belitung,mine,6,7,Tin
+c_SUM_minangkabau,mine,3,3,"Ombilin coal, cement at Padang"
+c_SUM_lampung,farming,0,2,Pepper
+c_SUM_lambri,war,-1,0,Atjeh war to 1904
+c_BOR_tabalung,oil,2,16,Balikpapan refinery
+c_BOR_menjelutung,oil,0,11,Tarakan oil
+c_BOR_martapura,oil,2,8,Sanga-Sanga oil
+c_BOR_banjar,port,3,3,
+c_BOR_sambas,port,2,3,
+c_SuMa_siang,port,5,7,Macassar
+c_SuMa_wenang,farming,3,4,Copra
+c_IDO_bali,farming,2,3,
+c_SUM_lingga,mine,2,4,"Bintan tin and bauxite, Pladjoe trade"
+c_PHI_tondo,great city,11,14,Manila
+c_PHI_panay,farming,4,5,Iloilo sugar
+c_PHI_buglas,farming,4,7,Negros sugar
+c_PHI_bool_and_cebu,port,3,5,Cebu
+c_PHI_ibalong,farming,1,1,Hemp
+c_PHI_mandaya,farming,1,7,Davao hemp
+c_PHI_igorot,mine,0,5,Baguio gold
+c_xiuzhou,great city,21,37,"Shanghai: 0.9 million in 1901, 3 million in 1929; half the mills of China"
+c_changzhou,industry,3,12,Wusih mills
+c_suzhou_2,city,6,6,Soochow
+c_jiangning,city,4,9,"Nanking, capital from 1928"
+c_hangzhou,city,5,7,Hangchow silk
+c_huzhou,farming,3,3,Silk
+c_mingzhou_1,port,5,5,Ningpo
+c_taizhou_1,industry,1,6,Nantung mills
+c_runzhou,port,4,3,Chinkiang
+c_xuzhou_1,mine,0,3,Railway junction
+c_yangzhou,city,1,0,
+c_guangzhou_1,great city,13,16,Canton; Hong Kong lies beside it
+c_xinzhou_1,city,3,4,Money from overseas
+c_chaozhou,port,4,5,Swatow
+c_dongguan,city,4,7,Next to Hong Kong
+c_yazhou,port,2,3,Hoihow
+c_fuzhou_1,port,7,7,Foochow tea
+c_quanzhou,port,5,7,Amoy
+c_wenzhou_2,port,1,1,
+c_hanyang,great city,13,18,Hankow and Hanyang ironworks
+c_ezhou,industry,8,12,Wuchang mills
+c_qizhou_1,mine,1,5,Tayeh ore
+c_jiangling,port,2,3,Shasi
+c_xiazhou_1,port,2,3,Ichang
+c_xuanzhou,port,2,3,Wuhu rice
+c_yunyang,port,3,4,Kiukiang
+c_hongzhou,city,2,3,Nanchang
+c_yuanzhou,mine,2,6,Pingsiang coal
+c_raozhou,industry,3,2,Kingtehchen porcelain
+c_tanzhou,city,3,5,Changsha
+c_yuzhou_2,port,6,7,Chungking
+c_chengdu,city,5,4,Chengtu
+c_rongzhou,mine,5,5,Tzeliutsing salt wells
+c_muze,mine,3,6,Kotchiu tin
+c_shanchan,city,1,6,Yunnanfu railway from 1910
+c_wuzhou_1,port,3,4,Wuchow
+c_jizhou_1,great city,11,22,Tientsin
+c_youzhou,great city,12,14,Peking
+c_pinzhou,mine,6,17,"Kaiping coal, Tangshan"
+c_lnj_liaoxi,port,2,4,Chinwangtao
+c_mozhou,city,2,1,
+c_zhenzhou,mine,0,7,"Shihkiachwang, Tsingsing coal"
+c_xingzhou,mine,0,2,
+c_laizhou,port,5,18,Tsingtao
+c_dengzhou,port,4,5,Chefoo
+c_qizhou,city,2,6,Tsinan
+c_weizhou_4,industry,1,3,
+c_zichuan,mine,2,7,Poshan coal
+c_zhengzhou,city,0,4,"Railway junction, mills"
+c_weizhou_1,mine,1,5,Tsiaotso coal
+c_xiangzhou,industry,0,3,Mill at Changte
+c_henan,war,0,-1,
+c_taiyuan,industry,1,5,Taiyuan arsenal
+c_datong_2,mine,0,3,
+c_pingyang,farming,1,0,
+c_jingzhao,city,3,1,"Sian; siege of 1926, famine of 1929"
+c_lanzhou_1,city,2,1,Famine of 1929
+c_huizhou,war,0,-2,"Earthquake 1920, famine 1929"
+c_yongxing,city,2,3,Kalgan
+c_LIAO_shenyang,city,7,19,"Mukden arsenal, Anshan steel, port of Newchwang"
+c_LIAO_guidezhou,mine,1,22,Fushun colliery
+c_LIAO_diezhou,port,2,8,Antung
+c_LIAO_yinzhou,farming,1,3,
+c_LIAO_jinzhou,city,1,2,Chinchow
+c_LIAO_zhenzhou,port,11,18,Dairen and Port Arthur
+c_BAL_changchun,city,2,10,Changchun
+c_BAL_sokju,city,3,5,Kirin
+c_BAL_makhil,city,7,23,Harbin
+c_SW_jiqin_hari,city,1,3,Tsitsihar
+c_SW_hulunbuir,farming,1,3,
+c_BAL_east_hyeondeok,farming,1,4,
+c_ulaanbaatar,city,2,4,Urga
+c_arzhan,city,0,1,
+c_beshbalik,city,2,3,Urumchi
+c_kashgar,city,2,2,
+c_ghulja,city,2,2,
+c_lhasa,city,2,2,
+c_sumdo,remote,-4,-4,Uninhabited
+c_thaldat,remote,-4,-4,Uninhabited
+c_memar,remote,-3,-3,Uninhabited
+c_hohaseco,remote,-3,-3,Uninhabited
+c_musashi,great city,17,22,"Tokyo: 1.4 million in 1901, 5 million with suburbs in 1929"
+c_sagami,port,14,19,Yokohama and Kawasaki; rebuilt after 1923
+c_settsu,great industry,18,24,Osaka: the Manchester of the East
+c_harima,port,12,17,Kobe and Himeji
+c_kawachi,industry,5,10,Sakai
+c_yamashiro,city,13,13,Kyoto
+c_owari,great industry,13,20,Nagoya
+c_mikawa,industry,3,5,Toyohashi silk
+c_omi,industry,0,2,
+c_buzen,great industry,10,22,"Yawata steel (1901), Moji, Kokura"
+c_chikuzen,mine,8,13,"Chikuho coal, Fukuoka"
+c_chikugo,mine,7,9,Miike coal
+c_hizen,port,10,9,Nagasaki yard and Sasebo
+c_shinano,industry,4,7,Suwa silk
+c_kozuke,industry,4,5,Tomioka silk
+c_shimotsuke,mine,4,4,Ashio copper
+c_echizen,industry,3,3,Fukui silk
+c_totomi,industry,2,7,"Hamamatsu: Suzuki, Yamaha"
+c_suruga,farming,2,4,Tea
+c_izu,remote,-5,-6,
+c_mino,industry,1,3,
+c_hida,remote,-6,-9,
+c_aki,industry,6,10,Hiroshima and Kure
+c_bingo,industry,1,3,
+c_bitchu,industry,4,7,Kurashiki rayon
+c_bizen,city,3,5,Okayama
+c_iyo,mine,4,7,Besshi copper
+c_nagato,port,6,8,Shimonoseki
+c_suo,industry,0,4,Ube coal
+c_sanuki,port,2,2,
+c_ise,industry,3,5,Yokkaichi
+c_kii,industry,2,5,Wakayama flannel
+c_awaji,farming,-3,-4,
+c_yamato,farming,0,0,
+c_kaga,city,5,6,Kanazawa silk
+c_etchu,industry,3,8,Toyama medicines and water power
+c_echigo,oil,4,7,Niigata oil
+c_korehari,city,4,5,Sendai
+c_iwaki,mine,2,4,Joban coal
+c_isawa,mine,-1,2,Kamaishi iron
+c_nushiro,mine,2,3,Kosaka copper
+c_satsuma,city,3,3,Kagoshima
+c_higo,city,2,4,Kumamoto
+c_hyuga,industry,-2,2,Nobeoka nitrogen
+c_oki,remote,-7,-10,
+c_tsushima,remote,-5,-8,
+c_amami,remote,-6,-9,
+c_ucinaa,farming,-6,-9,Okinawa
+c_shimosa,city,2,5,Chiba
+c_hitachi,mine,1,6,Hitachi copper and engines
+c_uskes,port,7,6,Hakodate
+c_iskar,city,2,7,Sapporo
+c_ioci,port,5,8,Otaru
+c_sum,industry,1,9,Muroran steel
+c_chupka,remote,-9,-15,Kuriles
+c_soya,remote,-5,-6,
+c_menas,farming,-4,-3,
+c_simenas,port,-2,0,
+c_hoanya,city,4,12,Taihoku and Keelung
+c_siraya,farming,3,10,Sugar
+c_yangju,city,7,16,Seoul
+c_dangseong,port,3,6,Chemulpo
+c_ulju,port,6,14,Fusan
+c_seogyeong,mine,4,11,"Pyeng-yang coal, Chinnampo"
+c_hwangju,industry,0,6,Kenjiho iron from 1918
+c_BAL_namhae,industry,0,11,Konan nitrogen works from 1927
+c_deungju,port,3,7,Gensan
+c_uiju,port,1,7,Shingishu paper
+c_naju,port,2,5,Mokpo cotton
+c_guemju,port,2,4,
+c_ilseon,city,1,5,Taiku
+c_taeju,mine,2,2,Unsan gold
+c_jeonju,farming,1,4,"Rice for export, Kunsan"
+c_ulleong,remote,-6,-8,
+c_tamna,remote,-4,-6,Quelpart
+c_BAL_southyongwon,port,0,5,Seishin

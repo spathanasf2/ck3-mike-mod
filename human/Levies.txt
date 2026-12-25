@@ -1,0 +1,273 @@
+﻿THE WARS OF THE 20TH CENTURY
+Levies in an industrial age: how they work, what the new economy does to
+them, and ten decisions to take
+
+For both designers. Version 0.2.0 adds no new levy system. This paper says
+how one could look and what the game does until you decide. "Measured" means
+read from saved games of our own test runs. "Estimate" means calculated from
+the map and the rules. Figures are rounded.
+
+IN SHORT
+
+- The great powers have enough men. Their rulers do not get them. Germany's
+  land holds about 120,000 levies and the Kaiser can call about 7,000.
+- More levies in every castle would lift everybody alike and keep the wrong
+  order. What matters is who may call the men, how good they are and what
+  they cost.
+- 0.2.0 leaves the levy rules alone, but it changes money, prices, supply
+  and the number of regiments a lord may own. Armies will still change.
+- Decisions 1 to 3 shape all the others. Decision 4 is the one that 0.2.0
+  makes urgent, and it can be taken on its own.
+
+
+HOW LEVIES WORK NOW
+
+1. Holdings give men. A first-level castle gives 125, a city 75, a temple
+   55, a fourth-level castle 425. Low control, angry people, debt and too
+   many holdings cut that. The world has about 1.9 million levies on paper
+   and 1.6 million after the cuts (measured).
+2. Every lord passes a share upwards and no longer has those men himself.
+   Feudal vassals pass 25 in 100, cities 10. Clan vassals pass between
+   nothing and half, depending on their tax collector.
+3. At rest levies cost nothing. Raised, 100 men cost 0.3 gold a month.
+4. Losses come back at 3 in 100 a month, a little faster with some
+   innovations, and only while the men are at home. An empty levy needs two
+   to three years of peace. In a long war there are no replacements.
+5. Levies are the weakest soldiers. Regiments of men-at-arms are bought, and
+   paid at rest too. Rank and innovations say how many a lord may own, his
+   income how many he really has. Germany had 100 such men in January 1902.
+6. Popular risings take their men from the buildings of the county. Nothing
+   we give to rulers makes them bigger.
+
+
+WHY SOME HAVE TOO FEW AND OTHERS TOO MANY
+
+Most German land lies two steps below the Kaiser: his princes and governors,
+then their counts. A quarter of a quarter is 6 men in 100. Russia and
+Austria-Hungary are built the same way. Clan vassals can pass on more, so
+the Sultan calls more men than any other ruler.
+
+  1901               Men in     Ruler's army    Real peace     Real men for
+                     the land   Jan. 1902 *     army           one of ours
+  Britain            308,000    14,200-15,800   399,000 **     25-28
+  France             168,000     7,700-10,300   602,000        59-78
+  Germany            120,000     6,600-7,700    600,000        78-90
+  Russia             142,000     6,800-8,100    896,000        111-133
+  Austria-Hungary     98,000     5,600-6,600    325,000        49-58
+  Italy               72,000     5,000-5,600    221,000        39-45
+  Ottoman Empire     157,000    18,500-27,500   210,000 ***    7-12
+  Japan               52,000     4,600-5,600    145,000 ***    26-31
+  China              365,000    11,500-13,500   300,000        22-26
+  Persia              54,000     6,300-9,500     24,500        3-4
+
+  * measured   ** with the Indian Army   *** weak source
+
+Persia stands level with Germany, and in income too, see Economy.txt. One of
+our soldiers means three Persians
+or 130 Russians. Population, conscription and industry play no part.
+
+
+WHAT FIVE OR TEN TIMES THE MONEY DOES IF NOTHING ELSE CHANGES
+
+  Germany 1901                        Today        Income x5    Income x10
+  Income a month, gold                12-14        62-69        124-137
+  All levies raised, cost in incomes  1.6          0.33         0.17
+  All regiments it may own today,
+    at rest, cost in incomes          3.4          0.7          0.34
+  One hired company, price in months
+    of income (estimate)              31           6            3
+
+- War no longer ends for want of money. Today it does: with every levy
+  raised, most great powers spend 1.2 to 1.9 times their income.
+- Regiments follow the money from the first day, because every ruler starts
+  with what 20 to 35 in 100 of his income can feed. Full regiments would
+  make Germany three times as strong without one new army rule.
+- The same holds for every count. Some 2,400 lords own about 400,000 private
+  soldiers today, 150 to 170 each. With five times the money vassals outgrow
+  their rulers, and revolts and civil wars get worse. This is the greatest
+  danger in the whole change.
+- About 760,000 men are for hire, half as many as all levies together. They
+  become the cheapest army in the world.
+- The order of the powers stays wrong.
+
+
+WHAT 0.2.0 CHANGES WITHOUT TOUCHING THE LEVY RULES
+
+- War gets dearer with each new era. Economy.txt has the prices. They are
+  set for armies of today's size.
+- Every culture now knows the medieval innovations, which add regiments and
+  make them larger. 0.2.0 therefore takes two regiments from every rank, so
+  their number stays about the same. They may still grow larger: an emperor
+  of British or German culture may own 11,900 foot in regiments instead of
+  5,600, and a count 6,800 instead of 3,200. For the whole world that is some
+  13 million men instead of 7 to 9 (estimate). Upkeep holds back the rest,
+  see Economy.txt.
+- Prosperity feeds armies. At 0 a barony feeds 2,000 men, at 50 it feeds
+  9,500. Industrial land can carry large armies, colonies still cannot.
+- The new military innovations give no extra men. National Conscription
+  fills the ranks faster and makes levies cheaper. Rifled Arms and Trench
+  Warfare make them slightly better.
+
+
+HOW A LEVY SYSTEM COULD FIT THE NEW AGE
+
+1. The state takes its share. This is conscription, and here lies the real
+   difference between Germany and Persia. Let one of our soldiers stand for
+   20 real men. The table shows how many each ruler then needs in peace, and
+   what he gets if every lord in the chain passes on the same share
+   (estimate, with good control).
+
+     1901               Needed    At 25     At 35     At 50 in 100
+     Germany            30,000     8,700    15,000    29,000
+     Russia             44,800     9,000    16,000    31,500
+     France             30,100    14,000    23,200    42,400
+     Austria-Hungary    16,300     6,700    11,500    22,000
+     Italy              11,000     9,700    14,800    24,200
+     Japan               7,300     6,900    10,600    17,300
+     Britain, India     20,000    21,600    35,500    65,800
+     China              15,000    17,100    33,300    71,200
+     Persia              1,200     5,800     9,000    15,400
+
+   Today's quarter is already right for Britain, Italy, Japan and China, and
+   in 1929 for Germany (needs 5,000, gets 4,800). The conscript empires need
+   about half, Persia a tenth or less. So a conscription law alone puts the
+   powers close to their real order, without one extra soldier on the map.
+2. Better men, not more. Rifles, trenches and schooling raise what each levy
+   is worth. That costs no speed and strains no supply.
+3. Reserves in war. The conscript states of 1901 grew four to nine times
+   when they mobilised, Britain hardly at all. At 1 to 20 Germany's war army
+   is 161,000 men and France's 160,000, roughly every levy in their land. So
+   mobilising means calling the men who are already there, for a time and at
+   a price.
+4. Regiments from factories. Artillery, machine guns and tanks belong to
+   states that can make them. The game already ties its hand-gunners to
+   powder mills.
+5. Supply. Prosperity feeds armies at home, railways and lorries further out.
+
+
+TEN DECISIONS, IN THE ORDER TO TAKE THEM
+
+DECISION NEEDED 1. How many real men is one soldier, and is it the same in
+1901 and 1929?
+  Recommended: 1 to 20 at both starts, with better troops in 1929 and not
+  ten times as many. Peace armies in Europe had not clearly grown by then,
+  and Germany's had fallen to a sixth.
+  1 to 10 doubles every army and strains supply. 1 to 80 is Germany today
+  and leaves Serbia a few hundred men. Ten times the levies in 1929 means
+  1,400 to 2,000 armies on the map in a busy year instead of about 440,
+  except where supply grows as much (estimate).
+  Until then: one soldier means 3 men in Persia and 130 in Russia.
+
+DECISION NEEDED 2. What makes a state's army grow: a larger share for the
+ruler, better soldiers, or more men in every holding?
+  Recommended: the share first, quality second, more men only where
+  something is still missing.
+  A larger share takes from the vassals what it gives the ruler, so private
+  wars and revolts of lords shrink. Quality keeps the numbers on screen low.
+  More men per holding is quick to make but keeps today's wrong order, and
+  if it is done in the buildings the risings grow too.
+  Until then: shares as in the base game.
+
+DECISION NEEDED 3. The conscription law. Which steps, who decides, who
+starts where, and do the clan states follow it?
+  Recommended: one law of the sovereign that counts at every step of the
+  chain. Four steps: no national army (10 in 100), small standing army (25),
+  selective service (35), universal service (50). The last two need National
+  Conscription. Clan states get the same steps.
+    1901: universal in Germany, France and Russia. Selective in Austria-
+    Hungary, Italy and Japan. Small army in Britain, China and the Ottoman
+    Empire. None in Persia.
+    1929: universal in the Soviet Union and Poland. Selective in France,
+    Italy, Japan and Turkey. Small army in Britain, Germany and China.
+  If the law reaches only the sovereign's own vassals, universal service
+  doubles his army at most: nearly enough for France, far too little for
+  Germany. If the clan states keep their rule, the Sultan stays the
+  strongest of all. In Britain such a law belongs before Parliament, so
+  settle it after 0.2.1.
+  Until then: 25 in 100, in clan states anything from nothing to half.
+
+DECISION NEEDED 4. May lords below the sovereign keep regiments of their own?
+  Recommended: no, once their culture is industrial. The sovereign may own
+  more instead.
+  If they may, more money arms every county. One small regiment each, as a
+  household guard, is the middle way. With none, whoever plays a count loses
+  a toy and small private wars nearly end.
+  Until then: a count may own four regiments with up to 6,800 foot, if he
+  can pay them. The computer spends a quarter of a lord's income on them.
+
+DECISION NEEDED 5. Reserves and mobilisation?
+  Recommended: a decision in wartime that calls the reserves for a fixed
+  time. It needs National Conscription, works faster with a General Staff
+  and costs opinion, control and income. The Treaty of Versailles forbids it
+  to Germany in 1929. First test whether men called in the middle of a war
+  arrive at once.
+  Without reserves Germany never has its three million. Armies created from
+  nothing are exact, but nobody replaces their losses.
+  Until then: a beaten army needs about two years of peace to recover.
+
+DECISION NEEDED 6. How long may a great power afford a full war?
+  Recommended: two to four years, until its savings are gone. That means all
+  levies raised cost 1.0 to 1.3 times the monthly income (estimate).
+  This price is per man, so it hangs on decision 3. With universal service
+  29,000 German levies cost 1.3 times the new income at TODAY'S price. At
+  twice that price they cost 2.7 times, at three times 4. So when the law
+  brings more men, the higher price of the eras has to come off the levies
+  again. Mobilised reserves must be cheaper still, about a quarter of
+  today's price, or a mobilised state is bankrupt within months.
+  Until then: the era prices of 0.2.0, which suit small armies only.
+
+DECISION NEEDED 7. Hired companies?
+  Recommended: closed to industrial cultures, open elsewhere, above all in
+  China.
+  If they stay for everyone, their price must follow income. Smaller
+  companies would be smaller for the warlords too.
+  Until then: an emperor may hire three or more, at the price of his era.
+
+DECISION NEEDED 8. New regiments, and what becomes of the knights?
+  Recommended: five kinds, built on the old ones: rifles, machine guns,
+  field artillery, tanks and aircraft. Artillery needs an arsenal, tanks and
+  aircraft a factory. Let the knights fade and call them officers.
+  Wholly new kinds are cleaner but untested. Each kind needs an icon and two
+  pictures, and the map shows medieval soldiers until somebody makes models.
+  Until then: medieval regiments with bonuses from the new innovations.
+
+DECISION NEEDED 9. What do colonies give?
+  Recommended: the small-army share, and an Indian Army that Britain
+  recruits through its Indian vassals.
+  Today about six in ten of Britain's levies come from overseas. In 1901 it
+  was one in three. If colonies give nothing, Britain is left with about
+  7,600 men. If home and colonies all come under universal service, it calls
+  66,000, more than any other power (both estimates).
+  Until then: colonies pass on a quarter like everybody else.
+
+DECISION NEEDED 10. Supply, garrisons and sieges?
+  Recommended: run the first long test with prosperity in place, then change
+  only what is missing. Garrisons should grow with the armies, but no more
+  than small states can bear.
+  If garrisons stay, 30,000 men take a strong town twice as fast as 7,000 do
+  now, and a mobilised army takes it in two months. If they grow, small
+  states suffer: 1,100 men already cannot besiege some 480 of the world's
+  7,100 holdings. Popular risings would grow with them.
+  Until then: sieges as in the base game, supply as prosperity gives it.
+
+
+SETTLED ALREADY: POPULAR RISINGS
+
+They stay as strong and as frequent as they are. Of the recommended answers
+only larger garrisons could make them stronger. But a stronger ruler could
+make some of them rarer. Rebels of another people or faith wait until they
+have about 80 in 100 of his strength, and so do plotting lords. Whoever
+builds the levy system must correct for that. Peasant risings do not make
+this comparison.
+
+
+WHAT ONLY THE RUNNING GAME CAN TELL
+
+- Does a law of the sovereign reach every step of the chain? (decision 3)
+- What becomes of regiments a lord owns when he may own none? (decision 4)
+- Do men called in the middle of a war arrive at once? (decision 5)
+- How fast does the game run with larger armies, and do six-digit numbers
+  fit the windows? (decision 1)
+
+The files, rules and tests behind this paper are listed for the programmer
+in data/industry/levies_hooks.md of the project.

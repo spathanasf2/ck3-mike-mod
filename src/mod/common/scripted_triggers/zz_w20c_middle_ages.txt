@@ -1,0 +1,42 @@
+﻿# Rules of CK3 1.21.2 that would let the Middle Ages back in. Run python -m tools.period --game PATH
+# after a CK3 update: it says which of the originals have changed.
+
+# No pope, caliph or other head of a faith calls a great holy war: no kingdom is a valid target, no
+# faith may declare one for its own lord, and no new faith learns to call them.
+valid_ghw_target_trigger = {
+	exists = $FAITH$
+	always = no
+}
+suitable_faith_for_directed_ghw_trigger = { always = no }
+suitable_faith_for_any_ghw_trigger = { always = no }
+
+# Cathars, Lollards and Hussites do not break out anew. Other quarrels within a faith stay possible.
+pam_heresy_c3_eligible_trigger = { always = no }
+
+# CK3's rule for who needs a coronation, with the elected and appointed heads of state left out.
+# Without this every new president of France would start as an uncrowned king.
+coronation_trigger = {
+	has_ach_dlc_trigger = yes
+	is_landed = yes
+	highest_held_title_tier >= tier_kingdom
+	trigger_if = {
+		limit = { tgp_realm_has_ceremonial_liege_trigger = yes }
+		custom_tooltip = {
+			text = tgp_ceremonial_liege_coronation_trigger
+			tgp_has_ceremonial_liege_title_trigger = yes
+		}
+	}
+	trigger_if = {
+		limit = { government_has_mechanic = administrative }
+		is_independent_ruler = yes
+	}
+	trigger_else = {
+		NOR = {
+			government_has_flag = government_is_theocracy
+			government_has_flag = government_is_republic
+			government_has_flag = government_is_mercenary
+			government_has_flag = government_is_holy_order
+			government_has_flag = w20c_civil_office
+		}
+	}
+}

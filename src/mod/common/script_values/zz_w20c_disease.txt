@@ -1,0 +1,126 @@
+﻿# How often a large or a great epidemic breaks out. In CK3 the chance rises steeply with prosperity
+# and with the Late Medieval era: it was made for a poor world that slowly grows. In 1901 and 1929
+# every county is richer and every culture is past that era, and there would be sixty times as many
+# great epidemics as today. Here wealth no longer matters. The result is as many outbreaks as in
+# CK3's own 1178 start: a large one every two or three years, a great one about every twenty.
+# Small outbreaks, the spread, the length and the game rules are CK3's own.
+# The chance is in percent, for each province, each disease and each year.
+
+# Where an outbreak may begin: the terrain and the kind of settlement, with CK3's own steps
+w20c_outbreak_place_value = {
+	value = 0
+	if = {
+		limit = {
+			OR = {
+				terrain = hills
+				terrain = forest
+				terrain = desert
+				terrain = desert_mountains
+				terrain = mountains
+			}
+		}
+		add = outbreak_decrease_mult_low
+	}
+	else_if = {
+		limit = {
+			OR = {
+				terrain = jungle
+				terrain = taiga
+			}
+		}
+		add = outbreak_increase_mult_low
+	}
+	if = {
+		limit = { has_holding_type = city_holding }
+		add = outbreak_increase_mult_medium
+	}
+	else_if = {
+		limit = { has_holding = yes }
+		add = outbreak_increase_mult_low
+	}
+}
+
+outbreak_chance_major_mult_value = {
+	value = 0.45
+	# The player's setting for epidemics, with CK3's own steps and its relief for the easy levels
+	if = {
+		limit = {
+			has_game_rule = epidemic_frequency_normal
+			NOR = {
+				has_game_rule = easy_difficulty
+				has_game_rule = very_easy_difficulty
+			}
+		}
+		add = 0
+	}
+	else_if = {
+		limit = { has_game_rule = epidemic_frequency_often }
+		add = outbreak_increase_mult_low
+	}
+	else_if = {
+		limit = { has_game_rule = epidemic_frequency_very_often }
+		add = outbreak_increase_mult_medium
+	}
+	else_if = {
+		limit = { has_game_rule = epidemic_frequency_doomsday }
+		add = outbreak_increase_mult_high
+	}
+	else_if = {
+		limit = { OR = { has_game_rule = epidemic_frequency_rare has_game_rule = easy_difficulty } }
+		add = outbreak_decrease_mult_medium
+	}
+	else_if = {
+		limit = { OR = { has_game_rule = epidemic_frequency_very_rare has_game_rule = very_easy_difficulty } }
+		add = outbreak_decrease_mult_high
+	}
+	add = w20c_outbreak_place_value
+	if = {
+		limit = {
+			OR = {
+				has_holding_type = herder_holding
+				has_holding_type = nomad_holding
+			}
+		}
+		add = outbreak_decrease_mult_high
+	}
+	# Remote and empty country, as in CK3
+	if = {
+		limit = { county.prosperity_level < 10 }
+		multiply = 0.1
+	}
+	multiply = 0.4
+	min = 0.001
+}
+
+outbreak_chance_apocalyptic_mult_value = {
+	value = 0.2
+	# The player's setting for epidemics, with CK3's own steps
+	if = {
+		limit = { has_game_rule = epidemic_frequency_normal }
+		add = 0
+	}
+	else_if = {
+		limit = { has_game_rule = epidemic_frequency_often }
+		add = outbreak_increase_mult_low
+	}
+	else_if = {
+		limit = { has_game_rule = epidemic_frequency_very_often }
+		add = outbreak_increase_mult_medium
+	}
+	else_if = {
+		limit = { has_game_rule = epidemic_frequency_doomsday }
+		add = outbreak_increase_mult_high
+	}
+	else_if = {
+		limit = { has_game_rule = epidemic_frequency_rare }
+		add = outbreak_decrease_mult_medium
+	}
+	else_if = {
+		limit = { has_game_rule = epidemic_frequency_very_rare }
+		add = outbreak_decrease_mult_high
+	}
+	add = w20c_outbreak_place_value
+	# CK3 multiplies by 0.4. A quarter of that makes up for the era that every culture has left behind.
+	multiply = 0.1
+	min = 0.0005
+}

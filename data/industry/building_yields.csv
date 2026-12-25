@@ -1,0 +1,1025 @@
+kind,key,levies,taxes,chain
+building,zijinshan_mines_04,0,mining:3.5,
+building,zijinshan_mines_03,0,mining:3,
+building,zijinshan_mines_02,0,mining:2.5,
+building,zijinshan_mines_01,0,mining:2,
+building,zigong_mines_04,0,mining:1.75,
+building,zigong_mines_03,0,mining:1.5,
+building,zigong_mines_02,0,mining:1.25,
+building,zigong_mines_01,0,mining:1,
+building,xiuyan_mines_04,0,mining:3.5,
+building,xiuyan_mines_03,0,mining:3,
+building,xiuyan_mines_02,0,mining:2.5,
+building,xiuyan_mines_01,0,mining:2,
+building,wool_tannery_4,0,artisan:0.5,
+building,wool_tannery_2,0,artisan:0.2,
+building,wool_tannery_1,0,artisan:0.1,
+building,wool_resource_building_9,0,agricultural:0.9,
+building,wool_resource_building_8,0,agricultural:0.8,
+building,wool_resource_building_7,0,agricultural:0.7,
+building,wool_resource_building_6,0,agricultural:0.6,
+building,wool_resource_building_5,0,agricultural:0.5,
+building,wool_resource_building_4,0,agricultural:0.4,
+building,wool_resource_building_3,0,agricultural:0.3,
+building,wool_resource_building_2,0,agricultural:0.2,
+building,wool_resource_building_10,0,agricultural:1,
+building,wool_resource_building_1,0,agricultural:0.1,
+building,wool_cheesemaker_3,0,agricultural:0.3,
+building,wool_cheesemaker_2,0,agricultural:0.2,
+building,wine_resource_building_9,0,agricultural:0.9,
+building,wine_resource_building_8,0,agricultural:0.8,
+building,wine_resource_building_7,0,agricultural:0.7,
+building,wine_resource_building_6,0,agricultural:0.6,
+building,wine_resource_building_5,0,agricultural:0.5,
+building,wine_resource_building_4,0,agricultural:0.4,
+building,wine_resource_building_3,0,agricultural:0.3,
+building,wine_resource_building_2,0,agricultural:0.2,
+building,wine_resource_building_10,0,agricultural:1,
+building,wine_resource_building_1,0,agricultural:0.1,
+building,weavers_guild_3,0,artisan:0.75,
+building,weavers_guild_2,0,artisan:0.525,
+building,weavers_guild_1,0,artisan:0.3,
+building,weapon_armor_smith_3,0,mining:0.3,
+building,weapon_armor_smith_2,0,mining:0.2,
+building,warhorse_training_2,0,agricultural:0.2,
+building,warhorse_training_1,0,agricultural:0.1,
+building,walls_of_genoa_01,0,commerce:2,
+building,village_militia_1,40,,
+building,village_hunter_1,0,woodland:0.1,
+building,turda_mines_04,0,mining:1.75,
+building,turda_mines_03,0,mining:1.5,
+building,turda_mines_02,0,mining:1.25,
+building,turda_mines_01,0,mining:1,
+building,tsushima_mines_04,0,mining:3.5,
+building,tsushima_mines_03,0,mining:3,
+building,tsushima_mines_02,0,mining:2.5,
+building,tsushima_mines_01,0,mining:2,
+building,tribe_02,275,,
+building,tribe_01,175,,
+building,trappers_2,0,woodland:0.2,
+building,trappers_1,0,woodland:0.1,
+building,tower_of_hercules_01,0,commerce:1,
+building,tool_smith_3,0,mining:0.3,
+building,tool_smith_2,0,mining:0.2,
+building,theodosian_walls_01,500,civic:2,
+building,the_tower_of_london_01,0,civic:0.5,
+building,textiles_wool_building_3,0,agricultural:0.6,
+building,textiles_wool_building_2,0,agricultural:0.4,
+building,textiles_wool_building_1,0,agricultural:0.2,
+building,textiles_silk_building_3,0,agricultural:0.6,
+building,textiles_silk_building_2,0,agricultural:0.4,
+building,textiles_silk_building_1,0,agricultural:0.2,
+building,textiles_flax_building_2,0,agricultural:0.4,
+building,textiles_cotton_building_3,0,agricultural:0.6,
+building,textiles_cotton_building_2,0,agricultural:0.4,
+building,temple_reliquary_2,0,religious:0.1,
+building,temple_hostels_2,0,religious:0.1,
+building,temple_citadel_04,425,religious:0.4,
+building,temple_citadel_03,325,religious:0.3,
+building,temple_citadel_02,225,religious:0.2,
+building,temple_citadel_01,125,religious:0.1,
+building,temple_04,145,religious:0.4,
+building,temple_03,115,religious:0.3,
+building,temple_02,85,religious:0.2,
+building,temple_01,55,religious:0.1,
+building,tea_resource_building_9,0,agricultural:0.9,
+building,tea_resource_building_8,0,agricultural:0.8,
+building,tea_resource_building_7,0,agricultural:0.7,
+building,tea_resource_building_6,0,agricultural:0.6,
+building,tea_resource_building_5,0,agricultural:0.5,
+building,tea_resource_building_4,0,agricultural:0.4,
+building,tea_resource_building_3,0,agricultural:0.3,
+building,tea_resource_building_2,0,agricultural:0.2,
+building,tea_resource_building_10,0,agricultural:1,
+building,tea_resource_building_1,0,agricultural:0.1,
+building,tea_gardens_2,0,agricultural:0.2,
+building,tea_gardens_1,0,agricultural:0.1,
+building,tea_charcoal_burners_2,0,woodland:0.2,
+building,tea_charcoal_burners_1,0,woodland:0.1,
+building,taghaza_mines_04,0,mining:1.75,
+building,taghaza_mines_03,0,mining:1.5,
+building,taghaza_mines_02,0,mining:1.25,
+building,taghaza_mines_01,0,mining:1,
+building,tada_mines_04,0,mining:1.75,
+building,tada_mines_03,0,mining:0.75,
+building,tada_mines_02,0,mining:0.625,
+building,tada_mines_01,0,mining:0.5,
+building,swahili_port_zanzibar,0,commerce:1.5 maritime:0.5,
+building,swahili_port_pemba,0,commerce:2 maritime:1,
+building,swahili_port_pate,0,commerce:2 maritime:1,
+building,swahili_port_mombasa,0,commerce:1.5 maritime:0.5,
+building,swahili_port_lamu,0,commerce:1.5 maritime:0.5,
+building,suvarnadvipa_mines_04,0,mining:3.5,
+building,suvarnadvipa_mines_03,0,mining:3,
+building,suvarnadvipa_mines_02,0,mining:2.5,
+building,suvarnadvipa_mines_01,0,mining:2,
+building,sugar_resource_building_9,0,agricultural:1.8,
+building,sugar_resource_building_8,0,agricultural:1.6,
+building,sugar_resource_building_7,0,agricultural:1.4,
+building,sugar_resource_building_6,0,agricultural:1.2,
+building,sugar_resource_building_5,0,agricultural:1,
+building,sugar_resource_building_4,0,agricultural:0.8,
+building,sugar_resource_building_3,0,agricultural:0.6,
+building,sugar_resource_building_2,0,agricultural:0.4,
+building,sugar_resource_building_10,0,agricultural:2,
+building,sugar_resource_building_1,0,agricultural:0.2,
+building,sugar_distillery_2,0,artisan:0.2,
+building,stone_statue_workshop_2,0,mining:0.2,
+building,stone_resource_building_9,0,mining:0.9,
+building,stone_resource_building_8,0,mining:0.8,
+building,stone_resource_building_7,0,mining:0.7,
+building,stone_resource_building_6,0,mining:0.6,
+building,stone_resource_building_5,0,mining:0.5,
+building,stone_resource_building_4,0,mining:0.4,
+building,stone_resource_building_3,0,mining:0.3,
+building,stone_resource_building_2,0,mining:0.2,
+building,stone_resource_building_10,0,mining:1,
+building,stone_resource_building_1,0,mining:0.1,
+building,stone_masons_2,0,mining:0.2,
+building,stone_masons_1,0,mining:0.1,
+building,stone_cutters_2,0,mining:0.2,
+building,stone_cutters_1,0,mining:0.1,
+building,spices_resource_building_9,0,agricultural:1.8,
+building,spices_resource_building_8,0,agricultural:1.6,
+building,spices_resource_building_7,0,agricultural:1.4,
+building,spices_resource_building_6,0,agricultural:1.2,
+building,spices_resource_building_5,0,agricultural:1,
+building,spices_resource_building_4,0,agricultural:0.8,
+building,spices_resource_building_3,0,agricultural:0.6,
+building,spices_resource_building_2,0,agricultural:0.4,
+building,spices_resource_building_10,0,agricultural:2,
+building,spices_resource_building_1,0,agricultural:0.2,
+building,spice_gardens_2,0,agricultural:0.2,
+building,spice_gardens_1,0,agricultural:0.1,
+building,spice_apothecary_2,0,artisan:0.4,
+building,sorghum_stalk_builder_2,0,woodland:0.2,
+building,small_winery_2,0,agricultural:0.2,
+building,small_winery_1,0,agricultural:0.1,
+building,small_sugar_plantations_2,0,agricultural:0.2,
+building,small_sugar_plantations_1,0,agricultural:0.1,
+building,small_rice_paddies_2,0,agricultural:0.2,
+building,small_rice_paddies_1,0,agricultural:0.1,
+building,silk_resource_building_9,0,agricultural:1.8,
+building,silk_resource_building_8,0,agricultural:1.6,
+building,silk_resource_building_7,0,agricultural:1.4,
+building,silk_resource_building_6,0,agricultural:1.2,
+building,silk_resource_building_5,0,agricultural:1,
+building,silk_resource_building_4,0,agricultural:0.8,
+building,silk_resource_building_3,0,agricultural:0.6,
+building,silk_resource_building_2,0,agricultural:0.4,
+building,silk_resource_building_10,0,agricultural:2,
+building,silk_resource_building_1,0,agricultural:0.2,
+building,siderokausia_mines_04,0,mining:3.5,
+building,siderokausia_mines_03,0,mining:3,
+building,siderokausia_mines_02,0,mining:2.5,
+building,siderokausia_mines_01,0,mining:2,
+building,sheep_pastures_2,0,agricultural:0.2,
+building,sheep_pastures_1,0,agricultural:0.1,
+building,scriptorium_2,0,religious:0.4,
+building,sar_i_sang_mines_04,0,mining:1.75,
+building,sar_i_sang_mines_03,0,mining:1.5,
+building,sar_i_sang_mines_02,0,mining:1.25,
+building,sar_i_sang_mines_01,0,mining:1,
+building,salt_resource_building_9,0,mining:0.9,
+building,salt_resource_building_8,0,mining:0.8,
+building,salt_resource_building_7,0,mining:0.7,
+building,salt_resource_building_6,0,mining:0.6,
+building,salt_resource_building_5,0,mining:0.5,
+building,salt_resource_building_4,0,mining:0.4,
+building,salt_resource_building_3,0,mining:0.3,
+building,salt_resource_building_2,0,mining:0.2,
+building,salt_resource_building_10,0,mining:1,
+building,salt_resource_building_1,0,mining:0.1,
+building,salt_collectors_1,0,mining:0.1,
+building,saint_lazarus,0,religious:0.4,
+building,saddlers_1,0,artisan:0.1,
+building,sacristy_2,0,religious:0.4,
+building,sacred_elephant_compound_2,0,religious:0.2,
+building,sacred_elephant_compound_1,0,religious:0.1,
+building,royal_wardrobe_2,0,civic:0.2,
+building,royal_palace_library_2,0,civic:0.2,
+building,royal_mausoleum_2,0,civic:0.2,
+building,royal_knights_hall_3,0,civic:0.3,
+building,royal_inner_court_2,0,civic:0.2,
+building,royal_great_hall_3,0,civic:0.3,
+building,royal_great_hall_2,0,civic:0.2,
+building,royal_court_workshops_3,0,civic:0.3,
+building,royal_court_workshops_2,0,civic:0.2,
+building,royal_court_workshops_1,0,civic:0.1,
+building,royal_chapel_3,0,civic:0.3,
+building,royal_chapel_2,0,civic:0.2,
+building,roadside_inns_2,0,civic:0.4,
+building,roadside_inns_1,0,civic:0.2,
+building,rice_winery_2,0,agricultural:0.4,
+building,rice_resource_building_9,0,agricultural:0.9,
+building,rice_resource_building_8,0,agricultural:0.8,
+building,rice_resource_building_7,0,agricultural:0.7,
+building,rice_resource_building_6,0,agricultural:0.6,
+building,rice_resource_building_5,0,agricultural:0.5,
+building,rice_resource_building_4,0,agricultural:0.4,
+building,rice_resource_building_3,0,agricultural:0.3,
+building,rice_resource_building_2,0,agricultural:0.2,
+building,rice_resource_building_10,0,agricultural:1,
+building,rice_resource_building_1,0,agricultural:0.1,
+building,rice_bran_mill_3,0,agricultural:0.3,
+building,rice_bran_mill_2,0,agricultural:0.2,
+building,ratnapura_mines_04,0,mining:6,
+building,ratnapura_mines_03,0,mining:5,
+building,ratnapura_mines_02,0,mining:4,
+building,ratnapura_mines_01,0,mining:3,
+building,rammelsberg_mines_04,0,mining:6,
+building,rammelsberg_mines_03,0,mining:5,
+building,rammelsberg_mines_02,0,mining:4,
+building,rammelsberg_mines_01,0,mining:3,
+building,quilting_workshop_3,0,artisan:0.15,
+building,quanzhou_seaport_01,0,commerce:2,
+building,pit_mining_1,0,mining:0.1,
+building,phocaea_mines_04,0,mining:1.75,
+building,phocaea_mines_03,0,mining:1.5,
+building,phocaea_mines_02,0,mining:1.25,
+building,phocaea_mines_01,0,mining:1,
+building,phnom_dek_mines_04,0,mining:1.75,
+building,phnom_dek_mines_03,0,mining:1.5,
+building,phnom_dek_mines_02,0,mining:1.25,
+building,phnom_dek_mines_01,0,mining:1,
+building,pearl_fishery_2,0,maritime:0.2,
+building,pb_walls_04,85,,
+building,pb_walls_03,70,,
+building,pb_walls_02,55,,
+building,pb_walls_01,40,,
+building,pb_villages_04,85,,
+building,pb_villages_03,70,,
+building,pb_villages_02,55,,
+building,pb_villages_01,40,,
+building,pb_tribal_military_04,280,,
+building,pb_tribal_military_03,210,,
+building,pb_tribal_military_02,140,,
+building,pb_tribal_military_01,70,,
+building,pb_tribal_economy_prestige_04,0,tribal:0.4,
+building,pb_tribal_economy_prestige_03,0,tribal:0.3,
+building,pb_tribal_economy_prestige_02,0,tribal:0.2,
+building,pb_tribal_economy_prestige_01,0,tribal:0.1,
+building,pb_royal_palace_04,0,civic:0.4,
+building,pb_royal_palace_03,0,civic:0.3,
+building,pb_royal_palace_02,0,civic:0.2,
+building,pb_royal_palace_01,0,civic:0.1,
+building,pb_port_04,0,maritime:1,
+building,pb_port_03,0,maritime:0.75,
+building,pb_port_02,0,maritime:0.5,
+building,pb_port_01,0,maritime:0.25,
+building,pb_military_04,225,civic:0.4,
+building,pb_military_03,175,civic:0.3,
+building,pb_military_02,125,civic:0.2,
+building,pb_military_01,75,civic:0.1,
+building,pb_market_04,0,commerce:1.25,
+building,pb_market_03,0,commerce:1,
+building,pb_market_02,0,commerce:0.75,
+building,pb_market_01,0,commerce:0.5,
+building,pb_manor_houses_04,85,,
+building,pb_manor_houses_03,70,,
+building,pb_manor_houses_02,55,,
+building,pb_manor_houses_01,40,,
+building,pb_mandala_04,0,religious:0.4,
+building,pb_mandala_03,0,religious:0.3,
+building,pb_mandala_02,0,religious:0.2,
+building,pb_mandala_01,0,religious:0.1,
+building,pb_guild_04,0,artisan:1,
+building,pb_guild_03,0,artisan:0.75,
+building,pb_guild_02,0,artisan:0.5,
+building,pb_guild_01,0,artisan:0.25,
+building,parthenon,0,religious:1,
+building,pansjhir_mines_04,0,mining:3.5,
+building,pansjhir_mines_03,0,mining:3,
+building,pansjhir_mines_02,0,mining:2.5,
+building,pansjhir_mines_01,0,mining:2,
+building,pan_smith_3,0,mining:0.3,
+building,pan_smith_2,0,mining:0.2,
+building,pam_abbey_of_st_gall_01,0,religious:0.5,
+building,palace_of_ctesiphon_02,0,religious:1,
+building,olive_groves_1,0,agricultural:0.1,
+building,ointment_maker_2,0,agricultural:0.2,
+building,oil_resource_building_9,0,agricultural:0.9,
+building,oil_resource_building_8,0,agricultural:0.8,
+building,oil_resource_building_7,0,agricultural:0.7,
+building,oil_resource_building_6,0,agricultural:0.6,
+building,oil_resource_building_5,0,agricultural:0.5,
+building,oil_resource_building_4,0,agricultural:0.4,
+building,oil_resource_building_3,0,agricultural:0.3,
+building,oil_resource_building_2,0,agricultural:0.2,
+building,oil_resource_building_10,0,agricultural:1,
+building,oil_resource_building_1,0,agricultural:0.1,
+building,oil_apothecary_3,0,artisan:0.6,
+building,oil_apothecary_2,0,artisan:0.4,
+building,nishapur_mines_04,0,mining:3.5,
+building,nishapur_mines_03,0,mining:3,
+building,nishapur_mines_02,0,mining:2.5,
+building,nishapur_mines_01,0,mining:2,
+building,netmakers_3,0,maritime:0.3,
+building,netmakers_2,0,maritime:0.2,
+building,mustering_grounds_1,75,,
+building,mount_apo_01,0,religious:1,
+building,mogok_mines_04,0,mining:6,
+building,mogok_mines_03,0,mining:5,
+building,mogok_mines_02,0,mining:4,
+building,mogok_mines_01,0,mining:3,
+building,minor_silk_plantation_2,0,agricultural:0.2,
+building,minor_grazing_2,0,agricultural:0.2,
+building,minor_grazing_1,0,agricultural:0.1,
+building,minor_grain_farms_2,0,agricultural:0.2,
+building,minor_grain_farms_1,0,agricultural:0.1,
+building,minor_forestry_2,0,woodland:0.2,
+building,minor_forestry_1,0,woodland:0.1,
+building,minor_cotton_fields_2,0,agricultural:0.2,
+building,minor_cotton_fields_1,0,agricultural:0.1,
+building,mine_tier_9,0,mining:1.575,
+building,mine_tier_8,0,mining:1.4,
+building,mine_tier_7,0,mining:1.225,
+building,mine_tier_6,0,mining:1.05,
+building,mine_tier_5,0,mining:0.875,
+building,mine_tier_4,0,mining:0.7,
+building,mine_tier_3,0,mining:0.525,
+building,mine_tier_2,0,mining:0.35,
+building,mine_tier_10,0,mining:1.75,
+building,mine_tier_1,0,mining:0.175,
+building,millet_resource_building_9,0,agricultural:0.9,
+building,millet_resource_building_8,0,agricultural:0.8,
+building,millet_resource_building_7,0,agricultural:0.7,
+building,millet_resource_building_6,0,agricultural:0.6,
+building,millet_resource_building_5,0,agricultural:0.5,
+building,millet_resource_building_4,0,agricultural:0.4,
+building,millet_resource_building_3,0,agricultural:0.3,
+building,millet_resource_building_2,0,agricultural:0.2,
+building,millet_resource_building_10,0,agricultural:1,
+building,millet_resource_building_1,0,agricultural:0.1,
+building,millet_fields_2,0,agricultural:0.2,
+building,millet_fields_1,0,agricultural:0.1,
+building,militia_camps_1,40,,
+building,military_elephant_compound_2,0,civic:0.2,
+building,merchant_lodging_houses_3,0,commerce:0.3,
+building,merchant_lodging_houses_2,0,commerce:0.2,
+building,merchant_lodging_houses_1,0,commerce:0.1,
+building,medicaments_resource_building_9,0,artisan:1.8,
+building,medicaments_resource_building_8,0,artisan:1.6,
+building,medicaments_resource_building_7,0,artisan:1.4,
+building,medicaments_resource_building_6,0,artisan:1.2,
+building,medicaments_resource_building_5,0,artisan:1,
+building,medicaments_resource_building_4,0,artisan:0.8,
+building,medicaments_resource_building_3,0,artisan:0.6,
+building,medicaments_resource_building_2,0,artisan:0.4,
+building,medicaments_resource_building_10,0,artisan:2,
+building,medicaments_resource_building_1,0,artisan:0.2,
+building,meadowlands_pastures_1,0,agricultural:0.1,
+building,mead_brewery_2,0,artisan:0.4,
+building,market_fairs_2,0,civic:0.4,
+building,market_fairs_1,0,civic:0.2,
+building,luxury_carpet_workshop_3,0,artisan:0.75,
+building,luxury_carpet_workshop_2,0,artisan:0.525,
+building,local_pottery_2,0,artisan:0.2,
+building,local_pottery_1,0,artisan:0.1,
+building,local_hemp_2,0,agricultural:0.2,
+building,local_hemp_1,0,agricultural:0.1,
+building,local_flax_2,0,agricultural:0.2,
+building,local_flax_1,0,agricultural:0.1,
+building,livestock_market_3,0,commerce:0.3,
+building,livestock_market_2,0,commerce:0.2,
+building,livestock_market_1,0,commerce:0.1,
+building,liuhe_pagoda_01,0,religious:1,
+building,linseed_oil_2,0,agricultural:0.2,
+building,lingyin_temple_01,0,religious:1,
+building,liangzhe_mines_04,0,mining:3.5,
+building,liangzhe_mines_03,0,mining:3,
+building,liangzhe_mines_02,0,mining:2.5,
+building,liangzhe_mines_01,0,mining:2,
+building,lantian_mines_04,0,mining:3.5,
+building,lantian_mines_03,0,mining:3,
+building,lantian_mines_02,0,mining:2.5,
+building,lantian_mines_01,0,mining:2,
+building,lacquerware_workshop_2,0,woodland:0.4,
+building,kutna_hora_mines_04,0,mining:3.5,
+building,kutna_hora_mines_03,0,mining:3,
+building,kutna_hora_mines_02,0,mining:2.5,
+building,kutna_hora_mines_01,0,mining:2,
+building,koganeyama_mines_04,0,mining:3.5,
+building,koganeyama_mines_03,0,mining:3,
+building,koganeyama_mines_02,0,mining:2.5,
+building,koganeyama_mines_01,0,mining:2,
+building,knights_stables_2,0,civic:0.3,
+building,khetri_mines_04,0,mining:1.75,
+building,khetri_mines_03,0,mining:1.5,
+building,khetri_mines_02,0,mining:1.25,
+building,khetri_mines_01,0,mining:1,
+building,kaibao_mines_04,0,mining:3.5,
+building,kaibao_mines_03,0,mining:3,
+building,kaibao_mines_02,0,mining:2.5,
+building,kaibao_mines_01,0,mining:2,
+building,jiaodong_mines_04,0,mining:3.5,
+building,jiaodong_mines_03,0,mining:3,
+building,jiaodong_mines_02,0,mining:2.5,
+building,jiaodong_mines_01,0,mining:2,
+building,jewellers_workshop_3,0,artisan:0.3,
+building,jewellers_workshop_2,0,artisan:0.2,
+building,ivory_resource_building_9,0,woodland:1.8,
+building,ivory_resource_building_8,0,woodland:1.6,
+building,ivory_resource_building_7,0,woodland:1.4,
+building,ivory_resource_building_6,0,woodland:1.2,
+building,ivory_resource_building_5,0,woodland:1,
+building,ivory_resource_building_4,0,woodland:0.8,
+building,ivory_resource_building_3,0,woodland:0.6,
+building,ivory_resource_building_2,0,woodland:0.4,
+building,ivory_resource_building_10,0,woodland:2,
+building,ivory_resource_building_1,0,woodland:0.2,
+building,ivory_labor_elephants_2,0,woodland:0.2,
+building,ivory_camp_1,0,woodland:0.1,
+building,itoigawa_mines_04,0,mining:3.5,
+building,itoigawa_mines_03,0,mining:3,
+building,itoigawa_mines_02,0,mining:2.5,
+building,itoigawa_mines_01,0,mining:2,
+building,iron_freeminers_1,0,mining:0.1,
+building,incense_resource_building_9,0,agricultural:0.9,
+building,incense_resource_building_8,0,agricultural:0.8,
+building,incense_resource_building_7,0,agricultural:0.7,
+building,incense_resource_building_6,0,agricultural:0.6,
+building,incense_resource_building_5,0,agricultural:0.5,
+building,incense_resource_building_4,0,agricultural:0.4,
+building,incense_resource_building_3,0,agricultural:0.3,
+building,incense_resource_building_2,0,agricultural:0.2,
+building,incense_resource_building_10,0,agricultural:1,
+building,incense_resource_building_1,0,agricultural:0.1,
+building,incense_harvester_2,0,agricultural:0.2,
+building,incense_harvester_1,0,agricultural:0.1,
+building,ijil_mines_04,0,mining:1.75,
+building,ijil_mines_03,0,mining:1.5,
+building,ijil_mines_02,0,mining:1.25,
+building,ijil_mines_01,0,mining:1,
+building,husk_warehouse_2,0,agricultural:0.2,
+building,hunting_lodges_2,0,woodland:0.2,
+building,hunting_lodges_1,0,woodland:0.1,
+building,hpakant_mines_04,0,mining:3.5,
+building,hpakant_mines_03,0,mining:3,
+building,hpakant_mines_02,0,mining:2.5,
+building,hpakant_mines_01,0,mining:2,
+building,hoshi_ryokan_01,0,artisan:1,
+building,horses_resource_building_9,0,agricultural:0.9,
+building,horses_resource_building_8,0,agricultural:0.8,
+building,horses_resource_building_7,0,agricultural:0.7,
+building,horses_resource_building_6,0,agricultural:0.6,
+building,horses_resource_building_5,0,agricultural:0.5,
+building,horses_resource_building_4,0,agricultural:0.4,
+building,horses_resource_building_3,0,agricultural:0.3,
+building,horses_resource_building_2,0,agricultural:0.2,
+building,horses_resource_building_10,0,agricultural:1,
+building,horses_resource_building_1,0,agricultural:0.1,
+building,horse_studfarm_2,0,agricultural:0.2,
+building,horse_grazing_2,0,agricultural:0.2,
+building,horse_grazing_1,0,agricultural:0.1,
+building,honey_resource_building_9,0,agricultural:0.9,
+building,honey_resource_building_8,0,agricultural:0.8,
+building,honey_resource_building_7,0,agricultural:0.7,
+building,honey_resource_building_6,0,agricultural:0.6,
+building,honey_resource_building_5,0,agricultural:0.5,
+building,honey_resource_building_4,0,agricultural:0.4,
+building,honey_resource_building_3,0,agricultural:0.3,
+building,honey_resource_building_2,0,agricultural:0.2,
+building,honey_resource_building_10,0,agricultural:1,
+building,honey_resource_building_1,0,agricultural:0.1,
+building,honey_apothecary_2,0,artisan:0.4,
+building,honey_apothecary_1,0,artisan:0.2,
+building,hetian_mines_04,0,mining:3.5,
+building,hetian_mines_03,0,mining:3,
+building,hetian_mines_02,0,mining:2.5,
+building,hetian_mines_01,0,mining:2,
+building,herb_gardens_2,0,artisan:0.2,
+building,herb_gardens_1,0,artisan:0.1,
+building,hemp_thatching_3,0,artisan:0.3,
+building,hemp_thatching_2,0,artisan:0.2,
+building,hemp_resource_building_9,0,agricultural:0.9,
+building,hemp_resource_building_8,0,agricultural:0.8,
+building,hemp_resource_building_7,0,agricultural:0.7,
+building,hemp_resource_building_6,0,agricultural:0.6,
+building,hemp_resource_building_5,0,agricultural:0.5,
+building,hemp_resource_building_4,0,agricultural:0.4,
+building,hemp_resource_building_3,0,agricultural:0.3,
+building,hemp_resource_building_2,0,agricultural:0.2,
+building,hemp_resource_building_10,0,agricultural:1,
+building,hemp_resource_building_1,0,agricultural:0.1,
+building,heian_palace_01,1400,,
+building,hanxing_mines_04,0,mining:1.75,
+building,hanxing_mines_03,0,mining:1.5,
+building,hanxing_mines_02,0,mining:1.25,
+building,hanxing_mines_01,0,mining:1,
+building,hakata_port_01,0,commerce:2,
+building,hagios_demetrios,0,religious:0.5,
+building,guiyang_mines_04,0,mining:3.5,
+building,guiyang_mines_03,0,mining:3,
+building,guiyang_mines_02,0,mining:2.5,
+building,guiyang_mines_01,0,mining:2,
+building,guild_textiles_silk_3,0,artisan:0.75,
+building,guild_textiles_silk_2,0,artisan:0.525,
+building,guild_tannery_3,0,artisan:0.75,
+building,guild_tannery_2,0,artisan:0.525,
+building,guild_tannery_1,0,artisan:0.3,
+building,guild_parchment_workshop_3,0,artisan:0.75,
+building,guild_parchment_workshop_2,0,artisan:0.525,
+building,guild_parchment_workshop_1,0,artisan:0.3,
+building,guild_goldsmiths_3,0,artisan:0.75,
+building,guild_goldsmiths_2,0,artisan:0.525,
+building,guild_goldsmiths_1,0,artisan:0.3,
+building,guild_glassmakers_3,0,artisan:0.75,
+building,guild_carpenters_3,0,artisan:0.45,
+building,guild_carpenters_2,0,artisan:0.3,
+building,guild_butchery_3,0,artisan:0.45,
+building,guild_butchery_2,0,artisan:0.3,
+building,guild_butchery_1,0,artisan:0.15,
+building,guild_builders_3,0,artisan:0.75,
+building,guild_builders_2,0,artisan:0.525,
+building,grindstone_maker_2,0,mining:0.1,
+building,grain_stores_2,0,agricultural:0.2,
+building,grain_stores_1,0,agricultural:0.1,
+building,grain_resource_building_9,0,agricultural:0.9,
+building,grain_resource_building_8,0,agricultural:0.8,
+building,grain_resource_building_7,0,agricultural:0.7,
+building,grain_resource_building_6,0,agricultural:0.6,
+building,grain_resource_building_5,0,agricultural:0.5,
+building,grain_resource_building_4,0,agricultural:0.4,
+building,grain_resource_building_3,0,agricultural:0.3,
+building,grain_resource_building_2,0,agricultural:0.2,
+building,grain_resource_building_10,0,agricultural:1,
+building,grain_resource_building_1,0,agricultural:0.1,
+building,grain_distillery_2,0,artisan:0.2,
+building,gold_freeminers_2,0,mining:0.2,
+building,gem_freeminers_2,0,mining:0.2,
+building,gem_freeminers_1,0,mining:0.1,
+building,garbler_office_2,0,artisan:0.2,
+building,furs_tannery_2,0,artisan:0.2,
+building,furs_tannery_1,0,artisan:0.1,
+building,furs_resource_building_9,0,woodland:0.9,
+building,furs_resource_building_8,0,woodland:0.8,
+building,furs_resource_building_7,0,woodland:0.7,
+building,furs_resource_building_6,0,woodland:0.6,
+building,furs_resource_building_5,0,woodland:0.5,
+building,furs_resource_building_4,0,woodland:0.4,
+building,furs_resource_building_3,0,woodland:0.3,
+building,furs_resource_building_2,0,woodland:0.2,
+building,furs_resource_building_10,0,woodland:1,
+building,furs_resource_building_1,0,woodland:0.1,
+building,fruit_resource_building_9,0,agricultural:0.9,
+building,fruit_resource_building_8,0,agricultural:0.8,
+building,fruit_resource_building_7,0,agricultural:0.7,
+building,fruit_resource_building_6,0,agricultural:0.6,
+building,fruit_resource_building_5,0,agricultural:0.5,
+building,fruit_resource_building_4,0,agricultural:0.4,
+building,fruit_resource_building_3,0,agricultural:0.3,
+building,fruit_resource_building_2,0,agricultural:0.2,
+building,fruit_resource_building_10,0,agricultural:1,
+building,fruit_resource_building_1,0,agricultural:0.1,
+building,fruit_gardens_2,0,agricultural:0.2,
+building,fruit_gardens_1,0,agricultural:0.1,
+building,fruit_distillery_2,0,artisan:0.2,
+building,fruit_distillery_1,0,artisan:0.1,
+building,fritware_workshops_4,0,artisan:0.4,
+building,fritware_workshops_3,0,artisan:0.3,
+building,fritware_workshops_2,0,artisan:0.2,
+building,forestry_resource_building_9,0,woodland:0.9,
+building,forestry_resource_building_8,0,woodland:0.8,
+building,forestry_resource_building_7,0,woodland:0.7,
+building,forestry_resource_building_6,0,woodland:0.6,
+building,forestry_resource_building_5,0,woodland:0.5,
+building,forestry_resource_building_4,0,woodland:0.4,
+building,forestry_resource_building_3,0,woodland:0.3,
+building,forestry_resource_building_2,0,woodland:0.2,
+building,forestry_resource_building_10,0,woodland:1,
+building,forestry_resource_building_1,0,woodland:0.1,
+building,forest_glass_3,0,woodland:0.6,
+building,forest_glass_2,0,woodland:0.4,
+building,forest_glass_1,0,woodland:0.2,
+building,foreigners_quarter_3,0,artisan:0.6,
+building,foreigners_quarter_2,0,artisan:0.4,
+building,foreigners_quarter_1,0,artisan:0.2,
+building,foreign_trade_quarter_2,0,maritime:0.5,
+building,fodder_stores_2,0,agricultural:0.2,
+building,flax_resource_building_9,0,agricultural:0.9,
+building,flax_resource_building_8,0,agricultural:0.8,
+building,flax_resource_building_7,0,agricultural:0.7,
+building,flax_resource_building_6,0,agricultural:0.6,
+building,flax_resource_building_5,0,agricultural:0.5,
+building,flax_resource_building_4,0,agricultural:0.4,
+building,flax_resource_building_3,0,agricultural:0.3,
+building,flax_resource_building_2,0,agricultural:0.2,
+building,flax_resource_building_10,0,agricultural:1,
+building,flax_resource_building_1,0,agricultural:0.1,
+building,fishing_villages_3,0,maritime:0.3,
+building,fishing_villages_2,0,maritime:0.2,
+building,fishing_villages_1,0,maritime:0.1,
+building,fish_saltery_2,0,maritime:0.2,
+building,fish_saltery_1,0,maritime:0.1,
+building,fish_resource_building_9,0,maritime:0.9,
+building,fish_resource_building_8,0,maritime:0.8,
+building,fish_resource_building_7,0,maritime:0.7,
+building,fish_resource_building_6,0,maritime:0.6,
+building,fish_resource_building_5,0,maritime:0.5,
+building,fish_resource_building_4,0,maritime:0.4,
+building,fish_resource_building_3,0,maritime:0.3,
+building,fish_resource_building_2,0,maritime:0.2,
+building,fish_resource_building_10,0,maritime:1,
+building,fish_resource_building_1,0,maritime:0.1,
+building,firewood_collection_2,0,woodland:0.2,
+building,firewood_collection_1,0,woodland:0.1,
+building,farming_fields_1,0,agricultural:0.1,
+building,falun_mines_04,0,mining:1.75,
+building,falun_mines_03,0,mining:1.5,
+building,falun_mines_02,0,mining:1.25,
+building,falun_mines_01,0,mining:1,
+building,fabric_market_3,0,commerce:0.3,
+building,fabric_market_2,0,commerce:0.2,
+building,enclosed_lists_3,0,urban:0.15,
+building,dyes_resource_building_9,0,agricultural:0.9,
+building,dyes_resource_building_8,0,agricultural:0.8,
+building,dyes_resource_building_7,0,agricultural:0.7,
+building,dyes_resource_building_6,0,agricultural:0.6,
+building,dyes_resource_building_5,0,agricultural:0.5,
+building,dyes_resource_building_4,0,agricultural:0.4,
+building,dyes_resource_building_3,0,agricultural:0.3,
+building,dyes_resource_building_2,0,agricultural:0.2,
+building,dyes_resource_building_10,0,agricultural:1,
+building,dyes_resource_building_1,0,agricultural:0.1,
+building,dyes_local_2,0,agricultural:0.2,
+building,dyes_local_1,0,agricultural:0.1,
+building,dyeing_pits_2,0,artisan:0.2,
+building,dyeing_pits_1,0,artisan:0.1,
+building,dyehouse_2,0,artisan:0.4,
+building,dyehouse_1,0,artisan:0.2,
+building,dushan_mines_04,0,mining:3.5,
+building,dushan_mines_03,0,mining:3,
+building,dushan_mines_02,0,mining:2.5,
+building,dushan_mines_01,0,mining:2,
+building,drying_terraces_2,0,agricultural:0.2,
+building,double_cropping_2,0,agricultural:0.2,
+building,double_cropping_1,0,agricultural:0.1,
+building,dean_mines_04,0,mining:1.75,
+building,dean_mines_03,0,mining:1.5,
+building,dean_mines_02,0,mining:1.25,
+building,dean_mines_01,0,mining:1,
+building,day_market_3,0,commerce:0.3,
+building,day_market_2,0,commerce:0.2,
+building,day_market_1,0,commerce:0.1,
+building,cotton_resource_building_9,0,agricultural:0.9,
+building,cotton_resource_building_8,0,agricultural:0.8,
+building,cotton_resource_building_7,0,agricultural:0.7,
+building,cotton_resource_building_6,0,agricultural:0.6,
+building,cotton_resource_building_5,0,agricultural:0.5,
+building,cotton_resource_building_4,0,agricultural:0.4,
+building,cotton_resource_building_3,0,agricultural:0.3,
+building,cotton_resource_building_2,0,agricultural:0.2,
+building,cotton_resource_building_10,0,agricultural:1,
+building,cotton_resource_building_1,0,agricultural:0.1,
+building,cordwainers_1,0,artisan:0.1,
+building,cooper_workshop_3,0,artisan:0.05,
+building,cooper_workshop_2,0,artisan:0.04,
+building,cooper_workshop_1,0,artisan:0.03,
+building,cookshops_3,0,urban:0.6,
+building,confectionary_2,0,artisan:0.2,
+building,confectionary_1,0,artisan:0.1,
+building,compound_perfumery_2,0,artisan:0.2,
+building,compound_perfumery_1,0,artisan:0.1,
+building,communal_woodland_1,0,woodland:0.1,
+building,communal_plantations_2,0,agricultural:0.2,
+building,communal_plantations_1,0,agricultural:0.1,
+building,communal_bread_ovens_2,0,artisan:0.2,
+building,civic_projects_3,0,civic:0.6,
+building,civic_projects_2,0,civic:0.4,
+building,civic_projects_1,0,civic:0.2,
+building,city_town_watch_3,0,urban:0.15,
+building,city_town_watch_2,0,urban:0.1,
+building,city_town_market_2,0,commerce:0.2,
+building,city_magistrate_2,0,urban:0.1,
+building,city_04,225,urban:1.25,
+building,city_03,175,urban:0.95,
+building,city_02,125,urban:0.65,
+building,city_01,75,urban:0.35,
+building,cider_brewery_2,0,artisan:0.4,
+building,church_of_the_theotokos,0,religious:1,
+building,chihu_mines_04,0,mining:1.75,
+building,chihu_mines_03,0,mining:1.5,
+building,chihu_mines_02,0,mining:1.25,
+building,chihu_mines_01,0,mining:1,
+building,cheesemaker_2,0,agricultural:0.2,
+building,cheesemaker_1,0,agricultural:0.1,
+building,charcoal_production_3,0,woodland:0.35,
+building,charcoal_production_2,0,woodland:0.25,
+building,charcoal_production_1,0,woodland:0.15,
+building,cevennes_mines_04,0,mining:3.5,
+building,cevennes_mines_03,0,mining:3,
+building,cevennes_mines_02,0,mining:2.5,
+building,cevennes_mines_01,0,mining:2,
+building,cereal_stockpile_3,0,agricultural:0.6,
+building,cereal_stockpile_1,0,agricultural:0.2,
+building,ceramics_resource_building_9,0,artisan:1.8,
+building,ceramics_resource_building_8,0,artisan:1.6,
+building,ceramics_resource_building_7,0,artisan:1.4,
+building,ceramics_resource_building_6,0,artisan:1.2,
+building,ceramics_resource_building_5,0,artisan:1,
+building,ceramics_resource_building_4,0,artisan:0.8,
+building,ceramics_resource_building_3,0,artisan:0.6,
+building,ceramics_resource_building_2,0,artisan:0.4,
+building,ceramics_resource_building_10,0,artisan:2,
+building,ceramics_resource_building_1,0,artisan:0.2,
+building,ceramics_glazeworks_3,0,artisan:0.3,
+building,ceramics_glazeworks_2,0,artisan:0.2,
+building,cattle_tannery_2,0,artisan:0.2,
+building,cattle_tannery_1,0,artisan:0.1,
+building,cattle_resource_building_9,0,agricultural:0.9,
+building,cattle_resource_building_8,0,agricultural:0.8,
+building,cattle_resource_building_7,0,agricultural:0.7,
+building,cattle_resource_building_6,0,agricultural:0.6,
+building,cattle_resource_building_5,0,agricultural:0.5,
+building,cattle_resource_building_4,0,agricultural:0.4,
+building,cattle_resource_building_3,0,agricultural:0.3,
+building,cattle_resource_building_2,0,agricultural:0.2,
+building,cattle_resource_building_10,0,agricultural:1,
+building,cattle_resource_building_1,0,agricultural:0.1,
+building,castle_larder_2,0,civic:0.1,
+building,castle_garrison_3,70,,
+building,castle_garrison_2,55,,
+building,castle_court_3,0,civic:0.15,
+building,castle_court_2,0,civic:0.1,
+building,castle_citadel_3,0,civic:0.15,
+building,castle_citadel_2,0,civic:0.1,
+building,castle_citadel_1,0,civic:0.05,
+building,castle_04,425,civic:0.4,
+building,castle_03,325,civic:0.3,
+building,castle_02,225,civic:0.2,
+building,castle_01,125,civic:0.1,
+building,caravanserai_1,0,commerce:0.2,
+building,capital_magistracy_3,0,civic:0.6,
+building,byeokran_port_01,0,commerce:2,
+building,butchery_2,0,agricultural:0.4,
+building,butchery_1,0,agricultural:0.2,
+building,brothels_3,0,urban:0.3,
+building,bronze_artisan_workshop_2,0,artisan:0.4,
+building,brewers_guild_3,0,artisan:0.45,
+building,brewers_guild_2,0,artisan:0.3,
+building,bran_mill_2,0,agricultural:0.2,
+building,bladesmiths_of_toledo_2,0,artisan:0.525,
+building,blacksmiths_guild_3,0,artisan:0.75,
+building,blacksmiths_guild_2,0,artisan:0.525,
+building,blacksmiths_forge_1,0,artisan:0.2,
+building,bell_foundry_2,0,artisan:0.4,
+building,beer_brewery_3,0,artisan:0.6,
+building,beer_brewery_2,0,artisan:0.4,
+building,beer_brewery_1,0,artisan:0.2,
+building,beehives_2,0,agricultural:0.2,
+building,beehives_1,0,agricultural:0.1,
+building,beam_press_2,0,agricultural:0.2,
+building,bathhouses_3,0,urban:0.3,
+building,baofeng_mines_04,0,mining:3.5,
+building,baofeng_mines_03,0,mining:3,
+building,baofeng_mines_02,0,mining:2.5,
+building,baofeng_mines_01,0,mining:2,
+building,argentiera_mines_04,0,mining:3.5,
+building,argentiera_mines_03,0,mining:3,
+building,argentiera_mines_02,0,mining:2.5,
+building,argentiera_mines_01,0,mining:2,
+building,archery_ranges_1,40,,
+building,angkor_wat_01,0,religious:1,
+building,ananda_temple_01,0,religious:1,
+building,amber_resource_building_9,0,woodland:0.9,
+building,amber_resource_building_8,0,woodland:0.8,
+building,amber_resource_building_7,0,woodland:0.7,
+building,amber_resource_building_6,0,woodland:0.6,
+building,amber_resource_building_5,0,woodland:0.5,
+building,amber_resource_building_4,0,woodland:0.4,
+building,amber_resource_building_3,0,woodland:0.3,
+building,amber_resource_building_2,0,woodland:0.2,
+building,amber_resource_building_10,0,woodland:1,
+building,amber_resource_building_1,0,woodland:0.1,
+building,amber_collectors_2,0,woodland:0.2,
+building,ambassadorial_residences_3,0,civic:0.3,
+building,ambassadorial_residences_2,0,civic:0.2,
+district,al_azhar_university_district,,,al_azhar_university
+district,alamut_castle_01_district,,,alamut_castle_01 alamut_castle_02
+district,alhambra_01_district,,,alhambra_01 alhambra_02
+district,aljaferia_palace_01_district,,,aljaferia_palace_01
+district,amber_district,,,amber_resource_building_1 amber_resource_building_2 amber_resource_building_3 amber_resource_building_4 amber_resource_building_5 amber_resource_building_6 amber_resource_building_7 amber_resource_building_8 amber_resource_building_9 amber_resource_building_10
+district,ananda_temple_01_district,,,ananda_temple_01
+district,angkor_wat_01_district,,,angkor_wat_01
+district,apollinare_nuovo_district,,,apollinare_nuovo
+district,argentiera_mines_01_district,,,argentiera_mines_01 argentiera_mines_02 argentiera_mines_03 argentiera_mines_04
+district,ark_of_bukhara_01_district,,,ark_of_bukhara_01
+district,aurelian_walls_01_district,,,aurelian_walls_01
+district,baofeng_mines_01_district,,,baofeng_mines_01 baofeng_mines_02 baofeng_mines_03 baofeng_mines_04
+district,besakih_temple_01_district,,,besakih_temple_01
+district,borobudur_01_district,,,borobudur_01
+district,brihadeeswarar_temple_01_district,,,brihadeeswarar_temple_01
+district,buddhas_of_bamian_01_district,,,buddhas_of_bamian_01
+district,bureaucratic_district,,,pb_bureaucratic_01 pb_bureaucratic_02 pb_bureaucratic_03 pb_bureaucratic_04
+district,burkhan_khaldun_01_district,,,burkhan_khaldun_01
+district,byeokran_port_01_district,,,byeokran_port_01
+district,castle_holding_district,,,castle_01 castle_02 castle_03 castle_04
+district,cattle_district,,,cattle_resource_building_1 cattle_resource_building_2 cattle_resource_building_3 cattle_resource_building_4 cattle_resource_building_5 cattle_resource_building_6 cattle_resource_building_7 cattle_resource_building_8 cattle_resource_building_9 cattle_resource_building_10
+district,cattolica_stilo_district,,,cattolica_stilo
+district,ceramics_district,,,ceramics_resource_building_1 ceramics_resource_building_2 ceramics_resource_building_3 ceramics_resource_building_4 ceramics_resource_building_5 ceramics_resource_building_6 ceramics_resource_building_7 ceramics_resource_building_8 ceramics_resource_building_9 ceramics_resource_building_10
+district,cevennes_mines_01_district,,,cevennes_mines_01 cevennes_mines_02 cevennes_mines_03 cevennes_mines_04
+district,chihu_mines_01_district,,,chihu_mines_01 chihu_mines_02 chihu_mines_03 chihu_mines_04
+district,chinjufu_01_district,,,chinjufu_01
+district,church_of_the_theotokos_district,,,church_of_the_theotokos parthenon
+district,cilician_gates_district,,,cilician_gates
+district,citadel_of_aleppo_01_district,,,citadel_of_aleppo_01 citadel_of_aleppo_02
+district,citadel_thang_long_01_district,,,citadel_thang_long_01 citadel_thang_long_02
+district,city_holding_district,,,city_01 city_02 city_03 city_04
+district,city_wall_of_toledo_01_district,,,city_wall_of_toledo_01
+district,cotton_district,,,cotton_resource_building_1 cotton_resource_building_2 cotton_resource_building_3 cotton_resource_building_4 cotton_resource_building_5 cotton_resource_building_6 cotton_resource_building_7 cotton_resource_building_8 cotton_resource_building_9 cotton_resource_building_10
+district,culai_academy_01_district,,,culai_academy_01
+district,danevirke_01_district,,,danevirke_01
+district,dau_temple_01_district,,,dau_temple_01
+district,dazaifu_01_district,,,dazaifu_01
+district,dean_mines_01_district,,,dean_mines_01 dean_mines_02 dean_mines_03 dean_mines_04
+district,dieng_plateau_01_district,,,dieng_plateau_01
+district,doges_palace_01_district,,,doges_palace_01
+district,dome_of_the_rock_01_district,,,dome_of_the_rock_01 temple_in_jerusalem_01
+district,dushan_mines_01_district,,,dushan_mines_01 dushan_mines_02 dushan_mines_03 dushan_mines_04
+district,dyes_district,,,dyes_resource_building_1 dyes_resource_building_2 dyes_resource_building_3 dyes_resource_building_4 dyes_resource_building_5 dyes_resource_building_6 dyes_resource_building_7 dyes_resource_building_8 dyes_resource_building_9 dyes_resource_building_10
+district,enryaku_ji_01_district,,,enryaku_ji_01
+district,entertainment_district,,,pb_entertainment_01 pb_entertainment_02 pb_entertainment_03 pb_entertainment_04
+district,entrepot_location_district,,,pb_entrepot_01 pb_entrepot_02 pb_entrepot_03 pb_entrepot_04
+district,fairy_chimneys_district,,,fairy_chimneys
+district,falak_ol_aflak_citadel_01_district,,,falak_ol_aflak_citadel_01
+district,falun_mines_01_district,,,falun_mines_01 falun_mines_02 falun_mines_03 falun_mines_04
+district,fish_district,,,fish_resource_building_1 fish_resource_building_2 fish_resource_building_3 fish_resource_building_4 fish_resource_building_5 fish_resource_building_6 fish_resource_building_7 fish_resource_building_8 fish_resource_building_9 fish_resource_building_10
+district,flax_district,,,flax_resource_building_1 flax_resource_building_2 flax_resource_building_3 flax_resource_building_4 flax_resource_building_5 flax_resource_building_6 flax_resource_building_7 flax_resource_building_8 flax_resource_building_9 flax_resource_building_10
+district,forestry_district,,,forestry_resource_building_1 forestry_resource_building_2 forestry_resource_building_3 forestry_resource_building_4 forestry_resource_building_5 forestry_resource_building_6 forestry_resource_building_7 forestry_resource_building_8 forestry_resource_building_9 forestry_resource_building_10
+district,fruit_district,,,fruit_resource_building_1 fruit_resource_building_2 fruit_resource_building_3 fruit_resource_building_4 fruit_resource_building_5 fruit_resource_building_6 fruit_resource_building_7 fruit_resource_building_8 fruit_resource_building_9 fruit_resource_building_10
+district,furs_district,,,furs_resource_building_1 furs_resource_building_2 furs_resource_building_3 furs_resource_building_4 furs_resource_building_5 furs_resource_building_6 furs_resource_building_7 furs_resource_building_8 furs_resource_building_9 furs_resource_building_10
+district,generic_university_district,,,generic_university
+district,giant_wild_goose_pagoda_01_district,,,giant_wild_goose_pagoda_01
+district,golden_gate_of_kiev_01_district,,,golden_gate_of_kiev_01
+district,gongsanseong_fortress_01_district,,,gongsanseong_fortress_01
+district,governance_district,,,governance_district_01 governance_district_02 governance_district_03 governance_district_04
+district,grain_district,,,grain_resource_building_1 grain_resource_building_2 grain_resource_building_3 grain_resource_building_4 grain_resource_building_5 grain_resource_building_6 grain_resource_building_7 grain_resource_building_8 grain_resource_building_9 grain_resource_building_10
+district,great_wall_of_gorgan_01_district,,,great_wall_of_gorgan_01
+district,guild_district,,,pb_guild_01 pb_guild_02 pb_guild_03 pb_guild_04
+district,guiyang_mines_01_district,,,guiyang_mines_01 guiyang_mines_02 guiyang_mines_03 guiyang_mines_04
+district,hadrians_wall_01_district,,,hadrians_wall_01
+district,hagia_sophia_01_district,,,hagia_sophia_01 hagia_sophia_02
+district,hagios_demetrios_district,,,hagios_demetrios
+district,hakata_port_01_district,,,hakata_port_01
+district,hanging_temple_01_district,,,hanging_temple_01
+district,hanxing_mines_01_district,,,hanxing_mines_01 hanxing_mines_02 hanxing_mines_03 hanxing_mines_04
+district,heian_palace_01_district,,,heian_palace_01
+district,hemp_district,,,hemp_resource_building_1 hemp_resource_building_2 hemp_resource_building_3 hemp_resource_building_4 hemp_resource_building_5 hemp_resource_building_6 hemp_resource_building_7 hemp_resource_building_8 hemp_resource_building_9 hemp_resource_building_10
+district,herder_holding_district,,,herder_camp_01
+district,hetian_mines_01_district,,,hetian_mines_01 hetian_mines_02 hetian_mines_03 hetian_mines_04
+district,holy_site_canterbury_cathedral_01_district,,,holy_site_canterbury_cathedral_01 holy_site_canterbury_cathedral_02 holy_site_canterbury_cathedral_03
+district,holy_site_great_mosque_of_cordoba_01_district,,,holy_site_great_mosque_of_cordoba_01
+district,holy_site_great_mosque_of_mecca_01_district,,,holy_site_great_mosque_of_mecca_01
+district,holy_site_great_mosque_of_samarra_01_district,,,holy_site_great_mosque_of_samarra_01
+district,holy_site_imam_ali_mosque_01_district,,,holy_site_imam_ali_mosque_01
+district,holy_site_mahabodhi_temple_01_district,,,holy_site_mahabodhi_temple_01
+district,holy_site_prophetic_mosque_01_district,,,holy_site_prophetic_mosque_01
+district,holy_site_st_peters_basilica_01_district,,,holy_site_st_peters_basilica_01
+district,honey_district,,,honey_resource_building_1 honey_resource_building_2 honey_resource_building_3 honey_resource_building_4 honey_resource_building_5 honey_resource_building_6 honey_resource_building_7 honey_resource_building_8 honey_resource_building_9 honey_resource_building_10
+district,horses_district,,,horses_resource_building_1 horses_resource_building_2 horses_resource_building_3 horses_resource_building_4 horses_resource_building_5 horses_resource_building_6 horses_resource_building_7 horses_resource_building_8 horses_resource_building_9 horses_resource_building_10
+district,hoshi_ryokan_01_district,,,hoshi_ryokan_01
+district,hosios_loukas_district,,,hosios_loukas
+district,hotin_fort_01_district,,,hotin_fort_01 hotin_fort_02
+district,house_of_wisdom_01_district,,,house_of_wisdom_01
+district,household_district,,,pb_royal_palace_01 pb_royal_palace_02 pb_royal_palace_03 pb_royal_palace_04
+district,hpakant_mines_01_district,,,hpakant_mines_01 hpakant_mines_02 hpakant_mines_03 hpakant_mines_04
+district,hwangnyongsa_01_district,,,hwangnyongsa_01
+district,ijil_mines_01_district,,,ijil_mines_01 ijil_mines_02 ijil_mines_03 ijil_mines_04
+district,imam_reza_shrine_01_district,,,imam_reza_shrine_01
+district,incense_district,,,incense_resource_building_1 incense_resource_building_2 incense_resource_building_3 incense_resource_building_4 incense_resource_building_5 incense_resource_building_6 incense_resource_building_7 incense_resource_building_8 incense_resource_building_9 incense_resource_building_10
+district,iron_pillar_of_delhi_01_district,,,iron_pillar_of_delhi_01
+district,iron_pillar_of_dhar_01_district,,,iron_pillar_of_dhar_01
+district,ise_jingu_01_district,,,ise_jingu_01
+district,itoigawa_mines_01_district,,,itoigawa_mines_01 itoigawa_mines_02 itoigawa_mines_03 itoigawa_mines_04
+district,itsukushima_jinja_01_district,,,itsukushima_jinja_01 itsukushima_jinja_02
+district,ivory_district,,,ivory_resource_building_1 ivory_resource_building_2 ivory_resource_building_3 ivory_resource_building_4 ivory_resource_building_5 ivory_resource_building_6 ivory_resource_building_7 ivory_resource_building_8 ivory_resource_building_9 ivory_resource_building_10
+district,jiaodong_mines_01_district,,,jiaodong_mines_01 jiaodong_mines_02 jiaodong_mines_03 jiaodong_mines_04
+district,jizu_shan_temples_01_district,,,jizu_shan_temples_01
+district,jvari_monastery_district,,,jvari_monastery
+district,kaibao_mines_01_district,,,kaibao_mines_01 kaibao_mines_02 kaibao_mines_03 kaibao_mines_04
+district,kaifeng_palace_01_district,,,kaifeng_palace_01
+district,khajuraho_01_district,,,khajuraho_01
+district,khetri_mines_01_district,,,khetri_mines_01 khetri_mines_02 khetri_mines_03 khetri_mines_04
+district,kofuku_ji_01_district,,,kofuku_ji_01
+district,koganeyama_mines_01_district,,,koganeyama_mines_01 koganeyama_mines_02 koganeyama_mines_03 koganeyama_mines_04
+district,krakatoa_01_district,,,krakatoa_01
+district,kutna_hora_mines_01_district,,,kutna_hora_mines_01 kutna_hora_mines_02 kutna_hora_mines_03 kutna_hora_mines_04
+district,lantian_mines_01_district,,,lantian_mines_01 lantian_mines_02 lantian_mines_03 lantian_mines_04
+district,leshan_giant_buddha_01_district,,,leshan_giant_buddha_01
+district,liangzhe_mines_01_district,,,liangzhe_mines_01 liangzhe_mines_02 liangzhe_mines_03 liangzhe_mines_04
+district,lingyin_temple_01_district,,,lingyin_temple_01
+district,liuhe_pagoda_01_district,,,liuhe_pagoda_01
+district,lize_academy_01_district,,,lize_academy_01
+district,lund_cathedral_01_district,,,lund_cathedral_01
+district,maharloo_lake_01_district,,,maharloo_lake_01
+district,mandala_district,,,pb_mandala_01 pb_mandala_02 pb_mandala_03 pb_mandala_04
+district,manor_houses_district,,,pb_manor_houses_01 pb_manor_houses_02 pb_manor_houses_03 pb_manor_houses_04
+district,maoshan_academy_01_district,,,maoshan_academy_01
+district,market_district,,,pb_market_01 pb_market_02 pb_market_03 pb_market_04
+district,medicaments_district,,,medicaments_resource_building_1 medicaments_resource_building_2 medicaments_resource_building_3 medicaments_resource_building_4 medicaments_resource_building_5 medicaments_resource_building_6 medicaments_resource_building_7 medicaments_resource_building_8 medicaments_resource_building_9 medicaments_resource_building_10
+district,meteora_01_district,,,meteora_01 meteora_02
+district,military_district,,,pb_military_01 pb_military_02 pb_military_03 pb_military_04
+district,millet_district,,,millet_resource_building_1 millet_resource_building_2 millet_resource_building_3 millet_resource_building_4 millet_resource_building_5 millet_resource_building_6 millet_resource_building_7 millet_resource_building_8 millet_resource_building_9 millet_resource_building_10
+district,mine_district,,,mine_tier_1 mine_tier_2 mine_tier_3 mine_tier_4 mine_tier_5 mine_tier_6 mine_tier_7 mine_tier_8 mine_tier_9 mine_tier_10
+district,mogok_mines_01_district,,,mogok_mines_01 mogok_mines_02 mogok_mines_03 mogok_mines_04
+district,mount_apo_01_district,,,mount_apo_01
+district,mount_athos_01_district,,,mount_athos_01 mount_athos_02 mount_athos_03
+district,mount_baekdu_01_district,,,mount_baekdu_01
+district,mount_damavand_01_district,,,mount_damavand_01
+district,mount_fuji_01_district,,,mount_fuji_01
+district,mozu_tombs_district,,,mozu_tombs
+district,muaro_jambi_01_district,,,muaro_jambi_01
+district,nalanda_university_district,,,nalanda_university
+district,nanhua_temple_01_district,,,nanhua_temple_01
+district,nishapur_mines_01_district,,,nishapur_mines_01 nishapur_mines_02 nishapur_mines_03 nishapur_mines_04
+district,nomad_holding_district,,,nomadic_camp_01
+district,offas_dyke_01_district,,,offas_dyke_01
+district,oil_district,,,oil_resource_building_1 oil_resource_building_2 oil_resource_building_3 oil_resource_building_4 oil_resource_building_5 oil_resource_building_6 oil_resource_building_7 oil_resource_building_8 oil_resource_building_9 oil_resource_building_10
+district,pagoda_of_fogong_temple_01_district,,,pagoda_of_fogong_temple_01
+district,palace_of_aachen_01_district,,,palace_of_aachen_01
+district,palace_of_ctesiphon_01_district,,,palace_of_ctesiphon_01 palace_of_ctesiphon_02
+district,pam_abbey_of_st_gall_01_district,,,pam_abbey_of_st_gall_01
+district,pam_lateran_basilica_01_district,,,pam_lateran_basilica_01
+district,pansjhir_mines_01_district,,,pansjhir_mines_01 pansjhir_mines_02 pansjhir_mines_03 pansjhir_mines_04
+district,patras_castle_district,,,patras_castle
+district,patrician_district,,,pb_patrician_01 pb_patrician_02 pb_patrician_03 pb_patrician_04
+district,petra_01_district,,,petra_01
+district,phnom_dek_mines_01_district,,,phnom_dek_mines_01 phnom_dek_mines_02 phnom_dek_mines_03 phnom_dek_mines_04
+district,phocaea_mines_01_district,,,phocaea_mines_01 phocaea_mines_02 phocaea_mines_03 phocaea_mines_04
+district,plain_of_jars_01_district,,,plain_of_jars_01
+district,port_district,,,pb_port_01 pb_port_02 pb_port_03 pb_port_04
+district,qianling_mausoleum_01_district,,,qianling_mausoleum_01
+district,quanzhou_seaport_01_district,,,quanzhou_seaport_01
+district,rainbow_mountains_01_district,,,rainbow_mountains_01
+district,rammelsberg_mines_01_district,,,rammelsberg_mines_01 rammelsberg_mines_02 rammelsberg_mines_03 rammelsberg_mines_04
+district,ratnapura_mines_01_district,,,ratnapura_mines_01 ratnapura_mines_02 ratnapura_mines_03 ratnapura_mines_04
+district,religious_community_district,,,pb_religious_community_01 pb_religious_community_02 pb_religious_community_03 pb_religious_community_04
+district,rice_district,,,rice_resource_building_1 rice_resource_building_2 rice_resource_building_3 rice_resource_building_4 rice_resource_building_5 rice_resource_building_6 rice_resource_building_7 rice_resource_building_8 rice_resource_building_9 rice_resource_building_10
+district,rock_of_gibraltar_01_district,,,rock_of_gibraltar_01
+district,roman_wall_of_lugo_01_district,,,roman_wall_of_lugo_01
+district,saint_catherine_district,,,saint_catherine
+district,saint_lazarus_district,,,saint_lazarus
+district,salt_district,,,salt_resource_building_1 salt_resource_building_2 salt_resource_building_3 salt_resource_building_4 salt_resource_building_5 salt_resource_building_6 salt_resource_building_7 salt_resource_building_8 salt_resource_building_9 salt_resource_building_10
+district,sankore_university_district,,,sankore_university
+district,sar_i_sang_mines_01_district,,,sar_i_sang_mines_01 sar_i_sang_mines_02 sar_i_sang_mines_03 sar_i_sang_mines_04
+district,shah_i_zinda_01_district,,,shah_i_zinda_01 shah_i_zinda_02
+district,shaolin_monastery_01_district,,,shaolin_monastery_01
+district,shigu_academy_01_district,,,shigu_academy_01
+district,shwedagon_pagoda_01_district,,,shwedagon_pagoda_01
+district,siderokausia_mines_01_district,,,siderokausia_mines_01 siderokausia_mines_02 siderokausia_mines_03 siderokausia_mines_04
+district,silk_district,,,silk_resource_building_1 silk_resource_building_2 silk_resource_building_3 silk_resource_building_4 silk_resource_building_5 silk_resource_building_6 silk_resource_building_7 silk_resource_building_8 silk_resource_building_9 silk_resource_building_10
+district,sofia_ohrid_district,,,sofia_ohrid
+district,spices_district,,,spices_resource_building_1 spices_resource_building_2 spices_resource_building_3 spices_resource_building_4 spices_resource_building_5 spices_resource_building_6 spices_resource_building_7 spices_resource_building_8 spices_resource_building_9 spices_resource_building_10
+district,staple_district,,,staple_district_01 staple_district_02 staple_district_03 staple_district_04
+district,stone_district,,,stone_resource_building_1 stone_resource_building_2 stone_resource_building_3 stone_resource_building_4 stone_resource_building_5 stone_resource_building_6 stone_resource_building_7 stone_resource_building_8 stone_resource_building_9 stone_resource_building_10
+district,stonehenge_01_district,,,stonehenge_01
+district,sugar_district,,,sugar_resource_building_1 sugar_resource_building_2 sugar_resource_building_3 sugar_resource_building_4 sugar_resource_building_5 sugar_resource_building_6 sugar_resource_building_7 sugar_resource_building_8 sugar_resource_building_9 sugar_resource_building_10
+district,sumela_monastery_01_district,,,sumela_monastery_01 sumela_monastery_02
+district,suvarnadvipa_mines_01_district,,,suvarnadvipa_mines_01 suvarnadvipa_mines_02 suvarnadvipa_mines_03 suvarnadvipa_mines_04
+district,swahili_port_lamu_district,,,swahili_port_lamu
+district,swahili_port_mombasa_district,,,swahili_port_mombasa
+district,swahili_port_pate_district,,,swahili_port_pate
+district,swahili_port_pemba_district,,,swahili_port_pemba
+district,swahili_port_zanzibar_district,,,swahili_port_zanzibar
+district,tada_mines_01_district,,,tada_mines_01 tada_mines_02 tada_mines_03 tada_mines_04
+district,taghaza_mines_01_district,,,taghaza_mines_01 taghaza_mines_02 taghaza_mines_03 taghaza_mines_04
+district,tea_district,,,tea_resource_building_1 tea_resource_building_2 tea_resource_building_3 tea_resource_building_4 tea_resource_building_5 tea_resource_building_6 tea_resource_building_7 tea_resource_building_8 tea_resource_building_9 tea_resource_building_10
+district,temple_citadel_holding_district,,,temple_citadel_01 temple_citadel_02 temple_citadel_03 temple_citadel_04
+district,temple_district,,,pb_temple_01 pb_temple_02 pb_temple_03 pb_temple_04
+district,temple_holding_district,,,temple_01 temple_02 temple_03 temple_04
+district,temple_of_uppsala_01_district,,,temple_of_uppsala_01 temple_of_uppsala_02
+district,the_colosseum_01_district,,,the_colosseum_01
+district,the_friday_mosque_01_district,,,the_friday_mosque_01
+district,the_pyramids_01_district,,,the_pyramids_01
+district,the_tower_of_london_01_district,,,the_tower_of_london_01
+district,theodosian_walls_01_district,,,theodosian_walls_01
+district,tiantai_monasteries_01_district,,,tiantai_monasteries_01
+district,tomb_of_cyrus_01_district,,,tomb_of_cyrus_01
+district,tower_of_hercules_01_district,,,tower_of_hercules_01
+district,tribal_economy_prestige_district,,,pb_tribal_economy_prestige_01 pb_tribal_economy_prestige_02 pb_tribal_economy_prestige_03 pb_tribal_economy_prestige_04
+district,tribal_holding_district,,,tribe_01 tribe_02
+district,tribal_military_district,,,pb_tribal_military_01 pb_tribal_military_02 pb_tribal_military_03 pb_tribal_military_04
+district,tribal_wanua_district,,,pb_tribal_wanua_01 pb_tribal_wanua_02 pb_tribal_wanua_03 pb_tribal_wanua_04
+district,tsushima_mines_01_district,,,tsushima_mines_01 tsushima_mines_02 tsushima_mines_03 tsushima_mines_04
+district,turda_mines_01_district,,,turda_mines_01 turda_mines_02 turda_mines_03 turda_mines_04
+district,urban_housing_district,,,pb_urban_housing_01 pb_urban_housing_02 pb_urban_housing_03 pb_urban_housing_04
+district,villages_district,,,pb_villages_01 pb_villages_02 pb_villages_03 pb_villages_04
+district,walls_district,,,pb_walls_01 pb_walls_02 pb_walls_03 pb_walls_04
+district,walls_of_genoa_01_district,,,walls_of_genoa_01
+district,white_deer_grotto_academy_01_district,,,white_deer_grotto_academy_01
+district,wine_district,,,wine_resource_building_1 wine_resource_building_2 wine_resource_building_3 wine_resource_building_4 wine_resource_building_5 wine_resource_building_6 wine_resource_building_7 wine_resource_building_8 wine_resource_building_9 wine_resource_building_10
+district,wool_district,,,wool_resource_building_1 wool_resource_building_2 wool_resource_building_3 wool_resource_building_4 wool_resource_building_5 wool_resource_building_6 wool_resource_building_7 wool_resource_building_8 wool_resource_building_9 wool_resource_building_10
+district,wudang_mountain_temples_01_district,,,wudang_mountain_temples_01
+district,wulingyuan_01_district,,,wulingyuan_01
+district,xiuyan_mines_01_district,,,xiuyan_mines_01 xiuyan_mines_02 xiuyan_mines_03 xiuyan_mines_04
+district,yungang_grottoes_01_district,,,yungang_grottoes_01
+district,zigong_mines_01_district,,,zigong_mines_01 zigong_mines_02 zigong_mines_03 zigong_mines_04
+district,zijinshan_mines_01_district,,,zijinshan_mines_01 zijinshan_mines_02 zijinshan_mines_03 zijinshan_mines_04
+holding,castle_holding,,,castle_holding_district
+holding,church_holding,,,temple_holding_district
+holding,city_holding,,,city_holding_district
+holding,herder_holding,,,herder_holding_district
+holding,nomad_holding,,,nomad_holding_district
+holding,temple_citadel_holding,,,temple_citadel_holding_district
+holding,tribal_holding,,,tribal_holding_district

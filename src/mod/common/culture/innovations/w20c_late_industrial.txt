@@ -1,0 +1,476 @@
+﻿# Written by tools/industry.py from data/industry/innovations.csv. Change the table, not this file.
+
+# All regiments on foot hit harder and cost a little more. Levies and horse gain nothing.
+innovation_w20c_magazine_rifles = {
+	skill = martial
+	group = culture_group_military
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_magazine_rifles.dds"
+
+	character_modifier = {
+		skirmishers_damage_mult = 0.10
+		skirmishers_maintenance_mult = 0.05
+		archers_damage_mult = 0.10
+		archers_maintenance_mult = 0.05
+		heavy_infantry_damage_mult = 0.10
+		heavy_infantry_maintenance_mult = 0.05
+		pikemen_damage_mult = 0.10
+		pikemen_maintenance_mult = 0.05
+		gunpowder_damage_mult = 0.10
+		gunpowder_maintenance_mult = 0.05
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Defence in the open field.
+innovation_w20c_machine_guns = {
+	skill = martial
+	group = culture_group_military
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/innovation_rocket_cart.dds"
+
+	character_modifier = {
+		defender_advantage = 3
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Shorter sieges for every army and heavier enemy losses.
+innovation_w20c_quick_firing_artillery = {
+	skill = learning
+	group = culture_group_military
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_quick_firing_artillery.dds"
+
+	character_modifier = {
+		siege_phase_time = -0.10
+		enemy_hard_casualty_modifier = 0.10
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Command: armies move faster and regiments support each other better.
+innovation_w20c_field_signals = {
+	skill = intrigue
+	group = culture_group_military
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/innovation_leadership_02.dds"
+
+	character_modifier = {
+		movement_speed = 0.05
+		counter_efficiency = 0.15
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Digging in: levies hold out longer and holdings are easier to defend.
+innovation_w20c_trench_warfare = {
+	skill = martial
+	group = culture_group_military
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_trench_warfare.dds"
+
+	character_modifier = {
+		levy_toughness = 1
+	}
+
+	province_modifier = {
+		defender_holding_advantage = 5
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+		if = {
+			limit = { current_year < 1909 }
+			multiply = 0.1
+		}
+	}
+}
+
+# Scouting: the enemy gains less from his ground. Better pursuit and cover.
+innovation_w20c_aeroplanes = {
+	skill = learning
+	group = culture_group_military
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_aeroplanes.dds"
+
+	character_modifier = {
+		enemy_terrain_advantage = -0.25
+		maa_pursuit_mult = 0.10
+		maa_screen_mult = 0.10
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+		if = {
+			limit = { current_year < 1904 }
+			multiply = 0.1
+		}
+	}
+}
+
+# Attack in the open field, the answer to machine guns.
+innovation_w20c_tanks = {
+	skill = martial
+	group = culture_group_military
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_tanks.dds"
+
+	character_modifier = {
+		attacker_advantage = 3
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+		if = {
+			limit = { current_year < 1911 }
+			multiply = 0.1
+		}
+	}
+}
+
+# Metal: buildings rise faster and more ore is worked.
+innovation_w20c_cheap_steel = {
+	skill = stewardship
+	group = culture_group_civic
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/innovation_cupellation.dds"
+
+	character_modifier = {
+		build_speed = -0.15
+	}
+
+	county_modifier = {
+		trade_category_base_metals_production_mult = 0.15
+	}
+
+	province_modifier = {
+		monthly_mining_tax = 0.03
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Towns: urban income and faster growth of prosperity.
+innovation_w20c_electric_power = {
+	skill = learning
+	group = culture_group_civic
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_electric_power.dds"
+
+	character_modifier = {
+		prosperity_growth_factor = 0.10
+	}
+
+	province_modifier = {
+		monthly_urban_tax = 0.15
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Roads: faster journeys and longer trade routes.
+innovation_w20c_motor_car = {
+	skill = stewardship
+	group = culture_group_civic
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_motor_car.dds"
+
+	character_modifier = {
+		character_travel_speed_mult = 0.15
+		trade_route_length_add = 2
+	}
+
+	province_modifier = {
+		monthly_commerce_tax = 0.10
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Ideas: what our neighbours know reaches us sooner.
+innovation_w20c_wireless = {
+	skill = diplomacy
+	group = culture_group_civic
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/innovation_auh_siege_tower.dds"
+
+	province_modifier = {
+		monthly_commerce_tax = 0.20
+	}
+
+	culture_modifier = {
+		culture_innovation_progress_chance_from_spread_add = 5
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Goods: by far the largest income of all, and few have it before 1929.
+innovation_w20c_mass_production = {
+	skill = stewardship
+	group = culture_group_civic
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_mass_production.dds"
+
+	county_modifier = {
+		trade_category_guild_goods_production_mult = 0.25
+	}
+
+	province_modifier = {
+		monthly_artisan_tax = 0.60
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+		if = {
+			limit = { current_year < 1908 }
+			multiply = 0.1
+		}
+	}
+}
+
+# Learning: clearly faster progress of the chosen innovation.
+innovation_w20c_compulsory_schooling = {
+	skill = diplomacy
+	group = culture_group_civic
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/innovation_administration_02.dds"
+
+	character_modifier = {
+		cultural_head_fascination_mult = 0.10
+	}
+
+	province_modifier = {
+		monthly_civic_tax = 0.02
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Credit: civic income and cheaper armies.
+innovation_w20c_central_banking = {
+	skill = stewardship
+	group = culture_group_civic
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/innovation_coinage.dds"
+
+	character_modifier = {
+		army_maintenance_mult = -0.10
+	}
+
+	province_modifier = {
+		monthly_civic_tax = 0.04
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Fields: manure from the works. More farm goods and farm income.
+innovation_w20c_chemical_industry = {
+	skill = learning
+	group = culture_group_civic
+	culture_era = culture_era_w20c_late_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_chemical_industry.dds"
+
+	county_modifier = {
+		trade_category_agricultural_goods_production_mult = 0.15
+	}
+
+	province_modifier = {
+		monthly_agricultural_tax = 0.04
+	}
+
+	flag = w20c_industrial
+	flag = w20c_late_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}

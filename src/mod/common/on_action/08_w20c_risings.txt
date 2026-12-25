@@ -1,0 +1,25 @@
+﻿# In CK3 the leader of a rising starts with 10 or 25 gold for each county and pays his men from it.
+# The industrial eras make soldiers dearer. He gets the difference, so that a rising lasts as long as before.
+on_war_started = { on_actions = { w20c_rising_purse } }
+w20c_rising_purse = {
+	trigger = {
+		scope:attacker = {
+			OR = {
+				is_leading_faction_type = peasant_faction
+				is_leading_faction_type = escalated_peasant_faction
+				is_leading_faction_type = populist_faction
+			}
+			culture ?= { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+		}
+	}
+	effect = {
+		scope:attacker = {
+			save_temporary_scope_as = w20c_rising_leader
+			joined_faction ?= {
+				every_faction_county_member = {
+					scope:w20c_rising_leader = { add_gold = w20c_rising_purse_value }
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,159 @@
+﻿PROSPERITY OF THE COUNTIES
+1 January 1901 and 1 January 1929
+
+Every county starts with a prosperity between 0 and 100. It raises taxes,
+supply for armies and the speed of new innovations.
+
+How the numbers were made
+
+The base comes from the income per head of the country and from Bairoch's
+index of industry, both for each date. Each region then gets its own share,
+for example Lombardy 123 and Calabria 66 per cent of Italy in 1901. Cities,
+coalfields, ports, oil and plantations add points. Moors, mountains and
+battlefields lose some. The last column of data/industry/prosperity.csv
+says how each county came to its number. prosperity_incomes.csv and
+prosperity_regions.csv name the source of each figure, or say that it is
+an estimate.
+
+To change one county, edit its two numbers in prosperity.csv and write yes
+in the column fixed. To change a region, edit its table and run
+python -m tools.prosperity --write.
+
+Averages by state
+
+Tax is how many times more a county of average prosperity pays than one at
+0, with TAX_AT_MAX_COUNTY_PROSPERITY at 5.
+
+                                            1901                  1929
+State                       counties  mean   tax  counties  mean   tax
+Saar                               -                     1    84   5.2
+Danzig                             -                     1    75   4.8
+Belgium                           12    63   4.2        12    75   4.7
+Luxembourg                         2    63   4.2         2    74   4.7
+Switzerland                        7    64   4.2         7    73   4.7
+Germany                          178    53   3.6       159    70   4.5
+Britain                           95    61   4.0        83    68   4.4
+Netherlands                       14    50   3.5        14    67   4.3
+France                           122    49   3.4       127    63   4.1
+Sweden                            40    42   3.1        40    58   3.9
+Denmark                           15    39   2.9        11    58   3.9
+Austria                            -                    20    57   3.9
+Czechoslovakia                     -                    29    55   3.8
+Italy                             88    39   2.9        94    51   3.6
+Norway                            21    35   2.7        21    49   3.4
+Latvia                             -                    12    48   3.4
+Japan                             76    31   2.5        76    46   3.3
+Hungary                            -                    18    46   3.3
+Estonia                            -                     8    46   3.3
+Spain                             75    35   2.8        75    43   3.1
+Irish Free State                   -                    12    43   3.1
+Finland                            -                    23    42   3.1
+Poland                             -                    51    41   3.0
+Greece                            16    27   2.3        27    38   2.9
+Austria-Hungary                  129    36   2.8         -
+Lebanon                            -                     3    35   2.8
+Portugal                          14    29   2.5        14    35   2.8
+Lithuania                          -                     8    34   2.7
+Iceland                            -                     4    33   2.7
+Palestine                          -                     6    33   2.6
+Yugoslavia                         -                    48    31   2.6
+Romania                           18    26   2.3        41    30   2.5
+Bulgaria                          12    24   2.2        13    28   2.4
+Japan, colonies                    3    15   1.8        53    25   2.2
+Philippines (United States)        27    13   1.7        27    24   2.2
+Serbia                             8    23   2.2         -
+Russia / Soviet Union            585    23   2.1       511    23   2.1
+Crete                              2    22   2.1         -
+Syria                              -                    19    20   2.0
+Turkey                             -                    75    19   2.0
+Egypt                             29    16   1.8        28    19   2.0
+Persia                            63    13   1.7        63    19   2.0
+Albania                            -                     6    19   1.9
+Spain, colonies                    -                     3    19   1.9
+Netherlands, colonies             77    11   1.5        79    18   1.9
+Bahrain                            1    16   1.8         1    17   1.9
+Iraq                               -                    28    17   1.8
+Britain, colonies                397    12   1.6       440    16   1.8
+Kuwait                             1    15   1.8         1    16   1.8
+Siam                              30    14   1.7        23    15   1.8
+Montenegro                         2    15   1.8         -
+Ottoman Empire                   192    15   1.7         -
+Khiva                              5    14   1.7         -
+Portugal, colonies                 5     9   1.4         5    14   1.7
+Korea                             47    14   1.7         -
+France, colonies                 168    11   1.5       240    14   1.7
+Liberia                            3    10   1.5         4    14   1.7
+Bukhara                           13    14   1.7         -
+Qatar                              1    12   1.6         1    13   1.6
+Transjordan                        -                     6    12   1.6
+China                            630    10   1.5       560    12   1.6
+Italy, colonies                   15     8   1.4        33    12   1.6
+Morocco                           24    11   1.6         -
+Germany, colonies                  8    10   1.5         -
+Trucial sheikhdoms                 2    10   1.5         2    10   1.5
+Yemen                              -                     4    10   1.5
+Muscat and Oman                    6     9   1.4         6    10   1.5
+Sokoto                            17    10   1.5         -
+Afghanistan                       25     9   1.4        25     9   1.5
+Hejaz and Nejd                     -                    29     9   1.5
+Nepal                             14     8   1.4        14     9   1.5
+Ethiopia                          40     7   1.4        45     9   1.4
+Bornu                              6     9   1.4         -
+Asir                               -                     1     8   1.4
+Bhutan                             5     7   1.4         5     8   1.4
+No state                          62     7   1.3        20     8   1.4
+Jabal Shammar                     12     7   1.4         -
+Tannu Tuva                         -                     9     7   1.4
+Mongolia                           -                    53     7   1.4
+Darfur                             5     7   1.4         -
+Somali lands                      13     7   1.4         -
+Tibet                             62     6   1.3        70     6   1.3
+Sanusi lands                       4     6   1.3         -
+Wadai                              6     6   1.3         -
+All                             3549    21   2.1      3549    27   2.4
+
+The 40 richest counties in 1901
+
+100  London                            80  Cleves
+ 96  Paris                             80  Liège
+ 94  Lancashire                        80  Hagen
+ 94  Glasgow                           79  Beuthen
+ 90  Hamburg                           79  Dresden
+ 88  Düsseldorf                        79  Lille
+ 88  Berlin                            78  Antwerp
+ 87  Dortmund                          78  Durham
+ 85  Lanarkshire                       78  Mons
+ 84  Glamorganshire                    78  Namur
+ 84  Warwickshire                      78  Northumberland
+ 84  West Riding                       77  Luxembourg
+ 83  Chemnitz                          77  Monmouthshire
+ 82  Edinburgh                         77  Stockholm
+ 82  Leipzig                           76  Frankfurt am Main
+ 81  Brussels                          76  Staffordshire
+ 81  Bremen                            75  Lyons
+ 81  Cologne                           75  Saint Petersburg
+ 81  Vienna                            74  Fife
+ 80  Cheshire                          74  Amsterdam
+
+The 40 richest counties in 1929
+
+100  Berlin                            90  Lyons
+100  London                            90  Stuttgart
+ 99  Düsseldorf                        89  Amsterdam
+ 99  Dortmund                          89  Luxembourg
+ 99  Hamburg                           88  Glasgow
+ 99  Paris                             87  Osaka
+ 97  Warwickshire                      87  Speyer
+ 96  Brussels                          87  Vienna
+ 95  Cleves                            86  Nuremberg
+ 95  Cologne                           86  Marseilles
+ 94  Antwerp                           86  Copenhagen
+ 94  Bremen                            85  Aachen
+ 93  Leipzig                           85  Lille
+ 93  Chemnitz                          85  Edinburgh
+ 92  Liège                             85  Namur
+ 92  Stockholm                         85  Surrey
+ 91  Dresden                           85  West Riding
+ 91  Frankfurt am Main                 85  Zürich
+ 91  Hagen                             84  Essex
+ 90  Lancashire                        84  Tokyo

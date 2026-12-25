@@ -1,0 +1,48 @@
+﻿# Written by tools/industry.py. The prices stand in data/industry/era_prices.csv.
+# Ten innovations of an era open the next one, as in CK3's own eras.
+
+culture_era_w20c_early_industrial = {
+	year = 1760
+	invalid_for_government = tribal_government
+	invalid_for_government = nomad_government
+	invalid_for_government = herder_government
+	invalid_for_government = wanua_government
+
+	character_modifier = {
+		levy_maintenance = 0.5
+		men_at_arms_maintenance = 0.3
+		men_at_arms_recruitment_cost = 0.5
+		mercenary_hire_cost_mult = 0.8
+		district_build_gold_cost = 0.5
+		holding_build_gold_cost = 0.5
+		title_creation_cost_mult = 0.6
+	}
+
+	province_modifier = {
+		build_gold_cost = 0.5
+	}
+	custom = w20c_era_dearer_life
+}
+
+culture_era_w20c_late_industrial = {
+	year = 1870
+	invalid_for_government = tribal_government
+	invalid_for_government = nomad_government
+	invalid_for_government = herder_government
+	invalid_for_government = wanua_government
+
+	character_modifier = {
+		levy_maintenance = 1.2
+		men_at_arms_maintenance = 0.9
+		men_at_arms_recruitment_cost = 1
+		mercenary_hire_cost_mult = 3.2
+		district_build_gold_cost = 1.4
+		holding_build_gold_cost = 1.4
+		title_creation_cost_mult = 1.4
+	}
+
+	province_modifier = {
+		build_gold_cost = 1.4
+	}
+	custom = w20c_era_dearer_life
+}

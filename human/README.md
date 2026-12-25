@@ -50,6 +50,9 @@ Text saved in this project can enter GitHub source backups. Keep private details
 | Family status, royal tours and four proposed perks | [Royal standing](RoyalStanding.txt) |
 | British succession and the royal families | [British royal family](BritishRoyalFamily.txt), [Habsburgs and Romanovs](HabsburgRomanovFamilies.txt) and [Title succession](TitleSuccession.txt) |
 | Borders, capitals and changing rulers | [Map changes](MapChanges.txt) and [Ruler switching](RulerSwitching.txt) |
+| What five and ten times the income would do, prices, and seven decisions | [Economy](Economy.txt) and [Prosperity](Prosperity.txt) |
+| How levies could fit the industrial age, and ten decisions | [Levies](Levies.txt) |
+| What each people knows in 1901 and 1929 | [Cultures](IndustryCultures.csv) and [counties](IndustryCounties.csv) |
 | What passed and what still needs a player | [Playtest results](PlaytestResults.txt) and [Changelog](Changelog.txt) |
 
 ## Research

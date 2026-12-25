@@ -1,0 +1,135 @@
+innovation,era,group,lock,rule,since,not_for,reason
+innovation_prosperity_01,culture_era_tribal,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_motte,culture_era_tribal,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_currency_01,culture_era_tribal,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_catapult,culture_era_tribal,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_gavelkind,culture_era_tribal,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_barracks,culture_era_tribal,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_crop_rotation,culture_era_tribal,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_mustering_grounds,culture_era_tribal,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_city_planning,culture_era_tribal,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_bannus,culture_era_tribal,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_casus_belli,culture_era_tribal,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_quilted_armor,culture_era_tribal,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_plenary_assemblies,culture_era_tribal,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_pattern_welding,culture_era_tribal,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_ledger,culture_era_tribal,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_hereditary_rule,culture_era_early_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_battlements,culture_era_early_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_manorialism,culture_era_early_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_mangonel,culture_era_early_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_prosperity_02,culture_era_early_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_burhs,culture_era_early_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_currency_02,culture_era_early_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_house_soldiers,culture_era_early_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_royal_prerogative,culture_era_early_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_horseshoes,culture_era_early_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_chronicle_writing,culture_era_early_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_arched_saddle,culture_era_early_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_armilary_sphere,culture_era_early_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_riveted_mail,culture_era_early_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_baliffs,culture_era_early_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_heavy_plow,culture_era_early_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_prospecting,culture_era_early_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_coppicing,culture_era_early_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_monasticism,culture_era_early_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_craft_ordinances,culture_era_early_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_heraldry,culture_era_high_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_hoardings,culture_era_high_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_windmills,culture_era_high_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_trebuchet,culture_era_high_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_divine_right,culture_era_high_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_castle_baileys,culture_era_high_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_land_grants,culture_era_high_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_men_at_arms,culture_era_high_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_scutage,culture_era_high_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_knighthood,culture_era_high_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_guilds,culture_era_high_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_advanced_bowmaking,culture_era_high_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_prosperity_03,culture_era_high_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_coat_of_plates,culture_era_high_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_currency_03,culture_era_high_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_blast_furnaces,culture_era_high_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_merchant_law,culture_era_high_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_vaulting,culture_era_high_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_glassmaking,culture_era_high_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_primogeniture,culture_era_late_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_machicolations,culture_era_late_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_cranes,culture_era_late_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_gunpowder,culture_era_late_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_noblesse_oblige,culture_era_late_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_royal_armory,culture_era_late_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_rightful_ownership,culture_era_late_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_standing_armies,culture_era_late_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_ermine_cloaks,culture_era_late_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_sappers,culture_era_late_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_court_officials,culture_era_late_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_plate_armor,culture_era_late_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_prosperity_04,culture_era_late_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_tempered_steel,culture_era_late_medieval,military,,all,,,"Ordinary innovation, open to everyone"
+innovation_currency_04,culture_era_late_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_putting_out_system,culture_era_late_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_deep_mining,culture_era_late_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_pilot_books,culture_era_late_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_agronomy,culture_era_late_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_bricks,culture_era_late_medieval,civic,,all,,,"Ordinary innovation, open to everyone"
+innovation_zweihanders,culture_era_late_medieval,military,region ghw_region_germany,never,,,Unlocks a medieval regiment
+innovation_adaptive_militia,culture_era_late_medieval,military,condition,never,,,Unlocks a medieval regiment
+innovation_valets,culture_era_late_medieval,military,condition,never,,,Unlocks a medieval regiment
+innovation_pike_columns,culture_era_high_medieval,military,condition,never,,,Unlocks a medieval regiment
+innovation_legionnaires,culture_era_late_medieval,military,condition,never,,,Only for a Roman emperor
+innovation_desert_tactics,culture_era_high_medieval,military,condition,never,,,Reward of an event
+innovation_caballeros,culture_era_tribal,military,region world_europe_west_iberia,never,,,Unlocks a medieval regiment
+innovation_hobbies,culture_era_high_medieval,military,region ghw_region_britannia,never,,,Unlocks a medieval regiment
+innovation_rectilinear_schiltron,culture_era_late_medieval,military,condition,never,,,Unlocks a medieval regiment
+innovation_bamboo_bows,culture_era_tribal,military,region world_india,never,,,Unlocks a medieval regiment
+innovation_sahel_horsemen,culture_era_tribal,military,region custom_sahel_proper,never,,,Unlocks a medieval regiment
+innovation_sarawit,culture_era_high_medieval,military,condition,never,,,Unlocks a medieval regiment
+innovation_repeating_crossbow,culture_era_tribal,military,condition,never,,,Unlocks a medieval regiment
+innovation_pole_vault,culture_era_tribal,military,condition,never,,,Guanche warriors
+innovation_reconquista,culture_era_early_medieval,military,region world_europe_west_iberia,never,,,Cheaper holy wars
+innovation_stem_duchies,culture_era_early_medieval,civic,region custom_europe_western_germany,never,,,The duchies ended between 1806 and 1918
+innovation_ghilman,culture_era_early_medieval,military,region world_middle_east_arabia,never,,,Slave soldiers; a start script still adds it to Arabic cultures for a player
+fp3_innovation_mural_sextant,culture_era_early_medieval,civic,condition,never,,,Reward of a DLC event
+fp3_innovation_fritware,culture_era_late_medieval,civic,condition,never,,,Reward of a DLC event
+innovation_east_settling,culture_era_high_medieval,civic,region custom_europe_eastern_germany,give,1190,czech,German settlement in the east
+innovation_seigneurialism,culture_era_high_medieval,civic,region world_europe_west_francia,never,,,Abolished in 1789
+innovation_muladi,culture_era_high_medieval,civic,region world_africa_north,never,,,Medieval converts of Spain
+innovation_french_peerage,culture_era_high_medieval,civic,region world_europe_west_francia,never,,,Waits for a decision; abolished in 1789 and 1848
+innovation_wierdijks,culture_era_late_medieval,civic,region custom_netherlands,give,1330,saxon,Dikes of Holland and Friesland
+innovation_condottieri,culture_era_late_medieval,military,condition,never,,,Unlocks a medieval regiment
+innovation_deccan_unity,culture_era_late_medieval,civic,region world_india_deccan,never,,,Sultanates of the Deccan
+innovation_table_of_princes,culture_era_tribal,civic,condition,never,,,Bohemian succession before 1200
+innovation_longboats,culture_era_tribal,military,region world_europe_north,never,,,Unlocks sea raiding
+innovation_elephantry,culture_era_tribal,military,region world_innovation_elephants,never,,,War elephants
+innovation_war_camels,culture_era_tribal,military,region world_innovation_camels,keep,,,Camel corps served at both dates; kept where CK3 gives it
+innovation_carpet_weaving,culture_era_tribal,civic,region world_innovation_carpets,give,1190,,Craft still alive at both dates
+innovation_wootz_steel,culture_era_tribal,civic,region world_india_deccan,give,1190,,Old craft of the Deccan
+innovation_african_canoes,culture_era_tribal,military,region world_africa_west,never,,,Unlocks sea raiding
+innovation_mead_brewing,culture_era_tribal,civic,region world_innovation_mead,give,1190,,Craft still alive at both dates
+innovation_rice_wine_brewing,culture_era_tribal,civic,region world_innovation_rice_wine,give,1190,,Craft still alive at both dates
+innovation_stockfisk,culture_era_tribal,civic,heritage heritage_north_germanic,give,1190,,Main export of northern Norway and Iceland
+innovation_damascus_steel,culture_era_tribal,civic,region custom_damascus_steel_region,give,1190,,Old craft of the Near East
+innovation_calicoes_and_muslin,culture_era_tribal,civic,heritage heritage_dravidian heritage_indo_aryan,give,1190,,Cloth of India
+innovation_varangian_adventurers,culture_era_tribal,military,condition,never,,,Needs a DLC and unlocks the adventurer war
+innovation_all_things,culture_era_tribal,civic,region world_europe_north,never,,,Needs a DLC and belongs to the raiding age; a start script may still add it
+innovation_sanitation,culture_era_high_medieval,civic,heritage heritage_byzantine heritage_arabic heritage_syriac,give,1190,,Baths and drains of the Near East
+innovation_fire_medicine,culture_era_early_medieval,military,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_champa_rice,culture_era_tribal,civic,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_rocket_cart,culture_era_late_medieval,military,condition,never,,,Unlocks a medieval regiment
+innovation_sericulture,culture_era_tribal,civic,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_compass,culture_era_early_medieval,civic,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_tea_culture,culture_era_early_medieval,civic,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_dragon_kiln,culture_era_tribal,civic,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_lacquerware,culture_era_tribal,civic,condition,never,,,"The start script gives it to Chinese, Japanese and Korean cultures without a DLC"
+innovation_block_printing,culture_era_tribal,civic,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_grenades,culture_era_early_medieval,military,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_cupellation,culture_era_tribal,civic,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_lacquered_armor,culture_era_tribal,military,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_double_entry_bookkeeping,culture_era_early_medieval,civic,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_bulkheads,culture_era_early_medieval,civic,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_coking,culture_era_tribal,civic,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_composite_crossbow,culture_era_tribal,military,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_pharmacopoeia,culture_era_tribal,civic,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_waterworks,culture_era_tribal,civic,condition,never,,,"Silk Road innovation; needs a DLC, and the start script gives it where due"
+innovation_tiefutu,culture_era_tribal,military,region world_asia_north_east,never,,,Unlocks a medieval regiment

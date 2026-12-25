@@ -1,0 +1,10 @@
+﻿# The struggles CK3 begins in the Middle Ages do not reach the twentieth century. CK3 ends the Persian
+# one itself in 970.
+1492.1.2 = { # Granada surrenders
+	effect = {
+		if = {
+			limit = { exists = struggle:iberian_struggle }
+			struggle:iberian_struggle = { end_struggle = yes }
+		}
+	}
+}

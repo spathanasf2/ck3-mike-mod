@@ -13,7 +13,11 @@ if black_death_happened is absent. There is no upper date limit. That
 makes a fresh 1929 campaign eligible for the medieval outbreak.
 
 Implemented in 0.1.22 and checked at campaign start
-The mod uses a separate on_game_start action for game_start_date = 1929.1.1.
+The mod uses a separate start action. Until 0.1.38 it covered 1929 only.
+In 1901 the Black Death broke out in January, reached 3,346 of 3,549
+counties and left most of them with hardly any county control or income.
+Since 0.2.0 both starts are covered. The action now runs after the lobby,
+when CK3 knows the game rules the player has chosen.
 Only under both defaults, set the global variable black_death_happened
 if absent. Leave black_death alone. It identifies an active epidemic.
 This is a world event, so run the check once regardless of player realm.
@@ -22,7 +26,7 @@ epidemic_frequency_disabled alone does not guard this outbreak.
 
 Check the marker on day one and after reload. Confirm that random,
 organic and unlimited settings still work as chosen. Preserve lesser
-outbreaks, public health work and the 1901 start.
+outbreaks and public health work.
 
 2. Identify the uprising before changing unrest
 
@@ -120,3 +124,36 @@ before blanking those commands. 282 dated entries included other
 commands, which remain. A different source file is packaged as written
 until the two-start audit is repeated. Nothing in this cleanup changes
 who holds a parliamentary seat or chooses an office.
+
+7. The Middle Ages end in 0.2.0
+
+CK3 starts much medieval machinery at any date after 1178. These no longer
+reach 1901 or 1929:
+
+- Great holy wars. CK3 opened the age of crusades at both starts. In one of
+  19 long tests Italy led one against the Ottomans in 1908. Ordinary holy
+  wars between neighbours are still possible, about one in eight years.
+- 11,862 old characters who never die. CK3's own people were moved 722
+  years forward, so Genghis Khan, Saladin, Barbarossa and Richard the
+  Lionheart lived in 1901. In test saves such people were a fifth to a
+  quarter of everybody in the world, and 1,300 of them sat in councils. The
+  packaged history lets them die on 31 December 1900. The source file stays
+  as it was. None of them holds a title or is related to a person of this
+  mod.
+- The struggle for Iberia, the quarrel of Guelphs and Ghibellines and the
+  Great Steppe with its seasons and migrations.
+- The Church's age of crusades, with cheaper holy wars and cheaper troops.
+  The Church starts in its chapter of concord.
+- New outbreaks of the Cathars, Lollards, Hussites and other old heresies.
+- Coronations of presidents and other elected heads of state. Kings and
+  emperors are crowned as before.
+
+Large epidemics stay as rare as in CK3's own 1178 start, about one in two
+or three years, and great ones about one in twenty. CK3 ties both to
+prosperity. Without this guard the richer counties of 0.2.0 would bring a
+great epidemic every two or three years. These figures are worked out from
+CK3's formulas and have not been counted in a long game.
+
+After a CK3 update run python -m tools.period --game "$game" from the
+project folder. It names every rule of CK3 that the mod replaces and that
+has changed.

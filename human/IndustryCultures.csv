@@ -1,0 +1,231 @@
+culture,people,counties,era_1901,early_1901,late_1901,era_1929,early_1929,late_1929,lifted_to_the_floor
+afghan,Afghanistan,18,Early Industrial,4,0,Early Industrial,6,0,
+baloch,Afghanistan,8,Early Industrial,4,0,Early Industrial,6,0,
+brahui,Afghanistan,0,Early Industrial,4,0,Early Industrial,6,0,
+albanian,Albania,5,Early Industrial,4,0,Early Industrial,7,0,yes
+butr,"Algeria, Tunisia and Libya",63,Early Industrial,4,0,Early Industrial,6,0,yes
+maghrebi,"Algeria, Tunisia and Libya",10,Early Industrial,4,0,Early Industrial,6,0,yes
+nubian,Anglo-Egyptian Sudan,23,Early Industrial,4,0,Early Industrial,6,0,yes
+beja,Anglo-Egyptian Sudan,13,Early Industrial,4,0,Early Industrial,6,0,yes
+daju,Anglo-Egyptian Sudan,10,Early Industrial,4,0,Early Industrial,6,0,yes
+bedouin,Arabia,59,Early Industrial,4,0,Early Industrial,6,0,yes
+armenian,Armenians,18,Early Industrial,4,0,Late Industrial,11,8,
+bengali,"Bengal, Assam and Orissa",30,Early Industrial,7,0,Early Industrial,8,0,
+oriya,"Bengal, Assam and Orissa",16,Early Industrial,7,0,Early Industrial,8,0,
+assamese,"Bengal, Assam and Orissa",10,Early Industrial,7,0,Early Industrial,8,0,
+marathi,Bombay and Gujarat,14,Early Industrial,7,0,Early Industrial,7,0,
+gujarati,Bombay and Gujarat,11,Early Industrial,7,0,Early Industrial,7,0,
+parsi,Bombay and Gujarat,1,Early Industrial,7,0,Early Industrial,7,0,
+bosnian,Bosnia,10,Early Industrial,9,0,Late Industrial,12,8,
+bulgarian,Bulgaria,16,Late Industrial,13,2,Late Industrial,13,8,
+burmese,Burma,15,Early Industrial,6,0,Early Industrial,7,0,
+kachin,Burma,5,Early Industrial,6,0,Early Industrial,7,0,
+karen,Burma,4,Early Industrial,6,0,Early Industrial,7,0,
+khmer,Cambodia and Laos,20,Early Industrial,4,0,Early Industrial,6,0,yes
+khmu,Cambodia and Laos,4,Early Industrial,4,0,Early Industrial,6,0,yes
+catalan,Catalans and Basques,11,Late Industrial,15,6,Late Industrial,15,13,
+basque,Catalans and Basques,6,Late Industrial,15,6,Late Industrial,15,13,
+italian,Central and southern Italy,24,Late Industrial,13,4,Late Industrial,14,12,
+sicilian,Central and southern Italy,19,Late Industrial,13,4,Late Industrial,14,12,
+sardinian,Central and southern Italy,8,Late Industrial,13,4,Late Industrial,14,12,
+italo_norman,Central and southern Italy,3,Late Industrial,13,4,Late Industrial,14,12,
+roman,Central and southern Italy,0,Late Industrial,13,4,Late Industrial,14,12,
+sinhala,Ceylon,8,Early Industrial,5,0,Early Industrial,6,0,
+han,China,205,Early Industrial,9,0,Late Industrial,13,8,
+bai,China,11,Early Industrial,9,0,Late Industrial,13,8,
+croatian,Croats and Slovenes,11,Late Industrial,13,5,Late Industrial,13,11,
+carantanian,Croats and Slovenes,6,Late Industrial,13,5,Late Industrial,13,11,
+czech,Czechs,14,Late Industrial,14,9,Late Industrial,14,13,
+danish,Denmark,14,Late Industrial,14,6,Late Industrial,14,12,
+swahili,East Africa,7,Early Industrial,4,0,Early Industrial,6,0,yes
+east_bantu,East Africa,6,Early Industrial,4,0,Early Industrial,6,0,yes
+egyptian,Egypt,11,Early Industrial,9,0,Late Industrial,12,4,
+remenkimi,Egypt,5,Early Industrial,9,0,Late Industrial,12,4,
+estonian,Estonia,13,Late Industrial,12,4,Late Industrial,13,12,
+ethiopian,Ethiopia,17,Early Industrial,4,0,Early Industrial,6,0,yes
+welayta,Ethiopia,15,Early Industrial,4,0,Early Industrial,6,0,yes
+finnish,Finland,12,Late Industrial,11,2,Late Industrial,14,11,
+karelian,Finland,8,Late Industrial,11,2,Late Industrial,14,11,
+french,France,64,Late Industrial,15,10,Late Industrial,15,15,
+occitan,France,40,Late Industrial,15,10,Late Industrial,15,15,
+arpitan,France,11,Late Industrial,15,10,Late Industrial,15,15,
+norman,France,7,Late Industrial,15,10,Late Industrial,15,15,
+breton,France,6,Late Industrial,15,10,Late Industrial,15,15,
+georgian,Georgians,13,Late Industrial,12,4,Late Industrial,13,10,
+avar,Georgians,0,Late Industrial,12,4,Late Industrial,13,10,
+franconian,Germany,47,Late Industrial,15,9,Late Industrial,15,15,
+saxon,Germany,41,Late Industrial,15,9,Late Industrial,15,15,
+bavarian,Germany,35,Late Industrial,15,9,Late Industrial,15,15,
+swabian,Germany,21,Late Industrial,15,9,Late Industrial,15,15,
+pommeranian,Germany,17,Late Industrial,15,9,Late Industrial,15,15,
+polabian,Germany,15,Late Industrial,15,9,Late Industrial,15,15,
+prussian,Germany,11,Late Industrial,15,9,Late Industrial,15,15,
+german,Germany,0,Late Industrial,15,9,Late Industrial,15,15,
+akan,Gold Coast and Togo,11,Early Industrial,4,0,Early Industrial,6,0,yes
+guan,Gold Coast and Togo,7,Early Industrial,4,0,Early Industrial,6,0,yes
+ewe,Gold Coast and Togo,5,Early Industrial,4,0,Early Industrial,6,0,yes
+english,Great Britain,40,Late Industrial,13,9,Late Industrial,15,15,
+scottish,Great Britain,11,Late Industrial,13,9,Late Industrial,15,15,
+welsh,Great Britain,11,Late Industrial,13,9,Late Industrial,15,15,
+gaelic,Great Britain,10,Late Industrial,13,9,Late Industrial,15,15,
+norse_gael,Great Britain,6,Late Industrial,13,9,Late Industrial,15,15,
+cornish,Great Britain,2,Late Industrial,13,9,Late Industrial,15,15,
+anglo_saxon,Great Britain,0,Late Industrial,13,9,Late Industrial,15,15,
+greek,Greece,78,Late Industrial,13,1,Late Industrial,14,11,
+hindustani,Hindustan and Bihar,28,Early Industrial,6,0,Early Industrial,7,0,
+hungarian,Hungary,41,Late Industrial,15,7,Late Industrial,15,12,
+icelandic,Iceland,4,Early Industrial,4,0,Early Industrial,7,0,yes
+assyrian,Iraq,6,Early Industrial,7,0,Early Industrial,9,0,
+mandaean,Iraq,2,Early Industrial,7,0,Early Industrial,9,0,
+bavlim,Iraq,0,Early Industrial,7,0,Early Industrial,9,0,
+irish,Ireland,13,Late Industrial,11,5,Late Industrial,12,11,
+japanese,Japan,65,Late Industrial,14,6,Late Industrial,15,15,
+ainu,Japan,8,Late Industrial,14,6,Late Industrial,15,15,
+ryukyuan,Japan,2,Late Industrial,14,6,Late Industrial,15,15,
+emishi,Japan,1,Late Industrial,14,6,Late Industrial,15,15,
+javanese,Java,10,Early Industrial,6,0,Early Industrial,6,0,
+kimek,Kazakhs and Kirghiz,43,Early Industrial,4,0,Early Industrial,6,0,yes
+kipchak,Kazakhs and Kirghiz,28,Early Industrial,4,0,Early Industrial,6,0,yes
+kirghiz,Kazakhs and Kirghiz,24,Early Industrial,4,0,Early Industrial,6,0,yes
+kazak,Kazakhs and Kirghiz,0,Early Industrial,4,0,Early Industrial,6,0,yes
+goryeo,Korea,44,Early Industrial,6,0,Early Industrial,9,0,
+balhae,Korea,0,Early Industrial,6,0,Early Industrial,9,0,
+goguryeo,Korea,0,Early Industrial,6,0,Early Industrial,9,0,
+kurdish,Kurds,12,Early Industrial,4,0,Early Industrial,6,0,yes
+latgalian,Latvia,8,Late Industrial,13,4,Late Industrial,13,12,
+mel,Liberia and the Guinea coast,15,Early Industrial,4,0,Early Industrial,7,0,yes
+kru,Liberia and the Guinea coast,12,Early Industrial,4,0,Early Industrial,7,0,yes
+lithuanian,Lithuania,13,Early Industrial,9,0,Late Industrial,12,10,
+kannada,"Madras, Mysore and Hyderabad",16,Early Industrial,5,0,Early Industrial,7,0,
+telugu,"Madras, Mysore and Hyderabad",16,Early Industrial,5,0,Early Industrial,7,0,
+tamil,"Madras, Mysore and Hyderabad",13,Early Industrial,5,0,Early Industrial,7,0,
+gond,"Madras, Mysore and Hyderabad",11,Early Industrial,5,0,Early Industrial,7,0,
+kochinim,"Madras, Mysore and Hyderabad",0,Early Industrial,5,0,Early Industrial,7,0,
+malay,Malays,28,Early Industrial,4,0,Early Industrial,6,0,yes
+senoi,Malays,5,Early Industrial,4,0,Early Industrial,6,0,yes
+khitan,Manchuria and Inner Mongolia,46,Early Industrial,6,0,Late Industrial,12,6,
+jurchen,Manchuria and Inner Mongolia,44,Early Industrial,6,0,Late Industrial,12,6,
+shiwei,Manchuria and Inner Mongolia,16,Early Industrial,6,0,Late Industrial,12,6,
+ongud,Manchuria and Inner Mongolia,1,Early Industrial,6,0,Late Industrial,12,6,
+mongol,Mongols and Tuvans,53,Early Industrial,4,0,Early Industrial,6,0,yes
+naiman,Mongols and Tuvans,21,Early Industrial,4,0,Early Industrial,6,0,yes
+uriankhai,Mongols and Tuvans,13,Early Industrial,4,0,Early Industrial,6,0,yes
+kerait,Mongols and Tuvans,12,Early Industrial,4,0,Early Industrial,6,0,yes
+oirat,Mongols and Tuvans,7,Early Industrial,4,0,Early Industrial,6,0,yes
+baranis,Morocco,23,Early Industrial,4,0,Early Industrial,7,0,yes
+nepali,Nepal,13,Early Industrial,4,0,Early Industrial,6,0,yes
+kirati,Nepal,4,Early Industrial,4,0,Early Industrial,6,0,yes
+dutch,Netherlands,13,Late Industrial,14,5,Late Industrial,15,11,
+frisian,Netherlands,4,Late Industrial,14,5,Late Industrial,15,11,
+cisalpine,Northern Italy,32,Late Industrial,14,8,Late Industrial,15,15,
+lombard,Northern Italy,2,Late Industrial,14,8,Late Industrial,15,15,
+norwegian,Norway,26,Late Industrial,14,6,Late Industrial,14,11,
+turkish,Ottoman Turks,34,Late Industrial,11,2,Late Industrial,14,9,
+turkmen,Ottoman Turks,12,Late Industrial,11,2,Late Industrial,14,9,
+sephardi,Ottoman Turks,0,Late Industrial,11,2,Late Industrial,14,9,
+dayak,Outer Islands,18,Early Industrial,4,0,Early Industrial,6,0,yes
+maluku,Outer Islands,12,Early Industrial,4,0,Early Industrial,6,0,yes
+bugis,Outer Islands,7,Early Industrial,4,0,Early Industrial,6,0,yes
+toraja,Outer Islands,7,Early Industrial,4,0,Early Industrial,6,0,yes
+nakkavaram,Outer Islands,4,Early Industrial,4,0,Early Industrial,6,0,yes
+papuan,Outer Islands,4,Early Industrial,4,0,Early Industrial,6,0,yes
+acehnese,Outer Islands,3,Early Industrial,4,0,Early Industrial,6,0,yes
+amis,Outer Islands,3,Early Industrial,4,0,Early Industrial,6,0,yes
+tangut,Peoples of west and south-west China,29,Early Industrial,4,0,Early Industrial,6,0,yes
+bouxcuengh,Peoples of west and south-west China,28,Early Industrial,4,0,Early Industrial,6,0,yes
+yi,Peoples of west and south-west China,26,Early Industrial,4,0,Early Industrial,6,0,yes
+qiang,Peoples of west and south-west China,19,Early Industrial,4,0,Early Industrial,6,0,yes
+yao,Peoples of west and south-west China,19,Early Industrial,4,0,Early Industrial,6,0,yes
+hmong,Peoples of west and south-west China,15,Early Industrial,4,0,Early Industrial,6,0,yes
+yughur,Peoples of west and south-west China,12,Early Industrial,4,0,Early Industrial,6,0,yes
+tuyuhun,Peoples of west and south-west China,11,Early Industrial,4,0,Early Industrial,6,0,yes
+shatuo,Peoples of west and south-west China,6,Early Industrial,4,0,Early Industrial,6,0,yes
+hlai,Peoples of west and south-west China,4,Early Industrial,4,0,Early Industrial,6,0,yes
+persian,Persia,37,Early Industrial,4,0,Early Industrial,9,0,
+daylamite,Persia,9,Early Industrial,4,0,Early Industrial,9,0,
+bisayan,Philippines,17,Early Industrial,8,0,Early Industrial,9,0,
+iloko,Philippines,6,Early Industrial,8,0,Early Industrial,9,0,
+tagalog,Philippines,4,Early Industrial,8,0,Early Industrial,9,0,
+polish,Poland,36,Late Industrial,13,5,Late Industrial,14,14,
+portuguese,Portugal,7,Late Industrial,14,3,Late Industrial,14,10,
+rajput,Princely States,17,Early Industrial,4,0,Early Industrial,6,0,yes
+kashmiri,Princely States,11,Early Industrial,4,0,Early Industrial,6,0,yes
+malvi,Princely States,10,Early Industrial,4,0,Early Industrial,6,0,yes
+punjabi,Punjab and Sind,17,Early Industrial,4,0,Early Industrial,7,0,
+sindhi,Punjab and Sind,9,Early Industrial,4,0,Early Industrial,7,0,
+vlach,Romania,29,Late Industrial,13,3,Late Industrial,14,13,
+russian,Russians,57,Late Industrial,15,6,Late Industrial,15,12,
+vepsian,Russians,16,Late Industrial,15,6,Late Industrial,15,12,
+mordvin,Russians,12,Late Industrial,15,6,Late Industrial,15,12,
+novgorodian,Russians,5,Late Industrial,15,6,Late Industrial,15,12,
+mari,Russians,3,Late Industrial,15,6,Late Industrial,15,12,
+merya,Russians,3,Late Industrial,15,6,Late Industrial,15,12,
+meshchera,Russians,2,Late Industrial,15,6,Late Industrial,15,12,
+ashkenazi,Russians,0,Late Industrial,15,6,Late Industrial,15,12,
+sami,Sami,23,Early Industrial,4,0,Early Industrial,6,0,yes
+malinke,Senegal and French Sudan,17,Early Industrial,4,0,Early Industrial,6,0,yes
+soninke,Senegal and French Sudan,13,Early Industrial,4,0,Early Industrial,6,0,yes
+bobo,Senegal and French Sudan,11,Early Industrial,4,0,Early Industrial,6,0,yes
+gur,Senegal and French Sudan,10,Early Industrial,4,0,Early Industrial,6,0,yes
+wolof,Senegal and French Sudan,9,Early Industrial,4,0,Early Industrial,6,0,yes
+songhai,Senegal and French Sudan,7,Early Industrial,4,0,Early Industrial,6,0,yes
+sorko,Senegal and French Sudan,6,Early Industrial,4,0,Early Industrial,6,0,yes
+bozo,Senegal and French Sudan,5,Early Industrial,4,0,Early Industrial,6,0,yes
+marka,Senegal and French Sudan,4,Early Industrial,4,0,Early Industrial,6,0,yes
+pulaar,Senegal and French Sudan,3,Early Industrial,4,0,Early Industrial,6,0,yes
+mossi,Senegal and French Sudan,1,Early Industrial,4,0,Early Industrial,6,0,yes
+serbian,Serbia,14,Late Industrial,12,2,Late Industrial,13,9,
+mon,Siam,16,Early Industrial,7,0,Late Industrial,13,6,
+tai,Siam,11,Early Industrial,7,0,Late Industrial,13,6,
+khanty,Siberia and the Far North,36,Early Industrial,8,0,Late Industrial,11,9,
+buryat,Siberia and the Far North,31,Early Industrial,8,0,Late Industrial,11,9,
+komi,Siberia and the Far North,11,Early Industrial,8,0,Late Industrial,11,9,
+mohe,Siberia and the Far North,11,Early Industrial,8,0,Late Industrial,11,9,
+nivkh,Siberia and the Far North,10,Early Industrial,8,0,Late Industrial,11,9,
+laktan,Siberia and the Far North,4,Early Industrial,8,0,Late Industrial,11,9,
+samoyed,Siberia and the Far North,4,Early Industrial,8,0,Late Industrial,11,9,
+slovien,Slovaks,9,Late Industrial,12,5,Late Industrial,13,12,
+sao,"Sokoto, Bornu and the central Sudan",16,Early Industrial,4,0,Early Industrial,6,0,yes
+hausa,"Sokoto, Bornu and the central Sudan",13,Early Industrial,4,0,Early Industrial,6,0,yes
+zaghawa,"Sokoto, Bornu and the central Sudan",12,Early Industrial,4,0,Early Industrial,6,0,yes
+kanuri,"Sokoto, Bornu and the central Sudan",5,Early Industrial,4,0,Early Industrial,6,0,yes
+nupe,"Sokoto, Bornu and the central Sudan",5,Early Industrial,4,0,Early Industrial,6,0,yes
+somali,Somalis and Afar,31,Early Industrial,4,0,Early Industrial,6,0,yes
+afar,Somalis and Afar,7,Early Industrial,4,0,Early Industrial,6,0,yes
+cuman,South Russia and Ukraine,28,Late Industrial,15,7,Late Industrial,15,12,
+pecheneg,South Russia and Ukraine,7,Late Industrial,15,7,Late Industrial,15,12,
+alan,South Russia and Ukraine,4,Late Industrial,15,7,Late Industrial,15,12,
+khazar,South Russia and Ukraine,4,Late Industrial,15,7,Late Industrial,15,12,
+volhynian,South Russia and Ukraine,0,Late Industrial,15,7,Late Industrial,15,12,
+andalusian,Spain,35,Late Industrial,15,4,Late Industrial,15,13,
+castilian,Spain,10,Late Industrial,15,4,Late Industrial,15,13,
+asturleonese,Spain,9,Late Industrial,15,4,Late Industrial,15,13,
+aragonese,Spain,6,Late Industrial,15,4,Late Industrial,15,13,
+galician,Spain,5,Late Industrial,15,4,Late Industrial,15,13,
+guanches,Spain,3,Late Industrial,15,4,Late Industrial,15,13,
+visigothic,Spain,0,Late Industrial,15,4,Late Industrial,15,13,
+swedish,Sweden,25,Late Industrial,14,7,Late Industrial,15,13,
+levantine,"Syria, Lebanon and Palestine",47,Early Industrial,9,0,Late Industrial,12,7,
+mustaarabi,"Syria, Lebanon and Palestine",0,Early Industrial,9,0,Late Industrial,12,7,
+radhanite,"Syria, Lebanon and Palestine",0,Early Industrial,9,0,Late Industrial,12,7,
+tajik,Tajiks,35,Early Industrial,4,0,Early Industrial,7,0,yes
+bodpa,Tibet and Bhutan,75,Early Industrial,4,0,Early Industrial,6,0,yes
+lhomon,Tibet and Bhutan,18,Early Industrial,4,0,Early Industrial,6,0,yes
+zhangzhung,Tibet and Bhutan,14,Early Industrial,4,0,Early Industrial,6,0,yes
+sumpa,Tibet and Bhutan,10,Early Industrial,4,0,Early Industrial,6,0,yes
+tsangpa,Tibet and Bhutan,6,Early Industrial,4,0,Early Industrial,6,0,yes
+karluk,Turkestan,28,Early Industrial,4,0,Early Industrial,7,0,
+khwarezmian,Turkestan,7,Early Industrial,4,0,Early Industrial,7,0,
+sogdian,Turkestan,0,Early Industrial,4,0,Early Industrial,7,0,
+uyghur,Uyghurs,32,Early Industrial,4,0,Early Industrial,6,0,yes
+saka,Uyghurs,0,Early Industrial,4,0,Early Industrial,6,0,yes
+tocharian,Uyghurs,0,Early Industrial,4,0,Early Industrial,6,0,yes
+cham,Vietnam and the Chams,7,Early Industrial,4,0,Early Industrial,6,0,
+viet,Vietnam and the Chams,7,Early Industrial,4,0,Early Industrial,6,0,
+bolghar,"Volga Tatars, Bashkirs and Chuvash",20,Late Industrial,10,4,Late Industrial,12,9,
+bashkir,"Volga Tatars, Bashkirs and Chuvash",15,Late Industrial,10,4,Late Industrial,12,9,
+chuvash,"Volga Tatars, Bashkirs and Chuvash",4,Late Industrial,10,4,Late Industrial,12,9,
+yemeni,Yemen,10,Early Industrial,4,0,Early Industrial,6,0,yes
+yoruba,"Yoruba, Benin and Igbo country",12,Early Industrial,4,0,Early Industrial,6,0,yes
+igbo,"Yoruba, Benin and Igbo country",4,Early Industrial,4,0,Early Industrial,6,0,yes
+edo,"Yoruba, Benin and Igbo country",3,Early Industrial,4,0,Early Industrial,6,0,yes

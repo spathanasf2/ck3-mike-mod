@@ -1,0 +1,72 @@
+modifier,block,low,high,vanilla_value,vanilla_line,meaning
+levy_reinforcement_rate,ruler,0,0.5,0.15,common/culture/innovations/00_high_medieval_innovations.txt:120,Levies refill faster
+levy_maintenance,ruler,-0.25,0.25,0.025,common/culture/traditions/tgp_traditions.txt:2293,Upkeep of levies
+levy_attack,ruler,0,2,2,common/laws/04_republic_laws.txt:2837,Damage of each levy soldier (base 10)
+levy_toughness,ruler,0,2,-2,common/culture/traditions/00_combat_traditions.txt:1344,Toughness of each levy soldier (base 10)
+siege_weapon_siege_value_mult,ruler,0,0.5,0.25,common/domiciles/buildings/00_camp_buildings.txt:2490,Siege progress of siege regiments
+siege_phase_time,ruler,-0.25,0,-0.1,common/culture/innovations/00_late_medieval_innovations.txt:182,Time between siege rolls (negative is faster)
+min_combat_roll,ruler,0,3,2,common/religion/tenet_types/00_tenet_types.txt:3548,Lowest battle roll of commanders (normally 0 of 10)
+supply_duration,ruler,0,0.5,1,common/culture/traditions/00_regional_traditions.txt:617,How long carried supplies last
+naval_movement_speed_mult,ruler,0,0.5,0.25,common/culture/innovations/00_early_medieval_innovations.txt:489,Speed of armies at sea
+embarkation_cost_mult,ruler,-0.5,0,-0.75,common/culture/innovations/00_tribal_innovations.txt:442,Price of putting an army on ships
+hard_casualty_modifier,ruler,-0.25,0,-0.15,common/culture/pillars/00_ethos.txt:29,Share of own losses that die
+enemy_hard_casualty_modifier,ruler,0,0.2,0.1,common/dynasty_perks/01_fp1_dynasty_perks.txt:171,Share of enemy losses that die
+men_at_arms_recruitment_cost,ruler,-0.25,0.25,-0.1,common/culture/innovations/tgp_innovations.txt:591,Price of regiments
+men_at_arms_maintenance,ruler,-0.25,0.25,-0.05,common/culture/innovations/00_early_medieval_innovations.txt:821,Upkeep of regiments
+army_maintenance_mult,ruler,-0.25,0.25,-0.25,common/culture/traditions/00_combat_traditions.txt:1341,Upkeep of armies in gold
+defender_advantage,ruler,0,5,5,common/culture/traditions/00_combat_traditions.txt:1859,Advantage when attacked in battle
+attacker_advantage,ruler,0,5,1,common/domiciles/buildings/00_yurt_buildings.txt:4791,Advantage when attacking in battle
+movement_speed,ruler,0,0.1,0.1,common/culture/innovations/00_early_medieval_innovations.txt:219,Speed of armies on land
+counter_efficiency,ruler,0,0.25,0.15,common/culture/traditions/00_combat_traditions.txt:2425,How well regiments counter the enemy's
+enemy_terrain_advantage,ruler,-0.5,0,-0.25,common/culture/traditions/00_combat_traditions.txt:2293,Enemy's gain from defending good ground
+maa_pursuit_mult,ruler,0,0.25,0.05,common/domiciles/buildings/00_chinese_estate_buildings.txt:20805,Pursuit of regiments
+maa_screen_mult,ruler,0,0.25,0.05,common/domiciles/buildings/00_chinese_estate_buildings.txt:16212,Screen of regiments
+skirmishers_damage_mult,ruler,0,0.2,0.05,common/culture/innovations/00_tribal_innovations.txt:216,Damage of light foot
+skirmishers_maintenance_mult,ruler,-0.1,0.1,0.05,common/culture/innovations/00_tribal_innovations.txt:217,Upkeep of light foot
+archers_damage_mult,ruler,0,0.2,0.05,common/culture/innovations/00_high_medieval_innovations.txt:212,Damage of archers and crossbowmen
+archers_maintenance_mult,ruler,-0.1,0.1,0.05,common/culture/innovations/00_high_medieval_innovations.txt:213,Upkeep of archers and crossbowmen
+heavy_infantry_damage_mult,ruler,0,0.2,0.05,common/culture/innovations/00_late_medieval_innovations.txt:237,Damage of heavy foot
+heavy_infantry_maintenance_mult,ruler,-0.1,0.1,0.05,common/culture/innovations/00_early_medieval_innovations.txt:286,Upkeep of heavy foot
+pikemen_damage_mult,ruler,0,0.2,0.05,common/culture/innovations/00_late_medieval_innovations.txt:239,Damage of pikemen
+pikemen_maintenance_mult,ruler,-0.1,0.1,0.05,common/culture/innovations/00_early_medieval_innovations.txt:288,Upkeep of pikemen
+gunpowder_damage_mult,ruler,0,0.2,0.05,common/culture/innovations/00_late_medieval_innovations.txt:243,Damage of hand-gun regiments
+gunpowder_maintenance_mult,ruler,-0.1,0.1,0.05,common/culture/innovations/00_late_medieval_innovations.txt:244,Upkeep of hand-gun regiments
+build_gold_cost,ruler,-0.2,0.2,0.15,common/culture/traditions/00_societal_traditions.txt:266,Price of buildings
+district_build_gold_cost,ruler,-0.2,0.2,-0.03,common/domiciles/buildings/00_merchant_company_buildings.txt:25660,Price of districts
+holding_build_gold_cost,ruler,-0.2,0.2,-0.05,common/domiciles/buildings/00_chinese_estate_buildings.txt:9251,"Price of new castles, cities and temples"
+build_speed,ruler,-0.2,0,-0.15,common/culture/innovations/00_late_medieval_innovations.txt:298,Building time (negative is faster)
+district_build_speed,ruler,-0.2,0,-0.015,common/domiciles/buildings/00_merchant_company_buildings.txt:26348,Building time of districts (negative is faster)
+holding_build_speed,ruler,-0.2,0,-0.05,common/domiciles/buildings/00_chinese_estate_buildings.txt:9252,"Building time of castles, cities and temples (negative is faster)"
+title_creation_cost_mult,ruler,-0.25,0.25,-0.2,common/culture/innovations/00_high_medieval_innovations.txt:341,Price of creating titles
+mercenary_hire_cost_mult,ruler,-0.25,0.25,0.15,common/culture/eras/00_culture_eras.txt:56,Price of mercenaries
+prosperity_growth_factor,ruler,0,0.15,0.05,common/culture/innovations/00_early_medieval_innovations.txt:405,Growth of prosperity
+character_travel_speed_mult,ruler,0,0.25,0.1,common/culture/traditions/00_combat_traditions.txt:1679,Speed of travellers
+trade_capacity_add,ruler,0,4,2,common/culture/innovations/00_high_medieval_innovations.txt:582,Goods on each trade route
+trade_route_length_add,ruler,0,4,1,common/culture/innovations/00_early_medieval_innovations.txt:490,Length of trade routes
+vassal_limit,ruler,0,20,20,common/culture/innovations/00_late_medieval_innovations.txt:409,Vassals without a penalty
+diplomatic_range_mult,ruler,0,0.5,-0.25,common/culture/traditions/00_realm_traditions.txt:1814,Reach of diplomacy
+cultural_head_fascination_mult,ruler,0,0.15,0.05,common/culture/pillars/00_ethos.txt:50,Speed of the innovation chosen by the culture head
+life_expectancy,ruler,0,3,3,common/culture/innovations/tgp_innovations.txt:672,Years of life
+stationed_maa_reinforcement_rate,county,0,0.2,0.05,common/buildings/regular_district_buildings/00_military_district_buildings.txt:2886,Regiments stationed here refill faster
+supply_limit_mult,county,0,0.25,1,common/buildings/special_buildings/00_special_buildings.txt:2641,Soldiers that can live off the county
+epidemic_resistance,county,0,15,10,common/culture/innovations/02_ce1_innovations.txt:21,Resistance to epidemics
+trade_category_minerals_production_mult,county,0,0.3,0.25,common/culture/innovations/00_late_medieval_innovations.txt:572,Output of ores and other minerals
+trade_category_base_metals_production_mult,county,0,0.3,0.1,common/culture/traditions/00_realm_traditions.txt:1410,Output of base metals
+trade_category_guild_goods_production_mult,county,0,0.3,0.25,common/culture/innovations/00_high_medieval_innovations.txt:425,Output of workshop goods
+trade_category_agricultural_goods_production_mult,county,0,0.3,0.1,common/religion/tenet_types/00_tenet_types.txt:6540,Output of farm goods
+trade_good_iron_production_mult,county,0,0.3,0.2,common/culture/innovations/00_high_medieval_innovations.txt:515,Output of iron
+trade_good_books_paper_production_mult,county,0,0.3,0.25,common/culture/innovations/00_late_medieval_innovations.txt:484,Output of books and paper
+monthly_agricultural_tax,holding,0,0.3,0.05,common/terrain_types/00_terrains.txt:60,Gold a month from farms in each holding
+monthly_artisan_tax,holding,0,0.6,0.25,common/buildings/regular_primary_buildings.txt:52,Gold a month from workshops in each holding
+monthly_civic_tax,holding,0,0.3,2,common/buildings/special_buildings/00_special_buildings.txt:3077,Gold a month from offices in each holding
+monthly_commerce_tax,holding,0,0.3,0.5,common/buildings/regular_primary_buildings.txt:294,Gold a month from trade in each holding
+monthly_maritime_tax,holding,0,0.3,1,common/buildings/special_buildings/00_special_buildings.txt:10544,Gold a month from ports in each holding
+monthly_mining_tax,holding,0,0.3,0.02,common/terrain_types/00_terrains.txt:86,Gold a month from mines in each holding
+monthly_urban_tax,holding,0,0.3,normal_building_tax_tier_1,common/buildings/great_district_buildings/republic_great_plaza_district_buildings.txt:267,Gold a month from towns in each holding
+monthly_province_size_change_when_below_baseline_mult,holding,0,0.2,0.1,common/culture/innovations/00_high_medieval_innovations.txt:454,Growth of settlements
+defender_holding_advantage,holding,0,5,5,common/culture/innovations/tgp_innovations.txt:163,Advantage of defenders at the holding
+culture_innovation_progress_chance_from_spread_add,culture,0,10,-20,common/culture/traditions/tgp_traditions.txt:543,Chance a month that the spreading innovation advances
+damage,regiments,0,10,6,common/culture/innovations/tgp_innovations.txt:397,Damage of each regiment of the type
+toughness,regiments,0,6,2,common/culture/innovations/tgp_innovations.txt:398,Toughness of each regiment of the type
+screen,regiments,0,6,5,common/culture/innovations/tgp_innovations.txt:399,Screen of each regiment of the type
+siege_value,regiments,0,0.2,0.1,common/culture/innovations/tgp_innovations.txt:639,Siege progress of each regiment of the type

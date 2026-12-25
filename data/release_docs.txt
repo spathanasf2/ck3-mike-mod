@@ -9,6 +9,7 @@ Conflicts.txt
 ConsolidationManifest.txt
 CountyChecks.csv
 Debate.txt
+Economy.txt
 Election.txt
 ElectorFamilies.txt
 Events.txt
@@ -18,6 +19,7 @@ MapChanges.txt
 MapReport.txt
 IncomingFamilies.txt
 LabourMinistry.txt
+Levies.txt
 LocalHiring.txt
 Ministers.txt
 Nations01.txt
@@ -26,6 +28,7 @@ Parliament.txt
 PlayerGuide.txt
 PlaytestResults.txt
 Pressure.txt
+Prosperity.txt
 RealmSeats.csv
 Realms.txt
 RoyalStanding.txt

@@ -1,0 +1,3443 @@
+﻿# Written by tools/industry_prices.py from CK3 1.21.2 and data/industry/price_steps.csv. Change the table, not this file.
+# Each value is CK3's own with a step for the Early and the Late Industrial era. This file loads last and replaces them one by one.
+
+# Ceiling of tiny sums in events (00_basic_values.txt)
+tiny_gold_max_value = {
+	value = tiny_gold_max_value_static
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				multiply = 10
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				multiply = 5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				multiply = 3
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				multiply = 1.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				multiply = 1
+			}
+			else = {
+				multiply = 0.75
+			}
+		}
+	}
+}
+
+# Ceiling of minor sums in events (00_basic_values.txt)
+minor_gold_max_value = {
+	value = minor_gold_max_value_static
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				multiply = 10
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				multiply = 5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				multiply = 3
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				multiply = 1.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				multiply = 1
+			}
+			else = {
+				multiply = 0.75
+			}
+		}
+	}
+}
+
+# Ceiling of medium sums in events (00_basic_values.txt)
+medium_gold_max_value = {
+	value = medium_gold_max_value_static
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				multiply = 10
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				multiply = 5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				multiply = 3
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				multiply = 1.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				multiply = 1
+			}
+			else = {
+				multiply = 0.75
+			}
+		}
+	}
+}
+
+# Ceiling of major sums in events (00_basic_values.txt)
+major_gold_max_value = {
+	value = major_gold_max_value_static
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				multiply = 10
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				multiply = 5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				multiply = 3
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				multiply = 1.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				multiply = 1
+			}
+			else = {
+				multiply = 0.75
+			}
+		}
+	}
+}
+
+# Ceiling of massive sums in events (00_basic_values.txt)
+massive_gold_max_value = {
+	value = massive_gold_max_value_static
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				multiply = 10
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				multiply = 5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				multiply = 3
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				multiply = 1.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				multiply = 1
+			}
+			else = {
+				multiply = 0.75
+			}
+		}
+	}
+}
+
+# Ceiling of monumental sums in events (00_basic_values.txt)
+monumental_gold_max_value = {
+	value = monumental_gold_max_value_static
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				multiply = 10
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				multiply = 5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				multiply = 3
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				multiply = 1.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				multiply = 1
+			}
+			else = {
+				multiply = 0.75
+			}
+		}
+	}
+}
+
+# The same for state treasuries (00_basic_values.txt)
+tiny_treasury_max_value = {
+	value = tiny_treasury_max_value_static
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				multiply = 10
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				multiply = 5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				multiply = 3
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				multiply = 1.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				multiply = 1
+			}
+			else = {
+				multiply = 0.75
+			}
+		}
+		if = {
+			limit = {
+				highest_held_title_tier = tier_hegemony
+			}
+			multiply = 2
+		}
+	}
+}
+
+# The same for state treasuries (00_basic_values.txt)
+minor_treasury_max_value = {
+	value = minor_treasury_max_value_static
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				multiply = 10
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				multiply = 5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				multiply = 3
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				multiply = 1.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				multiply = 1
+			}
+			else = {
+				multiply = 0.75
+			}
+		}
+		if = {
+			limit = {
+				highest_held_title_tier = tier_hegemony
+			}
+			multiply = 2
+		}
+	}
+}
+
+# The same for state treasuries (00_basic_values.txt)
+medium_treasury_max_value = {
+	value = medium_treasury_max_value_static
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				multiply = 10
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				multiply = 5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				multiply = 3
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				multiply = 1.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				multiply = 1
+			}
+			else = {
+				multiply = 0.75
+			}
+		}
+		if = {
+			limit = {
+				highest_held_title_tier = tier_hegemony
+			}
+			multiply = 2
+		}
+	}
+}
+
+# The same for state treasuries (00_basic_values.txt)
+major_treasury_max_value = {
+	value = major_treasury_max_value_static
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				multiply = 10
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				multiply = 5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				multiply = 3
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				multiply = 1.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				multiply = 1
+			}
+			else = {
+				multiply = 0.75
+			}
+		}
+		if = {
+			limit = {
+				highest_held_title_tier = tier_hegemony
+			}
+			multiply = 2
+		}
+	}
+}
+
+# The same for state treasuries (00_basic_values.txt)
+massive_treasury_max_value = {
+	value = massive_treasury_max_value_static
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				multiply = 10
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				multiply = 5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				multiply = 3
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				multiply = 1.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				multiply = 1
+			}
+			else = {
+				multiply = 0.75
+			}
+		}
+		if = {
+			limit = {
+				highest_held_title_tier = tier_hegemony
+			}
+			multiply = 2
+		}
+	}
+}
+
+# The same for state treasuries (00_basic_values.txt)
+monumental_treasury_max_value = {
+	value = monumental_treasury_max_value_static
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				multiply = 10
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				multiply = 5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				multiply = 3
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				multiply = 1.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				multiply = 1
+			}
+			else = {
+				multiply = 0.75
+			}
+		}
+		if = {
+			limit = {
+				highest_held_title_tier = tier_hegemony
+			}
+			multiply = 2
+		}
+	}
+}
+
+# Wages at court (00_court_position_values.txt)
+tiny_court_position_salary = {
+	add = {
+		value = 0.05
+		desc = COURT_POSITION_SALARY_BREAKDOWN_BASE
+		format = "BASE_VALUE_FORMAT_DECIMALS"
+	}
+	scope:liege = {
+		if = {
+			limit = {
+				sub_realm_size >= 120
+			}
+			multiply = {
+				value = 1.6
+				desc = enormous_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			} 
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 90
+			}
+			multiply = {
+				value = 1.4
+				desc = large_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			} 
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 60
+			}
+			multiply = {
+				value = 1.2
+				desc = medium_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 30
+			}
+			multiply =  {
+				value =  1.1
+				desc = small_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply =  {
+				value =  4.5
+				desc = culture_era_w20c_late_industrial_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply =  {
+				value =  2.25
+				desc = culture_era_w20c_early_industrial_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+			}
+			multiply =  {
+				value =  1.75
+				desc = culture_era_late_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+			}
+			multiply = {
+				value = 1.5
+				desc = culture_era_high_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+			}
+			multiply = {
+				value = 1.25
+				desc = culture_era_early_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				highest_held_title_tier >= tier_empire
+			}
+			multiply = {
+				value = 1.25
+				desc = empire_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_tribal
+			}
+			multiply = {
+				value = 0.25
+				desc = tribal_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_nomadic
+			}
+			multiply = {
+				value = 0.5
+				desc = nomad_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_ecclesiastical
+			}
+			multiply = {
+				value = 0.25
+				desc = ecclesiastical_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = { government_has_flag = government_is_merchant }
+			if = {
+				limit = { house ?= { has_house_unity_parameter = unity_deputy_positions_cost_less } }
+				multiply = {
+					value = 0.5
+					desc = merchant_reduction_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			if = {
+				limit = { house ?= { has_house_unity_parameter = unity_deputy_positions_cost_significantly_less } }
+				multiply = {
+					value = 0.25
+					desc = merchant_reduction_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+		}
+		if = {
+			limit = {
+				culture = {
+					has_cultural_parameter = cheaper_court_positions
+				}
+			}
+			multiply = {
+				value = 0.8
+				desc = esteemed_hospitality_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					has_game_rule = hard_difficulty
+					has_game_rule = very_hard_difficulty
+				}
+				is_ai = yes
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Wages at court (00_court_position_values.txt)
+minor_court_position_salary = {
+	add = {
+		value = 0.12
+		desc = COURT_POSITION_SALARY_BREAKDOWN_BASE
+		format = "BASE_VALUE_FORMAT_DECIMALS"
+	}
+	scope:liege = {
+		if = {
+			limit = {
+				sub_realm_size >= 120
+			}
+			multiply = {
+				value = 1.6
+				desc = enormous_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			} 
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 90
+			}
+			multiply = {
+				value = 1.4
+				desc = large_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			} 
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 60
+			}
+			multiply = {
+				value = 1.2
+				desc = medium_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 30
+			}
+			multiply =  {
+				value =  1.1
+				desc = small_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply =  {
+				value =  4.5
+				desc = culture_era_w20c_late_industrial_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply =  {
+				value =  2.25
+				desc = culture_era_w20c_early_industrial_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+			}
+			multiply =  {
+				value =  1.75
+				desc = culture_era_late_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+			}
+			multiply = {
+				value = 1.5
+				desc = culture_era_high_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+			}
+			multiply = {
+				value = 1.25
+				desc = culture_era_early_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				highest_held_title_tier >= tier_empire
+			}
+			multiply = {
+				value = 1.25
+				desc = empire_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_tribal
+			}
+			multiply = {
+				value = 0.25
+				desc = tribal_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_nomadic
+			}
+			multiply = {
+				value = 0.5
+				desc = nomad_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_ecclesiastical
+			}
+			multiply = {
+				value = 0.25
+				desc = ecclesiastical_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = { government_has_flag = government_is_merchant }
+			if = {
+				limit = { house ?= { has_house_unity_parameter = unity_deputy_positions_cost_less } }
+				multiply = {
+					value = 0.5
+					desc = merchant_reduction_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			if = {
+				limit = { house ?= { has_house_unity_parameter = unity_deputy_positions_cost_significantly_less } }
+				multiply = {
+					value = 0.25
+					desc = merchant_reduction_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+		}
+		if = {
+			limit = {
+				culture = {
+					has_cultural_parameter = cheaper_court_positions
+				}
+			}
+			multiply = {
+				value = 0.8
+				desc = esteemed_hospitality_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		# TGP parameters
+		if = {
+			limit = {
+				has_title = title:h_china
+				top_participant_group:dynastic_cycle ?= { has_participant_group_parameter = dynastic_cycle_hegemony_higher_court_position_salaries }
+			}
+			multiply = {
+				value = {
+					value = 1
+					add = dynastic_cycle_hegemony_higher_court_position_salaries_value
+				}
+				desc = dynastic_cycle_hegemony_higher_court_position_salaries_desc
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			} 
+		}
+		if = {
+			limit = {
+				OR = {
+					has_game_rule = hard_difficulty
+					has_game_rule = very_hard_difficulty
+				}
+				is_ai = yes
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Wages at court (00_court_position_values.txt)
+medium_court_position_salary = {
+	add = {
+		value = 0.25
+		desc = COURT_POSITION_SALARY_BREAKDOWN_BASE
+		format = "BASE_VALUE_FORMAT_DECIMALS"
+	}
+	scope:liege = {
+		if = {
+			limit = {
+				sub_realm_size >= 120
+			}
+			multiply = {
+				value = 1.6
+				desc = enormous_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 90
+			}
+			multiply = {
+				value = 1.4
+				desc = large_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 60
+			}
+			multiply = {
+				value = 1.2
+				desc = medium_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 30
+			}
+			multiply =  {
+				value =  1.1
+				desc = small_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = {
+				value = 4.5
+				desc = culture_era_w20c_late_industrial_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = {
+				value = 2.25
+				desc = culture_era_w20c_early_industrial_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+			}
+			multiply = {
+				value = 1.75
+				desc = culture_era_late_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+			}
+			multiply = {
+				value = 1.5
+				desc = culture_era_high_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+			}
+			multiply = {
+				value = 1.25
+				desc = culture_era_early_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				highest_held_title_tier >= tier_empire
+			}
+			multiply = {
+				value = 1.25
+				desc = empire_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_tribal
+			}
+			multiply = {
+				value = 0.25
+				desc = tribal_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_nomadic
+			}
+			multiply = {
+				value = 0.5
+				desc = nomad_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_ecclesiastical
+			}
+			multiply = {
+				value = 0.25
+				desc = ecclesiastical_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = { government_has_flag = government_is_merchant }
+			# Merchant default discount
+			multiply = {
+				value = merchant_court_position_base_cost_mult
+				desc = merchant_court_position_base_cost_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+			if = {
+				limit = { house ?= { has_house_unity_parameter = unity_deputy_positions_cost_less } }
+				multiply = {
+					value = 0.5
+					desc = merchant_reduction_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			if = {
+				limit = { house ?= { has_house_unity_parameter = unity_deputy_positions_cost_significantly_less } }
+				multiply = {
+					value = 0.25
+					desc = merchant_reduction_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+		}
+		if = {
+			limit = {
+				culture = {
+					has_cultural_parameter = cheaper_court_positions
+				}
+			}
+			multiply = {
+				value = 0.8
+				desc = esteemed_hospitality_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		# TGP parameters
+		if = {
+			limit = {
+				has_title = title:h_china
+				top_participant_group:dynastic_cycle ?= { has_participant_group_parameter = dynastic_cycle_hegemony_higher_court_position_salaries }
+			}
+			multiply = {
+				value = {
+					value = 1
+					add = dynastic_cycle_hegemony_higher_court_position_salaries_value
+				}
+				desc = dynastic_cycle_hegemony_higher_court_position_salaries_desc
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			} 
+		}
+		if = {
+			limit = {
+				OR = {
+					has_game_rule = hard_difficulty
+					has_game_rule = very_hard_difficulty
+				}
+				is_ai = yes
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Wages at court (00_court_position_values.txt)
+major_court_position_salary = {
+	add = {
+		value = 0.5
+		desc = COURT_POSITION_SALARY_BREAKDOWN_BASE
+		format = "BASE_VALUE_FORMAT_DECIMALS"
+	}
+	scope:liege = {
+		if = {
+			limit = {
+				sub_realm_size >= 120
+			}
+			multiply = {
+				value = 1.6
+				desc = enormous_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 90
+			}
+			multiply = {
+				value = 1.4
+				desc = large_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 60
+			}
+			multiply = {
+				value = 1.2
+				desc = medium_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 30
+			}
+			multiply =  {
+				value =  1.1
+				desc = small_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply = {
+				value = 4.5
+				desc = culture_era_w20c_late_industrial_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = {
+				value = 2.25
+				desc = culture_era_w20c_early_industrial_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+			}
+			multiply = {
+				value = 1.75
+				desc = culture_era_late_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+			}
+			multiply = {
+				value = 1.5
+				desc = culture_era_high_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+			}
+			multiply = {
+				value = 1.25
+				desc = culture_era_early_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				highest_held_title_tier >= tier_empire
+			}
+			multiply = {
+				value = 1.25
+				desc = empire_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_tribal
+			}
+			multiply = {
+				value = 0.25
+				desc = tribal_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_nomadic
+			}
+			multiply = {
+				value = 0.5
+				desc = nomad_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_ecclesiastical
+			}
+			multiply = {
+				value = 0.25
+				desc = ecclesiastical_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = { government_has_flag = government_is_merchant }
+			# Merchant default discount
+			multiply = {
+				value = merchant_court_position_base_cost_mult
+				desc = merchant_court_position_base_cost_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+			if = {
+				limit = { house ?= { has_house_unity_parameter = unity_deputy_positions_cost_less } }
+				multiply = {
+					value = 0.5
+					desc = merchant_reduction_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			if = {
+				limit = { house ?= { has_house_unity_parameter = unity_deputy_positions_cost_significantly_less } }
+				multiply = {
+					value = 0.25
+					desc = merchant_reduction_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+		}
+		if = {
+			limit = {
+				culture = {
+					has_cultural_parameter = cheaper_court_positions
+				}
+			}
+			multiply = {
+				value = 0.8
+				desc = esteemed_hospitality_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		# TGP parameters
+		if = {
+			limit = {
+				has_title = title:h_china
+				top_participant_group:dynastic_cycle ?= { has_participant_group_parameter = dynastic_cycle_hegemony_higher_court_position_salaries }
+			}
+			multiply = {
+				value = {
+					value = 1
+					add = dynastic_cycle_hegemony_higher_court_position_salaries_value
+				}
+				desc = dynastic_cycle_hegemony_higher_court_position_salaries_desc
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			} 
+		}
+		if = {
+			limit = {
+				OR = {
+					has_game_rule = hard_difficulty
+					has_game_rule = very_hard_difficulty
+				}
+				is_ai = yes
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Wage of the physician (00_court_position_values.txt)
+court_position_physician_salary = {
+	add = {
+		value = 0.1
+		desc = COURT_POSITION_SALARY_BREAKDOWN_BASE
+		format = "BASE_VALUE_FORMAT_DECIMALS"
+	}
+	scope:liege ?= {
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				multiply =  {
+					value =  4.5
+					desc = culture_era_w20c_late_industrial_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+				}
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				multiply =  {
+					value =  2.25
+					desc = culture_era_w20c_early_industrial_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+				}
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				multiply =  {
+					value =  1.75
+					desc = culture_era_late_medieval_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+				}
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				multiply = {
+					value = 1.5
+					desc = culture_era_high_medieval_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+				}
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				multiply = {
+					value = 1.25
+					desc = culture_era_early_medieval_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+				} 
+			}
+		}
+		if = {
+			limit = {
+				highest_held_title_tier >= tier_empire
+			}
+			multiply = {
+				value = 1.25
+				desc = empire_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			} 
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_tribal
+			}
+			multiply = {
+				value = 0.25
+				desc = tribal_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			} 
+		}
+		if = {
+			limit = { government_has_flag = government_is_merchant }
+			# Merchant default discount
+			multiply = {
+				value = merchant_court_position_base_cost_mult
+				desc = merchant_court_position_base_cost_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+			if = {
+				limit = { house ?= { has_house_unity_parameter = unity_deputy_positions_cost_less } }
+				multiply = {
+					value = 0.5
+					desc = merchant_reduction_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			if = {
+				limit = { house ?= { has_house_unity_parameter = unity_deputy_positions_cost_significantly_less } }
+				multiply = {
+					value = 0.25
+					desc = merchant_reduction_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_ecclesiastical
+			}
+			multiply = {
+				value = 0.25
+				desc = ecclesiastical_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = {
+				culture = {
+					has_cultural_parameter = cheaper_court_positions
+				}
+			}
+			multiply = {
+				value = 0.8
+				desc = esteemed_hospitality_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = {
+				has_title = title:h_china
+				top_participant_group:dynastic_cycle ?= { has_participant_group_parameter = dynastic_cycle_hegemony_higher_court_position_salaries }
+			}
+			multiply = {
+				value = {
+					value = 1
+					add = dynastic_cycle_hegemony_higher_court_position_salaries_value
+				}
+				desc = dynastic_cycle_hegemony_higher_court_position_salaries_desc
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			} 
+		}
+	}
+	if = {
+		limit = {
+			OR = {
+				has_game_rule = hard_difficulty
+				has_game_rule = very_hard_difficulty
+			}
+			scope:liege ?= {
+				is_ai = yes
+			}
+		}
+		multiply = 0
+	}
+}
+
+# Wage of the antiquarian (00_court_position_values.txt)
+court_position_antiquarian_salary = {
+	add = {
+		value = 0.15
+		desc = COURT_POSITION_SALARY_BREAKDOWN_BASE
+		format = "BASE_VALUE_FORMAT_DECIMALS"
+	}
+	scope:liege = {
+		if = {
+			limit = {
+				sub_realm_size >= 120
+			}
+			multiply = {
+				value = 1.6
+				desc = enormous_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			} 
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 90
+			}
+			multiply = {
+				value = 1.4
+				desc = large_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			} 
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 60
+			}
+			multiply = {
+				value = 1.2
+				desc = medium_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				sub_realm_size >= 30
+			}
+			multiply =  {
+				value =  1.1
+				desc = small_realm_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+			}
+			multiply =  {
+				value =  4.5
+				desc = culture_era_w20c_late_industrial_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply =  {
+				value =  2.25
+				desc = culture_era_w20c_early_industrial_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+			}
+			multiply =  {
+				value =  1.75
+				desc = culture_era_late_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+			}
+			multiply = {
+				value = 1.5
+				desc = culture_era_high_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+			}
+			multiply = {
+				value = 1.25
+				desc = culture_era_early_medieval_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			} 
+		}
+		if = {
+			limit = {
+				highest_held_title_tier >= tier_empire
+			}
+			multiply = {
+				value = 1.25
+				desc = empire_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			} 
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_tribal
+			}
+			multiply = {
+				value = 0.25
+				desc = tribal_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			} 
+		}
+		if = {
+			limit = {
+				government_has_flag = government_is_ecclesiastical
+			}
+			multiply = {
+				value = 0.25
+				desc = ecclesiastical_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		if = {
+			limit = { government_has_flag = government_is_merchant }
+			# Merchant default discount
+			multiply = {
+				value = merchant_court_position_base_cost_mult
+				desc = merchant_court_position_base_cost_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+			if = {
+				limit = { house ?= { has_house_unity_parameter = unity_deputy_positions_cost_less } }
+				multiply = {
+					value = 0.5
+					desc = merchant_reduction_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+			if = {
+				limit = { house ?= { has_house_unity_parameter = unity_deputy_positions_cost_significantly_less } }
+				multiply = {
+					value = 0.25
+					desc = merchant_reduction_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+				}
+			}
+		}
+		if = {
+			limit = {
+				culture = {
+					has_cultural_parameter = cheaper_court_positions
+				}
+			}
+			multiply = {
+				value = 0.8
+				desc = esteemed_hospitality_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_MINUS_POSITIVE"
+			}
+		}
+		# TGP parameters
+		if = {
+			limit = {
+				has_title = title:h_china
+				top_participant_group:dynastic_cycle ?= { has_participant_group_parameter = dynastic_cycle_hegemony_higher_court_position_salaries }
+			}
+			multiply = {
+				value = {
+					value = 1
+					add = dynastic_cycle_hegemony_higher_court_position_salaries_value
+				}
+				desc = dynastic_cycle_hegemony_higher_court_position_salaries_desc
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					has_game_rule = hard_difficulty
+					has_game_rule = very_hard_difficulty
+				}
+				is_ai = yes
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Table, lodging, clothes and servants of a royal court (00_court_amenities_values.txt)
+base_court_amenities_cost = {
+	value = sub_realm_size
+	divide = {
+		add = 4
+		subtract = {
+			add = 0.25
+			multiply = court_grandeur_current_level
+		}
+	}
+	if = { # Add a baseline depending on rank
+		limit = {
+			highest_held_title_tier >= tier_empire
+		}
+		add = 20
+	}
+	else = {
+		add = 10
+	}
+	if = {
+		limit = {
+			culture = {
+				has_cultural_era_or_later = culture_era_w20c_late_industrial
+			}
+		}
+		multiply = {
+			value = 4.5
+		}
+	}
+	else_if = {
+		limit = {
+			culture = {
+				has_cultural_era_or_later = culture_era_w20c_early_industrial
+			}
+		}
+		multiply = {
+			value = 2.25
+		}
+	}
+	else_if = {
+		limit = {
+			culture = {
+				has_cultural_era_or_later = culture_era_late_medieval
+			}
+		}
+		multiply = {
+			value = 1.75
+		}
+	}
+	else_if = {
+		limit = {
+			culture = {
+				has_cultural_era_or_later = culture_era_high_medieval
+			}
+		}
+		multiply = {
+			value = 1.5
+		}
+	}
+	else_if = {
+		limit = {
+			culture = {
+				has_cultural_era_or_later = culture_era_early_medieval
+			}
+		}
+		multiply = {
+			value = 1.25
+		}
+	}
+	if = {
+		limit = {
+			has_game_rule = hard_difficulty
+			is_ai = yes
+		}
+		multiply = 0.75
+	}
+	else_if = {
+		limit = {
+			has_game_rule = very_hard_difficulty
+			is_ai = yes
+		}
+		multiply = 0.5
+	}
+}
+
+# Feasts, hunts, tours and other activities (00_activity_values.txt)
+activity_cost_scale_by_era = {
+	value = 0
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				add = 3.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				add = 1.75
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				add = 1.25
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				add = 1
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				add = 0.75
+			}
+			else = {
+				add = 0.5
+			}
+		}
+	}
+}
+
+# Spreading a legend (06_ce1_legends_values.txt)
+legend_cost_scale_by_era = {
+	value = 0
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture ?= {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				add = 4.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				add = 2.25
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				add = 1.6
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				add = 1.4
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				add = 1.2
+			}
+			else = {
+				add = 1
+			}
+		}
+	}
+}
+
+# Tasks given to courtiers (06_ce1_legends_values.txt)
+monthly_court_position_task_cost = {
+	value = monthly_court_position_task_cost_value
+	scope:liege = {
+		#Scale by tier
+		multiply = {
+			value = primary_title.tier
+			subtract = 1
+			min = 1
+		}
+		# Merchants pay more
+		if = {
+			limit = {
+				government_has_flag = government_is_merchant
+			}
+			multiply = {
+				value = 2
+				desc = merchant_salary_mod
+				format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+			}
+		}
+		# Performance-heavy, so we let the AI cheat very lightly here
+		if = {
+			limit = {
+				is_ai = no
+			}
+			#Scale by era
+			if = {
+				limit = {
+					scope:liege.culture ?= { has_cultural_era_or_later = culture_era_w20c_late_industrial }
+				}
+				multiply =  {
+					value =  4.5
+					desc = culture_era_w20c_late_industrial_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+				}
+			}
+			else_if = {
+				limit = {
+					scope:liege.culture ?= { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+				}
+				multiply =  {
+					value =  2.25
+					desc = culture_era_w20c_early_industrial_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+				}
+			}
+			else_if = {
+				limit = {
+					scope:liege.culture ?= { has_cultural_era_or_later = culture_era_late_medieval }
+				}
+				multiply =  {
+					value =  1.75
+					desc = culture_era_late_medieval_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+				}
+			}
+			else_if = {
+				limit = {
+					scope:liege.culture ?= { has_cultural_era_or_later = culture_era_high_medieval }
+				}
+				multiply = {
+					value = 1.5
+					desc = culture_era_high_medieval_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+				}
+			}
+			else_if = {
+				limit = {
+					scope:liege.culture ?= { has_cultural_era_or_later = culture_era_early_medieval }
+				}
+				multiply = {
+					value = 1.25
+					desc = culture_era_early_medieval_salary_mod
+					format = "BASE_VALUE_FORMAT_DECIMALS_PLUS_NEGATIVE"
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			OR = {
+				has_game_rule = hard_difficulty
+				has_game_rule = very_hard_difficulty
+			}
+			scope:liege = {
+				is_ai = yes
+			}
+		}
+		multiply = 0
+	}
+}
+
+# Pay of landless adventurers (07_ep3_values.txt)
+miniscule_gold_laamps_value = {
+	value = 5
+	if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_late_industrial }
+		}
+		multiply = 5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+		}
+		multiply = 2.5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_late_medieval }
+		}
+		multiply = 1.75
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_high_medieval }
+		}
+		multiply = 1.25
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_early_medieval }
+		 }
+		multiply = 1
+	}
+	else = { multiply = 0.75 }
+}
+
+# Pay of landless adventurers (07_ep3_values.txt)
+tiny_gold_laamps_value = {
+	value = 10
+	if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_late_industrial }
+		}
+		multiply = 5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+		}
+		multiply = 2.5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_late_medieval }
+		}
+		multiply = 1.75
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_high_medieval }
+		}
+		multiply = 1.25
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_early_medieval }
+		 }
+		multiply = 1
+	}
+	else = { multiply = 0.75 }
+}
+
+# Pay of landless adventurers (07_ep3_values.txt)
+minor_gold_laamps_value = {
+	value = 15
+	if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_late_industrial }
+		}
+		multiply = 5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+		}
+		multiply = 2.5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_late_medieval }
+		}
+		multiply = 1.75
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_high_medieval }
+		}
+		multiply = 1.25
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_early_medieval }
+		 }
+		multiply = 1
+	}
+	else = { multiply = 0.75 }
+}
+
+# Pay of landless adventurers (07_ep3_values.txt)
+medium_gold_laamps_value = {
+	value = 20
+	if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_late_industrial }
+		}
+		multiply = 5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+		}
+		multiply = 2.5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_late_medieval }
+		}
+		multiply = 1.75
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_high_medieval }
+		}
+		multiply = 1.25
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_early_medieval }
+		 }
+		multiply = 1
+	}
+	else = { multiply = 0.75 }
+}
+
+# Pay of landless adventurers (07_ep3_values.txt)
+major_gold_laamps_value = {
+	value = 30
+	if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_late_industrial }
+		}
+		multiply = 5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+		}
+		multiply = 2.5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_late_medieval }
+		}
+		multiply = 1.75
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_high_medieval }
+		}
+		multiply = 1.25
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_early_medieval }
+		 }
+		multiply = 1
+	}
+	else = { multiply = 0.75 }
+}
+
+# Pay of landless adventurers (07_ep3_values.txt)
+massive_gold_laamps_value = {
+	value = 40
+	if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_late_industrial }
+		}
+		multiply = 5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+		}
+		multiply = 2.5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_late_medieval }
+		}
+		multiply = 1.75
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_high_medieval }
+		}
+		multiply = 1.25
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_early_medieval }
+		 }
+		multiply = 1
+	}
+	else = { multiply = 0.75 }
+}
+
+# Pay of landless adventurers (07_ep3_values.txt)
+monumental_gold_laamps_value = {
+	value = 60
+	if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_late_industrial }
+		}
+		multiply = 5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+		}
+		multiply = 2.5
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_late_medieval }
+		}
+		multiply = 1.75
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_high_medieval }
+		}
+		multiply = 1.25
+	}
+	else_if = {
+		limit = {
+			culture = { has_cultural_era_or_later = culture_era_early_medieval }
+		 }
+		multiply = 1
+	}
+	else = { multiply = 0.75 }
+}
+
+# Most gold in a small tribute (tgp_tribute_mission_values.txt)
+small_gold_tribute_value = {
+	if = {
+		limit = { is_tributary = no }
+		if = {
+			limit = {
+				OR = {
+					has_variable = wants_to_become_tributary_of_china
+					any_neighboring_top_liege_realm_owner = {
+						primary_title = title:h_china
+					}
+				}
+			}
+			title:h_china.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_roman_empire
+				}
+			}
+			title:h_roman_empire.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_eastern_roman_empire
+				}
+			}
+			title:h_eastern_roman_empire.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_dar_al_islam
+				}
+			}
+			title:h_dar_al_islam.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_india
+				}
+			}
+			title:h_india.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_roman_republic
+				}
+			}
+			title:h_roman_republic.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_carolingian
+				}
+			}
+			title:h_carolingian.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_kingdom_of_heaven
+				}
+			}
+			title:h_kingdom_of_heaven.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		#For Exact Tribute rolling error
+		else_if = {
+			limit = { exists = scope:actor }
+			scope:actor = { save_temporary_scope_as = tribute_target }
+		}
+		else = {
+			suzerain ?= { save_temporary_scope_as = tribute_target }
+		}
+	}
+	else = {
+		suzerain ?= { save_temporary_scope_as = tribute_target }
+	}
+	value = 0
+	if = {
+		limit = {
+			scope:tribute_target ?= { has_treasury = yes }
+		}
+		add = minor_treasury_value
+	}
+	else = {
+		add = minor_gold_value
+	}
+	if = {
+		limit = {
+			scope:tribute_target ?= {
+				has_any_worst_bad_relationship_with_character_trigger = { CHARACTER = prev }
+			}
+		}
+		multiply = 1.5
+	}
+	else_if = {
+		limit = {
+			scope:tribute_target ?= {
+				has_any_bad_relationship_with_character_trigger = { CHARACTER = prev }
+			}
+		}
+		multiply = 1.25
+	}
+	max = {
+		scope:tribute_target.culture ?= {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				value = 600
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				value = 300
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				value = 200
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				value = 150
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				value = 100
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_tribal
+				}
+				value = 50
+			}
+			else = {
+				value = 25
+			}
+		}
+	}
+	floor = yes
+	if = {
+		limit = { scope:tribute_target ?= { highest_held_title_tier = tier_hegemony } }
+		if = {
+			limit = { primary_title.tier >= tier_empire }
+			min = 100
+		}
+		else_if = {
+			limit = { primary_title.tier >= tier_kingdom }
+			min = 75
+		}
+		else = { min = 50 }
+	}
+	else = { min = 5 }
+}
+
+# Most gold in a proper tribute (tgp_tribute_mission_values.txt)
+adequate_gold_tribute_value = {
+	if = {
+		limit = { is_tributary = no }
+		if = {
+			limit = {
+				OR = {
+					has_variable = wants_to_become_tributary_of_china
+					any_neighboring_top_liege_realm_owner = {
+						primary_title = title:h_china
+					}
+				}
+			}
+			title:h_china.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_roman_empire
+				}
+			}
+			title:h_roman_empire.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_eastern_roman_empire
+				}
+			}
+			title:h_eastern_roman_empire.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_dar_al_islam
+				}
+			}
+			title:h_dar_al_islam.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_india
+				}
+			}
+			title:h_india.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_roman_republic
+				}
+			}
+			title:h_roman_republic.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_carolingian
+				}
+			}
+			title:h_carolingian.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_kingdom_of_heaven
+				}
+			}
+			title:h_kingdom_of_heaven.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else = {
+			suzerain ?= { save_temporary_scope_as = tribute_target }
+		}
+	}
+	else = {
+		suzerain ?= { save_temporary_scope_as = tribute_target }
+	}
+	value = 0
+	if = {
+		limit = {
+			scope:tribute_target ?= { has_treasury = yes }
+		}
+		add = major_treasury_value
+	}
+	else = {
+		add = major_gold_value
+	}
+	if = {
+		limit = {
+			scope:tribute_target ?= {
+				has_any_worst_bad_relationship_with_character_trigger = { CHARACTER = prev }
+			}
+		}
+		multiply = 1.5
+	}
+	else_if = {
+		limit = {
+			scope:tribute_target ?= {
+				has_any_bad_relationship_with_character_trigger = { CHARACTER = prev }
+			}
+		}
+		multiply = 1.25
+	}
+	max = {
+		scope:tribute_target ?= {
+			culture ?= {
+				if = {
+					limit = {
+						has_cultural_era_or_later = culture_era_w20c_late_industrial
+					}
+					value = 900
+				}
+				else_if = {
+					limit = {
+						has_cultural_era_or_later = culture_era_w20c_early_industrial
+					}
+					value = 450
+				}
+				else_if = {
+					limit = {
+						has_cultural_era_or_later = culture_era_late_medieval
+					}
+					value = 300
+				}
+				else_if = {
+					limit = {
+						has_cultural_era_or_later = culture_era_high_medieval
+					}
+					value = 250
+				}
+				else_if = {
+					limit = {
+						has_cultural_era_or_later = culture_era_early_medieval
+					}
+					value = 200
+				}
+				else_if = {
+					limit = {
+						has_cultural_era_or_later = culture_era_tribal
+					}
+					value = 100
+				}
+				else = {
+					value = 50
+				}
+			}
+		}
+	}
+	floor = yes
+	if = {
+		limit = { scope:tribute_target ?= { highest_held_title_tier = tier_hegemony } }
+		if = {
+			limit = { primary_title.tier >= tier_empire }
+			min = 150
+		}
+		else_if = {
+			limit = { primary_title.tier >= tier_kingdom }
+			min = 100
+		}
+		else = { min = 75 }
+	}
+	else = { min = 5 }
+}
+
+# Most gold in a lavish tribute (tgp_tribute_mission_values.txt)
+excessive_gold_tribute_value = {
+	save_temporary_scope_as = tribute_target
+	if = {
+		limit = { is_tributary = no }
+		if = {
+			limit = {
+				OR = {
+					has_variable = wants_to_become_tributary_of_china
+					any_neighboring_top_liege_realm_owner = {
+						primary_title = title:h_china
+					}
+				}
+			}
+			title:h_china.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_roman_empire
+				}
+			}
+			title:h_roman_empire.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_eastern_roman_empire
+				}
+			}
+			title:h_eastern_roman_empire.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_dar_al_islam
+				}
+			}
+			title:h_dar_al_islam.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_india
+				}
+			}
+			title:h_india.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_roman_republic
+				}
+			}
+			title:h_roman_republic.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_carolingian
+				}
+			}
+			title:h_carolingian.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else_if = {
+			limit = {
+				any_neighboring_top_liege_realm_owner = {
+					primary_title = title:h_kingdom_of_heaven
+				}
+			}
+			title:h_kingdom_of_heaven.holder = {
+				save_temporary_scope_as = tribute_target
+			}
+		}
+		else = {
+			suzerain ?= { save_temporary_scope_as = tribute_target }
+		}
+	}
+	else = {
+		suzerain ?= { save_temporary_scope_as = tribute_target }
+	}
+	value = 0
+	if = {
+		limit = {
+			scope:tribute_target ?= { has_treasury = yes }
+		}
+		add = massive_treasury_value
+	}
+	else = {
+		add = massive_gold_value
+	}
+	if = {
+		limit = {
+			scope:tribute_target ?= {
+				has_any_worst_bad_relationship_with_character_trigger = { CHARACTER = prev }
+			}
+		}
+		multiply = 1.5
+	}
+	else_if = {
+		limit = {
+			scope:tribute_target ?= {
+				has_any_bad_relationship_with_character_trigger = { CHARACTER = prev }
+			}
+		}
+		multiply = 1.25
+	}
+	max = {
+		scope:tribute_target.culture ?= {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				value = 1350
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				value = 675
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				value = 450
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				value = 325
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				value = 250
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_tribal
+				}
+				value = 150
+			}
+			else = {
+				value = 75
+			}
+		}
+	}
+	floor = yes
+	if = {
+		limit = { scope:tribute_target ?= { highest_held_title_tier = tier_hegemony } }
+		if = {
+			limit = { primary_title.tier >= tier_empire }
+			min = 250
+		}
+		else_if = {
+			limit = { primary_title.tier >= tier_kingdom }
+			min = 175
+		}
+		else = { min = 100 }
+	}
+	else = { min = 5 }
+}
+
+# Land bought by merchants (gdp_merchant_values.txt)
+merchant_purchase_land_cost_scale_by_era = {
+	value = 0
+	if = {
+		limit = {
+			exists = culture
+		}
+		culture = {
+			if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_late_industrial
+				}
+				add = 6
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+				add = 3
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_late_medieval
+				}
+				add = 2
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_high_medieval
+				}
+				add = 1.5
+			}
+			else_if = {
+				limit = {
+					has_cultural_era_or_later = culture_era_early_medieval
+				}
+				add = 1
+			}
+			else = {
+				add = 0.5
+			}
+		}
+	}
+}
+
+# Gifts of gold (00_scheme_values.txt)
+gift_value = {
+	value = 50
+	if = {
+		limit = {
+			scope:actor = {
+				government_has_flag = government_is_celestial
+				is_governor = yes
+			}
+		}
+		subtract = 30
+	}
+	if = {
+		limit = {
+			scope:recipient.ai_greed > 0
+		}
+		add = {
+			value = scope:recipient.ai_greed
+			divide = 4
+		}
+	}
+
+	if = {
+		limit = {
+			scope:recipient = { is_playable_character = yes }
+			scope:recipient.primary_title.tier < tier_duchy
+		}
+		multiply = 2
+	}
+	else_if = {
+		limit = {
+			scope:recipient.primary_title.tier >= tier_duchy
+		}
+		multiply = 3
+	}
+
+	if = {
+		limit = {
+			scope:recipient = {
+				liege = scope:actor
+				is_theocratic_lessee = yes
+			}
+			scope:actor.primary_title.tier < tier_duchy
+		}
+		multiply = 2
+	}
+	else_if = {
+		limit = {
+			scope:recipient = {
+				liege = scope:actor
+				is_theocratic_lessee = yes
+			}
+			scope:actor.primary_title.tier >= tier_duchy
+		}
+		multiply = 3
+	}
+
+	if = {
+		limit = {
+			scope:actor = {
+				dynasty ?= {
+					has_dynasty_perk = fp1_adventure_legacy_2
+				}
+			}
+		}
+		multiply = 0.5
+	}
+
+	if = {
+		limit = {
+			scope:actor = { has_perk = thoughtful_perk }
+		}
+		multiply = 0.75
+	}
+
+	if = {
+		limit = {
+			scope:recipient = {
+				OR = {
+					AND = {
+						is_playable_character = yes
+						government_has_flag = government_is_tribal
+					}
+					AND = {
+						is_playable_character = no
+						liege ?= {
+							government_has_flag = government_is_tribal
+						}
+					}
+					AND = {
+						is_playable_character = no
+						host ?= {
+							government_has_flag = government_is_tribal
+						}
+					}
+				}
+			}
+		}
+		multiply = 0.25
+		min = 5
+	}
+
+	# Prices of the industrial age
+	if = {
+		limit = {
+			scope:actor.culture ?= { has_cultural_era_or_later = culture_era_w20c_late_industrial }
+		}
+		multiply = 4
+	}
+	else_if = {
+		limit = {
+			scope:actor.culture ?= { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+		}
+		multiply = 1.5
+	}
+}
+
+# Bribes (00_scheme_values.txt)
+bribe_value = {
+	value = 50
+	if = {
+		limit = {
+			scope:recipient.ai_greed > 0
+		}
+		add = {
+			value = scope:recipient.ai_greed
+			divide = 4
+		}
+	}
+
+	if = {
+		limit = {
+			scope:recipient = { is_playable_character = yes }
+			scope:recipient.primary_title.tier < tier_duchy
+		}
+		multiply = 2
+	}
+	else_if = {
+		limit = {
+			scope:recipient.primary_title.tier >= tier_duchy
+		}
+		multiply = 3
+	}
+
+	if = {
+		limit = {
+			scope:recipient = {
+				liege = scope:actor
+				is_theocratic_lessee = yes
+			}
+			scope:actor.primary_title.tier < tier_duchy
+		}
+		multiply = 2
+	}
+	else_if = {
+		limit = {
+			scope:recipient = {
+				liege = scope:actor
+				is_theocratic_lessee = yes
+			}
+			scope:actor.primary_title.tier >= tier_duchy
+		}
+		multiply = 3
+	}
+
+	if = {
+		limit = {
+			scope:actor = {
+				dynasty ?= {
+					has_dynasty_perk = guile_legacy_2
+				}
+			}
+		}
+		multiply = 0.5
+	}
+
+	if = {
+		limit = {
+			scope:recipient = {
+				OR = {
+					AND = {
+						is_playable_character = yes
+						government_has_flag = government_is_tribal
+					}
+					AND = {
+						is_playable_character = no
+						liege ?= {
+							government_has_flag = government_is_tribal
+						}
+					}
+					AND = {
+						is_playable_character = no
+						host ?= {
+							government_has_flag = government_is_tribal
+						}
+					}
+				}
+			}
+		}
+		multiply = 0.25
+		min = 5
+	}
+
+	# Discount from BP2 imaginary friend story cycle ending
+	if = {
+		limit = {
+			scope:actor = { has_character_modifier = imaginary_friend_mad_modifier }
+		}
+		multiply = 0.5
+		min = 5
+	}
+
+	# Prices of the industrial age
+	if = {
+		limit = {
+			scope:actor.culture ?= { has_cultural_era_or_later = culture_era_w20c_late_industrial }
+		}
+		multiply = 4
+	}
+	else_if = {
+		limit = {
+			scope:actor.culture ?= { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+		}
+		multiply = 1.5
+	}
+}
+
+# Gold the computer keeps back before it sends a gift (01_dynamic_values.txt)
+gift_interaction_cutoff = {
+	value = yearly_character_income
+	multiply = 3
+	min = 10
+	max = {
+		value = 300
+		if = {
+			limit = {
+				culture ?= { has_cultural_era_or_later = culture_era_w20c_late_industrial }
+			}
+			value = 1200
+		}
+		else_if = {
+			limit = {
+				culture ?= { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+			}
+			value = 450
+		}
+	}
+}
+
+# Gold the computer keeps back before it spends on artifacts and the like (01_dynamic_values.txt)
+ai_war_chest_desired_gold_value = {
+	value = yearly_character_income
+	multiply = 3
+	min = 100
+	max = {
+		value = 2000
+		if = {
+			limit = {
+				culture ?= { has_cultural_era_or_later = culture_era_w20c_late_industrial }
+			}
+			value = 8000
+		}
+		else_if = {
+			limit = {
+				culture ?= { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+			}
+			value = 3000
+		}
+	}
+}
+
+# Share of income the computer wants to spend on regiments: below a king, and from king upwards (00_ai_values.txt)
+ai_men_at_arms_expense_gold_ideal = {
+	value = {
+		value = 0.4
+		desc = "default value"
+	}
+	if = {
+		limit = {
+			government_has_flag = government_is_nomadic
+		}
+		add = {
+			desc = government_is_nomadic
+			value = 0.15
+			if = {
+				limit = {
+					max_military_strength >= 100
+					domicile.num_domicile_buildings <= 4
+				}
+				add = -0.2
+			}
+		}
+	}
+
+
+	if = {
+		limit = {
+			ai_has_warlike_personality = yes
+		}
+		add = {
+			desc = ai_warlike_personality
+			value = 0.1
+		}
+	}
+	if = {
+		limit = {
+			has_variable = conqueror
+		}
+		add = {
+			desc = ai_conqueror_personality
+			value = 0.2
+		}
+	}
+	if = {
+		limit = {
+			ai_has_builder_or_pious_builder_personality = yes
+		}
+		add = {
+			desc = "Builder or Pious Builder"
+			value = -0.2
+		}
+	}
+	if = {
+		limit = {
+			culture ?= {
+				has_cultural_era_or_later = culture_era_high_medieval
+			}
+			primary_title ?= {
+				tier >= tier_kingdom
+			}
+			monthly_character_income >= 20
+		}
+		add = {
+			desc = "significant ruler, high medieval"
+			value = 0.2
+		}
+	}
+	if = {
+		limit = {
+			culture ?= {
+				has_cultural_era_or_later = culture_era_late_medieval
+			}
+			primary_title ?= {
+				tier >= tier_kingdom
+			}
+			monthly_character_income >= 40
+		}
+		add = {
+			desc = "significant ruler, late medieval"
+			value = 0.2
+		}
+	}
+	if = {
+		limit = {
+			culture ?= {
+				has_cultural_era_or_later = culture_era_high_medieval
+			}
+			primary_title ?= {
+				tier < tier_kingdom
+			}
+			monthly_character_income >= 30
+		}
+		add = {
+			desc = "lesser ruler, high medieval"
+			value = 0.1
+		}
+	}
+	if = {
+		limit = {
+			culture ?= {
+				has_cultural_era_or_later = culture_era_late_medieval
+			}
+			primary_title ?= {
+				tier < tier_kingdom
+			}
+			monthly_character_income >= 60
+		}
+		add = {
+			desc = "lesser ruler, late medieval"
+			value = 0.1
+		}
+	}
+	# The industrial age: regiments are dear, and the lords below a king keep few
+	if = {
+		limit = {
+			culture ?= { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+		}
+		if = {
+			limit = {
+				primary_title ?= { tier >= tier_kingdom }
+			}
+			max = 0.35
+		}
+		else = {
+			max = 0.25
+		}
+	}
+	if = {
+		limit = {
+			has_character_flag = vassal_directive_build_maa
+			vassal_is_valid_and_follows_directive_trigger = { VASSAL = this LIEGE = liege }
+		}
+		add = {
+			desc = ai_directive
+			value = 0.5
+		}
+	}
+	if = {
+		limit = {
+			government_has_flag = government_is_republic
+			is_landless_ruler = yes
+		}
+		value = gdp_ai_landless_republic_maa_expense_gold_ideal_share_value
+	}
+
+	min = 0
+	max = 0.9
+}
+
+# Share above which it dismisses regiments: below a king, and from king upwards (00_ai_values.txt)
+ai_men_at_arms_expense_gold_max = {
+	value = {
+		value = 0.6
+		desc = "default value"
+	}
+	if = { # Late medieval also counts as high medieval
+		limit = {
+			culture ?= {
+				has_cultural_era_or_later = culture_era_high_medieval
+			}
+		}
+		if = {
+			limit = {
+				primary_title ?= {
+					tier >= tier_kingdom
+				}
+			}
+			add = {
+				desc = "significant ruler, high medieval"
+				value = 0.2
+			}
+			if = {
+				limit = {
+					culture ?= {
+						has_cultural_era_or_later = culture_era_late_medieval
+					}
+				}
+				add = {
+					desc = "significant ruler, late medieval"
+					value = 0.2
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				primary_title ?= {
+					tier < tier_kingdom
+				}
+			}
+			add = {
+				desc = "lesser ruler, high medieval"
+				value = 0.05
+			}
+			if = {
+				limit = {
+					culture ?= {
+						has_cultural_era_or_later = culture_era_late_medieval
+					}
+				}
+				add = {
+					desc = "lesser ruler, late medieval"
+					value = 0.1
+				}
+			}
+		}
+	}
+	# The industrial age: regiments are dear, and the lords below a king keep few
+	if = {
+		limit = {
+			culture ?= { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+		}
+		if = {
+			limit = {
+				primary_title ?= { tier >= tier_kingdom }
+			}
+			max = 0.6
+		}
+		else = {
+			max = 0.45
+		}
+	}
+	if = {
+		limit = {
+			has_character_flag = vassal_directive_build_maa
+			vassal_is_valid_and_follows_directive_trigger = { VASSAL = this LIEGE = liege }
+		}
+		add = {
+			desc = ai_directive
+			value = 0.1
+		}
+	}
+	if = {
+		limit = {
+			vassal_contract_has_flag = province_military
+		}
+		add = {
+			desc = ai_admin_vassal
+			value = 0.3
+		}
+	}
+	if = {
+		limit = {
+			government_has_flag = government_is_republic
+			is_landless_ruler = yes
+		}
+		value = gdp_ai_landless_republic_maa_expense_gold_share_value
+	}
+
+	min = 0
+	max = 0.9
+
+	if = {
+		limit = {
+			OR = {
+				government_has_mechanic = administrative
+				government_has_flag = government_is_nomadic
+			}
+			debt_level <= 2
+		}
+		value = 3
+	}
+}
+
+# Prosperity from which burghers form a faction of their own. Above 100 it never happens, as in the mod until now. (gdp_burgher_values.txt)
+burgher_faction_min_prosperity_value = 101
+
+# As above, for counties without a city (gdp_burgher_values.txt)
+burgher_faction_rich_prosperity_value = 101
+
+# Prosperity from which burghers join one (gdp_burgher_values.txt)
+burgher_faction_join_prosperity_value = 101
+
+# Rebel leaders start with a small purse. Upkeep has risen with the era, so the purse rises too.
+w20c_rising_purse_value = {
+	value = 10
+	if = {
+		limit = {
+			OR = {
+				is_leading_faction_type = populist_faction
+				is_leading_faction_type = escalated_peasant_faction
+			}
+		}
+		value = 25
+	}
+	if = {
+		limit = {
+			culture ?= { has_cultural_era_or_later = culture_era_w20c_late_industrial }
+		}
+		multiply = 1.7
+	}
+	else_if = {
+		limit = {
+			culture ?= { has_cultural_era_or_later = culture_era_w20c_early_industrial }
+		}
+		multiply = 0.5
+	}
+	else = {
+		multiply = 0
+	}
+}

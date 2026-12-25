@@ -1,0 +1,9 @@
+modifier,early_total,late_total,why
+levy_maintenance,0.5,1.7,"Upkeep of raised levies. Sets how long a great power can fight."
+men_at_arms_maintenance,0.3,1.2,"Upkeep of regiments, at rest and in the field. The three medieval eras add 0.45 on top."
+men_at_arms_recruitment_cost,0.5,1.5,"Price of a new regiment."
+mercenary_hire_cost_mult,0.8,4.0,"Price of hired companies. The medieval eras add 0.30 on top, and rank up to 0.80."
+build_gold_cost,0.5,1.9,"Buildings. They rise less than rich counties do, so that it pays to build."
+district_build_gold_cost,0.5,1.9,"Districts, as above."
+holding_build_gold_cost,0.5,1.9,"New castles, cities and temples, as above."
+title_creation_cost_mult,0.6,2.0,"Creating a title. Two medieval innovations that every culture now has take 0.40 off."

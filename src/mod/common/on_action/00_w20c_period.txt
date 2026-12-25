@@ -1,12 +1,55 @@
-﻿# In the default historical, once-only setting the medieval pandemic has
-# already occurred. Leave repeat, random and all other diseases alone.
-on_game_start = { on_actions = { w20c_past_black_death } }
+﻿# CK3 starts much of its medieval machinery at any date after 1178. Both starts of this mod lie far
+# beyond that age. See human/PeriodAudit.txt in the project. The players and the game rules are only
+# known after the lobby, so nothing here runs before.
+on_game_start_after_lobby = { on_actions = { w20c_past_black_death w20c_past_middle_ages } }
+
+# In the default historical, once-only setting the medieval pandemic has already occurred. Leave
+# repeat, random and all other diseases alone.
 w20c_past_black_death = {
-    trigger = {
-        game_start_date = 1929.1.1
-        has_game_rule = bd_occurrence_historical
-        has_game_rule = bd_frequency_once
-        NOT = { has_global_variable = black_death_happened }
-    }
-    effect = { set_global_variable = black_death_happened }
+	trigger = {
+		OR = {
+			game_start_date = 1901.1.1
+			game_start_date = 1929.1.1
+		}
+		has_game_rule = bd_occurrence_historical
+		has_game_rule = bd_frequency_once
+		NOT = { has_global_variable = black_death_happened }
+	}
+	effect = { set_global_variable = black_death_happened }
+}
+
+w20c_past_middle_ages = {
+	trigger = {
+		OR = {
+			game_start_date = 1901.1.1
+			game_start_date = 1929.1.1
+		}
+	}
+	effect = {
+		# CK3 opens the age of crusades at every start after 1178. In one test Italy led a great holy
+		# war against the Ottomans in 1908.
+		religion:christianity_religion = {
+			if = {
+				limit = { has_variable = variable_ghw_unlocked }
+				remove_variable = variable_ghw_unlocked
+			}
+		}
+		religion:islam_religion = {
+			if = {
+				limit = { has_variable = variable_ghw_unlocked }
+				remove_variable = variable_ghw_unlocked
+			}
+		}
+		# The files history/struggles and history/situations end these before the game begins. This is
+		# the second lock, in the words CK3 itself uses when a game rule turns them off.
+		struggle:iberian_struggle ?= { end_struggle = yes }
+		situation:guelph_ghibelline ?= { end_situation = yes }
+		situation:the_great_steppe ?= { end_situation = yes }
+		situation:the_christian_church ?= {
+			if = {
+				limit = { NOT = { situation_current_phase = concord } }
+				situation_top_sub_region = { change_phase = concord }
+			}
+		}
+	}
 }

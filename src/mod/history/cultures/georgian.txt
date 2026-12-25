@@ -1,0 +1,224 @@
+﻿# Georgians. Written by tools/industry_history.py from data/industry. Change the tables there, not this file.
+
+# Middle Ages
+867.1.1 = {
+	join_era = culture_era_early_medieval
+	discover_innovation = innovation_motte
+	discover_innovation = innovation_bannus
+	discover_innovation = innovation_catapult
+	discover_innovation = innovation_quilted_armor
+	discover_innovation = innovation_prosperity_01
+	discover_innovation = innovation_gavelkind
+	discover_innovation = innovation_currency_01
+	discover_innovation = innovation_crop_rotation
+	discover_innovation = innovation_ledger
+	discover_innovation = innovation_city_planning
+	discover_innovation = innovation_barracks
+}
+
+950.1.1 = {
+	discover_innovation = innovation_mustering_grounds
+	discover_innovation = innovation_pattern_welding
+	discover_innovation = innovation_plenary_assemblies
+	discover_innovation = innovation_casus_belli
+}
+
+1066.1.1 = {
+	discover_innovation = innovation_battlements
+	discover_innovation = innovation_mangonel
+	discover_innovation = innovation_arched_saddle
+	discover_innovation = innovation_house_soldiers
+	discover_innovation = innovation_hereditary_rule
+	discover_innovation = innovation_royal_prerogative
+	discover_innovation = innovation_currency_02
+	discover_innovation = innovation_chronicle_writing
+	discover_innovation = innovation_heavy_plow
+	discover_innovation = innovation_prospecting
+	discover_innovation = innovation_coppicing
+	discover_innovation = innovation_monasticism
+	discover_innovation = innovation_craft_ordinances
+	discover_innovation = innovation_prosperity_02
+}
+
+1150.1.1 = {
+	join_era = culture_era_high_medieval
+}
+
+1178.1.1 = {
+	discover_innovation = innovation_armilary_sphere
+	discover_innovation = innovation_horseshoes
+	discover_innovation = innovation_heraldry
+	discover_innovation = innovation_trebuchet
+	discover_innovation = innovation_hoardings
+	discover_innovation = innovation_land_grants
+	discover_innovation = innovation_castle_baileys
+	discover_innovation = innovation_baliffs
+	discover_innovation = innovation_manorialism
+	discover_innovation = innovation_burhs
+	discover_innovation = innovation_windmills
+	discover_innovation = innovation_vaulting
+	discover_innovation = innovation_merchant_law
+	discover_innovation = innovation_riveted_mail
+}
+
+1179.1.1 = {
+	discover_innovation = innovation_divine_right
+	discover_innovation = innovation_men_at_arms
+	discover_innovation = innovation_scutage
+}
+
+1190.1.1 = {
+	discover_innovation = innovation_carpet_weaving
+}
+
+1207.1.1 = {
+	discover_innovation = innovation_knighthood
+	discover_innovation = innovation_guilds
+}
+
+1235.1.1 = {
+	discover_innovation = innovation_advanced_bowmaking
+	discover_innovation = innovation_prosperity_03
+}
+
+1263.1.1 = {
+	discover_innovation = innovation_coat_of_plates
+	discover_innovation = innovation_currency_03
+}
+
+1291.1.1 = {
+	discover_innovation = innovation_blast_furnaces
+	discover_innovation = innovation_glassmaking
+}
+
+1320.1.1 = {
+	join_era = culture_era_late_medieval
+}
+
+1321.1.1 = {
+	discover_innovation = innovation_primogeniture
+	discover_innovation = innovation_machicolations
+	discover_innovation = innovation_cranes
+	discover_innovation = innovation_gunpowder
+}
+
+1368.1.1 = {
+	discover_innovation = innovation_noblesse_oblige
+	discover_innovation = innovation_royal_armory
+	discover_innovation = innovation_rightful_ownership
+	discover_innovation = innovation_standing_armies
+}
+
+1416.1.1 = {
+	discover_innovation = innovation_ermine_cloaks
+	discover_innovation = innovation_sappers
+	discover_innovation = innovation_court_officials
+	discover_innovation = innovation_plate_armor
+}
+
+1464.1.1 = {
+	discover_innovation = innovation_prosperity_04
+	discover_innovation = innovation_tempered_steel
+	discover_innovation = innovation_currency_04
+	discover_innovation = innovation_putting_out_system
+}
+
+1512.1.1 = {
+	discover_innovation = innovation_deep_mining
+	discover_innovation = innovation_pilot_books
+	discover_innovation = innovation_agronomy
+	discover_innovation = innovation_bricks
+}
+
+# Early Industrial era
+1840.1.1 = {
+	join_era = culture_era_w20c_early_industrial
+}
+
+1840.7.1 = {
+	discover_innovation = innovation_w20c_vaccination
+}
+
+1858.7.1 = {
+	discover_innovation = innovation_w20c_electric_telegraph
+}
+
+1865.7.1 = {
+	discover_innovation = innovation_w20c_general_staff
+}
+
+1867.7.1 = {
+	discover_innovation = innovation_w20c_field_hospitals
+}
+
+1870.7.1 = {
+	discover_innovation = innovation_w20c_rifled_arms
+	discover_innovation = innovation_w20c_modern_arsenals
+}
+
+1872.7.1 = {
+	discover_innovation = innovation_w20c_steam_engine
+	discover_innovation = innovation_w20c_railways
+}
+
+1874.7.1 = {
+	discover_innovation = innovation_w20c_national_conscription
+}
+
+1875.7.1 = {
+	discover_innovation = innovation_w20c_joint_stock_companies
+}
+
+# Late Industrial era
+1875.7.2 = {
+	join_era = culture_era_w20c_late_industrial
+}
+
+1875.7.3 = {
+	discover_innovation = innovation_w20c_central_banking
+}
+
+1877.7.1 = {
+	discover_innovation = innovation_w20c_breech_loading_artillery
+	discover_innovation = innovation_w20c_field_signals
+}
+
+1886.7.1 = {
+	discover_innovation = innovation_w20c_steam_press
+}
+
+1891.7.1 = {
+	discover_innovation = innovation_w20c_magazine_rifles
+}
+
+1899.7.1 = {
+	discover_innovation = innovation_w20c_machine_guns
+}
+
+1902.7.1 = {
+	discover_innovation = innovation_w20c_quick_firing_artillery
+}
+
+1912.7.1 = {
+	discover_innovation = innovation_w20c_aeroplanes
+}
+
+1914.7.1 = {
+	discover_innovation = innovation_w20c_trench_warfare
+}
+
+1919.7.1 = {
+	discover_innovation = innovation_w20c_tanks
+}
+
+1922.7.1 = {
+	discover_innovation = innovation_w20c_factory_system
+}
+
+1926.7.1 = {
+	discover_innovation = innovation_w20c_wireless
+}
+
+1927.7.1 = {
+	discover_innovation = innovation_w20c_electric_power
+}

@@ -6,7 +6,7 @@ import re
 import tempfile
 import zipfile
 
-from . import bookmarks, legacy, markers, names, repairs, westminster
+from . import bookmarks, legacy, markers, names, period, prosperity, repairs, westminster
 from .script import blocks, read, scalar
 from .validate import HUMAN, ROOT, SOURCE, RANK, check
 
@@ -72,13 +72,13 @@ def content():
     people, _ = repairs.childhood(delimiter.join(read(MOD / p) for p in PEOPLE))
     history, labels = names.render(people)
     generated = dict(zip(PEOPLE, history.split(delimiter), strict=True))
-    generated[TITLES] = render_titles(read(MOD / TITLES), exclusions())
+    generated[TITLES] = prosperity.render(render_titles(read(MOD / TITLES), exclusions()))
     generated[repairs.PROVINCES] = repairs.trade_posts(read(MOD / repairs.PROVINCES))
     for p in sorted(MOD.rglob("*")):
         if p.is_file() and p.suffix in {".txt", ".mod", ".dds", ".yml"}:
             key = p.relative_to(MOD).as_posix()
             data = generated[key].encode("utf-8-sig") if key in generated else p.read_bytes()
-            yield key, legacy.render(data) if key == legacy.HISTORY else data
+            yield key, period.rest(legacy.render(data)) if key == legacy.HISTORY else data
     yield "localization/english/w20c_names_l_english.yml", labels.encode("utf-8-sig")
     yield from bookmarks.shared_backgrounds(MOD)
     yield from markers.generate(MOD)

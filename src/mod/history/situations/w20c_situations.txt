@@ -1,0 +1,30 @@
+﻿# The situations CK3 begins in the Middle Ages do not reach the twentieth century.
+1500.1.1 = { # Popes and emperors no longer divide the towns of Italy
+	effect = {
+		if = {
+			limit = { exists = situation:guelph_ghibelline }
+			situation:guelph_ghibelline = { end_situation = yes }
+		}
+	}
+}
+
+1759.1.1 = { # The Dzungars, the last great power of the steppe, have fallen
+	effect = {
+		if = {
+			limit = { exists = situation:the_great_steppe }
+			situation:the_great_steppe = { end_situation = yes }
+		}
+	}
+}
+
+# CK3 leaves the Church in its age of crusades in 1178. Concord is its peaceful chapter.
+1878.2.20 = { # Leo XIII is elected
+	effect = {
+		if = {
+			limit = { exists = situation:the_christian_church }
+			situation:the_christian_church = {
+				situation_top_sub_region = { change_phase = concord }
+			}
+		}
+	}
+}

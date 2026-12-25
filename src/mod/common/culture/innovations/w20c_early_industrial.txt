@@ -1,0 +1,464 @@
+﻿# Written by tools/industry.py from data/industry/innovations.csv. Change the table, not this file.
+
+# The ranks fill again quickly and cost less to keep. No extra men.
+innovation_w20c_national_conscription = {
+	skill = martial
+	group = culture_group_military
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/innovation_leadership_01.dds"
+
+	character_modifier = {
+		levy_reinforcement_rate = 0.25
+		levy_maintenance = -0.10
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# The common soldier hits harder: levies, light foot and hand-gun men.
+innovation_w20c_rifled_arms = {
+	skill = learning
+	group = culture_group_military
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_rifled_arms.dds"
+
+	character_modifier = {
+		levy_attack = 1
+	}
+
+	maa_upgrade = {
+		type = skirmishers
+		damage = 2
+	}
+
+	maa_upgrade = {
+		type = gunpowder
+		damage = 5
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Siege guns break walls faster. Needs siege regiments.
+innovation_w20c_breech_loading_artillery = {
+	skill = martial
+	group = culture_group_military
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/innovation_bombards.dds"
+
+	character_modifier = {
+		siege_weapon_siege_value_mult = 0.25
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Planning: no army is led really badly and supplies last longer.
+innovation_w20c_general_staff = {
+	skill = martial
+	group = culture_group_military
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/innovation_plenary_assemblies.dds"
+
+	character_modifier = {
+		min_combat_roll = 2
+		supply_duration = 0.25
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Armies cross the sea faster and more cheaply. CK3 has no sea battles.
+innovation_w20c_ironclad_steamers = {
+	skill = stewardship
+	group = culture_group_military
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_ironclad_steamers.dds"
+
+	character_modifier = {
+		naval_movement_speed_mult = 0.25
+		embarkation_cost_mult = -0.25
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Fewer of our men die and the wounded come back to their regiments.
+innovation_w20c_field_hospitals = {
+	skill = diplomacy
+	group = culture_group_military
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_field_hospitals.dds"
+
+	character_modifier = {
+		hard_casualty_modifier = -0.15
+	}
+
+	county_modifier = {
+		stationed_maa_reinforcement_rate = 0.10
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Regiments are cheaper to raise and to keep.
+innovation_w20c_modern_arsenals = {
+	skill = stewardship
+	group = culture_group_military
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/innovation_weapons_and_armor_01.dds"
+
+	character_modifier = {
+		men_at_arms_recruitment_cost = -0.15
+		men_at_arms_maintenance = -0.10
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Mines: more minerals and mining money.
+innovation_w20c_steam_engine = {
+	skill = learning
+	group = culture_group_civic
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_steam_engine.dds"
+
+	county_modifier = {
+		trade_category_minerals_production_mult = 0.25
+	}
+
+	province_modifier = {
+		monthly_mining_tax = 0.03
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Iron: more of it and quicker building of districts.
+innovation_w20c_coke_iron = {
+	skill = learning
+	group = culture_group_civic
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/innovation_dragon_kiln.dds"
+
+	character_modifier = {
+		district_build_speed = -0.10
+	}
+
+	county_modifier = {
+		trade_good_iron_production_mult = 0.25
+	}
+
+	province_modifier = {
+		monthly_artisan_tax = 0.02
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Workshops: the largest civic income of the era.
+innovation_w20c_factory_system = {
+	skill = stewardship
+	group = culture_group_civic
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/gdp_innovation_persian_weaver.dds"
+
+	county_modifier = {
+		trade_category_guild_goods_production_mult = 0.25
+	}
+
+	province_modifier = {
+		monthly_artisan_tax = 0.04
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Carriage: goods, travellers and supply for armies in our counties.
+innovation_w20c_railways = {
+	skill = stewardship
+	group = culture_group_civic
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_railways.dds"
+
+	character_modifier = {
+		character_travel_speed_mult = 0.15
+		trade_capacity_add = 2
+	}
+
+	county_modifier = {
+		supply_limit_mult = 0.15
+	}
+
+	province_modifier = {
+		monthly_commerce_tax = 0.03
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Rule at a distance: more vassals and a wider diplomatic range. No money.
+innovation_w20c_electric_telegraph = {
+	skill = diplomacy
+	group = culture_group_civic
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/w20c_electric_telegraph.dds"
+
+	character_modifier = {
+		vassal_limit = 10
+		diplomatic_range_mult = 0.25
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Health: resistance to epidemics and faster growth of towns. No money.
+innovation_w20c_vaccination = {
+	skill = learning
+	group = culture_group_civic
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/innovation_pharmacopoeia.dds"
+
+	county_modifier = {
+		epidemic_resistance = 10
+	}
+
+	province_modifier = {
+		monthly_province_size_change_when_below_baseline_mult = 0.10
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Capital: all building is cheaper.
+innovation_w20c_joint_stock_companies = {
+	skill = diplomacy
+	group = culture_group_civic
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/gdp_innovation_merchant_deal.dds"
+
+	character_modifier = {
+		build_gold_cost = -0.10
+		district_build_gold_cost = -0.10
+		holding_build_gold_cost = -0.10
+	}
+
+	province_modifier = {
+		monthly_commerce_tax = 0.03
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+# Print: a little faster progress and more books and paper. No money.
+innovation_w20c_steam_press = {
+	skill = intrigue
+	group = culture_group_civic
+	culture_era = culture_era_w20c_early_industrial
+	icon = "gfx/interface/icons/culture_innovations/innovation_block_printing.dds"
+
+	character_modifier = {
+		cultural_head_fascination_mult = 0.05
+	}
+
+	county_modifier = {
+		trade_good_books_paper_production_mult = 0.25
+	}
+
+	flag = w20c_industrial
+	flag = w20c_early_industrial
+
+	ai_weight_for_fascination = {
+		value = 100
+		if = {
+			limit = {
+				NOT = {
+					has_cultural_era_or_later = culture_era_w20c_early_industrial
+				}
+			}
+			multiply = 0
+		}
+	}
+}
