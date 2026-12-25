@@ -44,7 +44,7 @@ w20c_royal_standing = {
 			dynasty:punjabi_dogra_dynasty ?= { add_dynasty_perk = warfare_legacy_1 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Dogra
 			dynasty:1300011033 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Tupou
 			dynasty:1300011034 ?= { add_dynasty_perk = kin_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Bolkiah
-			dynasty:1300011035 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 4 RENOWN = 200 FAMILY_PRESTIGE = 200 } } # Oudong
+			dynasty:1300011035 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Oudong
 			dynasty:1300011036 ?= { add_dynasty_perk = erudition_legacy_1 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Khun Lo
 			dynasty:1300011044 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = erudition_legacy_2 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Nguyễn
 			dynasty:1300011045 ?= { add_dynasty_perk = guile_legacy_1 add_dynasty_perk = guile_legacy_2 add_dynasty_perk = guile_legacy_3 w20c_royal_family = { SPLENDOR = 5 RENOWN = 250 FAMILY_PRESTIGE = 250 } } # Yehe Nara
@@ -168,7 +168,7 @@ w20c_royal_standing = {
 			character:1300000113 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Johann II
 			character:1300000007 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Adolphe
 			character:1300000135 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Luitpold
-			character:1300000054 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Albert Edward, Prince of Wales
+			character:1300000054 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Albert Edward
 			character:1300000502 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1000 } } # Hashim Jalilul Alam Aqamaddin
 			character:1300000001 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Abbas II
 			character:1300000002 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Abdelaziz
@@ -189,32 +189,32 @@ w20c_royal_standing = {
 			character:1300000519 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Ernest Louis, Grand Duke of Hesse
 			character:1300000466 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 850 } } # Muhammad bin Yahya Hamid al-Din
 			character:1300000070 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Franz Ferdinand
-			character:1300000259 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince George, Duke of York
-			character:1300000407 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Alexandra of Denmark
+			character:1300000259 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # George, Duke of York
+			character:1300000407 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Alexandra
 			character:1300000442 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Maria Feodorovna
-			character:1300000522 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Alexandra Feodorovna of Russia
+			character:1300000522 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Alexandra Feodorovna
 			character:1300000423 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Maria Cristina of Austria
-			character:1300000170 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince Henry of Prussia
-			character:1300000417 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Victoria, Princess Royal
-			character:1300000061 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Empress Shōken
+			character:1300000170 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Henry of Prussia
+			character:1300000417 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Victoria
+			character:1300000061 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Shōken
 			character:1300000525 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Marie Alexandrovna, Duchess of Edinburgh
-			character:1300000575 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Olga Constantinovna of Russia
-			character:1300000459 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Margherita of Savoy, Queen Mother of Italy
-			character:1300000460 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Elena of Montenegro, Queen of Italy
-			character:1300000630 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Marie Henriette of Austria
+			character:1300000575 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Olga Constantinovna
+			character:1300000459 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Margherita of Savoy
+			character:1300000460 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Elena
+			character:1300000630 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Marie Henriette
 			character:1300000675 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Charlotte, Empress of Mexico
 			character:1300000687 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Mikhail Alexandrovich, Grand Duke of Russia
 			character:1300000406 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Frederik VIII
-			character:1300000409 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Taishō Emperor
+			character:1300000409 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Taishō
 			character:1300000265 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Gustaf V
 			character:1300000415 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Ferdinand I
-			character:1300000411 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Sunjong of Korea
-			character:1300000435 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Vajiravudh, Rama VI
+			character:1300000411 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Sunjong
+			character:1300000435 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Vajiravudh
 			character:1300000584 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Constantine I
 			character:1300000432 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Muhammad Ali Shah Qajar
 			character:1300000412 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # William IV, Grand Duke of Luxembourg
 			character:1300000446 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Mary of Teck
-			character:1300000537 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Arthur, Duke of Connaught and Strathearn
+			character:1300000537 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Arthur
 			character:1300000421 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 550 } } # Philippe, Count of Flanders
 			character:1300000014 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 550 } } # Alfonso XIII
 			character:1300000174 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1100 } } # Robert Gascoyne-Cecil
@@ -420,7 +420,7 @@ w20c_royal_standing = {
 			dynasty:1300000390 ?= { add_dynasty_perk = erudition_legacy_1 add_dynasty_perk = guile_legacy_1 w20c_royal_family = { SPLENDOR = 3 RENOWN = 150 FAMILY_PRESTIGE = 150 } } # Wang
 
 			# Sovereigns, statesmen and other public figures
-			character:1300000259 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1500 } } # Prince George, Duke of York
+			character:1300000259 ?= { w20c_royal_figure = { FAME = 4 PRESTIGE = 1500 } } # George, Duke of York
 			character:1300000014 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Alfonso XIII
 			character:1300000189 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Victor Emmanuel III
 			character:1300000194 ?= { w20c_royal_figure = { FAME = 3 PRESTIGE = 1200 } } # Wilhelmina
@@ -455,20 +455,20 @@ w20c_royal_standing = {
 			character:1300000365 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Sālote Tupou III
 			character:1300000368 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Sisavang Vong
 			character:1300000369 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Sisowath Monivong
-			character:1300000560 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Prince Edward
+			character:1300000560 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Edward
 			character:1300000193 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Wilhelm II
-			character:1300000455 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Marie of Edinburgh, Queen of Romania
+			character:1300000455 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Marie of Edinburgh
 			character:1300000424 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Maud of Wales
-			character:1300000550 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Victoria Eugenie of Battenberg
-			character:1300000460 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Elena of Montenegro, Queen of Italy
-			character:1300000561 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince Albert
-			character:1300000562 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Princess Mary of the United Kingdom
-			character:1300000563 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince Henry of the United Kingdom
-			character:1300000564 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince George of the United Kingdom
-			character:1300000606 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Alfonso, Prince of Asturias
+			character:1300000550 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Victoria Eugenie
+			character:1300000460 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 900 } } # Elena
+			character:1300000561 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Albert
+			character:1300000562 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Mary
+			character:1300000563 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Henry of the United Kingdom
+			character:1300000564 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # George of the United Kingdom
+			character:1300000606 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Alfonso
 			character:1300000461 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Umberto II
 			character:1300000540 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Gustaf Adolf, Crown Prince of Sweden
-			character:1300000559 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Crown Prince Olav of Norway
+			character:1300000559 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Olav
 			character:1300000423 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Maria Cristina of Austria
 			character:1300000656 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Zita of Bourbon-Parma
 			character:1300000067 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Ferdinand I
@@ -477,8 +477,8 @@ w20c_royal_standing = {
 			character:1300000425 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Puyi
 			character:1300000714 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Kirill Vladimirovich, Grand Duke of Russia
 			character:1300000686 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Xenia Alexandrovna of Russia
-			character:1300000356 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Prince Nicholas of Romania
-			character:1300000537 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Arthur, Duke of Connaught and Strathearn
+			character:1300000356 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Nicholas of Romania
+			character:1300000537 ?= { w20c_royal_figure = { FAME = 2 PRESTIGE = 700 } } # Arthur
 			character:1300000324 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Michael I
 			character:1300000205 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Ahmad Tajuddin
 			character:1300000225 ?= { w20c_royal_figure = { FAME = 1 PRESTIGE = 500 } } # Bảo Đại

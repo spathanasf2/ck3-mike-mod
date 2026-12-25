@@ -1,0 +1,3 @@
+﻿# Not a nickname to the player. It prints the bearer's family name.
+nick_w20c_family_name = {
+}

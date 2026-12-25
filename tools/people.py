@@ -32,7 +32,8 @@ STANDING = MOD / "common/on_action/00_w20c_royal_standing.txt"
 ENGLISH = MOD / "localization/english/w20c_houses_l_english.yml"
 ROOTS = MOD / "localization/english/replace/w20c_dynasty_roots_l_english.yml"
 FORMATS = MOD / "localization/english/replace/w20c_full_names_l_english.yml"
-SURNAME = MOD / "common/customizable_localization/w20c_family_names.txt"
+NICKNAME = MOD / "common/nicknames/w20c_family_name.txt"
+BIRTHS = MOD / "common/on_action/06_w20c_births.txt"
 ARMS = MOD / "common/coat_of_arms/coat_of_arms/95_w20c_family_arms.txt"
 CARDS = MOD / "common/bookmarks/bookmarks/00_w20c_bookmarks.txt"
 
@@ -176,21 +177,37 @@ def cards(text, people):
 
 
 def name_format(key, text):
-    """Names here are written whole, so a family name is added only through a check."""
+    """Names in this mod are written whole, so CK3 must not add a family name.
+
+    CK3 gives these texts no person to ask about. Only a nickname knows who
+    bears it, so children born in play carry their family name as one.
+    """
     if key == "CHARACTER_TITLED_HOUSE_NAME":
         return text
-    text = re.sub(r"\s*\$PATRONYM\$", "", text)
-    text = re.sub(r"\$(HOUSE|DYNASTY)\$ (?=.*\$NAME\$)", "[CHARACTER.Custom('w20c_family_name_first')]", text)
-    return re.sub(r"(\$NAME\$.*?) \$(HOUSE|DYNASTY)\$", r"\1[CHARACTER.Custom('w20c_family_name')]", text)
+    first = re.search(r"\$(HOUSE|DYNASTY)\$.*\$NAME\$", text)
+    text = re.sub(r"\s*\$PATRONYM\$|\s*\$(HOUSE|DYNASTY)\$", "", text).strip()
+    text = text.replace("'$NICK$'", "$NICK$")
+    return text.replace("$NAME$ $NICK$", "$NICK$ $NAME$") if first else text
 
 
-def surnames():
-    """People listed here have the family name in their own name. Later generations do not."""
-    text = "# Shows the family name of people whose own name does not include it.\n"
-    for key in ("w20c_family_name", "w20c_family_name_first"):
-        text += (f"{key} = {{\n\ttype = character\n\ttext = {{\n\t\ttrigger = {{ exists = house NOT = {{ has_character_flag = w20c_full_name }} }}\n"
-                 f"\t\tlocalization_key = {key}_text\n\t}}\n\ttext = {{\n\t\tfallback = yes\n\t\tlocalization_key = w20c_no_family_name\n\t}}\n}}\n")
-    return text
+BIRTH = """# Children born in play show their family name after their own. A child of a
+# king or emperor does not: CK3 already calls it a prince or princess.
+on_birth_child = { on_actions = { w20c_name_child } }
+
+w20c_name_child = {
+\teffect = {
+\t\tif = {
+\t\t\tlimit = {
+\t\t\t\texists = house
+\t\t\t\thas_any_nickname = no
+\t\t\t\tNOT = { has_character_flag = w20c_full_name }
+\t\t\t\tNOT = { any_parent = { highest_held_title_tier >= tier_kingdom } }
+\t\t\t}
+\t\t\tgive_nickname = nick_w20c_family_name
+\t\t}
+\t}
+}
+"""
 
 
 def family_titles(people, names):
@@ -224,8 +241,8 @@ def outputs(realms):
     words = {r["house"]: r["name"] for r in houses}
     words |= {f'dynn_w20c_{r["dynasty"]}': r["name"] for r in own}
     words |= family_titles(rows, words)
-    words |= {"w20c_family_name_text": " [ROOT.Char.GetHouse.GetBaseNameNoTooltip]", "w20c_no_family_name": "",
-              "w20c_family_name_first_text": "[ROOT.Char.GetHouse.GetBaseNameNoTooltip] "}
+    words |= {"nick_w20c_family_name": "[CHARACTER.GetHouse.GetBaseNameNoTooltip]",
+              "nick_w20c_family_name_desc": "The family name of [CHARACTER.GetFirstNameNoTooltip]."}
     formats = {r["key"]: name_format(r["key"], r["ck3"]) for r in table("name_formats.csv")}
     yml = lambda pairs: "l_english:\n" + "".join(f' {k}:0 "{v}"\n' for k, v in sorted(pairs.items()))
     return {
@@ -237,7 +254,8 @@ def outputs(realms):
         ROOTS: yml({r["key"]: r["name"] for r in dynasties if r["key"]}),
         STANDING: standing(everyone),
         FORMATS: yml(formats),
-        SURNAME: surnames(),
+        NICKNAME: "# Not a nickname to the player. It prints the bearer's family name.\nnick_w20c_family_name = {\n}\n",
+        BIRTHS: BIRTH,
         ARMS: shields(houses),
         CARDS: cards(read(CARDS), rows),
     }

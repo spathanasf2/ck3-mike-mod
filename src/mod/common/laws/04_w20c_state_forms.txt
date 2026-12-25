@@ -222,7 +222,7 @@ w20c_form_principality_prince_princess = {
 	should_start_with = { always = no }
 }
 
-w20c_form_principate_emir_emira = {
+w20c_form_republic_president_president = {
 	law_group_type = w20c_state_form
 	index = 28
 	can_have = { always = yes }
@@ -230,7 +230,7 @@ w20c_form_principate_emir_emira = {
 	should_start_with = { always = no }
 }
 
-w20c_form_republic_president_president = {
+w20c_form_republic_state_head_state_head = {
 	law_group_type = w20c_state_form
 	index = 29
 	can_have = { always = yes }
@@ -238,7 +238,7 @@ w20c_form_republic_president_president = {
 	should_start_with = { always = no }
 }
 
-w20c_form_republic_state_head_state_head = {
+w20c_form_republic_state_president_state_president = {
 	law_group_type = w20c_state_form
 	index = 30
 	can_have = { always = yes }
@@ -246,7 +246,7 @@ w20c_form_republic_state_head_state_head = {
 	should_start_with = { always = no }
 }
 
-w20c_form_republic_state_president_state_president = {
+w20c_form_sheikh_sheikha = {
 	law_group_type = w20c_state_form
 	index = 31
 	can_have = { always = yes }
@@ -254,7 +254,7 @@ w20c_form_republic_state_president_state_president = {
 	should_start_with = { always = no }
 }
 
-w20c_form_sheikh_sheikha = {
+w20c_form_sheikhdom_sheikh_sheikha = {
 	law_group_type = w20c_state_form
 	index = 32
 	can_have = { always = yes }
@@ -262,7 +262,7 @@ w20c_form_sheikh_sheikha = {
 	should_start_with = { always = no }
 }
 
-w20c_form_sheikhdom_sheikh_sheikha = {
+w20c_form_state_dalai_lama_dalai_lama = {
 	law_group_type = w20c_state_form
 	index = 33
 	can_have = { always = yes }
@@ -270,7 +270,7 @@ w20c_form_sheikhdom_sheikh_sheikha = {
 	should_start_with = { always = no }
 }
 
-w20c_form_state_dalai_lama_dalai_lama = {
+w20c_form_state_maharaja_maharani = {
 	law_group_type = w20c_state_form
 	index = 34
 	can_have = { always = yes }
@@ -278,7 +278,7 @@ w20c_form_state_dalai_lama_dalai_lama = {
 	should_start_with = { always = no }
 }
 
-w20c_form_state_maharaja_maharani = {
+w20c_form_state_penlop_penlop = {
 	law_group_type = w20c_state_form
 	index = 35
 	can_have = { always = yes }
@@ -286,7 +286,7 @@ w20c_form_state_maharaja_maharani = {
 	should_start_with = { always = no }
 }
 
-w20c_form_state_penlop_penlop = {
+w20c_form_state_prime_minister_prime_minister = {
 	law_group_type = w20c_state_form
 	index = 36
 	can_have = { always = yes }
@@ -294,7 +294,7 @@ w20c_form_state_penlop_penlop = {
 	should_start_with = { always = no }
 }
 
-w20c_form_state_prime_minister_prime_minister = {
+w20c_form_sultan_sultana = {
 	law_group_type = w20c_state_form
 	index = 37
 	can_have = { always = yes }
@@ -302,7 +302,7 @@ w20c_form_state_prime_minister_prime_minister = {
 	should_start_with = { always = no }
 }
 
-w20c_form_sultan_sultana = {
+w20c_form_sultanate_sultan_sultana = {
 	law_group_type = w20c_state_form
 	index = 38
 	can_have = { always = yes }
@@ -310,17 +310,9 @@ w20c_form_sultan_sultana = {
 	should_start_with = { always = no }
 }
 
-w20c_form_sultanate_sultan_sultana = {
-	law_group_type = w20c_state_form
-	index = 39
-	can_have = { always = yes }
-	can_pass = { always = no }
-	should_start_with = { always = no }
-}
-
 w20c_form_territory_chairman_chairwoman = {
 	law_group_type = w20c_state_form
-	index = 40
+	index = 39
 	can_have = { always = yes }
 	can_pass = { always = no }
 	should_start_with = { always = no }

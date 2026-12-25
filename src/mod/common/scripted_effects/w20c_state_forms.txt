@@ -126,7 +126,7 @@ w20c_state_forms_effect = {
 		title:d_luxembourg.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_grand_duchy_grand_duke_grand_duchess } } add_realm_law_skip_effects = w20c_form_grand_duchy_grand_duke_grand_duchess } }
 		title:d_oman.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sultanate_sultan_sultana } } add_realm_law_skip_effects = w20c_form_sultanate_sultan_sultana } }
 		title:d_pomerelia.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_free_city_president_president } } add_realm_law_skip_effects = w20c_form_free_city_president_president } }
-		title:d_w20c_asir.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_principate_emir_emira } } add_realm_law_skip_effects = w20c_form_principate_emir_emira } }
+		title:d_w20c_asir.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_emirate_emir_emira } } add_realm_law_skip_effects = w20c_form_emirate_emir_emira } }
 		title:d_w20c_kuwait.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh_sheikha } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh_sheikha } }
 		title:d_w20c_qatar.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_sheikhdom_sheikh_sheikha } } add_realm_law_skip_effects = w20c_form_sheikhdom_sheikh_sheikha } }
 		title:d_w20c_saar.holder ?= { if = { limit = { NOT = { has_realm_law = w20c_form_territory_chairman_chairwoman } } add_realm_law_skip_effects = w20c_form_territory_chairman_chairwoman } }

@@ -13,11 +13,11 @@
 	trait = gregarious
 	trait = patient
 	trait = calm
-	trait = drunkard
 	disallow_random_traits = yes
 	1852.9.12 = { birth = yes }
 	1901.1.1 = { employer = 1300000190 }
 	1852.9.12 = { effect = { add_character_flag = w20c_full_name } }
+	1911.4.1 = { trait = drunkard }
 	1928.2.15 = { death = yes }
 }
 
@@ -411,7 +411,7 @@
 	disallow_random_traits = yes
 	1849.3.19 = { birth = yes }
 	1901.1.1 = { employer = 1300000193 }
-	1929.1.1 = { employer = 1300000347 }
+	1929.1.1 = { employer = 1300000506 }
 	1849.3.19 = { effect = { add_character_flag = w20c_full_name } }
 	1930.3.6 = { death = yes }
 }
@@ -941,7 +941,7 @@
 	1901.1.1 = { employer = 1100002128 }
 	1929.1.1 = { employer = 1200004667 }
 	1868.3.28 = { effect = { add_character_flag = w20c_full_name } }
-	1919.1.1 = { trait = consumption }
+	1896.10.1 = { trait = consumption }
 	1936.6.18 = { death = yes }
 }
 
@@ -1123,7 +1123,7 @@
 	trait = cynical
 	disallow_random_traits = yes
 	1864.8.9 = { birth = yes }
-	1901.1.1 = { employer = 1100000333 }
+	1901.1.1 = { employer = 1100002218 }
 	1929.1.1 = { employer = 1200002957 }
 	1864.8.9 = { effect = { add_character_flag = w20c_full_name } }
 	1939.1.2 = { death = yes }
@@ -1147,7 +1147,7 @@
 	trait = erudite
 	disallow_random_traits = yes
 	1856.8.18 = { birth = yes }
-	1901.1.1 = { employer = 1100000294 }
+	1901.1.1 = { employer = 1100004460 }
 	1856.8.18 = { effect = { add_character_flag = w20c_full_name } }
 	1927.1.2 = { death = yes }
 }
@@ -1402,9 +1402,9 @@
 	trait = diligent
 	trait = honest
 	disallow_random_traits = yes
-	1850.10.18 = { birth = yes }
+	1850.10.17 = { birth = yes }
 	1901.1.1 = { employer = 1300000014 }
-	1850.10.18 = { effect = { add_character_flag = w20c_full_name } }
+	1850.10.17 = { effect = { add_character_flag = w20c_full_name } }
 	1925.12.9 = { death = yes }
 }
 
@@ -1494,7 +1494,7 @@
 	trait = diligent
 	disallow_random_traits = yes
 	1871.3.6 = { birth = yes }
-	1901.1.1 = { employer = 1300000040 }
+	1901.1.1 = { employer = 1100002125 }
 	1929.1.1 = { employer = 1300000257 }
 	1871.3.6 = { effect = { add_character_flag = w20c_full_name } }
 	1937.5.11 = { death = yes }
@@ -1728,7 +1728,7 @@
 }
 
 1300032076 = {
-	name = "Draga of Serbia"
+	name = "Draga"
 	dynasty_house = house_w20c_draga
 	female = yes
 	faith = orthodox
@@ -1992,13 +1992,13 @@
 	trait = arrogant
 	trait = wrathful
 	trait = paranoid
-	trait = zealous
+	trait = callous
 	disallow_random_traits = yes
 	1889.4.20 = { birth = yes }
 	1929.1.1 = { employer = 1300000506 }
 	1889.4.20 = { effect = { add_character_flag = w20c_full_name } }
 	1905.4.20 = { trait = education_diplomacy_3 }
-	1914.4.20 = { trait = populist_leader }
+	1921.7.29 = { trait = populist_leader }
 	1945.4.30 = { death = yes }
 }
 
@@ -2016,7 +2016,7 @@
 	prowess = 5
 	trait = diligent
 	trait = callous
-	trait = zealous
+	trait = eccentric
 	disallow_random_traits = yes
 	1900.10.7 = { birth = yes }
 	1929.1.1 = { employer = 1300000506 }
@@ -2167,7 +2167,7 @@
 }
 
 1300032095 = {
-	name = "Crown Prince Wilhelm"
+	name = "Wilhelm"
 	dynasty_house = house_w20c_hohenzollern
 	father = 1300000193
 	mother = 1300000588
@@ -2342,7 +2342,7 @@
 	learning = 9
 	prowess = 10
 	trait = diligent
-	trait = zealous
+	trait = stubborn
 	disallow_random_traits = yes
 	1900.4.28 = { birth = yes }
 	1929.1.1 = { employer = 1300000257 }
@@ -2442,6 +2442,7 @@
 	trait = calm
 	trait = diligent
 	trait = diplomat
+	trait = cleric
 	disallow_random_traits = yes
 	1876.3.2 = { birth = yes }
 	1929.1.1 = { employer = 1300000347 }
@@ -2581,7 +2582,7 @@
 	intrigue = 8
 	learning = 8
 	prowess = 5
-	trait = zealous
+	trait = stubborn
 	trait = brave
 	disallow_random_traits = yes
 	1895.12.9 = { birth = yes }
@@ -2643,7 +2644,7 @@
 }
 
 1300032116 = {
-	name = "Prince Leopold"
+	name = "Leopold"
 	dynasty_house = house_w20c_scg_belgian
 	father = 1300000208
 	faith = catholic
@@ -2666,7 +2667,7 @@
 }
 
 1300032117 = {
-	name = "Princess Juliana"
+	name = "Juliana"
 	dynasty_house = house_w20c_orange_nassau
 	mother = 1300000194
 	female = yes
@@ -2775,7 +2776,7 @@
 	1929.1.1 = { employer = 1300000326 }
 	1887.7.18 = { effect = { add_character_flag = w20c_full_name } }
 	1903.7.18 = { trait = education_learning_3 }
-	1912.7.18 = { trait = disloyal }
+	1940.4.9 = { trait = disloyal }
 	1945.10.24 = { death = yes }
 }
 
@@ -2907,6 +2908,7 @@
 	trait = trusting
 	trait = zealous
 	trait = populist_leader
+	trait = cleric
 	disallow_random_traits = yes
 	1864.9.27 = { birth = yes }
 	1929.1.1 = { employer = 1200002643 }
@@ -3077,7 +3079,7 @@
 }
 
 1300032138 = {
-	name = "Prince Paul"
+	name = "Paul"
 	dynasty_house = house_w20c_karadjordjevic
 	faith = orthodox
 	culture = "serbian"
@@ -3101,7 +3103,7 @@
 }
 
 1300032139 = {
-	name = "Crown Prince Peter"
+	name = "Peter"
 	dynasty_house = house_w20c_karadjordjevic
 	father = 1300000209
 	faith = orthodox
@@ -3208,7 +3210,7 @@
 	trait = education_intrigue_3
 	trait = paranoid
 	trait = callous
-	trait = zealous
+	trait = vengeful
 	disallow_random_traits = yes
 	1908.10.16 = { birth = yes }
 	1929.1.1 = { employer = 1200001758 }
@@ -3351,7 +3353,7 @@
 	prowess = 13
 	trait = education_martial_1
 	trait = gregarious
-	trait = forgiving
+	trait = brave
 	trait = loyal
 	disallow_random_traits = yes
 	1881.2.4 = { birth = yes }
@@ -3962,6 +3964,7 @@
 	trait = education_learning_3
 	trait = lifestyle_poet
 	trait = erudite
+	trait = sayyid
 	disallow_random_traits = yes
 	1876.2.24 = { birth = yes }
 	1901.1.1 = { employer = 1100000716 }
@@ -4796,12 +4799,12 @@
 	trait = temperate
 	trait = shy
 	trait = education_stewardship_3
-	trait = one_eyed
 	trait = jungle_stalker
 	disallow_random_traits = yes
 	1829.6.3 = { birth = yes }
 	1901.1.1 = { employer = 1100000348 }
 	1829.6.3 = { effect = { add_character_flag = w20c_full_name } }
+	1912.1.1 = { trait = one_eyed }
 	1917.5.17 = { death = yes }
 }
 
@@ -5014,7 +5017,7 @@
 	trait = education_martial_1
 	disallow_random_traits = yes
 	1856.8.26 = { birth = yes }
-	1901.1.1 = { employer = 1300000403 }
+	1901.1.1 = { employer = 1100000139 }
 	1856.8.26 = { effect = { add_character_flag = w20c_full_name } }
 	1923.1.10 = { death = yes }
 }
@@ -5475,7 +5478,7 @@
 }
 
 1300032244 = {
-	name = "Halide Edib Adıvar"
+	name = "Halide Edib"
 	dynasty_house = house_w20c_halide_edib
 	female = yes
 	faith = sunni
@@ -5686,7 +5689,7 @@
 	trait = shy
 	trait = impatient
 	trait = education_martial_2
-	trait = blood_of_prophet
+	trait = sayyid
 	disallow_random_traits = yes
 	1912.3.21 = { birth = yes }
 	1929.1.1 = { employer = 1300000252 }
@@ -6633,10 +6636,10 @@
 	trait = gluttonous
 	trait = generous
 	trait = brave
+	trait = callous
 	trait = education_martial_2
 	trait = reaver
 	trait = giant
-	trait = strong
 	trait = profligate
 	disallow_random_traits = yes
 	1881.2.13 = { birth = yes }
@@ -6960,7 +6963,7 @@
 }
 
 1300032312 = {
-	name = "Yasuhito Prince Chichibu"
+	name = "Prince Chichibu"
 	dynasty_house = house_w20c_yamato
 	father = 1300000409
 	faith = shinto_faith
@@ -7027,7 +7030,7 @@
 	1884.4.4 = { birth = yes }
 	1929.1.1 = { employer = 1200000115 }
 	1884.4.4 = { effect = { add_character_flag = w20c_full_name } }
-	1919.1.1 = { trait = scarred }
+	1905.5.27 = { trait = scarred }
 	1943.4.18 = { death = yes }
 }
 

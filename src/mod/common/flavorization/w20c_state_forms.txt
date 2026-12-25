@@ -266,6 +266,46 @@ w20c_form_emirate_emir_emira_kingdom_realm = {
 	}
 }
 
+w20c_form_emirate_emir_emira_duchy_ruler = {
+	type = character
+	gender = male
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_emirate_emir_emira }
+	titles = { d_w20c_asir }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_emirate_emir_emira_duchy_lady = {
+	type = character
+	gender = female
+	special = holder
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_emirate_emir_emira }
+	titles = { d_w20c_asir }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
+w20c_form_emirate_emir_emira_duchy_realm = {
+	type = title
+	tier = duchy
+	priority = 600
+	realm_laws = { w20c_form_emirate_emir_emira }
+	titles = { d_w20c_asir }
+	flavourization_rules = {
+		top_liege = no
+		ignore_top_liege_government = yes
+	}
+}
+
 w20c_form_empire_emperor_empress_hegemony_ruler = {
 	type = character
 	gender = male
@@ -1304,46 +1344,6 @@ w20c_form_principality_prince_princess_duchy_realm = {
 	priority = 600
 	realm_laws = { w20c_form_principality_prince_princess }
 	titles = { d_duklja }
-	flavourization_rules = {
-		top_liege = no
-		ignore_top_liege_government = yes
-	}
-}
-
-w20c_form_principate_emir_emira_duchy_ruler = {
-	type = character
-	gender = male
-	special = holder
-	tier = duchy
-	priority = 600
-	realm_laws = { w20c_form_principate_emir_emira }
-	titles = { d_w20c_asir }
-	flavourization_rules = {
-		top_liege = no
-		ignore_top_liege_government = yes
-	}
-}
-
-w20c_form_principate_emir_emira_duchy_lady = {
-	type = character
-	gender = female
-	special = holder
-	tier = duchy
-	priority = 600
-	realm_laws = { w20c_form_principate_emir_emira }
-	titles = { d_w20c_asir }
-	flavourization_rules = {
-		top_liege = no
-		ignore_top_liege_government = yes
-	}
-}
-
-w20c_form_principate_emir_emira_duchy_realm = {
-	type = title
-	tier = duchy
-	priority = 600
-	realm_laws = { w20c_form_principate_emir_emira }
-	titles = { d_w20c_asir }
 	flavourization_rules = {
 		top_liege = no
 		ignore_top_liege_government = yes

@@ -145,7 +145,7 @@ Bolkiah
   Five centuries in Brunei, by now short of land and money.
 
 Oudong
-  1901: 4 (Erudition 1)   1929: 5 (Erudition 1)
+  1901: 5 (Erudition 1)   1929: 5 (Erudition 1)
   Kings of Cambodia under French protection.
 
 Khun Lo
@@ -702,9 +702,9 @@ French Republic and empire
   Théophile Delcassé
 
 German Empire 1901
-  Alfred von Schlieffen, Alfred von Tirpitz, Crown Prince Wilhelm, Friedrich
-  Alfred Krupp, Friedrich von Holstein, Theobald von Bethmann Hollweg, Walther
-  Rathenau, Yuhi V Musinga
+  Alfred von Schlieffen, Alfred von Tirpitz, Friedrich Alfred Krupp, Friedrich
+  von Holstein, Theobald von Bethmann Hollweg, Walther Rathenau, Wilhelm, Yuhi
+  V Musinga
 
 Greece
   George II, Georgios Theotokis
@@ -759,7 +759,7 @@ Russian Empire 1901
   Lamsdorf, Vyacheslav von Plehve
 
 Serbia
-  Draga of Serbia, Dragutin Dimitrijević, Nikola Pašić
+  Draga, Dragutin Dimitrijević, Nikola Pašić
 
 Siam
   Damrong Rajanubhab, Saovabha Phongsri
@@ -791,12 +791,12 @@ Albania
   Enver Hoxha
 
 Belgium
-  Prince Leopold, Yuhi V Musinga, Émile Vandervelde
+  Leopold, Yuhi V Musinga, Émile Vandervelde
 
 British Empire
   Abd al-Rahman al-Mahdi, Abdul Ghaffar Khan, Alan Turing, Aung San, Bernard
   Montgomery, C. Rajagopalachari, D. S. Senanayake, Edward Carson, Edward
-  Grey, Ernest Rutherford, Ganga Singh of Bikaner, Halide Edib Adıvar, Herbert
+  Grey, Ernest Rutherford, Ganga Singh of Bikaner, Halide Edib, Herbert
   Macaulay, Indira Nehru, Jan Smuts, Liaquat Ali Khan, Lord Beaverbrook,
   Manuel II, Millicent Fawcett, Mohammad Ali Jauhar, Montagu Norman, Prempeh
   I, Rajendra Prasad, Saya San, Sayajirao Gaekwad III, Sobhuza II, Sultan
@@ -833,10 +833,9 @@ French mandate of Syria
   Hashim al-Atassi
 
 German Empire 1901
-  Adolf Hitler, Alfred von Tirpitz, Crown Prince Wilhelm, Eduard Bernstein,
-  Erich von Manstein, Erwin Rommel, Eugenio Pacelli, Franz von Papen, Gustav
-  Krupp von Bohlen und Halbach, Heinrich Himmler, Heinz Guderian, Kurt von
-  Schleicher
+  Adolf Hitler, Alfred von Tirpitz, Eduard Bernstein, Erich von Manstein,
+  Erwin Rommel, Eugenio Pacelli, Franz von Papen, Gustav Krupp von Bohlen und
+  Halbach, Heinrich Himmler, Heinz Guderian, Kurt von Schleicher, Wilhelm
 
 Greece
   Ioannis Metaxas
@@ -846,9 +845,8 @@ Irish Free State
 
 Japan
   Gotō Shinpei, Inukai Tsuyoshi, Ishiwara Kanji, Kita Ikki, Konoe Fumimaro,
-  Nagako, Shibusawa Eiichi, Takahashi Korekiyo, Tōjō Hideki, Yamamoto
-  Gonnohyōe, Yamamoto Isoroku, Yasuhito Prince Chichibu, Yi Un, Zhang
-  Zongchang
+  Nagako, Prince Chichibu, Shibusawa Eiichi, Takahashi Korekiyo, Tōjō Hideki,
+  Yamamoto Gonnohyōe, Yamamoto Isoroku, Yi Un, Zhang Zongchang
 
 Kingdom of Hejaz and Nejd
   Faisal bin Abdulaziz, Saud bin Abdulaziz, Sultan al-Atrash
@@ -864,8 +862,7 @@ Kingdom of Italy and colonies
   Maxim Gorky, Omar al-Mukhtar
 
 Kingdom of Serbs Croats and Slovenes
-  Ante Pavelić, Ante Trumbić, Crown Prince Peter, Josip Broz Tito, Prince
-  Paul, Vladko Maček
+  Ante Pavelić, Ante Trumbić, Josip Broz Tito, Paul, Peter, Vladko Maček
 
 Latvia
   Kārlis Ulmanis
@@ -874,8 +871,8 @@ Mongolian People's Republic
   Khorloogiin Choibalsan
 
 Netherlands and Dutch East Indies
-  Andries de Graeff, Mohammad Hatta, Pakubuwono X, Pieter Jelles Troelstra,
-  Princess Juliana
+  Andries de Graeff, Juliana, Mohammad Hatta, Pakubuwono X, Pieter Jelles
+  Troelstra
 
 Norway
   Fridtjof Nansen
@@ -994,7 +991,7 @@ These are the English names of the time, with the ruler's style.
   Kingdom of Afghanistan                              King
   Kingdom of Albania                                  King
   Empire of Annam                                     Emperor
-  Principate of Asir                                  Emir
+  Emirate of Asir                                     Emir
   Republic of Austria                                 President
   Sheikhdom of Bahrein                                Sheikh
   Free State of Bavaria                               Prime Minister

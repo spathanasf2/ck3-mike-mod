@@ -24,8 +24,9 @@ Names of states and rulers
 - A ruler's country is no longer said twice, as in King Otto of Bavaria of
   Bavaria.
 - Landless families hold a title named after them, such as the Curzon Family.
-- A child born during play shows the family name. People of the time keep the
-  whole name they were known by.
+- A child born during play shows the family name after its own, or before it
+  in Chinese and Japanese. People of the time keep the whole name they were
+  known by, and CK3 adds Prince or Princess for a ruler's children.
 
 0.1.35 — 24 December 2026
 

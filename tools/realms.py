@@ -551,10 +551,12 @@ def rulers(atlas, years):
         c = character[r["id"]]
         body = [f'name = "{c["name"]}"']
         body += [f'dynasty_house = {c["house"]}'] if c["house"] else []
-        body += [link for link in r["links"].split(";") if link]
+        links = [link for link in r["links"].split(";") if link]
+        body += [link for link in links if "{" not in link]
         body += [f'faith = {r["faith"]}'] + ([f'rite = {r["rite"]}'] if r["rite"] else [])
         body += [f'culture = "{r["culture"]}"', *roster.character(c), "disallow_random_traits = yes",
-                 f'{r["birth"]} = {{ birth = yes }}', *roster.gained(c, r["birth"]), f'{r["death"]} = {{ death = yes }}']
+                 f'{r["birth"]} = {{ birth = yes }}', *roster.gained(c, r["birth"]),
+                 *(link for link in links if "{" in link), f'{r["death"]} = {{ death = yes }}']
         people.append(f'{r["id"]} = {{\n' + "".join(f"\t{line}\n" for line in body) + "}\n")
     crowd = {}
     source = read(MOD / "history/characters/01_w20c_placeholders.txt")

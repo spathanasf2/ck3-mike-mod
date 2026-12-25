@@ -1,0 +1,17 @@
+﻿# Children born in play show their family name after their own. A child of a
+# king or emperor does not: CK3 already calls it a prince or princess.
+on_birth_child = { on_actions = { w20c_name_child } }
+
+w20c_name_child = {
+	effect = {
+		if = {
+			limit = {
+				exists = house
+				has_any_nickname = no
+				NOT = { has_character_flag = w20c_full_name }
+				NOT = { any_parent = { highest_held_title_tier >= tier_kingdom } }
+			}
+			give_nickname = nick_w20c_family_name
+		}
+	}
+}

@@ -1226,7 +1226,7 @@
 	learning = 17
 	prowess = 3
 	trait = brave
-	trait = zealous
+	trait = stubborn
 	trait = honest
 	trait = education_learning_3
 	female = yes
@@ -1427,7 +1427,7 @@
 1300000054 = {
 	mother = 1300000190
 	father = 1300000440
-	name = "Albert Edward, Prince of Wales"
+	name = "Albert Edward"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 18
 	martial = 8
@@ -1617,7 +1617,7 @@
 }
 
 1300000061 = {
-	name = "Empress Shōken"
+	name = "Shōken"
 	dynasty_house = house_w20c_1901_061
 	diplomacy = 14
 	martial = 2
@@ -2733,7 +2733,6 @@
 	prowess = 5
 	trait = education_diplomacy_3
 	trait = brave
-	trait = zealous
 	trait = just
 	faith = catholic
 	rite = roman_rite
@@ -3297,7 +3296,6 @@
 	intrigue = 8
 	learning = 19
 	prowess = 3
-	trait = zealous
 	trait = gregarious
 	trait = impatient
 	trait = education_learning_3
@@ -3766,7 +3764,7 @@
 	prowess = 4
 	trait = education_learning_3
 	trait = arrogant
-	trait = zealous
+	trait = stubborn
 	trait = lifestyle_poet
 	faith = catholic
 	rite = roman_rite
@@ -4573,7 +4571,7 @@
 1300000170 = {
 	mother = 1300000417
 	father = 1300000416
-	name = "Prince Henry of Prussia"
+	name = "Henry of Prussia"
 	dynasty_house = house_w20c_hohenzollern
 	diplomacy = 13
 	martial = 15
@@ -4746,7 +4744,7 @@
 	prowess = 3
 	trait = education_learning_4
 	trait = brave
-	trait = zealous
+	trait = stubborn
 	trait = compassionate
 	trait = intellect_good_1
 	female = yes
@@ -6229,8 +6227,10 @@
 	intrigue = 9
 	learning = 15
 	prowess = 4
+	trait = education_learning_3
 	trait = calm
 	trait = just
+	trait = diplomat
 	faith = orthodox
 	culture = "levantine"
 	disallow_random_traits = yes
@@ -6241,8 +6241,6 @@
 		death = yes
 	}
 	1884.4.16 = { effect = { add_character_flag = w20c_full_name } }
-	1901.4.16 = { trait = education_learning_3 }
-	1910.4.16 = { trait = diplomat }
 }
 
 1300000232 = {
@@ -6323,9 +6321,9 @@
 		death = yes
 	}
 	1890.2.12 = { effect = { add_character_flag = w20c_full_name } }
-	1906.1.12 = { trait = education_martial_2 }
-	1915.1.12 = { trait = administrator }
-	1915.1.12 = { trait = architect }
+	1906.2.12 = { trait = education_martial_2 }
+	1915.2.12 = { trait = administrator }
+	1915.2.12 = { trait = architect }
 }
 
 1300000235 = {
@@ -6745,7 +6743,6 @@
 	learning = 6
 	prowess = 11
 	trait = stubborn
-	trait = zealous
 	trait = brave
 	faith = christian_faith
 	culture = "german"
@@ -6980,7 +6977,7 @@
 1300000259 = {
 	mother = 1300000407
 	father = 1300000054
-	name = "Prince George, Duke of York"
+	name = "George, Duke of York"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 11
 	martial = 12
@@ -7009,7 +7006,7 @@
 	1917.7.17 = {
 		dynasty_house = house_w20c_windsor_british
 	}
-	1901.1.22 = { name = "Prince George, Duke of Cornwall and York" }
+	1901.1.22 = { name = "George, Duke of Cornwall and York" }
 	1901.11.9 = { name = "George, Prince of Wales" }
 	1910.5.6 = { name = "George V" }
 	1865.06.03 = { effect = { add_character_flag = w20c_full_name } }
@@ -7104,7 +7101,7 @@
 	learning = 11
 	prowess = 13
 	trait = diligent
-	trait = zealous
+	trait = ambitious
 	trait = gregarious
 	trait = physique_good_1
 	faith = catholic
@@ -7237,7 +7234,7 @@
 	intrigue = 6
 	learning = 20
 	prowess = 3
-	trait = zealous
+	trait = stubborn
 	trait = arrogant
 	faith = christian_faith
 	culture = "hungarian"
@@ -7452,7 +7449,7 @@
 	intrigue = 19
 	learning = 16
 	prowess = 6
-	trait = zealous
+	trait = patient
 	trait = deceitful
 	trait = temperate
 	faith = confucian_faith
@@ -8319,7 +8316,7 @@
 	trait = education_diplomacy_3
 	trait = arrogant
 	trait = brave
-	trait = zealous
+	trait = diligent
 	trait = organizer
 	trait = erudite
 	faith = rabbinic_faith
@@ -8701,7 +8698,6 @@
 	trait = education_martial_3
 	trait = brave
 	trait = stubborn
-	trait = zealous
 	trait = gallant
 	faith = christian_faith
 	culture = "hungarian"
@@ -9384,7 +9380,7 @@
 1300000356 = {
 	mother = 1300000455
 	father = 1300000415
-	name = "Prince Nicholas of Romania"
+	name = "Nicholas of Romania"
 	dynasty_house = house_w20c_hohenzollern_sig
 	diplomacy = 10
 	martial = 9
@@ -10150,7 +10146,7 @@
 	prowess = 9
 	trait = education_diplomacy_4
 	trait = brave
-	trait = zealous
+	trait = stubborn
 	trait = gregarious
 	trait = lifestyle_poet
 	faith = rabbinic_faith
@@ -10643,7 +10639,7 @@
 1300000407 = {
 	mother = 1300000408
 	father = 1300000043
-	name = "Alexandra of Denmark"
+	name = "Alexandra"
 	dynasty_house = house_w20c_glucksburg_danish
 	diplomacy = 15
 	martial = 3
@@ -10695,7 +10691,7 @@
 
 1300000409 = {
 	father = 1300000145
-	name = "Taishō Emperor"
+	name = "Taishō"
 	dynasty_house = house_w20c_yamato
 	diplomacy = 9
 	martial = 4
@@ -10725,7 +10721,7 @@
 	intrigue = 13
 	learning = 15
 	prowess = 5
-	trait = zealous
+	trait = diligent
 	trait = trusting
 	trait = ambitious
 	trait = education_diplomacy_4
@@ -10744,7 +10740,7 @@
 
 1300000411 = {
 	father = 1300000090
-	name = "Sunjong of Korea"
+	name = "Sunjong"
 	dynasty_house = house_w20c_yi
 	diplomacy = 6
 	martial = 2
@@ -10890,7 +10886,7 @@
 1300000417 = {
 	mother = 1300000190
 	father = 1300000440
-	name = "Victoria, Princess Royal"
+	name = "Victoria"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 11
 	martial = 3
@@ -10914,7 +10910,7 @@
 }
 
 1300000418 = {
-	name = "Archduke Franz Karl of Austria"
+	name = "Franz Karl of Austria"
 	dynasty_house = house_w20c_habsburg_lorraine
 	diplomacy = 8
 	martial = 4
@@ -10940,7 +10936,7 @@
 1300000419 = {
 	mother = 1300000450
 	father = 1300000418
-	name = "Archduke Karl Ludwig of Austria"
+	name = "Karl Ludwig of Austria"
 	dynasty_house = house_w20c_habsburg_lorraine
 	diplomacy = 11
 	martial = 5
@@ -11085,8 +11081,8 @@
 	1896.07.22 = {
 		add_spouse = 1300000269
 	}
-	1896.7.22 = { name = "Princess Maud of Denmark" }
-	1905.11.25 = { name = "Queen Maud of Norway" }
+	1896.7.22 = { name = "Maud of Denmark" }
+	1905.11.25 = { name = "Maud" }
 	1869.11.26 = { effect = { add_character_flag = w20c_full_name } }
 }
 
@@ -11330,7 +11326,7 @@
 1300000435 = {
 	mother = 1300032208
 	father = 1300000044
-	name = "Vajiravudh, Rama VI"
+	name = "Vajiravudh"
 	dynasty_house = house_w20c_chakri
 	diplomacy = 11
 	martial = 8
@@ -11619,9 +11615,9 @@
 	1893.07.06 = {
 		add_spouse = 1300000259
 	}
-	1901.1.22 = { name = "Mary, Duchess of Cornwall and York" }
-	1901.11.9 = { name = "Mary, Princess of Wales" }
-	1910.5.6 = { name = "Mary, Queen of the United Kingdom" }
+	1901.1.22 = { name = "Mary" }
+	1901.11.9 = { name = "Mary" }
+	1910.5.6 = { name = "Mary" }
 	1867.05.26 = { effect = { add_character_flag = w20c_full_name } }
 }
 
@@ -11695,7 +11691,7 @@
 }
 
 1300000450 = {
-	name = "Archduchess Sophie of Bavaria"
+	name = "Sophie of Bavaria"
 	dynasty_house = house_w20c_wittelsbach
 	diplomacy = 15
 	martial = 4
@@ -11817,7 +11813,7 @@
 1300000455 = {
 	mother = 1300000525
 	father = 1300000524
-	name = "Marie of Edinburgh, Queen of Romania"
+	name = "Marie of Edinburgh"
 	dynasty_house = house_w20c_scg_german
 	diplomacy = 20
 	martial = 7
@@ -11848,7 +11844,7 @@
 1300000456 = {
 	mother = 1300000583
 	father = 1300000584
-	name = "Helen of Greece, Queen Mother of Romania"
+	name = "Helen of Greece"
 	dynasty_house = house_w20c_glucksburg_greek
 	diplomacy = 14
 	martial = 3
@@ -11916,7 +11912,7 @@
 }
 
 1300000459 = {
-	name = "Margherita of Savoy, Queen Mother of Italy"
+	name = "Margherita of Savoy"
 	dynasty_house = house_w20c_savoy
 	diplomacy = 17
 	martial = 4
@@ -11943,7 +11939,7 @@
 
 1300000460 = {
 	father = 1300031023
-	name = "Elena of Montenegro, Queen of Italy"
+	name = "Elena"
 	dynasty_house = house_w20c_map_petrovic_njegos
 	diplomacy = 11
 	martial = 4
@@ -12181,7 +12177,7 @@
 }
 
 1300000471 = {
-	name = "Sadije Toptani, Queen Mother of Albania"
+	name = "Sadije Toptani"
 	dynasty_house = house_w20c_toptani
 	diplomacy = 11
 	martial = 3
@@ -12273,7 +12269,7 @@
 }
 
 1300000475 = {
-	name = "Charlotte of Schaumburg-Lippe, Queen of Württemberg"
+	name = "Charlotte"
 	dynasty_house = house_w20c_schaumburg_lippe
 	diplomacy = 8
 	martial = 5
@@ -12302,7 +12298,7 @@
 1300000476 = {
 	mother = 1300000474
 	father = 1300000196
-	name = "Pauline of Württemberg, Princess of Wied"
+	name = "Pauline"
 	dynasty_house = house_w20c_wurttemberg
 	diplomacy = 10
 	martial = 4
@@ -12715,7 +12711,7 @@
 1300000515 = {
 	mother = 1300000613
 	father = 1300000612
-	name = "Louis of Battenberg, Marquess of Milford Haven"
+	name = "Louis of Battenberg"
 	dynasty_house = house_w20c_battenberg
 	diplomacy = 15
 	martial = 16
@@ -12906,7 +12902,7 @@
 1300000522 = {
 	father = 1300000513
 	mother = 1300000512
-	name = "Alexandra Feodorovna of Russia"
+	name = "Alexandra Feodorovna"
 	dynasty_house = house_w20c_hesse_darmstadt
 	diplomacy = 5
 	martial = 2
@@ -13086,7 +13082,7 @@
 1300000529 = {
 	father = 1300000440
 	mother = 1300000190
-	name = "Helena, Princess Christian of Schleswig-Holstein"
+	name = "Helena"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 11
 	martial = 3
@@ -13237,7 +13233,7 @@
 1300000535 = {
 	father = 1300000440
 	mother = 1300000190
-	name = "Louise, Duchess of Argyll"
+	name = "Louise"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 12
 	martial = 3
@@ -13289,7 +13285,7 @@
 1300000537 = {
 	father = 1300000440
 	mother = 1300000190
-	name = "Arthur, Duke of Connaught and Strathearn"
+	name = "Arthur"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 14
 	martial = 13
@@ -13393,7 +13389,10 @@
 	1923.11.3 = {
 		add_spouse = 1300000614
 	}
-	1907.12.8 = { name = "Gustaf Adolf, Crown Prince of Sweden" }
+	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
 	1882.11.11 = { effect = { add_character_flag = w20c_full_name } }
 }
 
@@ -13548,7 +13547,6 @@
 	prowess = 6
 	trait = paranoid
 	trait = callous
-	trait = zealous
 	trait = physique_bad_1
 	trait = education_martial_1
 	faith = christian_faith
@@ -13566,7 +13564,7 @@
 1300000547 = {
 	father = 1300000440
 	mother = 1300000190
-	name = "Beatrice, Princess Henry of Battenberg"
+	name = "Beatrice"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 9
 	martial = 2
@@ -13650,7 +13648,7 @@
 1300000550 = {
 	father = 1300000548
 	mother = 1300000547
-	name = "Victoria Eugenie of Battenberg"
+	name = "Victoria Eugenie"
 	dynasty_house = house_w20c_battenberg
 	diplomacy = 12
 	martial = 4
@@ -13745,7 +13743,7 @@
 1300000554 = {
 	father = 1300000054
 	mother = 1300000407
-	name = "Princess Louise of Wales"
+	name = "Louise of Wales"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 6
 	martial = 2
@@ -13877,7 +13875,7 @@
 1300000559 = {
 	father = 1300000269
 	mother = 1300000424
-	name = "Crown Prince Olav of Norway"
+	name = "Olav"
 	dynasty_house = house_w20c_glucksburg_norwegian
 	diplomacy = 13
 	martial = 13
@@ -13901,7 +13899,7 @@
 1300000560 = {
 	father = 1300000259
 	mother = 1300000446
-	name = "Prince Edward"
+	name = "Edward"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 14
 	martial = 9
@@ -13931,7 +13929,7 @@
 1300000561 = {
 	father = 1300000259
 	mother = 1300000446
-	name = "Prince Albert"
+	name = "Albert"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 9
 	martial = 11
@@ -13961,7 +13959,7 @@
 1300000562 = {
 	father = 1300000259
 	mother = 1300000446
-	name = "Princess Mary of the United Kingdom"
+	name = "Mary"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 9
 	martial = 5
@@ -13989,7 +13987,7 @@
 1300000563 = {
 	father = 1300000259
 	mother = 1300000446
-	name = "Prince Henry of the United Kingdom"
+	name = "Henry of the United Kingdom"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 7
 	martial = 11
@@ -14006,7 +14004,7 @@
 	1900.3.31 = { birth = yes }
 	1974.6.10 = { death = yes }
 	1917.7.17 = { dynasty_house = house_w20c_windsor_british }
-	1928.3.31 = { name = "Prince Henry, Duke of Gloucester" }
+	1928.3.31 = { name = "Henry" }
 	1900.3.31 = { effect = { add_character_flag = w20c_full_name } }
 	1916.3.28 = { trait = education_martial_2 }
 	1925.3.28 = { trait = lifestyle_hunter }
@@ -14015,7 +14013,7 @@
 1300000564 = {
 	father = 1300000259
 	mother = 1300000446
-	name = "Prince George of the United Kingdom"
+	name = "George of the United Kingdom"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 13
 	martial = 8
@@ -14040,7 +14038,7 @@
 1300000565 = {
 	father = 1300000259
 	mother = 1300000446
-	name = "Prince John of the United Kingdom"
+	name = "John of the United Kingdom"
 	dynasty_house = house_w20c_scg_british
 	diplomacy = 6
 	martial = 2
@@ -14185,7 +14183,7 @@
 1300000571 = {
 	father = 1300000561
 	mother = 1300000568
-	name = "Princess Elizabeth of York"
+	name = "Elizabeth of York"
 	dynasty_house = house_w20c_windsor_british
 	diplomacy = 14
 	martial = 8
@@ -14210,7 +14208,7 @@
 1300000572 = {
 	father = 1300000574
 	mother = 1300000573
-	name = "Prince Philip of Greece and Denmark"
+	name = "Philip of Greece and Denmark"
 	dynasty_house = house_w20c_glucksburg_greek
 	diplomacy = 5
 	martial = 5
@@ -14235,7 +14233,7 @@
 1300000573 = {
 	father = 1300000515
 	mother = 1300000514
-	name = "Princess Alice of Battenberg"
+	name = "Alice of Battenberg"
 	dynasty_house = house_w20c_battenberg
 	diplomacy = 10
 	martial = 5
@@ -14264,7 +14262,7 @@
 1300000574 = {
 	father = 1300000080
 	mother = 1300000575
-	name = "Prince Andrew of Greece and Denmark"
+	name = "Andrew"
 	dynasty_house = house_w20c_glucksburg_greek
 	diplomacy = 9
 	martial = 11
@@ -14289,7 +14287,7 @@
 }
 
 1300000575 = {
-	name = "Olga Constantinovna of Russia"
+	name = "Olga Constantinovna"
 	dynasty_house = house_w20c_romanov
 	diplomacy = 15
 	martial = 3
@@ -14489,7 +14487,7 @@
 1300000583 = {
 	father = 1300000416
 	mother = 1300000417
-	name = "Sophie of Prussia, Queen of the Hellenes"
+	name = "Sophie of Prussia"
 	dynasty_house = house_w20c_hohenzollern
 	diplomacy = 11
 	martial = 5
@@ -14544,7 +14542,7 @@
 1300000585 = {
 	father = 1300000416
 	mother = 1300000417
-	name = "Margaret of Prussia, Landgravine of Hesse"
+	name = "Margaret of Prussia"
 	dynasty_house = house_w20c_hohenzollern
 	diplomacy = 11
 	martial = 4
@@ -14619,7 +14617,7 @@
 }
 
 1300000588 = {
-	name = "Augusta Victoria of Schleswig-Holstein"
+	name = "Augusta Victoria"
 	dynasty_house = house_w20c_schleswig_holstein
 	diplomacy = 9
 	martial = 3
@@ -14717,7 +14715,7 @@
 1300000592 = {
 	father = 1300000590
 	mother = 1300000591
-	name = "Alexander of Teck, Earl of Athlone"
+	name = "Alexander of Teck"
 	dynasty_house = house_w20c_teck
 	diplomacy = 15
 	martial = 12
@@ -14953,7 +14951,7 @@
 1300000602 = {
 	father = 1300000574
 	mother = 1300000573
-	name = "Princess Margarita of Greece and Denmark"
+	name = "Margarita of Greece and Denmark"
 	dynasty_house = house_w20c_glucksburg_greek
 	diplomacy = 10
 	martial = 2
@@ -14976,7 +14974,7 @@
 1300000603 = {
 	father = 1300000574
 	mother = 1300000573
-	name = "Princess Theodora of Greece and Denmark"
+	name = "Theodora of Greece and Denmark"
 	dynasty_house = house_w20c_glucksburg_greek
 	diplomacy = 10
 	martial = 2
@@ -14999,7 +14997,7 @@
 1300000604 = {
 	father = 1300000574
 	mother = 1300000573
-	name = "Princess Cecilie of Greece and Denmark"
+	name = "Cecilie of Greece and Denmark"
 	dynasty_house = house_w20c_glucksburg_greek
 	diplomacy = 11
 	martial = 2
@@ -15024,7 +15022,7 @@
 1300000605 = {
 	father = 1300000574
 	mother = 1300000573
-	name = "Princess Sophie of Greece and Denmark"
+	name = "Sophie of Greece and Denmark"
 	dynasty_house = house_w20c_glucksburg_greek
 	diplomacy = 7
 	martial = 2
@@ -15048,7 +15046,7 @@
 1300000606 = {
 	father = 1300000014
 	mother = 1300000550
-	name = "Alfonso, Prince of Asturias"
+	name = "Alfonso"
 	dynasty_house = house_w20c_bourbon_spain
 	diplomacy = 9
 	martial = 4
@@ -15073,7 +15071,7 @@
 1300000607 = {
 	father = 1300000014
 	mother = 1300000550
-	name = "Infante Jaime of Spain"
+	name = "Jaime"
 	dynasty_house = house_w20c_bourbon_spain
 	diplomacy = 7
 	martial = 5
@@ -15098,7 +15096,7 @@
 1300000608 = {
 	father = 1300000014
 	mother = 1300000550
-	name = "Beatriz, Infanta of Spain"
+	name = "Beatriz"
 	dynasty_house = house_w20c_bourbon_spain
 	diplomacy = 12
 	martial = 3
@@ -15124,7 +15122,7 @@
 1300000609 = {
 	father = 1300000014
 	mother = 1300000550
-	name = "Maria Cristina, Infanta of Spain"
+	name = "Maria Cristina"
 	dynasty_house = house_w20c_bourbon_spain
 	diplomacy = 11
 	martial = 2
@@ -15149,7 +15147,7 @@
 1300000610 = {
 	father = 1300000014
 	mother = 1300000550
-	name = "Infante Juan of Spain"
+	name = "Juan"
 	dynasty_house = house_w20c_bourbon_spain
 	diplomacy = 13
 	martial = 13
@@ -15174,7 +15172,7 @@
 1300000611 = {
 	father = 1300000014
 	mother = 1300000550
-	name = "Gonzalo, Infante of Spain"
+	name = "Gonzalo"
 	dynasty_house = house_w20c_bourbon_spain
 	diplomacy = 9
 	martial = 5
@@ -15248,7 +15246,7 @@
 1300000614 = {
 	father = 1300000515
 	mother = 1300000514
-	name = "Princess Louise of Battenberg"
+	name = "Louise of Battenberg"
 	dynasty_house = house_w20c_battenberg
 	diplomacy = 10
 	martial = 4
@@ -15297,8 +15295,8 @@
 		add_spouse = 1300000616
 	}
 	1892.11.6 = { effect = { add_character_flag = w20c_full_name } }
-	1917.12.6 = { trait = lifestyle_scholar }
-	1908.12.6 = { trait = education_learning_4 }
+	1917.11.6 = { trait = lifestyle_scholar }
+	1908.11.6 = { trait = education_learning_4 }
 }
 
 1300000616 = {
@@ -15375,7 +15373,7 @@
 1300000619 = {
 	father = 1300000515
 	mother = 1300000514
-	name = "Prince Louis of Battenberg"
+	name = "Louis of Battenberg"
 	dynasty_house = house_w20c_battenberg
 	diplomacy = 17
 	martial = 14
@@ -15582,7 +15580,7 @@
 1300000627 = {
 	father = 1300000071
 	mother = 1300000625
-	name = "Gisela, Archduchess of Austria"
+	name = "Gisela"
 	dynasty_house = house_w20c_habsburg_lorraine
 	diplomacy = 10
 	martial = 3
@@ -15637,7 +15635,7 @@
 1300000629 = {
 	father = 1300000130
 	mother = 1300000630
-	name = "Stephanie of Belgium"
+	name = "Stephanie"
 	dynasty_house = house_w20c_scg_belgian
 	diplomacy = 9
 	martial = 3
@@ -15663,7 +15661,7 @@
 }
 
 1300000630 = {
-	name = "Marie Henriette of Austria"
+	name = "Marie Henriette"
 	dynasty_house = house_w20c_habsburg_lorraine
 	diplomacy = 10
 	martial = 5
@@ -15869,7 +15867,7 @@
 1300000638 = {
 	father = 1300000071
 	mother = 1300000625
-	name = "Marie Valerie, Archduchess of Austria"
+	name = "Marie Valerie"
 	dynasty_house = house_w20c_habsburg_lorraine
 	diplomacy = 10
 	martial = 2
@@ -17356,7 +17354,7 @@
 1300000697 = {
 	father = 1300000153
 	mother = 1300000522
-	name = "Olga Nikolaevna, Grand Duchess of Russia"
+	name = "Olga Nikolaevna"
 	dynasty_house = house_w20c_romanov
 	diplomacy = 9
 	martial = 2
@@ -17383,7 +17381,7 @@
 1300000698 = {
 	father = 1300000153
 	mother = 1300000522
-	name = "Tatiana Nikolaevna, Grand Duchess of Russia"
+	name = "Tatiana Nikolaevna"
 	dynasty_house = house_w20c_romanov
 	diplomacy = 11
 	martial = 4
@@ -17410,7 +17408,7 @@
 1300000699 = {
 	father = 1300000153
 	mother = 1300000522
-	name = "Maria Nikolaevna, Grand Duchess of Russia"
+	name = "Maria Nikolaevna"
 	dynasty_house = house_w20c_romanov
 	diplomacy = 12
 	martial = 3
@@ -18000,7 +17998,7 @@
 	1865.12.14 = { birth = yes }
 	1902.10.10 = { add_spouse = 1300000718 }
 	1904.10.29 = { name = "Olga von Hohenfelsen" }
-	1915.08.18 = { name = "Princess Olga Paley" }
+	1915.08.18 = { name = "Olga Paley" }
 	1929.11.02 = { death = yes }
 	1865.12.14 = { effect = { add_character_flag = w20c_full_name } }
 }
@@ -18024,7 +18022,7 @@
 
 	1897.01.09 = { birth = yes }
 	1904.10.29 = { name = "Vladimir von Hohenfelsen" }
-	1915.08.18 = { name = "Prince Vladimir Paley" dynasty_house = house_w20c_paley }
+	1915.08.18 = { name = "Vladimir Paley" dynasty_house = house_w20c_paley }
 	1918.07.18 = { death = yes }
 	1897.01.09 = { effect = { add_character_flag = w20c_full_name } }
 	1913.1.9 = { trait = education_learning_3 }
@@ -18051,7 +18049,7 @@
 	disallow_random_traits = yes
 
 	1903.12.21 = { birth = yes }
-	1915.08.18 = { name = "Princess Irina Paley" dynasty_house = house_w20c_paley }
+	1915.08.18 = { name = "Irina Paley" dynasty_house = house_w20c_paley }
 	1990.11.15 = { death = yes }
 	1903.12.21 = { effect = { add_character_flag = w20c_full_name } }
 }
@@ -18078,7 +18076,7 @@
 	disallow_random_traits = yes
 
 	1905.12.05 = { birth = yes }
-	1915.08.18 = { name = "Princess Natalia Paley" dynasty_house = house_w20c_paley }
+	1915.08.18 = { name = "Natalia Paley" dynasty_house = house_w20c_paley }
 	1981.12.27 = { death = yes }
 	1905.12.05 = { effect = { add_character_flag = w20c_full_name } }
 }
