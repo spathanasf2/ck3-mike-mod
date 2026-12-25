@@ -3,6 +3,7 @@ w20c_office_election = {
 	elector_vote_strength = { base = 1 }
 	electors = {
 		character_sets = {
+			w20c_head = { type = holder }
 			w20c_voters = {
 				type = holder_direct_vassals
 				limit = {
@@ -76,9 +77,20 @@ w20c_house_election = {
 				has_character_flag = w20c_candidate_3
 				has_character_flag = w20c_candidate_4
 				AND = {
-					is_male = yes
 					dynasty ?= scope:holder.dynasty
+					OR = {
+						is_male = yes
+						AND = {
+							is_child_of = scope:holder
+							scope:title = { has_variable = w20c_daughters }
+						}
+					}
 				}
+			}
+			# A player's campaign ends when the crown leaves his dynasty.
+			trigger_if = {
+				limit = { scope:holder = { is_ai = no } }
+				dynasty ?= scope:holder.dynasty
 			}
 		}
 	}
@@ -88,7 +100,16 @@ w20c_house_election = {
 		modifier = { add = 60 scope:candidate = { has_character_flag = w20c_candidate_2 } }
 		modifier = { add = 40 scope:candidate = { has_character_flag = w20c_candidate_3 } }
 		modifier = { add = 25 scope:candidate = { has_character_flag = w20c_candidate_4 } }
-		modifier = { add = 40 scope:candidate = { is_child_of = scope:holder } }
+		modifier = {
+			add = 200
+			scope:candidate = {
+				is_child_of = scope:holder
+				OR = {
+					is_male = yes
+					scope:title = { has_variable = w20c_daughters }
+				}
+			}
+		}
 		modifier = { add = 20 scope:candidate = { is_adult = yes } }
 		modifier = { add = 10 scope:candidate = { age >= 25 } }
 	}

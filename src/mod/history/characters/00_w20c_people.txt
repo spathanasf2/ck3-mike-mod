@@ -244,6 +244,7 @@
 }
 
 1300000010 = {
+	father = 1300033831
 	name = "Alexander I"
 	dynasty_house = house_w20c_obrenovic
 	diplomacy = 6
@@ -8445,6 +8446,7 @@
 }
 
 1300000316 = {
+	father = 1300033819
 	name = "Hari Singh"
 	dynasty_house = house_w20c_dogra
 	diplomacy = 9
@@ -13404,6 +13406,14 @@
 	1907.12.8 = { name = "Gustaf Adolf" }
 	1907.12.8 = { name = "Gustaf Adolf" }
 	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
+	1907.12.8 = { name = "Gustaf Adolf" }
 	1882.11.11 = { effect = { add_character_flag = w20c_full_name } }
 }
 
@@ -16716,6 +16726,7 @@
 }
 
 1300000671 = {
+	father = 1300033837
 	name = "Albrecht, Duke of Württemberg"
 	dynasty_house = house_w20c_wurttemberg
 	diplomacy = 9

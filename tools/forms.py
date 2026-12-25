@@ -56,6 +56,11 @@ def generate(rows, slug):
             if lady == ruler:       # a president's wife is not a president
                 script.append(f"{name}_wife = {{\n\ttype = character\n\tgender = female\n\tspecial = holder\n"
                               + common.replace("priority = 600", "priority = 599"))
+                # nor are his children princes
+                plain = re.search("President|Chairman|Minister|Commissioner|State Head|Regent|General", ruler)
+                for child, gender, word in (("son", "male", "Mr"), ("daughter", "female", "Miss")) if plain else ():
+                    script.append(f"{name}_{child} = {{\n\ttype = character\n\tgender = {gender}\n\tspecial = ruler_child\n" + common)
+                    words[f"{name}_{child}"] = word
                 words[f"{name}_wife"] = "Lady" if re.search("Governor|Commissioner|Viceroy|Lieutenant|Resident|Agent", ruler) else "Madame"
             if realm:
                 script.append(f"{name}_realm = {{\n\ttype = title\n" + common)

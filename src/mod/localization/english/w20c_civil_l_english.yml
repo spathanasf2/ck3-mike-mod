@@ -1,0 +1,11 @@
+﻿l_english:
+ w20c_civil_government:0 "Civil Government"
+ w20c_civil_government_adjective:0 "Civil"
+ w20c_civil_government_realm:0 "State"
+ w20c_civil_government_vassals_label:0 "[vassals|E] under a [vassal_contract|E]"
+ w20c_civil_government_opinion:0 "Civil [rulers|E] opinion"
+ w20c_civil_government_vassal_opinion:0 "Civil [vassal|E] opinion"
+ w20c_civil_government_filter_option:0 "Civil"
+ w20c_civil_government_filter_option_desc:0 "[rulers|E] who hold an office"
+ w20c_civil_government_desc:0 "The head of state holds an office and wears no crown. He is elected or appointed, and his family has no claim to follow him."
+ w20c_civil_government_with_icon:0 "Civil Government"

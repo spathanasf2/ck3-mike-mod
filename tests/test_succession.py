@@ -75,6 +75,26 @@ class SuccessionTests(unittest.TestCase):
         since = realms.accessions(self.years)
         self.assertGreater(len(since), 500)
 
+    def test_a_player_moves_only_when_his_own_ruler_dies(self):
+        # Never as the result of politics. The crown must stay in his dynasty, and offices are left out.
+        actions = dict(blocks(succession.ACTION))
+        self.assertEqual(1, succession.ACTION.count("set_player_character"))
+        rule = actions["w20c_player_succession"]
+        self.assertIn("set_player_character = scope:w20c_next", rule)
+        self.assertIn("w20c_player_succession", actions["on_death"])
+        self.assertEqual(2, succession.ACTION.count("w20c_player_succession"))
+        for part in ("is_ai = no", "var:w20c_rule = flag:office", "primary_title.current_heir.dynasty ?= dynasty"):
+            self.assertIn(part, rule)
+        self.assertNotIn("set_player_character", succession.effects(self.years))
+
+    def test_a_president_keeps_a_place_for_his_family(self):
+        rule = read(realms.MOD / "common/governments/w20c_civil.txt")
+        for part in ("noble_families = yes", "landless_playable = yes", "domicile_type = estate", "government_is_feudal"):
+            self.assertIn(part, rule)
+        self.assertIn('"w20c_civil_government"', read(realms.MOD / "common/defines/zz_w20c_constitution.txt"))
+        effect = dict(blocks(succession.effects(self.years)))["w20c_take_office_effect"]
+        self.assertLess(effect.index("change_government = w20c_civil_government"), effect.index("w20c_office_succession_law"))
+
     def test_medieval_realms_cannot_be_founded(self):
         closed = dict(blocks(read(realms.MOD / "common/decisions/zz_w20c_medieval_decisions.txt")))
         self.assertIn("restore_holy_roman_empire_decision", closed)

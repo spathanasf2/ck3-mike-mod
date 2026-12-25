@@ -23,5 +23,6 @@ NGovernment = {
         "ecclesiastical_government"
         "merchant_government"
         "w20c_constitutional_government"
+        "w20c_civil_government"
     }
 }

@@ -40,3 +40,19 @@ historical_succession_access_single_heir_succession_law_trigger = {
 		}
 	}
 }
+
+# CK3 1.21.2 turns an independent governor below the rank of king feudal within
+# the year. Liberia, Danzig, the Saar and Bhutan stay what they are.
+administrative_tier_allows_independence = {
+	OR = {
+		highest_held_title_tier >= tier_kingdom
+		any_held_title = {
+			tier = tier_duchy
+			has_variable = w20c_rule
+		}
+		AND = {
+			administrative_counts_can_be_independent = yes
+			any_held_county = { is_noble_family_title = no }
+		}
+	}
+}

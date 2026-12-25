@@ -2963,11 +2963,6 @@
 	culture = "ethiopian"
 }
 
-1300032181 = {
-	name = "dynn_w20c_1300032181"
-	culture = "ethiopian"
-}
-
 1300032182 = {
 	name = "dynn_w20c_1300032182"
 	culture = "east_bantu"
@@ -3540,22 +3535,22 @@
 
 1300033024 = {
 	name = "dynn_w20c_1300033024"
-	culture = "english"
+	culture = "guan"
 }
 
 1300033025 = {
 	name = "dynn_w20c_1300033025"
-	culture = "guan"
+	culture = "english"
 }
 
 1300033026 = {
 	name = "dynn_w20c_1300033026"
-	culture = "english"
+	culture = "irish"
 }
 
 1300033027 = {
 	name = "dynn_w20c_1300033027"
-	culture = "irish"
+	culture = "english"
 }
 
 1300033028 = {
@@ -3575,27 +3570,27 @@
 
 1300033031 = {
 	name = "dynn_w20c_1300033031"
-	culture = "english"
+	culture = "somali"
 }
 
-1300033032 = {
-	name = "dynn_w20c_1300033032"
-	culture = "somali"
+1300033033 = {
+	name = "dynn_w20c_1300033033"
+	culture = "irish"
 }
 
 1300033034 = {
 	name = "dynn_w20c_1300033034"
-	culture = "irish"
+	culture = "english"
 }
 
 1300033035 = {
 	name = "dynn_w20c_1300033035"
-	culture = "english"
+	culture = "italian"
 }
 
 1300033036 = {
 	name = "dynn_w20c_1300033036"
-	culture = "italian"
+	culture = "english"
 }
 
 1300033037 = {
@@ -3605,22 +3600,22 @@
 
 1300033038 = {
 	name = "dynn_w20c_1300033038"
-	culture = "english"
+	culture = "scottish"
 }
 
 1300033039 = {
 	name = "dynn_w20c_1300033039"
-	culture = "scottish"
+	culture = "english"
 }
 
-1300033040 = {
-	name = "dynn_w20c_1300033040"
-	culture = "english"
+1300033041 = {
+	name = "dynn_w20c_1300033041"
+	culture = "bedouin"
 }
 
 1300033042 = {
 	name = "dynn_w20c_1300033042"
-	culture = "bedouin"
+	culture = "english"
 }
 
 1300033043 = {
@@ -3643,9 +3638,9 @@
 	culture = "english"
 }
 
-1300033047 = {
-	name = "dynn_w20c_1300033047"
-	culture = "english"
+1300033048 = {
+	name = "dynn_w20c_1300033048"
+	culture = "yemeni"
 }
 
 1300033049 = {
@@ -3655,7 +3650,7 @@
 
 1300033050 = {
 	name = "dynn_w20c_1300033050"
-	culture = "yemeni"
+	culture = "english"
 }
 
 1300033051 = {
@@ -3670,7 +3665,7 @@
 
 1300033053 = {
 	name = "dynn_w20c_1300033053"
-	culture = "english"
+	culture = "pulaar"
 }
 
 1300033054 = {
@@ -3688,24 +3683,24 @@
 	culture = "pulaar"
 }
 
-1300033057 = {
-	name = "dynn_w20c_1300033057"
+1300033058 = {
+	name = "dynn_w20c_1300033058"
 	culture = "pulaar"
 }
 
-1300033059 = {
-	name = "dynn_w20c_1300033059"
+1300033060 = {
+	name = "dynn_w20c_1300033060"
 	culture = "pulaar"
 }
 
 1300033061 = {
 	name = "dynn_w20c_1300033061"
-	culture = "pulaar"
+	culture = "kanuri"
 }
 
 1300033062 = {
 	name = "dynn_w20c_1300033062"
-	culture = "kanuri"
+	culture = "pulaar"
 }
 
 1300033063 = {
@@ -3713,64 +3708,59 @@
 	culture = "pulaar"
 }
 
-1300033064 = {
-	name = "dynn_w20c_1300033064"
-	culture = "pulaar"
+1300033065 = {
+	name = "dynn_w20c_1300033065"
+	culture = "gur"
 }
 
 1300033066 = {
 	name = "dynn_w20c_1300033066"
-	culture = "gur"
-}
-
-1300033067 = {
-	name = "dynn_w20c_1300033067"
 	culture = "pulaar"
 }
 
-1300033068 = {
-	name = "dynn_w20c_1300033068"
-	culture = "igbo"
+1300033069 = {
+	name = "dynn_w20c_1300033069"
+	culture = "yoruba"
 }
 
-1300033070 = {
-	name = "dynn_w20c_1300033070"
-	culture = "yoruba"
+1300033072 = {
+	name = "dynn_w20c_1300033072"
+	culture = "english"
 }
 
 1300033073 = {
 	name = "dynn_w20c_1300033073"
-	culture = "english"
+	culture = "scottish"
 }
 
 1300033074 = {
 	name = "dynn_w20c_1300033074"
-	culture = "scottish"
+	culture = "english"
 }
 
 1300033075 = {
 	name = "dynn_w20c_1300033075"
-	culture = "english"
+	culture = "guan"
 }
 
 1300033076 = {
 	name = "dynn_w20c_1300033076"
-	culture = "guan"
+	culture = "mossi"
 }
 
 1300033077 = {
 	name = "dynn_w20c_1300033077"
-	culture = "mossi"
+	culture = "english"
 }
 
 1300033078 = {
 	name = "dynn_w20c_1300033078"
-	culture = "english"
+	culture = "irish"
 }
 
 1300033079 = {
 	name = "dynn_w20c_1300033079"
-	culture = "irish"
+	culture = "english"
 }
 
 1300033080 = {
@@ -3790,12 +3780,12 @@
 
 1300033083 = {
 	name = "dynn_w20c_1300033083"
-	culture = "english"
+	culture = "egyptian"
 }
 
 1300033084 = {
 	name = "dynn_w20c_1300033084"
-	culture = "egyptian"
+	culture = "kurdish"
 }
 
 1300033085 = {
@@ -3805,17 +3795,17 @@
 
 1300033086 = {
 	name = "dynn_w20c_1300033086"
-	culture = "kurdish"
+	culture = "english"
 }
 
 1300033087 = {
 	name = "dynn_w20c_1300033087"
-	culture = "english"
+	culture = "scottish"
 }
 
 1300033088 = {
 	name = "dynn_w20c_1300033088"
-	culture = "scottish"
+	culture = "bedouin"
 }
 
 1300033089 = {
@@ -3825,7 +3815,7 @@
 
 1300033090 = {
 	name = "dynn_w20c_1300033090"
-	culture = "bedouin"
+	culture = "english"
 }
 
 1300033091 = {
@@ -3835,27 +3825,27 @@
 
 1300033092 = {
 	name = "dynn_w20c_1300033092"
-	culture = "english"
+	culture = "scottish"
 }
 
 1300033093 = {
 	name = "dynn_w20c_1300033093"
-	culture = "scottish"
+	culture = "irish"
 }
 
 1300033094 = {
 	name = "dynn_w20c_1300033094"
-	culture = "irish"
+	culture = "english"
 }
 
 1300033095 = {
 	name = "dynn_w20c_1300033095"
-	culture = "english"
+	culture = "scottish"
 }
 
 1300033096 = {
 	name = "dynn_w20c_1300033096"
-	culture = "scottish"
+	culture = "english"
 }
 
 1300033097 = {
@@ -3908,8 +3898,8 @@
 	culture = "english"
 }
 
-1300033107 = {
-	name = "dynn_w20c_1300033107"
+1300033108 = {
+	name = "dynn_w20c_1300033108"
 	culture = "english"
 }
 
@@ -3935,12 +3925,12 @@
 
 1300033113 = {
 	name = "dynn_w20c_1300033113"
-	culture = "english"
+	culture = "irish"
 }
 
 1300033114 = {
 	name = "dynn_w20c_1300033114"
-	culture = "irish"
+	culture = "english"
 }
 
 1300033115 = {
@@ -3965,22 +3955,22 @@
 
 1300033119 = {
 	name = "dynn_w20c_1300033119"
-	culture = "english"
+	culture = "irish"
 }
 
 1300033120 = {
 	name = "dynn_w20c_1300033120"
-	culture = "irish"
+	culture = "english"
 }
 
 1300033121 = {
 	name = "dynn_w20c_1300033121"
-	culture = "english"
+	culture = "irish"
 }
 
 1300033122 = {
 	name = "dynn_w20c_1300033122"
-	culture = "irish"
+	culture = "english"
 }
 
 1300033123 = {
@@ -3998,14 +3988,14 @@
 	culture = "english"
 }
 
-1300033126 = {
-	name = "dynn_w20c_1300033126"
+1300033127 = {
+	name = "dynn_w20c_1300033127"
 	culture = "english"
 }
 
 1300033128 = {
 	name = "dynn_w20c_1300033128"
-	culture = "english"
+	culture = "marathi"
 }
 
 1300033129 = {
@@ -4015,37 +4005,37 @@
 
 1300033130 = {
 	name = "dynn_w20c_1300033130"
-	culture = "marathi"
-}
-
-1300033131 = {
-	name = "dynn_w20c_1300033131"
 	culture = "hindustani"
 }
 
-1300033139 = {
-	name = "dynn_w20c_1300033139"
+1300033138 = {
+	name = "dynn_w20c_1300033138"
 	culture = "hindustani"
 }
 
-1300033143 = {
-	name = "dynn_w20c_1300033143"
+1300033142 = {
+	name = "dynn_w20c_1300033142"
 	culture = "marathi"
 }
 
-1300033145 = {
-	name = "dynn_w20c_1300033145"
+1300033144 = {
+	name = "dynn_w20c_1300033144"
 	culture = "gujarati"
 }
 
-1300033147 = {
-	name = "dynn_w20c_1300033147"
+1300033146 = {
+	name = "dynn_w20c_1300033146"
 	culture = "gujarati"
+}
+
+1300033148 = {
+	name = "dynn_w20c_1300033148"
+	culture = "sindhi"
 }
 
 1300033149 = {
 	name = "dynn_w20c_1300033149"
-	culture = "sindhi"
+	culture = "punjabi"
 }
 
 1300033150 = {
@@ -4055,32 +4045,32 @@
 
 1300033151 = {
 	name = "dynn_w20c_1300033151"
-	culture = "punjabi"
+	culture = "brahui"
 }
 
 1300033152 = {
 	name = "dynn_w20c_1300033152"
-	culture = "brahui"
+	culture = "kashmiri"
 }
 
 1300033153 = {
 	name = "dynn_w20c_1300033153"
-	culture = "kashmiri"
+	culture = "assamese"
 }
 
 1300033154 = {
 	name = "dynn_w20c_1300033154"
-	culture = "assamese"
+	culture = "bengali"
 }
 
 1300033155 = {
 	name = "dynn_w20c_1300033155"
-	culture = "bengali"
+	culture = "bodpa"
 }
 
-1300033156 = {
-	name = "dynn_w20c_1300033156"
-	culture = "bodpa"
+1300033159 = {
+	name = "dynn_w20c_1300033159"
+	culture = "tai"
 }
 
 1300033160 = {
@@ -4090,77 +4080,77 @@
 
 1300033161 = {
 	name = "dynn_w20c_1300033161"
-	culture = "tai"
+	culture = "sinhala"
 }
 
 1300033162 = {
 	name = "dynn_w20c_1300033162"
-	culture = "sinhala"
+	culture = "malay"
 }
 
 1300033163 = {
 	name = "dynn_w20c_1300033163"
-	culture = "malay"
+	culture = "kashmiri"
 }
 
 1300033164 = {
 	name = "dynn_w20c_1300033164"
-	culture = "kashmiri"
+	culture = "afghan"
 }
 
 1300033165 = {
 	name = "dynn_w20c_1300033165"
-	culture = "afghan"
+	culture = "nepali"
 }
 
 1300033166 = {
 	name = "dynn_w20c_1300033166"
-	culture = "nepali"
+	culture = "tsangpa"
 }
 
 1300033167 = {
 	name = "dynn_w20c_1300033167"
-	culture = "tsangpa"
+	culture = "lhomon"
 }
 
-1300033168 = {
-	name = "dynn_w20c_1300033168"
-	culture = "lhomon"
+1300033169 = {
+	name = "dynn_w20c_1300033169"
+	culture = "marathi"
 }
 
 1300033170 = {
 	name = "dynn_w20c_1300033170"
-	culture = "marathi"
-}
-
-1300033171 = {
-	name = "dynn_w20c_1300033171"
 	culture = "hindustani"
 }
 
-1300033186 = {
-	name = "dynn_w20c_1300033186"
+1300033185 = {
+	name = "dynn_w20c_1300033185"
 	culture = "sindhi"
+}
+
+1300033187 = {
+	name = "dynn_w20c_1300033187"
+	culture = "assamese"
 }
 
 1300033188 = {
 	name = "dynn_w20c_1300033188"
-	culture = "assamese"
+	culture = "bengali"
 }
 
-1300033189 = {
-	name = "dynn_w20c_1300033189"
-	culture = "bengali"
+1300033192 = {
+	name = "dynn_w20c_1300033192"
+	culture = "tai"
 }
 
 1300033193 = {
 	name = "dynn_w20c_1300033193"
-	culture = "tai"
+	culture = "sinhala"
 }
 
-1300033194 = {
-	name = "dynn_w20c_1300033194"
-	culture = "sinhala"
+1300033195 = {
+	name = "dynn_w20c_1300033195"
+	culture = "malay"
 }
 
 1300033196 = {
@@ -4168,13 +4158,8 @@
 	culture = "malay"
 }
 
-1300033197 = {
-	name = "dynn_w20c_1300033197"
-	culture = "malay"
-}
-
-1300033200 = {
-	name = "dynn_w20c_1300033200"
+1300033207 = {
+	name = "dynn_w20c_1300033207"
 	culture = "german"
 }
 
@@ -4305,22 +4290,22 @@
 
 1300033233 = {
 	name = "dynn_w20c_1300033233"
-	culture = "german"
+	culture = "czech"
 }
 
 1300033234 = {
 	name = "dynn_w20c_1300033234"
-	culture = "czech"
+	culture = "german"
 }
 
 1300033235 = {
 	name = "dynn_w20c_1300033235"
-	culture = "german"
+	culture = "polish"
 }
 
 1300033236 = {
 	name = "dynn_w20c_1300033236"
-	culture = "polish"
+	culture = "german"
 }
 
 1300033237 = {
@@ -4335,7 +4320,7 @@
 
 1300033239 = {
 	name = "dynn_w20c_1300033239"
-	culture = "german"
+	culture = "hungarian"
 }
 
 1300033240 = {
@@ -4345,7 +4330,7 @@
 
 1300033241 = {
 	name = "dynn_w20c_1300033241"
-	culture = "hungarian"
+	culture = "german"
 }
 
 1300033242 = {
@@ -4360,11 +4345,6 @@
 
 1300033244 = {
 	name = "dynn_w20c_1300033244"
-	culture = "german"
-}
-
-1300033245 = {
-	name = "dynn_w20c_1300033245"
 	culture = "german"
 }
 
@@ -4510,7 +4490,7 @@
 
 1300033274 = {
 	name = "dynn_w20c_1300033274"
-	culture = "german"
+	culture = "czech"
 }
 
 1300033275 = {
@@ -4520,17 +4500,17 @@
 
 1300033276 = {
 	name = "dynn_w20c_1300033276"
-	culture = "czech"
+	culture = "slovien"
 }
 
 1300033277 = {
 	name = "dynn_w20c_1300033277"
-	culture = "slovien"
+	culture = "volhynian"
 }
 
 1300033278 = {
 	name = "dynn_w20c_1300033278"
-	culture = "volhynian"
+	culture = "polish"
 }
 
 1300033279 = {
@@ -4553,8 +4533,8 @@
 	culture = "polish"
 }
 
-1300033283 = {
-	name = "dynn_w20c_1300033283"
+1300033284 = {
+	name = "dynn_w20c_1300033284"
 	culture = "polish"
 }
 
@@ -4605,7 +4585,7 @@
 
 1300033294 = {
 	name = "dynn_w20c_1300033294"
-	culture = "polish"
+	culture = "russian"
 }
 
 1300033295 = {
@@ -4615,12 +4595,12 @@
 
 1300033296 = {
 	name = "dynn_w20c_1300033296"
-	culture = "russian"
+	culture = "volhynian"
 }
 
-1300033297 = {
-	name = "dynn_w20c_1300033297"
-	culture = "volhynian"
+1300033298 = {
+	name = "dynn_w20c_1300033298"
+	culture = "russian"
 }
 
 1300033299 = {
@@ -4663,8 +4643,8 @@
 	culture = "russian"
 }
 
-1300033307 = {
-	name = "dynn_w20c_1300033307"
+1300033308 = {
+	name = "dynn_w20c_1300033308"
 	culture = "russian"
 }
 
@@ -4683,39 +4663,39 @@
 	culture = "russian"
 }
 
-1300033312 = {
-	name = "dynn_w20c_1300033312"
+1300033313 = {
+	name = "dynn_w20c_1300033313"
 	culture = "russian"
 }
 
 1300033314 = {
 	name = "dynn_w20c_1300033314"
-	culture = "russian"
+	culture = "german"
 }
 
 1300033315 = {
 	name = "dynn_w20c_1300033315"
-	culture = "german"
+	culture = "russian"
 }
 
 1300033316 = {
 	name = "dynn_w20c_1300033316"
-	culture = "russian"
+	culture = "german"
 }
 
 1300033317 = {
 	name = "dynn_w20c_1300033317"
-	culture = "german"
+	culture = "russian"
 }
 
 1300033318 = {
 	name = "dynn_w20c_1300033318"
-	culture = "russian"
+	culture = "greek"
 }
 
 1300033319 = {
 	name = "dynn_w20c_1300033319"
-	culture = "greek"
+	culture = "russian"
 }
 
 1300033320 = {
@@ -4730,12 +4710,12 @@
 
 1300033322 = {
 	name = "dynn_w20c_1300033322"
-	culture = "russian"
+	culture = "polish"
 }
 
 1300033323 = {
 	name = "dynn_w20c_1300033323"
-	culture = "polish"
+	culture = "russian"
 }
 
 1300033324 = {
@@ -4773,19 +4753,19 @@
 	culture = "russian"
 }
 
-1300033331 = {
-	name = "dynn_w20c_1300033331"
+1300033332 = {
+	name = "dynn_w20c_1300033332"
 	culture = "russian"
 }
 
-1300033333 = {
-	name = "dynn_w20c_1300033333"
-	culture = "russian"
+1300033334 = {
+	name = "dynn_w20c_1300033334"
+	culture = "german"
 }
 
 1300033335 = {
 	name = "dynn_w20c_1300033335"
-	culture = "german"
+	culture = "russian"
 }
 
 1300033336 = {
@@ -4798,24 +4778,24 @@
 	culture = "russian"
 }
 
-1300033338 = {
-	name = "dynn_w20c_1300033338"
-	culture = "russian"
+1300033340 = {
+	name = "dynn_w20c_1300033340"
+	culture = "german"
 }
 
-1300033341 = {
-	name = "dynn_w20c_1300033341"
-	culture = "german"
+1300033342 = {
+	name = "dynn_w20c_1300033342"
+	culture = "karluk"
 }
 
 1300033343 = {
 	name = "dynn_w20c_1300033343"
-	culture = "karluk"
+	culture = "finnish"
 }
 
 1300033344 = {
 	name = "dynn_w20c_1300033344"
-	culture = "finnish"
+	culture = "russian"
 }
 
 1300033345 = {
@@ -4830,12 +4810,12 @@
 
 1300033347 = {
 	name = "dynn_w20c_1300033347"
-	culture = "russian"
+	culture = "chuvash"
 }
 
 1300033348 = {
 	name = "dynn_w20c_1300033348"
-	culture = "chuvash"
+	culture = "russian"
 }
 
 1300033349 = {
@@ -4845,37 +4825,37 @@
 
 1300033350 = {
 	name = "dynn_w20c_1300033350"
-	culture = "russian"
+	culture = "lithuanian"
 }
 
 1300033351 = {
 	name = "dynn_w20c_1300033351"
-	culture = "lithuanian"
+	culture = "ashkenazi"
 }
 
 1300033352 = {
 	name = "dynn_w20c_1300033352"
-	culture = "ashkenazi"
+	culture = "russian"
 }
 
 1300033353 = {
 	name = "dynn_w20c_1300033353"
-	culture = "russian"
+	culture = "german"
 }
 
 1300033354 = {
 	name = "dynn_w20c_1300033354"
-	culture = "german"
+	culture = "russian"
 }
 
 1300033355 = {
 	name = "dynn_w20c_1300033355"
-	culture = "russian"
+	culture = "alan"
 }
 
 1300033356 = {
 	name = "dynn_w20c_1300033356"
-	culture = "alan"
+	culture = "kipchak"
 }
 
 1300033357 = {
@@ -4885,17 +4865,17 @@
 
 1300033358 = {
 	name = "dynn_w20c_1300033358"
-	culture = "kipchak"
+	culture = "ashkenazi"
 }
 
 1300033359 = {
 	name = "dynn_w20c_1300033359"
-	culture = "ashkenazi"
+	culture = "latgalian"
 }
 
 1300033360 = {
 	name = "dynn_w20c_1300033360"
-	culture = "latgalian"
+	culture = "russian"
 }
 
 1300033361 = {
@@ -4905,42 +4885,42 @@
 
 1300033362 = {
 	name = "dynn_w20c_1300033362"
-	culture = "russian"
+	culture = "uriankhai"
 }
 
 1300033363 = {
 	name = "dynn_w20c_1300033363"
-	culture = "uriankhai"
+	culture = "buryat"
 }
 
 1300033364 = {
 	name = "dynn_w20c_1300033364"
-	culture = "buryat"
+	culture = "russian"
 }
 
 1300033365 = {
 	name = "dynn_w20c_1300033365"
-	culture = "russian"
+	culture = "ashkenazi"
 }
 
 1300033366 = {
 	name = "dynn_w20c_1300033366"
-	culture = "ashkenazi"
+	culture = "kazak"
 }
 
 1300033367 = {
 	name = "dynn_w20c_1300033367"
-	culture = "kazak"
+	culture = "kirghiz"
 }
 
 1300033368 = {
 	name = "dynn_w20c_1300033368"
-	culture = "kirghiz"
+	culture = "polish"
 }
 
 1300033369 = {
 	name = "dynn_w20c_1300033369"
-	culture = "polish"
+	culture = "ashkenazi"
 }
 
 1300033370 = {
@@ -4950,7 +4930,7 @@
 
 1300033371 = {
 	name = "dynn_w20c_1300033371"
-	culture = "ashkenazi"
+	culture = "georgian"
 }
 
 1300033372 = {
@@ -4965,7 +4945,7 @@
 
 1300033374 = {
 	name = "dynn_w20c_1300033374"
-	culture = "georgian"
+	culture = "armenian"
 }
 
 1300033375 = {
@@ -4975,22 +4955,22 @@
 
 1300033376 = {
 	name = "dynn_w20c_1300033376"
-	culture = "armenian"
+	culture = "karluk"
 }
 
 1300033377 = {
 	name = "dynn_w20c_1300033377"
-	culture = "karluk"
+	culture = "tajik"
 }
 
 1300033378 = {
 	name = "dynn_w20c_1300033378"
-	culture = "tajik"
+	culture = "turkmen"
 }
 
 1300033379 = {
 	name = "dynn_w20c_1300033379"
-	culture = "turkmen"
+	culture = "finnish"
 }
 
 1300033380 = {
@@ -5025,22 +5005,22 @@
 
 1300033386 = {
 	name = "dynn_w20c_1300033386"
-	culture = "finnish"
+	culture = "swedish"
 }
 
 1300033387 = {
 	name = "dynn_w20c_1300033387"
-	culture = "swedish"
+	culture = "lithuanian"
 }
 
 1300033388 = {
 	name = "dynn_w20c_1300033388"
-	culture = "lithuanian"
+	culture = "uriankhai"
 }
 
 1300033389 = {
 	name = "dynn_w20c_1300033389"
-	culture = "uriankhai"
+	culture = "french"
 }
 
 1300033390 = {
@@ -5105,17 +5085,17 @@
 
 1300033402 = {
 	name = "dynn_w20c_1300033402"
-	culture = "french"
+	culture = "tai"
 }
 
 1300033403 = {
 	name = "dynn_w20c_1300033403"
-	culture = "tai"
+	culture = "sao"
 }
 
 1300033404 = {
 	name = "dynn_w20c_1300033404"
-	culture = "sao"
+	culture = "pulaar"
 }
 
 1300033405 = {
@@ -5123,29 +5103,29 @@
 	culture = "pulaar"
 }
 
-1300033406 = {
-	name = "dynn_w20c_1300033406"
-	culture = "pulaar"
+1300033407 = {
+	name = "dynn_w20c_1300033407"
+	culture = "gur"
 }
 
 1300033408 = {
 	name = "dynn_w20c_1300033408"
-	culture = "gur"
+	culture = "french"
 }
 
 1300033409 = {
 	name = "dynn_w20c_1300033409"
-	culture = "french"
+	culture = "butr"
 }
 
 1300033410 = {
 	name = "dynn_w20c_1300033410"
-	culture = "butr"
+	culture = "maghrebi"
 }
 
 1300033411 = {
 	name = "dynn_w20c_1300033411"
-	culture = "maghrebi"
+	culture = "french"
 }
 
 1300033412 = {
@@ -5155,12 +5135,12 @@
 
 1300033413 = {
 	name = "dynn_w20c_1300033413"
-	culture = "french"
+	culture = "baranis"
 }
 
 1300033414 = {
 	name = "dynn_w20c_1300033414"
-	culture = "baranis"
+	culture = "french"
 }
 
 1300033415 = {
@@ -5250,12 +5230,12 @@
 
 1300033432 = {
 	name = "dynn_w20c_1300033432"
-	culture = "french"
+	culture = "mossi"
 }
 
 1300033433 = {
 	name = "dynn_w20c_1300033433"
-	culture = "mossi"
+	culture = "dutch"
 }
 
 1300033434 = {
@@ -5265,7 +5245,7 @@
 
 1300033435 = {
 	name = "dynn_w20c_1300033435"
-	culture = "dutch"
+	culture = "french"
 }
 
 1300033436 = {
@@ -5275,12 +5255,12 @@
 
 1300033437 = {
 	name = "dynn_w20c_1300033437"
-	culture = "french"
+	culture = "dutch"
 }
 
 1300033438 = {
 	name = "dynn_w20c_1300033438"
-	culture = "dutch"
+	culture = "french"
 }
 
 1300033439 = {
@@ -5290,7 +5270,7 @@
 
 1300033440 = {
 	name = "dynn_w20c_1300033440"
-	culture = "french"
+	culture = "dutch"
 }
 
 1300033441 = {
@@ -5305,7 +5285,7 @@
 
 1300033443 = {
 	name = "dynn_w20c_1300033443"
-	culture = "dutch"
+	culture = "french"
 }
 
 1300033444 = {
@@ -5315,12 +5295,12 @@
 
 1300033445 = {
 	name = "dynn_w20c_1300033445"
-	culture = "french"
+	culture = "dutch"
 }
 
 1300033446 = {
 	name = "dynn_w20c_1300033446"
-	culture = "dutch"
+	culture = "french"
 }
 
 1300033447 = {
@@ -5330,12 +5310,12 @@
 
 1300033448 = {
 	name = "dynn_w20c_1300033448"
-	culture = "french"
+	culture = "frisian"
 }
 
-1300033449 = {
-	name = "dynn_w20c_1300033449"
-	culture = "frisian"
+1300033450 = {
+	name = "dynn_w20c_1300033450"
+	culture = "dutch"
 }
 
 1300033451 = {
@@ -5410,26 +5390,26 @@
 
 1300033465 = {
 	name = "dynn_w20c_1300033465"
-	culture = "dutch"
-}
-
-1300033466 = {
-	name = "dynn_w20c_1300033466"
 	culture = "javanese"
 }
 
-1300033468 = {
-	name = "dynn_w20c_1300033468"
+1300033467 = {
+	name = "dynn_w20c_1300033467"
 	culture = "malay"
 }
 
-1300033470 = {
-	name = "dynn_w20c_1300033470"
+1300033469 = {
+	name = "dynn_w20c_1300033469"
 	culture = "malay"
 }
 
-1300033472 = {
-	name = "dynn_w20c_1300033472"
+1300033471 = {
+	name = "dynn_w20c_1300033471"
+	culture = "malay"
+}
+
+1300033473 = {
+	name = "dynn_w20c_1300033473"
 	culture = "malay"
 }
 
@@ -5443,14 +5423,14 @@
 	culture = "malay"
 }
 
-1300033476 = {
-	name = "dynn_w20c_1300033476"
+1300033477 = {
+	name = "dynn_w20c_1300033477"
 	culture = "malay"
 }
 
 1300033478 = {
 	name = "dynn_w20c_1300033478"
-	culture = "malay"
+	culture = "portuguese"
 }
 
 1300033479 = {
@@ -5480,7 +5460,7 @@
 
 1300033484 = {
 	name = "dynn_w20c_1300033484"
-	culture = "portuguese"
+	culture = "catalan"
 }
 
 1300033485 = {
@@ -5490,37 +5470,37 @@
 
 1300033486 = {
 	name = "dynn_w20c_1300033486"
-	culture = "catalan"
+	culture = "castilian"
 }
 
 1300033487 = {
 	name = "dynn_w20c_1300033487"
-	culture = "castilian"
+	culture = "maghrebi"
 }
 
 1300033488 = {
 	name = "dynn_w20c_1300033488"
-	culture = "maghrebi"
+	culture = "baranis"
 }
 
 1300033489 = {
 	name = "dynn_w20c_1300033489"
-	culture = "baranis"
+	culture = "maghrebi"
 }
 
 1300033490 = {
 	name = "dynn_w20c_1300033490"
-	culture = "maghrebi"
+	culture = "baranis"
 }
 
 1300033491 = {
 	name = "dynn_w20c_1300033491"
-	culture = "baranis"
+	culture = "maghrebi"
 }
 
 1300033492 = {
 	name = "dynn_w20c_1300033492"
-	culture = "maghrebi"
+	culture = "turkish"
 }
 
 1300033493 = {
@@ -5570,22 +5550,22 @@
 
 1300033502 = {
 	name = "dynn_w20c_1300033502"
-	culture = "turkish"
+	culture = "albanian"
 }
 
 1300033503 = {
 	name = "dynn_w20c_1300033503"
-	culture = "albanian"
+	culture = "turkish"
 }
 
 1300033504 = {
 	name = "dynn_w20c_1300033504"
-	culture = "turkish"
+	culture = "kurdish"
 }
 
 1300033505 = {
 	name = "dynn_w20c_1300033505"
-	culture = "kurdish"
+	culture = "turkish"
 }
 
 1300033506 = {
@@ -5615,22 +5595,22 @@
 
 1300033511 = {
 	name = "dynn_w20c_1300033511"
-	culture = "turkish"
+	culture = "albanian"
 }
 
 1300033512 = {
 	name = "dynn_w20c_1300033512"
-	culture = "albanian"
+	culture = "turkish"
 }
 
 1300033513 = {
 	name = "dynn_w20c_1300033513"
-	culture = "turkish"
+	culture = "albanian"
 }
 
 1300033514 = {
 	name = "dynn_w20c_1300033514"
-	culture = "albanian"
+	culture = "turkish"
 }
 
 1300033515 = {
@@ -5668,19 +5648,19 @@
 	culture = "turkish"
 }
 
-1300033522 = {
-	name = "dynn_w20c_1300033522"
-	culture = "turkish"
+1300033523 = {
+	name = "dynn_w20c_1300033523"
+	culture = "greek"
 }
 
 1300033524 = {
 	name = "dynn_w20c_1300033524"
-	culture = "greek"
+	culture = "turkish"
 }
 
 1300033525 = {
 	name = "dynn_w20c_1300033525"
-	culture = "turkish"
+	culture = "italian"
 }
 
 1300033526 = {
@@ -5715,7 +5695,7 @@
 
 1300033532 = {
 	name = "dynn_w20c_1300033532"
-	culture = "italian"
+	culture = "turkish"
 }
 
 1300033533 = {
@@ -5730,12 +5710,12 @@
 
 1300033535 = {
 	name = "dynn_w20c_1300033535"
-	culture = "turkish"
+	culture = "kurdish"
 }
 
 1300033536 = {
 	name = "dynn_w20c_1300033536"
-	culture = "kurdish"
+	culture = "greek"
 }
 
 1300033537 = {
@@ -5755,12 +5735,12 @@
 
 1300033540 = {
 	name = "dynn_w20c_1300033540"
-	culture = "greek"
+	culture = "bulgarian"
 }
 
 1300033541 = {
 	name = "dynn_w20c_1300033541"
-	culture = "bulgarian"
+	culture = "vlach"
 }
 
 1300033542 = {
@@ -5775,12 +5755,12 @@
 
 1300033544 = {
 	name = "dynn_w20c_1300033544"
-	culture = "vlach"
+	culture = "albanian"
 }
 
 1300033545 = {
 	name = "dynn_w20c_1300033545"
-	culture = "albanian"
+	culture = "slovien"
 }
 
 1300033546 = {
@@ -5790,12 +5770,12 @@
 
 1300033547 = {
 	name = "dynn_w20c_1300033547"
-	culture = "slovien"
+	culture = "icelandic"
 }
 
 1300033548 = {
 	name = "dynn_w20c_1300033548"
-	culture = "icelandic"
+	culture = "danish"
 }
 
 1300033549 = {
@@ -5805,7 +5785,7 @@
 
 1300033550 = {
 	name = "dynn_w20c_1300033550"
-	culture = "danish"
+	culture = "swedish"
 }
 
 1300033551 = {
@@ -5845,7 +5825,7 @@
 
 1300033558 = {
 	name = "dynn_w20c_1300033558"
-	culture = "swedish"
+	culture = "norwegian"
 }
 
 1300033559 = {
@@ -5895,17 +5875,17 @@
 
 1300033568 = {
 	name = "dynn_w20c_1300033568"
-	culture = "norwegian"
+	culture = "han"
 }
 
 1300033569 = {
 	name = "dynn_w20c_1300033569"
-	culture = "han"
+	culture = "jurchen"
 }
 
 1300033570 = {
 	name = "dynn_w20c_1300033570"
-	culture = "jurchen"
+	culture = "han"
 }
 
 1300033571 = {
@@ -5950,37 +5930,37 @@
 
 1300033579 = {
 	name = "dynn_w20c_1300033579"
-	culture = "han"
+	culture = "jurchen"
 }
 
 1300033580 = {
 	name = "dynn_w20c_1300033580"
-	culture = "jurchen"
+	culture = "bouxcuengh"
 }
 
 1300033581 = {
 	name = "dynn_w20c_1300033581"
-	culture = "bouxcuengh"
+	culture = "han"
 }
 
 1300033582 = {
 	name = "dynn_w20c_1300033582"
-	culture = "han"
+	culture = "jurchen"
 }
 
 1300033583 = {
 	name = "dynn_w20c_1300033583"
-	culture = "jurchen"
+	culture = "han"
 }
 
 1300033584 = {
 	name = "dynn_w20c_1300033584"
-	culture = "han"
+	culture = "mongol"
 }
 
 1300033585 = {
 	name = "dynn_w20c_1300033585"
-	culture = "mongol"
+	culture = "jurchen"
 }
 
 1300033586 = {
@@ -6003,8 +5983,13 @@
 	culture = "jurchen"
 }
 
-1300033590 = {
-	name = "dynn_w20c_1300033590"
+1300033591 = {
+	name = "dynn_w20c_1300033591"
+	culture = "jurchen"
+}
+
+1300033592 = {
+	name = "dynn_w20c_1300033592"
 	culture = "jurchen"
 }
 
@@ -6015,22 +6000,22 @@
 
 1300033594 = {
 	name = "dynn_w20c_1300033594"
-	culture = "jurchen"
+	culture = "uyghur"
 }
 
-1300033595 = {
-	name = "dynn_w20c_1300033595"
-	culture = "uyghur"
+1300033596 = {
+	name = "dynn_w20c_1300033596"
+	culture = "mongol"
 }
 
 1300033597 = {
 	name = "dynn_w20c_1300033597"
-	culture = "mongol"
+	culture = "bodpa"
 }
 
 1300033598 = {
 	name = "dynn_w20c_1300033598"
-	culture = "bodpa"
+	culture = "han"
 }
 
 1300033599 = {
@@ -6215,17 +6200,17 @@
 
 1300033635 = {
 	name = "dynn_w20c_1300033635"
-	culture = "han"
+	culture = "bodpa"
 }
 
 1300033636 = {
 	name = "dynn_w20c_1300033636"
-	culture = "bodpa"
+	culture = "han"
 }
 
-1300033637 = {
-	name = "dynn_w20c_1300033637"
-	culture = "han"
+1300033638 = {
+	name = "dynn_w20c_1300033638"
+	culture = "bodpa"
 }
 
 1300033639 = {
@@ -6235,7 +6220,7 @@
 
 1300033640 = {
 	name = "dynn_w20c_1300033640"
-	culture = "bodpa"
+	culture = "japanese"
 }
 
 1300033641 = {
@@ -6270,7 +6255,7 @@
 
 1300033647 = {
 	name = "dynn_w20c_1300033647"
-	culture = "japanese"
+	culture = "english"
 }
 
 1300033648 = {
@@ -6290,22 +6275,22 @@
 
 1300033651 = {
 	name = "dynn_w20c_1300033651"
-	culture = "english"
+	culture = "malay"
 }
 
 1300033652 = {
 	name = "dynn_w20c_1300033652"
-	culture = "malay"
+	culture = "tagalog"
 }
 
 1300033653 = {
 	name = "dynn_w20c_1300033653"
-	culture = "tagalog"
+	culture = "malay"
 }
 
 1300033654 = {
 	name = "dynn_w20c_1300033654"
-	culture = "malay"
+	culture = "tai"
 }
 
 1300033655 = {
@@ -6325,17 +6310,17 @@
 
 1300033658 = {
 	name = "dynn_w20c_1300033658"
-	culture = "tai"
+	culture = "khmer"
 }
 
 1300033659 = {
 	name = "dynn_w20c_1300033659"
-	culture = "khmer"
+	culture = "han"
 }
 
 1300033660 = {
 	name = "dynn_w20c_1300033660"
-	culture = "han"
+	culture = "tai"
 }
 
 1300033661 = {
@@ -6355,17 +6340,17 @@
 
 1300033664 = {
 	name = "dynn_w20c_1300033664"
-	culture = "tai"
+	culture = "malay"
 }
 
-1300033665 = {
-	name = "dynn_w20c_1300033665"
+1300033666 = {
+	name = "dynn_w20c_1300033666"
 	culture = "malay"
 }
 
 1300033667 = {
 	name = "dynn_w20c_1300033667"
-	culture = "malay"
+	culture = "tai"
 }
 
 1300033668 = {
@@ -6380,11 +6365,11 @@
 
 1300033670 = {
 	name = "dynn_w20c_1300033670"
-	culture = "tai"
+	culture = "ethiopian"
 }
 
-1300033671 = {
-	name = "dynn_w20c_1300033671"
+1300033672 = {
+	name = "dynn_w20c_1300033672"
 	culture = "ethiopian"
 }
 
@@ -6418,14 +6403,14 @@
 	culture = "ethiopian"
 }
 
-1300033679 = {
-	name = "dynn_w20c_1300033679"
-	culture = "ethiopian"
+1300033680 = {
+	name = "dynn_w20c_1300033680"
+	culture = "nubian"
 }
 
 1300033681 = {
 	name = "dynn_w20c_1300033681"
-	culture = "nubian"
+	culture = "afar"
 }
 
 1300033682 = {
@@ -6433,9 +6418,9 @@
 	culture = "afar"
 }
 
-1300033683 = {
-	name = "dynn_w20c_1300033683"
-	culture = "afar"
+1300033685 = {
+	name = "dynn_w20c_1300033685"
+	culture = "ethiopian"
 }
 
 1300033686 = {
@@ -6465,31 +6450,31 @@
 
 1300033691 = {
 	name = "dynn_w20c_1300033691"
-	culture = "ethiopian"
+	culture = "somali"
 }
 
 1300033692 = {
 	name = "dynn_w20c_1300033692"
-	culture = "somali"
+	culture = "pulaar"
 }
 
 1300033693 = {
 	name = "dynn_w20c_1300033693"
-	culture = "pulaar"
+	culture = "hausa"
 }
 
 1300033694 = {
 	name = "dynn_w20c_1300033694"
-	culture = "hausa"
+	culture = "bedouin"
 }
 
 1300033695 = {
 	name = "dynn_w20c_1300033695"
-	culture = "bedouin"
+	culture = "persian"
 }
 
-1300033696 = {
-	name = "dynn_w20c_1300033696"
+1300033699 = {
+	name = "dynn_w20c_1300033699"
 	culture = "persian"
 }
 
@@ -6500,6 +6485,11 @@
 
 1300033701 = {
 	name = "dynn_w20c_1300033701"
+	culture = "persian"
+}
+
+1300033702 = {
+	name = "dynn_w20c_1300033702"
 	culture = "persian"
 }
 
@@ -6530,17 +6520,17 @@
 
 1300033708 = {
 	name = "dynn_w20c_1300033708"
-	culture = "persian"
+	culture = "kurdish"
 }
 
 1300033709 = {
 	name = "dynn_w20c_1300033709"
-	culture = "kurdish"
+	culture = "turkmen"
 }
 
 1300033710 = {
 	name = "dynn_w20c_1300033710"
-	culture = "turkmen"
+	culture = "persian"
 }
 
 1300033711 = {
@@ -6555,12 +6545,12 @@
 
 1300033713 = {
 	name = "dynn_w20c_1300033713"
-	culture = "persian"
+	culture = "kurdish"
 }
 
 1300033714 = {
 	name = "dynn_w20c_1300033714"
-	culture = "kurdish"
+	culture = "persian"
 }
 
 1300033715 = {
@@ -6585,7 +6575,7 @@
 
 1300033719 = {
 	name = "dynn_w20c_1300033719"
-	culture = "persian"
+	culture = "bedouin"
 }
 
 1300033720 = {
@@ -6608,8 +6598,8 @@
 	culture = "bedouin"
 }
 
-1300033724 = {
-	name = "dynn_w20c_1300033724"
+1300033725 = {
+	name = "dynn_w20c_1300033725"
 	culture = "bedouin"
 }
 
@@ -6628,14 +6618,14 @@
 	culture = "bedouin"
 }
 
-1300033729 = {
-	name = "dynn_w20c_1300033729"
-	culture = "bedouin"
+1300033730 = {
+	name = "dynn_w20c_1300033730"
+	culture = "yemeni"
 }
 
 1300033731 = {
 	name = "dynn_w20c_1300033731"
-	culture = "yemeni"
+	culture = "bedouin"
 }
 
 1300033732 = {
@@ -6645,37 +6635,32 @@
 
 1300033733 = {
 	name = "dynn_w20c_1300033733"
-	culture = "bedouin"
+	culture = "yemeni"
 }
 
 1300033734 = {
 	name = "dynn_w20c_1300033734"
-	culture = "yemeni"
+	culture = "butr"
 }
 
 1300033735 = {
 	name = "dynn_w20c_1300033735"
-	culture = "butr"
+	culture = "tai"
 }
 
 1300033736 = {
 	name = "dynn_w20c_1300033736"
-	culture = "tai"
+	culture = "bedouin"
 }
 
 1300033737 = {
 	name = "dynn_w20c_1300033737"
-	culture = "bedouin"
-}
-
-1300033738 = {
-	name = "dynn_w20c_1300033738"
 	culture = "maghrebi"
 }
 
 1300033740 = {
 	name = "dynn_w20c_1300033740"
-	culture = "bedouin"
+	culture = "english"
 }
 
 1300033741 = {
@@ -6688,94 +6673,24 @@
 	culture = "english"
 }
 
-1300033743 = {
-	name = "dynn_w20c_1300033743"
-	culture = "english"
-}
-
 1300033744 = {
 	name = "dynn_w20c_1300033744"
 	culture = "lhomon"
 }
 
-1300033745 = {
-	name = "dynn_w20c_1300033745"
-	culture = "lhomon"
-}
-
-1300033758 = {
-	name = "dynn_w20c_1300033758"
-	culture = "bedouin"
-}
-
-1300033765 = {
-	name = "dynn_w20c_1300033765"
-	culture = "zaghawa"
-}
-
-1300033766 = {
-	name = "dynn_w20c_1300033766"
-	culture = "zaghawa"
-}
-
-1300033767 = {
-	name = "dynn_w20c_1300033767"
-	culture = "zaghawa"
-}
-
-1300033771 = {
-	name = "dynn_w20c_1300033771"
+1300033770 = {
+	name = "dynn_w20c_1300033770"
 	culture = "french"
 }
 
-1300033786 = {
-	name = "dynn_w20c_1300033786"
+1300033785 = {
+	name = "dynn_w20c_1300033785"
 	culture = "german"
 }
 
-1300033794 = {
-	name = "dynn_w20c_1300033794"
-	culture = "jurchen"
-}
-
-1300033797 = {
-	name = "dynn_w20c_1300033797"
-	culture = "bedouin"
-}
-
-1300033798 = {
-	name = "dynn_w20c_1300033798"
-	culture = "bedouin"
-}
-
-1300033803 = {
-	name = "dynn_w20c_1300033803"
-	culture = "malay"
-}
-
-1300033804 = {
-	name = "dynn_w20c_1300033804"
-	culture = "malay"
-}
-
-1300033812 = {
-	name = "dynn_w20c_1300033812"
-	culture = "pulaar"
-}
-
-1300033813 = {
-	name = "dynn_w20c_1300033813"
-	culture = "pulaar"
-}
-
-1300033818 = {
-	name = "dynn_w20c_1300033818"
-	culture = "bedouin"
-}
-
-1300033821 = {
-	name = "dynn_w20c_1300033821"
-	culture = "tai"
+1300033822 = {
+	name = "dynn_w20c_1300033822"
+	culture = "english"
 }
 
 1300033823 = {
@@ -6793,19 +6708,9 @@
 	culture = "english"
 }
 
-1300033826 = {
-	name = "dynn_w20c_1300033826"
-	culture = "english"
-}
-
-1300033831 = {
-	name = "dynn_w20c_1300033831"
-	culture = "portuguese"
-}
-
-1300033832 = {
-	name = "dynn_w20c_1300033832"
-	culture = "serbian"
+1300033839 = {
+	name = "dynn_w20c_1300033839"
+	culture = "german"
 }
 
 1300033840 = {
@@ -6815,7 +6720,7 @@
 
 1300033841 = {
 	name = "dynn_w20c_1300033841"
-	culture = "german"
+	culture = "french"
 }
 
 1300033842 = {
@@ -6823,14 +6728,9 @@
 	culture = "french"
 }
 
-1300033843 = {
-	name = "dynn_w20c_1300033843"
-	culture = "french"
-}
-
-1300033844 = {
-	name = "dynn_w20c_1300033844"
-	culture = "viet"
+1300033847 = {
+	name = "dynn_w20c_1300033847"
+	culture = "english"
 }
 
 1300033848 = {
@@ -6848,9 +6748,9 @@
 	culture = "english"
 }
 
-1300033851 = {
-	name = "dynn_w20c_1300033851"
-	culture = "english"
+1300033852 = {
+	name = "dynn_w20c_1300033852"
+	culture = "levantine"
 }
 
 1300033853 = {
@@ -6868,9 +6768,9 @@
 	culture = "levantine"
 }
 
-1300033856 = {
-	name = "dynn_w20c_1300033856"
-	culture = "levantine"
+1300033862 = {
+	name = "dynn_w20c_1300033862"
+	culture = "german"
 }
 
 1300033863 = {
@@ -6883,29 +6783,29 @@
 	culture = "german"
 }
 
-1300033865 = {
-	name = "dynn_w20c_1300033865"
-	culture = "german"
+1300033870 = {
+	name = "dynn_w20c_1300033870"
+	culture = "english"
 }
 
 1300033871 = {
 	name = "dynn_w20c_1300033871"
-	culture = "english"
+	culture = "french"
 }
 
 1300033872 = {
 	name = "dynn_w20c_1300033872"
-	culture = "french"
+	culture = "german"
 }
 
 1300033873 = {
 	name = "dynn_w20c_1300033873"
-	culture = "german"
+	culture = "czech"
 }
 
-1300033874 = {
-	name = "dynn_w20c_1300033874"
-	culture = "czech"
+1300033878 = {
+	name = "dynn_w20c_1300033878"
+	culture = "french"
 }
 
 1300033879 = {
@@ -6915,12 +6815,12 @@
 
 1300033880 = {
 	name = "dynn_w20c_1300033880"
-	culture = "french"
+	culture = "german"
 }
 
-1300033881 = {
-	name = "dynn_w20c_1300033881"
-	culture = "german"
+1300033884 = {
+	name = "dynn_w20c_1300033884"
+	culture = "mongol"
 }
 
 1300033885 = {
@@ -6933,9 +6833,9 @@
 	culture = "mongol"
 }
 
-1300033887 = {
-	name = "dynn_w20c_1300033887"
-	culture = "mongol"
+1300033888 = {
+	name = "dynn_w20c_1300033888"
+	culture = "bodpa"
 }
 
 1300033889 = {
@@ -6945,17 +6845,12 @@
 
 1300033890 = {
 	name = "dynn_w20c_1300033890"
-	culture = "bodpa"
-}
-
-1300033891 = {
-	name = "dynn_w20c_1300033891"
 	culture = "han"
 }
 
-1300033892 = {
-	name = "dynn_w20c_1300033892"
-	culture = "albanian"
+1300033893 = {
+	name = "dynn_w20c_1300033893"
+	culture = "turkish"
 }
 
 1300033894 = {
@@ -6963,9 +6858,9 @@
 	culture = "turkish"
 }
 
-1300033895 = {
-	name = "dynn_w20c_1300033895"
-	culture = "turkish"
+1300033897 = {
+	name = "dynn_w20c_1300033897"
+	culture = "german"
 }
 
 1300033898 = {
@@ -6975,7 +6870,7 @@
 
 1300033899 = {
 	name = "dynn_w20c_1300033899"
-	culture = "german"
+	culture = "bavarian"
 }
 
 1300033900 = {
@@ -6985,22 +6880,12 @@
 
 1300033901 = {
 	name = "dynn_w20c_1300033901"
-	culture = "bavarian"
-}
-
-1300033902 = {
-	name = "dynn_w20c_1300033902"
 	culture = "czech"
 }
 
-1300033904 = {
-	name = "dynn_w20c_1300033904"
-	culture = "malay"
-}
-
-1300033906 = {
-	name = "dynn_w20c_1300033906"
-	culture = "khmer"
+1300033908 = {
+	name = "dynn_w20c_1300033908"
+	culture = "estonian"
 }
 
 1300033909 = {
@@ -7015,7 +6900,7 @@
 
 1300033911 = {
 	name = "dynn_w20c_1300033911"
-	culture = "estonian"
+	culture = "finnish"
 }
 
 1300033912 = {
@@ -7035,7 +6920,7 @@
 
 1300033915 = {
 	name = "dynn_w20c_1300033915"
-	culture = "finnish"
+	culture = "greek"
 }
 
 1300033916 = {
@@ -7043,19 +6928,19 @@
 	culture = "greek"
 }
 
-1300033917 = {
-	name = "dynn_w20c_1300033917"
-	culture = "greek"
+1300033921 = {
+	name = "dynn_w20c_1300033921"
+	culture = "hungarian"
 }
 
 1300033922 = {
 	name = "dynn_w20c_1300033922"
-	culture = "hungarian"
+	culture = "scottish"
 }
 
 1300033923 = {
 	name = "dynn_w20c_1300033923"
-	culture = "scottish"
+	culture = "english"
 }
 
 1300033924 = {
@@ -7068,14 +6953,14 @@
 	culture = "english"
 }
 
-1300033926 = {
-	name = "dynn_w20c_1300033926"
-	culture = "english"
+1300033930 = {
+	name = "dynn_w20c_1300033930"
+	culture = "lithuanian"
 }
 
 1300033931 = {
 	name = "dynn_w20c_1300033931"
-	culture = "lithuanian"
+	culture = "latgalian"
 }
 
 1300033932 = {
@@ -7083,9 +6968,9 @@
 	culture = "latgalian"
 }
 
-1300033933 = {
-	name = "dynn_w20c_1300033933"
-	culture = "latgalian"
+1300033934 = {
+	name = "dynn_w20c_1300033934"
+	culture = "english"
 }
 
 1300033935 = {
@@ -7100,17 +6985,17 @@
 
 1300033937 = {
 	name = "dynn_w20c_1300033937"
-	culture = "english"
+	culture = "irish"
 }
 
-1300033938 = {
-	name = "dynn_w20c_1300033938"
-	culture = "irish"
+1300033942 = {
+	name = "dynn_w20c_1300033942"
+	culture = "polish"
 }
 
 1300033943 = {
 	name = "dynn_w20c_1300033943"
-	culture = "polish"
+	culture = "portuguese"
 }
 
 1300033944 = {
@@ -7118,9 +7003,9 @@
 	culture = "portuguese"
 }
 
-1300033945 = {
-	name = "dynn_w20c_1300033945"
-	culture = "portuguese"
+1300033949 = {
+	name = "dynn_w20c_1300033949"
+	culture = "swabian"
 }
 
 1300033950 = {
@@ -7138,34 +7023,34 @@
 	culture = "swabian"
 }
 
-1300033953 = {
-	name = "dynn_w20c_1300033953"
-	culture = "swabian"
+1300033956 = {
+	name = "dynn_w20c_1300033956"
+	culture = "french"
 }
 
 1300033957 = {
 	name = "dynn_w20c_1300033957"
-	culture = "french"
+	culture = "german"
 }
 
 1300033958 = {
 	name = "dynn_w20c_1300033958"
-	culture = "german"
+	culture = "italian"
 }
 
 1300033959 = {
 	name = "dynn_w20c_1300033959"
-	culture = "italian"
+	culture = "german"
 }
 
 1300033960 = {
 	name = "dynn_w20c_1300033960"
-	culture = "german"
+	culture = "levantine"
 }
 
 1300033961 = {
 	name = "dynn_w20c_1300033961"
-	culture = "levantine"
+	culture = "turkish"
 }
 
 1300033962 = {
@@ -7175,7 +7060,7 @@
 
 1300033963 = {
 	name = "dynn_w20c_1300033963"
-	culture = "turkish"
+	culture = "uriankhai"
 }
 
 1300033964 = {
@@ -7193,14 +7078,14 @@
 	culture = "uriankhai"
 }
 
-1300033967 = {
-	name = "dynn_w20c_1300033967"
-	culture = "uriankhai"
+1300033968 = {
+	name = "dynn_w20c_1300033968"
+	culture = "yemeni"
 }
 
-1300033969 = {
-	name = "dynn_w20c_1300033969"
-	culture = "yemeni"
+1300033970 = {
+	name = "dynn_w20c_1300033970"
+	culture = "irish"
 }
 
 1300033971 = {
@@ -7215,5 +7100,355 @@
 
 1300033973 = {
 	name = "dynn_w20c_1300033973"
-	culture = "irish"
+	culture = "kanuri"
+}
+
+1300033974 = {
+	name = "dynn_w20c_1300033974"
+	culture = "scottish"
+}
+
+1300033975 = {
+	name = "dynn_w20c_1300033975"
+	culture = "turkish"
+}
+
+1300033976 = {
+	name = "dynn_w20c_1300033976"
+	culture = "afghan"
+}
+
+1300033978 = {
+	name = "dynn_w20c_1300033978"
+	culture = "afghan"
+}
+
+1300033979 = {
+	name = "dynn_w20c_1300033979"
+	culture = "lhomon"
+}
+
+1300033980 = {
+	name = "dynn_w20c_1300033980"
+	culture = "tai"
+}
+
+1300033982 = {
+	name = "dynn_w20c_1300033982"
+	culture = "tai"
+}
+
+1300033983 = {
+	name = "dynn_w20c_1300033983"
+	culture = "tai"
+}
+
+1300033984 = {
+	name = "dynn_w20c_1300033984"
+	culture = "sindhi"
+}
+
+1300033988 = {
+	name = "dynn_w20c_1300033988"
+	culture = "hindustani"
+}
+
+1300033990 = {
+	name = "dynn_w20c_1300033990"
+	culture = "hindustani"
+}
+
+1300033991 = {
+	name = "dynn_w20c_1300033991"
+	culture = "hindustani"
+}
+
+1300033994 = {
+	name = "dynn_w20c_1300033994"
+	culture = "gujarati"
+}
+
+1300033995 = {
+	name = "dynn_w20c_1300033995"
+	culture = "german"
+}
+
+1300033996 = {
+	name = "dynn_w20c_1300033996"
+	culture = "german"
+}
+
+1300033997 = {
+	name = "dynn_w20c_1300033997"
+	culture = "german"
+}
+
+1300033998 = {
+	name = "dynn_w20c_1300033998"
+	culture = "german"
+}
+
+1300033999 = {
+	name = "dynn_w20c_1300033999"
+	culture = "turkish"
+}
+
+1300034000 = {
+	name = "dynn_w20c_1300034000"
+	culture = "turkish"
+}
+
+1300034001 = {
+	name = "dynn_w20c_1300034001"
+	culture = "vlach"
+}
+
+1300034002 = {
+	name = "dynn_w20c_1300034002"
+	culture = "russian"
+}
+
+1300034003 = {
+	name = "dynn_w20c_1300034003"
+	culture = "russian"
+}
+
+1300034004 = {
+	name = "dynn_w20c_1300034004"
+	culture = "russian"
+}
+
+1300034005 = {
+	name = "dynn_w20c_1300034005"
+	culture = "karluk"
+}
+
+1300034006 = {
+	name = "dynn_w20c_1300034006"
+	culture = "persian"
+}
+
+1300034007 = {
+	name = "dynn_w20c_1300034007"
+	culture = "persian"
+}
+
+1300034008 = {
+	name = "dynn_w20c_1300034008"
+	culture = "bedouin"
+}
+
+1300034009 = {
+	name = "dynn_w20c_1300034009"
+	culture = "dutch"
+}
+
+1300034010 = {
+	name = "dynn_w20c_1300034010"
+	culture = "dutch"
+}
+
+1300034011 = {
+	name = "dynn_w20c_1300034011"
+	culture = "dutch"
+}
+
+1300034012 = {
+	name = "dynn_w20c_1300034012"
+	culture = "dutch"
+}
+
+1300034013 = {
+	name = "dynn_w20c_1300034013"
+	culture = "dutch"
+}
+
+1300034014 = {
+	name = "dynn_w20c_1300034014"
+	culture = "baranis"
+}
+
+1300034015 = {
+	name = "dynn_w20c_1300034015"
+	culture = "dutch"
+}
+
+1300034016 = {
+	name = "dynn_w20c_1300034016"
+	culture = "dutch"
+}
+
+1300034017 = {
+	name = "dynn_w20c_1300034017"
+	culture = "dutch"
+}
+
+1300034018 = {
+	name = "dynn_w20c_1300034018"
+	culture = "dutch"
+}
+
+1300034019 = {
+	name = "dynn_w20c_1300034019"
+	culture = "dutch"
+}
+
+1300034020 = {
+	name = "dynn_w20c_1300034020"
+	culture = "dutch"
+}
+
+1300034021 = {
+	name = "dynn_w20c_1300034021"
+	culture = "dutch"
+}
+
+1300034022 = {
+	name = "dynn_w20c_1300034022"
+	culture = "goryeo"
+}
+
+1300034025 = {
+	name = "dynn_w20c_1300034025"
+	culture = "goryeo"
+}
+
+1300034026 = {
+	name = "dynn_w20c_1300034026"
+	culture = "goryeo"
+}
+
+1300034027 = {
+	name = "dynn_w20c_1300034027"
+	culture = "goryeo"
+}
+
+1300034028 = {
+	name = "dynn_w20c_1300034028"
+	culture = "goryeo"
+}
+
+1300034029 = {
+	name = "dynn_w20c_1300034029"
+	culture = "goryeo"
+}
+
+1300034030 = {
+	name = "dynn_w20c_1300034030"
+	culture = "japanese"
+}
+
+1300034031 = {
+	name = "dynn_w20c_1300034031"
+	culture = "goryeo"
+}
+
+1300034032 = {
+	name = "dynn_w20c_1300034032"
+	culture = "goryeo"
+}
+
+1300034033 = {
+	name = "dynn_w20c_1300034033"
+	culture = "goryeo"
+}
+
+1300034034 = {
+	name = "dynn_w20c_1300034034"
+	culture = "japanese"
+}
+
+1300034035 = {
+	name = "dynn_w20c_1300034035"
+	culture = "japanese"
+}
+
+1300034036 = {
+	name = "dynn_w20c_1300034036"
+	culture = "japanese"
+}
+
+1300034037 = {
+	name = "dynn_w20c_1300034037"
+	culture = "japanese"
+}
+
+1300034038 = {
+	name = "dynn_w20c_1300034038"
+	culture = "japanese"
+}
+
+1300034039 = {
+	name = "dynn_w20c_1300034039"
+	culture = "japanese"
+}
+
+1300034040 = {
+	name = "dynn_w20c_1300034040"
+	culture = "japanese"
+}
+
+1300034041 = {
+	name = "dynn_w20c_1300034041"
+	culture = "english"
+}
+
+1300034042 = {
+	name = "dynn_w20c_1300034042"
+	culture = "tai"
+}
+
+1300034043 = {
+	name = "dynn_w20c_1300034043"
+	culture = "tai"
+}
+
+1300034044 = {
+	name = "dynn_w20c_1300034044"
+	culture = "tai"
+}
+
+1300034045 = {
+	name = "dynn_w20c_1300034045"
+	culture = "tai"
+}
+
+1300034046 = {
+	name = "dynn_w20c_1300034046"
+	culture = "tai"
+}
+
+1300034047 = {
+	name = "dynn_w20c_1300034047"
+	culture = "tai"
+}
+
+1300034048 = {
+	name = "dynn_w20c_1300034048"
+	culture = "tai"
+}
+
+1300034050 = {
+	name = "dynn_w20c_1300034050"
+	culture = "bodpa"
+}
+
+1300034052 = {
+	name = "dynn_w20c_1300034052"
+	culture = "bodpa"
+}
+
+1300034053 = {
+	name = "dynn_w20c_1300034053"
+	culture = "han"
+}
+
+1300034054 = {
+	name = "dynn_w20c_1300034054"
+	culture = "han"
+}
+
+1300034055 = {
+	name = "dynn_w20c_1300034055"
+	culture = "han"
 }

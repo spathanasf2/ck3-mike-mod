@@ -1,0 +1,36 @@
+﻿# An elected or appointed head of state. Works like CK3's feudal rule, and lets the holder keep the
+# title of his own family, so that he has a place to return to when his office ends.
+w20c_civil_government = {
+	mechanic_type = feudal
+	government_rules = {
+		legitimacy = yes
+		create_cadet_branches = yes
+		rulers_should_have_dynasty = yes
+		dynasty_named_realms = no
+		noble_families = yes
+		landless_playable = yes
+		allow_accolades = yes
+		distribution_trade_routes = yes
+	}
+	primary_holding = castle_holding
+	valid_holdings = { temple_citadel_holding }
+	required_county_holdings = { castle_holding city_holding church_holding }
+	royal_court = any
+	domicile_type = estate
+	vassal_contract_group = feudal_vassal
+	flags = {
+		w20c_civil_office
+		government_is_feudal
+		government_has_regal_household_district
+		government_is_settled
+		government_is_settled_non_tribal
+		government_uses_crown_authority
+		government_uses_domain_limit
+		government_uses_legitimacy
+		government_uses_royal_court
+		government_has_estate
+		government_uses_domicile_but_not_adventurer
+	}
+	possible_grant_vassal_governments = { theocracy_government ecclesiastical_government }
+	color = { 62 104 92 }
+}

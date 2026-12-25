@@ -66,8 +66,9 @@ class RepairTests(unittest.TestCase):
 
     def test_the_crown_passes_whole(self):
         rule = dict(blocks(read(MOD / "common/scripted_triggers/zz_w20c_succession.txt")))
-        self.assertEqual(["historical_succession_access_single_heir_succession_law_trigger"], list(rule))
-        body = rule.popitem()[1]
+        self.assertEqual({"historical_succession_access_single_heir_succession_law_trigger",
+                          "administrative_tier_allows_independence"}, set(rule))
+        body = rule["historical_succession_access_single_heir_succession_law_trigger"]
         otherwise = body[body.index("trigger_else"):]
         self.assertIn("has_title = title:e_britannia", otherwise)
         # Britain adds one line to CK3's own list. The other realms stay on it.

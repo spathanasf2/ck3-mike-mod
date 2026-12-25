@@ -16,6 +16,49 @@ w20c_take_office_effect = {
 		}
 		save_scope_as = w20c_office
 		holder = {
+			# He goes back to his family when he leaves office, and a player goes with him. CK3 makes whoever
+			# gets a family title a governor and resets his laws, so this comes first.
+			if = {
+				limit = {
+					scope:w20c_office = { var:w20c_rule ?= flag:office }
+					OR = {
+						government_has_flag = government_is_feudal
+						government_has_flag = government_is_clan
+						government_has_flag = government_is_administrative
+						government_has_flag = government_is_tribal
+					}
+					OR = {
+						NOT = { has_government = w20c_civil_government }
+						AND = {
+							is_house_head = yes
+							NOT = { any_held_title = { is_noble_family_title = yes } }
+						}
+					}
+				}
+				if = {
+					limit = {
+						has_dlc_feature = roads_to_power
+						is_house_head = yes
+						NOT = { any_held_title = { is_noble_family_title = yes } }
+					}
+					give_noble_family_title = {
+						name = noble_family_name
+						tier = county
+						article = DEFAULT_TITLE_NAME_ARTICLE
+						government = administrative_government
+						liege = this
+						save_scope_as = w20c_family_title
+					}
+				}
+				every_held_title = {
+					limit = {
+						tier = tier_county
+						title_province ?= { has_holding_type = tribal_holding }
+					}
+					title_province = { set_holding_type = castle_holding }
+				}
+				change_government = w20c_civil_government
+			}
 			if = {
 				limit = { scope:w20c_office = { has_variable = w20c_rule } }
 				switch = {
@@ -53,23 +96,6 @@ w20c_take_office_effect = {
 				limit = { has_character_flag = w20c_may_run_again }
 				remove_character_flag = w20c_may_run_again
 			}
-			# He goes back to his family when he leaves office, and a player goes with him.
-			if = {
-				limit = {
-					scope:w20c_office.var:w20c_rule ?= flag:office
-					has_dlc_feature = roads_to_power
-					is_house_head = yes
-					NOT = { any_held_title = { is_noble_family_title = yes } }
-				}
-				give_noble_family_title = {
-					name = noble_family_name
-					tier = county
-					article = DEFAULT_TITLE_NAME_ARTICLE
-					government = administrative_government
-					liege = this
-					save_scope_as = w20c_family_title
-				}
-			}
 			if = {
 				limit = { scope:w20c_office = { has_variable = w20c_style } }
 				switch = {
@@ -80,7 +106,7 @@ w20c_take_office_effect = {
 					flag:w20c_form_amirate_amir_amira = { w20c_set_law = { LAW = w20c_form_amirate_amir_amira } }
 					flag:w20c_form_archduchy_governor_governor = { w20c_set_law = { LAW = w20c_form_archduchy_governor_governor } }
 					flag:w20c_form_army_group_commander_in_chief_commander_in_chief = { w20c_set_law = { LAW = w20c_form_army_group_commander_in_chief_commander_in_chief } }
-					flag:w20c_form_assigned_district_resident_resident = { w20c_set_law = { LAW = w20c_form_assigned_district_resident_resident } }
+					flag:w20c_form_assigned_districts_resident_resident = { w20c_set_law = { LAW = w20c_form_assigned_districts_resident_resident } }
 					flag:w20c_form_autonomous_district_civil_governor_civil_governor = { w20c_set_law = { LAW = w20c_form_autonomous_district_civil_governor_civil_governor } }
 					flag:w20c_form_autonomous_province_governor_governor = { w20c_set_law = { LAW = w20c_form_autonomous_province_governor_governor } }
 					flag:w20c_form_autonomous_region_chairman_chairwoman = { w20c_set_law = { LAW = w20c_form_autonomous_region_chairman_chairwoman } }
@@ -118,7 +144,6 @@ w20c_take_office_effect = {
 					flag:w20c_form_confederation_president_president = { w20c_set_law = { LAW = w20c_form_confederation_president_president } }
 					flag:w20c_form_cossack_host_ataman_ataman = { w20c_set_law = { LAW = w20c_form_cossack_host_ataman_ataman } }
 					flag:w20c_form_county_amtmand_amtmand = { w20c_set_law = { LAW = w20c_form_county_amtmand_amtmand } }
-					flag:w20c_form_county_amtmann_amtmann = { w20c_set_law = { LAW = w20c_form_county_amtmann_amtmann } }
 					flag:w20c_form_county_county_governor_county_governor = { w20c_set_law = { LAW = w20c_form_county_county_governor_county_governor } }
 					flag:w20c_form_county_governor_governor = { w20c_set_law = { LAW = w20c_form_county_governor_governor } }
 					flag:w20c_form_crown_colony_chief_commissioner_chief_commissioner = { w20c_set_law = { LAW = w20c_form_crown_colony_chief_commissioner_chief_commissioner } }
@@ -154,8 +179,6 @@ w20c_take_office_effect = {
 					flag:w20c_form_empire_shah_queen = { w20c_set_law = { LAW = w20c_form_empire_shah_queen } }
 					flag:w20c_form_empire_sultan_sultana = { w20c_set_law = { LAW = w20c_form_empire_sultan_sultana } }
 					flag:w20c_form_empire_tsar_tsarina = { w20c_set_law = { LAW = w20c_form_empire_tsar_tsarina } }
-					flag:w20c_form_federation_chief_secretary_chief_secretary = { w20c_set_law = { LAW = w20c_form_federation_chief_secretary_chief_secretary } }
-					flag:w20c_form_federation_resident_general_resident_general = { w20c_set_law = { LAW = w20c_form_federation_resident_general_resident_general } }
 					flag:w20c_form_fief_galadima_galadima = { w20c_set_law = { LAW = w20c_form_fief_galadima_galadima } }
 					flag:w20c_form_free_city_first_mayor_first_mayor = { w20c_set_law = { LAW = w20c_form_free_city_first_mayor_first_mayor } }
 					flag:w20c_form_free_city_governor_governor = { w20c_set_law = { LAW = w20c_form_free_city_governor_governor } }
@@ -166,8 +189,11 @@ w20c_take_office_effect = {
 					flag:w20c_form_free_state_state_director_state_director = { w20c_set_law = { LAW = w20c_form_free_state_state_director_state_director } }
 					flag:w20c_form_frontier_command_commander_in_chief_commander_in_chief = { w20c_set_law = { LAW = w20c_form_frontier_command_commander_in_chief_commander_in_chief } }
 					flag:w20c_form_garrison_area_army_commander_army_commander = { w20c_set_law = { LAW = w20c_form_garrison_area_army_commander_army_commander } }
+					flag:w20c_form_government_chief_secretary_chief_secretary = { w20c_set_law = { LAW = w20c_form_government_chief_secretary_chief_secretary } }
 					flag:w20c_form_government_general_governor_general_governor_general = { w20c_set_law = { LAW = w20c_form_government_general_governor_general_governor_general } }
 					flag:w20c_form_government_governor_governor = { w20c_set_law = { LAW = w20c_form_government_governor_governor } }
+					flag:w20c_form_government_lieutenant_governor_lieutenant_governor = { w20c_set_law = { LAW = w20c_form_government_lieutenant_governor_lieutenant_governor } }
+					flag:w20c_form_government_resident_general_resident_general = { w20c_set_law = { LAW = w20c_form_government_resident_general_resident_general } }
 					flag:w20c_form_governor_general_governor_general = { w20c_set_law = { LAW = w20c_form_governor_general_governor_general } }
 					flag:w20c_form_governorate_amil_amil = { w20c_set_law = { LAW = w20c_form_governorate_amil_amil } }
 					flag:w20c_form_governorate_first_secretary_first_secretary = { w20c_set_law = { LAW = w20c_form_governorate_first_secretary_first_secretary } }
@@ -195,7 +221,6 @@ w20c_take_office_effect = {
 					flag:w20c_form_khoshun_noyon_noyon = { w20c_set_law = { LAW = w20c_form_khoshun_noyon_noyon } }
 					flag:w20c_form_kingdom_aku_queen = { w20c_set_law = { LAW = w20c_form_kingdom_aku_queen } }
 					flag:w20c_form_kingdom_alaafin_queen = { w20c_set_law = { LAW = w20c_form_kingdom_alaafin_queen } }
-					flag:w20c_form_kingdom_alfa_alfa = { w20c_set_law = { LAW = w20c_form_kingdom_alfa_alfa } }
 					flag:w20c_form_kingdom_ata_queen = { w20c_set_law = { LAW = w20c_form_kingdom_ata_queen } }
 					flag:w20c_form_kingdom_ban_ban = { w20c_set_law = { LAW = w20c_form_kingdom_ban_ban } }
 					flag:w20c_form_kingdom_burba_burba = { w20c_set_law = { LAW = w20c_form_kingdom_burba_burba } }
@@ -240,12 +265,13 @@ w20c_take_office_effect = {
 					flag:w20c_form_oblast_first_secretary_first_secretary = { w20c_set_law = { LAW = w20c_form_oblast_first_secretary_first_secretary } }
 					flag:w20c_form_oblast_president_president = { w20c_set_law = { LAW = w20c_form_oblast_president_president } }
 					flag:w20c_form_occupied_territory_resident_resident = { w20c_set_law = { LAW = w20c_form_occupied_territory_resident_resident } }
-					flag:w20c_form_okrug_voivode_voivode = { w20c_set_law = { LAW = w20c_form_okrug_voivode_voivode } }
+					flag:w20c_form_okrug_leader_leader = { w20c_set_law = { LAW = w20c_form_okrug_leader_leader } }
 					flag:w20c_form_order_land_muqaddam_muqaddama = { w20c_set_law = { LAW = w20c_form_order_land_muqaddam_muqaddama } }
 					flag:w20c_form_order_sheikh_sheikha = { w20c_set_law = { LAW = w20c_form_order_sheikh_sheikha } }
 					flag:w20c_form_pashalik_pasha_pasha = { w20c_set_law = { LAW = w20c_form_pashalik_pasha_pasha } }
 					flag:w20c_form_penal_colony_military_governor_military_governor = { w20c_set_law = { LAW = w20c_form_penal_colony_military_governor_military_governor } }
 					flag:w20c_form_penal_settlement_chief_commissioner_chief_commissioner = { w20c_set_law = { LAW = w20c_form_penal_settlement_chief_commissioner_chief_commissioner } }
+					flag:w20c_form_penlopship_penlop_penlop = { w20c_set_law = { LAW = w20c_form_penlopship_penlop_penlop } }
 					flag:w20c_form_people_s_republic_chairman_chairwoman = { w20c_set_law = { LAW = w20c_form_people_s_republic_chairman_chairwoman } }
 					flag:w20c_form_people_s_state_state_president_state_president = { w20c_set_law = { LAW = w20c_form_people_s_state_state_president_state_president } }
 					flag:w20c_form_political_council_council_chairman_council_chairwoman = { w20c_set_law = { LAW = w20c_form_political_council_council_chairman_council_chairwoman } }
@@ -272,7 +298,6 @@ w20c_take_office_effect = {
 					flag:w20c_form_protectorate_consul_general_consul_general = { w20c_set_law = { LAW = w20c_form_protectorate_consul_general_consul_general } }
 					flag:w20c_form_protectorate_governor_governor = { w20c_set_law = { LAW = w20c_form_protectorate_governor_governor } }
 					flag:w20c_form_protectorate_high_commissioner_high_commissioner = { w20c_set_law = { LAW = w20c_form_protectorate_high_commissioner_high_commissioner } }
-					flag:w20c_form_protectorate_lieutenant_governor_lieutenant_governor = { w20c_set_law = { LAW = w20c_form_protectorate_lieutenant_governor_lieutenant_governor } }
 					flag:w20c_form_protectorate_maharaja_maharani = { w20c_set_law = { LAW = w20c_form_protectorate_maharaja_maharani } }
 					flag:w20c_form_protectorate_resident_superior_resident_superior = { w20c_set_law = { LAW = w20c_form_protectorate_resident_superior_resident_superior } }
 					flag:w20c_form_province_chairman_chairwoman = { w20c_set_law = { LAW = w20c_form_province_chairman_chairwoman } }
@@ -287,24 +312,27 @@ w20c_take_office_effect = {
 					flag:w20c_form_province_lieutenant_governor_lieutenant_governor = { w20c_set_law = { LAW = w20c_form_province_lieutenant_governor_lieutenant_governor } }
 					flag:w20c_form_province_military_governor_military_governor = { w20c_set_law = { LAW = w20c_form_province_military_governor_military_governor } }
 					flag:w20c_form_province_minister_of_state_minister_of_state = { w20c_set_law = { LAW = w20c_form_province_minister_of_state_minister_of_state } }
-					flag:w20c_form_province_mudir_mudira = { w20c_set_law = { LAW = w20c_form_province_mudir_mudira } }
 					flag:w20c_form_province_officer_in_charge_officer_in_charge = { w20c_set_law = { LAW = w20c_form_province_officer_in_charge_officer_in_charge } }
 					flag:w20c_form_province_prime_minister_prime_minister = { w20c_set_law = { LAW = w20c_form_province_prime_minister_prime_minister } }
 					flag:w20c_form_province_queen_s_commissioner_queen_s_commissioner = { w20c_set_law = { LAW = w20c_form_province_queen_s_commissioner_queen_s_commissioner } }
 					flag:w20c_form_province_sub_commissioner_sub_commissioner = { w20c_set_law = { LAW = w20c_form_province_sub_commissioner_sub_commissioner } }
 					flag:w20c_form_province_teji_teji = { w20c_set_law = { LAW = w20c_form_province_teji_teji } }
-					flag:w20c_form_province_wali_wali = { w20c_set_law = { LAW = w20c_form_province_wali_wali } }
+					flag:w20c_form_province_vali_vali = { w20c_set_law = { LAW = w20c_form_province_vali_vali } }
 					flag:w20c_form_raj_rajah_ranee = { w20c_set_law = { LAW = w20c_form_raj_rajah_ranee } }
 					flag:w20c_form_red_base_party_secretary_party_secretary = { w20c_set_law = { LAW = w20c_form_red_base_party_secretary_party_secretary } }
 					flag:w20c_form_regency_bey_bey = { w20c_set_law = { LAW = w20c_form_regency_bey_bey } }
 					flag:w20c_form_regency_deb_raja_deb_raja = { w20c_set_law = { LAW = w20c_form_regency_deb_raja_deb_raja } }
+					flag:w20c_form_region_amtmand_amtmand = { w20c_set_law = { LAW = w20c_form_region_amtmand_amtmand } }
 					flag:w20c_form_region_civil_governor_civil_governor = { w20c_set_law = { LAW = w20c_form_region_civil_governor_civil_governor } }
+					flag:w20c_form_region_county_governor_county_governor = { w20c_set_law = { LAW = w20c_form_region_county_governor_county_governor } }
 					flag:w20c_form_region_district_chief_district_chief = { w20c_set_law = { LAW = w20c_form_region_district_chief_district_chief } }
 					flag:w20c_form_region_elder_elder = { w20c_set_law = { LAW = w20c_form_region_elder_elder } }
 					flag:w20c_form_region_first_secretary_first_secretary = { w20c_set_law = { LAW = w20c_form_region_first_secretary_first_secretary } }
 					flag:w20c_form_region_governor_governor = { w20c_set_law = { LAW = w20c_form_region_governor_governor } }
 					flag:w20c_form_region_lord_lieutenant_lord_lieutenant = { w20c_set_law = { LAW = w20c_form_region_lord_lieutenant_lord_lieutenant } }
+					flag:w20c_form_region_mudir_mudira = { w20c_set_law = { LAW = w20c_form_region_mudir_mudira } }
 					flag:w20c_form_region_prefect_prefect = { w20c_set_law = { LAW = w20c_form_region_prefect_prefect } }
+					flag:w20c_form_region_vali_vali = { w20c_set_law = { LAW = w20c_form_region_vali_vali } }
 					flag:w20c_form_republic_commander_commander = { w20c_set_law = { LAW = w20c_form_republic_commander_commander } }
 					flag:w20c_form_republic_president_president = { w20c_set_law = { LAW = w20c_form_republic_president_president } }
 					flag:w20c_form_republic_state_head_state_head = { w20c_set_law = { LAW = w20c_form_republic_state_head_state_head } }
@@ -317,7 +345,6 @@ w20c_take_office_effect = {
 					flag:w20c_form_sanjak_delegate_delegate = { w20c_set_law = { LAW = w20c_form_sanjak_delegate_delegate } }
 					flag:w20c_form_sanjak_mutasarrif_mutasarrif = { w20c_set_law = { LAW = w20c_form_sanjak_mutasarrif_mutasarrif } }
 					flag:w20c_form_settlement_resident_resident = { w20c_set_law = { LAW = w20c_form_settlement_resident_resident } }
-					flag:w20c_form_shehudom_shehu_shehu = { w20c_set_law = { LAW = w20c_form_shehudom_shehu_shehu } }
 					flag:w20c_form_sheikh_sheikha = { w20c_set_law = { LAW = w20c_form_sheikh_sheikha } }
 					flag:w20c_form_sheikhdom_sheikh_sheikha = { w20c_set_law = { LAW = w20c_form_sheikhdom_sheikh_sheikha } }
 					flag:w20c_form_soviet_federation_first_secretary_first_secretary = { w20c_set_law = { LAW = w20c_form_soviet_federation_first_secretary_first_secretary } }
@@ -329,9 +356,9 @@ w20c_take_office_effect = {
 					flag:w20c_form_state_dalai_lama_dalai_lama = { w20c_set_law = { LAW = w20c_form_state_dalai_lama_dalai_lama } }
 					flag:w20c_form_state_governor_general_governor_general = { w20c_set_law = { LAW = w20c_form_state_governor_general_governor_general } }
 					flag:w20c_form_state_governor_governor = { w20c_set_law = { LAW = w20c_form_state_governor_governor } }
+					flag:w20c_form_state_jam_begum = { w20c_set_law = { LAW = w20c_form_state_jam_begum } }
 					flag:w20c_form_state_jam_sahib_maharani = { w20c_set_law = { LAW = w20c_form_state_jam_sahib_maharani } }
 					flag:w20c_form_state_maharaja_maharani = { w20c_set_law = { LAW = w20c_form_state_maharaja_maharani } }
-					flag:w20c_form_state_maharaja_rani = { w20c_set_law = { LAW = w20c_form_state_maharaja_rani } }
 					flag:w20c_form_state_maharana_maharani = { w20c_set_law = { LAW = w20c_form_state_maharana_maharani } }
 					flag:w20c_form_state_maharao_maharani = { w20c_set_law = { LAW = w20c_form_state_maharao_maharani } }
 					flag:w20c_form_state_maharawal_maharani = { w20c_set_law = { LAW = w20c_form_state_maharawal_maharani } }
@@ -342,7 +369,6 @@ w20c_take_office_effect = {
 					flag:w20c_form_state_nizam_begum = { w20c_set_law = { LAW = w20c_form_state_nizam_begum } }
 					flag:w20c_form_state_penlop_penlop = { w20c_set_law = { LAW = w20c_form_state_penlop_penlop } }
 					flag:w20c_form_state_prime_minister_prime_minister = { w20c_set_law = { LAW = w20c_form_state_prime_minister_prime_minister } }
-					flag:w20c_form_state_raja_maharani = { w20c_set_law = { LAW = w20c_form_state_raja_maharani } }
 					flag:w20c_form_state_raja_rani = { w20c_set_law = { LAW = w20c_form_state_raja_rani } }
 					flag:w20c_form_state_rana_rani = { w20c_set_law = { LAW = w20c_form_state_rana_rani } }
 					flag:w20c_form_state_sawbwa_mahadevi = { w20c_set_law = { LAW = w20c_form_state_sawbwa_mahadevi } }
@@ -372,7 +398,7 @@ w20c_take_office_effect = {
 					flag:w20c_form_tribal_land_ugas_ugas = { w20c_set_law = { LAW = w20c_form_tribal_land_ugas_ugas } }
 					flag:w20c_form_tribes_amban_amban = { w20c_set_law = { LAW = w20c_form_tribes_amban_amban } }
 					flag:w20c_form_viceroyalty_viceroy_vicereine = { w20c_set_law = { LAW = w20c_form_viceroyalty_viceroy_vicereine } }
-					flag:w20c_form_vilayet_wali_wali = { w20c_set_law = { LAW = w20c_form_vilayet_wali_wali } }
+					flag:w20c_form_vilayet_vali_vali = { w20c_set_law = { LAW = w20c_form_vilayet_vali_vali } }
 					flag:w20c_form_voivodeship_voivode_voivode = { w20c_set_law = { LAW = w20c_form_voivodeship_voivode_voivode } }
 				}
 			}
@@ -443,6 +469,55 @@ w20c_ensure_heir_effect = {
 	}
 }
 
+# A president's family has no claim to his office. When a player holds one and has no family in the
+# game, a child keeps the family title, so that the campaign does not end with him.
+w20c_player_family_effect = {
+	every_player = {
+		if = {
+			limit = {
+				is_ruler = yes
+				exists = house
+				age >= 20
+				NOT = { exists = player_heir }
+			}
+			save_scope_as = w20c_head
+			if = {
+				limit = { is_male = yes age >= 42 }
+				w20c_player_child = { PARENT = father YOUNG = 17 OLD = 22 }
+			}
+			else_if = {
+				limit = { is_male = yes }
+				w20c_player_child = { PARENT = father YOUNG = 1 OLD = 3 }
+			}
+			else_if = {
+				limit = { age >= 42 }
+				w20c_player_child = { PARENT = mother YOUNG = 17 OLD = 22 }
+			}
+			else_if = {
+				limit = { age >= 20 }
+				w20c_player_child = { PARENT = mother YOUNG = 1 OLD = 3 }
+			}
+		}
+	}
+}
+
+w20c_player_child = {
+	create_character = {
+		location = scope:w20c_head.location
+		gender = male
+		age = { $YOUNG$ $OLD$ }
+		culture = scope:w20c_head.culture
+		faith = scope:w20c_head.faith
+		dynasty_house = scope:w20c_head.house
+		$PARENT$ = scope:w20c_head
+		save_scope_as = w20c_child
+	}
+	if = {
+		limit = { NOT = { scope:w20c_child = { is_courtier_of = scope:w20c_head } } }
+		add_courtier = scope:w20c_child
+	}
+}
+
 w20c_office = {
 	title:$TITLE$ = {
 		set_variable = { name = w20c_rule value = flag:$RULE$ }
@@ -468,6 +543,7 @@ w20c_succession_start_effect = {
 		limit = { game_start_date = 1901.1.1 }
 		w20c_office = { TITLE = c_BOR_sambas RULE = men }
 		w20c_office = { TITLE = c_IDO_lombok_and_sumbawa RULE = men }
+		w20c_office = { TITLE = c_MAL_pahang RULE = men }
 		w20c_office = { TITLE = c_MAL_patani RULE = men }
 		w20c_office = { TITLE = c_PHI_maguindanao RULE = men }
 		w20c_office = { TITLE = c_PHI_sulu RULE = men }
@@ -477,39 +553,65 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = c_batina RULE = sent }
 		w20c_office = { TITLE = c_bhumilka RULE = men }
 		w20c_office = { TITLE = c_bothin RULE = sent }
+		w20c_office = { TITLE = c_cakrakuta RULE = men }
 		w20c_office = { TITLE = c_chungthang RULE = men }
 		w20c_office = { TITLE = c_dar_sila RULE = men }
 		w20c_office = { TITLE = c_darghan RULE = sent }
 		w20c_office = { TITLE = c_debul RULE = sent }
 		w20c_office = { TITLE = c_dhamalpur RULE = men }
+		w20c_office = { TITLE = c_dhara RULE = men }
 		w20c_office = { TITLE = c_dhofar RULE = sent }
 		w20c_office = { TITLE = c_diamare RULE = men }
 		w20c_office = { TITLE = c_dvaraka RULE = men }
 		w20c_office = { TITLE = c_fitri RULE = men }
+		w20c_office = { TITLE = c_godwad RULE = men }
+		w20c_office = { TITLE = c_gonja RULE = men }
+		w20c_office = { TITLE = c_gurgi RULE = men }
+		w20c_office = { TITLE = c_gwalior RULE = men }
+		w20c_office = { TITLE = c_hsenwi RULE = men }
+		w20c_office = { TITLE = c_jharkand RULE = men }
 		w20c_office = { TITLE = c_jimi RULE = men }
 		w20c_office = { TITLE = c_julfar RULE = men }
 		w20c_office = { TITLE = c_kamatapur RULE = men }
+		w20c_office = { TITLE = c_kamru RULE = men }
 		w20c_office = { TITLE = c_kanem RULE = sent }
 		w20c_office = { TITLE = c_karasjohka RULE = sent }
 		w20c_office = { TITLE = c_karmanta RULE = men }
 		w20c_office = { TITLE = c_keffi RULE = men }
 		w20c_office = { TITLE = c_kerala RULE = eldest }
+		w20c_office = { TITLE = c_khawr RULE = men }
 		w20c_office = { TITLE = c_khijjingakota RULE = men }
 		w20c_office = { TITLE = c_kokoli RULE = sent }
 		w20c_office = { TITLE = c_kolhapur RULE = men }
+		w20c_office = { TITLE = c_kota RULE = men }
 		w20c_office = { TITLE = c_kutch RULE = men }
 		w20c_office = { TITLE = c_leraba RULE = men }
+		w20c_office = { TITLE = c_ludrava RULE = men }
+		w20c_office = { TITLE = c_mandapika RULE = men }
+		w20c_office = { TITLE = c_mandavyapura RULE = men }
 		w20c_office = { TITLE = c_manipur RULE = men }
+		w20c_office = { TITLE = c_medapata RULE = men }
 		w20c_office = { TITLE = c_moeng_laem RULE = men }
+		w20c_office = { TITLE = c_mohadavasaka RULE = men }
+		w20c_office = { TITLE = c_mongnai RULE = men }
 		w20c_office = { TITLE = c_nizwa RULE = men }
 		w20c_office = { TITLE = c_nyaungshwe RULE = men }
+		w20c_office = { TITLE = c_paro RULE = sent }
 		w20c_office = { TITLE = c_prea_vihear RULE = men }
 		w20c_office = { TITLE = c_punakha RULE = sent }
 		w20c_office = { TITLE = c_quoc_oai RULE = men }
+		w20c_office = { TITLE = c_sripatha RULE = men }
+		w20c_office = { TITLE = c_suvarnapura RULE = men }
+		w20c_office = { TITLE = c_tagali RULE = men }
 		w20c_office = { TITLE = c_tribandapura RULE = men }
 		w20c_office = { TITLE = c_turan RULE = men }
 		w20c_office = { TITLE = c_uch RULE = men }
+		w20c_office = { TITLE = c_vairata RULE = men }
 		w20c_office = { TITLE = c_valabhi RULE = men }
+		w20c_office = { TITLE = c_vardhamana RULE = men }
+		w20c_office = { TITLE = c_venadu RULE = eldest }
+		w20c_office = { TITLE = c_vidisa RULE = men }
+		w20c_office = { TITLE = c_vikramapura RULE = men }
 		w20c_office = { TITLE = d_BAL_anwon RULE = sent }
 		w20c_office = { TITLE = d_BAL_parhae RULE = sent }
 		w20c_office = { TITLE = d_BAL_southern_balhae RULE = sent }
@@ -526,7 +628,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_LIAO_shangjing RULE = sent }
 		w20c_office = { TITLE = d_LIAO_zhongjing RULE = men }
 		w20c_office = { TITLE = d_MAL_langkasuka RULE = sent }
-		w20c_office = { TITLE = d_MAL_pahang RULE = men }
+		w20c_office = { TITLE = d_MAL_pahang RULE = sent }
 		w20c_office = { TITLE = d_PHI_cagayan RULE = sent }
 		w20c_office = { TITLE = d_PHI_ilocana RULE = sent }
 		w20c_office = { TITLE = d_PHI_maguindanao RULE = sent }
@@ -545,10 +647,10 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_achaia RULE = sent }
 		w20c_office = { TITLE = d_aegean_islands RULE = sent }
 		w20c_office = { TITLE = d_agder RULE = sent }
-		w20c_office = { TITLE = d_ajmer RULE = men }
-		w20c_office = { TITLE = d_akara_dasarna RULE = men }
+		w20c_office = { TITLE = d_akara_dasarna RULE = sent }
 		w20c_office = { TITLE = d_al-wahat RULE = sent }
 		w20c_office = { TITLE = d_alania RULE = sent }
+		w20c_office = { TITLE = d_aleppo RULE = sent }
 		w20c_office = { TITLE = d_alexandria RULE = sent }
 		w20c_office = { TITLE = d_algarve RULE = sent }
 		w20c_office = { TITLE = d_alsace RULE = sent }
@@ -560,7 +662,6 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_angkor_borey RULE = sent }
 		w20c_office = { TITLE = d_angria RULE = sent }
 		w20c_office = { TITLE = d_anhalt RULE = men }
-		w20c_office = { TITLE = d_anupa RULE = men }
 		w20c_office = { TITLE = d_apulia RULE = sent }
 		w20c_office = { TITLE = d_aragon RULE = sent }
 		w20c_office = { TITLE = d_artois RULE = sent }
@@ -570,6 +671,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_azov RULE = sent }
 		w20c_office = { TITLE = d_badajoz RULE = sent }
 		w20c_office = { TITLE = d_badakhshan RULE = sent }
+		w20c_office = { TITLE = d_baghdad RULE = sent }
 		w20c_office = { TITLE = d_bahrain RULE = men }
 		w20c_office = { TITLE = d_baigaur RULE = sent }
 		w20c_office = { TITLE = d_bali RULE = sent }
@@ -584,9 +686,9 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_bassa RULE = office }
 		title:d_bassa = { set_variable = { name = w20c_term value = 2 } }
 		title:d_bassa = { set_variable = w20c_again }
-		w20c_candidate = { TITLE = d_bassa WHO = 1300033741 PLACE = 1 }
-		w20c_candidate = { TITLE = d_bassa WHO = 1300033742 PLACE = 2 }
-		w20c_candidate = { TITLE = d_bassa WHO = 1300033743 PLACE = 3 }
+		w20c_candidate = { TITLE = d_bassa WHO = 1300033740 PLACE = 1 }
+		w20c_candidate = { TITLE = d_bassa WHO = 1300033741 PLACE = 2 }
+		w20c_candidate = { TITLE = d_bassa WHO = 1300033742 PLACE = 3 }
 		w20c_office = { TITLE = d_bazin RULE = sent }
 		w20c_office = { TITLE = d_benevento RULE = sent }
 		w20c_office = { TITLE = d_bergslagen RULE = sent }
@@ -607,8 +709,8 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_bukovina RULE = sent }
 		w20c_office = { TITLE = d_bulgaria RULE = sent }
 		w20c_office = { TITLE = d_bumthang RULE = office }
-		w20c_candidate = { TITLE = d_bumthang WHO = 1300033744 PLACE = 1 }
-		w20c_candidate = { TITLE = d_bumthang WHO = 1300033745 PLACE = 2 }
+		w20c_candidate = { TITLE = d_bumthang WHO = 1300033743 PLACE = 1 }
+		w20c_candidate = { TITLE = d_bumthang WHO = 1300033744 PLACE = 2 }
 		w20c_office = { TITLE = d_burgundy RULE = sent }
 		w20c_office = { TITLE = d_calabria RULE = sent }
 		w20c_office = { TITLE = d_canarias RULE = sent }
@@ -632,8 +734,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_currezia RULE = sent }
 		w20c_office = { TITLE = d_cyprus RULE = sent }
 		w20c_office = { TITLE = d_cyrenaica RULE = sent }
-		w20c_office = { TITLE = d_dadhipadra RULE = men }
-		w20c_office = { TITLE = d_dagomba RULE = men }
+		w20c_office = { TITLE = d_dagomba RULE = sent }
 		w20c_office = { TITLE = d_dahlaks RULE = sent }
 		w20c_office = { TITLE = d_daksina_kosala RULE = sent }
 		w20c_office = { TITLE = d_dalir RULE = sent }
@@ -717,9 +818,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_istria RULE = sent }
 		w20c_office = { TITLE = d_jabal_kufs RULE = sent }
 		w20c_office = { TITLE = d_jamtland RULE = sent }
-		w20c_office = { TITLE = d_jangladesh RULE = men }
 		w20c_office = { TITLE = d_jawf RULE = sent }
-		w20c_office = { TITLE = d_jejakabhukti RULE = men }
 		w20c_office = { TITLE = d_jeonju RULE = sent }
 		w20c_office = { TITLE = d_jerid RULE = sent }
 		w20c_office = { TITLE = d_jharkand RULE = sent }
@@ -771,6 +870,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_litang RULE = men }
 		w20c_office = { TITLE = d_lithuanians RULE = sent }
 		w20c_office = { TITLE = d_liuqiu RULE = sent }
+		w20c_office = { TITLE = d_livonia RULE = sent }
 		w20c_office = { TITLE = d_lombardia RULE = sent }
 		w20c_office = { TITLE = d_lop_buri RULE = sent }
 		w20c_office = { TITLE = d_lower_gurma RULE = sent }
@@ -778,16 +878,14 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_lower_silesia RULE = sent }
 		w20c_office = { TITLE = d_luki RULE = sent }
 		w20c_office = { TITLE = d_luodian RULE = sent }
-		w20c_office = { TITLE = d_luxembourg RULE = men }
+		w20c_office = { TITLE = d_luxembourg RULE = any }
 		w20c_office = { TITLE = d_makran RULE = sent }
 		w20c_office = { TITLE = d_makuria RULE = sent }
 		w20c_office = { TITLE = d_mallorca RULE = sent }
 		w20c_office = { TITLE = d_marrakesh RULE = sent }
-		w20c_office = { TITLE = d_maru RULE = men }
-		w20c_office = { TITLE = d_mathura RULE = men }
+		w20c_office = { TITLE = d_maru RULE = sent }
 		w20c_office = { TITLE = d_mazovia RULE = sent }
 		w20c_office = { TITLE = d_mecca RULE = sent }
-		w20c_office = { TITLE = d_medapata RULE = men }
 		w20c_office = { TITLE = d_medina RULE = sent }
 		w20c_office = { TITLE = d_meissen RULE = men }
 		w20c_office = { TITLE = d_menas RULE = sent }
@@ -817,8 +915,8 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_oltenia RULE = sent }
 		w20c_office = { TITLE = d_oman RULE = house }
 		w20c_candidate = { TITLE = d_oman WHO = 1300031042 PLACE = 1 }
-		w20c_candidate = { TITLE = d_oman WHO = 1300033752 PLACE = 2 }
-		w20c_candidate = { TITLE = d_oman WHO = 1300033753 PLACE = 3 }
+		w20c_candidate = { TITLE = d_oman WHO = 1300033751 PLACE = 2 }
+		w20c_candidate = { TITLE = d_oman WHO = 1300033752 PLACE = 3 }
 		w20c_office = { TITLE = d_opolye RULE = sent }
 		w20c_office = { TITLE = d_opsikion RULE = sent }
 		w20c_office = { TITLE = d_orleans RULE = sent }
@@ -844,7 +942,6 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_purang RULE = men }
 		w20c_office = { TITLE = d_qamdo RULE = sent }
 		w20c_office = { TITLE = d_rashka RULE = sent }
-		w20c_office = { TITLE = d_ratanpur RULE = men }
 		w20c_office = { TITLE = d_rif RULE = sent }
 		w20c_office = { TITLE = d_ruucuu RULE = sent }
 		w20c_office = { TITLE = d_sagya RULE = eldest }
@@ -873,7 +970,6 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_somogy RULE = sent }
 		w20c_office = { TITLE = d_sous RULE = sent }
 		w20c_office = { TITLE = d_steyermark RULE = sent }
-		w20c_office = { TITLE = d_stravani RULE = men }
 		w20c_office = { TITLE = d_sukhothai RULE = sent }
 		w20c_office = { TITLE = d_swabia RULE = sent }
 		w20c_office = { TITLE = d_tabaristan RULE = sent }
@@ -887,7 +983,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_thrace RULE = sent }
 		w20c_office = { TITLE = d_thuringia RULE = men }
 		w20c_office = { TITLE = d_tibesti RULE = house }
-		w20c_candidate = { TITLE = d_tibesti WHO = 1300033754 PLACE = 1 }
+		w20c_candidate = { TITLE = d_tibesti WHO = 1300033753 PLACE = 1 }
 		w20c_candidate = { TITLE = d_tibesti WHO = 1300032262 PLACE = 2 }
 		w20c_office = { TITLE = d_tlemcen RULE = sent }
 		w20c_office = { TITLE = d_toledo RULE = sent }
@@ -938,12 +1034,12 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_elizavetpol RULE = sent }
 		w20c_office = { TITLE = d_w20c_erzerum RULE = sent }
 		w20c_office = { TITLE = d_w20c_faroes RULE = sent }
+		w20c_office = { TITLE = d_w20c_fourth_army RULE = sent }
 		w20c_office = { TITLE = d_w20c_german_east_africa RULE = sent }
 		w20c_office = { TITLE = d_w20c_gojjam RULE = men }
 		w20c_office = { TITLE = d_w20c_gothenburg RULE = sent }
 		w20c_office = { TITLE = d_w20c_goundafa RULE = men }
 		w20c_office = { TITLE = d_w20c_groningen RULE = sent }
-		w20c_office = { TITLE = d_w20c_gwalior RULE = men }
 		w20c_office = { TITLE = d_w20c_gwari RULE = sent }
 		w20c_office = { TITLE = d_w20c_hainaut RULE = sent }
 		w20c_office = { TITLE = d_w20c_hamburg RULE = sent }
@@ -967,13 +1063,12 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_khamseh_tribes RULE = men }
 		w20c_office = { TITLE = d_w20c_kontagora RULE = men }
 		w20c_office = { TITLE = d_w20c_korat RULE = sent }
-		w20c_office = { TITLE = d_w20c_kotah RULE = men }
 		w20c_office = { TITLE = d_w20c_kuhgiluyeh RULE = men }
 		w20c_office = { TITLE = d_w20c_kuwait RULE = house }
-		w20c_candidate = { TITLE = d_w20c_kuwait WHO = 1300033755 PLACE = 1 }
-		w20c_candidate = { TITLE = d_w20c_kuwait WHO = 1300033756 PLACE = 2 }
+		w20c_candidate = { TITLE = d_w20c_kuwait WHO = 1300033754 PLACE = 1 }
+		w20c_candidate = { TITLE = d_w20c_kuwait WHO = 1300033755 PLACE = 2 }
 		w20c_candidate = { TITLE = d_w20c_kuwait WHO = 1300031019 PLACE = 3 }
-		w20c_candidate = { TITLE = d_w20c_kuwait WHO = 1300033757 PLACE = 4 }
+		w20c_candidate = { TITLE = d_w20c_kuwait WHO = 1300033756 PLACE = 4 }
 		w20c_office = { TITLE = d_w20c_labrang RULE = sent }
 		w20c_office = { TITLE = d_w20c_lampang RULE = men }
 		w20c_office = { TITLE = d_w20c_lippe RULE = men }
@@ -995,7 +1090,6 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_nguru RULE = men }
 		w20c_office = { TITLE = d_w20c_nishapur RULE = men }
 		w20c_office = { TITLE = d_w20c_north_brabant RULE = sent }
-		w20c_office = { TITLE = d_w20c_northern_territories RULE = sent }
 		w20c_office = { TITLE = d_w20c_nupe RULE = men }
 		w20c_office = { TITLE = d_w20c_nyarong RULE = sent }
 		w20c_office = { TITLE = d_w20c_obbia RULE = men }
@@ -1013,10 +1107,10 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_qain RULE = men }
 		w20c_office = { TITLE = d_w20c_qashqai RULE = men }
 		w20c_office = { TITLE = d_w20c_qatar RULE = house }
-		w20c_candidate = { TITLE = d_w20c_qatar WHO = 1300033758 PLACE = 1 }
+		w20c_candidate = { TITLE = d_w20c_qatar WHO = 1300033757 PLACE = 1 }
 		w20c_candidate = { TITLE = d_w20c_qatar WHO = 1300031045 PLACE = 2 }
-		w20c_candidate = { TITLE = d_w20c_qatar WHO = 1300033759 PLACE = 3 }
-		w20c_candidate = { TITLE = d_w20c_qatar WHO = 1300033760 PLACE = 4 }
+		w20c_candidate = { TITLE = d_w20c_qatar WHO = 1300033758 PLACE = 3 }
+		w20c_candidate = { TITLE = d_w20c_qatar WHO = 1300033759 PLACE = 4 }
 		w20c_office = { TITLE = d_w20c_qazvin RULE = sent }
 		w20c_office = { TITLE = d_w20c_qom_kashan RULE = sent }
 		w20c_office = { TITLE = d_w20c_quaiti RULE = men }
@@ -1030,25 +1124,21 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_semnan RULE = sent }
 		w20c_office = { TITLE = d_w20c_sidamo RULE = sent }
 		w20c_office = { TITLE = d_w20c_sirhan RULE = men }
-		w20c_office = { TITLE = d_w20c_sirohi RULE = men }
 		w20c_office = { TITLE = d_w20c_somaliland RULE = sent }
 		w20c_office = { TITLE = d_w20c_south_chungchong RULE = sent }
 		w20c_office = { TITLE = d_w20c_st_gallen RULE = sent }
 		w20c_office = { TITLE = d_w20c_stavropol RULE = sent }
-		w20c_office = { TITLE = d_w20c_straits_settlements RULE = sent }
 		w20c_office = { TITLE = d_w20c_sumadija RULE = sent }
 		w20c_office = { TITLE = d_w20c_tafilalt RULE = sent }
 		w20c_office = { TITLE = d_w20c_tanaland RULE = sent }
 		w20c_office = { TITLE = d_w20c_tarai RULE = sent }
 		w20c_office = { TITLE = d_w20c_taza_ujda RULE = sent }
-		w20c_office = { TITLE = d_w20c_tegali RULE = men }
 		w20c_office = { TITLE = d_w20c_terek RULE = sent }
-		w20c_office = { TITLE = d_w20c_travancore RULE = eldest }
 		w20c_office = { TITLE = d_w20c_trucial RULE = house }
-		w20c_candidate = { TITLE = d_w20c_trucial WHO = 1300033761 PLACE = 1 }
-		w20c_candidate = { TITLE = d_w20c_trucial WHO = 1300033762 PLACE = 2 }
+		w20c_candidate = { TITLE = d_w20c_trucial WHO = 1300033760 PLACE = 1 }
+		w20c_candidate = { TITLE = d_w20c_trucial WHO = 1300033761 PLACE = 2 }
 		w20c_candidate = { TITLE = d_w20c_trucial WHO = 1300033762 PLACE = 3 }
-		w20c_candidate = { TITLE = d_w20c_trucial WHO = 1300033764 PLACE = 4 }
+		w20c_candidate = { TITLE = d_w20c_trucial WHO = 1300033763 PLACE = 4 }
 		w20c_office = { TITLE = d_w20c_urgell RULE = sent }
 		w20c_office = { TITLE = d_w20c_urmia RULE = sent }
 		w20c_office = { TITLE = d_w20c_van RULE = sent }
@@ -1063,9 +1153,9 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_zor RULE = sent }
 		w20c_office = { TITLE = d_w20c_zurich RULE = sent }
 		w20c_office = { TITLE = d_wadai RULE = house }
-		w20c_candidate = { TITLE = d_wadai WHO = 1300033765 PLACE = 1 }
-		w20c_candidate = { TITLE = d_wadai WHO = 1300033766 PLACE = 2 }
-		w20c_candidate = { TITLE = d_wadai WHO = 1300033767 PLACE = 3 }
+		w20c_candidate = { TITLE = d_wadai WHO = 1300033764 PLACE = 1 }
+		w20c_candidate = { TITLE = d_wadai WHO = 1300033765 PLACE = 2 }
+		w20c_candidate = { TITLE = d_wadai WHO = 1300033766 PLACE = 3 }
 		w20c_office = { TITLE = d_warangal RULE = men }
 		w20c_office = { TITLE = d_west_franconia RULE = men }
 		w20c_office = { TITLE = d_west_sanindo RULE = sent }
@@ -1103,30 +1193,31 @@ w20c_succession_start_effect = {
 		w20c_candidate = { TITLE = e_carpathia WHO = 1300000655 PLACE = 4 }
 		w20c_office = { TITLE = e_france RULE = office }
 		title:e_france = { set_variable = { name = w20c_term value = 7 } }
-		w20c_candidate = { TITLE = e_france WHO = 1300033771 PLACE = 1 }
+		w20c_candidate = { TITLE = e_france WHO = 1300033770 PLACE = 1 }
 		w20c_candidate = { TITLE = e_france WHO = 1300032210 PLACE = 2 }
 		w20c_candidate = { TITLE = e_france WHO = 1300000129 PLACE = 3 }
 		w20c_candidate = { TITLE = e_france WHO = 1300000098 PLACE = 4 }
 		w20c_office = { TITLE = e_germany RULE = men }
 		w20c_office = { TITLE = e_goryeo RULE = men }
 		w20c_office = { TITLE = e_italy RULE = house }
-		w20c_candidate = { TITLE = e_italy WHO = 1300033777 PLACE = 1 }
-		w20c_candidate = { TITLE = e_italy WHO = 1300033778 PLACE = 2 }
-		w20c_candidate = { TITLE = e_italy WHO = 1300033779 PLACE = 3 }
-		w20c_candidate = { TITLE = e_italy WHO = 1300033780 PLACE = 4 }
+		w20c_candidate = { TITLE = e_italy WHO = 1300033776 PLACE = 1 }
+		w20c_candidate = { TITLE = e_italy WHO = 1300033777 PLACE = 2 }
+		w20c_candidate = { TITLE = e_italy WHO = 1300033778 PLACE = 3 }
+		w20c_candidate = { TITLE = e_italy WHO = 1300033779 PLACE = 4 }
 		w20c_office = { TITLE = e_japan RULE = men }
 		w20c_office = { TITLE = e_nusantara RULE = house }
-		w20c_candidate = { TITLE = e_nusantara WHO = 1300033784 PLACE = 1 }
-		w20c_candidate = { TITLE = e_nusantara WHO = 1300033785 PLACE = 2 }
-		w20c_candidate = { TITLE = e_nusantara WHO = 1300033786 PLACE = 3 }
+		title:e_nusantara = { set_variable = w20c_daughters }
+		w20c_candidate = { TITLE = e_nusantara WHO = 1300033783 PLACE = 1 }
+		w20c_candidate = { TITLE = e_nusantara WHO = 1300033784 PLACE = 2 }
+		w20c_candidate = { TITLE = e_nusantara WHO = 1300033785 PLACE = 3 }
 		w20c_office = { TITLE = e_persia RULE = men }
 		w20c_office = { TITLE = e_russia RULE = men }
 		w20c_office = { TITLE = e_spain RULE = any }
 		w20c_office = { TITLE = e_tibet RULE = reborn }
 		w20c_office = { TITLE = h_china RULE = house }
-		w20c_candidate = { TITLE = h_china WHO = 1300033793 PLACE = 1 }
-		w20c_candidate = { TITLE = h_china WHO = 1300033794 PLACE = 2 }
-		w20c_candidate = { TITLE = h_china WHO = 1300033795 PLACE = 3 }
+		w20c_candidate = { TITLE = h_china WHO = 1300033792 PLACE = 1 }
+		w20c_candidate = { TITLE = h_china WHO = 1300033793 PLACE = 2 }
+		w20c_candidate = { TITLE = h_china WHO = 1300033794 PLACE = 3 }
 		w20c_candidate = { TITLE = h_china WHO = 1300000427 PLACE = 4 }
 		w20c_office = { TITLE = k_adal RULE = sent }
 		w20c_office = { TITLE = k_africa RULE = sent }
@@ -1135,28 +1226,28 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = k_amur RULE = sent }
 		w20c_office = { TITLE = k_angara RULE = sent }
 		w20c_office = { TITLE = k_arabia RULE = house }
-		w20c_candidate = { TITLE = k_arabia WHO = 1300033796 PLACE = 1 }
-		w20c_candidate = { TITLE = k_arabia WHO = 1300033797 PLACE = 2 }
-		w20c_candidate = { TITLE = k_arabia WHO = 1300033798 PLACE = 3 }
-		w20c_candidate = { TITLE = k_arabia WHO = 1300033799 PLACE = 4 }
+		w20c_candidate = { TITLE = k_arabia WHO = 1300033795 PLACE = 1 }
+		w20c_candidate = { TITLE = k_arabia WHO = 1300033796 PLACE = 2 }
+		w20c_candidate = { TITLE = k_arabia WHO = 1300033797 PLACE = 3 }
+		w20c_candidate = { TITLE = k_arabia WHO = 1300033798 PLACE = 4 }
 		w20c_office = { TITLE = k_balhae RULE = sent }
 		w20c_office = { TITLE = k_bashkiria RULE = sent }
 		w20c_office = { TITLE = k_bavaria RULE = house }
 		w20c_candidate = { TITLE = k_bavaria WHO = 1300000135 PLACE = 1 }
-		w20c_candidate = { TITLE = k_bavaria WHO = 1300033800 PLACE = 2 }
-		w20c_candidate = { TITLE = k_bavaria WHO = 1300033801 PLACE = 3 }
-		w20c_candidate = { TITLE = k_bavaria WHO = 1300033802 PLACE = 4 }
+		w20c_candidate = { TITLE = k_bavaria WHO = 1300033799 PLACE = 2 }
+		w20c_candidate = { TITLE = k_bavaria WHO = 1300033800 PLACE = 3 }
+		w20c_candidate = { TITLE = k_bavaria WHO = 1300033801 PLACE = 4 }
 		w20c_office = { TITLE = k_bengal RULE = sent }
 		w20c_office = { TITLE = k_bjarmaland RULE = sent }
 		w20c_office = { TITLE = k_borgu RULE = sent }
 		w20c_office = { TITLE = k_brunei RULE = house }
 		w20c_candidate = { TITLE = k_brunei WHO = 1300000436 PLACE = 1 }
 		w20c_candidate = { TITLE = k_brunei WHO = 1300033803 PLACE = 2 }
-		w20c_candidate = { TITLE = k_brunei WHO = 1300033804 PLACE = 3 }
+		w20c_candidate = { TITLE = k_brunei WHO = 1300033802 PLACE = 3 }
 		w20c_office = { TITLE = k_bulgaria RULE = men }
 		w20c_office = { TITLE = k_chenla RULE = house }
 		w20c_candidate = { TITLE = k_chenla WHO = 1300000438 PLACE = 1 }
-		w20c_candidate = { TITLE = k_chenla WHO = 1300033806 PLACE = 2 }
+		w20c_candidate = { TITLE = k_chenla WHO = 1300033805 PLACE = 2 }
 		w20c_candidate = { TITLE = k_chenla WHO = 1300000369 PLACE = 3 }
 		w20c_office = { TITLE = k_dacia RULE = men }
 		w20c_office = { TITLE = k_dali RULE = sent }
@@ -1165,7 +1256,6 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = k_denmark RULE = men }
 		w20c_office = { TITLE = k_dongchuan RULE = sent }
 		w20c_office = { TITLE = k_egypt RULE = men }
-		w20c_office = { TITLE = k_esthonia RULE = sent }
 		w20c_office = { TITLE = k_fujian RULE = sent }
 		w20c_office = { TITLE = k_funan RULE = sent }
 		w20c_office = { TITLE = k_georgia RULE = sent }
@@ -1173,8 +1263,8 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = k_guannei RULE = sent }
 		w20c_office = { TITLE = k_gurma RULE = sent }
 		w20c_office = { TITLE = k_hausaland RULE = house }
-		w20c_candidate = { TITLE = k_hausaland WHO = 1300033812 PLACE = 1 }
-		w20c_candidate = { TITLE = k_hausaland WHO = 1300033813 PLACE = 2 }
+		w20c_candidate = { TITLE = k_hausaland WHO = 1300033811 PLACE = 1 }
+		w20c_candidate = { TITLE = k_hausaland WHO = 1300033812 PLACE = 2 }
 		w20c_office = { TITLE = k_hellas RULE = men }
 		w20c_office = { TITLE = k_himalaya RULE = men }
 		w20c_office = { TITLE = k_hujung_medini RULE = sent }
@@ -1183,17 +1273,17 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = k_jiangxi RULE = sent }
 		w20c_office = { TITLE = k_kabulistan RULE = house }
 		w20c_candidate = { TITLE = k_kabulistan WHO = 1300032195 PLACE = 1 }
-		w20c_candidate = { TITLE = k_kabulistan WHO = 1300033816 PLACE = 2 }
-		w20c_candidate = { TITLE = k_kabulistan WHO = 1300033817 PLACE = 3 }
+		w20c_candidate = { TITLE = k_kabulistan WHO = 1300033815 PLACE = 2 }
+		w20c_candidate = { TITLE = k_kabulistan WHO = 1300033816 PLACE = 3 }
 		w20c_candidate = { TITLE = k_kabulistan WHO = 1300032250 PLACE = 4 }
 		w20c_office = { TITLE = k_kanem RULE = house }
-		w20c_candidate = { TITLE = k_kanem WHO = 1300033818 PLACE = 1 }
+		w20c_candidate = { TITLE = k_kanem WHO = 1300033817 PLACE = 1 }
 		w20c_candidate = { TITLE = k_kanem WHO = 1300031004 PLACE = 2 }
-		w20c_candidate = { TITLE = k_kanem WHO = 1300033062 PLACE = 3 }
+		w20c_candidate = { TITLE = k_kanem WHO = 1300033061 PLACE = 3 }
 		w20c_office = { TITLE = k_karnata RULE = house }
-		w20c_candidate = { TITLE = k_karnata WHO = 1300033819 PLACE = 1 }
+		w20c_candidate = { TITLE = k_karnata WHO = 1300033818 PLACE = 1 }
 		w20c_office = { TITLE = k_kashmir RULE = house }
-		w20c_candidate = { TITLE = k_kashmir WHO = 1300033820 PLACE = 1 }
+		w20c_candidate = { TITLE = k_kashmir WHO = 1300033819 PLACE = 1 }
 		w20c_candidate = { TITLE = k_kashmir WHO = 1300000316 PLACE = 2 }
 		w20c_office = { TITLE = k_khorasan RULE = sent }
 		w20c_office = { TITLE = k_khotan RULE = sent }
@@ -1203,61 +1293,56 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = k_lanka RULE = sent }
 		w20c_office = { TITLE = k_lhomon RULE = house }
 		w20c_candidate = { TITLE = k_lhomon WHO = 1300000368 PLACE = 1 }
-		w20c_candidate = { TITLE = k_lhomon WHO = 1300033821 PLACE = 2 }
-		w20c_candidate = { TITLE = k_lhomon WHO = 1300033822 PLACE = 3 }
+		w20c_candidate = { TITLE = k_lhomon WHO = 1300033820 PLACE = 2 }
+		w20c_candidate = { TITLE = k_lhomon WHO = 1300033821 PLACE = 3 }
 		w20c_office = { TITLE = k_lingnan RULE = sent }
 		w20c_office = { TITLE = k_lotharingia RULE = men }
 		w20c_office = { TITLE = k_lusung RULE = office }
-		w20c_candidate = { TITLE = k_lusung WHO = 1300033823 PLACE = 1 }
-		w20c_candidate = { TITLE = k_lusung WHO = 1300033824 PLACE = 2 }
-		w20c_candidate = { TITLE = k_lusung WHO = 1300033825 PLACE = 3 }
-		w20c_candidate = { TITLE = k_lusung WHO = 1300033826 PLACE = 4 }
+		w20c_candidate = { TITLE = k_lusung WHO = 1300033822 PLACE = 1 }
+		w20c_candidate = { TITLE = k_lusung WHO = 1300033823 PLACE = 2 }
+		w20c_candidate = { TITLE = k_lusung WHO = 1300033824 PLACE = 3 }
+		w20c_candidate = { TITLE = k_lusung WHO = 1300033825 PLACE = 4 }
 		w20c_office = { TITLE = k_maghreb RULE = house }
 		w20c_candidate = { TITLE = k_maghreb WHO = 1300032177 PLACE = 1 }
-		w20c_candidate = { TITLE = k_maghreb WHO = 1300033827 PLACE = 2 }
+		w20c_candidate = { TITLE = k_maghreb WHO = 1300033826 PLACE = 2 }
 		w20c_candidate = { TITLE = k_maghreb WHO = 1300000433 PLACE = 3 }
 		w20c_office = { TITLE = k_malayadvipa RULE = sent }
-		w20c_office = { TITLE = k_malwa RULE = sent }
-		w20c_office = { TITLE = k_mesopotamia RULE = sent }
 		w20c_office = { TITLE = k_naimania RULE = sent }
 		w20c_office = { TITLE = k_norway RULE = men }
 		w20c_office = { TITLE = k_nubia RULE = sent }
 		w20c_office = { TITLE = k_opolye RULE = sent }
 		w20c_office = { TITLE = k_persia RULE = sent }
 		w20c_office = { TITLE = k_pontic_steppe RULE = sent }
-		w20c_office = { TITLE = k_pontus RULE = sent }
 		w20c_office = { TITLE = k_portugal RULE = any }
-		w20c_office = { TITLE = k_rajputana RULE = sent }
 		w20c_office = { TITLE = k_raole RULE = sent }
 		w20c_office = { TITLE = k_sao RULE = sent }
 		w20c_office = { TITLE = k_saryarka RULE = sent }
 		w20c_office = { TITLE = k_serbia RULE = house }
 		w20c_candidate = { TITLE = k_serbia WHO = 1300000405 PLACE = 1 }
-		w20c_candidate = { TITLE = k_serbia WHO = 1300033747 PLACE = 2 }
-		w20c_candidate = { TITLE = k_serbia WHO = 1300033832 PLACE = 3 }
-		w20c_candidate = { TITLE = k_serbia WHO = 1300033833 PLACE = 4 }
+		w20c_candidate = { TITLE = k_serbia WHO = 1300033746 PLACE = 2 }
+		w20c_candidate = { TITLE = k_serbia WHO = 1300033831 PLACE = 3 }
+		w20c_candidate = { TITLE = k_serbia WHO = 1300033832 PLACE = 4 }
 		w20c_office = { TITLE = k_shannan RULE = sent }
 		w20c_office = { TITLE = k_siam RULE = men }
 		w20c_office = { TITLE = k_swabia RULE = house }
-		w20c_candidate = { TITLE = k_swabia WHO = 1300033837 PLACE = 1 }
-		w20c_candidate = { TITLE = k_swabia WHO = 1300033838 PLACE = 2 }
+		w20c_candidate = { TITLE = k_swabia WHO = 1300033836 PLACE = 1 }
+		w20c_candidate = { TITLE = k_swabia WHO = 1300033837 PLACE = 2 }
 		w20c_candidate = { TITLE = k_swabia WHO = 1300000671 PLACE = 3 }
-		w20c_candidate = { TITLE = k_swabia WHO = 1300033839 PLACE = 4 }
+		w20c_candidate = { TITLE = k_swabia WHO = 1300033838 PLACE = 4 }
 		w20c_office = { TITLE = k_sweden RULE = men }
 		w20c_office = { TITLE = k_switzerland RULE = office }
 		title:k_switzerland = { set_variable = { name = w20c_term value = 1 } }
-		w20c_candidate = { TITLE = k_switzerland WHO = 1300033840 PLACE = 1 }
-		w20c_candidate = { TITLE = k_switzerland WHO = 1300033841 PLACE = 2 }
-		w20c_candidate = { TITLE = k_switzerland WHO = 1300033842 PLACE = 3 }
-		w20c_candidate = { TITLE = k_switzerland WHO = 1300033843 PLACE = 4 }
+		w20c_candidate = { TITLE = k_switzerland WHO = 1300033839 PLACE = 1 }
+		w20c_candidate = { TITLE = k_switzerland WHO = 1300033840 PLACE = 2 }
+		w20c_candidate = { TITLE = k_switzerland WHO = 1300033841 PLACE = 3 }
+		w20c_candidate = { TITLE = k_switzerland WHO = 1300033842 PLACE = 4 }
 		w20c_office = { TITLE = k_syr_darya RULE = sent }
-		w20c_office = { TITLE = k_syria RULE = sent }
 		w20c_office = { TITLE = k_tahert RULE = sent }
 		w20c_office = { TITLE = k_transoxiana RULE = men }
 		w20c_office = { TITLE = k_viet RULE = house }
 		w20c_candidate = { TITLE = k_viet WHO = 1300032293 PLACE = 1 }
 		w20c_candidate = { TITLE = k_viet WHO = 1300000437 PLACE = 2 }
-		w20c_candidate = { TITLE = k_viet WHO = 1300033844 PLACE = 3 }
+		w20c_candidate = { TITLE = k_viet WHO = 1300033843 PLACE = 3 }
 		w20c_office = { TITLE = k_volga_bulgaria RULE = sent }
 		w20c_office = { TITLE = k_w20c_chahar RULE = sent }
 		w20c_office = { TITLE = k_w20c_fars RULE = sent }
@@ -1336,7 +1421,7 @@ w20c_succession_start_effect = {
 		title:d_sennar = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
 		title:d_bazin = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
 		title:d_kordofan = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
-		title:d_w20c_tegali = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_makk_queen } }
+		title:c_tagali = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_makk_queen } }
 		title:k_yemen = { set_variable = { name = w20c_style value = flag:w20c_form_settlement_resident_resident } }
 		title:d_w20c_quaiti = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
 		title:d_socotra = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
@@ -1353,8 +1438,8 @@ w20c_succession_start_effect = {
 		title:d_ife = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_ooni_queen } }
 		title:k_akan = { set_variable = { name = w20c_style value = flag:w20c_form_crown_colony_governor_governor } }
 		title:d_brong = { set_variable = { name = w20c_style value = flag:w20c_form_occupied_territory_resident_resident } }
-		title:d_w20c_northern_territories = { set_variable = { name = w20c_style value = flag:w20c_form_protectorate_commissioner_commissioner } }
-		title:d_dagomba = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_yagbonwura_queen } }
+		title:d_dagomba = { set_variable = { name = w20c_style value = flag:w20c_form_protectorate_commissioner_commissioner } }
+		title:c_gonja = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_yagbonwura_queen } }
 		title:d_wuli = { set_variable = { name = w20c_style value = flag:w20c_form_colony_administrator_administrator } }
 		title:d_kono = { set_variable = { name = w20c_style value = flag:w20c_form_colony_governor_governor } }
 		title:k_zanj = { set_variable = { name = w20c_style value = flag:w20c_form_protectorate_commissioner_commissioner } }
@@ -1365,9 +1450,9 @@ w20c_succession_start_effect = {
 		title:d_sanaag = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
 		title:d_zanzibar = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
 		title:d_alexandria = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
-		title:d_delta = { set_variable = { name = w20c_style value = flag:w20c_form_province_mudir_mudira } }
-		title:d_al-wahat = { set_variable = { name = w20c_style value = flag:w20c_form_province_mudir_mudira } }
-		title:d_eastern_desert = { set_variable = { name = w20c_style value = flag:w20c_form_province_mudir_mudira } }
+		title:d_delta = { set_variable = { name = w20c_style value = flag:w20c_form_region_mudir_mudira } }
+		title:d_al-wahat = { set_variable = { name = w20c_style value = flag:w20c_form_region_mudir_mudira } }
+		title:d_eastern_desert = { set_variable = { name = w20c_style value = flag:w20c_form_region_mudir_mudira } }
 		title:d_sinai = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
 		title:k_bengal = { set_variable = { name = w20c_style value = flag:w20c_form_viceroyalty_viceroy_vicereine } }
 		title:d_chola_nadu = { set_variable = { name = w20c_style value = flag:w20c_form_presidency_governor_governor } }
@@ -1377,7 +1462,7 @@ w20c_succession_start_effect = {
 		title:d_kanyakubja = { set_variable = { name = w20c_style value = flag:w20c_form_province_lieutenant_governor_lieutenant_governor } }
 		title:d_lahore = { set_variable = { name = w20c_style value = flag:w20c_form_province_lieutenant_governor_lieutenant_governor } }
 		title:d_daksina_kosala = { set_variable = { name = w20c_style value = flag:w20c_form_province_chief_commissioner_chief_commissioner } }
-		title:d_devagiri = { set_variable = { name = w20c_style value = flag:w20c_form_assigned_district_resident_resident } }
+		title:d_devagiri = { set_variable = { name = w20c_style value = flag:w20c_form_assigned_districts_resident_resident } }
 		title:d_para_lauhitya = { set_variable = { name = w20c_style value = flag:w20c_form_province_chief_commissioner_chief_commissioner } }
 		title:d_pagan = { set_variable = { name = w20c_style value = flag:w20c_form_province_lieutenant_governor_lieutenant_governor } }
 		title:d_makran = { set_variable = { name = w20c_style value = flag:w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
@@ -1389,44 +1474,52 @@ w20c_succession_start_effect = {
 		title:c_dvaraka = { set_variable = { name = w20c_style value = flag:w20c_form_state_jam_sahib_maharani } }
 		title:c_bhumilka = { set_variable = { name = w20c_style value = flag:w20c_form_state_nawab_begum } }
 		title:c_dhamalpur = { set_variable = { name = w20c_style value = flag:w20c_form_state_thakore_sahib_maharani } }
+		title:c_vardhamana = { set_variable = { name = w20c_style value = flag:w20c_form_state_thakore_sahib_maharani } }
+		title:c_mohadavasaka = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
 		title:c_kamatapur = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:c_karmanta = { set_variable = { name = w20c_style value = flag:w20c_form_state_raja_maharani } }
+		title:c_karmanta = { set_variable = { name = w20c_style value = flag:w20c_form_state_raja_rani } }
 		title:c_chungthang = { set_variable = { name = w20c_style value = flag:w20c_form_protectorate_maharaja_maharani } }
-		title:c_khijjingakota = { set_variable = { name = w20c_style value = flag:w20c_form_state_raja_maharani } }
+		title:c_khijjingakota = { set_variable = { name = w20c_style value = flag:w20c_form_state_raja_rani } }
+		title:c_suvarnapura = { set_variable = { name = w20c_style value = flag:w20c_form_state_raja_rani } }
+		title:c_jharkand = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
 		title:c_barasuru = { set_variable = { name = w20c_style value = flag:w20c_form_state_raja_rani } }
-		title:c_manipur = { set_variable = { name = w20c_style value = flag:w20c_form_state_raja_maharani } }
+		title:c_cakrakuta = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_manipur = { set_variable = { name = w20c_style value = flag:w20c_form_state_raja_rani } }
+		title:c_kamru = { set_variable = { name = w20c_style value = flag:w20c_form_state_raja_rani } }
 		title:c_tribandapura = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
 		title:c_uch = { set_variable = { name = w20c_style value = flag:w20c_form_state_nawab_begum } }
 		title:d_kabul = { set_variable = { name = w20c_style value = flag:w20c_form_state_mehtar_begum } }
 		title:c_turan = { set_variable = { name = w20c_style value = flag:w20c_form_khanate_khan_begum } }
+		title:c_khawr = { set_variable = { name = w20c_style value = flag:w20c_form_state_jam_begum } }
 		title:c_moeng_laem = { set_variable = { name = w20c_style value = flag:w20c_form_state_sawbwa_mahadevi } }
 		title:c_nyaungshwe = { set_variable = { name = w20c_style value = flag:w20c_form_state_sawbwa_mahadevi } }
+		title:c_mongnai = { set_variable = { name = w20c_style value = flag:w20c_form_state_sawbwa_mahadevi } }
+		title:c_hsenwi = { set_variable = { name = w20c_style value = flag:w20c_form_state_sawbwa_mahadevi } }
 		title:d_warangal = { set_variable = { name = w20c_style value = flag:w20c_form_state_nizam_begum } }
 		title:d_pamir = { set_variable = { name = w20c_style value = flag:w20c_form_state_mir_rani } }
 		title:d_gurjara_mandala = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_w20c_gwalior = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_dadhipadra = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:k_rajputana = { set_variable = { name = w20c_style value = flag:w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
-		title:d_ajmer = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_maru = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_medapata = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharana_maharani } }
-		title:d_jangladesh = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_stravani = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharawal_maharani } }
-		title:d_w20c_kotah = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharao_maharani } }
-		title:d_mathura = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_w20c_sirohi = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharao_maharani } }
-		title:k_malwa = { set_variable = { name = w20c_style value = flag:w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
-		title:d_akara_dasarna = { set_variable = { name = w20c_style value = flag:w20c_form_state_nawab_begum } }
-		title:d_ratanpur = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_jejakabhukti = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_anupa = { set_variable = { name = w20c_style value = flag:w20c_form_state_rana_rani } }
-		title:d_w20c_travancore = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_gwalior = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_dhara = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:d_maru = { set_variable = { name = w20c_style value = flag:w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
+		title:c_vairata = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_mandavyapura = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_medapata = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharana_maharani } }
+		title:c_vikramapura = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_ludrava = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharawal_maharani } }
+		title:c_kota = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharao_maharani } }
+		title:c_sripatha = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_godwad = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharao_maharani } }
+		title:d_akara_dasarna = { set_variable = { name = w20c_style value = flag:w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
+		title:c_vidisa = { set_variable = { name = w20c_style value = flag:w20c_form_state_nawab_begum } }
+		title:c_gurgi = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_mandapika = { set_variable = { name = w20c_style value = flag:w20c_form_state_rana_rani } }
+		title:c_venadu = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
 		title:c_kerala = { set_variable = { name = w20c_style value = flag:w20c_form_state_raja_rani } }
 		title:k_lanka = { set_variable = { name = w20c_style value = flag:w20c_form_crown_colony_governor_governor } }
 		title:d_chera_nadu = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
-		title:d_w20c_straits_settlements = { set_variable = { name = w20c_style value = flag:w20c_form_crown_colony_governor_governor } }
-		title:k_hujung_medini = { set_variable = { name = w20c_style value = flag:w20c_form_federation_resident_general_resident_general } }
-		title:d_MAL_pahang = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_tengku_ampuan } }
+		title:k_hujung_medini = { set_variable = { name = w20c_style value = flag:w20c_form_crown_colony_governor_governor } }
+		title:d_MAL_pahang = { set_variable = { name = w20c_style value = flag:w20c_form_government_resident_general_resident_general } }
+		title:c_MAL_pahang = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_tengku_ampuan } }
 		title:d_w20c_johor = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultanah } }
 		title:d_BOR_santubong = { set_variable = { name = w20c_style value = flag:w20c_form_raj_rajah_ranee } }
 		title:d_BOR_barune = { set_variable = { name = w20c_style value = flag:w20c_form_protectorate_governor_governor } }
@@ -1436,6 +1529,7 @@ w20c_succession_start_effect = {
 		title:d_badakhshan = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
 		title:d_sistan = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
 		title:c_punakha = { set_variable = { name = w20c_style value = flag:w20c_form_regency_deb_raja_deb_raja } }
+		title:c_paro = { set_variable = { name = w20c_style value = flag:w20c_form_penlopship_penlop_penlop } }
 		title:d_w20c_kaski = { set_variable = { name = w20c_style value = flag:w20c_form_principality_maharaja_maharani } }
 		title:d_purang = { set_variable = { name = w20c_style value = flag:w20c_form_principality_raja_rani } }
 		title:d_w20c_palpa = { set_variable = { name = w20c_style value = flag:w20c_form_governorship_governor_governor } }
@@ -1548,7 +1642,7 @@ w20c_succession_start_effect = {
 		title:d_EM_wajiezi = { set_variable = { name = w20c_style value = flag:w20c_form_province_military_governor_military_governor } }
 		title:d_sahaliyan = { set_variable = { name = w20c_style value = flag:w20c_form_penal_colony_military_governor_military_governor } }
 		title:d_LIAO_dongjing = { set_variable = { name = w20c_style value = flag:w20c_form_leased_territory_chief_commander_chief_commander } }
-		title:k_esthonia = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
+		title:d_livonia = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
 		title:d_courland = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
 		title:d_esthonia = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
 		title:k_white_rus = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
@@ -1594,7 +1688,7 @@ w20c_succession_start_effect = {
 		title:d_djolof = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_burba_burba } }
 		title:d_kaniaga = { set_variable = { name = w20c_style value = flag:w20c_form_colony_delegate_delegate } }
 		title:d_futa_jalon = { set_variable = { name = w20c_style value = flag:w20c_form_colony_governor_governor } }
-		title:c_kokoli = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_alfa_alfa } }
+		title:c_kokoli = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_king_queen } }
 		title:d_gyaman = { set_variable = { name = w20c_style value = flag:w20c_form_colony_governor_governor } }
 		title:c_leraba = { set_variable = { name = w20c_style value = flag:w20c_form_chiefdom_chief_chief } }
 		title:d_lower_gurma = { set_variable = { name = w20c_style value = flag:w20c_form_colony_governor_governor } }
@@ -1692,41 +1786,41 @@ w20c_succession_start_effect = {
 		title:d_w20c_somaliland = { set_variable = { name = w20c_style value = flag:w20c_form_colony_royal_commissioner_royal_commissioner } }
 		title:d_w20c_majeerteen = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_boqor_boqorad } }
 		title:d_w20c_obbia = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
-		title:d_thrace = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_thessalonika = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_w20c_monastir = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_rashka = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_w20c_scutari = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_dyrrachion = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_aegean_islands = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
+		title:d_thrace = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_thessalonika = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_w20c_monastir = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_rashka = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_w20c_scutari = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_dyrrachion = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_aegean_islands = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
 		title:d_w20c_samos = { set_variable = { name = w20c_style value = flag:w20c_form_principality_prince_princess } }
-		title:d_ephese = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_opsikion = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_charsianon = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_anatolia = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_paphlagonia = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_cilicia = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:k_syria = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
+		title:d_ephese = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_opsikion = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_charsianon = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_anatolia = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_paphlagonia = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_cilicia = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_aleppo = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
 		title:d_w20c_zor = { set_variable = { name = w20c_style value = flag:w20c_form_sanjak_mutasarrif_mutasarrif } }
-		title:d_damascus = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_lebanon = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
+		title:d_damascus = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_lebanon = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
 		title:d_palestine = { set_variable = { name = w20c_style value = flag:w20c_form_mutasarrifate_mutasarrif_mutasarrif } }
-		title:k_pontus = { set_variable = { name = w20c_style value = flag:w20c_form_command_mushir_mushir } }
-		title:d_w20c_erzerum = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_w20c_van = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_vaspurakan = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_mesopotamia = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_diyarbakr = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_chaldia = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_sebasteia = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:k_mesopotamia = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_kurdistan = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_basra = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
-		title:d_medina = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
+		title:d_w20c_fourth_army = { set_variable = { name = w20c_style value = flag:w20c_form_command_mushir_mushir } }
+		title:d_w20c_erzerum = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_w20c_van = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_vaspurakan = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_mesopotamia = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_diyarbakr = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_chaldia = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_sebasteia = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_baghdad = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_kurdistan = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_basra = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
+		title:d_medina = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
 		title:d_w20c_mecca = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
-		title:k_w20c_yemen = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
+		title:k_w20c_yemen = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
 		title:d_mecca = { set_variable = { name = w20c_style value = flag:w20c_form_sanjak_mutasarrif_mutasarrif } }
-		title:k_africa = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_wali_wali } }
+		title:k_africa = { set_variable = { name = w20c_style value = flag:w20c_form_vilayet_vali_vali } }
 		title:d_fezzan = { set_variable = { name = w20c_style value = flag:w20c_form_sanjak_mutasarrif_mutasarrif } }
 		title:d_cyrenaica = { set_variable = { name = w20c_style value = flag:w20c_form_mutasarrifate_mutasarrif_mutasarrif } }
 		title:d_epirus = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
@@ -1744,14 +1838,14 @@ w20c_succession_start_effect = {
 		title:d_w20c_sumadija = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
 		title:d_vidin = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
 		title:d_bulgaria = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_sjaelland = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_jylland = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
+		title:d_sjaelland = { set_variable = { name = w20c_style value = flag:w20c_form_region_amtmand_amtmand } }
+		title:d_jylland = { set_variable = { name = w20c_style value = flag:w20c_form_region_amtmand_amtmand } }
 		title:d_w20c_faroes = { set_variable = { name = w20c_style value = flag:w20c_form_county_amtmand_amtmand } }
 		title:d_iceland = { set_variable = { name = w20c_style value = flag:w20c_form_dependency_governor_governor } }
-		title:d_bergslagen = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_smaland = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_vastergotland = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_jamtland = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
+		title:d_bergslagen = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
+		title:d_smaland = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
+		title:d_vastergotland = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
+		title:d_jamtland = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
 		title:d_aarjetje = { set_variable = { name = w20c_style value = flag:w20c_form_county_governor_governor } }
 		title:d_skane = { set_variable = { name = w20c_style value = flag:w20c_form_county_governor_governor } }
 		title:d_w20c_gothenburg = { set_variable = { name = w20c_style value = flag:w20c_form_county_governor_governor } }
@@ -1761,8 +1855,8 @@ w20c_succession_start_effect = {
 		title:d_vestlandi = { set_variable = { name = w20c_style value = flag:w20c_form_diocese_diocesan_governor_diocesan_governor } }
 		title:d_trandalog = { set_variable = { name = w20c_style value = flag:w20c_form_diocese_diocesan_governor_diocesan_governor } }
 		title:d_duortnoseatnu = { set_variable = { name = w20c_style value = flag:w20c_form_diocese_diocesan_governor_diocesan_governor } }
-		title:c_bothin = { set_variable = { name = w20c_style value = flag:w20c_form_county_amtmann_amtmann } }
-		title:c_karasjohka = { set_variable = { name = w20c_style value = flag:w20c_form_county_amtmann_amtmann } }
+		title:c_bothin = { set_variable = { name = w20c_style value = flag:w20c_form_county_amtmand_amtmand } }
+		title:c_karasjohka = { set_variable = { name = w20c_style value = flag:w20c_form_county_amtmand_amtmand } }
 		title:d_chengde = { set_variable = { name = w20c_style value = flag:w20c_form_viceroyalty_viceroy_vicereine } }
 		title:k_raole = { set_variable = { name = w20c_style value = flag:w20c_form_banner_command_lieutenant_governor_lieutenant_governor } }
 		title:d_LIAO_zhongjing = { set_variable = { name = w20c_style value = flag:w20c_form_banner_prince_princess } }
@@ -1852,7 +1946,7 @@ w20c_succession_start_effect = {
 		title:d_nankaido = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
 		title:d_north_saikaido = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
 		title:d_ruucuu = { set_variable = { name = w20c_style value = flag:w20c_form_prefecture_governor_governor } }
-		title:d_menas = { set_variable = { name = w20c_style value = flag:w20c_form_prefecture_governor_governor } }
+		title:d_menas = { set_variable = { name = w20c_style value = flag:w20c_form_government_governor_governor } }
 		title:d_liuqiu = { set_variable = { name = w20c_style value = flag:w20c_form_government_general_governor_general_governor_general } }
 		title:d_PHI_ilocana = { set_variable = { name = w20c_style value = flag:w20c_form_military_department_commanding_general_commanding_general } }
 		title:d_PHI_tondo = { set_variable = { name = w20c_style value = flag:w20c_form_military_department_commanding_general_commanding_general } }
@@ -1880,7 +1974,7 @@ w20c_succession_start_effect = {
 		title:c_prea_vihear = { set_variable = { name = w20c_style value = flag:w20c_form_principality_prince_princess } }
 		title:d_w20c_battambang = { set_variable = { name = w20c_style value = flag:w20c_form_monthon_governor_governor } }
 		title:d_angkor_borey = { set_variable = { name = w20c_style value = flag:w20c_form_monthon_commissioner_commissioner } }
-		title:d_w20c_kedah = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
+		title:d_w20c_kedah = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultanah } }
 		title:d_w20c_kelantan = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_raja_rani } }
 		title:d_w20c_jibat_mecha = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
 		title:d_w20c_gojjam = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_king_queen } }
@@ -1916,7 +2010,7 @@ w20c_succession_start_effect = {
 		title:d_w20c_katagum = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
 		title:d_w20c_adamawa = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
 		title:c_diamare = { set_variable = { name = w20c_style value = flag:w20c_form_lamidate_lamido_lamido } }
-		title:d_bornu = { set_variable = { name = w20c_style value = flag:w20c_form_shehudom_shehu_shehu } }
+		title:d_bornu = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_shehu_shehu } }
 		title:d_w20c_nguru = { set_variable = { name = w20c_style value = flag:w20c_form_fief_galadima_galadima } }
 		title:d_w20c_manga = { set_variable = { name = w20c_style value = flag:w20c_form_chiefdoms_chief_chieftess } }
 		title:d_w20c_mandara = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
@@ -1973,30 +2067,84 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = c_BOR_martapura RULE = men }
 		w20c_office = { TITLE = c_BOR_sambas RULE = men }
 		w20c_office = { TITLE = c_IDO_lombok_and_sumbawa RULE = men }
+		w20c_office = { TITLE = c_MAL_pahang RULE = men }
+		w20c_office = { TITLE = c_abkhazia RULE = sent }
 		w20c_office = { TITLE = c_alexandretta RULE = sent }
+		w20c_office = { TITLE = c_aror RULE = men }
 		w20c_office = { TITLE = c_barasuru RULE = men }
+		w20c_office = { TITLE = c_bauchi RULE = men }
+		w20c_office = { TITLE = c_benin RULE = men }
+		w20c_office = { TITLE = c_bhumilka RULE = men }
+		w20c_office = { TITLE = c_bussa RULE = men }
 		w20c_office = { TITLE = c_chitral RULE = men }
 		w20c_office = { TITLE = c_debul RULE = sent }
+		w20c_office = { TITLE = c_dhamalpur RULE = men }
+		w20c_office = { TITLE = c_dhara RULE = men }
 		w20c_office = { TITLE = c_djanet RULE = sent }
+		w20c_office = { TITLE = c_dvaraka RULE = men }
+		w20c_office = { TITLE = c_fika RULE = men }
+		w20c_office = { TITLE = c_godwad RULE = men }
+		w20c_office = { TITLE = c_gonja RULE = men }
+		w20c_office = { TITLE = c_gurgi RULE = men }
 		w20c_office = { TITLE = c_haripunjaya RULE = men }
+		w20c_office = { TITLE = c_hsenwi RULE = men }
+		w20c_office = { TITLE = c_ibadan RULE = sent }
+		w20c_office = { TITLE = c_ife RULE = sent }
+		w20c_office = { TITLE = c_igala RULE = men }
+		w20c_office = { TITLE = c_ilorin RULE = men }
+		w20c_office = { TITLE = c_jharkand RULE = men }
 		w20c_office = { TITLE = c_jilat RULE = men }
 		w20c_office = { TITLE = c_jolof RULE = men }
 		w20c_office = { TITLE = c_julfar RULE = men }
+		w20c_office = { TITLE = c_kagha RULE = men }
+		w20c_office = { TITLE = c_kalanjara RULE = men }
 		w20c_office = { TITLE = c_kamatapur RULE = men }
+		w20c_office = { TITLE = c_kamru RULE = men }
+		w20c_office = { TITLE = c_kano RULE = men }
 		w20c_office = { TITLE = c_karmanta RULE = men }
+		w20c_office = { TITLE = c_katagum RULE = men }
+		w20c_office = { TITLE = c_katsina RULE = men }
+		w20c_office = { TITLE = c_kebbi RULE = men }
 		w20c_office = { TITLE = c_kerak RULE = men }
+		w20c_office = { TITLE = c_khawr RULE = men }
 		w20c_office = { TITLE = c_khijjingakota RULE = men }
 		w20c_office = { TITLE = c_kolhapur RULE = men }
+		w20c_office = { TITLE = c_kota RULE = men }
+		w20c_office = { TITLE = c_kumasi RULE = men }
+		w20c_office = { TITLE = c_kutch RULE = men }
+		w20c_office = { TITLE = c_kwararafa RULE = men }
 		w20c_office = { TITLE = c_leraba RULE = men }
+		w20c_office = { TITLE = c_ludrava RULE = men }
+		w20c_office = { TITLE = c_mamprusi RULE = men }
+		w20c_office = { TITLE = c_mandapika RULE = men }
+		w20c_office = { TITLE = c_mandavyapura RULE = men }
 		w20c_office = { TITLE = c_manipur RULE = men }
+		w20c_office = { TITLE = c_masalit RULE = men }
+		w20c_office = { TITLE = c_medapata RULE = men }
 		w20c_office = { TITLE = c_medina RULE = sent }
 		w20c_office = { TITLE = c_moeng_laem RULE = men }
+		w20c_office = { TITLE = c_mohadavasaka RULE = men }
+		w20c_office = { TITLE = c_mongnai RULE = men }
 		w20c_office = { TITLE = c_nan_asia RULE = men }
 		w20c_office = { TITLE = c_nizwa RULE = sent }
+		w20c_office = { TITLE = c_nupe RULE = men }
 		w20c_office = { TITLE = c_nyaungshwe RULE = men }
+		w20c_office = { TITLE = c_opanda RULE = men }
+		w20c_office = { TITLE = c_oyo RULE = men }
+		w20c_office = { TITLE = c_paro RULE = sent }
 		w20c_office = { TITLE = c_sinjar RULE = men }
+		w20c_office = { TITLE = c_sokoto RULE = men }
+		w20c_office = { TITLE = c_sripatha RULE = men }
+		w20c_office = { TITLE = c_suvarnapura RULE = men }
 		w20c_office = { TITLE = c_turan RULE = men }
+		w20c_office = { TITLE = c_vairata RULE = men }
+		w20c_office = { TITLE = c_valabhi RULE = men }
+		w20c_office = { TITLE = c_vidisa RULE = men }
+		w20c_office = { TITLE = c_vikramapura RULE = men }
+		w20c_office = { TITLE = c_wadi_el-milk RULE = men }
 		w20c_office = { TITLE = c_wagadugu RULE = men }
+		w20c_office = { TITLE = c_yauri RULE = men }
+		w20c_office = { TITLE = c_zaria RULE = men }
 		w20c_office = { TITLE = d_BAL_anwon RULE = sent }
 		w20c_office = { TITLE = d_BAL_moe_su RULE = sent }
 		w20c_office = { TITLE = d_BAL_parhae RULE = sent }
@@ -2012,7 +2160,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_LIAO_dongjing RULE = sent }
 		w20c_office = { TITLE = d_LIAO_zhongjing RULE = sent }
 		w20c_office = { TITLE = d_MAL_langkasuka RULE = men }
-		w20c_office = { TITLE = d_MAL_pahang RULE = men }
+		w20c_office = { TITLE = d_MAL_pahang RULE = sent }
 		w20c_office = { TITLE = d_PHI_butuan RULE = sent }
 		w20c_office = { TITLE = d_PHI_cagayan RULE = sent }
 		w20c_office = { TITLE = d_PHI_ilocana RULE = sent }
@@ -2033,8 +2181,6 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_adrar RULE = sent }
 		w20c_office = { TITLE = d_aegean_islands RULE = sent }
 		w20c_office = { TITLE = d_agder RULE = sent }
-		w20c_office = { TITLE = d_ajmer RULE = men }
-		w20c_office = { TITLE = d_akara_dasarna RULE = men }
 		w20c_office = { TITLE = d_aksum RULE = men }
 		w20c_office = { TITLE = d_al-hasa RULE = sent }
 		w20c_office = { TITLE = d_al-said RULE = sent }
@@ -2046,13 +2192,11 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_altaishan RULE = sent }
 		w20c_office = { TITLE = d_alwa RULE = sent }
 		w20c_office = { TITLE = d_amman RULE = men }
-		w20c_office = { TITLE = d_anartta RULE = men }
 		w20c_office = { TITLE = d_anatolia RULE = sent }
 		w20c_office = { TITLE = d_ancona RULE = sent }
 		w20c_office = { TITLE = d_angkor_borey RULE = sent }
 		w20c_office = { TITLE = d_angria RULE = sent }
 		w20c_office = { TITLE = d_anhalt RULE = sent }
-		w20c_office = { TITLE = d_anupa RULE = men }
 		w20c_office = { TITLE = d_apulia RULE = sent }
 		w20c_office = { TITLE = d_aqtobe RULE = sent }
 		w20c_office = { TITLE = d_aragon RULE = sent }
@@ -2077,21 +2221,18 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_bassa RULE = office }
 		title:d_bassa = { set_variable = { name = w20c_term value = 4 } }
 		title:d_bassa = { set_variable = w20c_again }
-		w20c_candidate = { TITLE = d_bassa WHO = 1300033848 PLACE = 1 }
-		w20c_candidate = { TITLE = d_bassa WHO = 1300033849 PLACE = 2 }
-		w20c_candidate = { TITLE = d_bassa WHO = 1300033850 PLACE = 3 }
-		w20c_candidate = { TITLE = d_bassa WHO = 1300033851 PLACE = 4 }
+		w20c_candidate = { TITLE = d_bassa WHO = 1300033847 PLACE = 1 }
+		w20c_candidate = { TITLE = d_bassa WHO = 1300033848 PLACE = 2 }
+		w20c_candidate = { TITLE = d_bassa WHO = 1300033849 PLACE = 3 }
+		w20c_candidate = { TITLE = d_bassa WHO = 1300033850 PLACE = 4 }
 		w20c_office = { TITLE = d_bazin RULE = sent }
 		w20c_office = { TITLE = d_beja RULE = sent }
 		w20c_office = { TITLE = d_benevento RULE = sent }
-		w20c_office = { TITLE = d_benin RULE = men }
+		w20c_office = { TITLE = d_benin RULE = sent }
 		w20c_office = { TITLE = d_bergslagen RULE = sent }
-		w20c_office = { TITLE = d_bhakkar RULE = men }
 		w20c_office = { TITLE = d_biarmia RULE = sent }
 		w20c_office = { TITLE = d_bihar RULE = sent }
 		w20c_office = { TITLE = d_bohemia RULE = sent }
-		w20c_office = { TITLE = d_borgu RULE = men }
-		w20c_office = { TITLE = d_bornu RULE = men }
 		w20c_office = { TITLE = d_bosna RULE = sent }
 		w20c_office = { TITLE = d_brabant RULE = sent }
 		w20c_office = { TITLE = d_brittany RULE = sent }
@@ -2125,7 +2266,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_cyprus RULE = sent }
 		w20c_office = { TITLE = d_cyrenaica RULE = sent }
 		w20c_office = { TITLE = d_dadhipadra RULE = men }
-		w20c_office = { TITLE = d_dagomba RULE = men }
+		w20c_office = { TITLE = d_dagomba RULE = sent }
 		w20c_office = { TITLE = d_dahlaks RULE = sent }
 		w20c_office = { TITLE = d_dalir RULE = sent }
 		w20c_office = { TITLE = d_dalmatia RULE = sent }
@@ -2201,18 +2342,13 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_hormuz RULE = sent }
 		w20c_office = { TITLE = d_huainan RULE = sent }
 		w20c_office = { TITLE = d_hunan RULE = sent }
-		w20c_office = { TITLE = d_ibadan RULE = sent }
 		w20c_office = { TITLE = d_iceland RULE = men }
-		w20c_office = { TITLE = d_ife RULE = sent }
-		w20c_office = { TITLE = d_igboland RULE = sent }
 		w20c_office = { TITLE = d_isfahan RULE = sent }
 		w20c_office = { TITLE = d_itil RULE = sent }
 		w20c_office = { TITLE = d_jabal_kufs RULE = sent }
 		w20c_office = { TITLE = d_jalmat RULE = sent }
 		w20c_office = { TITLE = d_jamtland RULE = sent }
-		w20c_office = { TITLE = d_jangladesh RULE = men }
 		w20c_office = { TITLE = d_jawf RULE = sent }
-		w20c_office = { TITLE = d_jejakabhukti RULE = men }
 		w20c_office = { TITLE = d_jenne RULE = sent }
 		w20c_office = { TITLE = d_jeonju RULE = sent }
 		w20c_office = { TITLE = d_jerid RULE = sent }
@@ -2225,22 +2361,17 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_jylland RULE = sent }
 		w20c_office = { TITLE = d_kabul RULE = sent }
 		w20c_office = { TITLE = d_kaffa RULE = sent }
-		w20c_office = { TITLE = d_kagha RULE = men }
-		w20c_office = { TITLE = d_kano RULE = men }
 		w20c_office = { TITLE = d_kanyakubja RULE = sent }
 		w20c_office = { TITLE = d_kara_khoja RULE = men }
 		w20c_office = { TITLE = d_karelia RULE = sent }
 		w20c_office = { TITLE = d_kasa RULE = sent }
 		w20c_office = { TITLE = d_kashgar RULE = sent }
-		w20c_office = { TITLE = d_katsina RULE = men }
 		w20c_office = { TITLE = d_kawar RULE = sent }
 		w20c_office = { TITLE = d_kazan RULE = sent }
-		w20c_office = { TITLE = d_kebbi RULE = men }
 		w20c_office = { TITLE = d_kermanshah RULE = sent }
 		w20c_office = { TITLE = d_khasa RULE = sent }
 		w20c_office = { TITLE = d_khorezm RULE = sent }
 		w20c_office = { TITLE = d_khuttal RULE = sent }
-		w20c_office = { TITLE = d_khuzestan RULE = sent }
 		w20c_office = { TITLE = d_kinai RULE = sent }
 		w20c_office = { TITLE = d_kolobrzeg RULE = sent }
 		w20c_office = { TITLE = d_kong RULE = sent }
@@ -2253,20 +2384,18 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_kuizhong RULE = sent }
 		w20c_office = { TITLE = d_kurdistan RULE = sent }
 		w20c_office = { TITLE = d_kuyavia RULE = sent }
-		w20c_office = { TITLE = d_kwararafa RULE = men }
 		w20c_office = { TITLE = d_lahore RULE = sent }
 		w20c_office = { TITLE = d_languedoc RULE = sent }
 		w20c_office = { TITLE = d_lasta RULE = sent }
-		w20c_office = { TITLE = d_lata RULE = men }
 		w20c_office = { TITLE = d_latgalians RULE = sent }
 		w20c_office = { TITLE = d_lausitz RULE = sent }
 		w20c_office = { TITLE = d_lebanon RULE = office }
 		title:d_lebanon = { set_variable = { name = w20c_term value = 3 } }
 		title:d_lebanon = { set_variable = w20c_again }
-		w20c_candidate = { TITLE = d_lebanon WHO = 1300033853 PLACE = 1 }
-		w20c_candidate = { TITLE = d_lebanon WHO = 1300033854 PLACE = 2 }
-		w20c_candidate = { TITLE = d_lebanon WHO = 1300033855 PLACE = 3 }
-		w20c_candidate = { TITLE = d_lebanon WHO = 1300033856 PLACE = 4 }
+		w20c_candidate = { TITLE = d_lebanon WHO = 1300033852 PLACE = 1 }
+		w20c_candidate = { TITLE = d_lebanon WHO = 1300033853 PLACE = 2 }
+		w20c_candidate = { TITLE = d_lebanon WHO = 1300033854 PLACE = 3 }
+		w20c_candidate = { TITLE = d_lebanon WHO = 1300033855 PLACE = 4 }
 		w20c_office = { TITLE = d_lesser_poland RULE = sent }
 		w20c_office = { TITLE = d_liege RULE = sent }
 		w20c_office = { TITLE = d_lilang RULE = sent }
@@ -2280,20 +2409,12 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_lower_lorraine RULE = sent }
 		w20c_office = { TITLE = d_lower_silesia RULE = sent }
 		w20c_office = { TITLE = d_luodian RULE = sent }
-		w20c_office = { TITLE = d_luxembourg RULE = house }
-		w20c_candidate = { TITLE = d_luxembourg WHO = 1300033857 PLACE = 1 }
-		w20c_candidate = { TITLE = d_luxembourg WHO = 1300033858 PLACE = 2 }
-		w20c_candidate = { TITLE = d_luxembourg WHO = 1300033859 PLACE = 3 }
-		w20c_candidate = { TITLE = d_luxembourg WHO = 1300033860 PLACE = 4 }
+		w20c_office = { TITLE = d_luxembourg RULE = any }
 		w20c_office = { TITLE = d_makran RULE = sent }
 		w20c_office = { TITLE = d_makuria RULE = sent }
 		w20c_office = { TITLE = d_mallorca RULE = sent }
-		w20c_office = { TITLE = d_mamprusi RULE = men }
-		w20c_office = { TITLE = d_marrakesh RULE = sent }
-		w20c_office = { TITLE = d_maru RULE = men }
-		w20c_office = { TITLE = d_mathura RULE = men }
+		w20c_office = { TITLE = d_maru RULE = sent }
 		w20c_office = { TITLE = d_mazovia RULE = sent }
-		w20c_office = { TITLE = d_medapata RULE = men }
 		w20c_office = { TITLE = d_medina RULE = sent }
 		w20c_office = { TITLE = d_meissen RULE = sent }
 		w20c_office = { TITLE = d_menas RULE = sent }
@@ -2319,21 +2440,20 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_normandy RULE = sent }
 		w20c_office = { TITLE = d_north_saikaido RULE = sent }
 		w20c_office = { TITLE = d_novgorod RULE = sent }
-		w20c_office = { TITLE = d_nupe RULE = men }
+		w20c_office = { TITLE = d_nupe RULE = sent }
 		w20c_office = { TITLE = d_nyingchi RULE = sent }
 		w20c_office = { TITLE = d_nyitra RULE = sent }
 		w20c_office = { TITLE = d_oltenia RULE = sent }
 		w20c_office = { TITLE = d_oman RULE = house }
-		w20c_candidate = { TITLE = d_oman WHO = 1300033861 PLACE = 1 }
-		w20c_candidate = { TITLE = d_oman WHO = 1300033752 PLACE = 2 }
-		w20c_candidate = { TITLE = d_oman WHO = 1300033862 PLACE = 3 }
+		w20c_candidate = { TITLE = d_oman WHO = 1300033860 PLACE = 1 }
+		w20c_candidate = { TITLE = d_oman WHO = 1300033751 PLACE = 2 }
+		w20c_candidate = { TITLE = d_oman WHO = 1300033861 PLACE = 3 }
 		w20c_office = { TITLE = d_optimatoi RULE = sent }
 		w20c_office = { TITLE = d_orleans RULE = sent }
 		w20c_office = { TITLE = d_osterreich RULE = sent }
 		w20c_office = { TITLE = d_ostfalen RULE = sent }
 		w20c_office = { TITLE = d_ostyaki RULE = sent }
 		w20c_office = { TITLE = d_ovorkhangai RULE = sent }
-		w20c_office = { TITLE = d_oyo RULE = men }
 		w20c_office = { TITLE = d_pagan RULE = sent }
 		w20c_office = { TITLE = d_pamir RULE = men }
 		w20c_office = { TITLE = d_paphlagonia RULE = sent }
@@ -2351,9 +2471,9 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_pomerelia RULE = office }
 		title:d_pomerelia = { set_variable = { name = w20c_term value = 4 } }
 		title:d_pomerelia = { set_variable = w20c_again }
-		w20c_candidate = { TITLE = d_pomerelia WHO = 1300033863 PLACE = 1 }
-		w20c_candidate = { TITLE = d_pomerelia WHO = 1300033864 PLACE = 2 }
-		w20c_candidate = { TITLE = d_pomerelia WHO = 1300033865 PLACE = 3 }
+		w20c_candidate = { TITLE = d_pomerelia WHO = 1300033862 PLACE = 1 }
+		w20c_candidate = { TITLE = d_pomerelia WHO = 1300033863 PLACE = 2 }
+		w20c_candidate = { TITLE = d_pomerelia WHO = 1300033864 PLACE = 3 }
 		w20c_office = { TITLE = d_pommerania RULE = sent }
 		w20c_office = { TITLE = d_porto RULE = sent }
 		w20c_office = { TITLE = d_provence RULE = sent }
@@ -2361,7 +2481,6 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_purang RULE = men }
 		w20c_office = { TITLE = d_qamdo RULE = sent }
 		w20c_office = { TITLE = d_qiongguan RULE = sent }
-		w20c_office = { TITLE = d_ratanpur RULE = men }
 		w20c_office = { TITLE = d_romagna RULE = sent }
 		w20c_office = { TITLE = d_ruucuu RULE = sent }
 		w20c_office = { TITLE = d_sagya RULE = eldest }
@@ -2373,7 +2492,7 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_sanaa RULE = sent }
 		w20c_office = { TITLE = d_sanaag RULE = men }
 		w20c_office = { TITLE = d_sardinia RULE = sent }
-		w20c_office = { TITLE = d_saurashtra RULE = men }
+		w20c_office = { TITLE = d_saurashtra RULE = sent }
 		w20c_office = { TITLE = d_sauvira RULE = sent }
 		w20c_office = { TITLE = d_savalu RULE = sent }
 		w20c_office = { TITLE = d_savo RULE = sent }
@@ -2399,7 +2518,6 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_socotra RULE = men }
 		w20c_office = { TITLE = d_somogy RULE = sent }
 		w20c_office = { TITLE = d_steyermark RULE = sent }
-		w20c_office = { TITLE = d_stravani RULE = men }
 		w20c_office = { TITLE = d_strymon RULE = sent }
 		w20c_office = { TITLE = d_sudovia RULE = sent }
 		w20c_office = { TITLE = d_sukhothai RULE = sent }
@@ -2448,8 +2566,8 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_armenia RULE = sent }
 		w20c_office = { TITLE = d_w20c_asahan RULE = men }
 		w20c_office = { TITLE = d_w20c_asir RULE = house }
-		w20c_candidate = { TITLE = d_w20c_asir WHO = 1300033866 PLACE = 1 }
-		w20c_candidate = { TITLE = d_w20c_asir WHO = 1300033867 PLACE = 2 }
+		w20c_candidate = { TITLE = d_w20c_asir WHO = 1300033865 PLACE = 1 }
+		w20c_candidate = { TITLE = d_w20c_asir WHO = 1300033866 PLACE = 2 }
 		w20c_office = { TITLE = d_w20c_atlas_marches RULE = sent }
 		w20c_office = { TITLE = d_w20c_baden RULE = sent }
 		w20c_office = { TITLE = d_w20c_bakhtiari RULE = sent }
@@ -2457,9 +2575,9 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_bav_palatinate RULE = sent }
 		w20c_office = { TITLE = d_w20c_belgian_limburg RULE = sent }
 		w20c_office = { TITLE = d_w20c_belgian_luxembourg RULE = sent }
-		w20c_office = { TITLE = d_w20c_bhavnagar RULE = men }
 		w20c_office = { TITLE = d_w20c_campania RULE = sent }
 		w20c_office = { TITLE = d_w20c_central_greece RULE = sent }
+		w20c_office = { TITLE = d_w20c_central_india RULE = sent }
 		w20c_office = { TITLE = d_w20c_chinkangshan RULE = sent }
 		w20c_office = { TITLE = d_w20c_dahomey RULE = sent }
 		w20c_office = { TITLE = d_w20c_deli RULE = men }
@@ -2470,37 +2588,29 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_erzerum RULE = sent }
 		w20c_office = { TITLE = d_w20c_faroes RULE = sent }
 		w20c_office = { TITLE = d_w20c_fowling RULE = sent }
-		w20c_office = { TITLE = d_w20c_georgia RULE = sent }
 		w20c_office = { TITLE = d_w20c_gothenburg RULE = sent }
 		w20c_office = { TITLE = d_w20c_great_plain RULE = sent }
 		w20c_office = { TITLE = d_w20c_groningen RULE = sent }
-		w20c_office = { TITLE = d_w20c_gwalior RULE = men }
-		w20c_office = { TITLE = d_w20c_gwandu RULE = men }
 		w20c_office = { TITLE = d_w20c_hail RULE = sent }
 		w20c_office = { TITLE = d_w20c_hainaut RULE = sent }
 		w20c_office = { TITLE = d_w20c_hamburg RULE = sent }
 		w20c_office = { TITLE = d_w20c_hanover RULE = sent }
-		w20c_office = { TITLE = d_w20c_igala RULE = men }
 		w20c_office = { TITLE = d_w20c_jimma RULE = men }
 		w20c_office = { TITLE = d_w20c_johor RULE = men }
-		w20c_office = { TITLE = d_w20c_kababish RULE = men }
 		w20c_office = { TITLE = d_w20c_kaffa RULE = sent }
 		w20c_office = { TITLE = d_w20c_karbala RULE = sent }
 		w20c_office = { TITLE = d_w20c_karelia RULE = sent }
 		w20c_office = { TITLE = d_w20c_kaski RULE = eldest }
-		w20c_office = { TITLE = d_w20c_katagum RULE = men }
 		w20c_office = { TITLE = d_w20c_kelantan RULE = men }
 		w20c_office = { TITLE = d_w20c_khamseh RULE = sent }
 		w20c_office = { TITLE = d_w20c_khamseh_tribes RULE = sent }
 		w20c_office = { TITLE = d_w20c_kielce RULE = sent }
 		w20c_office = { TITLE = d_w20c_kirkuk RULE = sent }
 		w20c_office = { TITLE = d_w20c_korat RULE = sent }
-		w20c_office = { TITLE = d_w20c_kotah RULE = men }
 		w20c_office = { TITLE = d_w20c_kuhgiluyeh RULE = men }
-		w20c_office = { TITLE = d_w20c_kumasi RULE = men }
 		w20c_office = { TITLE = d_w20c_kuwait RULE = house }
-		w20c_candidate = { TITLE = d_w20c_kuwait WHO = 1300033757 PLACE = 1 }
-		w20c_candidate = { TITLE = d_w20c_kuwait WHO = 1300033868 PLACE = 2 }
+		w20c_candidate = { TITLE = d_w20c_kuwait WHO = 1300033756 PLACE = 1 }
+		w20c_candidate = { TITLE = d_w20c_kuwait WHO = 1300033867 PLACE = 2 }
 		w20c_office = { TITLE = d_w20c_labrang RULE = sent }
 		w20c_office = { TITLE = d_w20c_latgale RULE = sent }
 		w20c_office = { TITLE = d_w20c_lippe RULE = sent }
@@ -2514,23 +2624,16 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_marrakesh RULE = sent }
 		w20c_office = { TITLE = d_w20c_memel RULE = sent }
 		w20c_office = { TITLE = d_w20c_mikkeli RULE = sent }
-		w20c_office = { TITLE = d_w20c_morvi RULE = men }
 		w20c_office = { TITLE = d_w20c_muntafiq RULE = sent }
-		w20c_office = { TITLE = d_w20c_muri RULE = men }
 		w20c_office = { TITLE = d_w20c_nakhon_sawan RULE = sent }
 		w20c_office = { TITLE = d_w20c_nakhon_si_thammarat RULE = sent }
 		w20c_office = { TITLE = d_w20c_namur RULE = sent }
-		w20c_office = { TITLE = d_w20c_nawanagar RULE = men }
 		w20c_office = { TITLE = d_w20c_neuchatel RULE = sent }
 		w20c_office = { TITLE = d_w20c_north_brabant RULE = sent }
 		w20c_office = { TITLE = d_w20c_northern_ireland RULE = sent }
-		w20c_office = { TITLE = d_w20c_northern_nigeria RULE = sent }
-		w20c_office = { TITLE = d_w20c_northern_territories RULE = sent }
-		w20c_office = { TITLE = d_w20c_nupe RULE = men }
 		w20c_office = { TITLE = d_w20c_nwfp RULE = sent }
 		w20c_office = { TITLE = d_w20c_oldenburg RULE = sent }
 		w20c_office = { TITLE = d_w20c_overijssel RULE = sent }
-		w20c_office = { TITLE = d_w20c_oyo RULE = men }
 		w20c_office = { TITLE = d_w20c_palestine_south RULE = sent }
 		w20c_office = { TITLE = d_w20c_palpa RULE = sent }
 		w20c_office = { TITLE = d_w20c_patani RULE = sent }
@@ -2546,18 +2649,18 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_qain RULE = men }
 		w20c_office = { TITLE = d_w20c_qasim RULE = sent }
 		w20c_office = { TITLE = d_w20c_qatar RULE = house }
-		w20c_candidate = { TITLE = d_w20c_qatar WHO = 1300033869 PLACE = 1 }
-		w20c_candidate = { TITLE = d_w20c_qatar WHO = 1300033870 PLACE = 2 }
-		w20c_candidate = { TITLE = d_w20c_qatar WHO = 1300033759 PLACE = 3 }
+		w20c_candidate = { TITLE = d_w20c_qatar WHO = 1300033868 PLACE = 1 }
+		w20c_candidate = { TITLE = d_w20c_qatar WHO = 1300033869 PLACE = 2 }
+		w20c_candidate = { TITLE = d_w20c_qatar WHO = 1300033758 PLACE = 3 }
 		w20c_office = { TITLE = d_w20c_qazvin RULE = sent }
 		w20c_office = { TITLE = d_w20c_qom_kashan RULE = sent }
 		w20c_office = { TITLE = d_w20c_quaiti RULE = men }
 		w20c_office = { TITLE = d_w20c_saar RULE = office }
 		title:d_w20c_saar = { set_variable = { name = w20c_term value = 1 } }
-		w20c_candidate = { TITLE = d_w20c_saar WHO = 1300033871 PLACE = 1 }
-		w20c_candidate = { TITLE = d_w20c_saar WHO = 1300033872 PLACE = 2 }
-		w20c_candidate = { TITLE = d_w20c_saar WHO = 1300033873 PLACE = 3 }
-		w20c_candidate = { TITLE = d_w20c_saar WHO = 1300033874 PLACE = 4 }
+		w20c_candidate = { TITLE = d_w20c_saar WHO = 1300033870 PLACE = 1 }
+		w20c_candidate = { TITLE = d_w20c_saar WHO = 1300033871 PLACE = 2 }
+		w20c_candidate = { TITLE = d_w20c_saar WHO = 1300033872 PLACE = 3 }
+		w20c_candidate = { TITLE = d_w20c_saar WHO = 1300033873 PLACE = 4 }
 		w20c_office = { TITLE = d_w20c_sada RULE = sent }
 		w20c_office = { TITLE = d_w20c_salzburg RULE = sent }
 		w20c_office = { TITLE = d_w20c_schleswig_holstein RULE = sent }
@@ -2565,8 +2668,6 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_semnan RULE = sent }
 		w20c_office = { TITLE = d_w20c_shantung_railway RULE = sent }
 		w20c_office = { TITLE = d_w20c_silingol RULE = sent }
-		w20c_office = { TITLE = d_w20c_sirohi RULE = men }
-		w20c_office = { TITLE = d_w20c_sokoto RULE = men }
 		w20c_office = { TITLE = d_w20c_south_chungchong RULE = sent }
 		w20c_office = { TITLE = d_w20c_southern_nejd RULE = sent }
 		w20c_office = { TITLE = d_w20c_st_gallen RULE = sent }
@@ -2583,9 +2684,9 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_travancore RULE = eldest }
 		w20c_office = { TITLE = d_w20c_tromso RULE = sent }
 		w20c_office = { TITLE = d_w20c_trucial RULE = house }
-		w20c_candidate = { TITLE = d_w20c_trucial WHO = 1300033875 PLACE = 1 }
-		w20c_candidate = { TITLE = d_w20c_trucial WHO = 1300033876 PLACE = 2 }
-		w20c_candidate = { TITLE = d_w20c_trucial WHO = 1300033877 PLACE = 3 }
+		w20c_candidate = { TITLE = d_w20c_trucial WHO = 1300033874 PLACE = 1 }
+		w20c_candidate = { TITLE = d_w20c_trucial WHO = 1300033875 PLACE = 2 }
+		w20c_candidate = { TITLE = d_w20c_trucial WHO = 1300033876 PLACE = 3 }
 		w20c_office = { TITLE = d_w20c_turkish_thrace RULE = sent }
 		w20c_office = { TITLE = d_w20c_turku RULE = sent }
 		w20c_office = { TITLE = d_w20c_ubangi_shari RULE = sent }
@@ -2599,7 +2700,6 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_w20c_westphalia RULE = sent }
 		w20c_office = { TITLE = d_w20c_white_nile RULE = sent }
 		w20c_office = { TITLE = d_w20c_yogyakarta RULE = men }
-		w20c_office = { TITLE = d_w20c_zaria RULE = men }
 		w20c_office = { TITLE = d_w20c_zurich RULE = sent }
 		w20c_office = { TITLE = d_wadai RULE = sent }
 		w20c_office = { TITLE = d_wagadugu RULE = sent }
@@ -2607,7 +2707,6 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = d_warangal RULE = men }
 		w20c_office = { TITLE = d_wasit RULE = sent }
 		w20c_office = { TITLE = d_west_ajuraan RULE = men }
-		w20c_office = { TITLE = d_west_darfur RULE = men }
 		w20c_office = { TITLE = d_west_franconia RULE = sent }
 		w20c_office = { TITLE = d_west_sanindo RULE = sent }
 		w20c_office = { TITLE = d_westfalen RULE = sent }
@@ -2636,29 +2735,29 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = e_abyssinia RULE = house }
 		w20c_candidate = { TITLE = e_abyssinia WHO = 1300000377 PLACE = 1 }
 		w20c_candidate = { TITLE = e_abyssinia WHO = 1300032269 PLACE = 2 }
-		w20c_candidate = { TITLE = e_abyssinia WHO = 1300033878 PLACE = 3 }
+		w20c_candidate = { TITLE = e_abyssinia WHO = 1300033877 PLACE = 3 }
 		w20c_candidate = { TITLE = e_abyssinia WHO = 1300032181 PLACE = 4 }
 		w20c_office = { TITLE = e_france RULE = office }
 		title:e_france = { set_variable = { name = w20c_term value = 7 } }
 		w20c_candidate = { TITLE = e_france WHO = 1300032210 PLACE = 1 }
 		w20c_candidate = { TITLE = e_france WHO = 1300000218 PLACE = 2 }
-		w20c_candidate = { TITLE = e_france WHO = 1300033879 PLACE = 3 }
-		w20c_candidate = { TITLE = e_france WHO = 1300033880 PLACE = 4 }
+		w20c_candidate = { TITLE = e_france WHO = 1300033878 PLACE = 3 }
+		w20c_candidate = { TITLE = e_france WHO = 1300033879 PLACE = 4 }
 		w20c_office = { TITLE = e_germany RULE = office }
 		title:e_germany = { set_variable = { name = w20c_term value = 7 } }
 		title:e_germany = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = e_germany WHO = 1300032087 PLACE = 1 }
 		w20c_candidate = { TITLE = e_germany WHO = 1300000250 PLACE = 2 }
-		w20c_candidate = { TITLE = e_germany WHO = 1300033881 PLACE = 3 }
-		w20c_candidate = { TITLE = e_germany WHO = 1300000347 PLACE = 4 }
+		w20c_candidate = { TITLE = e_germany WHO = 1300033880 PLACE = 3 }
+		w20c_candidate = { TITLE = e_germany WHO = 1300033241 PLACE = 4 }
 		w20c_office = { TITLE = e_italy RULE = men }
 		w20c_office = { TITLE = e_japan RULE = men }
 		w20c_office = { TITLE = e_mongolia RULE = office }
 		title:e_mongolia = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = e_mongolia WHO = 1300032307 PLACE = 1 }
-		w20c_candidate = { TITLE = e_mongolia WHO = 1300033885 PLACE = 2 }
-		w20c_candidate = { TITLE = e_mongolia WHO = 1300033886 PLACE = 3 }
-		w20c_candidate = { TITLE = e_mongolia WHO = 1300033887 PLACE = 4 }
+		w20c_candidate = { TITLE = e_mongolia WHO = 1300033884 PLACE = 2 }
+		w20c_candidate = { TITLE = e_mongolia WHO = 1300033885 PLACE = 3 }
+		w20c_candidate = { TITLE = e_mongolia WHO = 1300033886 PLACE = 4 }
 		w20c_office = { TITLE = e_nusantara RULE = any }
 		w20c_office = { TITLE = e_persia RULE = men }
 		w20c_office = { TITLE = e_russia RULE = office }
@@ -2666,43 +2765,43 @@ w20c_succession_start_effect = {
 		w20c_candidate = { TITLE = e_russia WHO = 1300000295 PLACE = 1 }
 		w20c_candidate = { TITLE = e_russia WHO = 1300032151 PLACE = 2 }
 		w20c_candidate = { TITLE = e_russia WHO = 1300032149 PLACE = 3 }
-		w20c_candidate = { TITLE = e_russia WHO = 1300033361 PLACE = 4 }
+		w20c_candidate = { TITLE = e_russia WHO = 1300033360 PLACE = 4 }
 		w20c_office = { TITLE = e_spain RULE = any }
 		w20c_office = { TITLE = e_tibet RULE = reborn }
 		w20c_office = { TITLE = h_china RULE = office }
 		title:h_china = { set_variable = w20c_again }
-		w20c_candidate = { TITLE = h_china WHO = 1300033891 PLACE = 1 }
+		w20c_candidate = { TITLE = h_china WHO = 1300033890 PLACE = 1 }
 		w20c_candidate = { TITLE = h_china WHO = 1300000390 PLACE = 2 }
 		w20c_candidate = { TITLE = h_china WHO = 1300000277 PLACE = 3 }
 		w20c_candidate = { TITLE = h_china WHO = 1300000379 PLACE = 4 }
 		w20c_office = { TITLE = k_adal RULE = sent }
 		w20c_office = { TITLE = k_akan RULE = sent }
 		w20c_office = { TITLE = k_albania RULE = house }
-		w20c_candidate = { TITLE = k_albania WHO = 1300033892 PLACE = 1 }
-		w20c_candidate = { TITLE = k_albania WHO = 1300033893 PLACE = 2 }
+		w20c_candidate = { TITLE = k_albania WHO = 1300033891 PLACE = 1 }
+		w20c_candidate = { TITLE = k_albania WHO = 1300033892 PLACE = 2 }
 		w20c_office = { TITLE = k_anatolia RULE = office }
 		title:k_anatolia = { set_variable = { name = w20c_term value = 4 } }
 		title:k_anatolia = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_anatolia WHO = 1300032144 PLACE = 1 }
 		w20c_candidate = { TITLE = k_anatolia WHO = 1300032145 PLACE = 2 }
-		w20c_candidate = { TITLE = k_anatolia WHO = 1300033894 PLACE = 3 }
-		w20c_candidate = { TITLE = k_anatolia WHO = 1300033895 PLACE = 4 }
+		w20c_candidate = { TITLE = k_anatolia WHO = 1300033893 PLACE = 3 }
+		w20c_candidate = { TITLE = k_anatolia WHO = 1300033894 PLACE = 4 }
 		w20c_office = { TITLE = k_arabia RULE = house }
 		w20c_candidate = { TITLE = k_arabia WHO = 1300032251 PLACE = 1 }
 		w20c_candidate = { TITLE = k_arabia WHO = 1300032252 PLACE = 2 }
-		w20c_candidate = { TITLE = k_arabia WHO = 1300033896 PLACE = 3 }
-		w20c_candidate = { TITLE = k_arabia WHO = 1300033897 PLACE = 4 }
+		w20c_candidate = { TITLE = k_arabia WHO = 1300033895 PLACE = 3 }
+		w20c_candidate = { TITLE = k_arabia WHO = 1300033896 PLACE = 4 }
 		w20c_office = { TITLE = k_austria RULE = office }
 		title:k_austria = { set_variable = { name = w20c_term value = 4 } }
 		title:k_austria = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_austria WHO = 1300032098 PLACE = 1 }
-		w20c_candidate = { TITLE = k_austria WHO = 1300033898 PLACE = 2 }
+		w20c_candidate = { TITLE = k_austria WHO = 1300033897 PLACE = 2 }
 		w20c_candidate = { TITLE = k_austria WHO = 1300000281 PLACE = 3 }
 		w20c_office = { TITLE = k_bavaria RULE = office }
 		title:k_bavaria = { set_variable = w20c_again }
-		w20c_candidate = { TITLE = k_bavaria WHO = 1300033899 PLACE = 1 }
-		w20c_candidate = { TITLE = k_bavaria WHO = 1300033900 PLACE = 2 }
-		w20c_candidate = { TITLE = k_bavaria WHO = 1300033901 PLACE = 3 }
+		w20c_candidate = { TITLE = k_bavaria WHO = 1300033898 PLACE = 1 }
+		w20c_candidate = { TITLE = k_bavaria WHO = 1300033899 PLACE = 2 }
+		w20c_candidate = { TITLE = k_bavaria WHO = 1300033900 PLACE = 3 }
 		w20c_office = { TITLE = k_bengal RULE = sent }
 		w20c_office = { TITLE = k_bjarmaland RULE = sent }
 		w20c_office = { TITLE = k_bohemia RULE = office }
@@ -2710,18 +2809,18 @@ w20c_succession_start_effect = {
 		title:k_bohemia = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_bohemia WHO = 1300000243 PLACE = 1 }
 		w20c_candidate = { TITLE = k_bohemia WHO = 1300000217 PLACE = 2 }
-		w20c_candidate = { TITLE = k_bohemia WHO = 1300033902 PLACE = 3 }
+		w20c_candidate = { TITLE = k_bohemia WHO = 1300033901 PLACE = 3 }
 		w20c_candidate = { TITLE = k_bohemia WHO = 1300032028 PLACE = 4 }
 		w20c_office = { TITLE = k_brunei RULE = house }
-		w20c_candidate = { TITLE = k_brunei WHO = 1300033903 PLACE = 1 }
-		w20c_candidate = { TITLE = k_brunei WHO = 1300033904 PLACE = 2 }
+		w20c_candidate = { TITLE = k_brunei WHO = 1300033902 PLACE = 1 }
+		w20c_candidate = { TITLE = k_brunei WHO = 1300033903 PLACE = 2 }
 		w20c_office = { TITLE = k_bulgaria RULE = men }
 		w20c_office = { TITLE = k_caucasus RULE = sent }
 		w20c_office = { TITLE = k_chenla RULE = house }
-		w20c_candidate = { TITLE = k_chenla WHO = 1300033905 PLACE = 1 }
-		w20c_candidate = { TITLE = k_chenla WHO = 1300033907 PLACE = 2 }
-		w20c_candidate = { TITLE = k_chenla WHO = 1300033906 PLACE = 3 }
-		w20c_candidate = { TITLE = k_chenla WHO = 1300033908 PLACE = 4 }
+		w20c_candidate = { TITLE = k_chenla WHO = 1300033904 PLACE = 1 }
+		w20c_candidate = { TITLE = k_chenla WHO = 1300033906 PLACE = 2 }
+		w20c_candidate = { TITLE = k_chenla WHO = 1300033905 PLACE = 3 }
+		w20c_candidate = { TITLE = k_chenla WHO = 1300033907 PLACE = 4 }
 		w20c_office = { TITLE = k_cuman RULE = sent }
 		w20c_office = { TITLE = k_dacia RULE = house }
 		w20c_candidate = { TITLE = k_dacia WHO = 1300000356 PLACE = 1 }
@@ -2732,85 +2831,83 @@ w20c_succession_start_effect = {
 		w20c_office = { TITLE = k_esthonia RULE = office }
 		title:k_esthonia.holder = { add_character_flag = w20c_retires }
 		title:k_esthonia = { set_variable = w20c_again }
-		w20c_candidate = { TITLE = k_esthonia WHO = 1300033909 PLACE = 1 }
+		w20c_candidate = { TITLE = k_esthonia WHO = 1300033908 PLACE = 1 }
 		w20c_candidate = { TITLE = k_esthonia WHO = 1300032124 PLACE = 2 }
-		w20c_candidate = { TITLE = k_esthonia WHO = 1300033910 PLACE = 3 }
-		w20c_candidate = { TITLE = k_esthonia WHO = 1300033911 PLACE = 4 }
+		w20c_candidate = { TITLE = k_esthonia WHO = 1300033909 PLACE = 3 }
+		w20c_candidate = { TITLE = k_esthonia WHO = 1300033910 PLACE = 4 }
 		w20c_office = { TITLE = k_finland RULE = office }
 		title:k_finland = { set_variable = { name = w20c_term value = 6 } }
 		title:k_finland.holder = { add_character_flag = w20c_retires }
 		title:k_finland = { set_variable = w20c_again }
-		w20c_candidate = { TITLE = k_finland WHO = 1300033912 PLACE = 1 }
-		w20c_candidate = { TITLE = k_finland WHO = 1300033913 PLACE = 2 }
-		w20c_candidate = { TITLE = k_finland WHO = 1300033914 PLACE = 3 }
-		w20c_candidate = { TITLE = k_finland WHO = 1300033915 PLACE = 4 }
+		w20c_candidate = { TITLE = k_finland WHO = 1300033911 PLACE = 1 }
+		w20c_candidate = { TITLE = k_finland WHO = 1300033912 PLACE = 2 }
+		w20c_candidate = { TITLE = k_finland WHO = 1300033913 PLACE = 3 }
+		w20c_candidate = { TITLE = k_finland WHO = 1300033914 PLACE = 4 }
 		w20c_office = { TITLE = k_fujian RULE = sent }
 		w20c_office = { TITLE = k_georgia RULE = sent }
 		w20c_office = { TITLE = k_ghana RULE = sent }
 		w20c_office = { TITLE = k_goguryeo RULE = sent }
 		w20c_office = { TITLE = k_guannei RULE = sent }
-		w20c_office = { TITLE = k_gujarat RULE = sent }
 		w20c_office = { TITLE = k_hedong RULE = sent }
 		w20c_office = { TITLE = k_hellas RULE = office }
 		title:k_hellas = { set_variable = { name = w20c_term value = 5 } }
 		title:k_hellas = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_hellas WHO = 1300000210 PLACE = 1 }
 		w20c_candidate = { TITLE = k_hellas WHO = 1300000245 PLACE = 2 }
-		w20c_candidate = { TITLE = k_hellas WHO = 1300033916 PLACE = 3 }
-		w20c_candidate = { TITLE = k_hellas WHO = 1300033917 PLACE = 4 }
+		w20c_candidate = { TITLE = k_hellas WHO = 1300033915 PLACE = 3 }
+		w20c_candidate = { TITLE = k_hellas WHO = 1300033916 PLACE = 4 }
 		w20c_office = { TITLE = k_himalaya RULE = men }
 		w20c_office = { TITLE = k_hujung_medini RULE = sent }
 		w20c_office = { TITLE = k_hungary RULE = office }
 		title:k_hungary = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_hungary WHO = 1300000657 PLACE = 1 }
-		w20c_candidate = { TITLE = k_hungary WHO = 1300033921 PLACE = 2 }
+		w20c_candidate = { TITLE = k_hungary WHO = 1300033920 PLACE = 2 }
 		w20c_candidate = { TITLE = k_hungary WHO = 1300000282 PLACE = 3 }
-		w20c_candidate = { TITLE = k_hungary WHO = 1300033922 PLACE = 4 }
+		w20c_candidate = { TITLE = k_hungary WHO = 1300033921 PLACE = 4 }
 		w20c_office = { TITLE = k_igbo-benue RULE = sent }
 		w20c_office = { TITLE = k_jerusalem RULE = office }
-		w20c_candidate = { TITLE = k_jerusalem WHO = 1300033923 PLACE = 1 }
-		w20c_candidate = { TITLE = k_jerusalem WHO = 1300033924 PLACE = 2 }
-		w20c_candidate = { TITLE = k_jerusalem WHO = 1300033925 PLACE = 3 }
-		w20c_candidate = { TITLE = k_jerusalem WHO = 1300033926 PLACE = 4 }
+		w20c_candidate = { TITLE = k_jerusalem WHO = 1300033922 PLACE = 1 }
+		w20c_candidate = { TITLE = k_jerusalem WHO = 1300033923 PLACE = 2 }
+		w20c_candidate = { TITLE = k_jerusalem WHO = 1300033924 PLACE = 3 }
+		w20c_candidate = { TITLE = k_jerusalem WHO = 1300033925 PLACE = 4 }
 		w20c_office = { TITLE = k_kabulistan RULE = men }
 		w20c_office = { TITLE = k_karnata RULE = house }
-		w20c_candidate = { TITLE = k_karnata WHO = 1300033819 PLACE = 1 }
-		w20c_candidate = { TITLE = k_karnata WHO = 1300033928 PLACE = 2 }
+		w20c_candidate = { TITLE = k_karnata WHO = 1300033818 PLACE = 1 }
+		w20c_candidate = { TITLE = k_karnata WHO = 1300033927 PLACE = 2 }
 		w20c_office = { TITLE = k_kashmir RULE = house }
-		w20c_candidate = { TITLE = k_kashmir WHO = 1300033929 PLACE = 1 }
+		w20c_candidate = { TITLE = k_kashmir WHO = 1300033928 PLACE = 1 }
 		w20c_office = { TITLE = k_kham RULE = sent }
 		w20c_office = { TITLE = k_khorasan RULE = sent }
 		w20c_office = { TITLE = k_khotan RULE = sent }
 		w20c_office = { TITLE = k_lanka RULE = sent }
 		w20c_office = { TITLE = k_lhomon RULE = house }
-		w20c_candidate = { TITLE = k_lhomon WHO = 1300033930 PLACE = 1 }
-		w20c_candidate = { TITLE = k_lhomon WHO = 1300033822 PLACE = 2 }
+		w20c_candidate = { TITLE = k_lhomon WHO = 1300033929 PLACE = 1 }
+		w20c_candidate = { TITLE = k_lhomon WHO = 1300033821 PLACE = 2 }
 		w20c_office = { TITLE = k_lingnan RULE = sent }
 		w20c_office = { TITLE = k_lingxi RULE = sent }
 		w20c_office = { TITLE = k_lithuania RULE = office }
 		title:k_lithuania = { set_variable = { name = w20c_term value = 7 } }
 		title:k_lithuania = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_lithuania WHO = 1300000221 PLACE = 1 }
-		w20c_candidate = { TITLE = k_lithuania WHO = 1300033931 PLACE = 2 }
-		w20c_candidate = { TITLE = k_lithuania WHO = 1300033388 PLACE = 3 }
+		w20c_candidate = { TITLE = k_lithuania WHO = 1300033930 PLACE = 2 }
+		w20c_candidate = { TITLE = k_lithuania WHO = 1300033387 PLACE = 3 }
 		w20c_office = { TITLE = k_livonia RULE = office }
 		title:k_livonia = { set_variable = { name = w20c_term value = 3 } }
 		title:k_livonia.holder = { add_character_flag = w20c_retires }
 		title:k_livonia = { set_variable = w20c_again }
-		w20c_candidate = { TITLE = k_livonia WHO = 1300033932 PLACE = 1 }
-		w20c_candidate = { TITLE = k_livonia WHO = 1300033933 PLACE = 2 }
+		w20c_candidate = { TITLE = k_livonia WHO = 1300033931 PLACE = 1 }
+		w20c_candidate = { TITLE = k_livonia WHO = 1300033932 PLACE = 2 }
 		w20c_candidate = { TITLE = k_livonia WHO = 1300032125 PLACE = 3 }
 		w20c_office = { TITLE = k_lotharingia RULE = men }
 		w20c_office = { TITLE = k_lusung RULE = office }
-		w20c_candidate = { TITLE = k_lusung WHO = 1300033935 PLACE = 1 }
-		w20c_candidate = { TITLE = k_lusung WHO = 1300033936 PLACE = 2 }
-		w20c_candidate = { TITLE = k_lusung WHO = 1300033937 PLACE = 3 }
-		w20c_candidate = { TITLE = k_lusung WHO = 1300033938 PLACE = 4 }
+		w20c_candidate = { TITLE = k_lusung WHO = 1300033934 PLACE = 1 }
+		w20c_candidate = { TITLE = k_lusung WHO = 1300033935 PLACE = 2 }
+		w20c_candidate = { TITLE = k_lusung WHO = 1300033936 PLACE = 3 }
+		w20c_candidate = { TITLE = k_lusung WHO = 1300033937 PLACE = 4 }
 		w20c_office = { TITLE = k_maghreb RULE = house }
-		w20c_candidate = { TITLE = k_maghreb WHO = 1300033939 PLACE = 1 }
-		w20c_candidate = { TITLE = k_maghreb WHO = 1300033940 PLACE = 2 }
+		w20c_candidate = { TITLE = k_maghreb WHO = 1300033938 PLACE = 1 }
+		w20c_candidate = { TITLE = k_maghreb WHO = 1300033939 PLACE = 2 }
 		w20c_office = { TITLE = k_malayadvipa RULE = sent }
-		w20c_office = { TITLE = k_malwa RULE = sent }
 		w20c_office = { TITLE = k_mesopotamia RULE = men }
 		w20c_office = { TITLE = k_mordvinia RULE = sent }
 		w20c_office = { TITLE = k_norway RULE = men }
@@ -2822,9 +2919,9 @@ w20c_succession_start_effect = {
 		title:k_poland = { set_variable = { name = w20c_term value = 7 } }
 		title:k_poland = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_poland WHO = 1300000119 PLACE = 1 }
-		w20c_candidate = { TITLE = k_poland WHO = 1300033943 PLACE = 2 }
+		w20c_candidate = { TITLE = k_poland WHO = 1300033942 PLACE = 2 }
 		w20c_candidate = { TITLE = k_poland WHO = 1300032126 PLACE = 3 }
-		w20c_candidate = { TITLE = k_poland WHO = 1300033293 PLACE = 4 }
+		w20c_candidate = { TITLE = k_poland WHO = 1300033292 PLACE = 4 }
 		w20c_office = { TITLE = k_pomerania RULE = sent }
 		w20c_office = { TITLE = k_pontic_steppe RULE = sent }
 		w20c_office = { TITLE = k_portugal RULE = office }
@@ -2832,55 +2929,55 @@ w20c_succession_start_effect = {
 		title:k_portugal = { set_variable = w20c_again }
 		w20c_candidate = { TITLE = k_portugal WHO = 1300032114 PLACE = 1 }
 		w20c_candidate = { TITLE = k_portugal WHO = 1300000297 PLACE = 2 }
-		w20c_candidate = { TITLE = k_portugal WHO = 1300033944 PLACE = 3 }
-		w20c_candidate = { TITLE = k_portugal WHO = 1300033945 PLACE = 4 }
-		w20c_office = { TITLE = k_rajputana RULE = sent }
+		w20c_candidate = { TITLE = k_portugal WHO = 1300033943 PLACE = 3 }
+		w20c_candidate = { TITLE = k_portugal WHO = 1300033944 PLACE = 4 }
 		w20c_office = { TITLE = k_sao RULE = sent }
 		w20c_office = { TITLE = k_serbia RULE = men }
 		w20c_office = { TITLE = k_shiwei RULE = sent }
 		w20c_office = { TITLE = k_siam RULE = men }
 		w20c_office = { TITLE = k_swabia RULE = office }
 		title:k_swabia = { set_variable = w20c_again }
-		w20c_candidate = { TITLE = k_swabia WHO = 1300033950 PLACE = 1 }
-		w20c_candidate = { TITLE = k_swabia WHO = 1300033951 PLACE = 2 }
-		w20c_candidate = { TITLE = k_swabia WHO = 1300033952 PLACE = 3 }
-		w20c_candidate = { TITLE = k_swabia WHO = 1300033953 PLACE = 4 }
+		w20c_candidate = { TITLE = k_swabia WHO = 1300033949 PLACE = 1 }
+		w20c_candidate = { TITLE = k_swabia WHO = 1300033950 PLACE = 2 }
+		w20c_candidate = { TITLE = k_swabia WHO = 1300033951 PLACE = 3 }
+		w20c_candidate = { TITLE = k_swabia WHO = 1300033952 PLACE = 4 }
 		w20c_office = { TITLE = k_sweden RULE = men }
 		w20c_office = { TITLE = k_switzerland RULE = office }
 		title:k_switzerland = { set_variable = { name = w20c_term value = 1 } }
-		w20c_candidate = { TITLE = k_switzerland WHO = 1300033957 PLACE = 1 }
-		w20c_candidate = { TITLE = k_switzerland WHO = 1300033958 PLACE = 2 }
-		w20c_candidate = { TITLE = k_switzerland WHO = 1300033959 PLACE = 3 }
-		w20c_candidate = { TITLE = k_switzerland WHO = 1300033960 PLACE = 4 }
+		w20c_candidate = { TITLE = k_switzerland WHO = 1300033956 PLACE = 1 }
+		w20c_candidate = { TITLE = k_switzerland WHO = 1300033957 PLACE = 2 }
+		w20c_candidate = { TITLE = k_switzerland WHO = 1300033958 PLACE = 3 }
+		w20c_candidate = { TITLE = k_switzerland WHO = 1300033959 PLACE = 4 }
 		w20c_office = { TITLE = k_syria RULE = office }
 		title:k_syria = { set_variable = w20c_again }
-		w20c_candidate = { TITLE = k_syria WHO = 1300033961 PLACE = 1 }
+		w20c_candidate = { TITLE = k_syria WHO = 1300033960 PLACE = 1 }
 		w20c_candidate = { TITLE = k_syria WHO = 1300032257 PLACE = 2 }
-		w20c_candidate = { TITLE = k_syria WHO = 1300033962 PLACE = 3 }
-		w20c_candidate = { TITLE = k_syria WHO = 1300033963 PLACE = 4 }
+		w20c_candidate = { TITLE = k_syria WHO = 1300033961 PLACE = 3 }
+		w20c_candidate = { TITLE = k_syria WHO = 1300033962 PLACE = 4 }
 		w20c_office = { TITLE = k_tahert RULE = sent }
 		w20c_office = { TITLE = k_transoxiana RULE = sent }
 		w20c_office = { TITLE = k_tuva RULE = office }
 		title:k_tuva = { set_variable = w20c_again }
-		w20c_candidate = { TITLE = k_tuva WHO = 1300033964 PLACE = 1 }
-		w20c_candidate = { TITLE = k_tuva WHO = 1300033965 PLACE = 2 }
-		w20c_candidate = { TITLE = k_tuva WHO = 1300033966 PLACE = 3 }
-		w20c_candidate = { TITLE = k_tuva WHO = 1300033967 PLACE = 4 }
+		w20c_candidate = { TITLE = k_tuva WHO = 1300033963 PLACE = 1 }
+		w20c_candidate = { TITLE = k_tuva WHO = 1300033964 PLACE = 2 }
+		w20c_candidate = { TITLE = k_tuva WHO = 1300033965 PLACE = 3 }
+		w20c_candidate = { TITLE = k_tuva WHO = 1300033966 PLACE = 4 }
 		w20c_office = { TITLE = k_viet RULE = house }
 		w20c_candidate = { TITLE = k_viet WHO = 1300032293 PLACE = 1 }
-		w20c_candidate = { TITLE = k_viet WHO = 1300033844 PLACE = 2 }
+		w20c_candidate = { TITLE = k_viet WHO = 1300033843 PLACE = 2 }
 		w20c_office = { TITLE = k_volga_bulgaria RULE = sent }
 		w20c_office = { TITLE = k_w20c_aden RULE = sent }
+		w20c_office = { TITLE = k_w20c_fars RULE = sent }
 		w20c_office = { TITLE = k_w20c_harar RULE = sent }
 		w20c_office = { TITLE = k_w20c_indochina RULE = sent }
 		w20c_office = { TITLE = k_w20c_kerman RULE = sent }
+		w20c_office = { TITLE = k_w20c_morocco_residency RULE = sent }
 		w20c_office = { TITLE = k_w20c_spanish_morocco RULE = sent }
-		w20c_office = { TITLE = k_w20c_straits_settlements RULE = sent }
 		w20c_office = { TITLE = k_xichuan RULE = sent }
 		w20c_office = { TITLE = k_yemen RULE = house }
-		w20c_candidate = { TITLE = k_yemen WHO = 1300033968 PLACE = 1 }
-		w20c_candidate = { TITLE = k_yemen WHO = 1300033969 PLACE = 2 }
-		w20c_candidate = { TITLE = k_yemen WHO = 1300033970 PLACE = 3 }
+		w20c_candidate = { TITLE = k_yemen WHO = 1300033967 PLACE = 1 }
+		w20c_candidate = { TITLE = k_yemen WHO = 1300033968 PLACE = 2 }
+		w20c_candidate = { TITLE = k_yemen WHO = 1300033969 PLACE = 3 }
 		w20c_office = { TITLE = k_zanj RULE = sent }
 		title:d_amman = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_amir_amira } }
 		title:d_bahrain = { set_variable = { name = w20c_style value = flag:w20c_form_sheikhdom_sheikh_sheikha } }
@@ -2962,43 +3059,43 @@ w20c_succession_start_effect = {
 		title:d_sennar = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
 		title:d_bazin = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
 		title:d_kordofan = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
-		title:d_w20c_kababish = { set_variable = { name = w20c_style value = flag:w20c_form_tribal_confederation_nazir_nazira } }
+		title:c_wadi_el-milk = { set_variable = { name = w20c_style value = flag:w20c_form_tribal_confederation_nazir_nazira } }
 		title:d_darfur = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
-		title:d_west_darfur = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
+		title:c_masalit = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
 		title:k_w20c_aden = { set_variable = { name = w20c_style value = flag:w20c_form_settlement_resident_resident } }
 		title:d_w20c_quaiti = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
 		title:d_socotra = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
 		title:d_w20c_lower_aulaqi = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
 		title:k_igbo-benue = { set_variable = { name = w20c_style value = flag:w20c_form_colony_governor_governor } }
-		title:d_w20c_northern_nigeria = { set_variable = { name = w20c_style value = flag:w20c_form_protectorate_lieutenant_governor_lieutenant_governor } }
-		title:d_w20c_sokoto = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
-		title:d_w20c_gwandu = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
-		title:d_kano = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
-		title:d_katsina = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
-		title:d_w20c_zaria = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
-		title:d_bornu = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_shehu_shehu } }
-		title:d_kwararafa = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
-		title:d_kagha = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
-		title:d_w20c_katagum = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
-		title:d_w20c_muri = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
-		title:d_w20c_nupe = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_etsu_queen } }
-		title:d_nupe = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
-		title:d_oyo = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
-		title:d_kebbi = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
-		title:d_borgu = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
-		title:d_w20c_igala = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_ata_queen } }
-		title:d_igboland = { set_variable = { name = w20c_style value = flag:w20c_form_protectorate_lieutenant_governor_lieutenant_governor } }
-		title:d_w20c_oyo = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_alaafin_queen } }
-		title:d_ibadan = { set_variable = { name = w20c_style value = flag:w20c_form_city_state_bale_bale } }
-		title:d_ife = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_ooni_queen } }
-		title:d_benin = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_oba_queen } }
+		title:d_nupe = { set_variable = { name = w20c_style value = flag:w20c_form_government_lieutenant_governor_lieutenant_governor } }
+		title:c_sokoto = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
+		title:c_kebbi = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
+		title:c_kano = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
+		title:c_katsina = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
+		title:c_zaria = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
+		title:c_kagha = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_shehu_shehu } }
+		title:c_bauchi = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
+		title:c_fika = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
+		title:c_katagum = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
+		title:c_kwararafa = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
+		title:c_nupe = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_etsu_queen } }
+		title:c_opanda = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
+		title:c_ilorin = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
+		title:c_yauri = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
+		title:c_bussa = { set_variable = { name = w20c_style value = flag:w20c_form_emirate_emir_emira } }
+		title:c_igala = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_ata_queen } }
+		title:d_benin = { set_variable = { name = w20c_style value = flag:w20c_form_government_lieutenant_governor_lieutenant_governor } }
+		title:c_oyo = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_alaafin_queen } }
+		title:c_ibadan = { set_variable = { name = w20c_style value = flag:w20c_form_city_state_bale_bale } }
+		title:c_ife = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_ooni_queen } }
+		title:c_benin = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_oba_queen } }
 		title:k_akan = { set_variable = { name = w20c_style value = flag:w20c_form_crown_colony_governor_governor } }
 		title:d_eweland = { set_variable = { name = w20c_style value = flag:w20c_form_mandate_governor_governor } }
 		title:d_brong = { set_variable = { name = w20c_style value = flag:w20c_form_crown_colony_chief_commissioner_chief_commissioner } }
-		title:d_w20c_kumasi = { set_variable = { name = w20c_style value = flag:w20c_form_division_kumasihene_kumasihene } }
-		title:d_w20c_northern_territories = { set_variable = { name = w20c_style value = flag:w20c_form_protectorate_chief_commissioner_chief_commissioner } }
-		title:d_dagomba = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_yagbonwura_queen } }
-		title:d_mamprusi = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_nayiri_queen } }
+		title:c_kumasi = { set_variable = { name = w20c_style value = flag:w20c_form_division_kumasihene_kumasihene } }
+		title:d_dagomba = { set_variable = { name = w20c_style value = flag:w20c_form_protectorate_chief_commissioner_chief_commissioner } }
+		title:c_gonja = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_yagbonwura_queen } }
+		title:c_mamprusi = { set_variable = { name = w20c_style value = flag:w20c_form_kingdom_nayiri_queen } }
 		title:d_wuli = { set_variable = { name = w20c_style value = flag:w20c_form_colony_governor_governor } }
 		title:d_kono = { set_variable = { name = w20c_style value = flag:w20c_form_colony_governor_governor } }
 		title:k_zanj = { set_variable = { name = w20c_style value = flag:w20c_form_colony_governor_governor } }
@@ -3007,9 +3104,9 @@ w20c_succession_start_effect = {
 		title:k_adal = { set_variable = { name = w20c_style value = flag:w20c_form_protectorate_governor_governor } }
 		title:d_sanaag = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
 		title:d_alexandria = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
-		title:d_delta = { set_variable = { name = w20c_style value = flag:w20c_form_province_mudir_mudira } }
-		title:d_al-said = { set_variable = { name = w20c_style value = flag:w20c_form_province_mudir_mudira } }
-		title:d_w20c_upper_egypt = { set_variable = { name = w20c_style value = flag:w20c_form_province_mudir_mudira } }
+		title:d_delta = { set_variable = { name = w20c_style value = flag:w20c_form_region_mudir_mudira } }
+		title:d_al-said = { set_variable = { name = w20c_style value = flag:w20c_form_region_mudir_mudira } }
+		title:d_w20c_upper_egypt = { set_variable = { name = w20c_style value = flag:w20c_form_region_mudir_mudira } }
 		title:d_sinai = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
 		title:d_w20c_western_desert = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
 		title:d_al-wahat = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
@@ -3046,52 +3143,58 @@ w20c_succession_start_effect = {
 		title:d_makran = { set_variable = { name = w20c_style value = flag:w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
 		title:d_handumans = { set_variable = { name = w20c_style value = flag:w20c_form_penal_settlement_chief_commissioner_chief_commissioner } }
 		title:c_kolhapur = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_bhakkar = { set_variable = { name = w20c_style value = flag:w20c_form_state_mir_begum } }
-		title:d_anartta = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharao_maharani } }
-		title:d_w20c_bhavnagar = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_w20c_nawanagar = { set_variable = { name = w20c_style value = flag:w20c_form_state_jam_sahib_maharani } }
-		title:d_saurashtra = { set_variable = { name = w20c_style value = flag:w20c_form_state_nawab_begum } }
-		title:d_w20c_morvi = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:k_gujarat = { set_variable = { name = w20c_style value = flag:w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
-		title:d_gurjara_mandala = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_aror = { set_variable = { name = w20c_style value = flag:w20c_form_state_mir_begum } }
+		title:c_kutch = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharao_maharani } }
+		title:c_valabhi = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_dvaraka = { set_variable = { name = w20c_style value = flag:w20c_form_state_jam_sahib_maharani } }
+		title:c_bhumilka = { set_variable = { name = w20c_style value = flag:w20c_form_state_nawab_begum } }
+		title:c_dhamalpur = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:d_saurashtra = { set_variable = { name = w20c_style value = flag:w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
+		title:c_mohadavasaka = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
 		title:c_kamatapur = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
 		title:c_karmanta = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
 		title:d_paro = { set_variable = { name = w20c_style value = flag:w20c_form_protectorate_maharaja_maharani } }
 		title:c_khijjingakota = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_suvarnapura = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_jharkand = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
 		title:c_barasuru = { set_variable = { name = w20c_style value = flag:w20c_form_state_raja_rani } }
 		title:c_manipur = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_kamru = { set_variable = { name = w20c_style value = flag:w20c_form_state_raja_rani } }
 		title:d_haritanaka = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
 		title:d_multan = { set_variable = { name = w20c_style value = flag:w20c_form_state_nawab_begum } }
 		title:c_chitral = { set_variable = { name = w20c_style value = flag:w20c_form_state_mehtar_begum } }
 		title:c_turan = { set_variable = { name = w20c_style value = flag:w20c_form_khanate_khan_begum } }
+		title:c_khawr = { set_variable = { name = w20c_style value = flag:w20c_form_state_jam_begum } }
 		title:c_moeng_laem = { set_variable = { name = w20c_style value = flag:w20c_form_state_sawbwa_mahadevi } }
 		title:c_nyaungshwe = { set_variable = { name = w20c_style value = flag:w20c_form_state_sawbwa_mahadevi } }
+		title:c_mongnai = { set_variable = { name = w20c_style value = flag:w20c_form_state_sawbwa_mahadevi } }
+		title:c_hsenwi = { set_variable = { name = w20c_style value = flag:w20c_form_state_sawbwa_mahadevi } }
 		title:d_warangal = { set_variable = { name = w20c_style value = flag:w20c_form_state_nizam_begum } }
 		title:d_pamir = { set_variable = { name = w20c_style value = flag:w20c_form_state_mir_rani } }
-		title:d_lata = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_w20c_gwalior = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:d_gurjara_mandala = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
 		title:d_dadhipadra = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:k_rajputana = { set_variable = { name = w20c_style value = flag:w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
-		title:d_ajmer = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_maru = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_medapata = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharana_maharani } }
-		title:d_jangladesh = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_stravani = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharawal_maharani } }
-		title:d_w20c_kotah = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharao_maharani } }
-		title:d_mathura = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_w20c_sirohi = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharao_maharani } }
-		title:k_malwa = { set_variable = { name = w20c_style value = flag:w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
-		title:d_akara_dasarna = { set_variable = { name = w20c_style value = flag:w20c_form_state_nawab_begum } }
-		title:d_ratanpur = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_jejakabhukti = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_anupa = { set_variable = { name = w20c_style value = flag:w20c_form_state_rana_rani } }
+		title:c_dhara = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:d_maru = { set_variable = { name = w20c_style value = flag:w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
+		title:c_vairata = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_mandavyapura = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_medapata = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharana_maharani } }
+		title:c_vikramapura = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_ludrava = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharawal_maharani } }
+		title:c_kota = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharao_maharani } }
+		title:c_sripatha = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_godwad = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharao_maharani } }
+		title:d_w20c_central_india = { set_variable = { name = w20c_style value = flag:w20c_form_agency_agent_to_the_governor_general_agent_to_the_governor_general } }
+		title:c_vidisa = { set_variable = { name = w20c_style value = flag:w20c_form_state_nawab_begum } }
+		title:c_gurgi = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_kalanjara = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
+		title:c_mandapika = { set_variable = { name = w20c_style value = flag:w20c_form_state_rana_rani } }
 		title:d_w20c_travancore = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
-		title:d_chera_nadu = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_rani } }
+		title:d_chera_nadu = { set_variable = { name = w20c_style value = flag:w20c_form_state_maharaja_maharani } }
 		title:k_lanka = { set_variable = { name = w20c_style value = flag:w20c_form_crown_colony_governor_governor } }
 		title:d_w20c_maldives = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
-		title:k_w20c_straits_settlements = { set_variable = { name = w20c_style value = flag:w20c_form_crown_colony_governor_governor } }
-		title:k_hujung_medini = { set_variable = { name = w20c_style value = flag:w20c_form_federation_chief_secretary_chief_secretary } }
-		title:d_MAL_pahang = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_tengku_ampuan } }
+		title:k_hujung_medini = { set_variable = { name = w20c_style value = flag:w20c_form_crown_colony_governor_governor } }
+		title:d_MAL_pahang = { set_variable = { name = w20c_style value = flag:w20c_form_government_chief_secretary_chief_secretary } }
+		title:c_MAL_pahang = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_tengku_ampuan } }
 		title:d_w20c_johor = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultanah } }
 		title:d_MAL_langkasuka = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultanah } }
 		title:d_w20c_kelantan = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_raja_perempuan } }
@@ -3105,6 +3208,7 @@ w20c_succession_start_effect = {
 		title:d_merv = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
 		title:d_sistan = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
 		title:d_gandhara = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
+		title:c_paro = { set_variable = { name = w20c_style value = flag:w20c_form_penlopship_penlop_penlop } }
 		title:d_w20c_kaski = { set_variable = { name = w20c_style value = flag:w20c_form_principality_maharaja_maharani } }
 		title:d_purang = { set_variable = { name = w20c_style value = flag:w20c_form_principality_raja_rani } }
 		title:d_w20c_palpa = { set_variable = { name = w20c_style value = flag:w20c_form_governorship_governor_governor } }
@@ -3212,8 +3316,8 @@ w20c_succession_start_effect = {
 		title:d_yedisan = { set_variable = { name = w20c_style value = flag:w20c_form_autonomous_republic_first_secretary_first_secretary } }
 		title:d_polotsk = { set_variable = { name = w20c_style value = flag:w20c_form_soviet_republic_first_secretary_first_secretary } }
 		title:k_georgia = { set_variable = { name = w20c_style value = flag:w20c_form_soviet_federation_first_secretary_first_secretary } }
-		title:d_w20c_georgia = { set_variable = { name = w20c_style value = flag:w20c_form_soviet_republic_first_secretary_first_secretary } }
-		title:d_abkhazia = { set_variable = { name = w20c_style value = flag:w20c_form_soviet_republic_chairman_chairwoman } }
+		title:d_abkhazia = { set_variable = { name = w20c_style value = flag:w20c_form_soviet_republic_first_secretary_first_secretary } }
+		title:c_abkhazia = { set_variable = { name = w20c_style value = flag:w20c_form_soviet_republic_chairman_chairwoman } }
 		title:d_w20c_armenia = { set_variable = { name = w20c_style value = flag:w20c_form_soviet_republic_first_secretary_first_secretary } }
 		title:d_shirvan = { set_variable = { name = w20c_style value = flag:w20c_form_soviet_republic_first_secretary_first_secretary } }
 		title:k_transoxiana = { set_variable = { name = w20c_style value = flag:w20c_form_soviet_republic_chairman_chairwoman } }
@@ -3262,7 +3366,7 @@ w20c_succession_start_effect = {
 		title:c_djanet = { set_variable = { name = w20c_style value = flag:w20c_form_confederation_amenokal_amenokal } }
 		title:d_gabes = { set_variable = { name = w20c_style value = flag:w20c_form_regency_bey_bey } }
 		title:d_jerid = { set_variable = { name = w20c_style value = flag:w20c_form_residency_general_resident_general_resident_general } }
-		title:d_marrakesh = { set_variable = { name = w20c_style value = flag:w20c_form_residency_general_resident_general_resident_general } }
+		title:k_w20c_morocco_residency = { set_variable = { name = w20c_style value = flag:w20c_form_residency_general_resident_general_resident_general } }
 		title:d_w20c_marrakesh = { set_variable = { name = w20c_style value = flag:w20c_form_pashalik_pasha_pasha } }
 		title:d_w20c_sus = { set_variable = { name = w20c_style value = flag:w20c_form_military_region_commandant_commandant } }
 		title:d_w20c_atlas_marches = { set_variable = { name = w20c_style value = flag:w20c_form_military_region_commandant_commandant } }
@@ -3312,7 +3416,7 @@ w20c_succession_start_effect = {
 		title:d_w20c_east_java = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
 		title:d_w20c_yogyakarta = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
 		title:d_SUM_aceh = { set_variable = { name = w20c_style value = flag:w20c_form_government_governor_governor } }
-		title:d_nias = { set_variable = { name = w20c_style value = flag:w20c_form_residencies_resident_resident } }
+		title:d_nias = { set_variable = { name = w20c_style value = flag:w20c_form_residency_resident_resident } }
 		title:d_w20c_deli = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
 		title:d_w20c_asahan = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
 		title:d_SUM_riau = { set_variable = { name = w20c_style value = flag:w20c_form_sultanate_sultan_sultana } }
@@ -3368,19 +3472,19 @@ w20c_succession_start_effect = {
 		title:d_dahlaks = { set_variable = { name = w20c_style value = flag:w20c_form_colony_governor_governor } }
 		title:d_mogadishu = { set_variable = { name = w20c_style value = flag:w20c_form_colony_governor_governor } }
 		title:d_w20c_aegean_islands = { set_variable = { name = w20c_style value = flag:w20c_form_possession_governor_governor } }
-		title:d_thrace = { set_variable = { name = w20c_style value = flag:w20c_form_province_wali_wali } }
-		title:d_ephese = { set_variable = { name = w20c_style value = flag:w20c_form_province_wali_wali } }
+		title:d_thrace = { set_variable = { name = w20c_style value = flag:w20c_form_province_vali_vali } }
+		title:d_ephese = { set_variable = { name = w20c_style value = flag:w20c_form_province_vali_vali } }
 		title:d_diyarbakr = { set_variable = { name = w20c_style value = flag:w20c_form_inspectorate_general_inspector_general_inspector_general } }
 		title:d_greater_armenia = { set_variable = { name = w20c_style value = flag:w20c_form_republic_commander_commander } }
-		title:d_w20c_turkish_thrace = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_optimatoi = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_thracesia = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_anatolia = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_cilicia = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_paphlagonia = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_sebasteia = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_chaldia = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_w20c_erzerum = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
+		title:d_w20c_turkish_thrace = { set_variable = { name = w20c_style value = flag:w20c_form_region_vali_vali } }
+		title:d_optimatoi = { set_variable = { name = w20c_style value = flag:w20c_form_region_vali_vali } }
+		title:d_thracesia = { set_variable = { name = w20c_style value = flag:w20c_form_region_vali_vali } }
+		title:d_anatolia = { set_variable = { name = w20c_style value = flag:w20c_form_region_vali_vali } }
+		title:d_cilicia = { set_variable = { name = w20c_style value = flag:w20c_form_region_vali_vali } }
+		title:d_paphlagonia = { set_variable = { name = w20c_style value = flag:w20c_form_region_vali_vali } }
+		title:d_sebasteia = { set_variable = { name = w20c_style value = flag:w20c_form_region_vali_vali } }
+		title:d_chaldia = { set_variable = { name = w20c_style value = flag:w20c_form_region_vali_vali } }
+		title:d_w20c_erzerum = { set_variable = { name = w20c_style value = flag:w20c_form_region_vali_vali } }
 		title:d_w20c_central_greece = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
 		title:d_achaia = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
 		title:d_thessaly = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
@@ -3392,14 +3496,14 @@ w20c_succession_start_effect = {
 		title:d_krete = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_general_governor_general_governor_general } }
 		title:d_philippopolis = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
 		title:d_turnovo = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_w20c_pirin = { set_variable = { name = w20c_style value = flag:w20c_form_okrug_voivode_voivode } }
+		title:d_w20c_pirin = { set_variable = { name = w20c_style value = flag:w20c_form_okrug_leader_leader } }
 		title:d_oltenia = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
 		title:d_moldova = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
 		title:d_dobrudja = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
 		title:d_bugeac = { set_variable = { name = w20c_style value = flag:w20c_form_province_minister_of_state_minister_of_state } }
 		title:d_bukovina = { set_variable = { name = w20c_style value = flag:w20c_form_province_minister_of_state_minister_of_state } }
 		title:d_temes = { set_variable = { name = w20c_style value = flag:w20c_form_province_minister_of_state_minister_of_state } }
-		title:d_transylvania = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
+		title:d_transylvania = { set_variable = { name = w20c_style value = flag:w20c_form_province_minister_of_state_minister_of_state } }
 		title:d_bihar = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
 		title:d_vidin = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
 		title:d_bulgaria = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
@@ -3413,21 +3517,21 @@ w20c_succession_start_effect = {
 		title:d_w20c_scutari = { set_variable = { name = w20c_style value = flag:w20c_form_highlands_captain_captain } }
 		title:d_w20c_dibra = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
 		title:d_dyrrachion = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_sjaelland = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_jylland = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
+		title:d_sjaelland = { set_variable = { name = w20c_style value = flag:w20c_form_region_amtmand_amtmand } }
+		title:d_jylland = { set_variable = { name = w20c_style value = flag:w20c_form_region_amtmand_amtmand } }
 		title:d_w20c_faroes = { set_variable = { name = w20c_style value = flag:w20c_form_county_amtmand_amtmand } }
-		title:d_bergslagen = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_smaland = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_vastergotland = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_jamtland = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
+		title:d_bergslagen = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
+		title:d_smaland = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
+		title:d_vastergotland = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
+		title:d_jamtland = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
 		title:d_aarjetje = { set_variable = { name = w20c_style value = flag:w20c_form_county_governor_governor } }
 		title:d_skane = { set_variable = { name = w20c_style value = flag:w20c_form_county_governor_governor } }
 		title:d_w20c_gothenburg = { set_variable = { name = w20c_style value = flag:w20c_form_county_governor_governor } }
 		title:d_gotland = { set_variable = { name = w20c_style value = flag:w20c_form_county_governor_governor } }
-		title:d_dalir = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_agder = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_vestlandi = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
-		title:d_trandalog = { set_variable = { name = w20c_style value = flag:w20c_form_region_prefect_prefect } }
+		title:d_dalir = { set_variable = { name = w20c_style value = flag:w20c_form_region_county_governor_county_governor } }
+		title:d_agder = { set_variable = { name = w20c_style value = flag:w20c_form_region_county_governor_county_governor } }
+		title:d_vestlandi = { set_variable = { name = w20c_style value = flag:w20c_form_region_county_governor_county_governor } }
+		title:d_trandalog = { set_variable = { name = w20c_style value = flag:w20c_form_region_county_governor_county_governor } }
 		title:d_w20c_tromso = { set_variable = { name = w20c_style value = flag:w20c_form_county_county_governor_county_governor } }
 		title:d_halogaland = { set_variable = { name = w20c_style value = flag:w20c_form_county_county_governor_county_governor } }
 		title:d_duortnoseatnu = { set_variable = { name = w20c_style value = flag:w20c_form_county_county_governor_county_governor } }
@@ -3448,7 +3552,7 @@ w20c_succession_start_effect = {
 		title:d_nankaido = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
 		title:d_north_saikaido = { set_variable = { name = w20c_style value = flag:w20c_form_region_governor_governor } }
 		title:d_ruucuu = { set_variable = { name = w20c_style value = flag:w20c_form_prefecture_governor_governor } }
-		title:d_menas = { set_variable = { name = w20c_style value = flag:w20c_form_prefecture_governor_governor } }
+		title:d_menas = { set_variable = { name = w20c_style value = flag:w20c_form_government_governor_governor } }
 		title:d_liuqiu = { set_variable = { name = w20c_style value = flag:w20c_form_government_general_governor_general_governor_general } }
 		title:k_goguryeo = { set_variable = { name = w20c_style value = flag:w20c_form_government_general_governor_general_governor_general } }
 		title:d_haeju = { set_variable = { name = w20c_style value = flag:w20c_form_province_governor_governor } }
@@ -3577,13 +3681,13 @@ w20c_succession_start_effect = {
 		title:d_yazd = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
 		title:k_w20c_kerman = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_general_governor_general_governor_general } }
 		title:d_jabal_kufs = { set_variable = { name = w20c_style value = flag:w20c_form_military_district_military_governor_military_governor } }
-		title:k_persia = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_general_governor_general_governor_general } }
+		title:k_w20c_fars = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_general_governor_general_governor_general } }
 		title:d_w20c_khamseh_tribes = { set_variable = { name = w20c_style value = flag:w20c_form_tribal_confederation_military_governor_military_governor } }
 		title:d_w20c_kuhgiluyeh = { set_variable = { name = w20c_style value = flag:w20c_form_tribal_land_chief_chieftess } }
 		title:d_hormuz = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
 		title:d_isfahan = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
 		title:d_w20c_bakhtiari = { set_variable = { name = w20c_style value = flag:w20c_form_khanate_ilkhani_ilkhani } }
-		title:d_khuzestan = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_general_governor_general_governor_general } }
+		title:k_persia = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_general_governor_general_governor_general } }
 		title:d_w20c_persian_luristan = { set_variable = { name = w20c_style value = flag:w20c_form_military_district_military_governor_military_governor } }
 		title:d_w20c_pusht_i_kuh = { set_variable = { name = w20c_style value = flag:w20c_form_military_district_military_governor_military_governor } }
 		title:d_w20c_qom_kashan = { set_variable = { name = w20c_style value = flag:w20c_form_governorate_governor_governor } }
@@ -3874,7 +3978,6 @@ w20c_guarantees_effect = {
 		w20c_guarantee = { WARD = k_krete POWER = e_russia } # Protecting powers of Crete
 		w20c_guarantee = { WARD = k_krete POWER = e_italy } # Protecting powers of Crete
 		if = { limit = { OR = { scope:attacker.top_liege = title:e_russia.holder } } w20c_guarantee = { WARD = k_sweden POWER = e_britannia } } # November Treaty of 1855
-		if = { limit = { OR = { scope:attacker.top_liege = title:e_russia.holder } } w20c_guarantee = { WARD = k_sweden POWER = e_france } } # November Treaty of 1855
 		if = { limit = { OR = { scope:attacker.top_liege = title:e_russia.holder } } w20c_guarantee = { WARD = e_anatolia POWER = e_britannia } } # Cyprus Convention
 		if = { limit = { OR = { scope:attacker.top_liege = title:e_russia.holder } } w20c_guarantee = { WARD = k_kabulistan POWER = e_britannia } } # British pledge to the Amir
 		w20c_guarantee = { WARD = d_w20c_kuwait POWER = e_britannia } # Anglo-Koweiti Agreement
@@ -3882,11 +3985,9 @@ w20c_guarantees_effect = {
 		w20c_guarantee = { WARD = d_w20c_trucial POWER = e_britannia } # Exclusive Agreements
 		w20c_guarantee = { WARD = d_oman POWER = e_britannia } # British support of the Sultan of Muscat
 		if = { limit = { OR = { scope:attacker.top_liege = title:e_france.holder } } w20c_guarantee = { WARD = k_siam POWER = e_britannia } } # Anglo-Siamese Secret Convention
-		w20c_guarantee = { WARD = e_tibet POWER = k_himalaya } # Treaty of Thapathali
 	}
 	if = {
 		limit = { game_start_date = 1929.1.1 }
-		w20c_guarantee = { WARD = e_tibet POWER = k_himalaya } # Treaty of Thapathali
 		if = { limit = { OR = { scope:attacker.top_liege = title:e_germany.holder } } w20c_guarantee = { WARD = e_france POWER = e_britannia } } # Locarno Rhine pact
 		if = { limit = { OR = { scope:attacker.top_liege = title:e_germany.holder } } w20c_guarantee = { WARD = k_lotharingia POWER = e_britannia } } # Locarno Rhine pact
 		if = { limit = { OR = { scope:attacker.top_liege = title:e_france.holder scope:attacker.top_liege = title:k_lotharingia.holder } } w20c_guarantee = { WARD = e_germany POWER = e_britannia } } # Locarno Rhine pact
@@ -3927,7 +4028,7 @@ w20c_capitals_effect = {
 		title:d_LIAO_shangjing = { set_capital_county = title:c_LIAO_horqinan }
 		title:d_LIAO_zhongjing = { set_capital_county = title:c_LIAO_dading }
 		title:d_MAL_langkasuka = { set_capital_county = title:c_THAI_tambralinga }
-		title:d_MAL_pahang = { set_capital_county = title:c_MAL_pahang }
+		title:d_MAL_pahang = { set_capital_county = title:c_MAL_gangganegara }
 		title:d_PHI_cagayan = { set_capital_county = title:c_PHI_kasiguranin }
 		title:d_PHI_ilocana = { set_capital_county = title:c_PHI_pangasinan }
 		title:d_PHI_maguindanao = { set_capital_county = title:c_PHI_zamboanga }
@@ -3946,8 +4047,7 @@ w20c_capitals_effect = {
 		title:d_achaia = { set_capital_county = title:c_achaia }
 		title:d_aegean_islands = { set_capital_county = title:c_rhodos }
 		title:d_agder = { set_capital_county = title:c_agdeside }
-		title:d_ajmer = { set_capital_county = title:c_vairata }
-		title:d_akara_dasarna = { set_capital_county = title:c_vidisa }
+		title:d_akara_dasarna = { set_capital_county = title:c_sarangpur }
 		title:d_aksum = { set_capital_county = title:c_tigre }
 		title:d_al-wahat = { set_capital_county = title:c_ushmun }
 		title:d_alania = { set_capital_county = title:c_zichia }
@@ -3965,7 +4065,6 @@ w20c_capitals_effect = {
 		title:d_angkor_borey = { set_capital_county = title:c_mueang_phra_rot }
 		title:d_angria = { set_capital_county = title:c_bremen }
 		title:d_anhalt = { set_capital_county = title:c_dessau }
-		title:d_anupa = { set_capital_county = title:c_mandapika }
 		title:d_apulia = { set_capital_county = title:c_bari }
 		title:d_aragon = { set_capital_county = title:c_zaragoza }
 		title:d_artois = { set_capital_county = title:c_lille }
@@ -4043,8 +4142,7 @@ w20c_capitals_effect = {
 		title:d_currezia = { set_capital_county = title:c_grisons }
 		title:d_cyprus = { set_capital_county = title:c_nicosia }
 		title:d_cyrenaica = { set_capital_county = title:c_barqa }
-		title:d_dadhipadra = { set_capital_county = title:c_dhara }
-		title:d_dagomba = { set_capital_county = title:c_gonja }
+		title:d_dagomba = { set_capital_county = title:c_mamprusi }
 		title:d_dahlaks = { set_capital_county = title:c_serae }
 		title:d_daksina_kosala = { set_capital_county = title:c_canda }
 		title:d_dali = { set_capital_county = title:c_shanchan }
@@ -4141,9 +4239,7 @@ w20c_capitals_effect = {
 		title:d_istria = { set_capital_county = title:c_aquileia }
 		title:d_jabal_kufs = { set_capital_county = title:c_bampur }
 		title:d_jamtland = { set_capital_county = title:c_angermanland }
-		title:d_jangladesh = { set_capital_county = title:c_vikramapura }
 		title:d_jawf = { set_capital_county = title:c_al_jawf }
-		title:d_jejakabhukti = { set_capital_county = title:c_kalanjara }
 		title:d_jeonju = { set_capital_county = title:c_jeonju }
 		title:d_jerid = { set_capital_county = title:c_satfura }
 		title:d_jharkand = { set_capital_county = title:c_tamralipti }
@@ -4217,11 +4313,9 @@ w20c_capitals_effect = {
 		title:d_makuria = { set_capital_county = title:c_dongola }
 		title:d_mallorca = { set_capital_county = title:c_mallorca }
 		title:d_marrakesh = { set_capital_county = title:c_tamasna }
-		title:d_maru = { set_capital_county = title:c_mandavyapura }
-		title:d_mathura = { set_capital_county = title:c_sripatha }
+		title:d_maru = { set_capital_county = title:c_ajayameru }
 		title:d_mazovia = { set_capital_county = title:c_czerska }
 		title:d_mecca = { set_capital_county = title:c_bisha }
-		title:d_medapata = { set_capital_county = title:c_medapata }
 		title:d_medina = { set_capital_county = title:c_medina }
 		title:d_meissen = { set_capital_county = title:c_dresden }
 		title:d_menas = { set_capital_county = title:c_iskar }
@@ -4287,7 +4381,6 @@ w20c_capitals_effect = {
 		title:d_purang = { set_capital_county = title:c_manthang }
 		title:d_qamdo = { set_capital_county = title:c_sog }
 		title:d_rashka = { set_capital_county = title:c_skopje }
-		title:d_ratanpur = { set_capital_county = title:c_gurgi }
 		title:d_rayy = { set_capital_county = title:c_rayy }
 		title:d_rif = { set_capital_county = title:c_tangiers }
 		title:d_ruucuu = { set_capital_county = title:c_ucinaa }
@@ -4322,7 +4415,6 @@ w20c_capitals_effect = {
 		title:d_somogy = { set_capital_county = title:c_baranya }
 		title:d_sous = { set_capital_county = title:c_sous }
 		title:d_steyermark = { set_capital_county = title:c_graz }
-		title:d_stravani = { set_capital_county = title:c_ludrava }
 		title:d_sukhothai = { set_capital_county = title:c_phetchabun }
 		title:d_svealand = { set_capital_county = title:c_upland }
 		title:d_swabia = { set_capital_county = title:c_grunningen }
@@ -4389,7 +4481,6 @@ w20c_capitals_effect = {
 		title:d_w20c_brabant = { set_capital_county = title:c_brabant }
 		title:d_w20c_brunei_home = { set_capital_county = title:c_BOR_brunei }
 		title:d_w20c_canea = { set_capital_county = title:c_chania }
-		title:d_w20c_central_india_home = { set_capital_county = title:c_sarangpur }
 		title:d_w20c_chad_home = { set_capital_county = title:c_baguirmi }
 		title:d_w20c_chala = { set_capital_county = title:c_chakla }
 		title:d_w20c_chamdo = { set_capital_county = title:c_qamdo }
@@ -4404,13 +4495,12 @@ w20c_capitals_effect = {
 		title:d_w20c_elizavetpol = { set_capital_county = title:c_aran }
 		title:d_w20c_erzerum = { set_capital_county = title:c_theodosiopolis }
 		title:d_w20c_faroes = { set_capital_county = title:c_faereyar }
-		title:d_w20c_fourth_army_home = { set_capital_county = title:c_turuberan }
+		title:d_w20c_fourth_army = { set_capital_county = title:c_turuberan }
 		title:d_w20c_german_east_africa = { set_capital_county = title:c_tanga }
 		title:d_w20c_gojjam = { set_capital_county = title:c_gojjam }
 		title:d_w20c_gothenburg = { set_capital_county = title:c_vastergotland }
 		title:d_w20c_goundafa = { set_capital_county = title:c_tinmallal }
 		title:d_w20c_groningen = { set_capital_county = title:c_groningen }
-		title:d_w20c_gwalior = { set_capital_county = title:c_gwalior }
 		title:d_w20c_gwari = { set_capital_county = title:c_guwari }
 		title:d_w20c_hail = { set_capital_county = title:c_hail }
 		title:d_w20c_hainaut = { set_capital_county = title:c_hainaut }
@@ -4438,7 +4528,6 @@ w20c_capitals_effect = {
 		title:d_w20c_khorasan_home = { set_capital_county = title:c_tus }
 		title:d_w20c_kontagora = { set_capital_county = title:c_yauri }
 		title:d_w20c_korat = { set_capital_county = title:c_dong_si_mahosot }
-		title:d_w20c_kotah = { set_capital_county = title:c_kota }
 		title:d_w20c_kuhgiluyeh = { set_capital_county = title:c_arrajan }
 		title:d_w20c_kuwait = { set_capital_county = title:c_samman }
 		title:d_w20c_labrang = { set_capital_county = title:c_sangqu }
@@ -4450,7 +4539,6 @@ w20c_capitals_effect = {
 		title:d_w20c_madeira = { set_capital_county = title:c_madeira }
 		title:d_w20c_madrid = { set_capital_county = title:c_madrid }
 		title:d_w20c_majeerteen = { set_capital_county = title:c_busaso }
-		title:d_w20c_malay_states_home = { set_capital_county = title:c_MAL_gangganegara }
 		title:d_w20c_malta = { set_capital_county = title:c_malta }
 		title:d_w20c_mandara = { set_capital_county = title:c_wandala }
 		title:d_w20c_manga = { set_capital_county = title:c_garumele }
@@ -4468,7 +4556,6 @@ w20c_capitals_effect = {
 		title:d_w20c_nishapur = { set_capital_county = title:c_nishapur }
 		title:d_w20c_north_brabant = { set_capital_county = title:c_taxandria }
 		title:d_w20c_northern_nigeria_home = { set_capital_county = title:c_kyadya }
-		title:d_w20c_northern_territories = { set_capital_county = title:c_mamprusi }
 		title:d_w20c_nupe = { set_capital_county = title:c_nupe }
 		title:d_w20c_nyarong = { set_capital_county = title:c_nyagrong }
 		title:d_w20c_obbia = { set_capital_county = title:c_hobyo }
@@ -4489,7 +4576,6 @@ w20c_capitals_effect = {
 		title:d_w20c_qazvin = { set_capital_county = title:c_qazwin }
 		title:d_w20c_qom_kashan = { set_capital_county = title:c_qom }
 		title:d_w20c_quaiti = { set_capital_county = title:c_mahra }
-		title:d_w20c_rajputana_home = { set_capital_county = title:c_ajayameru }
 		title:d_w20c_riau_lingga = { set_capital_county = title:c_SUM_lingga }
 		title:d_w20c_rif = { set_capital_county = title:c_melilla }
 		title:d_w20c_salzburg = { set_capital_county = title:c_salzburg }
@@ -4500,7 +4586,6 @@ w20c_capitals_effect = {
 		title:d_w20c_semnan = { set_capital_county = title:c_khuwar }
 		title:d_w20c_sidamo = { set_capital_county = title:c_dara }
 		title:d_w20c_sirhan = { set_capital_county = title:c_sirhan }
-		title:d_w20c_sirohi = { set_capital_county = title:c_godwad }
 		title:d_w20c_sofia = { set_capital_county = title:c_sredets }
 		title:d_w20c_sokoto = { set_capital_county = title:c_sokoto }
 		title:d_w20c_somaliland = { set_capital_county = title:c_mogadishu }
@@ -4508,16 +4593,14 @@ w20c_capitals_effect = {
 		title:d_w20c_south_chungchong = { set_capital_county = title:c_gongju }
 		title:d_w20c_st_gallen = { set_capital_county = title:c_konstanz }
 		title:d_w20c_stavropol = { set_capital_county = title:c_besinada }
-		title:d_w20c_straits_settlements = { set_capital_county = title:c_MAL_johor }
+		title:d_w20c_straits_settlements_home = { set_capital_county = title:c_MAL_johor }
 		title:d_w20c_sudan_home = { set_capital_county = title:c_alodia }
 		title:d_w20c_sumadija = { set_capital_county = title:c_sumadija }
 		title:d_w20c_tafilalt = { set_capital_county = title:c_sijilmasa }
 		title:d_w20c_tanaland = { set_capital_county = title:c_lamu }
 		title:d_w20c_tarai = { set_capital_county = title:c_janakpur }
 		title:d_w20c_taza_ujda = { set_capital_county = title:c_wajda }
-		title:d_w20c_tegali = { set_capital_county = title:c_tagali }
 		title:d_w20c_terek = { set_capital_county = title:c_cabardinia }
-		title:d_w20c_travancore = { set_capital_county = title:c_venadu }
 		title:d_w20c_trucial = { set_capital_county = title:c_dhafra }
 		title:d_w20c_urgell = { set_capital_county = title:c_urgell }
 		title:d_w20c_urmia = { set_capital_county = title:c_urmiya }
@@ -4604,7 +4687,6 @@ w20c_capitals_effect = {
 		title:k_denmark = { set_capital_county = title:c_sjaelland }
 		title:k_dongchuan = { set_capital_county = title:c_chengdu }
 		title:k_egypt = { set_capital_county = title:c_cairo }
-		title:k_esthonia = { set_capital_county = title:c_riga }
 		title:k_fujian = { set_capital_county = title:c_fuzhou_1 }
 		title:k_funan = { set_capital_county = title:c_baigaur }
 		title:k_georgia = { set_capital_county = title:c_tbilisi }
@@ -4614,7 +4696,7 @@ w20c_capitals_effect = {
 		title:k_hausaland = { set_capital_county = title:c_sokoto }
 		title:k_hellas = { set_capital_county = title:c_attica }
 		title:k_himalaya = { set_capital_county = title:c_kathmandu }
-		title:k_hujung_medini = { set_capital_county = title:c_MAL_gangganegara }
+		title:k_hujung_medini = { set_capital_county = title:c_MAL_johor }
 		title:k_hungary = { set_capital_county = title:c_visegrad }
 		title:k_igbo-benue = { set_capital_county = title:c_ibibo }
 		title:k_jiangxi = { set_capital_county = title:c_jiangning }
@@ -4632,8 +4714,6 @@ w20c_capitals_effect = {
 		title:k_lusung = { set_capital_county = title:c_PHI_tondo }
 		title:k_maghreb = { set_capital_county = title:c_marrakesh }
 		title:k_malayadvipa = { set_capital_county = title:c_JAV_sunda }
-		title:k_malwa = { set_capital_county = title:c_sarangpur }
-		title:k_mesopotamia = { set_capital_county = title:c_baghdad }
 		title:k_naimania = { set_capital_county = title:c_uliastai }
 		title:k_norway = { set_capital_county = title:c_vingulmork }
 		title:k_nubia = { set_capital_county = title:c_alodia }
@@ -4641,9 +4721,7 @@ w20c_capitals_effect = {
 		title:k_persia = { set_capital_county = title:c_tustar }
 		title:k_pomerania = { set_capital_county = title:c_berlin }
 		title:k_pontic_steppe = { set_capital_county = title:c_dnipro }
-		title:k_pontus = { set_capital_county = title:c_turuberan }
 		title:k_portugal = { set_capital_county = title:c_lisboa }
-		title:k_rajputana = { set_capital_county = title:c_ajayameru }
 		title:k_raole = { set_capital_county = title:c_lzj_chengde }
 		title:k_sao = { set_capital_county = title:c_baguirmi }
 		title:k_saryarka = { set_capital_county = title:c_omsk }
@@ -4654,7 +4732,6 @@ w20c_capitals_effect = {
 		title:k_sweden = { set_capital_county = title:c_upland }
 		title:k_switzerland = { set_capital_county = title:c_bern }
 		title:k_syr_darya = { set_capital_county = title:c_chah }
-		title:k_syria = { set_capital_county = title:c_aleppo }
 		title:k_tahert = { set_capital_county = title:c_algier }
 		title:k_transoxiana = { set_capital_county = title:c_bukhara }
 		title:k_viet = { set_capital_county = title:c_simhapura }
@@ -4688,7 +4765,7 @@ w20c_capitals_effect = {
 		title:d_LIAO_shangjing = { set_capital_county = title:c_LIAO_shenyang }
 		title:d_LIAO_zhongjing = { set_capital_county = title:c_lzj_chengde }
 		title:d_MAL_langkasuka = { set_capital_county = title:c_MAL_kedah }
-		title:d_MAL_pahang = { set_capital_county = title:c_MAL_pahang }
+		title:d_MAL_pahang = { set_capital_county = title:c_MAL_gangganegara }
 		title:d_PHI_butuan = { set_capital_county = title:c_PHI_zamboanga }
 		title:d_PHI_cagayan = { set_capital_county = title:c_PHI_pangasinan }
 		title:d_PHI_ilocana = { set_capital_county = title:c_PHI_igorot }
@@ -4704,14 +4781,12 @@ w20c_capitals_effect = {
 		title:d_SuMa_luwu = { set_capital_county = title:c_SuMa_siang }
 		title:d_SuMa_minahasa = { set_capital_county = title:c_SuMa_wenang }
 		title:d_aarjetje = { set_capital_county = title:c_julevadno }
-		title:d_abkhazia = { set_capital_county = title:c_abkhazia }
+		title:d_abkhazia = { set_capital_county = title:c_odishi }
 		title:d_achaia = { set_capital_county = title:c_achaia }
 		title:d_adal = { set_capital_county = title:c_harar }
 		title:d_adrar = { set_capital_county = title:c_takrur }
 		title:d_aegean_islands = { set_capital_county = title:c_lesbos }
 		title:d_agder = { set_capital_county = title:c_rogalandi }
-		title:d_ajmer = { set_capital_county = title:c_vairata }
-		title:d_akara_dasarna = { set_capital_county = title:c_vidisa }
 		title:d_aksum = { set_capital_county = title:c_tigre }
 		title:d_al-hasa = { set_capital_county = title:c_al-hasa }
 		title:d_al-said = { set_capital_county = title:c_ushmun }
@@ -4727,14 +4802,12 @@ w20c_capitals_effect = {
 		title:d_altay = { set_capital_county = title:c_beshbalik }
 		title:d_alwa = { set_capital_county = title:c_gezira }
 		title:d_amman = { set_capital_county = title:c_balqa }
-		title:d_anartta = { set_capital_county = title:c_kutch }
 		title:d_anatolia = { set_capital_county = title:c_lycaonia }
 		title:d_ancona = { set_capital_county = title:c_ancona }
 		title:d_angkor = { set_capital_county = title:c_angkor_borey }
 		title:d_angkor_borey = { set_capital_county = title:c_mueang_phra_rot }
 		title:d_angria = { set_capital_county = title:c_bremen }
 		title:d_anhalt = { set_capital_county = title:c_dessau }
-		title:d_anupa = { set_capital_county = title:c_mandapika }
 		title:d_apulia = { set_capital_county = title:c_bari }
 		title:d_aqtobe = { set_capital_county = title:c_samar_VB }
 		title:d_aragon = { set_capital_county = title:c_zaragoza }
@@ -4765,14 +4838,11 @@ w20c_capitals_effect = {
 		title:d_bazin = { set_capital_county = title:c_suakin }
 		title:d_beja = { set_capital_county = title:c_beja }
 		title:d_benevento = { set_capital_county = title:c_teate }
-		title:d_benin = { set_capital_county = title:c_benin }
+		title:d_benin = { set_capital_county = title:c_igbo }
 		title:d_bergslagen = { set_capital_county = title:c_dalabergslagen }
-		title:d_bhakkar = { set_capital_county = title:c_aror }
 		title:d_biarmia = { set_capital_county = title:c_kholmogory }
 		title:d_bihar = { set_capital_county = title:c_bihar }
 		title:d_bohemia = { set_capital_county = title:c_plzen }
-		title:d_borgu = { set_capital_county = title:c_bussa }
-		title:d_bornu = { set_capital_county = title:c_kagha }
 		title:d_bosna = { set_capital_county = title:c_vhrbosna }
 		title:d_boyul = { set_capital_county = title:c_qamdo }
 		title:d_brabant = { set_capital_county = title:c_antwerpen }
@@ -4809,8 +4879,8 @@ w20c_capitals_effect = {
 		title:d_currezia = { set_capital_county = title:c_grisons }
 		title:d_cyprus = { set_capital_county = title:c_nicosia }
 		title:d_cyrenaica = { set_capital_county = title:c_barqa }
-		title:d_dadhipadra = { set_capital_county = title:c_dhara }
-		title:d_dagomba = { set_capital_county = title:c_gonja }
+		title:d_dadhipadra = { set_capital_county = title:c_gwalior }
+		title:d_dagomba = { set_capital_county = title:c_dagomba }
 		title:d_dahlaks = { set_capital_county = title:c_serae }
 		title:d_dali = { set_capital_county = title:c_shanchan }
 		title:d_dalir = { set_capital_county = title:c_hedmork }
@@ -4872,7 +4942,7 @@ w20c_capitals_effect = {
 		title:d_grodno = { set_capital_county = title:c_volkovysk }
 		title:d_guiguan = { set_capital_county = title:c_yongzhou_1 }
 		title:d_gurgan = { set_capital_county = title:c_gurgan }
-		title:d_gurjara_mandala = { set_capital_county = title:c_mohadavasaka }
+		title:d_gurjara_mandala = { set_capital_county = title:c_vadodara }
 		title:d_gwangju = { set_capital_county = title:c_yangju }
 		title:d_gyalrong = { set_capital_county = title:c_hanzhou }
 		title:d_gyeongju = { set_capital_county = title:c_ilseon }
@@ -4897,19 +4967,15 @@ w20c_capitals_effect = {
 		title:d_hormuz = { set_capital_county = title:c_mandestan }
 		title:d_huainan = { set_capital_county = title:c_runzhou }
 		title:d_hunan = { set_capital_county = title:c_tanzhou }
-		title:d_ibadan = { set_capital_county = title:c_ibadan }
 		title:d_iceland = { set_capital_county = title:c_vestisland }
-		title:d_ife = { set_capital_county = title:c_ife }
-		title:d_igboland = { set_capital_county = title:c_igbo }
+		title:d_ife = { set_capital_county = title:c_ijebu }
 		title:d_indrapura = { set_capital_county = title:c_simhapura }
 		title:d_isfahan = { set_capital_county = title:c_isfahan }
 		title:d_itil = { set_capital_county = title:c_ukek }
 		title:d_jabal_kufs = { set_capital_county = title:c_bampur }
 		title:d_jalmat = { set_capital_county = title:c_kazan }
 		title:d_jamtland = { set_capital_county = title:c_angermanland }
-		title:d_jangladesh = { set_capital_county = title:c_vikramapura }
 		title:d_jawf = { set_capital_county = title:c_al_jawf }
-		title:d_jejakabhukti = { set_capital_county = title:c_kalanjara }
 		title:d_jemba = { set_capital_county = title:c_sighnaq }
 		title:d_jenne = { set_capital_county = title:c_sibi_mali }
 		title:d_jeonju = { set_capital_county = title:c_jeonju }
@@ -4924,17 +4990,13 @@ w20c_capitals_effect = {
 		title:d_jylland = { set_capital_county = title:c_aarhus }
 		title:d_kabul = { set_capital_county = title:c_bamian }
 		title:d_kaffa = { set_capital_county = title:c_gamo }
-		title:d_kagha = { set_capital_county = title:c_fika }
-		title:d_kano = { set_capital_county = title:c_kano }
 		title:d_kanyakubja = { set_capital_county = title:c_prayaga }
 		title:d_kara_khoja = { set_capital_county = title:c_chamil }
 		title:d_karelia = { set_capital_county = title:c_viipuri }
 		title:d_kasa = { set_capital_county = title:c_kasa }
 		title:d_kashgar = { set_capital_county = title:c_kashgar }
-		title:d_katsina = { set_capital_county = title:c_katsina }
 		title:d_kawar = { set_capital_county = title:c_zarma }
 		title:d_kazan = { set_capital_county = title:c_yoshkar-ola }
-		title:d_kebbi = { set_capital_county = title:c_yauri }
 		title:d_kermanshah = { set_capital_county = title:c_kermanshah }
 		title:d_khasa = { set_capital_county = title:c_dang }
 		title:d_khorezm = { set_capital_county = title:c_kath }
@@ -4955,11 +5017,9 @@ w20c_capitals_effect = {
 		title:d_kurdistan = { set_capital_county = title:c_irbil }
 		title:d_kuru = { set_capital_county = title:c_delhi }
 		title:d_kuyavia = { set_capital_county = title:c_leczycka }
-		title:d_kwararafa = { set_capital_county = title:c_bauchi }
 		title:d_lahore = { set_capital_county = title:c_lahur }
 		title:d_languedoc = { set_capital_county = title:c_toulouse }
 		title:d_lasta = { set_capital_county = title:c_amhara }
-		title:d_lata = { set_capital_county = title:c_vadodara }
 		title:d_latgalians = { set_capital_county = title:c_talava }
 		title:d_latium = { set_capital_county = title:c_roma_urbs }
 		title:d_lausitz = { set_capital_county = title:c_lubusz }
@@ -4984,12 +5044,9 @@ w20c_capitals_effect = {
 		title:d_makran = { set_capital_county = title:c_sibi }
 		title:d_makuria = { set_capital_county = title:c_dongola }
 		title:d_mallorca = { set_capital_county = title:c_mallorca }
-		title:d_mamprusi = { set_capital_county = title:c_mamprusi }
 		title:d_marrakesh = { set_capital_county = title:c_tamasna }
-		title:d_maru = { set_capital_county = title:c_mandavyapura }
-		title:d_mathura = { set_capital_county = title:c_sripatha }
+		title:d_maru = { set_capital_county = title:c_ajayameru }
 		title:d_mazovia = { set_capital_county = title:c_plocka }
-		title:d_medapata = { set_capital_county = title:c_medapata }
 		title:d_medina = { set_capital_county = title:c_mecca }
 		title:d_meissen = { set_capital_county = title:c_dresden }
 		title:d_menas = { set_capital_county = title:c_iskar }
@@ -5020,7 +5077,7 @@ w20c_capitals_effect = {
 		title:d_normandy = { set_capital_county = title:c_rouen }
 		title:d_north_saikaido = { set_capital_county = title:c_chikuzen }
 		title:d_novgorod = { set_capital_county = title:c_vodi }
-		title:d_nupe = { set_capital_county = title:c_opanda }
+		title:d_nupe = { set_capital_county = title:c_kaduna }
 		title:d_nyingchi = { set_capital_county = title:c_nyingchi }
 		title:d_nyitra = { set_capital_county = title:c_poszony }
 		title:d_oltenia = { set_capital_county = title:c_craiova }
@@ -5033,7 +5090,6 @@ w20c_capitals_effect = {
 		title:d_ostmark = { set_capital_county = title:c_berlin }
 		title:d_ostyaki = { set_capital_county = title:c_yekaterinburg }
 		title:d_ovorkhangai = { set_capital_county = title:c_karabalgasun }
-		title:d_oyo = { set_capital_county = title:c_ilorin }
 		title:d_pagan = { set_capital_county = title:c_dagon }
 		title:d_palestine = { set_capital_county = title:c_jerusalem }
 		title:d_pamir = { set_capital_county = title:c_gilgit }
@@ -5058,7 +5114,6 @@ w20c_capitals_effect = {
 		title:d_qamdo = { set_capital_county = title:c_sog }
 		title:d_qiongguan = { set_capital_county = title:c_yazhou }
 		title:d_qiongnan = { set_capital_county = title:c_chengdu }
-		title:d_ratanpur = { set_capital_county = title:c_gurgi }
 		title:d_rayy = { set_capital_county = title:c_rayy }
 		title:d_rif = { set_capital_county = title:c_melilla }
 		title:d_romagna = { set_capital_county = title:c_bologna }
@@ -5073,7 +5128,7 @@ w20c_capitals_effect = {
 		title:d_sanaa = { set_capital_county = title:c_zabid }
 		title:d_sanaag = { set_capital_county = title:c_mait }
 		title:d_sardinia = { set_capital_county = title:c_cagliari }
-		title:d_saurashtra = { set_capital_county = title:c_bhumilka }
+		title:d_saurashtra = { set_capital_county = title:c_vardhamana }
 		title:d_sauvira = { set_capital_county = title:c_surparaka }
 		title:d_savalu = { set_capital_county = title:c_ewe }
 		title:d_savo = { set_capital_county = title:c_pielinen }
@@ -5102,7 +5157,6 @@ w20c_capitals_effect = {
 		title:d_soghd = { set_capital_county = title:c_samarkand }
 		title:d_somogy = { set_capital_county = title:c_baranya }
 		title:d_steyermark = { set_capital_county = title:c_graz }
-		title:d_stravani = { set_capital_county = title:c_ludrava }
 		title:d_strymon = { set_capital_county = title:c_mosynopolis }
 		title:d_sudovia = { set_capital_county = title:c_dainava }
 		title:d_sukhothai = { set_capital_county = title:c_phetchabun }
@@ -5169,12 +5223,11 @@ w20c_capitals_effect = {
 		title:d_w20c_bav_palatinate = { set_capital_county = title:c_speyer }
 		title:d_w20c_belgian_limburg = { set_capital_county = title:c_loon }
 		title:d_w20c_belgian_luxembourg = { set_capital_county = title:c_bouillon }
-		title:d_w20c_bhavnagar = { set_capital_county = title:c_valabhi }
 		title:d_w20c_brabant = { set_capital_county = title:c_brabant }
 		title:d_w20c_brunei_home = { set_capital_county = title:c_BOR_brunei }
 		title:d_w20c_campania = { set_capital_county = title:c_salerno }
 		title:d_w20c_central_greece = { set_capital_county = title:c_aetolia }
-		title:d_w20c_central_india_home = { set_capital_county = title:c_sarangpur }
+		title:d_w20c_central_india = { set_capital_county = title:c_sarangpur }
 		title:d_w20c_chinkangshan = { set_capital_county = title:c_jizhou_3 }
 		title:d_w20c_dahomey = { set_capital_county = title:c_abomey }
 		title:d_w20c_deli = { set_capital_county = title:c_SUM_perlak }
@@ -5187,27 +5240,21 @@ w20c_capitals_effect = {
 		title:d_w20c_estremadura = { set_capital_county = title:c_lisboa }
 		title:d_w20c_faroes = { set_capital_county = title:c_faereyar }
 		title:d_w20c_fowling = { set_capital_county = title:c_fuzhou_4 }
-		title:d_w20c_georgia = { set_capital_county = title:c_odishi }
 		title:d_w20c_gothenburg = { set_capital_county = title:c_vastergotland }
 		title:d_w20c_great_plain = { set_capital_county = title:c_csanad }
 		title:d_w20c_groningen = { set_capital_county = title:c_groningen }
-		title:d_w20c_gwalior = { set_capital_county = title:c_gwalior }
-		title:d_w20c_gwandu = { set_capital_county = title:c_kebbi }
 		title:d_w20c_hail = { set_capital_county = title:c_hail }
 		title:d_w20c_hainaut = { set_capital_county = title:c_hainaut }
 		title:d_w20c_hamburg = { set_capital_county = title:c_hamburg }
 		title:d_w20c_hanover = { set_capital_county = title:c_hannover }
 		title:d_w20c_harju = { set_capital_county = title:c_reval }
-		title:d_w20c_igala = { set_capital_county = title:c_igala }
 		title:d_w20c_jimma = { set_capital_county = title:c_innarya }
 		title:d_w20c_johor = { set_capital_county = title:c_MAL_gelanggi }
-		title:d_w20c_kababish = { set_capital_county = title:c_wadi_el-milk }
 		title:d_w20c_kabul = { set_capital_county = title:c_kabul }
 		title:d_w20c_kaffa = { set_capital_county = title:c_kaffa }
 		title:d_w20c_karbala = { set_capital_county = title:c_karbala }
 		title:d_w20c_karelia = { set_capital_county = title:c_onega }
 		title:d_w20c_kaski = { set_capital_county = title:c_kaski }
-		title:d_w20c_katagum = { set_capital_county = title:c_katagum }
 		title:d_w20c_kaunas = { set_capital_county = title:c_trakai }
 		title:d_w20c_kelantan = { set_capital_county = title:c_MAL_kelantan }
 		title:d_w20c_khamseh = { set_capital_county = title:c_zanjan }
@@ -5215,9 +5262,7 @@ w20c_capitals_effect = {
 		title:d_w20c_kielce = { set_capital_county = title:c_sandomierska }
 		title:d_w20c_kirkuk = { set_capital_county = title:c_kirkuk }
 		title:d_w20c_korat = { set_capital_county = title:c_dong_si_mahosot }
-		title:d_w20c_kotah = { set_capital_county = title:c_kota }
 		title:d_w20c_kuhgiluyeh = { set_capital_county = title:c_arrajan }
-		title:d_w20c_kumasi = { set_capital_county = title:c_kumasi }
 		title:d_w20c_kuwait = { set_capital_county = title:c_samman }
 		title:d_w20c_labrang = { set_capital_county = title:c_sangqu }
 		title:d_w20c_latgale = { set_capital_county = title:c_jersika }
@@ -5227,7 +5272,6 @@ w20c_capitals_effect = {
 		title:d_w20c_lucerne = { set_capital_county = title:c_aargau }
 		title:d_w20c_madeira = { set_capital_county = title:c_madeira }
 		title:d_w20c_madrid = { set_capital_county = title:c_madrid }
-		title:d_w20c_malay_states_home = { set_capital_county = title:c_MAL_gangganegara }
 		title:d_w20c_maldives = { set_capital_county = title:c_maldives }
 		title:d_w20c_malta = { set_capital_county = title:c_malta }
 		title:d_w20c_manila = { set_capital_county = title:c_PHI_tondo }
@@ -5235,25 +5279,17 @@ w20c_capitals_effect = {
 		title:d_w20c_marrakesh = { set_capital_county = title:c_marrakesh }
 		title:d_w20c_memel = { set_capital_county = title:c_memel }
 		title:d_w20c_mikkeli = { set_capital_county = title:c_olavinlinna }
-		title:d_w20c_morvi = { set_capital_county = title:c_dhamalpur }
 		title:d_w20c_muntafiq = { set_capital_county = title:c_akhadid }
-		title:d_w20c_muri = { set_capital_county = title:c_kwararafa }
 		title:d_w20c_nakhon_sawan = { set_capital_county = title:c_chakangrao }
 		title:d_w20c_nakhon_si_thammarat = { set_capital_county = title:c_THAI_tambralinga }
 		title:d_w20c_namur = { set_capital_county = title:c_namur }
-		title:d_w20c_nawanagar = { set_capital_county = title:c_dvaraka }
 		title:d_w20c_nejd = { set_capital_county = title:c_yamama }
 		title:d_w20c_neuchatel = { set_capital_county = title:c_neuchatel }
-		title:d_w20c_nigeria_home = { set_capital_county = title:c_ijebu }
 		title:d_w20c_north_brabant = { set_capital_county = title:c_taxandria }
 		title:d_w20c_northern_ireland = { set_capital_county = title:c_oriel }
-		title:d_w20c_northern_nigeria = { set_capital_county = title:c_kaduna }
-		title:d_w20c_northern_territories = { set_capital_county = title:c_dagomba }
-		title:d_w20c_nupe = { set_capital_county = title:c_nupe }
 		title:d_w20c_nwfp = { set_capital_county = title:c_purushapura }
 		title:d_w20c_oldenburg = { set_capital_county = title:c_oldenburg }
 		title:d_w20c_overijssel = { set_capital_county = title:c_oversticht }
-		title:d_w20c_oyo = { set_capital_county = title:c_oyo }
 		title:d_w20c_palestine_south = { set_capital_county = title:c_jaffa }
 		title:d_w20c_palpa = { set_capital_county = title:c_lumbini }
 		title:d_w20c_patani = { set_capital_county = title:c_MAL_patani }
@@ -5274,7 +5310,6 @@ w20c_capitals_effect = {
 		title:d_w20c_qazvin = { set_capital_county = title:c_qazwin }
 		title:d_w20c_qom_kashan = { set_capital_county = title:c_qom }
 		title:d_w20c_quaiti = { set_capital_county = title:c_mahra }
-		title:d_w20c_rajputana_home = { set_capital_county = title:c_ajayameru }
 		title:d_w20c_riga = { set_capital_county = title:c_riga }
 		title:d_w20c_saar = { set_capital_county = title:c_saarbrucken }
 		title:d_w20c_sada = { set_capital_county = title:c_najran }
@@ -5285,9 +5320,7 @@ w20c_capitals_effect = {
 		title:d_w20c_semnan = { set_capital_county = title:c_khuwar }
 		title:d_w20c_shantung_railway = { set_capital_county = title:c_weizhou_4 }
 		title:d_w20c_silingol = { set_capital_county = title:c_LIAO_ulagaian }
-		title:d_w20c_sirohi = { set_capital_county = title:c_godwad }
 		title:d_w20c_sofia = { set_capital_county = title:c_sredets }
-		title:d_w20c_sokoto = { set_capital_county = title:c_sokoto }
 		title:d_w20c_somaliland_home = { set_capital_county = title:c_berbera }
 		title:d_w20c_south_chungchong = { set_capital_county = title:c_gongju }
 		title:d_w20c_southern_nejd = { set_capital_county = title:c_falaj }
@@ -5322,12 +5355,10 @@ w20c_capitals_effect = {
 		title:d_w20c_warsaw_city = { set_capital_county = title:c_czerska }
 		title:d_w20c_wellega = { set_capital_county = title:c_wellega }
 		title:d_w20c_western_desert = { set_capital_county = title:c_sullum }
-		title:d_w20c_western_india_home = { set_capital_county = title:c_vardhamana }
 		title:d_w20c_westphalia = { set_capital_county = title:c_munster }
 		title:d_w20c_white_nile = { set_capital_county = title:c_tagali }
 		title:d_w20c_wurttemberg_home = { set_capital_county = title:c_wurttemberg }
 		title:d_w20c_yogyakarta = { set_capital_county = title:c_JAV_mataram }
-		title:d_w20c_zaria = { set_capital_county = title:c_zaria }
 		title:d_w20c_zealand = { set_capital_county = title:c_sjaelland }
 		title:d_w20c_zurich = { set_capital_county = title:c_zurich }
 		title:d_wadai = { set_capital_county = title:c_baguirmi }
@@ -5338,7 +5369,6 @@ w20c_capitals_effect = {
 		title:d_weiwu = { set_capital_county = title:c_fuzhou_1 }
 		title:d_west_ajuraan = { set_capital_county = title:c_qalaafe }
 		title:d_west_bando = { set_capital_county = title:c_musashi }
-		title:d_west_darfur = { set_capital_county = title:c_masalit }
 		title:d_west_franconia = { set_capital_county = title:c_erbach }
 		title:d_west_sanindo = { set_capital_county = title:c_aki }
 		title:d_westfalen = { set_capital_county = title:c_waldeck }
@@ -5404,11 +5434,10 @@ w20c_capitals_effect = {
 		title:k_ghana = { set_capital_county = title:c_kayor }
 		title:k_goguryeo = { set_capital_county = title:c_yangju }
 		title:k_guannei = { set_capital_county = title:c_bianzhou }
-		title:k_gujarat = { set_capital_county = title:c_vardhamana }
 		title:k_hedong = { set_capital_county = title:c_taiyuan }
 		title:k_hellas = { set_capital_county = title:c_attica }
 		title:k_himalaya = { set_capital_county = title:c_kathmandu }
-		title:k_hujung_medini = { set_capital_county = title:c_MAL_gangganegara }
+		title:k_hujung_medini = { set_capital_county = title:c_MAL_johor }
 		title:k_hungary = { set_capital_county = title:c_visegrad }
 		title:k_igbo-benue = { set_capital_county = title:c_ijebu }
 		title:k_ireland = { set_capital_county = title:c_dublin }
@@ -5429,19 +5458,17 @@ w20c_capitals_effect = {
 		title:k_lusung = { set_capital_county = title:c_PHI_tondo }
 		title:k_maghreb = { set_capital_county = title:c_gharb }
 		title:k_malayadvipa = { set_capital_county = title:c_JAV_sunda }
-		title:k_malwa = { set_capital_county = title:c_sarangpur }
 		title:k_mesopotamia = { set_capital_county = title:c_baghdad }
 		title:k_mordvinia = { set_capital_county = title:c_saratov }
 		title:k_norway = { set_capital_county = title:c_vingulmork }
 		title:k_nubia = { set_capital_county = title:c_alodia }
 		title:k_ob = { set_capital_county = title:c_ob }
 		title:k_opolye = { set_capital_county = title:c_vladimir }
-		title:k_persia = { set_capital_county = title:c_shiraz }
+		title:k_persia = { set_capital_county = title:c_ahvaz }
 		title:k_poland = { set_capital_county = title:c_czerska }
 		title:k_pomerania = { set_capital_county = title:c_brandenburg }
 		title:k_pontic_steppe = { set_capital_county = title:c_samar }
 		title:k_portugal = { set_capital_county = title:c_lisboa }
-		title:k_rajputana = { set_capital_county = title:c_ajayameru }
 		title:k_sao = { set_capital_county = title:c_bodele }
 		title:k_serbia = { set_capital_county = title:c_beograd }
 		title:k_shiwei = { set_capital_county = title:c_LIAO_shenyang }
@@ -5456,11 +5483,12 @@ w20c_capitals_effect = {
 		title:k_viet = { set_capital_county = title:c_simhapura }
 		title:k_volga_bulgaria = { set_capital_county = title:c_nizhny_novgorod }
 		title:k_w20c_aden = { set_capital_county = title:c_mandab }
+		title:k_w20c_fars = { set_capital_county = title:c_shiraz }
 		title:k_w20c_harar = { set_capital_county = title:c_harar }
 		title:k_w20c_indochina = { set_capital_county = title:c_thang_long }
 		title:k_w20c_kerman = { set_capital_county = title:c_kirman }
+		title:k_w20c_morocco_residency = { set_capital_county = title:c_tamasna }
 		title:k_w20c_spanish_morocco = { set_capital_county = title:c_melilla }
-		title:k_w20c_straits_settlements = { set_capital_county = title:c_MAL_johor }
 		title:k_xichuan = { set_capital_county = title:c_chengdu }
 		title:k_yemen = { set_capital_county = title:c_sanaa }
 		title:k_zanj = { set_capital_county = title:c_kirinyaga }

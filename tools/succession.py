@@ -89,6 +89,8 @@ def rules(years):
             continue
         y = int(r["year"])
         kind = "house" if r["title"] == "k_arabia" else rule(r["law"], r["women"])
+        if r["title"] == "d_luxembourg":        # no man of Nassau was left, and the daughters followed
+            kind = "any"
         heirs = [r[f"heir_{i}"] for i in range(1, 5) if r[f"heir_{i}"]]
         state = years[y]
         ruler = state.holder.get(r["title"], "0")
@@ -124,7 +126,7 @@ LAW = """{key} = {{
 BODIES = {
     "men": "\t\torder_of_succession = inheritance\n\t\ttraversal_order = children\n\t\trank = oldest\n\t\ttitle_division = single_heir\n\t\tgender_law = male_only\n",
     "any": "\t\torder_of_succession = inheritance\n\t\ttraversal_order = children\n\t\trank = oldest\n\t\ttitle_division = single_heir\n\t\tgender_law = male_preference\n",
-    "house": "\t\torder_of_succession = election\n\t\telection_type = w20c_house_election\n\t\tgender_law = equal\n",
+    "house": "\t\torder_of_succession = election\n\t\telection_type = w20c_house_election\n\t\tgender_law = male_preference\n",
     "eldest": "\t\torder_of_succession = inheritance\n\t\ttraversal_order = dynasty_house\n\t\trank = oldest\n\t\ttitle_division = single_heir\n\t\tgender_law = male_only\n",
     "office": "\t\torder_of_succession = election\n\t\telection_type = w20c_office_election\n\t\tallow_same_successor = yes\n\t\tuse_term_length = yes\n\t\tgender_law = equal\n",
     "sent": "\t\torder_of_succession = generate\n\t\tpool_character_config = w20c_official\n",
@@ -151,6 +153,7 @@ w20c_office_election = {
 	elector_vote_strength = { base = 1 }
 	electors = {
 		character_sets = {
+			w20c_head = { type = holder }
 			w20c_voters = {
 				type = holder_direct_vassals
 				limit = {
@@ -225,9 +228,20 @@ w20c_house_election = {
 				has_character_flag = w20c_candidate_3
 				has_character_flag = w20c_candidate_4
 				AND = {
-					is_male = yes
 					dynasty ?= scope:holder.dynasty
+					OR = {
+						is_male = yes
+						AND = {
+							is_child_of = scope:holder
+							scope:title = { has_variable = w20c_daughters }
+						}
+					}
 				}
+			}
+			# A player's campaign ends when the crown leaves his dynasty.
+			trigger_if = {
+				limit = { scope:holder = { is_ai = no } }
+				dynasty ?= scope:holder.dynasty
 			}
 		}
 	}
@@ -237,7 +251,16 @@ w20c_house_election = {
 		modifier = { add = 60 scope:candidate = { has_character_flag = w20c_candidate_2 } }
 		modifier = { add = 40 scope:candidate = { has_character_flag = w20c_candidate_3 } }
 		modifier = { add = 25 scope:candidate = { has_character_flag = w20c_candidate_4 } }
-		modifier = { add = 40 scope:candidate = { is_child_of = scope:holder } }
+		modifier = {
+			add = 200
+			scope:candidate = {
+				is_child_of = scope:holder
+				OR = {
+					is_male = yes
+					scope:title = { has_variable = w20c_daughters }
+				}
+			}
+		}
 		modifier = { add = 20 scope:candidate = { is_adult = yes } }
 		modifier = { add = 10 scope:candidate = { age >= 25 } }
 	}
@@ -287,11 +310,55 @@ w20c_reborn_child = {
 
 def effects(years):
     found, styles = rules(years), wording(years)
+    daughters = {(r["title"], int(r["year"])) for r in table("succession.csv") if r["women"] == "yes"}
     out = ["# Written by tools/succession.py from data/realms and data/map.\n\n"
            "w20c_set_law = {\n\tif = {\n\t\tlimit = { NOT = { has_realm_law = $LAW$ } }\n\t\tadd_realm_law_skip_effects = $LAW$\n\t}\n}\n\n"
            "# Title scope. The holder of an office lives by its rule and bears its style.\n"
            "w20c_take_office_effect = {\n\tif = {\n\t\tlimit = {\n\t\t\texists = holder\n\t\t\tholder.primary_title = this\n\t\t}\n"
            "\t\tsave_scope_as = w20c_office\n\t\tholder = {\n"
+           "\t\t\t# He goes back to his family when he leaves office, and a player goes with him. CK3 makes whoever\n"
+           "\t\t\t# gets a family title a governor and resets his laws, so this comes first.\n"
+           "\t\t\tif = {\n"
+           "\t\t\t\tlimit = {\n"
+           "\t\t\t\t\tscope:w20c_office = { var:w20c_rule ?= flag:office }\n"
+           "\t\t\t\t\tOR = {\n"
+           "\t\t\t\t\t\tgovernment_has_flag = government_is_feudal\n"
+           "\t\t\t\t\t\tgovernment_has_flag = government_is_clan\n"
+           "\t\t\t\t\t\tgovernment_has_flag = government_is_administrative\n"
+           "\t\t\t\t\t\tgovernment_has_flag = government_is_tribal\n"
+           "\t\t\t\t\t}\n"
+           "\t\t\t\t\tOR = {\n"
+           "\t\t\t\t\t\tNOT = { has_government = w20c_civil_government }\n"
+           "\t\t\t\t\t\tAND = {\n"
+           "\t\t\t\t\t\t\tis_house_head = yes\n"
+           "\t\t\t\t\t\t\tNOT = { any_held_title = { is_noble_family_title = yes } }\n"
+           "\t\t\t\t\t\t}\n"
+           "\t\t\t\t\t}\n"
+           "\t\t\t\t}\n"
+           "\t\t\t\tif = {\n"
+           "\t\t\t\t\tlimit = {\n"
+           "\t\t\t\t\t\thas_dlc_feature = roads_to_power\n"
+           "\t\t\t\t\t\tis_house_head = yes\n"
+           "\t\t\t\t\t\tNOT = { any_held_title = { is_noble_family_title = yes } }\n"
+           "\t\t\t\t\t}\n"
+           "\t\t\t\t\tgive_noble_family_title = {\n"
+           "\t\t\t\t\t\tname = noble_family_name\n"
+           "\t\t\t\t\t\ttier = county\n"
+           "\t\t\t\t\t\tarticle = DEFAULT_TITLE_NAME_ARTICLE\n"
+           "\t\t\t\t\t\tgovernment = administrative_government\n"
+           "\t\t\t\t\t\tliege = this\n"
+           "\t\t\t\t\t\tsave_scope_as = w20c_family_title\n"
+           "\t\t\t\t\t}\n"
+           "\t\t\t\t}\n"
+           "\t\t\t\tevery_held_title = {\n"
+           "\t\t\t\t\tlimit = {\n"
+           "\t\t\t\t\t\ttier = tier_county\n"
+           "\t\t\t\t\t\ttitle_province ?= { has_holding_type = tribal_holding }\n"
+           "\t\t\t\t\t}\n"
+           "\t\t\t\t\ttitle_province = { set_holding_type = castle_holding }\n"
+           "\t\t\t\t}\n"
+           "\t\t\t\tchange_government = w20c_civil_government\n"
+           "\t\t\t}\n"
            "\t\t\tif = {\n\t\t\t\tlimit = { scope:w20c_office = { has_variable = w20c_rule } }\n"
            "\t\t\t\tswitch = {\n\t\t\t\t\ttrigger = scope:w20c_office.var:w20c_rule\n"]
     out += [f"\t\t\t\t\tflag:{kind} = {{ w20c_set_law = {{ LAW = {key} }} }}\n" for kind, (key, _, _) in RULES.items()]
@@ -301,12 +368,6 @@ def effects(years):
     out.append("\t\t\t\t}\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = {\n\t\t\t\t\tscope:w20c_office = { has_variable = w20c_again }\n\t\t\t\t\tNOT = { has_character_flag = w20c_retires }\n\t\t\t\t}\n"
                "\t\t\t\tadd_character_flag = w20c_may_run_again\n\t\t\t}\n"
                "\t\t\telse_if = {\n\t\t\t\tlimit = { has_character_flag = w20c_may_run_again }\n\t\t\t\tremove_character_flag = w20c_may_run_again\n\t\t\t}\n"
-               "\t\t\t# He goes back to his family when he leaves office, and a player goes with him.\n"
-               "\t\t\tif = {\n\t\t\t\tlimit = {\n\t\t\t\t\tscope:w20c_office.var:w20c_rule ?= flag:office\n\t\t\t\t\thas_dlc_feature = roads_to_power\n"
-               "\t\t\t\t\tis_house_head = yes\n\t\t\t\t\tNOT = { any_held_title = { is_noble_family_title = yes } }\n\t\t\t\t}\n"
-               "\t\t\t\tgive_noble_family_title = {\n\t\t\t\t\tname = noble_family_name\n\t\t\t\t\ttier = county\n"
-               "\t\t\t\t\tarticle = DEFAULT_TITLE_NAME_ARTICLE\n\t\t\t\t\tgovernment = administrative_government\n\t\t\t\t\tliege = this\n"
-               "\t\t\t\t\tsave_scope_as = w20c_family_title\n\t\t\t\t}\n\t\t\t}\n"
                "\t\t\tif = {\n\t\t\t\tlimit = { scope:w20c_office = { has_variable = w20c_style } }\n"
                "\t\t\t\tswitch = {\n\t\t\t\t\ttrigger = scope:w20c_office.var:w20c_style\n")
     keys = sorted({state_key(r) for r in styles})
@@ -331,6 +392,18 @@ def effects(years):
                "\t\t\t\tgender = male\n\t\t\t\tage = { 1 16 }\n\t\t\t\tculture = scope:w20c_head.culture\n\t\t\t\tfaith = scope:w20c_head.faith\n"
                "\t\t\t\tdynasty_house = scope:w20c_head.house\n\t\t\t\tfather = scope:w20c_head\n\t\t\t\tsave_scope_as = w20c_son\n\t\t\t}\n"
                "\t\t}\n\t}\n}\n\n"
+               "# A president's family has no claim to his office. When a player holds one and has no family in the\n"
+               "# game, a child keeps the family title, so that the campaign does not end with him.\n"
+               "w20c_player_family_effect = {\n\tevery_player = {\n\t\tif = {\n\t\t\tlimit = {\n\t\t\t\tis_ruler = yes\n\t\t\t\texists = house\n"
+               "\t\t\t\tage >= 20\n\t\t\t\tNOT = { exists = player_heir }\n\t\t\t}\n\t\t\tsave_scope_as = w20c_head\n"
+               + "".join(f"\t\t\t{word} = {{\n\t\t\t\tlimit = {{ {limit} }}\n\t\t\t\tw20c_player_child = {{ PARENT = {parent} YOUNG = {a} OLD = {b} }}\n\t\t\t}}\n"
+                         for word, limit, parent, a, b in (("if", "is_male = yes age >= 42", "father", 17, 22), ("else_if", "is_male = yes", "father", 1, 3),
+                                                           ("else_if", "age >= 42", "mother", 17, 22), ("else_if", "age >= 20", "mother", 1, 3)))
+               + "\t\t}\n\t}\n}\n\n"
+               "w20c_player_child = {\n\tcreate_character = {\n\t\tlocation = scope:w20c_head.location\n\t\tgender = male\n\t\tage = { $YOUNG$ $OLD$ }\n"
+               "\t\tculture = scope:w20c_head.culture\n\t\tfaith = scope:w20c_head.faith\n\t\tdynasty_house = scope:w20c_head.house\n"
+               "\t\t$PARENT$ = scope:w20c_head\n\t\tsave_scope_as = w20c_child\n\t}\n"
+               "\tif = {\n\t\tlimit = { NOT = { scope:w20c_child = { is_courtier_of = scope:w20c_head } } }\n\t\tadd_courtier = scope:w20c_child\n\t}\n}\n\n"
                "w20c_office = {\n\ttitle:$TITLE$ = {\n\t\tset_variable = { name = w20c_rule value = flag:$RULE$ }\n"
                "\t\tadd_to_global_variable_list = { name = w20c_offices target = this }\n\t}\n}\n\n"
                "w20c_candidate = {\n\tcharacter:$WHO$ ?= {\n\t\tif = {\n\t\t\tlimit = { is_alive = yes }\n"
@@ -345,6 +418,8 @@ def effects(years):
             out.append(f"\t\tw20c_office = {{ TITLE = {t} RULE = {kind} }}\n")
             if term:
                 out.append(f"\t\ttitle:{t} = {{ set_variable = {{ name = w20c_term value = {term} }} }}\n")
+            if kind == "house" and (t, y) in daughters:
+                out.append(f"\t\ttitle:{t} = {{ set_variable = w20c_daughters }}\n")
             if (t, y) in RETIRING:
                 out.append(f"\t\ttitle:{t}.holder = {{ add_character_flag = w20c_retires }}\n")
             if (t, y) in AGAIN:
@@ -431,6 +506,8 @@ ACTION = """# Rules of succession and the pacts between states.
 on_game_start = { on_actions = { w20c_succession_start } }
 yearly_global_pulse = { on_actions = { w20c_succession_yearly } }
 on_title_gain = { on_actions = { w20c_office_gained } }
+quarterly_playable_pulse = { on_actions = { w20c_player_family } }
+on_death = { on_actions = { w20c_player_succession } }
 on_war_started = { on_actions = { w20c_guarantees } }
 
 w20c_succession_start = {
@@ -459,6 +536,51 @@ w20c_succession_yearly = {
 			w20c_refill_candidates_effect = yes
 		}
 		w20c_pacts_effect = yes
+		w20c_player_family_effect = yes
+	}
+}
+
+# A player may take over somebody else at any time.
+w20c_player_family = {
+	trigger = {
+		is_ai = no
+		has_global_variable = w20c_succession_started
+	}
+	effect = { w20c_player_family_effect = yes }
+}
+
+# root is about to die. CK3 passes over an heir who already governs something, and would end a
+# player's campaign. When the crown stays in his dynasty, he goes on as the man who gets it.
+w20c_player_succession = {
+	trigger = {
+		is_ai = no
+		has_global_variable = w20c_succession_started
+		exists = primary_title
+		primary_title = {
+			has_variable = w20c_rule
+			NOR = {
+				var:w20c_rule = flag:office
+				var:w20c_rule = flag:sent
+				var:w20c_rule = flag:reborn
+			}
+		}
+	}
+	effect = {
+		# Only his own dynasty may follow a player, so the votes are counted again.
+		if = {
+			limit = { primary_title = { var:w20c_rule = flag:house } }
+			primary_title = { every_elector = { recalculate_succession_election_vote = yes } }
+		}
+		if = {
+			limit = {
+				exists = primary_title.current_heir
+				primary_title.current_heir = { is_ai = yes }
+				primary_title.current_heir.dynasty ?= dynasty
+				NOT = { player_heir ?= primary_title.current_heir }
+			}
+			primary_title.current_heir = { save_scope_as = w20c_next }
+			set_player_character = scope:w20c_next
+		}
 	}
 }
 
@@ -476,6 +598,16 @@ w20c_office_gained = {
 				exists = scope:previous_holder
 				NOT = { scope:previous_holder = root }
 				scope:previous_holder = { is_alive = yes }
+			}
+			# He lives on as the head of a family.
+			scope:previous_holder = {
+				if = {
+					limit = {
+						has_government = w20c_civil_government
+						is_landed = no
+					}
+					change_government = administrative_government
+				}
 			}
 			if = {
 				limit = { scope:title = { var:w20c_term ?= 1 } }

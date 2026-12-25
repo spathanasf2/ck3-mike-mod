@@ -50,7 +50,8 @@ class ConstitutionTests(unittest.TestCase):
     def test_no_transfer_of_character_or_royal_title(self):
         for folder in ("events", "common"):
             for file in (MOD/folder).rglob("*.txt"):
-                self.assertNotIn("set_player_character", read(file), file)
+                if file.name != "07_w20c_succession.txt":       # a death only, see test_succession
+                    self.assertNotIn("set_player_character", read(file), file)
         power = script("diarchies/diarchy_types/w20c_cabinet")["w20c_premiership"]
         self.assertEqual(scalar(power, "succession"), "no")
         self.assertIn(scalar(power, "end_interaction"), script("character_interactions/w20c_ministry"))

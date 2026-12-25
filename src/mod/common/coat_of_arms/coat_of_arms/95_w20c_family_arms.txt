@@ -34,6 +34,7 @@ house_w20c_glucksburg = 224
 house_w20c_cambridge = 12446
 house_w20c_philippe_orleans = 329
 house_w20c_kropotkin = 705
+house_w20c_iyasu = 7246
 house_w20c_nogi = japanese_minamoto_uda
 house_w20c_konoe = japanese_fujiwara
 house_w20c_nagako = japanese_yamato

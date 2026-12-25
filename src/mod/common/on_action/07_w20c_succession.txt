@@ -2,6 +2,8 @@
 on_game_start = { on_actions = { w20c_succession_start } }
 yearly_global_pulse = { on_actions = { w20c_succession_yearly } }
 on_title_gain = { on_actions = { w20c_office_gained } }
+quarterly_playable_pulse = { on_actions = { w20c_player_family } }
+on_death = { on_actions = { w20c_player_succession } }
 on_war_started = { on_actions = { w20c_guarantees } }
 
 w20c_succession_start = {
@@ -30,6 +32,51 @@ w20c_succession_yearly = {
 			w20c_refill_candidates_effect = yes
 		}
 		w20c_pacts_effect = yes
+		w20c_player_family_effect = yes
+	}
+}
+
+# A player may take over somebody else at any time.
+w20c_player_family = {
+	trigger = {
+		is_ai = no
+		has_global_variable = w20c_succession_started
+	}
+	effect = { w20c_player_family_effect = yes }
+}
+
+# root is about to die. CK3 passes over an heir who already governs something, and would end a
+# player's campaign. When the crown stays in his dynasty, he goes on as the man who gets it.
+w20c_player_succession = {
+	trigger = {
+		is_ai = no
+		has_global_variable = w20c_succession_started
+		exists = primary_title
+		primary_title = {
+			has_variable = w20c_rule
+			NOR = {
+				var:w20c_rule = flag:office
+				var:w20c_rule = flag:sent
+				var:w20c_rule = flag:reborn
+			}
+		}
+	}
+	effect = {
+		# Only his own dynasty may follow a player, so the votes are counted again.
+		if = {
+			limit = { primary_title = { var:w20c_rule = flag:house } }
+			primary_title = { every_elector = { recalculate_succession_election_vote = yes } }
+		}
+		if = {
+			limit = {
+				exists = primary_title.current_heir
+				primary_title.current_heir = { is_ai = yes }
+				primary_title.current_heir.dynasty ?= dynasty
+				NOT = { player_heir ?= primary_title.current_heir }
+			}
+			primary_title.current_heir = { save_scope_as = w20c_next }
+			set_player_character = scope:w20c_next
+		}
 	}
 }
 
@@ -47,6 +94,16 @@ w20c_office_gained = {
 				exists = scope:previous_holder
 				NOT = { scope:previous_holder = root }
 				scope:previous_holder = { is_alive = yes }
+			}
+			# He lives on as the head of a family.
+			scope:previous_holder = {
+				if = {
+					limit = {
+						has_government = w20c_civil_government
+						is_landed = no
+					}
+					change_government = administrative_government
+				}
 			}
 			if = {
 				limit = { scope:title = { var:w20c_term ?= 1 } }

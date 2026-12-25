@@ -27,7 +27,8 @@ class PremierTests(unittest.TestCase):
         # The release must leave them to the player.
         for folder in ("common/decisions", "common/scripted_effects", "common/on_action", "events"):
             for p in (MOD / folder).rglob("*.txt"):
-                self.assertNotRegex(read(p), r"\bset_player_character\s*=", str(p))
+                if p.name != "07_w20c_succession.txt":          # a death only, see test_succession
+                    self.assertNotRegex(read(p), r"\bset_player_character\s*=", str(p))
         for key in ("common/scripted_rules/00_rules.txt", "gui/window_character_selection.gui",
                     "gui/window_game_menu.gui", "gui/window_bookmarks.gui"):
             self.assertFalse((MOD / key).exists(), key)

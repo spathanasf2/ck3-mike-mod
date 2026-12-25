@@ -125,12 +125,6 @@ d_w20c_belgian_luxembourg = {
 	definite_form = no
 }
 
-d_w20c_bhavnagar = {
-	color = { 204 127 125 }
-	capital = c_valabhi
-	definite_form = no
-}
-
 d_w20c_bornu = {
 	color = { 192 135 102 }
 	capital = c_bornu
@@ -167,8 +161,8 @@ d_w20c_central_greece = {
 	definite_form = no
 }
 
-d_w20c_central_india_home = {
-	color = { 205 74 70 }
+d_w20c_central_india = {
+	color = { 75 208 156 }
 	capital = c_sarangpur
 	definite_form = no
 }
@@ -293,8 +287,8 @@ d_w20c_faroes = {
 	definite_form = no
 }
 
-d_w20c_fourth_army_home = {
-	color = { 130 151 150 }
+d_w20c_fourth_army = {
+	color = { 174 76 114 }
 	capital = c_turuberan
 	definite_form = no
 }
@@ -302,12 +296,6 @@ d_w20c_fourth_army_home = {
 d_w20c_fowling = {
 	color = { 102 128 83 }
 	capital = c_fuzhou_4
-	definite_form = no
-}
-
-d_w20c_georgia = {
-	color = { 101 120 97 }
-	capital = c_odishi
 	definite_form = no
 }
 
@@ -344,18 +332,6 @@ d_w20c_great_plain = {
 d_w20c_groningen = {
 	color = { 62 145 97 }
 	capital = c_groningen
-	definite_form = no
-}
-
-d_w20c_gwalior = {
-	color = { 205 183 150 }
-	capital = c_gwalior
-	definite_form = no
-}
-
-d_w20c_gwandu = {
-	color = { 136 86 84 }
-	capital = c_kebbi
 	definite_form = no
 }
 
@@ -440,12 +416,6 @@ d_w20c_johor = {
 d_w20c_jubaland = {
 	color = { 108 83 73 }
 	capital = c_pate
-	definite_form = no
-}
-
-d_w20c_kababish = {
-	color = { 75 102 135 }
-	capital = c_wadi_el-milk
 	definite_form = no
 }
 
@@ -563,21 +533,9 @@ d_w20c_korat = {
 	definite_form = no
 }
 
-d_w20c_kotah = {
-	color = { 87 96 138 }
-	capital = c_kota
-	definite_form = no
-}
-
 d_w20c_kuhgiluyeh = {
 	color = { 196 86 99 }
 	capital = c_arrajan
-	definite_form = no
-}
-
-d_w20c_kumasi = {
-	color = { 136 183 84 }
-	capital = c_kumasi
 	definite_form = no
 }
 
@@ -644,12 +602,6 @@ d_w20c_madrid = {
 d_w20c_majeerteen = {
 	color = { 157 110 209 }
 	capital = c_busaso
-	definite_form = no
-}
-
-d_w20c_malay_states_home = {
-	color = { 107 143 155 }
-	capital = c_MAL_gangganegara
 	definite_form = no
 }
 
@@ -725,12 +677,6 @@ d_w20c_monastir = {
 	definite_form = no
 }
 
-d_w20c_morvi = {
-	color = { 94 206 105 }
-	capital = c_dhamalpur
-	definite_form = no
-}
-
 d_w20c_mukri = {
 	color = { 76 209 116 }
 	capital = c_bailaqan
@@ -740,12 +686,6 @@ d_w20c_mukri = {
 d_w20c_muntafiq = {
 	color = { 139 130 130 }
 	capital = c_akhadid
-	definite_form = no
-}
-
-d_w20c_muri = {
-	color = { 111 207 147 }
-	capital = c_kwararafa
 	definite_form = no
 }
 
@@ -773,12 +713,6 @@ d_w20c_nan = {
 	definite_form = no
 }
 
-d_w20c_nawanagar = {
-	color = { 119 164 84 }
-	capital = c_dvaraka
-	definite_form = no
-}
-
 d_w20c_nejd = {
 	color = { 184 106 122 }
 	capital = c_yamama
@@ -794,12 +728,6 @@ d_w20c_neuchatel = {
 d_w20c_nguru = {
 	color = { 137 143 74 }
 	capital = c_munio
-	definite_form = no
-}
-
-d_w20c_nigeria_home = {
-	color = { 191 95 89 }
-	capital = c_ijebu
 	definite_form = no
 }
 
@@ -821,21 +749,9 @@ d_w20c_northern_ireland = {
 	definite_form = no
 }
 
-d_w20c_northern_nigeria = {
-	color = { 91 61 65 }
-	capital = c_kaduna
-	definite_form = no
-}
-
 d_w20c_northern_nigeria_home = {
 	color = { 182 155 119 }
 	capital = c_kyadya
-	definite_form = no
-}
-
-d_w20c_northern_territories = {
-	color = { 113 64 75 }
-	capital = c_dagomba
 	definite_form = no
 }
 
@@ -1013,12 +929,6 @@ d_w20c_quaiti = {
 	definite_form = no
 }
 
-d_w20c_rajputana_home = {
-	color = { 104 183 132 }
-	capital = c_ajayameru
-	definite_form = no
-}
-
 d_w20c_riau_lingga = {
 	color = { 64 124 161 }
 	capital = c_SUM_lingga
@@ -1109,12 +1019,6 @@ d_w20c_sirhan = {
 	definite_form = no
 }
 
-d_w20c_sirohi = {
-	color = { 160 134 79 }
-	capital = c_godwad
-	definite_form = no
-}
-
 d_w20c_sofia = {
 	color = { 114 66 96 }
 	capital = c_sredets
@@ -1160,12 +1064,6 @@ d_w20c_st_gallen = {
 d_w20c_stavropol = {
 	color = { 130 196 136 }
 	capital = c_besinada
-	definite_form = no
-}
-
-d_w20c_straits_settlements = {
-	color = { 151 167 107 }
-	capital = c_MAL_johor
 	definite_form = no
 }
 
@@ -1256,12 +1154,6 @@ d_w20c_tarnopol = {
 d_w20c_taza_ujda = {
 	color = { 126 183 67 }
 	capital = c_wajda
-	definite_form = no
-}
-
-d_w20c_tegali = {
-	color = { 121 94 126 }
-	capital = c_tagali
 	definite_form = no
 }
 
@@ -1397,12 +1289,6 @@ d_w20c_western_desert = {
 	definite_form = no
 }
 
-d_w20c_western_india_home = {
-	color = { 169 70 94 }
-	capital = c_vardhamana
-	definite_form = no
-}
-
 d_w20c_western_serbia = {
 	color = { 91 93 91 }
 	capital = c_macva
@@ -1505,15 +1391,15 @@ k_w20c_kerman = {
 	definite_form = no
 }
 
-k_w20c_spanish_morocco = {
-	color = { 201 137 95 }
-	capital = c_melilla
+k_w20c_morocco_residency = {
+	color = { 61 104 177 }
+	capital = c_tamasna
 	definite_form = no
 }
 
-k_w20c_straits_settlements = {
-	color = { 152 121 154 }
-	capital = c_MAL_johor
+k_w20c_spanish_morocco = {
+	color = { 201 137 95 }
+	capital = c_melilla
 	definite_form = no
 }
 

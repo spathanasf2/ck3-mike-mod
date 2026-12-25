@@ -1,8 +1,8 @@
 ﻿THE WARS OF THE 20TH CENTURY
 States, provinces, succession and alliances on 1 January 1901 and 1929
 
-Every state is divided into its real provinces. 482 of them have their real
-governor or prince in 1901 and 485 in 1929. Where history left no name we
+Every state is divided into its real provinces. 518 of them have their real
+governor or prince in 1901 and 531 in 1929. Where history left no name we
 could trust, a nameless local lord stands in.
 
 Every ruler has held his title since his real accession, so Franz Joseph
@@ -19,9 +19,9 @@ constitutions are as they were.
 ALLIANCES
 
 18 alliances are in force at the start and outlive the men who signed them.
-They end when the partners fight each other. In 33 cases a power comes to help
-when the state it protects is attacked. Friendships and quarrels change
-opinions only.
+They end when the partners fight each other. In 30 cases a power comes to help
+when the state it protects is attacked, listed as Defence. The other pledges,
+friendships and quarrels change opinions only.
 
 
 1901
@@ -38,44 +38,43 @@ Pacts in force
   alliance.
   Alliance: France and Russia. Franco-Russian Alliance.
   Alliance: British Empire and Portugal. Anglo-Portuguese Alliance.
-  Protection: British Empire and Belgium. Treaty of London 1839.
-  Protection: France and Belgium. Treaty of London 1839.
-  Protection: German Empire and Belgium. Treaty of London 1839.
-  Protection: Austria-Hungary and Belgium. Treaty of London 1839.
-  Protection: Russia and Belgium. Treaty of London 1839.
-  Protection: British Empire and Luxemburg. Treaty of London 1867.
-  Protection: France and Luxemburg. Treaty of London 1867.
-  Protection: German Empire and Luxemburg. Treaty of London 1867.
-  Protection: Austria-Hungary and Luxemburg. Treaty of London 1867.
-  Protection: Russia and Luxemburg. Treaty of London 1867.
-  Protection: Italy and Luxemburg. Treaty of London 1867.
-  Protection: Netherlands and Luxemburg. Treaty of London 1867.
-  Protection: British Empire and Switzerland. Swiss neutrality act of 1815.
-  Protection: France and Switzerland. Swiss neutrality act of 1815.
-  Protection: German Empire and Switzerland. Swiss neutrality act of 1815.
-  Protection: Austria-Hungary and Switzerland. Swiss neutrality act of 1815.
-  Protection: Russia and Switzerland. Swiss neutrality act of 1815.
-  Protection: Portugal and Switzerland. Swiss neutrality act of 1815.
-  Protection: British Empire and Greece. Protecting powers of Greece.
-  Protection: France and Greece. Protecting powers of Greece.
-  Protection: Russia and Greece. Protecting powers of Greece.
-  Protection: British Empire and Crete. Protecting powers of Crete.
-  Protection: France and Crete. Protecting powers of Crete.
-  Protection: Russia and Crete. Protecting powers of Crete.
-  Protection: Italy and Crete. Protecting powers of Crete.
-  Protection: British Empire and Sweden. November Treaty of 1855.
-  Protection: British Empire and Norway. November Treaty of 1855.
-  Protection: France and Sweden. November Treaty of 1855.
-  Protection: France and Norway. November Treaty of 1855.
-  Protection: British Empire and Ottoman Empire. Cyprus Convention.
-  Protection: British Empire and Afghanistan. British pledge to the Amir.
-  Protection: British Empire and Koweit. Anglo-Koweiti Agreement.
-  Protection: British Empire and Bahrein. British protection of Bahrein.
-  Protection: British Empire and Trucial Coast. Exclusive Agreements.
-  Protection: British Empire and Oman. British support of the Sultan of
-  Muscat.
-  Protection: British Empire and Siam. Anglo-Siamese Secret Convention.
-  Protection: Nepal and Tibet. Treaty of Thapathali.
+  Defence: British Empire and Belgium. Treaty of London 1839.
+  Defence: France and Belgium. Treaty of London 1839.
+  Defence: German Empire and Belgium. Treaty of London 1839.
+  Defence: Austria-Hungary and Belgium. Treaty of London 1839.
+  Defence: Russia and Belgium. Treaty of London 1839.
+  Defence: British Empire and Luxemburg. Treaty of London 1867.
+  Defence: France and Luxemburg. Treaty of London 1867.
+  Defence: German Empire and Luxemburg. Treaty of London 1867.
+  Defence: Austria-Hungary and Luxemburg. Treaty of London 1867.
+  Defence: Russia and Luxemburg. Treaty of London 1867.
+  Defence: Italy and Luxemburg. Treaty of London 1867.
+  Defence: Netherlands and Luxemburg. Treaty of London 1867.
+  Defence: British Empire and Switzerland. Swiss neutrality act of 1815.
+  Defence: France and Switzerland. Swiss neutrality act of 1815.
+  Defence: German Empire and Switzerland. Swiss neutrality act of 1815.
+  Defence: Austria-Hungary and Switzerland. Swiss neutrality act of 1815.
+  Defence: Russia and Switzerland. Swiss neutrality act of 1815.
+  Defence: Portugal and Switzerland. Swiss neutrality act of 1815.
+  Defence: British Empire and Greece. Protecting powers of Greece.
+  Defence: France and Greece. Protecting powers of Greece.
+  Defence: Russia and Greece. Protecting powers of Greece.
+  Defence: British Empire and Crete. Protecting powers of Crete.
+  Defence: France and Crete. Protecting powers of Crete.
+  Defence: Russia and Crete. Protecting powers of Crete.
+  Defence: Italy and Crete. Protecting powers of Crete.
+  Defence: British Empire and Sweden. November Treaty of 1855.
+  Defence: British Empire and Norway. November Treaty of 1855.
+  Defence: France and Sweden. November Treaty of 1855.
+  Defence: France and Norway. November Treaty of 1855.
+  Defence: British Empire and Ottoman Empire. Cyprus Convention.
+  Defence: British Empire and Afghanistan. British pledge to the Amir.
+  Defence: British Empire and Koweit. Anglo-Koweiti Agreement.
+  Defence: British Empire and Bahrein. British protection of Bahrein.
+  Defence: British Empire and Trucial Coast. Exclusive Agreements.
+  Defence: British Empire and Oman. British support of the Sultan of Muscat.
+  Defence: British Empire and Siam. Anglo-Siamese Secret Convention.
+  Defence: Nepal and Tibet. Treaty of Thapathali.
   Friendship: Austria-Hungary and Russia. Austro-Russian Balkan agreement.
   Friendship: France and Italy. Barrère-Visconti Venosta letters.
   Friendship: British Empire and German Empire. Yangtze Agreement.
@@ -105,7 +104,7 @@ Pacts in force
   Quarrel: France and Bornu. War against Rabih's sons.
 
 Empire of Abyssinia
-  Emperor Menelik II, since 1 March 1889. Capital: Addis Ababa.
+  Emperor Menelik II, since 10 March 1889. Capital: Addis Ababa.
   The house chooses among its men. Next: Lij Iyasu, Ras Makonnen, Zewditu,
   Tafari Makonnen.
     Sultanate of Aussa: Sultan Mahammad Hanfare
@@ -170,22 +169,25 @@ Kingdom of Belgium
     Province of Liège: Governor Léon Pety de Thozée
     Province of Luxembourg: Governor Édouard Orban de Xivry
     Province of Namur: Governor Charles de Montpellier
+    Province of West Flanders: Governor Jean-Baptiste de Bethune
 
 State of Bhutan
   Penlop Ugyen Wangchuck, since 1 January 1882. Capital: Trongsa.
   Elected. Candidates: Dawa Penjor, Yeshe Ngodub.
+    Penlopship of Paro: Penlop Dawa Penjor
     Regency of Punakha: Deb Raja Sangye Dorji
 
 Khanate of Bokhara
   Emir Abd al-Ahad Khan, since 12 November 1885. Capital: Bukhara.
   Eldest son, then the nearest men of the house. Next: Alim Khan.
+    Beylik of Hisar: Bek Astanakul Bek
     Beylik of Karshi: Bek Alim Khan
 
 Sultanate of Bornu
   Sultan Fadlallah bin Rabih, since 22 April 1900. Capital: Maiduguri.
   The house chooses among its men. Next: Muhammad Niebe, Abubakar Garbai, Umar
   Sanda Kura.
-    Shehudom of Dikwa: Shehu Abubakar Garbai
+    Emirate of Dikwa: Shehu Masta Gumsumi
     Sultanate of Mandara: Sultan Umar Adjara
 
 British Empire
@@ -196,33 +198,21 @@ British Empire
       Sultanate of Shihr and Mukalla: Sultan Awadh bin Umar
     Condominium of the Anglo-Egyptian Sudan: Governor-General Reginald Wingate
       Province of Dongola: Governor Augustus de Segur McKerrell
-      Kingdom of Tegali: Makk Jayli
-    State of Baroda: Maharaja Sayajirao Gaekwad III
     Protectorate of British Somaliland: Consul-General James Hayes Sadler
       Sultanate of Warsangeli: Sultan Mahmud Ali Shire
     Sultanate of Brunei: Sultan Hashim Jalilul Alam Aqamaddin
-    Agency of Central India: Agent to the Governor-General Charles Stuart
-    Bayley
-      State of Barwani: Rana Ranjit Singh
-      State of Bhopal: Nawab Shah Jahan Begum
-      State of Rewa: Maharaja Venkat Raman Singh
     Crown Colony of Ceylon: Governor West Ridgeway
       Sultanate of the Maldive Islands: Sultan Imaduddin VI
     Protectorate of Cyprus: High Commissioner William Haynes-Smith
     Protectorate of East Africa: Commissioner Charles Eliot
       Province of Tanaland: Sub-commissioner Alexander Stuart Rogers
       Province of Ukamba: Sub-commissioner John Ainsworth
-    Federation of the Federated Malay States: Resident-General Frank
-    Swettenham
-      Sultanate of Pahang: Sultan Ahmad al-Muazzam
     Colony of the Gambia: Administrator Horace Major Brandford Griffith
     Crown Colony of the Gold Coast: Governor Matthew Nathan
-      Occupied Territory of Ashanti: Resident Cecil Hamilton Armitage
-      Kingdom of Gonja: Yagbonwura Abudu Pontomprong
+      Occupied Territory of Ashanti: Resident Donald Stewart
       Protectorate of the Northern Territories: Commissioner Arthur Henry
       Morris
-    State of Gwalior: Maharaja Madho Rao Scindia
-    State of Hyderabad: Nizam Mahbub Ali Khan
+        Kingdom of Gonja: Yagbonwura Abudu Pontomprong
     Viceroyalty of India: Viceroy George Nathaniel Curzon
       Penal Settlement of the Andaman and Nicobar Islands: Chief Commissioner
       Richard Carnac Temple
@@ -230,35 +220,62 @@ British Empire
         State of Manipur: Raja Churachand Singh
       Agency of Baluchistan: Agent to the Governor-General Charles Yate
         Khanate of Kalat: Khan Mahmud Khan II
+        State of Las Bela: Jam Kamal Khan
+      State of Baroda: Maharaja Sayajirao Gaekwad III
       Province of Bengal: Lieutenant-Governor John Woodburn
         State of Cooch Behar: Maharaja Nripendra Narayan
         State of Hill Tippera: Raja Radha Kishore Manikya
         State of Mayurbhanj: Raja Sriram Chandra
         Protectorate of Sikkim: Maharaja Thutob Namgyal
-      Assigned District of Berar: Resident David Barr
+        State of Surguja: Maharaja Raghunath Saran Singh Deo
+      Assigned Districts of Berar: Resident David Barr
       Presidency of Bombay: Governor Henry Northcote
         State of Bhavnagar: Thakore Sahib Bhavsinhji II
         State of Cutch: Maharao Khengarji III
+        State of Idar: Maharaja Kesri Singh
         State of Junagadh: Nawab Rasul Khan
         State of Khairpur: Mir Faiz Muhammad Khan
         State of Kolhapur: Maharaja Shahu
         State of Morvi: Thakore Sahib Waghji II
         State of Nawanagar: Jam Sahib Jaswantsinhji
         Division of Sind: Commissioner Robert Giles
+        State of Wadhwan: Thakore Sahib Balsinhji
       Province of Burma: Lieutenant-Governor Frederick Fryer
+        State of Hsenwi: Sawbwa Hkun Hsang Tone Hung
         State of Kengtung: Sawbwa Kawng Kiao Intaleng
+        State of Mongnai: Sawbwa Hkun Kyi
         State of Yawnghwe: Sawbwa Sao Mawng
+      Agency of Central India: Agent to the Governor-General Charles Stuart
+      Bayley
+        State of Barwani: Rana Ranjit Singh
+        State of Bhopal: Nawab Shah Jahan Begum
+        State of Gwalior: Maharaja Madho Rao Scindia
+        State of Indore: Maharaja Shivaji Rao Holkar
+        State of Rewa: Maharaja Venkat Raman Singh
       Province of the Central Provinces: Chief Commissioner Andrew Fraser
         State of Bastar: Raja Rudra Pratap Deo
+        State of Kanker: Maharaja Narhar Deo
+        State of Sonpur: Raja Pratap Rudra Singh Deo
       State of Chitral: Mehtar Shuja ul-Mulk
+      State of Hyderabad: Nizam Mahbub Ali Khan
       Presidency of Madras: Governor Oliver Russell
         State of Cochin: Raja Rama Varma XV
+        State of Travancore: Maharaja Moolam Thirunal
       Province of the North-Western Provinces and Oudh: Lieutenant-Governor
       Antony MacDonnell
       Province of the Punjab: Lieutenant-Governor Mackworth Young
         State of Bahawalpur: Nawab Bahawal Khan V
+        State of Bashahr: Raja Shamsher Singh
         State of Patiala: Maharaja Bhupinder Singh
-    State of Indore: Maharaja Shivaji Rao Holkar
+      Agency of Rajputana: Agent to the Governor-General Curzon Wyllie
+        State of Bharatpur: Maharaja Kishan Singh
+        State of Bikaner: Maharaja Ganga Singh of Bikaner
+        State of Jaipur: Maharaja Madho Singh II
+        State of Jaisalmer: Maharawal Shaliwahan Singh
+        State of Jodhpur: Maharaja Sardar Singh
+        State of Kotah: Maharao Umed Singh II
+        State of Sirohi: Maharao Kesri Singh
+        State of Udaipur: Maharana Fateh Singh
     State of Jammu and Kashmir: Maharaja Pratap Singh
       State of Hunza: Mir Nazim Khan
     Sultanate of Johor: Sultan Ibrahim of Johor
@@ -273,21 +290,15 @@ British Empire
       Kingdom of Borgu: King Kisan Dogo dan Kitoro
       Emirate of Ilorin: Emir Sulaymanu dan Aliyu
       Kingdom of Wukari: Aku Agudu Manu
-    Agency of Rajputana: Agent to the Governor-General Curzon Wyllie
-      State of Bharatpur: Maharaja Kishan Singh
-      State of Bikaner: Maharaja Ganga Singh of Bikaner
-      State of Jaipur: Maharaja Madho Singh II
-      State of Jaisalmer: Maharawal Shaliwahan Singh
-      State of Jodhpur: Maharaja Sardar Singh
-      State of Kotah: Maharao Umed Singh II
-      State of Sirohi: Maharao Kesri Singh
-      State of Udaipur: Maharana Fateh Singh
     Raj of Sarawak: Rajah Charles Brooke
     Colony of Sierra Leone: Governor Charles King-Harman
     Protectorate of Southern Nigeria: High Commissioner Ralph Moor
       Kingdom of Igala: Ata Oceje Onokpa
     Crown Colony of the Straits Settlements: Governor Alexander Swettenham
-    State of Travancore: Maharaja Moolam Thirunal
+      Government of the Federated Malay States: Resident-General Frank
+      Swettenham
+        Sultanate of Pahang: Sultan Ahmad al-Muazzam
+    Kingdom of Tegali: Makk Jayli
     Sultanate of Zanzibar: Sultan Hamoud of Zanzibar
 
 Principality of Bulgaria
@@ -325,13 +336,15 @@ Empire of China
     Province of Sinkiang: Governor Rao Yingqi
       Khanate of Kumul: Khan Maqsud Shah
     Viceroyalty of Szechwan: Viceroy Kuijun
+      Kingdom of Derge: King Dorje Sengge
     Residency of Tarbagatai: Councillor Chunman
-    Military Governorship of Uliasutai: Military Governor Changgeng
+    Military Governorship of Uliasutai: Military Governor Lianshun
       Aimag of Sain Noyon: Khan Namnansuren
     Residency of Urga: Amban Fengsheng'a
       Ecclesiastical Estate of the Great Shabi: Jebtsundamba Bogd Gegeen
     Viceroyalty of Yunkwei: Viceroy Wei Guangtao
       Province of Kweichow: Governor Deng Huaxi
+      Principality of Sipsong Panna: Prince Dao Cheng'en
 
 Autonomous State of Crete
   High Commissioner Prince George, since 21 December 1898. Capital: Canea.
@@ -373,7 +386,7 @@ Republic of France
     Government-General of French West Africa: Governor-General Noël Ballay
       Colony of Dahomey: Governor Victor Liotard
       Colony of French Guinea: Governor Paul Cousturier
-        Kingdom of Labé: Alfa Alfa Yaya
+        Kingdom of Labé: King Alfa Yaya
       Colony of the Ivory Coast: Governor Henri Roberdeau
         Chiefdom of Korhogo: Chief Gbon Coulibaly
       Kingdom of Jolof: Burba Bouna Ndiaye
@@ -391,6 +404,8 @@ German Empire
     Duchy of Anhalt: Duke Frederick I
     Grand Duchy of Baden: Grand Duke Frederick I
     Kingdom of Bavaria: King Otto
+      Circle of Bavarian Swabia: District President Wilhelm von Lermann
+      Circle of the Palatinate: District President Ludwig von Welser
     Province of Brandenburg: Governor Theobald von Bethmann Hollweg
     Free City of Bremen: Mayor Friedrich August Schultz
     Duchy of Brunswick: Regent Albert of Prussia
@@ -439,7 +454,7 @@ Empire of Japan
   Emperor Meiji, since 13 February 1867. Capital: Tokyo.
   Eldest son, then the nearest men of the house. Next: Taishō, Takehito,
   Kotohito, Sadanaru.
-    Prefecture of Hokkaido: Governor Sonoda Yasukata
+    Government of Hokkaido: Governor Sonoda Yasukata
     Prefecture of Okinawa: Governor Narahara Shigeru
     Government-General of Taiwan: Governor-General Kodama Gentarō
 
@@ -467,6 +482,12 @@ Empire of Korea
   Emperor Gojong, since 21 January 1864. Capital: Seoul.
   Eldest son, then the nearest men of the house. Next: Sunjong, Yi Un, Yi
   Kang, Yi Jun-yong.
+    Province of North Cholla: Governor Cho Han-guk
+    Province of North Hamgyong: Governor Yi Kyu-won
+    Province of North Pyongan: Governor Yi Do-jae
+    Province of South Cholla: Governor Yun Ung-nyol
+    Province of South Chungchong: Governor Pak Yong-dae
+    Province of South Hamgyong: Governor Kim Chong-han
 
 Sheikhdom of Koweit
   Sheikh Mubarak Al Sabah, since 18 May 1896. Capital: Kuwait.
@@ -480,8 +501,8 @@ Republic of Liberia
 
 Grand Duchy of Luxemburg
   Grand Duke Adolphe, since 23 November 1890. Capital: Luxembourg.
-  Eldest son, then the nearest men of the house. Next: William IV, Grand Duke
-  of Luxembourg, Nikolaus Wilhelm, Marie-Adélaïde of Luxembourg, Charlotte.
+  Sons before daughters. Next: William IV, Grand Duke of Luxembourg, Nikolaus
+  Wilhelm, Marie-Adélaïde of Luxembourg, Charlotte.
 
 Principality of Montenegro
   Prince Nikola I, since 13 August 1860. Capital: Cettigne.
@@ -491,12 +512,13 @@ Empire of Morocco
   Sultan Abdelaziz, since 9 June 1894. Capital: Marrakesh.
   The house chooses among its men. Next: Abd al-Hafid of Morocco, Mahammad bin
   Hassan, Yusuf of Morocco.
-    Caidat of Abda: Caid Aissa ben Omar
-    Caidat of Glaoua: Caid Madani El Glaoui
+    Caidat of the Abda: Caid Aissa ben Omar
+    Caidat of the Glaoua: Caid Madani El Glaoui
+    Caidat of the Goundafa: Caid Tayeb El Goundafi
     Khalifate of the Sus: Khalifa Abd al-Hafid of Morocco
     Governorate of the Tafilalt and Draa: Governor Madani El Glaoui
     Governorate of Tangier and Tetuan: Naib Mohammed Torres
-    Tribal Confederation of Zaian: Caid Moha ou Hammou
+    Tribal Confederation of the Zaian: Caid Moha ou Hammou
 
 Kingdom of Nepal
   King Prithvi Bir Bikram Shah, since 17 May 1881. Capital: Khatmandu.
@@ -513,12 +535,17 @@ Kingdom of the Netherlands
     Government-General of the Dutch East Indies: Governor-General Willem
     Rooseboom
       Government of Aceh: Governor Joannes Benedictus van Heutsz
-      Sultanate of Asahan: Sultan Muhammad Husain of Asahan
+      Sultanate of Asahan: Sultan Muhammad Husain
       Government of Celebes: Governor Gerrit van Hoëvell
-        Sultanate of Bima: Sultan Ibrahim of Bima
+        Sultanate of Bima: Sultan Ibrahim
       Sultanate of Deli: Sultan Ma'mun al-Rashid
-      Sultanate of Riau-Lingga: Sultan Abdul Rahman of Riau-Lingga
+      Residency of Menado: Resident Eeltje Jelles Jellesma
+      Sultanate of Riau-Lingga: Sultan Abdul Rahman
       Sultanate of Siak: Sultan Syarif Hasyim
+      Residency of South and East Borneo: Resident Cornelis Alexander Kroesen
+      Residency of West Borneo: Resident Hendrik Pieter Arie Bakker
+        Sultanate of Pontianak: Sultan Syarif Muhammad
+      Government of the West Coast of Sumatra: Governor Adolf Marcus Joekes
       Sultanate of Yogyakarta: Sultan Hamengkubuwono VII
     Province of Friesland: Queen's Commissioner Binnert Philip van Harinxma
     thoe Slooten
@@ -528,7 +555,6 @@ Kingdom of the Netherlands
     Province of North Brabant: Queen's Commissioner Arthur van Voorst tot
     Voorst
     Province of Overijssel: Queen's Commissioner Petrus Lycklama à Nijeholt
-    Sultanate of Pontianak: Sultan Syarif Muhammad
 
 Kingdom of Norway
   King Oscar II, since 18 September 1872.
@@ -538,8 +564,8 @@ Kingdom of Norway
     Diocese of Christiansand: Diocesan Governor Jacob Stang
     Diocese of Hamar: Diocesan Governor Gregers Gram
     Diocese of Tromsø: Diocesan Governor Boye Strøm
-      County of Finmark: Amtmann Truls Wiel Graff
-      County of Nordland: Amtmann Rasmus Theisen
+      County of Finmark: Amtmand Truls Wiel Graff
+      County of Nordland: Amtmand Rasmus Theisen
     Diocese of Trondhjem: Diocesan Governor Lars Otto Roll Grundt
 
 Sultanate of Oman
@@ -554,40 +580,42 @@ Ottoman Empire
   Sultan Abdülhamid II, since 31 August 1876. Capital: Constantinople.
   The oldest man of the house. Next: Mehmed V, Ahmed Kemaleddin, Yusuf
   İzzeddin, Selim Süleyman.
-    Vilayet of Adana: Wali Süleyman Bahri Pasha
-    Vilayet of Adrianople: Wali Mehmed Arif Pasha
-    Vilayet of Aidin: Wali Kâmil Pasha
-    Vilayet of Aleppo: Wali Enis Pasha
-    Vilayet of Angora: Wali Ahmed Tevfik Pasha
-    Vilayet of the Archipelago: Wali Abidin Pasha
-    Vilayet of Baghdad: Wali Süleyman Namık Pasha
-      Vilayet of Basra: Wali Mehmed Muhsin Pasha
-      Vilayet of Mosul: Wali Ebubekir Hazım Tepeyran
-    Vilayet of Beirut: Wali Reşid Mümtaz Pasha
+    Vilayet of Adana: Vali Süleyman Bahri Pasha
+    Vilayet of Adrianople: Vali Mehmed Arif Pasha
+    Vilayet of Aidin: Vali Kâmil Pasha
+    Vilayet of Aleppo: Vali Enis Pasha
+    Vilayet of Angora: Vali Ahmed Tevfik Pasha
+    Vilayet of the Archipelago: Vali Abidin Pasha
+    Vilayet of Baghdad: Vali Süleyman Namık Pasha
+    Vilayet of Basra: Vali Mehmed Muhsin Pasha
+    Vilayet of Beirut: Vali Reşid Mümtaz Pasha
     Mutasarrifate of Benghazi: Mutasarrif Mehmed Tahir Pasha
-    Vilayet of Brusa: Wali İbrahim Halil Pasha
+    Vilayet of Bitlis: Vali Hüsnü Bey
+    Vilayet of Brusa: Vali İbrahim Halil Pasha
+    Vilayet of Diyarbekir: Vali Mehmed Halid Bey
+    Vilayet of Erzerum: Vali Şerif Mehmed Rauf Pasha
     Command of the Fourth Army District: Mushir Mehmed Zeki Pasha
-      Vilayet of Bitlis: Wali Hüsnü Bey
-      Vilayet of Diyarbekir: Wali Mehmed Halid Bey
-      Vilayet of Erzerum: Wali Şerif Mehmed Rauf Pasha
-      Vilayet of Mamuret-ul-Aziz: Wali Rauf Bey
-      Vilayet of Sivas: Wali Hacı Hasan Hilmi Pasha
-      Vilayet of Trebizond: Wali Mehmed Kadri Bey
-      Vilayet of Van: Wali Tahir Pasha
-    Vilayet of the Hejaz: Wali Ahmed Ratib Pasha
-    Vilayet of Janina: Wali Osman Fevzi Pasha
+    Vilayet of the Hejaz: Vali Ahmed Ratib Pasha
+    Vilayet of Janina: Vali Osman Fevzi Pasha
     Mutasarrifate of Jerusalem: Mutasarrif Mehmed Tevfik Biren
-    Vilayet of Kastamuni: Wali Mehmed Enis Pasha
-    Vilayet of Konia: Wali Mehmed Ferid Pasha
-    Vilayet of Kosovo: Wali Mehmed Reşad Bey
+    Vilayet of Kastamuni: Vali Mehmed Enis Pasha
+    Vilayet of Konia: Vali Mehmed Ferid Pasha
+    Vilayet of Kosovo: Vali Mehmed Reşad Bey
+    Vilayet of Mamuret-ul-Aziz: Vali Rauf Bey
     Emirate of Mecca: Emir Awn al-Rafiq
-    Vilayet of Monastir: Wali Abdülkerim Pasha
-    Vilayet of Salonica: Wali Hacı Hasan Refik Pasha
+    Vilayet of Monastir: Vali Abdülkerim Pasha
+    Vilayet of Mosul: Vali Ebubekir Hazım Tepeyran
+    Vilayet of Salonica: Vali Hacı Hasan Refik Pasha
     Principality of Samos: Prince Michail Grigoriadis
-    Vilayet of Scutari: Wali Kâzım Pasha
-    Vilayet of Syria: Wali Hüseyin Nazım Pasha
-    Vilayet of Tripoli: Wali Mehmed Hafız Pasha
-    Vilayet of Yemen: Wali Hüseyin Hilmi Pasha
+    Vilayet of Scutari: Vali Kâzım Pasha
+    Vilayet of Sivas: Vali Hacı Hasan Hilmi Pasha
+    Vilayet of Syria: Vali Hüseyin Nazım Pasha
+    Vilayet of Trebizond: Vali Mehmed Kadri Bey
+    Vilayet of Tripoli: Vali Mehmed Hafız Pasha
+      Sanjak of the Fezzan: Mutasarrif Mahmud Bey
+    Vilayet of Van: Vali Tahir Pasha
+    Vilayet of Yemen: Vali Hüseyin Hilmi Pasha
+    Sanjak of Zor: Mutasarrif Ahmed Reşid Pasha
 
 Empire of Persia
   Shah Mozaffar ad-Din Qajar, since 1 May 1896. Capital: Teheran.
@@ -595,19 +623,21 @@ Empire of Persia
   Qajar, Ahmad Shah Qajar, Mohammad Hassan, Malek Mansur.
     Governorate-General of Arabistan: Governor-General Abolfath Mirza Salar
       Sheikhdom of Mohammerah: Sheikh Khazal ibn Jabir
+    Governorate of Astarabad: Governor Mirza Ahmad Khan
     Governorate-General of Azerbaijan: Governor-General Muhammad Ali Shah
     Qajar
-    Khanate of Bakhtiari: Ilkhani Esfandiar Khan
+    Khanate of the Bakhtiari: Ilkhani Esfandiar Khan
     Governorate-General of Fars: Governor-General Abolfath Mirza Moayyed
       Tribal Confederation of the Khamseh Tribes: Ilkhani Mohammad Reza Khan
       Khanate of the Qashqai: Ilkhani Abdollah Khan
     Governorate of Gilan: Governor Mohammad Vali Khan
     Governorate of the Gulf Ports: Governor Ahmad Khan
     Governorate of Isfahan: Governor Massoud Mirza
+    Governorate-General of Kerman: Governor-General Zeyn al-Abedin Khan
     Governorate of Kermanshah: Governor Mohammad Khan Ghaffari
     Governorate-General of Khorasan: Governor-General Mohammad Taqi Mirza
       Khanate of Bujnurd: Ilkhani Yar Mohammad Khan
-      Governorate of Nishapur: Governor Abolfath Mirza Moayyed
+      Governorate of Nishapur: Governor Soltan Hossein Mirza Nayyer
       Amirate of Qain: Amir Esmail Khan
     Governorate of Kurdistan: Governor Abolqasem Khan
     Governorate of Luristan: Governor Abolfath Mirza Salar
@@ -657,6 +687,7 @@ Empire of Russia
       Province of Dagestan: Military Governor Alexander Baryatinsky
       Governorate of Elizavetpol: Governor Nikolai Lutzau
       Governorate of Erivan: Governor Vladimir Tiesenhausen
+      Province of Kars: Military Governor Alexei Samoylov
       Cossack Host of the Kuban: Ataman Yakov Malama
       Governorate of Kutais: Military Governor Fyodor Gershelman
       Cossack Host of the Terek: Ataman Sergei Tolstov
@@ -670,6 +701,7 @@ Empire of Russia
     Governorate of Kherson: Governor Ivan Obolensky
     Governorate-General of Kiev: Governor-General Mikhail Dragomirov
     Leased Territory of Kwantung: Chief Commander Yevgeni Alekseyev
+    Governorate of Livonia: Governor Alexander Bulygin
     Governorate of Minsk: Governor Nikolai Trubetskoy
     Governorate-General of Moscow: Governor-General Sergei Alexandrovich of
     Russia
@@ -677,6 +709,7 @@ Empire of Russia
     City Governorate of Odessa: City Governor Pavel Shuvalov
     Governorate of Orenburg: Governor Yakov Barabash
     Governorate-General of Priamur: Governor-General Nikolai Grodekov
+      Province of the Amur: Military Governor Konstantin Gribsky
       Province of Primorye: Military Governor Nikolai Chichagov
       Penal Colony of Sakhalin: Military Governor Mikhail Lyapunov
       Province of Transbaikal: Military Governor Yevgeny Matsievsky
@@ -726,6 +759,8 @@ Kingdom of Siam
     Principality of Nan: Prince Suriyaphong Phalidet
     Monthon of Phitsanulok: Commissioner Choei Kalyanamit
     Monthon of Phuket: Commissioner Khaw Sim Bee
+    Monthon of Prachinburi: Commissioner Alangkan
+    Monthon of Udon: Commissioner Watthana
 
 Empire of Sokoto
   Sultan Abdurrahman dan Abi Bakar, since 25 March 1891. Capital: Sokoto.
@@ -776,7 +811,7 @@ State of Tibet
 Trucial Coast
   Sheikh Zayed bin Khalifa Al Nahyan, since 1 January 1855. Capital: Dhafra.
   The house chooses among its men. Next: Tahnun bin Zayed, Hamdan bin Zayed,
-  Hamdan bin Zayed, Saqr bin Zayed.
+  Sultan bin Zayed, Saqr bin Zayed.
     Sheikhdom of Sharjah: Sheikh Saqr bin Khalid Al Qasimi
 
 Sultanate of Wadai
@@ -804,26 +839,26 @@ Pacts in force
   Alliance: Estonia and Latvia. Estonian-Latvian defensive alliance.
   Alliance: British Empire and Portugal. Anglo-Portuguese Alliance.
   Protection: Nepal and Tibet. Treaty of Thapathali.
-  Protection: British Empire and France. Locarno Rhine pact.
-  Protection: British Empire and Belgium. Locarno Rhine pact.
-  Protection: British Empire and Germany. Locarno Rhine pact.
-  Protection: Italy and France. Locarno Rhine pact.
-  Protection: Italy and Belgium. Locarno Rhine pact.
-  Protection: Italy and Germany. Locarno Rhine pact.
-  Protection: British Empire and Egypt. Reserved points on Egypt.
-  Protection: British Empire and Kuwait. British protection of Kuwait.
-  Protection: British Empire and Bahrein. British protection of Bahrein.
-  Protection: British Empire and Trucial Coast. Exclusive Agreements.
-  Protection: British Empire and Qatar. Anglo-Qatari Treaty.
-  Protection: British Empire and Muscat and Oman. British support of the
-  Sultan of Muscat.
-  Protection: British Empire and Bhutan. Treaty of Punakha.
-  Protection: Hejaz and Nejd and Asir. Treaty of Mecca.
-  Protection: Soviet Union and Outer Mongolia. Soviet protection of Outer
+  Defence: British Empire and France. Locarno Rhine pact.
+  Defence: British Empire and Belgium. Locarno Rhine pact.
+  Defence: British Empire and Germany. Locarno Rhine pact.
+  Defence: Italy and France. Locarno Rhine pact.
+  Defence: Italy and Belgium. Locarno Rhine pact.
+  Defence: Italy and Germany. Locarno Rhine pact.
+  Defence: British Empire and Egypt. Reserved points on Egypt.
+  Defence: British Empire and Kuwait. British protection of Kuwait.
+  Defence: British Empire and Bahrein. British protection of Bahrein.
+  Defence: British Empire and Trucial Coast. Exclusive Agreements.
+  Defence: British Empire and Qatar. Anglo-Qatari Treaty.
+  Defence: British Empire and Muscat and Oman. British support of the Sultan
+  of Muscat.
+  Defence: British Empire and Bhutan. Treaty of Punakha.
+  Defence: Hejaz and Nejd and Asir. Treaty of Mecca.
+  Defence: Soviet Union and Outer Mongolia. Soviet protection of Outer
   Mongolia.
-  Protection: Soviet Union and Tannu Tuva. Soviet protection of Tannu Tuva.
-  Protection: British Empire and Switzerland. Swiss neutrality act of 1815.
-  Protection: France and Switzerland. Swiss neutrality act of 1815.
+  Defence: Soviet Union and Tannu Tuva. Soviet protection of Tannu Tuva.
+  Defence: British Empire and Switzerland. Swiss neutrality act of 1815.
+  Defence: France and Switzerland. Swiss neutrality act of 1815.
   Friendship: France and Roumania. Franco-Roumanian treaty of friendship.
   Friendship: France and Serbs, Croats and Slovenes. Franco-Yugoslav treaty of
   friendship.
@@ -910,6 +945,9 @@ Kingdom of Afghanistan
   King Amanullah Khan, since 21 February 1919. Capital: Kabul.
   Eldest son, then the nearest men of the house. Next: Rahmatullah,
   Inayatullah Khan, Mohammed Nadir Khan, Habibullah Kalakani.
+    Province of Afghan Turkestan: Governor Abdul Aziz Khan
+    Province of Herat: Governor Muhammad Ibrahim Khan
+    Province of Kandahar: Governor Abdul Karim Khan
     Emirate of Kohistan: Emir Habibullah Kalakani
 
 Kingdom of Albania
@@ -935,8 +973,8 @@ Republic of Austria
 
 Sheikhdom of Bahrein
   Sheikh Hamad bin Isa Al Khalifa, since 26 May 1923. Capital: Bahrain.
-  Eldest son, then the nearest men of the house. Next: Salman bin Hamad,
-  Abdullah bin Isa Al Khalifa.
+  Eldest son, then the nearest men of the house. Next: Salman bin Hamad, Ali
+  bin Hamad, Mubarak bin Hamad, Abdullah bin Isa Al Khalifa.
 
 Kingdom of Belgium
   King Albert I, since 23 December 1909. Capital: Brussels.
@@ -952,7 +990,9 @@ Kingdom of Belgium
 
 Kingdom of Bhutan
   Maharaja Jigme Wangchuck, since 21 August 1926. Capital: Trongsa.
-  Eldest son, then the nearest men of the house.
+  Eldest son, then the nearest men of the house. Next: Gyurme Dorji, Karma
+  Thinley Lhundrub.
+    Penlopship of Paro: Penlop Tshering Penjor
 
 British Empire
   George, Duke of York, since 6 May 1910. Capital: London.
@@ -962,131 +1002,138 @@ British Empire
       Sultanate of Shihr and Mukalla: Sultan Umar bin Awadh
     Condominium of the Anglo-Egyptian Sudan: Governor-General John Maffey
       Province of the Blue Nile: Governor Robert Bardsley
-      Sultanate of Dar Masalit: Sultan Bahr al-Din Andoka
       Province of Darfur: Governor Charles George Dupuis
+        Sultanate of Dar Masalit: Sultan Bahr al-Din Andoka
       Province of Fung: Governor Leonard Fielding Nalder
-      Tribal Confederation of the Kababish: Nazir Ali al-Tom
       Province of Kassala: Governor Robert Baily
       Province of Kordofan: Governor James Angus Gillan
+        Tribal Confederation of the Kababish: Nazir Ali al-Tom
       Province of the White Nile: Governor Guy Pawson
-    State of Bahawalpur: Nawab Sadiq Muhammad Khan V
-    State of Baroda: Maharaja Sayajirao Gaekwad III
     Protectorate of British Somaliland: Governor Harold Kittermaster
       Sultanate of Warsangeli: Sultan Mahmud Ali Shire
     Sultanate of Brunei: Sultan Ahmad Tajuddin
-    Agency of Central India: Agent to the Governor-General Reginald Glancy
-      State of Barwani: Rana Ranjit Singh
-      State of Bhopal: Nawab Hamidullah Khan
-      State of Panna: Maharaja Yadvendra Singh
-      State of Rewa: Maharaja Gulab Singh
     Crown Colony of Ceylon: Governor Herbert Stanley
       Sultanate of the Maldive Islands: Sultan Shamsuddin III
-    State of Cochin: Maharaja Rama Varma XVI
     Crown Colony of Cyprus: Governor Ronald Storrs
-    Federation of the Federated Malay States: Chief Secretary William Peel
-      Sultanate of Pahang: Sultan Abdullah al-Mutassim Billah
     Colony of the Gambia: Governor Edward Brandis Denham
     Crown Colony of the Gold Coast: Governor Alexander Ransford Slater
       Crown Colony of Ashanti: Chief Commissioner John Maxwell
+        Division of Kumasi: Kumasihene Prempeh I
       Mandate of British Togoland: Governor Alexander Ransford Slater
-      Kingdom of Gonja: Yagbonwura Mahama Dangbonga
-      Division of Kumasi: Kumasihene Prempeh I
-      Kingdom of Mamprusi: Nayiri Mahama Waafu
       Protectorate of the Northern Territories: Chief Commissioner Arthur
       Walker-Leigh
-    State of Gwalior: Maharaja Jivaji Rao Scindia
-    State of Hyderabad: Nizam Mir Osman Ali Khan
+        Kingdom of Gonja: Yagbonwura Mahama Dangbonga
+        Kingdom of Mamprusi: Nayiri Mahama Waafu
     Viceroyalty of India: Viceroy Edward Wood
       Penal Settlement of the Andaman and Nicobar Islands: Chief Commissioner
       Michael Ferrar
       Province of Assam: Governor Laurie Hammond
         State of Manipur: Maharaja Churachand Singh
+      State of Bahawalpur: Nawab Sadiq Muhammad Khan V
       Agency of Baluchistan: Agent to the Governor-General Beauchamp St John
         Khanate of Kalat: Khan Mahmud Khan II
+        State of Las Bela: Jam Ghulam Muhammad Khan
+      State of Baroda: Maharaja Sayajirao Gaekwad III
       Presidency of Bengal: Governor Stanley Jackson
         State of Cooch Behar: Maharaja Jagaddipendra Narayan
         State of Tripura: Maharaja Bir Bikram Kishore Manikya
       Province of Bihar and Orissa: Governor Hugh Stephenson
         State of Mayurbhanj: Maharaja Pratap Chandra
+        State of Sonpur: Maharaja Bir Mitrodaya Singh Deo
       Presidency of Bombay: Governor Frederick Sykes
+        State of Idar: Maharaja Daulat Singh
+        State of Khairpur: Mir Ali Nawaz Khan
         State of Kolhapur: Maharaja Rajaram II
         Division of Sind: Commissioner Walter Hudson
       Province of Burma: Governor Charles Innes
+        State of Hsenwi: Sawbwa Sao Hom Hpa
         State of Kengtung: Sawbwa Kawng Kiao Intaleng
+        State of Mongnai: Sawbwa Sao Hkun Kyaw Ho
         State of Yawnghwe: Sawbwa Sao Shwe Thaik
+      Agency of Central India: Agent to the Governor-General Reginald Glancy
+        State of Barwani: Rana Ranjit Singh
+        State of Bhopal: Nawab Hamidullah Khan
+        State of Indore: Maharaja Yeshwant Rao Holkar II
+        State of Panna: Maharaja Yadvendra Singh
+        State of Rewa: Maharaja Gulab Singh
       Province of the Central Provinces and Berar: Governor Montagu Butler
         State of Bastar: Raja Prafulla Kumari Devi
+        State of Surguja: Maharaja Ramanuj Saran Singh Deo
+      State of Cochin: Maharaja Rama Varma XVI
+      State of Gwalior: Maharaja Jivaji Rao Scindia
+      State of Hyderabad: Nizam Mir Osman Ali Khan
       Presidency of Madras: Governor George Goschen
       Province of the North-West Frontier: Chief Commissioner Norman Bolton
         State of Chitral: Mehtar Shuja ul-Mulk
+      State of Patiala: Maharaja Bhupinder Singh
       Province of the Punjab: Governor Geoffrey de Montmorency
+        State of Bashahr: Raja Padam Singh
+      Agency of Rajputana: Agent to the Governor-General Leonard Reynolds
+        State of Bharatpur: Maharaja Kishan Singh
+        State of Bikaner: Maharaja Ganga Singh of Bikaner
+        State of Jaipur: Maharaja Man Singh II
+        State of Jaisalmer: Maharawal Jawahir Singh
+        State of Jodhpur: Maharaja Umaid Singh
+        State of Kotah: Maharao Umed Singh II
+        State of Sirohi: Maharao Sarup Ram Singh
+        State of Udaipur: Maharana Fateh Singh
       Protectorate of Sikkim: Maharaja Tashi Namgyal
+      State of Travancore: Maharaja Chithira Thirunal
       Province of the United Provinces: Governor Malcolm Hailey
-    State of Indore: Maharaja Yeshwant Rao Holkar II
+      Agency of the Western India States: Agent to the Governor-General Henry
+      Strong
+        State of Bhavnagar: Maharaja Krishnakumarsinhji
+        State of Cutch: Maharao Khengarji III
+        State of Junagadh: Nawab Mahabat Khan III
+        State of Morvi: Maharaja Lakhdhirji
+        State of Nawanagar: Jam Sahib Ranjitsinhji
     State of Jammu and Kashmir: Maharaja Hari Singh
       State of Hunza: Mir Nazim Khan
-    Sultanate of Johor: Sultan Ibrahim of Johor
     Colony of Kenya: Governor Edward Grigg
-    State of Khairpur: Mir Ali Nawaz Khan
     Colony of Malta: Prime Minister Gerald Strickland
     State of Mysore: Maharaja Krishnaraja Wadiyar IV
     Colony of Nigeria: Governor Graeme Thomson
-      Emirate of Abuja: Emir Musa Angulu
-      Emirate of Bauchi: Emir Yakubu dan Usman
-      Kingdom of Benin: Oba Eweka II
-      Emirate of Borgu: Emir Muhammadu Kitoro Gani
-      Emirate of Bornu: Shehu Umar Sanda Kura
-      Emirate of Gombe: Emir Haruna dan Umaru
-      Emirate of Gwandu: Emir Usman dan Khaliru
-      City State of Ibadan: Bale Oyewole Foko
-      Kingdom of Ife: Ooni Ademiluyi Ajagun
-      Kingdom of Igala: Ata Obaje
-      Emirate of Ilorin: Emir Abdulkadir dan Shuaibu
-      Emirate of Kano: Emir Abdullahi Bayero
-      Emirate of Katagum: Emir Abd al-Qadir dan Muhammadu
-      Emirate of Katsina: Emir Muhammadu Dikko
-      Emirate of Kontagora: Emir Ibrahim Nagwamatse
-      Emirate of Muri: Emir Muhammadu Mafindi
-      Protectorate of Northern Nigeria: Lieutenant-Governor Richmond Palmer
-      Emirate of Nupe: Etsu Saidu dan Mamudu
-      Kingdom of Oyo: Alaafin Siyanbola Ladigbolu
-      Sultanate of Sokoto: Sultan Muhammadu Tambari
-      Protectorate of Southern Nigeria: Lieutenant-Governor Upton FitzHerbert
-      Ruxton
-      Emirate of Zaria: Emir Ibrahim dan Kwassau
+      Government of the Northern Provinces of Nigeria: Lieutenant-Governor
+      Richmond Palmer
+        Emirate of Abuja: Emir Musa Angulu
+        Emirate of Bauchi: Emir Yakubu dan Usman
+        Emirate of Borgu: Emir Muhammadu Kitoro Gani
+        Emirate of Bornu: Shehu Umar Sanda Kura
+        Emirate of Gombe: Emir Haruna dan Umaru
+        Emirate of Gwandu: Emir Usman dan Khaliru
+        Kingdom of Igala: Ata Obaje
+        Emirate of Ilorin: Emir Abdulkadir dan Shuaibu
+        Emirate of Kano: Emir Abdullahi Bayero
+        Emirate of Katagum: Emir Abd al-Qadir dan Muhammadu
+        Emirate of Katsina: Emir Muhammadu Dikko
+        Emirate of Kontagora: Emir Ibrahim Nagwamatse
+        Emirate of Muri: Emir Muhammadu Mafindi
+        Emirate of Nupe: Etsu Saidu dan Mamudu
+        Sultanate of Sokoto: Sultan Muhammadu Tambari
+        Emirate of Zaria: Emir Ibrahim dan Kwassau
+      Government of the Southern Provinces of Nigeria: Lieutenant-Governor
+      Upton FitzHerbert Ruxton
+        Kingdom of Benin: Oba Eweka II
+        City State of Ibadan: Bale Oyewole Foko
+        Kingdom of Ife: Ooni Ademiluyi Ajagun
+        Kingdom of Oyo: Alaafin Siyanbola Ladigbolu
     Protectorate of North Borneo: Governor John Humphreys
     Province of Northern Ireland: Prime Minister James Craig
-    State of Patiala: Maharaja Bhupinder Singh
-    Agency of Rajputana: Agent to the Governor-General Leonard Reynolds
-      State of Bharatpur: Maharaja Kishan Singh
-      State of Bikaner: Maharaja Ganga Singh of Bikaner
-      State of Jaipur: Maharaja Man Singh II
-      State of Jaisalmer: Maharawal Jawahir Singh
-      State of Jodhpur: Maharaja Umaid Singh
-      State of Kotah: Maharao Umed Singh II
-      State of Sirohi: Maharao Sarup Ram Singh
-      State of Udaipur: Maharana Fateh Singh
     Raj of Sarawak: Rajah Vyner Brooke
     Colony of Sierra Leone: Governor Joseph Byrne
     Crown Colony of the Straits Settlements: Governor Hugh Clifford
+      Government of the Federated Malay States: Chief Secretary William Peel
+        Sultanate of Pahang: Sultan Abdullah al-Mutassim Billah
+      Sultanate of Johor: Sultan Ibrahim of Johor
       Sultanate of Kedah: Sultan Abdul Hamid Halim
       Sultanate of Kelantan: Sultan Ismail
     Mandate of Tanganyika: Governor Donald Cameron
-    State of Travancore: Maharaja Chithira Thirunal
-    Agency of the Western India States: Agent to the Governor-General Henry
-    Strong
-      State of Bhavnagar: Maharaja Krishnakumarsinhji
-      State of Cutch: Maharao Khengarji III
-      State of Idar: Maharaja Daulat Singh
-      State of Junagadh: Nawab Mahabat Khan III
-      State of Morvi: Maharaja Lakhdhirji
-      State of Nawanagar: Jam Sahib Ranjitsinhji
     Sultanate of Zanzibar: Sultan Khalifa bin Harub
 
 Kingdom of Bulgaria
   King Boris III, since 3 October 1918. Capital: Sofia.
   Eldest son, then the nearest men of the house. Next: Kiril.
-    Okrug of Pirin Macedonia: Voivode Ivan Mihailov
+    Okrug of Pirin Macedonia: Leader Ivan Mihailov
 
 Republic of China
   President Chiang Kai-shek, since 10 October 1928. Capital: Nanking.
@@ -1104,7 +1151,10 @@ Republic of China
       Province of Heilungkiang: Chairman Chang Yinhuai
       Province of Jehol: Chairman Tang Yulin
       Province of Kirin: Chairman Zhang Zuoxiang
+    Garrison Area of Fowling: Army Commander Guo Rudong
     Province of Fukien: Chairman Yang Shuzhuang
+      Garrison Area of Changchow: Army Commander Zhang Zhen
+      Garrison Area of Yenping: Army Commander Lu Xingbang
     Political Council of Hupeh: Council Chairman Li Zongren
       Garrison Area of Eastern Hopeh: Army Commander Bai Chongxi
       Province of Hunan: Chairman Lu Diping
@@ -1116,6 +1166,7 @@ Republic of China
       Chieftaincy of Choni: Chief Yang Jiqing
       Province of Honan: Chairman Han Fuju
       Province of Kansu: Chairman Liu Yufen
+      Monastic Estate of Labrang: Jamyang Zhepa Yeshe Tenpai Gyaltsen
       Province of Ningsia: Chairman Men Zhizhong
       Province of Shantung: Chairman Sun Liangcheng
       Province of Shensi: Chairman Song Zheyuan
@@ -1140,6 +1191,7 @@ Republic of China
     Province of Szechwan: Chairman Liu Wenhui
       Kingdom of Muli: Lama King Chote Chaba
     Province of Yunnan: Chairman Long Yun
+      Principality of Sipsong Panna: Prince Dao Dongliang
 
 Republic of Czechoslovakia
   President Thomas Masaryk, since 14 November 1918. Capital: Prague.
@@ -1227,10 +1279,12 @@ Republic of France
 Republic of Germany
   President Paul von Hindenburg, since 12 May 1925. Capital: Berlin.
   Elected every 7 years. Candidates: Adolf Hitler, Ernst Thälmann, Wilhelm
-  Marx, Paul von Hindenburg.
+  Marx, Otto Braun.
     Free State of Anhalt: Prime Minister Heinrich Deist
     Republic of Baden: State President Josef Schmitt
     Free State of Bavaria: Prime Minister Heinrich Held
+      Circle of Bavarian Swabia: District President Heinrich von Spreti
+      Circle of the Palatinate: District President Theodor Pfülf
     Free City of Bremen: Mayor Martin Donandt
     Free State of Brunswick: Prime Minister Heinrich Jasper
     Free City of Hamburg: First Mayor Carl Wilhelm Petersen
@@ -1275,10 +1329,11 @@ Kingdom of Hejaz and Nejd
     Emirate of Asir: Emir Abdullah bin Ibrahim Al Askar
     Emirate of Hail: Emir Abdulaziz bin Musaid
     Emirate of Hasa: Emir Abdullah bin Jiluwi
-    Viceroyalty of Hejaz: Viceroy Faisal bin Abdulaziz
+    Viceroyalty of the Hejaz: Viceroy Faisal bin Abdulaziz
       Emirate of Medina: Emir Muhammad bin Abdulaziz
     Emirate of Jauf: Emir Abdulrahman bin Saeed
     Tribal Land of the Mutair: Paramount Sheikh Faisal al-Duwaish
+    Emirate of Qasim: Emir Mishari bin Jiluwi
     Viceroyalty of Southern Nejd: Viceroy Saud bin Abdulaziz
     Tribal Land of the Utaiba: Paramount Sheikh Sultan bin Bijad
 
@@ -1295,6 +1350,7 @@ Kingdom of Iraq
   King Faisal I, since 23 August 1921. Capital: Baghdad.
   Eldest son, then the nearest men of the house. Next: Ghazi, Ali bin Hussein,
   Abdullah I, Zeid bin Hussein.
+    Liwa of Arbil: Mutasarrif Abdul Majid al-Yaqubi
     Chiefdom of Sinjar: Paramount Chief Hemoye Shero
     Liwa of Sulaimaniya: Mutasarrif Ahmed Uthman
 
@@ -1318,9 +1374,22 @@ Empire of Japan
   Eldest son, then the nearest men of the house. Next: Prince Chichibu,
   Nobuhito, Takahito, Fushimi Hiroyasu.
     Government-General of Chosen: Governor-General Yamanashi Hanzō
-    Prefecture of Hokkaido: Governor Sawada Ushimaro
+      Province of Kogen: Governor Yu Song-jun
+      Province of Kokai: Governor Pak Sang-jun
+      Province of North Chusei: Governor Han Kyu-bok
+      Province of North Heian: Governor Tani Takima
+      Province of North Kankyo: Governor Adachi Fusajirō
+      Province of North Keisho: Governor Sudō Moto
+      Province of North Zenra: Governor Watanabe Shinobu
+      Province of South Chusei: Governor Sin Sok-rin
+      Province of South Heian: Governor Aoki Kaizō
+      Province of South Kankyo: Governor Nakano Tasaburō
+      Province of South Keisho: Governor Mizuguchi Ryūzō
+      Province of South Zenra: Governor Sok Chin-hyong
+    Government of Hokkaido: Governor Sawada Ushimaro
     Prefecture of Karafuto: Director Kita Kōji
     Leased Territory of Kwantung: Governor Kinoshita Kenjirō
+    Prefecture of Okinawa: Governor Hosokawa Chōhei
     Government-General of Taiwan: Governor-General Kawamura Takeji
 
 Sheikhdom of Kuwait
@@ -1351,8 +1420,7 @@ Republic of Lithuania
 
 Grand Duchy of Luxemburg
   Grand Duke Charlotte, since 15 January 1919. Capital: Luxembourg.
-  The house chooses among its men. Next: Jean, Charles, Elisabeth, Marie-
-  Adélaïde.
+  Sons before daughters. Next: Jean, Charles, Elisabeth, Marie-Adélaïde.
 
 Sultanate of Muscat and Oman
   Sultan Taimur bin Faisal, since 9 October 1913. Capital: Muscat.
@@ -1375,17 +1443,24 @@ Kingdom of the Netherlands
     Province of Drenthe: Queen's Commissioner Jan Tijmen Linthorst Homan
     Government-General of the Dutch East Indies: Governor-General Andries de
     Graeff
-      Sultanate of Asahan: Sultan Saibun of Asahan
+      Government of Aceh: Governor Oscar Maurits Goedhart
+      Sultanate of Asahan: Sultan Saibun
+      Government of Celebes: Governor August Couvreur
       Sultanate of Deli: Sultan Amaluddin al-Sani
       Province of East Java: Governor Willem Hardeman
+      Residency of Menado: Resident Harko Johannes Schmidt
+      Government of the Moluccas: Governor Jan Tideman
       Sultanate of Siak: Sultan Syarif Kasim II
+      Residency of South and East Borneo: Resident Jan de Haan
+        Sultanate of Kutai: Sultan Aji Muhammad Parikesit
+      Residency of the West Coast of Sumatra: Resident George Gonggrijp
+      Province of West Java: Governor Willem Pieter Hillen
       Sultanate of Yogyakarta: Sultan Hamengkubuwono VIII
     Province of Friesland: Queen's Commissioner Pieter Albert van Harinxma
     thoe Slooten
     Province of Gelderland: Queen's Commissioner Schelto van Heemstra
     Province of Groningen: Queen's Commissioner Alidius Tjarda van
     Starkenborgh Stachouwer
-    Sultanate of Kutai: Sultan Aji Muhammad Parikesit
     Province of Limburg: Queen's Commissioner Eduard van Hövell tot
     Westerflier
     Province of North Brabant: Queen's Commissioner August van Rijckevorsel
@@ -1431,6 +1506,7 @@ Philippine Islands
   Governor-General Henry L. Stimson, since 1 March 1928. Capital: Manila.
   Elected. Candidates: Dwight F. Davis, Eugene Allen Gilmore, Theodore
   Roosevelt Jr., Frank Murphy.
+    Province of the Mountain Province: Governor John C. Early
     Sultanate of Sulu: Sultan Jamalul Kiram II
 
 Republic of Poland
@@ -1473,6 +1549,7 @@ Kingdom of Roumania
     Province of the Banat: Minister of State Sever Bocu
     Province of Bessarabia: Minister of State Pan Halippa
     Province of Bukovina: Minister of State Teofil Sauciuc-Săveanu
+    Province of Transylvania: Minister of State Voicu Nițescu
 
 Territory of the Saar Basin
   Chairman Ernest Wilton, since 9 June 1927. Capital: Saarbrücken.
@@ -1489,9 +1566,13 @@ Kingdom of Siam
   King Prajadhipok, since 25 November 1925. Capital: Bangkok.
   Eldest son, then the nearest men of the house. Next: Mahidol, Ananda
   Mahidol, Bhumibol, Paribatra Sukhumbandhu.
+    Monthon of Ayutthaya: Commissioner Phon Dechakhup
+    Monthon of Nakhon Si Thammarat: Commissioner Thongkham Kanchanachot
+    Monthon of Patani: Commissioner Prayun Isarasak
     Monthon of Phayap: Commissioner Thotsasiriwong
       Principality of Chiengmai: Prince Kaeo Nawarat
       Principality of Nan: Prince Maha Phrom Surathada
+    Monthon of Phuket: Commissioner Saritdet Chayangkun
 
 Soviet Union
   Chairman Mikhail Kalinin, since 30 December 1922. Capital: Moscow.
@@ -1501,7 +1582,8 @@ Soviet Union
     Autonomous Republic of Bashkiria: First Secretary Eduard Yurevich
     Oblast of the Black Earth: First Secretary Iosif Vareikis
     Autonomous Republic of Buryat-Mongolia: First Secretary Mikhey Yerbanov
-    Autonomous Republic of Crimea: Chairman Memet Kubayev
+    Autonomous Republic of Chuvashia: First Secretary Sergei Petrov
+    Autonomous Republic of the Crimea: Chairman Memet Kubayev
     Autonomous Republic of Dagestan: Chairman Jelal ed-Din Korkmasov
     Krai of the Far East: First Secretary Ivan Perepechko
     Governorate of Ivanovo-Voznesensk: First Secretary Nikolai Kolotilov
@@ -1515,7 +1597,6 @@ Soviet Union
     Oblast of the Middle Volga: First Secretary Mendel Khatayevich
     Governorate of Moscow: First Secretary Vyacheslav Molotov
     Governorate of Nizhny Novgorod: First Secretary Andrei Zhdanov
-      Autonomous Republic of Chuvashia: First Secretary Sergei Petrov
       Autonomous Region of Mari Land: First Secretary Vasily Kulikov
       Autonomous Region of the Votyaks: First Secretary Vasily Yegorov
     Krai of the North Caucasus: First Secretary Andrey Andreyev
@@ -1524,10 +1605,10 @@ Soviet Union
       Autonomous Region of the Oirats: Chairman Ivan Alagyzov
     Autonomous Republic of Tataria: First Secretary Mikhail Razumov
     Soviet Federation of Transcaucasia: First Secretary Mamia Orakhelashvili
-      Soviet Republic of Abkhazia: Chairman Nestor Lakoba
       Soviet Republic of Armenia: First Secretary Haykaz Kostanyan
       Soviet Republic of Azerbaijan: First Secretary Levon Mirzoyan
       Soviet Republic of Georgia: First Secretary Mikhail Kakhiani
+        Soviet Republic of Abkhazia: Chairman Nestor Lakoba
     Soviet Republic of Turkmenistan: Chairman Gaygysyz Atabayev
     Soviet Republic of Ukraine: General Secretary Stanislav Kosior
       Autonomous Republic of Moldavia: First Secretary Chaim Bogopolsky
@@ -1578,6 +1659,7 @@ State of Tibet
   Reincarnation. Next: Jamphel Yeshe Gyaltsen, Ngawang Sungrab Thutob, Thubten
   Choekyi Nyima.
     Province of Kham: Commissioner Trimon Norbu Wangyal
+      Kingdom of Derge: King Tsewang Dudul
     Principality of Sakya: Trizin Dragshul Trinley Rinchen
 
 Emirate of Trans-Jordan
@@ -1598,10 +1680,10 @@ Republic of Turkey
   Elected every 4 years. Candidates: İsmet İnönü, Fevzi Çakmak, Celâl Bayar,
   Fethi Okyar.
     Republic of Ararat: Commander Ihsan Nuri Pasha
-    Province of Constantinople: Wali Muhittin Üstündağ
-    Inspectorate-General of the First Inspectorate-General: Inspector-General
-    İbrahim Tali Öngören
-    Province of Smyrna: Wali Kâzım Dirik
+    Province of Constantinople: Vali Muhittin Üstündağ
+    Inspectorate-General of the Eastern Provinces: Inspector-General İbrahim
+    Tali Öngören
+    Province of Smyrna: Vali Kâzım Dirik
 
 Imamate of Yemen
   Imam Yahya Muhammad Hamid al-Din, since 4 June 1904. Capital: Sanaa.
