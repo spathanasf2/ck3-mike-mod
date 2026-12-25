@@ -1,5 +1,21 @@
 ﻿THE WARS OF THE 20TH CENTURY  |  0.1.36  |  24 December 2026
-@@RESULTS@@
+All 49 CK3 checks in the project README passed on this build. Each ran in
+its own disposable campaign without graphics.
+
+CK3 itself granted every family rating and legacy on both dates, and it
+placed every new person who is alive at a court. We had it print the names
+of all 1,634 living people and fixed the ones that read badly.
+
+We looked at the game in a window in 1901: Alfonso XIII, Wilhelm II, Queen
+Victoria and the Hohenzollern family tree. Pictures are in human/maps.
+
+One bug was caught on the way. Queen Victoria stood in another dynasty than
+her son, which would have ended a game played as her on 22 January 1901.
+
+Not checked: 1929 on screen, clicking through windows, and saving and
+reloading a campaign played by hand. Known and next: presidents are still
+followed by family or vassals, some thrones pass to the wrong heir, most
+vassals are placeholders, and CK3 shows medieval capitals for some titles.
 
 Previous checkpoint
 THE WARS OF THE 20TH CENTURY  |  0.1.35  |  24 December 2026

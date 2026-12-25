@@ -40,7 +40,13 @@ Rulers.txt lists every family rating, every newcomer and every state name.
 
 What we checked
 
-@@CHECKED@@
+All 49 automated checks passed on this build. CK3 granted every rating and
+legacy, placed every living newcomer at a court and printed all 1,634 names
+of living people, which we read for mistakes. We saw the 1901 start on
+screen. The 1929 start has not been looked at in a window yet.
+
+Heirs, vassals, alliances and capitals are the next update. In this one the
+President of France is still followed by the wrong people.
 
 Earlier checkpoint
 0.1.34 and 0.1.35   •   The real borders of 1901 and 1929.
